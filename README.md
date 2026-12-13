@@ -135,12 +135,12 @@ Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handle
 
 ### Crossroads alloys
 
-Thirty-five alloy ingots made from two, three or four mods' metals, which only exist when all of their mods are installed.
+Sixty-five alloy ingots made from two, three or four mods' metals, which only exist when all of their mods are installed.
 
 - **Without Productive Metalworks:** crafting table, 2 of each metal and a catalyst make one ingot per metal (2, 3 or 4).
 - **With Productive Metalworks:** the crafting recipe is off and the **Gear Forge** makes them. Melt its metals in the Foundry, pull equal amounts of each into the Gear Forge basin (in any order) and press Mix; the Foundry gets half as much molten alloy as went in, which casts into alloy ingots on an ingot cast (and the ingots melt back). Every input metal melts, including Fluix, Bedrockium, Terrasteel, Manasteel, Gravitite, Mithril, Pyrium, Dawnstone and Fluxite (Allthemodium and Vibranium melt into Allthemodium's own fluids). With JEI installed, a "Gear Forge: Crossroads Alloys" page shows every recipe.
 
-The six alloys listed with a stage (early, mid, endgame) come from the most widely used mods (Create, Applied Energistics 2, Botania, the Aether, Twilight Forest, Iron's Spells, Allthemodium, Mystical Agriculture, Draconic Evolution), so most packs can make them.
+The six alloys listed with a stage (early, mid, endgame) and no further mark come from the most widely used mods (Create, Applied Energistics 2, Botania, the Aether, Twilight Forest, Iron's Spells, Allthemodium, Mystical Agriculture, Draconic Evolution), so most packs can make them. The thirty marked early, mid or late after them each pair two metals no other alloy uses, from two mods no other alloy pairs; alloys made only of gems or crystals take the shape of an iron ingot.
 
 Each alloy sits at its strongest metal's tier and stage. Every stat is the best of its metals' plus 5% (two metals), 8% (three) or 10% (four), but never more than 5% past the top of that tier on the ladder, so an alloy doesn't skip a tier; endgame alloys stay under the top Allthemodium alloy. It carries its metals' signature traits.
 
@@ -179,6 +179,36 @@ Each alloy sits at its strongest metal's tier and stage. Every stat is the best 
 | Knightly Mithril (mid) | Twilight Forest Knightmetal + Iron's Spells Mithril | Diamond |
 | Supreme Allthemodium (endgame) | Allthemodium + Mystical Agriculture Supremium | Nether Star |
 | Draconic Vibranium (endgame) | Vibranium + Draconic Evolution Awakened Draconium | Dragon's Breath |
+| Hearthfire Cinnabar (early) | Powah Blazing Crystal + All The Ores Cinnabar | Blaze Powder |
+| Frostpulse Steel (early) | Undergarden Froststeel + Ender IO Pulsating Crystal | Packed Ice |
+| Chrono Gold (early) | Time Vortex Artronic Gold + Just Dire Things Time Crystal | Clock |
+| Moonsilver (early) | Void Inspire Arcane Silver + Pastel Moonstone Shard | Glow Ink Sac |
+| Ambergild (early) | Eidolon Arcane Gold + Thaumaturge Amber | Honeycomb |
+| Shadowquartz Copper (early) | Refined Storage Quartz Enriched Copper + Actually Additions Black Quartz | Tinted Glass |
+| Sourcesalt (early) | Ars Nouveau Source Gem + Thaumaturge Tech Compats Salis Metal | Lapis Lazuli |
+| Fortune Crystal (early) | Mystical Agriculture Prosperity + Astral Sorcery Rock Crystal | Rabbit Foot |
+| Arc Chrome (early) | Immersive Mechanical Chrome + AE2 Charged Certus Quartz | Redstone Torch |
+| Umbral Arcanite (early) | EvilCraft Dark Gem + Forbidden Arcanus Arcane Crystal | Ink Sac |
+| Crimson Wyrmstone (mid) | Wyrmroost Red Geode + Actually Additions Empowered Restonia Crystal | Fire Charge |
+| Hellbound Obsidian (mid) | Forbidden Arcanus Obsidiansteel + Excessive Utilities Demon Metal | Magma Block |
+| Soulgilt (mid) | Malum Cthonic Gold + Occultism Spirit Attuned Gem | Soul Torch |
+| Celestial Concord (mid) | Astral Sorcery Celestial Crystal + Just Dire Things Celestigem | Spyglass |
+| Runeforged Mithril (mid) | Embers Dwarven Mithril + Iron's Spells Arcane Ingot | Book |
+| Shadow Utherium (mid) | Undergarden Utherium + Eidolon Shadow Gem | Wither Rose |
+| Chaos Slimesteel (mid) | Industrial Foregoing Pink Slime + Randomium Randomium | Slime Ball |
+| Mana Iridium (mid) | All The Ores Iridium + Botania Mana Diamond | Prismarine Crystals |
+| Spirit Dynamo (mid) | Oritech Energite + Powah Spirited Crystal | Redstone Block |
+| Vortex Steel (mid) | Time Vortex Zeiton Steel + ProjectExpansion Ianthium | Chorus Fruit |
+| Elder Gaiasteel (late) | Undergarden Forgotten Metal + Botania Gaia Spirit Ingot | Totem of Undying |
+| Primordial Ichorium (late) | Thaumaturge Primordial Pearl + Thaumaturge Tinker Ichorium | Ghast Tear |
+| Collapsar Steel (late) | Time Vortex Dwarf Star Alloy + Oritech Duratium | Netherite Scrap |
+| Nitroflame Dragonsteel (late) | Powah Nitro Crystal + Ice and Fire Fire Dragonsteel | Tnt |
+| Umbral Mithminite (late) | Forbidden Arcanus Arcanus Dark Matter + Thaumic Additions Mithminite | Sculk Catalyst |
+| Imperial Perfection (late) | Mystical Agriculture Imperium + Buddycards Perfect Buddysteel | Golden Apple |
+| Wyrmheart Gobber (late) | Wyrmroost Purple Geode + Gobber Nether Gobber | Blaze Rod |
+| Prescient Emerald (late) | Ender IO Prescient Crystal + Actually Additions Empowered Emeradic Crystal | Emerald Block |
+| Chaotic Violet Matter (late) | Draconic Additions Chaos Heart + ProjectExpansion Violet Matter | End Crystal |
+| Matrix Unobtainium (late) | Avaritia Crystal Matrix + Allthemodium Unobtainium | Beacon |
 | **Neutronic Draconium** (endgame) | Avaritia Neutronium + Awakened Draconium + Red Matter | Nether Star |
 | **Eternium** (endgame) | Avaritia Infinity + Unobtainium-Vibranium Alloy + Mystical Agriculture Awakened Supremium | Heavy Core |
 
@@ -190,9 +220,13 @@ Each ingot is built in game from its metals' own textures, so it matches their s
 
 Mod-made metal rods (Allthemodium, Gobber, Immersive Mechanical and others) also stand in for a rod part.
 
+Every metal and gem's **tool rod** and **tip** carry traits too: a rod gets the material's first tool trait and a tip its first two, one level below the material's own (Unbreakable never goes on a rod or tip).
+
 ### In the Foundry (with Productive Metalworks)
 
-Every metal above, plus Fiery, Ironwood, Knightmetal, Steeleaf, Ignitium, Witherite and Ender IO's Redstone Alloy, melts in the Foundry and casts back into ingots, nuggets (where the mod has them) and blocks. With Silent Gear Metalworks installed, their parts are cast like Silent Gear's own metals, and all of them can be mixed into alloys in the Gear Forge. Gem and mob-drop materials stay on the crafting table.
+Every metal and gem material above, plus Fiery, Ironwood, Knightmetal, Steeleaf, Ignitium, Witherite and Ender IO's Redstone Alloy, melts in the Foundry and casts back: metals into ingots (ingot cast), nuggets and blocks, gems and crystals into gems (gem cast, 100 mB a gem, like Productive Metalworks' diamond) and blocks. With Silent Gear Metalworks installed, all of their parts (heads, rods, tips...) are cast like Silent Gear's own metals, and all of them can go into the Gear Forge. Mob drops, furs, fibres and other organic materials stay on the crafting table.
+
+Ores, raw ores and storage blocks melt straight into the molten metal, so you don't have to smelt them into ingots first, with the same multipliers Productive Metalworks gives iron and diamond: an ore gives 3 ingots (3 gems for a gem ore), a raw ore 2 ingots, a block of raw ore 18 and a storage block 9 (any ore, raw ore or block in the pack's `c:ores/<metal>`, `c:raw_materials/<metal>`, `c:storage_blocks/raw_<metal>` or `c:storage_blocks/<metal>` tag).
 
 Most melt with lava (1500). Hotter metals (Dragonsteel, Cursium, Enderite, Supremium and up, the Allthemodium alloys and others) need Allthemodium's soul lava or high-powered heating coils (3000). No other mod's recipe can melt them colder.
 
@@ -268,7 +302,7 @@ Molten alloy sits in the Foundry like any other metal, so you can tap it onto a 
 
 The line above your inventory always says what's missing.
 
-With **Silent Gear Metalworks** installed, its crafting-table recipes for parts made from alloy items are turned off, so alloy parts are cast from molten alloy. The thirty-five Crossroads alloys (and Bedrockium) are castable metals too: their molten forms fill ingot casts and every part cast.
+With **Silent Gear Metalworks** installed, its crafting-table recipes for parts made from alloy items are turned off, so alloy parts are cast from molten alloy. The sixty-five Crossroads alloys (and Bedrockium) are castable metals too: their molten forms fill ingot casts and every part cast.
 
 `/silentcrossroads check_casting` (operators) asks Productive Metalworks' own casting lookup whether each Crossroads alloy casts into an ingot and into part casts, whether molten iron fills every add-on part cast, and whether each of those casts can be made, and lists anything that doesn't work.
 
@@ -278,7 +312,7 @@ All of the mod's items (the alloy ingots, the Gear Forge blocks and the casts) a
 
 With **Silent Gear Metalworks** installed, Silent Crossroads adds its own casts for the main parts of other Silent Gear add-ons, so you don't need a separate fix mod for them:
 
-- **ReverieGear:** 73 casts, one for each weapon head or blade, bow and crossbow limb, shotgun barrel, spellbook cover, shield plate, and every armor plate and robe fabric.
+- **ReverieGear:** 73 casts, one for each weapon head or blade, bow and crossbow limb, shotgun barrel, spellbook cover, shield plate, and every armor plate and robe fabric. Each cast shows its part's blueprint: the cast's texture is cut from the ReverieGear blueprint's own outline when the game loads (nothing of ReverieGear's is copied into this mod).
 - **Silent Gear: Shuriken:** a Shuriken Cast for the shuriken blade.
 
 Make a cast by pouring 360 mB of molten steel over the part on a casting table (the part is used up). Then pour any castable metal into the cast to make that part from it; it takes as many ingots as the part's crafting recipe takes materials, and molten Crossroads alloy works too. If the Reverie Gear Fixes mod is also installed, its casts are made instead of ours (both cast the same parts).
@@ -288,6 +322,15 @@ Make a cast by pouring 360 mB of molten steel over the part on a casting table (
 - **ReverieGear:** its weapons and armor are built on Silent Gear's own gear types, so every Silent Crossroads material and trait works on them. The **Lunge Spear** now does what it promises: hold use to charge, release to dash forward and strike everything in front (`lunge_spear`, `lunge_damage_multiplier`). The **Gale Spinner**'s whirl hits harder and every hit lands instead of being lost to the target's hurt cooldown (`gale_spinner_damage_multiplier`, 2.5 by default). Both are off when Reverie Gear Fixes is installed. Its Mode Pickaxe and Wide Excavator break a whole tunnel or plane per swing; each swing now takes a share of the time the extra blocks would take (`area_tool_time_factor`, 0.2 by default: five times as efficient as mining them one by one). Sneak to mine one block at full speed.
 - **Dragons SGear Compat** and **TheAlest's SilentGear Addons** add materials for some of the same items Silent Crossroads covers (Ice and Fire dragon bone and scales; Iron's Spells frozen bone and arcane essence). When they're installed, their versions of those materials are switched off so each item has one material; Silent Gear logs that it skipped those files. Their other materials are untouched.
 - **Material book and Silent Gear Catalog:** materials whose items don't exist in your pack (their mod isn't installed) are left out of both (`hide_unavailable_materials`).
+
+### Drill
+
+A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything a pickaxe or a shovel can.
+
+- **Drill Head:** a Drill Blueprint (or Template) and four of any main material, like Silent Gear's other heads. The material sets the harvest tier, mining speed and damage. With Silent Gear Metalworks it's also cast: make a **Drill Head Cast** by pouring 360 mB of molten steel over a drill head, then pour any castable metal or gem into it. The Gear Forge makes it from a blueprint too.
+- **Drill:** a drill head and a rod (the rod is the body and grip, and colours it), or the blueprint, four materials and a rod in one go. Tips, coatings and upgrades go on in the smithing table as on Silent Gear's tools.
+- **Battery:** craft the drill with any battery item or block of the mods Silent Crossroads supports: Mekanism energy tablets and energy cubes, Draconic Evolution capacitors, Powah batteries and energy cells, Actually Additions batteries, Ender IO capacitor banks, Oritech batteries, Immersive Engineering capacitors, Flux Networks flux storages, Allthemodium capacitors (tag `silentcrossroads:drill_batteries`). The drill then holds what the battery holds and takes its charge. Craft it with another battery to swap (the old one comes back, with the drill's charge in it); craft the drill on its own to take the battery out. Any FE charger refills it.
+- **Energy:** each block costs 40 FE times (1 + the block's hardness), 15% less per level of Efficiency (`drill_energy_per_block`), instead of durability. With no battery, or an empty one, the motor stalls: it digs no faster than a hand and wears its durability.
 
 ### Guide and advancements
 
