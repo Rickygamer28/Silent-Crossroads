@@ -1,8 +1,10 @@
 """The drill's 3D model and textures (our own art), and the drill head and blueprint icons.
 
-The drill is a cordless power drill built of cubes, pointing along +X: a motor housing, back cap with vents, chuck,
-a long bit of rings in two shades (like spiral flutes), a pistol grip with a trigger, and a battery pack with a red
-stripe and a green charge light. Faces with tintindex 0 (housing, grip) take the rod material's colour and tintindex 1
+The drill is a cordless power drill built of 41 cubes, pointing along +X: a rounded motor housing with side vent
+grilles, a vented rear cap and a forward/reverse switch; a ribbed torque collar and a knurled chuck; a long twist bit
+made of square segments turned in turn by 45 degrees, thinning to a point (it reaches past the block's edge); a pistol
+grip with rubber pads, a trigger and a work light; and a battery pack with a red band, release button and a three-light
+charge gauge. Faces with tintindex 0 (housing, grip) take the rod material's colour and tintindex 1
 (the bit) the head material's, through Silent Gear's own item colours, so the textures here are greyscale; the chuck,
 trigger and battery keep their own colours.
 
@@ -21,6 +23,7 @@ RES = os.path.join(HERE, "..", "..", "src", "main", "resources", "assets", "sile
 TEX = os.path.join(RES, "textures", "item")
 NS = "silentcrossroads"
 W=16
+rnd=random.Random(7)
 def img(fn):
     im=Image.new('RGBA',(W,W))
     for y in range(W):
@@ -28,75 +31,108 @@ def img(fn):
             c=fn(x,y)
             if c is not None: im.putpixel((x,y),c if len(c)==4 else c+(255,))
     return im
-rnd=random.Random(3)
-# body: light plastic with a darker lower band and a subtle edge frame (tinted by the rod material)
-def body(x,y):
-    v=225 if y<5 else 200 if y<11 else 170
-    if x in (0,15) or y in (0,15): v-=40
-    v+=rnd.choice((0,0,-4,4))
-    return (v,v,v)
-# grip: rubbery ribs
-def grip(x,y):
-    v=185 if (y%3)!=0 else 150
-    if x in (0,15): v-=30
-    return (v,v,v)
-# bit: spiral flutes, diagonal stripes (tinted by the head material)
-def bit(x,y):
-    v=245 if (x+y)%3 else 215
-    return (v,v,v)
-# metal (untinted): steel with grooves
-def metal(x,y):
-    v=170 if (x%4) else 110
-    if y in (0,15): v-=30
-    return (v,v+2,v+8)
-def dark(x,y):
-    v=60 if (x%3) else 45
-    return (v,v,v+4)
-# vents on the back cap
+def g(v): v=max(0,min(255,int(v))); return (v,v,v)
+# ---- greyscale, tinted by the rod material
+def body(x,y):           # moulded housing: soft top light, a seam line, a subtle grain
+    v=232-y*3+rnd.choice((0,0,-3,3))
+    if y==9: v-=28            # panel seam
+    if x in (0,15): v-=18
+    return g(v)
+def body_dark(x,y):      # the housing's lower band
+    return g(165-y*2+rnd.choice((0,-3,3)))
+def grip(x,y):           # grip front and back, with finger ribs
+    v=196 if y%4 else 160
+    return g(v-(10 if x in (0,15) else 0))
+# ---- greyscale, tinted by the head material
+def bit(x,y):            # twist bit: bright land, darker flute
+    v=[250,232,188,140][(x+y)%4]
+    return g(v)
+def bit_tip(x,y): return g(250 if (x+y)%3 else 205)
+# ---- untinted
+def rubber(x,y):
+    v=58 if (x+y)%4 else 48
+    return (v,v,v+3)
+def metal(x,y):          # chuck: knurled steel
+    v=200 if (x+y)%2 else 150
+    if y in (0,15): v-=40
+    return (v-6,v-2,v+6)
+def collar(x,y):         # torque collar: ribs with a white index mark
+    if x%3==0: return (40,40,46)
+    if y==2 and x%6==1: return (235,235,235)
+    return (78,80,88)
+def vents(x,y):
+    if y%3==0 or x in (0,15): return (70,72,80)
+    return (22,22,26)
 def cap(x,y):
-    if 3<=x<=12 and y%3==1: return (28,28,32)
-    return (70,72,78)
+    r=math.hypot(x-7.5,y-7.5)
+    if r<2.2: return (110,112,120)
+    return (36,36,40) if int(r)%2 else (64,66,72)
+def dark(x,y): return (46,46,52) if (x%3) else (56,56,62)
 def battery(x,y):
-    if y in (6,7): return (175,40,40)   # a red stripe
-    return (55,57,63) if (x+y)%7 else (65,67,73)
-def led(x,y): return (90,240,110)
-def bitdark(x,y):
-    v=135 if (x+y)%3 else 115
-    return (v,v,v)
-def bitlight(x,y): return None
-tex={n:img(f) for n,f in dict(body=body,grip=grip,bit=bit,bitdark=bitdark,metal=metal,dark=dark,cap=cap,battery=battery,led=led).items()}
-
-def box(f,t,texname,tint=None,rot=None,faces=None):
-    el={'from':f,'to':t,'faces':{}}
-    for side in (faces or ['north','south','east','west','up','down']):
-        fc={'texture':'#'+texname}
+    if 5<=y<=6: return (190,40,38)       # red band
+    if y in (0,15): return (32,32,36)
+    return (52,54,60) if (x+y)%6 else (60,62,68)
+def red(x,y): return (210,50,45)
+def led(x,y): return (110,245,120)
+def led_off(x,y): return (40,90,48)
+def led_white(x,y): return (250,248,220)
+def clip(x,y): return (150,152,160) if y%5 else (110,112,120)
+tex={n:img(f) for n,f in dict(body=body,body_dark=body_dark,grip=grip,bit=bit,bit_tip=bit_tip,rubber=rubber,
+     metal=metal,collar=collar,vents=vents,cap=cap,dark=dark,battery=battery,red=red,led=led,led_off=led_off,led_white=led_white).items()}
+ALL=['north','south','east','west','up','down']
+def box(f,t,texname,tint=None,rot=None,faces=ALL,tex_by_face=None):
+    el={'from':[round(v,3) for v in f],'to':[round(v,3) for v in t],'faces':{}}
+    for side in faces:
+        fc={'texture':'#'+((tex_by_face or {}).get(side,texname))}
         if tint is not None: fc['tintindex']=tint
         el['faces'][side]=fc
     if rot: el['rotation']=rot
     return el
-GR={'angle':-22.5,'axis':'z','origin':[5,8,8]}
-els=[
- box([1.5,8,5.5],[8,13,10.5],'body',0),                # motor housing
- box([2,13,6],[7.5,13.5,10],'body',0),                 # rounded top
- box([2,7.5,6],[7.5,8,10],'body',0),                   # rounded bottom
- box([2,8.5,5],[7.5,12.5,5.5],'body',0),               # rounded sides
- box([2,8.5,10.5],[7.5,12.5,11],'body',0),
- box([0.75,8.5,6],[1.5,12.5,10],'cap'),                # back cap with vents
- box([8,8.5,6.25],[9,12.5,9.75],'dark'),               # nose collar
- box([9,8.75,6.25],[10.75,12.25,9.75],"metal"),          # chuck
-]
-# the bit: a long cone of rings, light and dark in turn like spiral flutes (tinted by the head material)
-x=10.75; r=1.9; k=0
-while x<16:
-    w=0.85
-    els.append(box([x,10.5-r,8-r],[min(16,x+w),10.5+r,8+r],'bit' if k%2==0 else 'bitdark',1))
-    x+=w; r=max(0.3,r-0.27); k+=1
-els+=[
- box([3.5,2,6.25],[6.5,8,9.75],'grip',0,GR),           # grip
- box([6.5,5.5,7.25],[7.25,7,8.75],'dark',None,GR),     # trigger
- box([0,0,5.25],[6,2.4,10.75],'battery'),               # battery pack
- box([6,0.8,7.5],[6.25,1.6,8.5],'led'),                # charge light
-]
+els=[]
+A=els.append
+# ---------------- motor housing (octagonal, tinted 0)
+A(box([1.5,8.5,5.25],[7.5,12.5,10.75],'body',0,tex_by_face={'down':'body_dark'}))
+A(box([1.75,12.5,6.0],[7.25,13.4,10.0],'body',0))            # top bevel
+A(box([1.75,7.6,6.0],[7.25,8.5,10.0],'body_dark',0))          # bottom bevel
+A(box([1.75,9.25,4.6],[7.25,11.75,5.25],'body',0))           # side bevels
+A(box([1.75,9.25,10.75],[7.25,11.75,11.4],'body',0))
+A(box([7.5,8.75,5.75],[8.5,12.25,10.25],'body',0))            # front taper
+A(box([7.5,9.25,5.4],[8.4,11.75,5.75],'body',0)); A(box([7.5,9.25,10.25],[8.4,11.75,10.6],'body',0))
+A(box([0.9,9.0,6.0],[1.5,12.0,10.0],'body_dark',0))           # rear dome
+A(box([0.4,9.5,6.5],[0.9,11.5,9.5],'cap'))                    # rear cap with vents
+A(box([2.25,9.6,4.5],[5.25,11.4,4.6],'vents'))                # side vent grilles
+A(box([2.25,9.6,11.4],[5.25,11.4,11.5],'vents'))
+A(box([6.0,7.3,4.9],[7.0,7.9,11.1],'dark'))                   # forward/reverse switch through the body
+A(box([7.3,8.55,5.2],[7.55,12.45,10.8],'dark'))                # trim ring between housing and nose
+# ---------------- front: torque collar, chuck (untinted)
+A(box([8.5,8.6,6.1],[9.6,12.4,9.9],'collar'))
+A(box([8.6,9.0,5.7],[9.5,12.0,10.3],'collar'))
+A(box([9.6,9.0,6.5],[11.2,12.0,9.5],'metal'))
+A(box([9.7,9.4,6.1],[11.1,11.6,9.9],'metal'))
+A(box([11.2,9.5,7.0],[11.9,11.5,9.0],'metal'))                # chuck nose
+# ---------------- the bit (tinted 1): twisted square segments, getting thinner, then a point
+cy,cz=10.5,8.0
+x=11.9; half=1.25; k=0
+angles=[0,45]
+while x<17.3:
+    w=0.7
+    A(box([x,cy-half,cz-half],[x+w,cy+half,cz+half],'bit',1,{'angle':angles[k%len(angles)],'axis':'x','origin':[x,cy,cz]}))
+    x+=w; half=max(0.45,half-0.11); k+=1
+A(box([x,cy-0.4,cz-0.4],[x+0.45,cy+0.4,cz+0.4],'bit_tip',1,{'angle':45,'axis':'x','origin':[x,cy,cz]}))
+A(box([x+0.45,cy-0.18,cz-0.18],[x+0.8,cy+0.18,cz+0.18],'bit_tip',1))
+# ---------------- grip (tinted 0) with rubber pads, trigger
+GR={'angle':-22.5,'axis':'z','origin':[4.5,8.0,8.0]}
+A(box([3.0,2.6,6.3],[6.0,8.0,9.7],'grip',0,GR))
+A(box([3.3,3.0,6.0],[5.7,5.6,6.3],'rubber',None,GR)); A(box([3.3,3.0,9.7],[5.7,5.6,10.0],'rubber',None,GR))
+A(box([2.7,3.2,6.8],[3.0,6.6,9.2],'rubber',None,GR))          # back strip
+A(box([6.0,6.0,7.2],[6.8,7.4,8.8],'dark',None,GR))            # trigger
+A(box([7.6,7.7,7.4],[8.3,8.2,8.6],'led_white'))                # work light
+# ---------------- battery pack (untinted) with release button, charge gauge, belt clip
+A(box([-0.2,0.0,4.9],[6.6,2.1,11.1],'battery'))
+A(box([0.3,2.1,5.4],[6.0,2.7,10.6],'body_dark',0))            # the foot of the housing on the battery
+A(box([6.6,0.6,7.0],[7.0,1.5,9.0],'red'))                     # release button
+for i,t in enumerate(('led','led','led_off')):                # charge gauge on the side
+    A(box([0.6+i*0.8,0.8,11.1],[1.1+i*0.8,1.3,11.2],t))
 
 model = {
     "textures": {"particle": f"{NS}:item/drill/body", **{n: f"{NS}:item/drill/{n}" for n in tex}},
@@ -106,7 +142,7 @@ model = {
         "thirdperson_righthand": {"rotation": [0, -90, 95], "translation": [0, 0, -1.5], "scale": [0.85, 0.85, 0.85]},
         # first person: pointing ahead like a tool held ready
         "firstperson_righthand": {"rotation": [0, 95, 5], "translation": [1.13, 0.7, -2.5], "scale": [0.68, 0.68, 0.68]},
-        "gui": {"rotation": [15, -20, 0], "translation": [0, 0.5, 0], "scale": [1.0, 1.0, 1.0]},
+        "gui": {"rotation": [15, -20, 0], "translation": [-0.75, 0.5, 0], "scale": [0.85, 0.85, 0.85]},
         "ground": {"rotation": [0, 0, 0], "translation": [0, 2, 0], "scale": [0.5, 0.5, 0.5]},
         "fixed": {"rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [0.9, 0.9, 0.9]},
         "head": {"rotation": [0, -90, 0], "translation": [0, 8, 0], "scale": [0.8, 0.8, 0.8]},
@@ -164,7 +200,7 @@ def main():
         texmap = {n: t for n, t in tex.items()}
         P = Image.new("RGBA", (len(mats) * 260, 260), (139, 139, 139, 255))
         for j, (rc, mc) in enumerate(mats):
-            P.alpha_composite(R.render(model, texmap, {0: rc, 1: mc}, rot=(15, -20, 0)), (j * 260, 0))
+            P.alpha_composite(R.render(model, texmap, {0: rc, 1: mc}, rot=(15, -20, 0), scale=0.95), (j * 260, 0))
         P.save("/tmp/drill_preview.png")
 
 

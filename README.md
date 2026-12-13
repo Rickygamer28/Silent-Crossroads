@@ -325,7 +325,7 @@ Make a cast by pouring 360 mB of molten steel over the part on a casting table (
 
 ### Drill
 
-A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything a pickaxe or a shovel can. It has a 3D model of a cordless drill: the body and grip take the rod material's colour and the bit the head material's.
+A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything a pickaxe or a shovel can. It has a detailed 3D model of a cordless drill (vented housing, torque collar, chuck, a long twist bit, rubber grip, trigger, work light, battery pack with charge gauge): the housing and grip take the rod material's colour and the bit the head material's.
 
 - **Drill Head:** a Drill Blueprint (or Template; it shows the drill head) and four of any main material, like Silent Gear's other heads. The material sets the harvest tier, mining speed and damage. With Silent Gear Metalworks it's also cast: make a **Drill Head Cast** by pouring 360 mB of molten steel over a drill head, then pour any castable metal or gem into it. The Gear Forge makes it from a blueprint too.
 - **Drill:** a drill head and a rod (the rod is the body and grip, and colours it), or the blueprint, four materials and a rod in one go. Tips, coatings and upgrades go on in the smithing table as on Silent Gear's tools.
