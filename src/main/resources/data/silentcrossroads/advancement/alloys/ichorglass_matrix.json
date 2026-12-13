@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:ichorglass_matrix_ingot"
+    },
+    "title": "Discovered: Ichorglass Matrix",
+    "description": "Held Crystal Matrix, Ichorium and Primordial Pearl",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "crystal_matrix": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/crystal_matrix"
+          }
+        ]
+      }
+    },
+    "ichorium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/ichorium"
+          }
+        ]
+      }
+    },
+    "primordial_pearl": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/primordial_pearl"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "crystal_matrix"
+    ],
+    [
+      "ichorium"
+    ],
+    [
+      "primordial_pearl"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "avaritia"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturgetinker"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ]
+}

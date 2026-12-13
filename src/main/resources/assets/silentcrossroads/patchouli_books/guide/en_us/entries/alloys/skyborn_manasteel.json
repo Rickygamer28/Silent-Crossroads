@@ -1,0 +1,20 @@
+{
+  "name": "Skyborn Manasteel",
+  "icon": "silentcrossroads:skyborn_manasteel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 32,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:skyborn_manasteel_ingot",
+      "text": "Made from Manasteel and Zanite, with Feather in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 315 durability, 2 attack, 6.5 mining speed, 15 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Skyborn Manasteel plates gives:$(br2)$(l)Verdant I:$() Each piece repairs 1 durability every 7 s.$(br)$(l)Skyborne I:$() 25% less fall damage.$(br2)Nine ingots make a $(l)Block of Skyborn Manasteel$(). With Productive Metalworks, the block melts in the Foundry and molten Skyborn Manasteel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:botania,mod:aether",
+  "advancement": "silentcrossroads:alloys/skyborn_manasteel"
+}

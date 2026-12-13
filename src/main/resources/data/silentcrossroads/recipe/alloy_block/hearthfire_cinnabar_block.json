@@ -1,0 +1,28 @@
+{
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:ingots/hearthfire_cinnabar"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "powah",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "alltheores",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:hearthfire_cinnabar_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

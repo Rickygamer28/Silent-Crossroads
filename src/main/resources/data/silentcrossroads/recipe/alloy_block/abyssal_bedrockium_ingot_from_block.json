@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/abyssal_bedrockium"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "excessive_utilities",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "cataclysm",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:abyssal_bedrockium_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:runic_starsteel_ingot"
+    },
+    "title": "Discovered: Runic Starsteel",
+    "description": "Held Starmetal, Mithril and Mana Diamond",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "starmetal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/starmetal"
+          }
+        ]
+      }
+    },
+    "mithril": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/mithril"
+          }
+        ]
+      }
+    },
+    "mana_diamond": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/mana_diamond"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "starmetal"
+    ],
+    [
+      "mithril"
+    ],
+    [
+      "mana_diamond"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "astralsorcery"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botania"
+    }
+  ]
+}

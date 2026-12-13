@@ -1,0 +1,31 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/spellwoven_zeiton"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "irons_spellbooks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "timevortex",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumadditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ars_nouveau",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:spellwoven_zeiton_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

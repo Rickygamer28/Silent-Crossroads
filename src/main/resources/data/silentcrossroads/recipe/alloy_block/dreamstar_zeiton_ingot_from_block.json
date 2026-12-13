@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/dreamstar_zeiton"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "astralsorcery",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "voidinspire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "timevortex",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:dreamstar_zeiton_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

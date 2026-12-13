@@ -1,0 +1,88 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:bulwark_steel_ingot"
+    },
+    "title": "Discovered: Bulwark Steel",
+    "description": "Held Wrought Iron, Chrome, Energized Steel and Certus Quartz",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "wrought_iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/wrought_iron"
+          }
+        ]
+      }
+    },
+    "chrome": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/chrome"
+          }
+        ]
+      }
+    },
+    "energized_steel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/energized_steel"
+          }
+        ]
+      }
+    },
+    "certus_quartz": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/certus_quartz"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "wrought_iron"
+    ],
+    [
+      "chrome"
+    ],
+    [
+      "energized_steel"
+    ],
+    [
+      "certus_quartz"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersive_mechanical"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ]
+}

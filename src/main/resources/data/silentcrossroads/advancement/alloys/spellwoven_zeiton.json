@@ -1,0 +1,88 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:spellwoven_zeiton_ingot"
+    },
+    "title": "Discovered: Spellwoven Zeiton",
+    "description": "Held Arcane Ingot, Zeiton, Mithrillium and Source Gem",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "arcane_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/arcane_ingot"
+          }
+        ]
+      }
+    },
+    "zeiton": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/zeiton"
+          }
+        ]
+      }
+    },
+    "mithrillium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/mithrillium"
+          }
+        ]
+      }
+    },
+    "source_gem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/source"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "arcane_ingot"
+    ],
+    [
+      "zeiton"
+    ],
+    [
+      "mithrillium"
+    ],
+    [
+      "source_gem"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "timevortex"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumadditions"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ]
+}

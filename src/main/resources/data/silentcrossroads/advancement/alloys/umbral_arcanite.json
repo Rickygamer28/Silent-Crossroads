@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:umbral_arcanite_ingot"
+    },
+    "title": "Discovered: Umbral Arcanite",
+    "description": "Held Dark Gem and Arcane Crystal",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "dark_gem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/dark_gem"
+          }
+        ]
+      }
+    },
+    "arcane_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/arcane_crystal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dark_gem"
+    ],
+    [
+      "arcane_crystal"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "evilcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    }
+  ]
+}

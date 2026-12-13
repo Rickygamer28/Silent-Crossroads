@@ -1,0 +1,20 @@
+{
+  "name": "Sourcesalt",
+  "icon": "silentcrossroads:sourcesalt_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 43,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:sourcesalt_ingot",
+      "text": "Made from Source Gem and Salis Metal, with Lapis Lazuli in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 586 durability, 3 attack, 8.5 mining speed, 17 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Sourcesalt plates gives:$(br2)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a $(l)Block of Sourcesalt$(). With Productive Metalworks, the block melts in the Foundry and molten Sourcesalt casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:ars_nouveau,mod:thaumaturgetechcompats",
+  "advancement": "silentcrossroads:alloys/sourcesalt"
+}

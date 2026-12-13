@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "undergarden",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "eidolon_repraised",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "name": "silentcrossroads:shadow_utherium_block",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "silentcrossroads:blocks/shadow_utherium_block",
+  "type": "minecraft:block"
+}

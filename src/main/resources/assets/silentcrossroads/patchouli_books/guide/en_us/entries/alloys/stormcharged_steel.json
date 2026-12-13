@@ -1,0 +1,20 @@
+{
+  "name": "Stormcharged Steel",
+  "icon": "silentcrossroads:stormcharged_steel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:stormcharged_steel_ingot",
+      "text": "Made from Lightning Dragonsteel and Energized Steel, with Lightning Rod in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8400 durability, 22 attack, 19 mining speed, 38 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Stormcharged Steel plates gives:$(br2)$(l)Storm III:$() 15% chance to strike attackers with lightning (8 s cooldown).$(br)$(l)Charged III:$() Speed II.$(br2)Nine ingots make a $(l)Block of Stormcharged Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Stormcharged Steel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:iceandfire,mod:powah",
+  "advancement": "silentcrossroads:alloys/stormcharged_steel"
+}

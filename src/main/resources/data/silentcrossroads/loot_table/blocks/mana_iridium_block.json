@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "alltheores",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "botania",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "name": "silentcrossroads:mana_iridium_block",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "silentcrossroads:blocks/mana_iridium_block",
+  "type": "minecraft:block"
+}

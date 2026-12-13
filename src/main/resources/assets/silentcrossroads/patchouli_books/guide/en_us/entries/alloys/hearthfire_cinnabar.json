@@ -1,0 +1,20 @@
+{
+  "name": "Hearthfire Cinnabar",
+  "icon": "silentcrossroads:hearthfire_cinnabar_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 37,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:hearthfire_cinnabar_ingot",
+      "text": "Made from Blazing Crystal and Cinnabar, with Blaze Powder in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 424 durability, 3 attack, 11 mining speed, 14 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Hearthfire Cinnabar plates gives:$(br2)$(l)Ember I:$() Attackers burn for 3 s.$(br)$(l)Chaos I:$() 10% chance to give attackers a random bad effect for 4 s.$(br2)Nine ingots make a $(l)Block of Hearthfire Cinnabar$(). With Productive Metalworks, the block melts in the Foundry and molten Hearthfire Cinnabar casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:powah,mod:alltheores",
+  "advancement": "silentcrossroads:alloys/hearthfire_cinnabar"
+}

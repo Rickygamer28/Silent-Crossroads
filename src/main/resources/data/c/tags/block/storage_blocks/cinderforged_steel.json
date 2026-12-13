@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:cinderforged_steel_block",
+      "required": false
+    }
+  ]
+}

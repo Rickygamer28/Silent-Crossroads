@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "aether",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "powah",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "name": "silentcrossroads:zephyr_celestium_block",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "silentcrossroads:blocks/zephyr_celestium_block",
+  "type": "minecraft:block"
+}

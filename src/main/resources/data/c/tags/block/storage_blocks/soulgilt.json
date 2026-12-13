@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:soulgilt_block",
+      "required": false
+    }
+  ]
+}

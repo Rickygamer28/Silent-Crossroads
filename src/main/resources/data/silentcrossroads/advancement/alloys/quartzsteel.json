@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:quartzsteel_ingot"
+    },
+    "title": "Discovered: Quartzsteel",
+    "description": "Held Andesite Alloy and Certus Quartz",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "andesite_alloy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/andesite_alloy"
+          }
+        ]
+      }
+    },
+    "certus_quartz": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/certus_quartz"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "andesite_alloy"
+    ],
+    [
+      "certus_quartz"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ]
+}

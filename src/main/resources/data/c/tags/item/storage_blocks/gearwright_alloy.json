@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:gearwright_alloy_block",
+      "required": false
+    }
+  ]
+}

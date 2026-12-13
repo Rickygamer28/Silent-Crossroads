@@ -1,0 +1,20 @@
+{
+  "name": "Umbral Mithminite",
+  "icon": "silentcrossroads:umbral_mithminite_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 61,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:umbral_mithminite_ingot",
+      "text": "Made from Arcanus Dark Matter and Mithminite, with Sculk Catalyst in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3758 durability, 9 attack, 16.5 mining speed, 26 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Umbral Mithminite plates gives:$(br2)$(l)Void III:$() Attackers get Wither II for 3 s.$(br)$(l)Arcane III:$() 30% less magic damage.$(br2)Nine ingots make a $(l)Block of Umbral Mithminite$(). With Productive Metalworks, the block melts in the Foundry and molten Umbral Mithminite casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:forbidden_arcanus,mod:thaumadditions",
+  "advancement": "silentcrossroads:alloys/umbral_mithminite"
+}

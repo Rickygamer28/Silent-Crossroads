@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:grimsteel_block",
+      "required": false
+    }
+  ]
+}

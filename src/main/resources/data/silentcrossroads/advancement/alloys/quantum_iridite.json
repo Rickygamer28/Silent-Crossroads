@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:quantum_iridite_ingot"
+    },
+    "title": "Discovered: Quantum Iridite",
+    "description": "Held Iridium, Zeiton Steel and Energite",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "iridium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/iridium"
+          }
+        ]
+      }
+    },
+    "zeiton_steel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/zeiton_steel"
+          }
+        ]
+      }
+    },
+    "energite": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/energite"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "iridium"
+    ],
+    [
+      "zeiton_steel"
+    ],
+    [
+      "energite"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "timevortex"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

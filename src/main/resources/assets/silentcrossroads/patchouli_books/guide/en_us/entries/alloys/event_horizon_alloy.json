@@ -1,0 +1,20 @@
+{
+  "name": "Event Horizon Alloy",
+  "icon": "silentcrossroads:event_horizon_alloy_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 90,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:event_horizon_alloy_ingot",
+      "text": "Made from Duratium, Bedrockium, Dwarf Star Alloy and Neutronium, with Heavy Core in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9500 durability, 75 attack, 75 mining speed, 52 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Event Horizon Alloy plates gives:$(br2)$(l)Bulwark V:$() 15% less damage from everything.$(br)$(l)Dense Matter V:$() Reflects 50% of the damage you take back at the attacker.$(br2)Nine ingots make a $(l)Block of Event Horizon Alloy$(). With Productive Metalworks, the block melts in the Foundry and molten Event Horizon Alloy casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:oritech,mod:excessive_utilities,mod:timevortex,mod:avaritia",
+  "advancement": "silentcrossroads:alloys/event_horizon_alloy"
+}

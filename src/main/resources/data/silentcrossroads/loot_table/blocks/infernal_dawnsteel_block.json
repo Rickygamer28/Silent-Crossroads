@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "embers",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "excessive_utilities",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "wyrmroost",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "name": "silentcrossroads:infernal_dawnsteel_block",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "silentcrossroads:blocks/infernal_dawnsteel_block",
+  "type": "minecraft:block"
+}

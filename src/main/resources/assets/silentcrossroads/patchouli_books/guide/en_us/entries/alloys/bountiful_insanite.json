@@ -1,0 +1,20 @@
+{
+  "name": "Bountiful Insanite",
+  "icon": "silentcrossroads:bountiful_insanite_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 93,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:bountiful_insanite_ingot",
+      "text": "Made from Insanium, Perfect Buddysteel and Empowered Emeradic Crystal, with Enchanted Golden Apple in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 9001 durability, 24.5 attack, 29.5 mining speed, 40 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Bountiful Insanite plates gives:$(br2)$(l)Warborn III:$() +15% damage dealt.$(br)$(l)Fortune IV:$() Luck IV.$(br2)Nine ingots make a $(l)Block of Bountiful Insanite$(). With Productive Metalworks, the block melts in the Foundry and molten Bountiful Insanite casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:mysticalagradditions,mod:buddycards,mod:actuallyadditions",
+  "advancement": "silentcrossroads:alloys/bountiful_insanite"
+}

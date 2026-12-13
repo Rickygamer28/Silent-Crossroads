@@ -1,0 +1,20 @@
+{
+  "name": "Wyrmflame Draconium",
+  "icon": "silentcrossroads:wyrmflame_draconium_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 91,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:wyrmflame_draconium_ingot",
+      "text": "Made from Draconium, Pyrium and Fiery, with Dragon Breath in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 2685 durability, 7.5 attack, 18.5 mining speed, 25 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Wyrmflame Draconium plates gives:$(br2)$(l)Dragonhide III:$() 45% less fire and explosion damage.$(br)$(l)Ember IV:$() Attackers burn for 6 s.$(br2)Nine ingots make a $(l)Block of Wyrmflame Draconium$(). With Productive Metalworks, the block melts in the Foundry and molten Wyrmflame Draconium casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:draconicevolution,mod:irons_spellbooks,mod:twilightforest",
+  "advancement": "silentcrossroads:alloys/wyrmflame_draconium"
+}

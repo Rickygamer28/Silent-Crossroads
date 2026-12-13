@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:abyssal_bedrockium_block",
+      "required": false
+    }
+  ]
+}

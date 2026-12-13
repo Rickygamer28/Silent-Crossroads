@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/matrix_unobtainium"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "avaritia",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "allthemodium",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:matrix_unobtainium_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

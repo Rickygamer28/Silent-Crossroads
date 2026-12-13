@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "silentcrossroads:block/alloy/event_horizon_alloy"
+  }
+}

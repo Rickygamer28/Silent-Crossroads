@@ -1,0 +1,20 @@
+{
+  "name": "Frostcircuit Steel",
+  "icon": "silentcrossroads:frostcircuit_steel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 70,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:frostcircuit_steel_ingot",
+      "text": "Made from Froststeel, Energized Steel and Charged Certus Quartz, with Snowball in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 652 durability, 3 attack, 11.5 mining speed, 18 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Frostcircuit Steel plates gives:$(br2)$(l)Frost I:$() Attackers get Slowness I for 3 s.$(br)$(l)Charged I:$() Speed I.$(br)$(l)Storm I:$() 5% chance to strike attackers with lightning (8 s cooldown).$(br2)Nine ingots make a $(l)Block of Frostcircuit Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Frostcircuit Steel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:undergarden,mod:powah,mod:ae2",
+  "advancement": "silentcrossroads:alloys/frostcircuit_steel"
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:neutronic_draconium_block",
+      "required": false
+    }
+  ]
+}

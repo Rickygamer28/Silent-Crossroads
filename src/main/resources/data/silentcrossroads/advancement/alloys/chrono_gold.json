@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:chrono_gold_ingot"
+    },
+    "title": "Discovered: Chrono Gold",
+    "description": "Held Artronic Gold and Time Crystal",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "artronic_gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/artronic_gold"
+          }
+        ]
+      }
+    },
+    "time_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/time_crystal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "artronic_gold"
+    ],
+    [
+      "time_crystal"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "timevortex"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "justdirethings"
+    }
+  ]
+}

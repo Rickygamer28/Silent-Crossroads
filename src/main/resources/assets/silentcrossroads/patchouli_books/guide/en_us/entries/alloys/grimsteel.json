@@ -1,0 +1,20 @@
+{
+  "name": "Grimsteel",
+  "icon": "silentcrossroads:grimsteel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 73,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:grimsteel_ingot",
+      "text": "Made from Soularium, Dark Gem and Black Quartz, with Bone in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 603 durability, 3 attack, 8 mining speed, 16 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Grimsteel plates gives:$(br2)$(l)Soulguard I:$() Once every 30 s, a hit on you is cut by 50%.$(br)$(l)Nightstalker II:$() +16% damage at night.$(br2)Nine ingots make a $(l)Block of Grimsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Grimsteel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:enderio,mod:evilcraft,mod:actuallyadditions",
+  "advancement": "silentcrossroads:alloys/grimsteel"
+}

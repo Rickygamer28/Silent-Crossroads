@@ -5,7 +5,8 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "MultiFluidTankMixin",
-    "RecipeHelperMixin"
+    "RecipeHelperMixin",
+    "GearArmorItemMixin"
   ],
   "injectors": {
     "defaultRequire": 0

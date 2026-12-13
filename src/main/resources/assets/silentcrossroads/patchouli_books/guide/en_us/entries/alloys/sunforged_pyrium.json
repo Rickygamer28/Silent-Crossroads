@@ -1,0 +1,20 @@
+{
+  "name": "Sunforged Pyrium",
+  "icon": "silentcrossroads:sunforged_pyrium_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:sunforged_pyrium_ingot",
+      "text": "Made from Dawnstone and Pyrium, with Magma Cream in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 2291 durability, 7 attack, 15 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Sunforged Pyrium plates gives:$(br2)$(l)Ember IV:$() Attackers burn for 6 s.$(br2)Nine ingots make a $(l)Block of Sunforged Pyrium$(). With Productive Metalworks, the block melts in the Foundry and molten Sunforged Pyrium casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:embers,mod:irons_spellbooks",
+  "advancement": "silentcrossroads:alloys/sunforged_pyrium"
+}

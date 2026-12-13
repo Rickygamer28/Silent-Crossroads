@@ -1,0 +1,20 @@
+{
+  "name": "Verdant Knightsteel",
+  "icon": "silentcrossroads:verdant_knightsteel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 81,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:verdant_knightsteel_ingot",
+      "text": "Made from Knightmetal, Prudentium and Elementium, with Emerald in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 2041 durability, 5 attack, 12 mining speed, 24 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Verdant Knightsteel plates gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Verdant II:$() Each piece repairs 1 durability every 6 s.$(br)$(l)Hallowed II:$() Regeneration I below half health; +10% damage to undead.$(br2)Nine ingots make a $(l)Block of Verdant Knightsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Verdant Knightsteel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:twilightforest,mod:mysticalagriculture,mod:botania",
+  "advancement": "silentcrossroads:alloys/verdant_knightsteel"
+}

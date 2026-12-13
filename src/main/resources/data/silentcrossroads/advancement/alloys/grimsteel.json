@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:grimsteel_ingot"
+    },
+    "title": "Discovered: Grimsteel",
+    "description": "Held Soularium, Dark Gem and Black Quartz",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "soularium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/soularium"
+          }
+        ]
+      }
+    },
+    "dark_gem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/dark_gem"
+          }
+        ]
+      }
+    },
+    "black_quartz": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/black_quartz"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "soularium"
+    ],
+    [
+      "dark_gem"
+    ],
+    [
+      "black_quartz"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "evilcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "actuallyadditions"
+    }
+  ]
+}

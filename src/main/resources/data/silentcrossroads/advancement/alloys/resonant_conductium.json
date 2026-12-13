@@ -1,0 +1,88 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:resonant_conductium_ingot"
+    },
+    "title": "Discovered: Resonant Conductium",
+    "description": "Held Energized Steel, Vibrant Alloy, Fluxite and Fluix",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "energized_steel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/energized_steel"
+          }
+        ]
+      }
+    },
+    "vibrant_alloy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/vibrant_alloy"
+          }
+        ]
+      }
+    },
+    "fluxite": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/fluxite"
+          }
+        ]
+      }
+    },
+    "fluix": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/fluix"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "energized_steel"
+    ],
+    [
+      "vibrant_alloy"
+    ],
+    [
+      "fluxite"
+    ],
+    [
+      "fluix"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ]
+}

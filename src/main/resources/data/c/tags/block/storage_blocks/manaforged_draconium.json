@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:manaforged_draconium_block",
+      "required": false
+    }
+  ]
+}

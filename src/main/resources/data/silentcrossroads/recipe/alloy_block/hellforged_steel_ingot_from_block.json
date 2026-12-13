@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/hellforged_steel"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "twilightforest",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "cataclysm",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:hellforged_steel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

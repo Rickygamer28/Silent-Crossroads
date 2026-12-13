@@ -759,8 +759,6 @@ set_bonus("set_ender_wings", "Ender Wings", "Full set: Slow Falling, like End Go
 set_bonus("set_draconic", "Draconic Ward", "Full set: Regeneration", [("minecraft:regeneration", 1)])
 set_bonus("set_red_matter", "Red Matter Plate", "Full set: Resistance and Fire Resistance",
           [("minecraft:resistance", 1), ("minecraft:fire_resistance", 1)])
-set_bonus("set_frostforged", "Frostforged Plate", "Full set: Resistance and Speed",
-          [("minecraft:resistance", 1), ("minecraft:speed", 1)])
 trait("unbreakable", "Unbreakable", "Never loses durability, like this material's own tools in its mod",
       [hook("unbreakable")], max_level=1)
 trait("mimic", "Mimic", "Repeats the strongest other trait on the gear, up to Mimic's level", [hook("mimic")])
@@ -1026,7 +1024,8 @@ from alloy_defs import ALLOYS as _ALLOYS  # noqa: E402
 for _alloy in _ALLOYS:
     for _parent in _alloy.parents:
         for _tid, _lvl, _part, _fixed in list(ASSIGN.get(_parent, [])):
-            if _part is None and _tid != "unbreakable" and not _fixed:
+            # full-set traits stay with their metal: an alloy has its own set bonus (tools/bonuses.py)
+            if _part is None and _tid != "unbreakable" and not _tid.startswith("set_") and not _fixed:
                 give(_tid, _lvl, _alloy.id)
 
 # Ideas not built yet, listed in the doc
@@ -1049,6 +1048,7 @@ CONFIG_LANG = {
     C + "combat": "Combat", C + "damage_bonus_multiplier": "Damage bonus multiplier",
     C + "damage_reduction_multiplier": "Damage reduction multiplier",
     C + "second_wind_cooldown_multiplier": "Second Wind cooldown multiplier",
+    C + "bonuses": "Set bonuses and combos", C + "set_bonuses": "Alloy set bonuses", C + "trait_combos": "Trait combos",
     C + "repair": "Repair", C + "repair_speed_multiplier": "Repair speed multiplier",
     C + "rewards": "Rewards", C + "reward_multiplier": "Kill and harvest reward multiplier",
     C + "mobility": "Teleports", C + "enable_travel_link": "Travel Link", C + "enable_blink": "Blink", C + "enable_recall": "Recall",

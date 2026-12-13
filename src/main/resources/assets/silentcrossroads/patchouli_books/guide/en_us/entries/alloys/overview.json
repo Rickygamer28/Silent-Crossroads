@@ -14,67 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Spirit Steel$(): Soul Stained Steel + Dark Steel$(br)$(l)Arcane Conduit$(): Thaumium + Energized Steel$(br)$(l)Starlit Fluix$(): Starmetal + Fluix$(br)$(l)Sanctified Gold$(): Hallowed Gold + Deorum$(br)$(l)Frostforged Steel$(): Dragonsteel Ice + Knightly Ingot$(br)$(l)Voidcursed Metal$(): Cursium + Void Metal"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Draconic Matter$(): Draconium + Dark Matter$(br)$(l)Awakened Red Matter$(): Awakened Draconium + Red Matter$(br)$(l)Hellforged Steel$(): Fiery Ingot + Ignitium$(br)$(l)Stormcharged Steel$(): Dragonsteel Lightning + Energized Steel$(br)$(l)Eclipsed Starmetal$(): Eclipse Alloy + Starmetal$(br)$(l)Abyssal Bedrockium$(): Bedrockium + Ancient Metal"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Elvenguard Steel$(): Terrasteel + Knightly Ingot$(br)$(l)Skyborne Mithril$(): Gravitite + Mithril$(br)$(l)Sunforged Pyrium$(): Dawnstone + Pyrium$(br)$(l)Manaforged Draconium$(): Manasteel + Draconium$(br)$(l)Overcharged Allthemodium$(): Allthemodium + Fluxite$(br)$(l)Ironclad Composite$(): Wrought Iron + Ferricore"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Wraithbound Iesnium$(): Iesnium + Malignant Pewter$(br)$(l)Dreamstar Zeiton$(): Starmetal + Dream Metal$(br)$(l)Resonant Conductium$(): Energized Steel + Vibrant Alloy$(br)$(l)Endbound Alloy$(): Gobber End + End Steel$(br)$(l)Sovereign Alloy$(): Insanium + Vibranium$(br)$(l)Bloomsteel$(): Manasteel + Prudentium"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Aurelian Thaumium$(): Thaumium + Mithrillium$(br)$(l)Cinderforged Steel$(): Dark Steel + Blazegold$(br)$(l)Phantom Voidmetal$(): Charged Void Metal + Void Metal$(br)$(l)Quartzsteel$(): Andesite Alloy + Certus Quartz$(br)$(l)Skyborn Manasteel$(): Manasteel + Zanite$(br)$(l)Elven Fluix$(): Elementium + Fluix"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Knightly Mithril$(): Knightly Ingot + Mithril$(br)$(l)Supreme Allthemodium$(): Allthemodium + Supremium$(br)$(l)Draconic Vibranium$(): Vibranium + Awakened Draconium$(br)$(l)Hearthfire Cinnabar$(): Blazing Crystal + Cinnabar$(br)$(l)Frostpulse Steel$(): Froststeel + Pulsating Crystal$(br)$(l)Chrono Gold$(): Artronic Gold + Time Crystal"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Moonsilver$(): Arcane Silver + Moonstone Shard$(br)$(l)Ambergild$(): Arcane Gold + Amber$(br)$(l)Shadowquartz Copper$(): Quartz Enriched Copper + Black Quartz$(br)$(l)Sourcesalt$(): Source Gem + Salis$(br)$(l)Fortune Crystal$(): Prosperity + Rock Crystal$(br)$(l)Arc Chrome$(): Chrome + Charged Certus Quartz"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Umbral Arcanite$(): Dark Gem + Arcane Crystal$(br)$(l)Crimson Wyrmstone$(): Red Geode + Empowered Restonia Crystal$(br)$(l)Hellbound Obsidian$(): Obsidiansteel + Demon Metal$(br)$(l)Soulgilt$(): Cthonic Gold + Spirit Attuned Gem$(br)$(l)Celestial Concord$(): Celestial Crystal + Celestigem$(br)$(l)Runeforged Mithril$(): Dwarven Mithril + Arcane Ingot"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Shadow Utherium$(): Utherium + Shadow Gem$(br)$(l)Chaos Slimesteel$(): Pink Slime + Randomium$(br)$(l)Mana Iridium$(): Iridium + Mana Diamond$(br)$(l)Spirit Dynamo$(): Energite + Spirited Crystal$(br)$(l)Vortex Steel$(): Zeiton Steel + Ianthium$(br)$(l)Elder Gaiasteel$(): Forgotten Metal + Gaia"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Primordial Ichorium$(): Primordial Pearl + Ichorium$(br)$(l)Collapsar Steel$(): Dwarf Star Alloy + Duratium$(br)$(l)Nitroflame Dragonsteel$(): Nitro Crystal + Dragonsteel Fire$(br)$(l)Umbral Mithminite$(): Arcanus Dark Matter + Mithminite$(br)$(l)Imperial Perfection$(): Imperium + Perfect Buddysteel$(br)$(l)Wyrmheart Gobber$(): Purple Geode + Gobber Nether"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Prescient Emerald$(): Prescient Crystal + Empowered Emeradic Crystal$(br)$(l)Chaotic Violet Matter$(): Chaos Heart + Violet Matter$(br)$(l)Matrix Unobtainium$(): Crystal Matrix + Unobtainium$(br)$(l)Gearwright Alloy$(): Chrome + Andesite Alloy$(br)$(l)Sanctum Silver$(): Arcane Silver + Hallowed Gold$(br)$(l)Solar Ember$(): Blazegold + Artronic Gold"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Frostcircuit Steel$(): Froststeel + Energized Steel$(br)$(l)Mossbound Iron$(): Wrought Iron + Manasteel$(br)$(l)Skyglass$(): Rock Crystal + Moonstone Shard$(br)$(l)Grimsteel$(): Soularium + Dark Gem$(br)$(l)Quadrivium Gold$(): Arcane Gold + Deorum$(br)$(l)Pulse Quartz Copper$(): Quartz Enriched Copper + Pulsating Crystal"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Bulwark Steel$(): Wrought Iron + Chrome$(br)$(l)Runic Starsteel$(): Starmetal + Mithril$(br)$(l)Netherveil Steel$(): Soul Stained Steel + Void Metal$(br)$(l)Quantum Iridite$(): Iridium + Zeiton Steel$(br)$(l)Infernal Dawnsteel$(): Dawnstone + Demon Metal$(br)$(l)Verdant Knightsteel$(): Knightly Ingot + Prudentium"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Zephyr Celestium$(): Celestigem + Gravitite$(br)$(l)Dreadbastion Alloy$(): Malignant Pewter + Dark Steel$(br)$(l)Prismatic Chaos$(): Randomium + Fluix$(br)$(l)Spellwoven Zeiton$(): Arcane Ingot + Zeiton$(br)$(l)Bouncing Gildsteel$(): Pink Slime + Ianthium$(br)$(l)Stormbloom Dragonsteel$(): Dragonsteel Lightning + Terrasteel"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Glacial Gaiasteel$(): Dragonsteel Ice + Gaia$(br)$(l)Umbral Eclipse$(): Eclipse Alloy + Ghost Ingot$(br)$(l)Event Horizon Alloy$(): Duratium + Bedrockium$(br)$(l)Wyrmflame Draconium$(): Draconium + Pyrium$(br)$(l)Ichorglass Matrix$(): Crystal Matrix + Ichorium$(br)$(l)Bountiful Insanite$(): Insanium + Perfect Buddysteel"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Doomforged Matter$(): Cursium + Forgotten Metal$(br)$(l)Starborn Vibranium$(): Vibranium + Gobber End$(br)$(l)Chaosforged Allthemodium$(): Allthemodium + Chaos Heart$(br)$(l)Neutronic Draconium$(): Neutronium + Awakened Draconium$(br)$(l)Eternium$(): Infinity + Unobtainium Vibranium Alloy"
+      "text": "Each alloy gets its own page here once you've $(l)held all of its metals$(): the page shows what it's made of, its stats and its set bonus. A Crossroads Alloys advancement tab keeps track of the ones you've found.$(br2)A full set of armor made from one alloy gets a $(l)set bonus$(), put together from halves its metals bring. Its armor's tooltip shows the set bonus."
     }
   ]
 }

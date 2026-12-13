@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "powah",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "enderio",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "oritech",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ae2",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "name": "silentcrossroads:resonant_conductium_block",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "silentcrossroads:blocks/resonant_conductium_block",
+  "type": "minecraft:block"
+}

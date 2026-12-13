@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:stormcharged_steel_block",
+      "required": false
+    }
+  ]
+}

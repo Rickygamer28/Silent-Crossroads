@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:matrix_unobtainium_ingot"
+    },
+    "title": "Discovered: Matrix Unobtainium",
+    "description": "Held Crystal Matrix and Unobtainium",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "crystal_matrix": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/crystal_matrix"
+          }
+        ]
+      }
+    },
+    "unobtainium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/unobtainium"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "crystal_matrix"
+    ],
+    [
+      "unobtainium"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "avaritia"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    }
+  ]
+}

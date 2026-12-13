@@ -1,0 +1,20 @@
+{
+  "name": "Manaforged Draconium",
+  "icon": "silentcrossroads:manaforged_draconium_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:manaforged_draconium_ingot",
+      "text": "Made from Manasteel and Draconium, with Ender Pearl in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 2610 durability, 7.5 attack, 18 mining speed, 24 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Manaforged Draconium plates gives:$(br2)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br)$(l)Dragonhide III:$() 45% less fire and explosion damage.$(br2)Nine ingots make a $(l)Block of Manaforged Draconium$(). With Productive Metalworks, the block melts in the Foundry and molten Manaforged Draconium casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:botania,mod:draconicevolution",
+  "advancement": "silentcrossroads:alloys/manaforged_draconium"
+}

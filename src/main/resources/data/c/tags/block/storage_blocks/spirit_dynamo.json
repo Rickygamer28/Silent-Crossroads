@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:spirit_dynamo_block",
+      "required": false
+    }
+  ]
+}

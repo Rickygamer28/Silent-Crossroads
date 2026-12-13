@@ -2,15 +2,383 @@
   "replace": false,
   "values": [
     {
-      "id": "silentcrossroads:gear_forge_bricks",
+      "id": "silentcrossroads:spirit_steel_block",
       "required": false
     },
     {
-      "id": "silentcrossroads:gear_forge_link",
+      "id": "silentcrossroads:arcane_conduit_block",
       "required": false
     },
     {
-      "id": "silentcrossroads:gear_forge_controller",
+      "id": "silentcrossroads:starlit_fluix_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sanctified_gold_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:frostforged_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:voidcursed_metal_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:draconic_matter_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:awakened_red_matter_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:hellforged_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:stormcharged_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:eclipsed_starmetal_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:abyssal_bedrockium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:elvenguard_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:skyborne_mithril_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sunforged_pyrium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:manaforged_draconium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:overcharged_allthemodium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:ironclad_composite_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:wraithbound_iesnium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:dreamstar_zeiton_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:resonant_conductium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:endbound_alloy_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sovereign_alloy_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bloomsteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:aurelian_thaumium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:cinderforged_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:phantom_voidmetal_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:quartzsteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:skyborn_manasteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:elven_fluix_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:knightly_mithril_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:supreme_allthemodium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:draconic_vibranium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:hearthfire_cinnabar_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:frostpulse_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:chrono_gold_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:moonsilver_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:ambergild_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:shadowquartz_copper_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sourcesalt_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:fortune_crystal_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:arc_chrome_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:umbral_arcanite_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:crimson_wyrmstone_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:hellbound_obsidian_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:soulgilt_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:celestial_concord_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:runeforged_mithril_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:shadow_utherium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:chaos_slimesteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:mana_iridium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:spirit_dynamo_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:vortex_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:elder_gaiasteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:primordial_ichorium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:collapsar_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:nitroflame_dragonsteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:umbral_mithminite_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:imperial_perfection_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:wyrmheart_gobber_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:prescient_emerald_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:chaotic_violet_matter_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:matrix_unobtainium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:gearwright_alloy_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sanctum_silver_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:solar_ember_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:frostcircuit_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:mossbound_iron_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:skyglass_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:grimsteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:quadrivium_gold_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:pulse_quartz_copper_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bulwark_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:runic_starsteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:netherveil_steel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:quantum_iridite_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:infernal_dawnsteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:verdant_knightsteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:zephyr_celestium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:dreadbastion_alloy_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:prismatic_chaos_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:spellwoven_zeiton_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bouncing_gildsteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:stormbloom_dragonsteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:glacial_gaiasteel_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:umbral_eclipse_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:event_horizon_alloy_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:wyrmflame_draconium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:ichorglass_matrix_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bountiful_insanite_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:doomforged_matter_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:starborn_vibranium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:chaosforged_allthemodium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:neutronic_draconium_block",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:eternium_block",
       "required": false
     }
   ]

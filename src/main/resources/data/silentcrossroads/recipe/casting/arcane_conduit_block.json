@@ -1,0 +1,27 @@
+{
+  "cast": [],
+  "consume_cast": false,
+  "fluid": {
+    "amount": 810,
+    "tag": "c:molten_arcane_conduit"
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "powah",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:arcane_conduit_block"
+  },
+  "type": "productivemetalworks:block_casting"
+}

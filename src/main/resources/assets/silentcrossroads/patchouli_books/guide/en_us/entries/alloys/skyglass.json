@@ -1,0 +1,20 @@
+{
+  "name": "Skyglass",
+  "icon": "silentcrossroads:skyglass_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 72,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:skyglass_ingot",
+      "text": "Made from Rock Crystal, Moonstone Shard and Zanite, with Feather in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 495 durability, 3 attack, 11 mining speed, 16 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Skyglass plates gives:$(br2)$(l)Starlit II:$() Night Vision and Luck I.$(br)$(l)Skyborne I:$() 25% less fall damage.$(br2)Nine ingots make a $(l)Block of Skyglass$(). With Productive Metalworks, the block melts in the Foundry and molten Skyglass casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:astralsorcery,mod:pastel,mod:aether",
+  "advancement": "silentcrossroads:alloys/skyglass"
+}

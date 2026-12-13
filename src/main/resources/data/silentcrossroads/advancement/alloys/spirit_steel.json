@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:spirit_steel_ingot"
+    },
+    "title": "Discovered: Spirit Steel",
+    "description": "Held Soul Stained Steel and Dark Steel",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "soul_stained_steel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/soul_stained_steel"
+          }
+        ]
+      }
+    },
+    "dark_steel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/dark_steel"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "soul_stained_steel"
+    ],
+    [
+      "dark_steel"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    }
+  ]
+}

@@ -59,11 +59,6 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:set_ender_wings"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:recall"
         },
@@ -121,11 +116,6 @@
       "ranged_damage": 4.5,
       "rarity": 100.0,
       "traits": [
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:set_ender_wings"
-        },
         {
           "conditions": [],
           "level": 3,

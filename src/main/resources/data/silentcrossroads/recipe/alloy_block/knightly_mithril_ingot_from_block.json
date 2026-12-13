@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/knightly_mithril"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "twilightforest",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "irons_spellbooks",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:knightly_mithril_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

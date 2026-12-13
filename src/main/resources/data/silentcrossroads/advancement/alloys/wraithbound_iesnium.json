@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:wraithbound_iesnium_ingot"
+    },
+    "title": "Discovered: Wraithbound Iesnium",
+    "description": "Held Iesnium, Malignant Pewter and Soularium",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "iesnium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/iesnium"
+          }
+        ]
+      }
+    },
+    "malignant_pewter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/malignant_pewter"
+          }
+        ]
+      }
+    },
+    "soularium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/soularium"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "iesnium"
+    ],
+    [
+      "malignant_pewter"
+    ],
+    [
+      "soularium"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Spirit Dynamo",
+  "icon": "silentcrossroads:spirit_dynamo_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 55,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:spirit_dynamo_ingot",
+      "text": "Made from Energite and Spirited Crystal, with Redstone Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1797 durability, 4 attack, 13 mining speed, 21 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Spirit Dynamo plates gives:$(br2)$(l)Charged III:$() Speed II.$(br2)Nine ingots make a $(l)Block of Spirit Dynamo$(). With Productive Metalworks, the block melts in the Foundry and molten Spirit Dynamo casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:oritech,mod:powah",
+  "advancement": "silentcrossroads:alloys/spirit_dynamo"
+}

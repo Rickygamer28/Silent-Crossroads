@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:moonsilver_ingot"
+    },
+    "title": "Discovered: Moonsilver",
+    "description": "Held Arcane Silver and Moonstone Shard",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "arcane_silver": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/arcane_silver"
+          }
+        ]
+      }
+    },
+    "moonstone_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:gems/moonstone_shard"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "arcane_silver"
+    ],
+    [
+      "moonstone_shard"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "voidinspire"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "pastel"
+    }
+  ]
+}

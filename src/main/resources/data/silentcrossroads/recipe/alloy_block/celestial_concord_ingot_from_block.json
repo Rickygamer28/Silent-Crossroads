@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/celestial_concord"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "astralsorcery",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:celestial_concord_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

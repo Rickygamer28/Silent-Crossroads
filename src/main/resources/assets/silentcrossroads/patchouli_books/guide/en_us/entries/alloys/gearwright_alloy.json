@@ -1,0 +1,20 @@
+{
+  "name": "Gearwright Alloy",
+  "icon": "silentcrossroads:gearwright_alloy_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 67,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:gearwright_alloy_ingot",
+      "text": "Made from Chrome, Andesite Alloy and Ferricore, with Copper Ingot in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 682 durability, 3 attack, 8.5 mining speed, 19 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Gearwright Alloy plates gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Bulwark II:$() 6% less damage from everything.$(br2)Nine ingots make a $(l)Block of Gearwright Alloy$(). With Productive Metalworks, the block melts in the Foundry and molten Gearwright Alloy casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:immersive_mechanical,mod:create,mod:justdirethings",
+  "advancement": "silentcrossroads:alloys/gearwright_alloy"
+}

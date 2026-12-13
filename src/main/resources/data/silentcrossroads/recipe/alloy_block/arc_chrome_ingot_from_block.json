@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/arc_chrome"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "immersive_mechanical",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ae2",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:arc_chrome_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

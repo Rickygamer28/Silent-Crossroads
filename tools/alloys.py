@@ -125,6 +125,55 @@ def molten_of(ingredient):
     raise SystemExit(f"no molten metal for {tag}")
 
 
+PMW = "productivemetalworks"
+INGOT, BLOCK = 90, 810
+
+
+def write_block(alloy, mod_conditions, lang):
+    """A storage block for the alloy: 9 ingots, back to 9 ingots, melts to 810 mB and casts in the casting basin."""
+    bid, ingot = f"{alloy.id}_block", f"{NS}:{alloy.id}_ingot"
+    block = f"{NS}:{bid}"
+    write(f"data/c/tags/item/storage_blocks/{alloy.id}.json", {"replace": False, "values": [{"id": block, "required": False}]})
+    write(f"data/c/tags/block/storage_blocks/{alloy.id}.json", {"replace": False, "values": [{"id": block, "required": False}]})
+    write(f"data/{NS}/recipe/alloy_block/{bid}.json", {
+        "neoforge:conditions": mod_conditions, "type": "minecraft:crafting_shaped", "category": "misc",
+        "pattern": ["###", "###", "###"], "key": {"#": {"tag": f"c:ingots/{alloy.id}"}},
+        "result": {"id": block, "count": 1}})
+    write(f"data/{NS}/recipe/alloy_block/{alloy.id}_ingot_from_block.json", {
+        "neoforge:conditions": mod_conditions, "type": "minecraft:crafting_shapeless", "category": "misc",
+        "ingredients": [{"tag": f"c:storage_blocks/{alloy.id}"}], "result": {"id": ingot, "count": 9}})
+    write(f"data/{NS}/loot_table/blocks/{bid}.json", {
+        "neoforge:conditions": mod_conditions, "type": "minecraft:block", "random_sequence": f"{NS}:blocks/{bid}",
+        "pools": [{"rolls": 1, "entries": [{"type": "minecraft:item", "name": block}],
+                   "conditions": [{"condition": "minecraft:survives_explosion"}]}]})
+    write(f"assets/{NS}/blockstates/{bid}.json", {"variants": {"": {"model": f"{NS}:block/{bid}"}}})
+    write(f"assets/{NS}/models/block/{bid}.json",
+          {"parent": "minecraft:block/cube_all", "textures": {"all": f"{NS}:block/alloy/{alloy.id}"}})
+    write(f"assets/{NS}/models/item/{bid}.json", {"parent": f"{NS}:block/{bid}"})
+    lang[f"block.{NS}.{bid}"] = f"Block of {alloy.name}"
+    # Foundry: the block melts into 810 mB (9 ingots) at the ingot's temperature, and molten alloy casts into it in
+    # the casting basin (no cast needed)
+    melt = os.path.join(ROOT, f"data/{NS}/recipe/melting/{alloy.id}_ingot.json")
+    temp = json.load(open(melt))["minimum_temperature"] if os.path.exists(melt) else 1000
+    cond = [{"type": "neoforge:mod_loaded", "modid": PMW}] + mod_conditions
+    write(f"data/{NS}/recipe/melting/{bid}.json", {
+        "neoforge:conditions": cond, "type": f"{PMW}:item_melting", "ingredient": {"tag": f"c:storage_blocks/{alloy.id}"},
+        "maximum_temperature": 0, "minimum_temperature": temp,
+        "result": [{"amount": BLOCK, "id": f"{NS}:molten_{alloy.id}"}]})
+    write(f"data/{NS}/recipe/casting/{bid}.json", {
+        "neoforge:conditions": cond, "type": f"{PMW}:block_casting", "cast": [], "consume_cast": False,
+        "fluid": {"amount": BLOCK, "tag": f"c:molten_{alloy.id}"}, "result": {"count": 1, "id": block}})
+
+
+def block_tags():
+    """Pickaxe, iron tool, beacon base: the same as vanilla's metal blocks."""
+    blocks = [{"id": f"{NS}:{a.id}_block", "required": False} for a in ALLOYS]
+    for tag in ("minecraft/tags/block/mineable/pickaxe", "minecraft/tags/block/needs_iron_tool",
+                "minecraft/tags/block/beacon_base_blocks", f"{NS}/tags/block/alloy_blocks"):
+        write(f"data/{tag}.json", {"replace": False, "values": blocks})
+    write(f"data/{NS}/tags/item/alloy_blocks.json", {"replace": False, "values": blocks})
+
+
 def main():
     lang_path = os.path.join(ROOT, f"assets/{NS}/lang/en_us.json")
     lang = json.load(open(lang_path))
@@ -162,7 +211,8 @@ def main():
             f"basin and Mix, then cast the molten {alloy.name} on an ingot cast.")
         listing.append({"id": alloy.id, "mods": list(alloy.mods), "catalyst": alloy.catalyst,
                         "inputs": [molten_of(ing) for ing in ings], "output": f"{NS}:molten_{alloy.id}",
-                        "tint": alloy_art.tint(alloy.id)})
+                        "tint": alloy_art.tint(alloy.id), "colors": list(alloy.colors)})
+        write_block(alloy, conditions[:-1], lang)
     from alloy_defs import GEAR_FORGE_MIXES
     mixes = []
     for mid, metals, mods, ingot in GEAR_FORGE_MIXES:
@@ -174,6 +224,7 @@ def main():
         mixes.append({"id": mid, "mods": list(mods), "inputs": [molten_of(load(m)["crafting"]["ingredient"]) for m in metals],
                       "output": f"{NS}:molten_{mid}", "ingot": ingot})
     alloy_art.write_all(NS)
+    block_tags()
     from alloy_palettes import FUSION_DETAILS, NON_INGOT, TEXTURES
     from alloy_defs import DRAWN, FUSION_STYLE
 
@@ -197,7 +248,8 @@ def main():
     # the same list compiled in, so registering the ingots never depends on reading a resource at startup
     rows = ",\n".join(
         f'            new Entry("{e["id"]}", List.of({", ".join(chr(34) + m + chr(34) for m in e["mods"])}), '
-        f'List.of({", ".join(chr(34) + x + chr(34) for x in e["inputs"])}), "{e["output"]}", 0x{e["tint"]})'
+        f'List.of({", ".join(chr(34) + x + chr(34) for x in e["inputs"])}), "{e["output"]}", 0x{e["tint"]}, '
+        f'List.of({", ".join("0x" + c.upper() for c in e["colors"])}))'
         for e in listing)
     q = chr(34)
     mix_rows = ",\n".join(
@@ -211,8 +263,11 @@ import java.util.List;
 public final class AlloyData {{
     private AlloyData() {{}}
 
-    /** tint: the color the vanilla iron ingot is multiplied by for this alloy's ingot (layer 0 of its model) */
-    public record Entry(String id, List<String> mods, List<String> inputs, String output, int tint) {{}}
+    /**
+     * tint: the color the vanilla iron ingot is multiplied by for this alloy's ingot (layer 0 of its model);
+     * colors: one 0xRRGGBB per metal, in order, that the alloy's look (ingot, block, worn armor) flows through
+     */
+    public record Entry(String id, List<String> mods, List<String> inputs, String output, int tint, List<Integer> colors) {{}}
 
     public static final List<Entry> ALLOYS = List.of(
 {rows});

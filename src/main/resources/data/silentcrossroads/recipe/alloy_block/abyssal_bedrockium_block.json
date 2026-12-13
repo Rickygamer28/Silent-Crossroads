@@ -1,0 +1,28 @@
+{
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:ingots/abyssal_bedrockium"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "excessive_utilities",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "cataclysm",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:abyssal_bedrockium_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

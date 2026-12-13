@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:hearthfire_cinnabar_ingot"
+    },
+    "title": "Discovered: Hearthfire Cinnabar",
+    "description": "Held Blazing Crystal and Cinnabar",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "blazing_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/blazing_crystal"
+          }
+        ]
+      }
+    },
+    "cinnabar": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/cinnabar"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "blazing_crystal"
+    ],
+    [
+      "cinnabar"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ]
+}

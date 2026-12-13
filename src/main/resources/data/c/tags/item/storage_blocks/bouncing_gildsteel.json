@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:bouncing_gildsteel_block",
+      "required": false
+    }
+  ]
+}

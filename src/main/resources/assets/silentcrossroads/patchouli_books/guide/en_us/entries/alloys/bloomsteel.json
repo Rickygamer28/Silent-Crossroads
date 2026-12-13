@@ -1,0 +1,20 @@
+{
+  "name": "Bloomsteel",
+  "icon": "silentcrossroads:bloomsteel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 27,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:bloomsteel_ingot",
+      "text": "Made from Manasteel, Prudentium and Steeleaf, with Flowering Azalea in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 12 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Bloomsteel plates gives:$(br2)$(l)Verdant IV:$() Each piece repairs 1 durability every 4 s.$(br2)Nine ingots make a $(l)Block of Bloomsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Bloomsteel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:botania,mod:mysticalagriculture,mod:twilightforest",
+  "advancement": "silentcrossroads:alloys/bloomsteel"
+}

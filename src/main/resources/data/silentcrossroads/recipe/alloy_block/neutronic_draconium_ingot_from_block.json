@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/neutronic_draconium"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "avaritia",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "draconicevolution",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "projecte",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:neutronic_draconium_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

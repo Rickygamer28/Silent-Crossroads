@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:doomforged_matter_ingot"
+    },
+    "title": "Discovered: Doomforged Matter",
+    "description": "Held Cursium, Forgotten Metal and Dark Matter",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "cursium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/cursium"
+          }
+        ]
+      }
+    },
+    "forgotten_metal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/forgotten_metal"
+          }
+        ]
+      }
+    },
+    "dark_matter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/dark_matter"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cursium"
+    ],
+    [
+      "forgotten_metal"
+    ],
+    [
+      "dark_matter"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "projecte"
+    }
+  ]
+}

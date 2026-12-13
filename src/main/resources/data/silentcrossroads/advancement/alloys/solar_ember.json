@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:solar_ember_ingot"
+    },
+    "title": "Discovered: Solar Ember",
+    "description": "Held Blazegold, Artronic Gold and Blazing Crystal",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "blazegold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/blazegold"
+          }
+        ]
+      }
+    },
+    "artronic_gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/artronic_gold"
+          }
+        ]
+      }
+    },
+    "blazing_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/blazing_crystal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "blazegold"
+    ],
+    [
+      "artronic_gold"
+    ],
+    [
+      "blazing_crystal"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "justdirethings"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "timevortex"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    }
+  ]
+}

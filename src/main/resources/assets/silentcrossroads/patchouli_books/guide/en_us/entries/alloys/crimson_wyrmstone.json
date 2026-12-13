@@ -1,0 +1,20 @@
+{
+  "name": "Crimson Wyrmstone",
+  "icon": "silentcrossroads:crimson_wyrmstone_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 47,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:crimson_wyrmstone_ingot",
+      "text": "Made from Red Geode and Empowered Restonia Crystal, with Fire Charge in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 3.5 attack, 12.5 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Crimson Wyrmstone plates gives:$(br2)$(l)Dragonhide II:$() 30% less fire and explosion damage.$(br)$(l)Charged II:$() Speed I.$(br2)Nine ingots make a $(l)Block of Crimson Wyrmstone$(). With Productive Metalworks, the block melts in the Foundry and molten Crimson Wyrmstone casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:wyrmroost,mod:actuallyadditions",
+  "advancement": "silentcrossroads:alloys/crimson_wyrmstone"
+}

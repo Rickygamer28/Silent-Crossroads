@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:elder_gaiasteel_ingot"
+    },
+    "title": "Discovered: Elder Gaiasteel",
+    "description": "Held Forgotten Metal and Gaia Spirit Ingot",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "forgotten_metal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/forgotten_metal"
+          }
+        ]
+      }
+    },
+    "gaia": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/gaia"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "forgotten_metal"
+    ],
+    [
+      "gaia"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botania"
+    }
+  ]
+}

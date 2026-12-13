@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:stormbloom_dragonsteel_ingot"
+    },
+    "title": "Discovered: Stormbloom Dragonsteel",
+    "description": "Held Lightning Dragonsteel, Terrasteel and Nitro Crystal",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "dragonsteel_lightning": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/dragonsteel_lightning"
+          }
+        ]
+      }
+    },
+    "terrasteel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/terrasteel"
+          }
+        ]
+      }
+    },
+    "nitro_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/nitro_crystal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dragonsteel_lightning"
+    ],
+    [
+      "terrasteel"
+    ],
+    [
+      "nitro_crystal"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botania"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    }
+  ]
+}

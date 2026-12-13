@@ -1,0 +1,27 @@
+{
+  "cast": [],
+  "consume_cast": false,
+  "fluid": {
+    "amount": 810,
+    "tag": "c:molten_mana_iridium"
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "alltheores",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "botania",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:mana_iridium_block"
+  },
+  "type": "productivemetalworks:block_casting"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Eclipsed Starmetal",
+  "icon": "silentcrossroads:eclipsed_starmetal_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:eclipsed_starmetal_ingot",
+      "text": "Made from Eclipse Alloy and Starmetal, with Phantom Membrane in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3774 durability, 9 attack, 19 mining speed, 26 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Eclipsed Starmetal plates gives:$(br2)$(l)Nightstalker III:$() +24% damage at night.$(br)$(l)Starlit III:$() Night Vision and Luck II.$(br2)Nine ingots make a $(l)Block of Eclipsed Starmetal$(). With Productive Metalworks, the block melts in the Foundry and molten Eclipsed Starmetal casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:justdirethings,mod:astralsorcery",
+  "advancement": "silentcrossroads:alloys/eclipsed_starmetal"
+}

@@ -1,0 +1,32 @@
+{
+  "ingredient": {
+    "tag": "c:storage_blocks/verdant_knightsteel"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1100,
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "twilightforest",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "mysticalagriculture",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "botania",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": [
+    {
+      "amount": 810,
+      "id": "silentcrossroads:molten_verdant_knightsteel"
+    }
+  ],
+  "type": "productivemetalworks:item_melting"
+}

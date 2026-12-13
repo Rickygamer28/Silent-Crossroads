@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:collapsar_steel_ingot"
+    },
+    "title": "Discovered: Collapsar Steel",
+    "description": "Held Dwarf Star Alloy and Duratium",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "dwarf_star_alloy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/dwarf_star_alloy"
+          }
+        ]
+      }
+    },
+    "duratium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/duratium"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dwarf_star_alloy"
+    ],
+    [
+      "duratium"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "timevortex"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

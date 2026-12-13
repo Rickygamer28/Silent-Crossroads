@@ -1,0 +1,28 @@
+{
+  "ingredient": {
+    "tag": "c:storage_blocks/starlit_fluix"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1500,
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "astralsorcery",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ae2",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": [
+    {
+      "amount": 810,
+      "id": "silentcrossroads:molten_starlit_fluix"
+    }
+  ],
+  "type": "productivemetalworks:item_melting"
+}

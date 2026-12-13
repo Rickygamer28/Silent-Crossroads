@@ -60,11 +60,6 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:set_draconic"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:replant"
         },
         {
@@ -121,11 +116,6 @@
       "ranged_damage": 9.5,
       "rarity": 110.0,
       "traits": [
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:set_draconic"
-        },
         {
           "conditions": [],
           "level": 1,

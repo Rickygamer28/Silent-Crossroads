@@ -106,10 +106,55 @@ def drill_entries():
     }
 
 
+LANG = {}
+
+
+def name_of(material):
+    if not LANG:
+        LANG.update(json.load(open(os.path.join(ROOT, f"assets/{NS}/lang/en_us.json"))))
+    return LANG.get(f"material.{NS}.{material}", material.replace("_", " ").title())
+
+
+def listed(names):
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+def mod_flag(mods):
+    return f"mod:{mods[0]}" if len(mods) == 1 else "&" + ",".join(f"mod:{m}" for m in mods)
+
+
+TIER_NAMES = ["Wood", "Stone", "Iron", "Diamond", "Netherite", "Endgame"]
+
+
+def alloy_entries():
+    """One page per Crossroads alloy, locked until you've held all of its metals (its discovery advancement)."""
+    import bonuses
+    out = {}
+    for a in ALLOYS:
+        main = json.load(open(os.path.join(ROOT, f"data/{NS}/silentgear_materials/{a.id}.json")))["properties"][
+            "silentgear:main"]
+        v = {k: (main[k]["value"] if isinstance(main.get(k), dict) else main.get(k)) for k in
+             ("durability", "attack_damage", "harvest_speed", "armor", "armor_toughness")}
+        catalyst = a.catalyst.split(":")[1].replace("_", " ").title()
+        metals = [name_of(p) for p in a.parents]
+        halves, _ = bonuses.set_for(a)
+        set_lines = "$(br)".join(
+            f"$(l){bonuses.HALVES[h][0]} {bonuses.ROMAN[lvl]}:$() {bonuses.HALVES[h][1](lvl)[1]}." for h, lvl in halves)
+        out[f"alloys/{a.id}"] = (a.name, f"{NS}:{a.id}_ingot", mod_flag(a.mods), [
+            {"type": "patchouli:spotlight", "item": f"{NS}:{a.id}_ingot", "text":
+                f"Made from {listed(metals)}, with {catalyst} in the crafting grid (or mixed in equal parts in the "
+                f"Gear Forge).$(br2){TIER_NAMES[min(5, int(main['harvest_tier']['level_hint']))]} tier: "
+                f"{round(v['durability'])} durability, {v['attack_damage']:g} attack, "
+                f"{v['harvest_speed']:g} mining speed, {round(v['armor'] or 0)} armor."},
+            {"type": "patchouli:text", "title": "Set Bonus", "text":
+                f"A full set of armor with {a.name} plates gives:$(br2){set_lines}$(br2)Nine ingots make a "
+                f"$(l)Block of {a.name}$(). With Productive Metalworks, the block melts in the Foundry and molten {a.name} "
+                f"casts back into it in a casting basin."}],
+            f"{NS}:alloys/{a.id}")
+    return out
+
+
 def entries():
-    lines = [f"$(l){a.name}$(): {a.parents[0].replace('_', ' ').title()} + {a.parents[1].replace('_', ' ').title()}"
-             for a in ALLOYS]
-    alloy_pages = ["$(br)".join(lines[i:i + 6]) for i in range(0, len(lines), 6)]
     return {
         "basics/overview": ("Silent Crossroads", "minecraft:iron_ingot", None, text(
             "Silent Crossroads gives Silent Gear materials for the metals, gems, mob drops and magic items of many "
@@ -139,7 +184,11 @@ def entries():
             "$(l)Without Productive Metalworks:$() craft 2 of each metal and a catalyst into one ingot per metal.$(br2)"
             "$(l)With it:$() melt its metals in the Foundry, put equal amounts of each into the Gear Forge basin and press "
             "Mix, then cast the molten alloy into ingots or straight into parts.",
-            *alloy_pages)),
+            "Each alloy gets its own page here once you've $(l)held all of its metals$(): the page shows what it's "
+            "made of, its stats and its set bonus. A Crossroads Alloys advancement tab keeps track of the ones "
+            "you've found.$(br2)A full set of armor made from one alloy gets a $(l)set bonus$(), put together from "
+            "halves its metals bring. Its armor's tooltip shows the set bonus.")),
+        **alloy_entries(),
         "gear_forge/building": ("Building the Gear Forge", "silentcrossroads:gear_forge_controller", "mod:productivemetalworks", [
             {"type": "patchouli:text", "text":
                 "A 3x3 structure, two layers high. The bottom layer is all $(l)Gear Forge Bricks$(). The top layer is a "
@@ -207,10 +256,12 @@ def book():
         if flag:
             cat["flag"] = flag
         write(f"assets/{NS}/patchouli_books/guide/en_us/categories/{cid}.json", cat)
-    for i, (path, (name, icon, flag, pages)) in enumerate(entries().items()):
+    for i, (path, (name, icon, flag, pages, *lock)) in enumerate(entries().items()):
         entry = {"name": name, "icon": icon, "category": f"{NS}:{path.split('/')[0]}", "sortnum": i, "pages": pages}
         if flag:
             entry["flag"] = flag
+        if lock:
+            entry["advancement"] = lock[0]
         write(f"assets/{NS}/patchouli_books/guide/en_us/entries/{path}.json", entry)
     write(f"data/{NS}/recipe/guide.json", {
         "neoforge:conditions": loaded("patchouli"), "type": "minecraft:crafting_shapeless", "category": "misc",
@@ -220,10 +271,13 @@ def book():
 
 # ---------------------------------------------------------------- advancements
 
-def advancement(aid, parent, icon, title, desc, criteria, frame="task", conditions=None, hidden=False):
+def advancement(aid, parent, icon, title, desc, criteria, frame="task", conditions=None, hidden=False, all_of=False,
+                announce=True):
     adv = {"display": {"icon": {"id": icon}, "title": title, "description": desc, "frame": frame,
-                       "show_toast": True, "announce_to_chat": True, "hidden": hidden},
-           "criteria": criteria, "requirements": [list(criteria)]}
+                       "show_toast": True, "announce_to_chat": announce, "hidden": hidden},
+           "criteria": criteria,
+           # all_of: every criterion is needed (each its own requirement); otherwise any one of them
+           "requirements": [[c] for c in criteria] if all_of else [list(criteria)]}
     if parent:
         adv["parent"] = f"{NS}:{parent}"
     else:
@@ -257,12 +311,24 @@ def advancements():
                 conditions=loaded(PMW, SGM))
     advancement("first_drill", "root", f"{NS}:drill_head", "Bit by Bit",
                 "Build a battery-powered drill", {"drill": has(f"{NS}:drill")})
+    # Crossroads Alloys tab: an alloy is discovered once you've held all of its metals; that unlocks its guide page.
+    # Hidden until done, so the tab fills in as you find them.
+    advancement("alloys/root", None, "minecraft:gold_ingot", "Crossroads Alloys",
+                "Hold all the metals of an alloy to discover it", {"tick": {"trigger": "minecraft:tick"}})
+    for a in ALLOYS:
+        metals = {}
+        for p in a.parents:
+            ing = json.load(open(os.path.join(ROOT, f"data/{NS}/silentgear_materials/{p}.json")))["crafting"]["ingredient"]
+            metals[p] = has("#" + ing["tag"] if "tag" in ing else ing["item"])
+        advancement(f"alloys/{a.id}", "alloys/root", f"{NS}:{a.id}_ingot", f"Discovered: {a.name}",
+                    f"Held {listed([name_of(p) for p in a.parents])}", metals, conditions=loaded(*a.mods),
+                    hidden=True, all_of=True, announce=False)
 
 
 def main():
     book()
     advancements()
-    print(len(entries()), "guide entries, 5 advancements")
+    print(len(entries()), f"guide entries, {5 + 1 + len(ALLOYS)} advancements")
 
 
 if __name__ == "__main__":

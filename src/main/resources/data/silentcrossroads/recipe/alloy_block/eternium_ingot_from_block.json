@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/eternium"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "avaritia",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "allthemodium",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "mysticalagriculture",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:eternium_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

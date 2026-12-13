@@ -1,0 +1,20 @@
+{
+  "name": "Phantom Voidmetal",
+  "icon": "silentcrossroads:phantom_voidmetal_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:phantom_voidmetal_ingot",
+      "text": "Made from Charged Void Metal, Void Metal and Ghost Ingot, with Phantom Membrane in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3885 durability, 9 attack, 18.5 mining speed, 26 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Phantom Voidmetal plates gives:$(br2)$(l)Void IV:$() Attackers get Wither II for 3 s.$(br)$(l)Nightstalker III:$() +24% damage at night.$(br2)Nine ingots make a $(l)Block of Phantom Voidmetal$(). With Productive Metalworks, the block melts in the Foundry and molten Phantom Voidmetal casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:voidinspire,mod:thaumaturge,mod:iceandfire",
+  "advancement": "silentcrossroads:alloys/phantom_voidmetal"
+}

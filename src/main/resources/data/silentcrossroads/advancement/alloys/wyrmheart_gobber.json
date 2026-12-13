@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:wyrmheart_gobber_ingot"
+    },
+    "title": "Discovered: Wyrmheart Gobber",
+    "description": "Held Purple Geode and Nether Gobber",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "purple_geode": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/purple_geode"
+          }
+        ]
+      }
+    },
+    "gobber_nether": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/gobber_nether"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "purple_geode"
+    ],
+    [
+      "gobber_nether"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wyrmroost"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gobber2"
+    }
+  ]
+}

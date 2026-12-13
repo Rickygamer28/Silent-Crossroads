@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "malum",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "occultism",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "eidolon_repraised",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "name": "silentcrossroads:netherveil_steel_block",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "silentcrossroads:blocks/netherveil_steel_block",
+  "type": "minecraft:block"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Doomforged Matter",
+  "icon": "silentcrossroads:doomforged_matter_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 94,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:doomforged_matter_ingot",
+      "text": "Made from Cursium, Forgotten Metal and Dark Matter, with Wither Skeleton Skull in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8100 durability, 9.5 attack, 19.5 mining speed, 28 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Doomforged Matter plates gives:$(br2)$(l)Bloodthirst III:$() Your melee hits heal you for 9% of their damage.$(br)$(l)Chrono III:$() 12% chance to dodge a hit.$(br)$(l)Dense Matter III:$() Reflects 30% of the damage you take back at the attacker.$(br2)Nine ingots make a $(l)Block of Doomforged Matter$(). With Productive Metalworks, the block melts in the Foundry and molten Doomforged Matter casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:cataclysm,mod:undergarden,mod:projecte",
+  "advancement": "silentcrossroads:alloys/doomforged_matter"
+}

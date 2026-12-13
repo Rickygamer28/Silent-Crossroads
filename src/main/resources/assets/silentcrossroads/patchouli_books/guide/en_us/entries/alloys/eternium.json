@@ -1,0 +1,20 @@
+{
+  "name": "Eternium",
+  "icon": "silentcrossroads:eternium_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 98,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:eternium_ingot",
+      "text": "Made from Infinity, Unobtainium-Vibranium Alloy and Awakened Supremium, with Heavy Core in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 10799 durability, 108 attack, 108 mining speed, 59 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Eternium plates gives:$(br2)$(l)Starlit IV:$() Night Vision and Luck III.$(br)$(l)Warborn V:$() +25% damage dealt.$(br2)Nine ingots make a $(l)Block of Eternium$(). With Productive Metalworks, the block melts in the Foundry and molten Eternium casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:avaritia,mod:allthemodium,mod:mysticalagriculture",
+  "advancement": "silentcrossroads:alloys/eternium"
+}

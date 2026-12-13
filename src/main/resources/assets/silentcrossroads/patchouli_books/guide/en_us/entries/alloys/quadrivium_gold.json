@@ -1,0 +1,20 @@
+{
+  "name": "Quadrivium Gold",
+  "icon": "silentcrossroads:quadrivium_gold_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 74,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:quadrivium_gold_ingot",
+      "text": "Made from Arcane Gold, Deorum, Salis Metal and Source Gem, with Book in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 614 durability, 3.5 attack, 12.5 mining speed, 18 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Quadrivium Gold plates gives:$(br2)$(l)Arcane III:$() 30% less magic damage.$(br)$(l)Fortune I:$() Luck I.$(br2)Nine ingots make a $(l)Block of Quadrivium Gold$(). With Productive Metalworks, the block melts in the Foundry and molten Quadrivium Gold casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:eidolon_repraised,mod:forbidden_arcanus,mod:thaumaturgetechcompats,mod:ars_nouveau",
+  "advancement": "silentcrossroads:alloys/quadrivium_gold"
+}

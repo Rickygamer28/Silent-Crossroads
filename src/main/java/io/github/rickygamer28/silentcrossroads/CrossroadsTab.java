@@ -24,6 +24,7 @@ public final class CrossroadsTab {
             .displayItems((params, output) -> {
                 io.github.rickygamer28.silentcrossroads.drill.DrillSetup.addCreativeItems(output);
                 for (var ingot : AlloyItems.ingots()) output.accept(ingot.get());
+                for (var block : AlloyItems.blocks()) output.accept(block.get());
                 if (SilentCrossroads.metalworksLoaded) MetalworksCompat.addCreativeItems(output);
             })
             .build());

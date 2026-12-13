@@ -1,0 +1,20 @@
+{
+  "name": "Solar Ember",
+  "icon": "silentcrossroads:solar_ember_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 69,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:solar_ember_ingot",
+      "text": "Made from Blazegold, Artronic Gold and Blazing Crystal, with Fire Charge in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 682 durability, 3 attack, 12.5 mining speed, 19 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Solar Ember plates gives:$(br2)$(l)Ember II:$() Attackers burn for 4 s.$(br)$(l)Chrono I:$() 4% chance to dodge a hit.$(br2)Nine ingots make a $(l)Block of Solar Ember$(). With Productive Metalworks, the block melts in the Foundry and molten Solar Ember casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:justdirethings,mod:timevortex,mod:powah",
+  "advancement": "silentcrossroads:alloys/solar_ember"
+}

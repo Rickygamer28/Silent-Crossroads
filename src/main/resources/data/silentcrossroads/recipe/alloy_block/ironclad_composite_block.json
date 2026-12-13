@@ -1,0 +1,32 @@
+{
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:ingots/ironclad_composite"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "twilightforest",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "refinedstorage",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:ironclad_composite_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

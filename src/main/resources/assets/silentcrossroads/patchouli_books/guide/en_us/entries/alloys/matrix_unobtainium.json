@@ -1,0 +1,20 @@
+{
+  "name": "Matrix Unobtainium",
+  "icon": "silentcrossroads:matrix_unobtainium_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 66,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:matrix_unobtainium_ingot",
+      "text": "Made from Crystal Matrix and Unobtainium, with Beacon in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 52.5 attack, 50 mining speed, 48 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Matrix Unobtainium plates gives:$(br2)$(l)Warborn IV:$() +20% damage dealt.$(br)$(l)Dense Matter IV:$() Reflects 40% of the damage you take back at the attacker.$(br2)Nine ingots make a $(l)Block of Matrix Unobtainium$(). With Productive Metalworks, the block melts in the Foundry and molten Matrix Unobtainium casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:avaritia,mod:allthemodium",
+  "advancement": "silentcrossroads:alloys/matrix_unobtainium"
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:eclipsed_starmetal_block",
+      "required": false
+    }
+  ]
+}

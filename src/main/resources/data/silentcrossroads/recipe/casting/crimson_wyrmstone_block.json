@@ -1,0 +1,27 @@
+{
+  "cast": [],
+  "consume_cast": false,
+  "fluid": {
+    "amount": 810,
+    "tag": "c:molten_crimson_wyrmstone"
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "wyrmroost",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "actuallyadditions",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:crimson_wyrmstone_block"
+  },
+  "type": "productivemetalworks:block_casting"
+}

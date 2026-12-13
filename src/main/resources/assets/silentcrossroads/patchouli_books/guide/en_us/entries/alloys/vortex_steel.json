@@ -1,0 +1,20 @@
+{
+  "name": "Vortex Steel",
+  "icon": "silentcrossroads:vortex_steel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 56,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:vortex_steel_ingot",
+      "text": "Made from Zeiton Steel and Ianthium, with Chorus Fruit in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 11 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Vortex Steel plates gives:$(br2)$(l)Chrono II:$() 8% chance to dodge a hit.$(br)$(l)Dense Matter II:$() Reflects 20% of the damage you take back at the attacker.$(br2)Nine ingots make a $(l)Block of Vortex Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Vortex Steel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:timevortex,mod:projectexpansion",
+  "advancement": "silentcrossroads:alloys/vortex_steel"
+}

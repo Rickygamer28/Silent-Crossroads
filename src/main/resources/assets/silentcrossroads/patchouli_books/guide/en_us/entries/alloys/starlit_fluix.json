@@ -1,0 +1,20 @@
+{
+  "name": "Starlit Fluix",
+  "icon": "silentcrossroads:starlit_fluix_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:starlit_fluix_ingot",
+      "text": "Made from Starmetal and Fluix, with Glowstone Dust in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1658 durability, 4 attack, 11 mining speed, 21 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Starlit Fluix plates gives:$(br2)$(l)Starlit II:$() Night Vision and Luck I.$(br)$(l)Overclock II:$() Haste I.$(br2)Nine ingots make a $(l)Block of Starlit Fluix$(). With Productive Metalworks, the block melts in the Foundry and molten Starlit Fluix casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:astralsorcery,mod:ae2",
+  "advancement": "silentcrossroads:alloys/starlit_fluix"
+}

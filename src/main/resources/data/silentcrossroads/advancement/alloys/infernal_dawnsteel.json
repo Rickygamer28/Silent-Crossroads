@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:infernal_dawnsteel_ingot"
+    },
+    "title": "Discovered: Infernal Dawnsteel",
+    "description": "Held Dawnstone, Demon Metal and Red Geode",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "dawnstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/dawnstone"
+          }
+        ]
+      }
+    },
+    "demon_metal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/demon"
+          }
+        ]
+      }
+    },
+    "red_geode": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/red_geode"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dawnstone"
+    ],
+    [
+      "demon_metal"
+    ],
+    [
+      "red_geode"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "embers"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "excessive_utilities"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wyrmroost"
+    }
+  ]
+}

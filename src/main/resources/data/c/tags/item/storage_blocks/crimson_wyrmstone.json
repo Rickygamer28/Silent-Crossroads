@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:crimson_wyrmstone_block",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Soulgilt",
+  "icon": "silentcrossroads:soulgilt_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 49,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:soulgilt_ingot",
+      "text": "Made from Cthonic Gold and Spirit Attuned Gem, with Soul Torch in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1658 durability, 4 attack, 12.5 mining speed, 21 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Soulgilt plates gives:$(br2)$(l)Fortune II:$() Luck II.$(br)$(l)Soulguard II:$() Once every 30 s, a hit on you is cut by 60%.$(br2)Nine ingots make a $(l)Block of Soulgilt$(). With Productive Metalworks, the block melts in the Foundry and molten Soulgilt casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:malum,mod:occultism",
+  "advancement": "silentcrossroads:alloys/soulgilt"
+}

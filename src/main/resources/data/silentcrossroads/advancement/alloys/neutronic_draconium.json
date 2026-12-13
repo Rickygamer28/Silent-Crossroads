@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:neutronic_draconium_ingot"
+    },
+    "title": "Discovered: Neutronic Draconium",
+    "description": "Held Neutronium, Awakened Draconium and Red Matter",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "neutronium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/neutronium"
+          }
+        ]
+      }
+    },
+    "awakened_draconium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/draconium_awakened"
+          }
+        ]
+      }
+    },
+    "red_matter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/red_matter"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "neutronium"
+    ],
+    [
+      "awakened_draconium"
+    ],
+    [
+      "red_matter"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "avaritia"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "projecte"
+    }
+  ]
+}

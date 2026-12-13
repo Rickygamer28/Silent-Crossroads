@@ -1,0 +1,88 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:quadrivium_gold_ingot"
+    },
+    "title": "Discovered: Quadrivium Gold",
+    "description": "Held Arcane Gold, Deorum, Salis Metal and Source Gem",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "arcane_gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/arcane_gold"
+          }
+        ]
+      }
+    },
+    "deorum": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/deorum"
+          }
+        ]
+      }
+    },
+    "salis": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/salis"
+          }
+        ]
+      }
+    },
+    "source_gem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/source"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "arcane_gold"
+    ],
+    [
+      "deorum"
+    ],
+    [
+      "salis"
+    ],
+    [
+      "source_gem"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eidolon_repraised"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturgetechcompats"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ]
+}

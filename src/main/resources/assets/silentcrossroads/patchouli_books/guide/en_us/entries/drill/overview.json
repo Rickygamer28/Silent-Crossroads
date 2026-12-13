@@ -2,7 +2,7 @@
   "name": "The Drill",
   "icon": "silentcrossroads:drill_head",
   "category": "silentcrossroads:drill",
-  "sortnum": 10,
+  "sortnum": 105,
   "pages": [
     {
       "type": "patchouli:text",

@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/sovereign_alloy"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "mysticalagradditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "allthemodium",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "draconicevolution",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:sovereign_alloy_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,31 @@
+{
+  "cast": [],
+  "consume_cast": false,
+  "fluid": {
+    "amount": 810,
+    "tag": "c:molten_aurelian_thaumium"
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumadditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "forbidden_arcanus",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:aurelian_thaumium_block"
+  },
+  "type": "productivemetalworks:block_casting"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Sovereign Alloy",
+  "icon": "silentcrossroads:sovereign_alloy_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:sovereign_alloy_ingot",
+      "text": "Made from Insanium, Vibranium and Awakened Draconium, with Nether Star in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 27 attack, 29.5 mining speed, 41 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Sovereign Alloy plates gives:$(br2)$(l)Warborn V:$() +25% damage dealt.$(br)$(l)Dragonhide IV:$() 60% less fire and explosion damage.$(br2)Nine ingots make a $(l)Block of Sovereign Alloy$(). With Productive Metalworks, the block melts in the Foundry and molten Sovereign Alloy casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:mysticalagradditions,mod:allthemodium,mod:draconicevolution",
+  "advancement": "silentcrossroads:alloys/sovereign_alloy"
+}

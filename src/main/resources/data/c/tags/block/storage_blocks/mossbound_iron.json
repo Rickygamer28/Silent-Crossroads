@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:mossbound_iron_block",
+      "required": false
+    }
+  ]
+}

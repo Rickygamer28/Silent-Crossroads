@@ -1,0 +1,20 @@
+{
+  "name": "Hellforged Steel",
+  "icon": "silentcrossroads:hellforged_steel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:hellforged_steel_ingot",
+      "text": "Made from Fiery and Ignitium, with Blaze Powder in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 2100 durability, 6.5 attack, 13.5 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Hellforged Steel plates gives:$(br2)$(l)Ember IV:$() Attackers burn for 6 s.$(br2)Nine ingots make a $(l)Block of Hellforged Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Hellforged Steel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:twilightforest,mod:cataclysm",
+  "advancement": "silentcrossroads:alloys/hellforged_steel"
+}

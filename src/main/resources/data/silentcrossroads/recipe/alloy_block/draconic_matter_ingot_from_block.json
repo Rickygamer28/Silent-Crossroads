@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/draconic_matter"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "draconicevolution",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "projecte",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:draconic_matter_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

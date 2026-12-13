@@ -1,0 +1,20 @@
+{
+  "name": "Elven Fluix",
+  "icon": "silentcrossroads:elven_fluix_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 33,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:elven_fluix_ingot",
+      "text": "Made from Elementium and Fluix, with Amethyst Shard in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 898 durability, 3 attack, 8 mining speed, 19 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Elven Fluix plates gives:$(br2)$(l)Hallowed II:$() Regeneration I below half health; +10% damage to undead.$(br)$(l)Overclock II:$() Haste I.$(br2)Nine ingots make a $(l)Block of Elven Fluix$(). With Productive Metalworks, the block melts in the Foundry and molten Elven Fluix casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:botania,mod:ae2",
+  "advancement": "silentcrossroads:alloys/elven_fluix"
+}

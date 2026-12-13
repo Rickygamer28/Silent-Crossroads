@@ -1,0 +1,20 @@
+{
+  "name": "Bouncing Gildsteel",
+  "icon": "silentcrossroads:bouncing_gildsteel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 86,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:bouncing_gildsteel_ingot",
+      "text": "Made from Pink Slime, Ianthium and Cthonic Gold, with Slime Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1705 durability, 4.5 attack, 13 mining speed, 22 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Bouncing Gildsteel plates gives:$(br2)$(l)Bounce II:$() Jump Boost I; 30% less fall damage.$(br)$(l)Dense Matter II:$() Reflects 20% of the damage you take back at the attacker.$(br)$(l)Fortune II:$() Luck II.$(br2)Nine ingots make a $(l)Block of Bouncing Gildsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Bouncing Gildsteel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:industrialforegoing,mod:projectexpansion,mod:malum",
+  "advancement": "silentcrossroads:alloys/bouncing_gildsteel"
+}

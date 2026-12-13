@@ -1,0 +1,20 @@
+{
+  "name": "Knightly Mithril",
+  "icon": "silentcrossroads:knightly_mithril_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 34,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:knightly_mithril_ingot",
+      "text": "Made from Knightmetal and Mithril, with Diamond in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1797 durability, 4 attack, 12.5 mining speed, 22 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Knightly Mithril plates gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a $(l)Block of Knightly Mithril$(). With Productive Metalworks, the block melts in the Foundry and molten Knightly Mithril casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:twilightforest,mod:irons_spellbooks",
+  "advancement": "silentcrossroads:alloys/knightly_mithril"
+}

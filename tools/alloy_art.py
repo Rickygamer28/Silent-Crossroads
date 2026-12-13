@@ -454,11 +454,55 @@ def overlay(alloy_id):
     return img
 
 
+# ---- the storage block ----
+
+RIVETS = {(3, 3), (12, 3), (3, 12), (12, 12)}
+
+
+def block_shade(x, y):
+    """A metal block: a bevelled frame (light top and left, dark bottom and right), a recessed rim and a brushed
+    panel with a rivet in each corner."""
+    if x in (0, 15) or y in (0, 15):
+        return 4.4 if (y == 0 or x == 0) and not (x == 15 or y == 15) else 0.6
+    if x in (1, 14) or y in (1, 14):
+        return 1.4 if (y == 1 or x == 1) and not (x == 14 or y == 14) else 3.6
+    if (x, y) in RIVETS:
+        return 5.0
+    if (x - 1, y - 1) in RIVETS:
+        return 1.8
+    brushed = ((x * 7 + y * 13) % 5) / 5.0 - 0.4       # fine diagonal brushing, the same on every block
+    return 2.9 + 0.35 * brushed + (0.4 if y < 6 else 0.0)
+
+
+def block(alloy_id):
+    """The alloy block: the same colour flow as its ingot (corner to corner through every metal), on a metal block."""
+    alloy = alloys()[alloy_id]
+    ramps = [ramp(p) for p in alloy.parents]
+    n = len(ramps)
+    img = Image.new("RGBA", (16, 16), (0, 0, 0, 255))
+    for y in range(16):
+        for x in range(16):
+            i = block_shade(x, y)
+            if n == 1:
+                c = shade(ramps[0], i)
+            else:
+                t = (x + (15 - y)) / 30 * (n - 1)
+                k = min(int(t), n - 2)
+                f = t - k
+                f = f * f * (3 - 2 * f)
+                c = mix([shade(ramps[k], i), shade(ramps[k + 1], i)], [1 - f, f])
+            img.putpixel((x, y), tuple(c) + (255,))
+    return img
+
+
 def write_all(ns="silentcrossroads"):
     out = os.path.join(ROOT, f"assets/{ns}/textures/item/alloy")
     os.makedirs(out, exist_ok=True)
+    blocks = os.path.join(ROOT, f"assets/{ns}/textures/block/alloy")
+    os.makedirs(blocks, exist_ok=True)
     for alloy_id in alloys():
         overlay(alloy_id).save(os.path.join(out, f"{alloy_id}.png"))
+        block(alloy_id).save(os.path.join(blocks, f"{alloy_id}.png"))
 
 
 def preview(path, ids=None, scale_=10, cols=6):
