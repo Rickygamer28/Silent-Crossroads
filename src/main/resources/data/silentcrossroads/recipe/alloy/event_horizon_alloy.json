@@ -1,0 +1,62 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/duratium"
+    },
+    {
+      "tag": "c:ingots/duratium"
+    },
+    {
+      "tag": "c:ingots/bedrockium"
+    },
+    {
+      "tag": "c:ingots/bedrockium"
+    },
+    {
+      "tag": "c:ingots/dwarf_star_alloy"
+    },
+    {
+      "tag": "c:ingots/dwarf_star_alloy"
+    },
+    {
+      "tag": "c:ingots/neutronium"
+    },
+    {
+      "tag": "c:ingots/neutronium"
+    },
+    {
+      "item": "minecraft:heavy_core"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "oritech",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "excessive_utilities",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "timevortex",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "avaritia",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "silentcrossroads:event_horizon_alloy_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

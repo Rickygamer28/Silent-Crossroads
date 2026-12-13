@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:gems/rock_crystal"
+    },
+    {
+      "tag": "c:gems/rock_crystal"
+    },
+    {
+      "tag": "silentcrossroads:gems/moonstone_shard"
+    },
+    {
+      "tag": "silentcrossroads:gems/moonstone_shard"
+    },
+    {
+      "tag": "c:gems/zanite"
+    },
+    {
+      "tag": "c:gems/zanite"
+    },
+    {
+      "item": "minecraft:feather"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "astralsorcery",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "pastel",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "aether",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:skyglass_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

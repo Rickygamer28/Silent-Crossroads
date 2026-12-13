@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/froststeel"
+    },
+    {
+      "tag": "c:ingots/froststeel"
+    },
+    {
+      "tag": "c:ingots/energized_steel"
+    },
+    {
+      "tag": "c:ingots/energized_steel"
+    },
+    {
+      "tag": "c:gems/charged_certus_quartz"
+    },
+    {
+      "tag": "c:gems/charged_certus_quartz"
+    },
+    {
+      "item": "minecraft:snowball"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "undergarden",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "powah",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ae2",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:frostcircuit_steel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

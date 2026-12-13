@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/arcane_silver"
+    },
+    {
+      "tag": "c:ingots/arcane_silver"
+    },
+    {
+      "tag": "c:ingots/hallowed_gold"
+    },
+    {
+      "tag": "c:ingots/hallowed_gold"
+    },
+    {
+      "tag": "c:ingots/thaumium"
+    },
+    {
+      "tag": "c:ingots/thaumium"
+    },
+    {
+      "item": "minecraft:glow_berries"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "voidinspire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "malum",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:sanctum_silver_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/chrome"
+    },
+    {
+      "tag": "c:ingots/chrome"
+    },
+    {
+      "tag": "silentcrossroads:materials/andesite_alloy"
+    },
+    {
+      "tag": "silentcrossroads:materials/andesite_alloy"
+    },
+    {
+      "tag": "c:ingots/ferricore"
+    },
+    {
+      "tag": "c:ingots/ferricore"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "immersive_mechanical",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:gearwright_alloy_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

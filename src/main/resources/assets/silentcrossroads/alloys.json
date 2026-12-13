@@ -904,6 +904,500 @@
     "tint": "7784EC"
   },
   {
+    "catalyst": "minecraft:copper_ingot",
+    "id": "gearwright_alloy",
+    "inputs": [
+      "c:molten_chrome",
+      "c:molten_andesite_alloy",
+      "c:molten_ferricore"
+    ],
+    "mods": [
+      "immersive_mechanical",
+      "create",
+      "justdirethings"
+    ],
+    "output": "silentcrossroads:molten_gearwright_alloy",
+    "tint": "7DA1A1"
+  },
+  {
+    "catalyst": "minecraft:glow_berries",
+    "id": "sanctum_silver",
+    "inputs": [
+      "c:molten_arcane_silver",
+      "c:molten_hallowed_gold",
+      "c:molten_thaumium"
+    ],
+    "mods": [
+      "voidinspire",
+      "malum",
+      "thaumaturge"
+    ],
+    "output": "silentcrossroads:molten_sanctum_silver",
+    "tint": "A69D94"
+  },
+  {
+    "catalyst": "minecraft:fire_charge",
+    "id": "solar_ember",
+    "inputs": [
+      "c:molten_blazegold",
+      "c:molten_artronic_gold",
+      "c:molten_blazing_crystal"
+    ],
+    "mods": [
+      "justdirethings",
+      "timevortex",
+      "powah"
+    ],
+    "output": "silentcrossroads:molten_solar_ember",
+    "tint": "D16737"
+  },
+  {
+    "catalyst": "minecraft:snowball",
+    "id": "frostcircuit_steel",
+    "inputs": [
+      "c:molten_froststeel",
+      "c:molten_energized_steel",
+      "c:molten_charged_certus_quartz"
+    ],
+    "mods": [
+      "undergarden",
+      "powah",
+      "ae2"
+    ],
+    "output": "silentcrossroads:molten_frostcircuit_steel",
+    "tint": "8FA4B3"
+  },
+  {
+    "catalyst": "minecraft:moss_block",
+    "id": "mossbound_iron",
+    "inputs": [
+      "c:molten_wrought_iron",
+      "c:molten_manasteel",
+      "c:molten_prosperity"
+    ],
+    "mods": [
+      "twilightforest",
+      "botania",
+      "mysticalagriculture"
+    ],
+    "output": "silentcrossroads:molten_mossbound_iron",
+    "tint": "799DAF"
+  },
+  {
+    "catalyst": "minecraft:feather",
+    "id": "skyglass",
+    "inputs": [
+      "c:molten_rock_crystal",
+      "c:molten_moonstone_shard",
+      "c:molten_zanite"
+    ],
+    "mods": [
+      "astralsorcery",
+      "pastel",
+      "aether"
+    ],
+    "output": "silentcrossroads:molten_skyglass",
+    "tint": "929BF3"
+  },
+  {
+    "catalyst": "minecraft:bone",
+    "id": "grimsteel",
+    "inputs": [
+      "c:molten_soularium",
+      "c:molten_dark_gem",
+      "c:molten_black_quartz"
+    ],
+    "mods": [
+      "enderio",
+      "evilcraft",
+      "actuallyadditions"
+    ],
+    "output": "silentcrossroads:molten_grimsteel",
+    "tint": "5F5A55"
+  },
+  {
+    "catalyst": "minecraft:book",
+    "id": "quadrivium_gold",
+    "inputs": [
+      "c:molten_arcane_gold",
+      "c:molten_deorum",
+      "c:molten_salis",
+      "c:molten_source_gem"
+    ],
+    "mods": [
+      "eidolon_repraised",
+      "forbidden_arcanus",
+      "thaumaturgetechcompats",
+      "ars_nouveau"
+    ],
+    "output": "silentcrossroads:molten_quadrivium_gold",
+    "tint": "D97A9C"
+  },
+  {
+    "catalyst": "minecraft:comparator",
+    "id": "pulse_quartz_copper",
+    "inputs": [
+      "c:molten_quartz_enriched_copper",
+      "c:molten_pulsating_crystal",
+      "c:molten_time_crystal"
+    ],
+    "mods": [
+      "refinedstorage",
+      "enderio",
+      "justdirethings"
+    ],
+    "output": "silentcrossroads:molten_pulse_quartz_copper",
+    "tint": "91D052"
+  },
+  {
+    "catalyst": "minecraft:smooth_stone",
+    "id": "bulwark_steel",
+    "inputs": [
+      "c:molten_wrought_iron",
+      "c:molten_chrome",
+      "c:molten_energized_steel",
+      "c:molten_certus_quartz"
+    ],
+    "mods": [
+      "twilightforest",
+      "immersive_mechanical",
+      "powah",
+      "ae2"
+    ],
+    "output": "silentcrossroads:molten_bulwark_steel",
+    "tint": "82888F"
+  },
+  {
+    "catalyst": "minecraft:amethyst_shard",
+    "id": "runic_starsteel",
+    "inputs": [
+      "c:molten_starmetal",
+      "c:molten_mithril",
+      "c:molten_mana_diamond"
+    ],
+    "mods": [
+      "astralsorcery",
+      "irons_spellbooks",
+      "botania"
+    ],
+    "output": "silentcrossroads:molten_runic_starsteel",
+    "tint": "4BB8DC"
+  },
+  {
+    "catalyst": "minecraft:soul_lantern",
+    "id": "netherveil_steel",
+    "inputs": [
+      "c:molten_soul_stained_steel",
+      "c:molten_void_metal",
+      "c:molten_iesnium",
+      "c:molten_shadow_gem"
+    ],
+    "mods": [
+      "malum",
+      "thaumaturge",
+      "occultism",
+      "eidolon_repraised"
+    ],
+    "output": "silentcrossroads:molten_netherveil_steel",
+    "tint": "8B6FC4"
+  },
+  {
+    "catalyst": "minecraft:redstone_block",
+    "id": "quantum_iridite",
+    "inputs": [
+      "c:molten_iridium",
+      "c:molten_zeiton_steel",
+      "c:molten_energite"
+    ],
+    "mods": [
+      "alltheores",
+      "timevortex",
+      "oritech"
+    ],
+    "output": "silentcrossroads:molten_quantum_iridite",
+    "tint": "A582B5"
+  },
+  {
+    "catalyst": "minecraft:magma_cream",
+    "id": "infernal_dawnsteel",
+    "inputs": [
+      "c:molten_dawnstone",
+      "c:molten_demon_metal",
+      "c:molten_red_geode"
+    ],
+    "mods": [
+      "embers",
+      "excessive_utilities",
+      "wyrmroost"
+    ],
+    "output": "silentcrossroads:molten_infernal_dawnsteel",
+    "tint": "FB6336"
+  },
+  {
+    "catalyst": "minecraft:emerald",
+    "id": "verdant_knightsteel",
+    "inputs": [
+      "c:molten_knightmetal",
+      "c:molten_prudentium",
+      "c:molten_elementium"
+    ],
+    "mods": [
+      "twilightforest",
+      "mysticalagriculture",
+      "botania"
+    ],
+    "output": "silentcrossroads:molten_verdant_knightsteel",
+    "tint": "9AA460"
+  },
+  {
+    "catalyst": "minecraft:phantom_membrane",
+    "id": "zephyr_celestium",
+    "inputs": [
+      "c:molten_celestigem",
+      "c:molten_gravitite",
+      "c:molten_spirited_crystal"
+    ],
+    "mods": [
+      "justdirethings",
+      "aether",
+      "powah"
+    ],
+    "output": "silentcrossroads:molten_zephyr_celestium",
+    "tint": "699D8C"
+  },
+  {
+    "catalyst": "minecraft:crying_obsidian",
+    "id": "dreadbastion_alloy",
+    "inputs": [
+      "c:molten_malignant_pewter",
+      "c:molten_dark_steel",
+      "c:molten_ancient_metal",
+      "c:molten_obsidiansteel"
+    ],
+    "mods": [
+      "malum",
+      "enderio",
+      "cataclysm",
+      "forbidden_arcanus"
+    ],
+    "output": "silentcrossroads:molten_dreadbastion_alloy",
+    "tint": "936B79"
+  },
+  {
+    "catalyst": "minecraft:rabbit_foot",
+    "id": "prismatic_chaos",
+    "inputs": [
+      "c:molten_randomium",
+      "c:molten_fluix",
+      "c:molten_celestial_crystal"
+    ],
+    "mods": [
+      "randomium",
+      "ae2",
+      "astralsorcery"
+    ],
+    "output": "silentcrossroads:molten_prismatic_chaos",
+    "tint": "816BA1"
+  },
+  {
+    "catalyst": "minecraft:lapis_block",
+    "id": "spellwoven_zeiton",
+    "inputs": [
+      "c:molten_arcane_ingot",
+      "c:molten_zeiton",
+      "c:molten_mithrillium",
+      "c:molten_source_gem"
+    ],
+    "mods": [
+      "irons_spellbooks",
+      "timevortex",
+      "thaumadditions",
+      "ars_nouveau"
+    ],
+    "output": "silentcrossroads:molten_spellwoven_zeiton",
+    "tint": "7570C2"
+  },
+  {
+    "catalyst": "minecraft:slime_block",
+    "id": "bouncing_gildsteel",
+    "inputs": [
+      "c:molten_pink_slime",
+      "c:molten_ianthium",
+      "c:molten_cthonic_gold"
+    ],
+    "mods": [
+      "industrialforegoing",
+      "projectexpansion",
+      "malum"
+    ],
+    "output": "silentcrossroads:molten_bouncing_gildsteel",
+    "tint": "C172B0"
+  },
+  {
+    "catalyst": "minecraft:lightning_rod",
+    "id": "stormbloom_dragonsteel",
+    "inputs": [
+      "c:molten_dragonsteel_lightning",
+      "c:molten_terrasteel",
+      "c:molten_nitro_crystal"
+    ],
+    "mods": [
+      "iceandfire",
+      "botania",
+      "powah"
+    ],
+    "output": "silentcrossroads:molten_stormbloom_dragonsteel",
+    "tint": "BD9C5C"
+  },
+  {
+    "catalyst": "minecraft:blue_ice",
+    "id": "glacial_gaiasteel",
+    "inputs": [
+      "c:molten_dragonsteel_ice",
+      "c:molten_gaia"
+    ],
+    "mods": [
+      "iceandfire",
+      "botania"
+    ],
+    "output": "silentcrossroads:molten_glacial_gaiasteel",
+    "tint": "9FA1A7"
+  },
+  {
+    "catalyst": "minecraft:ender_eye",
+    "id": "umbral_eclipse",
+    "inputs": [
+      "c:molten_eclipse_alloy",
+      "c:molten_ghost",
+      "c:molten_charged_void_metal",
+      "c:molten_purple_geode"
+    ],
+    "mods": [
+      "justdirethings",
+      "iceandfire",
+      "voidinspire",
+      "wyrmroost"
+    ],
+    "output": "silentcrossroads:molten_umbral_eclipse",
+    "tint": "6A7C7E"
+  },
+  {
+    "catalyst": "minecraft:heavy_core",
+    "id": "event_horizon_alloy",
+    "inputs": [
+      "c:molten_duratium",
+      "c:molten_bedrockium",
+      "c:molten_dwarf_star_alloy",
+      "c:molten_neutronium"
+    ],
+    "mods": [
+      "oritech",
+      "excessive_utilities",
+      "timevortex",
+      "avaritia"
+    ],
+    "output": "silentcrossroads:molten_event_horizon_alloy",
+    "tint": "575264"
+  },
+  {
+    "catalyst": "minecraft:dragon_breath",
+    "id": "wyrmflame_draconium",
+    "inputs": [
+      "c:molten_draconium",
+      "c:molten_pyrium",
+      "c:molten_fiery"
+    ],
+    "mods": [
+      "draconicevolution",
+      "irons_spellbooks",
+      "twilightforest"
+    ],
+    "output": "silentcrossroads:molten_wyrmflame_draconium",
+    "tint": "8C566B"
+  },
+  {
+    "catalyst": "minecraft:end_crystal",
+    "id": "ichorglass_matrix",
+    "inputs": [
+      "c:molten_crystal_matrix",
+      "c:molten_ichorium",
+      "c:molten_primordial_pearl"
+    ],
+    "mods": [
+      "avaritia",
+      "thaumaturgetinker",
+      "thaumaturge"
+    ],
+    "output": "silentcrossroads:molten_ichorglass_matrix",
+    "tint": "CF717C"
+  },
+  {
+    "catalyst": "minecraft:enchanted_golden_apple",
+    "id": "bountiful_insanite",
+    "inputs": [
+      "c:molten_insanium",
+      "c:molten_perfect_buddysteel",
+      "c:molten_empowered_emeradic_crystal"
+    ],
+    "mods": [
+      "mysticalagradditions",
+      "buddycards",
+      "actuallyadditions"
+    ],
+    "output": "silentcrossroads:molten_bountiful_insanite",
+    "tint": "B38080"
+  },
+  {
+    "catalyst": "minecraft:wither_skeleton_skull",
+    "id": "doomforged_matter",
+    "inputs": [
+      "c:molten_cursium",
+      "c:molten_forgotten_metal",
+      "c:molten_dark_matter"
+    ],
+    "mods": [
+      "cataclysm",
+      "undergarden",
+      "projecte"
+    ],
+    "output": "silentcrossroads:molten_doomforged_matter",
+    "tint": "2D9E83"
+  },
+  {
+    "catalyst": "minecraft:nether_star",
+    "id": "starborn_vibranium",
+    "inputs": [
+      "c:molten_vibranium",
+      "c:molten_gobber_end",
+      "c:molten_starmetal"
+    ],
+    "mods": [
+      "allthemodium",
+      "gobber2",
+      "astralsorcery"
+    ],
+    "output": "silentcrossroads:molten_starborn_vibranium",
+    "tint": "0098A5"
+  },
+  {
+    "catalyst": "minecraft:beacon",
+    "id": "chaosforged_allthemodium",
+    "inputs": [
+      "c:molten_allthemodium",
+      "c:molten_chaos_heart",
+      "c:molten_awakened_draconium",
+      "c:molten_red_matter"
+    ],
+    "mods": [
+      "allthemodium",
+      "draconicadditions",
+      "draconicevolution",
+      "projecte"
+    ],
+    "output": "silentcrossroads:molten_chaosforged_allthemodium",
+    "tint": "CC763B"
+  },
+  {
     "catalyst": "minecraft:nether_star",
     "id": "neutronic_draconium",
     "inputs": [

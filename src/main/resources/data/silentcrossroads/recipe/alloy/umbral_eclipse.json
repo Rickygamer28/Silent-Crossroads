@@ -1,0 +1,62 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/eclipsealloy"
+    },
+    {
+      "tag": "c:ingots/eclipsealloy"
+    },
+    {
+      "tag": "c:ingots/ghost"
+    },
+    {
+      "tag": "c:ingots/ghost"
+    },
+    {
+      "tag": "c:ingots/charged_void_metal"
+    },
+    {
+      "tag": "c:ingots/charged_void_metal"
+    },
+    {
+      "tag": "c:gems/purple_geode"
+    },
+    {
+      "tag": "c:gems/purple_geode"
+    },
+    {
+      "item": "minecraft:ender_eye"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "iceandfire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "voidinspire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "wyrmroost",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "silentcrossroads:umbral_eclipse_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

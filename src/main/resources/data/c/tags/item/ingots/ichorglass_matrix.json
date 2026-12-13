@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:ichorglass_matrix_ingot",
+      "required": false
+    }
+  ]
+}

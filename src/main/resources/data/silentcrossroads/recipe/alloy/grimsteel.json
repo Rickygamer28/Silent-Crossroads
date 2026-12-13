@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/soularium"
+    },
+    {
+      "tag": "c:ingots/soularium"
+    },
+    {
+      "tag": "c:gems/dark_gem"
+    },
+    {
+      "tag": "c:gems/dark_gem"
+    },
+    {
+      "tag": "c:gems/black_quartz"
+    },
+    {
+      "tag": "c:gems/black_quartz"
+    },
+    {
+      "item": "minecraft:bone"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "enderio",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "evilcraft",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "actuallyadditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:grimsteel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

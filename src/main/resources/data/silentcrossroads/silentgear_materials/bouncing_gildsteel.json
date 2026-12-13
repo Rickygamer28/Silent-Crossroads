@@ -1,0 +1,144 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "advanced",
+      "casting",
+      "metal"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/bouncing_gildsteel"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFCB86A2",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.bouncing_gildsteel"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:main": {
+      "armor": 22.0,
+      "armor/boots": 5.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 6.0,
+      "armor_durability": 39.0,
+      "armor_toughness": 6.5,
+      "attack_damage": 4.5,
+      "attack_speed": 0.0,
+      "charging_value": 0.8,
+      "draw_speed": 0.0,
+      "durability": 1705.0,
+      "enchantment_value": 24.0,
+      "harvest_speed": 13.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_armor": 17.0,
+      "magic_damage": 8.5,
+      "projectile_accuracy": 1.0,
+      "projectile_speed": 1.0,
+      "ranged_damage": 3.0,
+      "rarity": 85.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:slime_bounce"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:bounce"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:gold_digger"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:imperial"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:emc_condensing"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:earthen_resonance"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.2
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:slime_bounce"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 0.9
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 168.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 1.6
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 15.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:slime_bounce"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:bounce"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

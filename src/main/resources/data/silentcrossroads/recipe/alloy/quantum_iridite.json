@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/iridium"
+    },
+    {
+      "tag": "c:ingots/iridium"
+    },
+    {
+      "tag": "c:ingots/zeiton_steel"
+    },
+    {
+      "tag": "c:ingots/zeiton_steel"
+    },
+    {
+      "tag": "c:ingots/energite"
+    },
+    {
+      "tag": "c:ingots/energite"
+    },
+    {
+      "item": "minecraft:redstone_block"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "alltheores",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "timevortex",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "oritech",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:quantum_iridite_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

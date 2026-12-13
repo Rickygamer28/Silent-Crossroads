@@ -1,0 +1,62 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/soul_stained_steel"
+    },
+    {
+      "tag": "c:ingots/soul_stained_steel"
+    },
+    {
+      "tag": "c:ingots/void_metal"
+    },
+    {
+      "tag": "c:ingots/void_metal"
+    },
+    {
+      "tag": "c:ingots/iesnium"
+    },
+    {
+      "tag": "c:ingots/iesnium"
+    },
+    {
+      "tag": "c:gems/shadow_gem"
+    },
+    {
+      "tag": "c:gems/shadow_gem"
+    },
+    {
+      "item": "minecraft:soul_lantern"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "malum",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "occultism",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "eidolon_repraised",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "silentcrossroads:netherveil_steel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

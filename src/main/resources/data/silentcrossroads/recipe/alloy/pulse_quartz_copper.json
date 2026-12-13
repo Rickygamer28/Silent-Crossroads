@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/quartz_enriched_copper"
+    },
+    {
+      "tag": "c:ingots/quartz_enriched_copper"
+    },
+    {
+      "tag": "c:gems/pulsating_crystal"
+    },
+    {
+      "tag": "c:gems/pulsating_crystal"
+    },
+    {
+      "tag": "c:gems/time_crystal"
+    },
+    {
+      "tag": "c:gems/time_crystal"
+    },
+    {
+      "item": "minecraft:comparator"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "refinedstorage",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "enderio",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:pulse_quartz_copper_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

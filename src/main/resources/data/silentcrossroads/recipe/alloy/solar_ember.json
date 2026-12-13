@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/blazegold"
+    },
+    {
+      "tag": "c:ingots/blazegold"
+    },
+    {
+      "tag": "c:ingots/artronic_gold"
+    },
+    {
+      "tag": "c:ingots/artronic_gold"
+    },
+    {
+      "tag": "c:gems/blazing_crystal"
+    },
+    {
+      "tag": "c:gems/blazing_crystal"
+    },
+    {
+      "item": "minecraft:fire_charge"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "timevortex",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "powah",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:solar_ember_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

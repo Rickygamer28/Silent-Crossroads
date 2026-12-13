@@ -254,6 +254,126 @@
       "required": false
     },
     {
+      "id": "silentcrossroads:gearwright_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sanctum_silver_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:solar_ember_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:frostcircuit_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:mossbound_iron_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:skyglass_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:grimsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:quadrivium_gold_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:pulse_quartz_copper_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bulwark_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:runic_starsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:netherveil_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:quantum_iridite_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:infernal_dawnsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:verdant_knightsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:zephyr_celestium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:dreadbastion_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:prismatic_chaos_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:spellwoven_zeiton_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bouncing_gildsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:stormbloom_dragonsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:glacial_gaiasteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:umbral_eclipse_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:event_horizon_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:wyrmflame_draconium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:ichorglass_matrix_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bountiful_insanite_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:doomforged_matter_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:starborn_vibranium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:chaosforged_allthemodium_ingot",
+      "required": false
+    },
+    {
       "id": "silentcrossroads:neutronic_draconium_ingot",
       "required": false
     },

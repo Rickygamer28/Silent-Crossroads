@@ -1,0 +1,62 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/malignant_pewter"
+    },
+    {
+      "tag": "c:ingots/malignant_pewter"
+    },
+    {
+      "tag": "c:ingots/dark_steel"
+    },
+    {
+      "tag": "c:ingots/dark_steel"
+    },
+    {
+      "tag": "c:ingots/ancient_metal"
+    },
+    {
+      "tag": "c:ingots/ancient_metal"
+    },
+    {
+      "tag": "c:ingots/obsidiansteel"
+    },
+    {
+      "tag": "c:ingots/obsidiansteel"
+    },
+    {
+      "item": "minecraft:crying_obsidian"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "malum",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "enderio",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "cataclysm",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "forbidden_arcanus",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "silentcrossroads:dreadbastion_alloy_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

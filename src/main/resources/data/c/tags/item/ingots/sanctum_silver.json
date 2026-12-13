@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:sanctum_silver_ingot",
+      "required": false
+    }
+  ]
+}

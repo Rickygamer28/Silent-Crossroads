@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:gems/celestigem"
+    },
+    {
+      "tag": "c:gems/celestigem"
+    },
+    {
+      "tag": "c:ingots/gravitite"
+    },
+    {
+      "tag": "c:ingots/gravitite"
+    },
+    {
+      "tag": "c:gems/spirited_crystal"
+    },
+    {
+      "tag": "c:gems/spirited_crystal"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "aether",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "powah",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:zephyr_celestium_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

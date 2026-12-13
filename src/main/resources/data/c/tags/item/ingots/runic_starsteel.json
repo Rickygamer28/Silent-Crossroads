@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:runic_starsteel_ingot",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "silentcrossroads:materials/crystal_matrix"
+    },
+    {
+      "tag": "silentcrossroads:materials/crystal_matrix"
+    },
+    {
+      "tag": "silentcrossroads:materials/ichorium"
+    },
+    {
+      "tag": "silentcrossroads:materials/ichorium"
+    },
+    {
+      "tag": "c:gems/primordial_pearl"
+    },
+    {
+      "tag": "c:gems/primordial_pearl"
+    },
+    {
+      "item": "minecraft:end_crystal"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "avaritia",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturgetinker",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:ichorglass_matrix_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,62 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "silentcrossroads:materials/arcane_ingot"
+    },
+    {
+      "tag": "silentcrossroads:materials/arcane_ingot"
+    },
+    {
+      "tag": "c:ingots/zeiton"
+    },
+    {
+      "tag": "c:ingots/zeiton"
+    },
+    {
+      "tag": "c:ingots/mithrillium"
+    },
+    {
+      "tag": "c:ingots/mithrillium"
+    },
+    {
+      "tag": "c:gems/source"
+    },
+    {
+      "tag": "c:gems/source"
+    },
+    {
+      "item": "minecraft:lapis_block"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "irons_spellbooks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "timevortex",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumadditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ars_nouveau",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "silentcrossroads:spellwoven_zeiton_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

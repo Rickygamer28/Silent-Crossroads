@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gobber2"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "astralsorcery"
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:ingots/starborn_vibranium"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 3000,
+  "result": [
+    {
+      "amount": 90,
+      "id": "silentcrossroads:molten_starborn_vibranium"
+    }
+  ]
+}

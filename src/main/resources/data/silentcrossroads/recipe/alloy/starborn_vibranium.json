@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/vibranium"
+    },
+    {
+      "tag": "c:ingots/vibranium"
+    },
+    {
+      "tag": "c:ingots/gobber_end"
+    },
+    {
+      "tag": "c:ingots/gobber_end"
+    },
+    {
+      "tag": "c:ingots/starmetal"
+    },
+    {
+      "tag": "c:ingots/starmetal"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "allthemodium",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "gobber2",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "astralsorcery",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:starborn_vibranium_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

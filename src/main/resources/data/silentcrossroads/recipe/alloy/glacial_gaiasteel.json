@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/dragonsteel_ice"
+    },
+    {
+      "tag": "c:ingots/dragonsteel_ice"
+    },
+    {
+      "tag": "c:ingots/gaia"
+    },
+    {
+      "tag": "c:ingots/gaia"
+    },
+    {
+      "item": "minecraft:blue_ice"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "iceandfire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "botania",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:glacial_gaiasteel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

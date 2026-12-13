@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Sixty-five alloys made from two to four mods' metals. An alloy only exists when all of its mods are installed. It sits at its strongest metal's tier, a step above it (a bigger step from three or four metals), and carries its metals' signature traits."
+      "text": "Ninety-five alloys made from two to four mods' metals. An alloy only exists when all of its mods are installed. It sits at its strongest metal's tier, a step above it (a bigger step from three or four metals), and carries its metals' signature traits."
     },
     {
       "type": "patchouli:text",
@@ -54,7 +54,27 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Prescient Emerald$(): Prescient Crystal + Empowered Emeradic Crystal$(br)$(l)Chaotic Violet Matter$(): Chaos Heart + Violet Matter$(br)$(l)Matrix Unobtainium$(): Crystal Matrix + Unobtainium$(br)$(l)Neutronic Draconium$(): Neutronium + Awakened Draconium$(br)$(l)Eternium$(): Infinity + Unobtainium Vibranium Alloy"
+      "text": "$(l)Prescient Emerald$(): Prescient Crystal + Empowered Emeradic Crystal$(br)$(l)Chaotic Violet Matter$(): Chaos Heart + Violet Matter$(br)$(l)Matrix Unobtainium$(): Crystal Matrix + Unobtainium$(br)$(l)Gearwright Alloy$(): Chrome + Andesite Alloy$(br)$(l)Sanctum Silver$(): Arcane Silver + Hallowed Gold$(br)$(l)Solar Ember$(): Blazegold + Artronic Gold"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Frostcircuit Steel$(): Froststeel + Energized Steel$(br)$(l)Mossbound Iron$(): Wrought Iron + Manasteel$(br)$(l)Skyglass$(): Rock Crystal + Moonstone Shard$(br)$(l)Grimsteel$(): Soularium + Dark Gem$(br)$(l)Quadrivium Gold$(): Arcane Gold + Deorum$(br)$(l)Pulse Quartz Copper$(): Quartz Enriched Copper + Pulsating Crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bulwark Steel$(): Wrought Iron + Chrome$(br)$(l)Runic Starsteel$(): Starmetal + Mithril$(br)$(l)Netherveil Steel$(): Soul Stained Steel + Void Metal$(br)$(l)Quantum Iridite$(): Iridium + Zeiton Steel$(br)$(l)Infernal Dawnsteel$(): Dawnstone + Demon Metal$(br)$(l)Verdant Knightsteel$(): Knightly Ingot + Prudentium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Zephyr Celestium$(): Celestigem + Gravitite$(br)$(l)Dreadbastion Alloy$(): Malignant Pewter + Dark Steel$(br)$(l)Prismatic Chaos$(): Randomium + Fluix$(br)$(l)Spellwoven Zeiton$(): Arcane Ingot + Zeiton$(br)$(l)Bouncing Gildsteel$(): Pink Slime + Ianthium$(br)$(l)Stormbloom Dragonsteel$(): Dragonsteel Lightning + Terrasteel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Glacial Gaiasteel$(): Dragonsteel Ice + Gaia$(br)$(l)Umbral Eclipse$(): Eclipse Alloy + Ghost Ingot$(br)$(l)Event Horizon Alloy$(): Duratium + Bedrockium$(br)$(l)Wyrmflame Draconium$(): Draconium + Pyrium$(br)$(l)Ichorglass Matrix$(): Crystal Matrix + Ichorium$(br)$(l)Bountiful Insanite$(): Insanium + Perfect Buddysteel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Doomforged Matter$(): Cursium + Forgotten Metal$(br)$(l)Starborn Vibranium$(): Vibranium + Gobber End$(br)$(l)Chaosforged Allthemodium$(): Allthemodium + Chaos Heart$(br)$(l)Neutronic Draconium$(): Neutronium + Awakened Draconium$(br)$(l)Eternium$(): Infinity + Unobtainium Vibranium Alloy"
     }
   ]
 }

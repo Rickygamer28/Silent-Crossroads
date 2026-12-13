@@ -135,7 +135,7 @@ Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handle
 
 ### Crossroads alloys
 
-Sixty-five alloy ingots made from two, three or four mods' metals, which only exist when all of their mods are installed.
+Ninety-five alloy ingots made from two, three or four mods' metals, which only exist when all of their mods are installed.
 
 - **Without Productive Metalworks:** crafting table, 2 of each metal and a catalyst make one ingot per metal (2, 3 or 4).
 - **With Productive Metalworks:** the crafting recipe is off and the **Gear Forge** makes them. Melt its metals in the Foundry, pull equal amounts of each into the Gear Forge basin (in any order) and press Mix; the Foundry gets half as much molten alloy as went in, which casts into alloy ingots on an ingot cast (and the ingots melt back). Every input metal melts, including Fluix, Bedrockium, Terrasteel, Manasteel, Gravitite, Mithril, Pyrium, Dawnstone and Fluxite (Allthemodium and Vibranium melt into Allthemodium's own fluids). With JEI installed, a "Gear Forge: Crossroads Alloys" page shows every recipe.
@@ -209,6 +209,36 @@ Each alloy sits at its strongest metal's tier and stage. Every stat is the best 
 | Prescient Emerald (late) | Ender IO Prescient Crystal + Actually Additions Empowered Emeradic Crystal | Emerald Block |
 | Chaotic Violet Matter (late) | Draconic Additions Chaos Heart + ProjectExpansion Violet Matter | End Crystal |
 | Matrix Unobtainium (late) | Avaritia Crystal Matrix + Allthemodium Unobtainium | Beacon |
+| Gearwright Alloy (early) | Immersive Mechanical Chrome + Create Andesite Alloy + Just Dire Things Ferricore | Copper Ingot |
+| Sanctum Silver (early) | Void Inspire Arcane Silver + Malum Hallowed Gold + Thaumaturge Thaumium | Glow Berries |
+| Solar Ember (early) | Just Dire Things Blazegold + Time Vortex Artronic Gold + Powah Blazing Crystal | Fire Charge |
+| Frostcircuit Steel (early) | Undergarden Froststeel + Powah Energized Steel + AE2 Charged Certus Quartz | Snowball |
+| Mossbound Iron (early) | Twilight Forest Wrought Iron + Botania Manasteel + Mystical Agriculture Prosperity | Moss Block |
+| Skyglass (early) | Astral Sorcery Rock Crystal + Pastel Moonstone Shard + Aether Zanite | Feather |
+| Grimsteel (early) | Ender IO Soularium + EvilCraft Dark Gem + Actually Additions Black Quartz | Bone |
+| Quadrivium Gold (early) | Eidolon Arcane Gold + Forbidden Arcanus Deorum + Thaumaturge Tech Compats Salis Metal + Ars Nouveau Source Gem | Book |
+| Pulse Quartz Copper (early) | Refined Storage Quartz Enriched Copper + Ender IO Pulsating Crystal + Just Dire Things Time Crystal | Comparator |
+| Bulwark Steel (early) | Twilight Forest Wrought Iron + Immersive Mechanical Chrome + Powah Energized Steel + AE2 Certus Quartz | Smooth Stone |
+| Runic Starsteel (mid) | Astral Sorcery Starmetal + Iron's Spells Mithril + Botania Mana Diamond | Amethyst Shard |
+| Netherveil Steel (mid) | Malum Soul Stained Steel + Thaumaturge Void Metal + Occultism Iesnium + Eidolon Shadow Gem | Soul Lantern |
+| Quantum Iridite (mid) | All The Ores Iridium + Time Vortex Zeiton Steel + Oritech Energite | Redstone Block |
+| Infernal Dawnsteel (mid) | Embers Dawnstone + Excessive Utilities Demon Metal + Wyrmroost Red Geode | Magma Cream |
+| Verdant Knightsteel (mid) | Twilight Forest Knightmetal + Mystical Agriculture Prudentium + Botania Elementium | Emerald |
+| Zephyr Celestium (mid) | Just Dire Things Celestigem + Aether Gravitite + Powah Spirited Crystal | Phantom Membrane |
+| Dreadbastion Alloy (mid) | Malum Malignant Pewter + Ender IO Dark Steel + Cataclysm Ancient Metal + Forbidden Arcanus Obsidiansteel | Crying Obsidian |
+| Prismatic Chaos (mid) | Randomium Randomium + AE2 Fluix + Astral Sorcery Celestial Crystal | Rabbit Foot |
+| Spellwoven Zeiton (mid) | Iron's Spells Arcane Ingot + Time Vortex Zeiton + Thaumic Additions Mithrillium + Ars Nouveau Source Gem | Lapis Block |
+| Bouncing Gildsteel (mid) | Industrial Foregoing Pink Slime + ProjectExpansion Ianthium + Malum Cthonic Gold | Slime Block |
+| Stormbloom Dragonsteel (late) | Ice and Fire Lightning Dragonsteel + Botania Terrasteel + Powah Nitro Crystal | Lightning Rod |
+| Glacial Gaiasteel (late) | Ice and Fire Ice Dragonsteel + Botania Gaia Spirit Ingot | Blue Ice |
+| Umbral Eclipse (late) | Just Dire Things Eclipse Alloy + Ice and Fire Ghost Ingot + Void Inspire Charged Void Metal + Wyrmroost Purple Geode | Ender Eye |
+| Event Horizon Alloy (late) | Oritech Duratium + Excessive Utilities Bedrockium + Time Vortex Dwarf Star Alloy + Avaritia Neutronium | Heavy Core |
+| Wyrmflame Draconium (late) | Draconic Evolution Draconium + Iron's Spells Pyrium + Twilight Forest Fiery | Dragon Breath |
+| Ichorglass Matrix (late) | Avaritia Crystal Matrix + Thaumaturge Tinker Ichorium + Thaumaturge Primordial Pearl | End Crystal |
+| Bountiful Insanite (late) | Mystical Agradditions Insanium + Buddycards Perfect Buddysteel + Actually Additions Empowered Emeradic Crystal | Enchanted Golden Apple |
+| Doomforged Matter (late) | Cataclysm Cursium + Undergarden Forgotten Metal + ProjectE Dark Matter | Wither Skeleton Skull |
+| Starborn Vibranium (late) | Vibranium + End Gobber + Astral Sorcery Starmetal | Nether Star |
+| Chaosforged Allthemodium (late) | Allthemodium + Draconic Additions Chaos Heart + Draconic Evolution Awakened Draconium + ProjectE Red Matter | Beacon |
 | **Neutronic Draconium** (endgame) | Avaritia Neutronium + Awakened Draconium + Red Matter | Nether Star |
 | **Eternium** (endgame) | Avaritia Infinity + Unobtainium-Vibranium Alloy + Mystical Agriculture Awakened Supremium | Heavy Core |
 
@@ -302,7 +332,7 @@ Molten alloy sits in the Foundry like any other metal, so you can tap it onto a 
 
 The line above your inventory always says what's missing.
 
-With **Silent Gear Metalworks** installed, its crafting-table recipes for parts made from alloy items are turned off, so alloy parts are cast from molten alloy. The sixty-five Crossroads alloys (and Bedrockium) are castable metals too: their molten forms fill ingot casts and every part cast.
+With **Silent Gear Metalworks** installed, its crafting-table recipes for parts made from alloy items are turned off, so alloy parts are cast from molten alloy. The ninety-five Crossroads alloys (and Bedrockium) are castable metals too: their molten forms fill ingot casts and every part cast.
 
 `/silentcrossroads check_casting` (operators) asks Productive Metalworks' own casting lookup whether each Crossroads alloy casts into an ingot and into part casts, whether molten iron fills every add-on part cast, and whether each of those casts can be made, and lists anything that doesn't work.
 

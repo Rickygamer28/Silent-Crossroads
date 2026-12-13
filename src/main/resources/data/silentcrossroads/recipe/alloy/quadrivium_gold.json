@@ -1,0 +1,62 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/arcane_gold"
+    },
+    {
+      "tag": "c:ingots/arcane_gold"
+    },
+    {
+      "tag": "c:ingots/deorum"
+    },
+    {
+      "tag": "c:ingots/deorum"
+    },
+    {
+      "tag": "c:ingots/salis"
+    },
+    {
+      "tag": "c:ingots/salis"
+    },
+    {
+      "tag": "c:gems/source"
+    },
+    {
+      "tag": "c:gems/source"
+    },
+    {
+      "item": "minecraft:book"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "eidolon_repraised",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "forbidden_arcanus",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturgetechcompats",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ars_nouveau",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "silentcrossroads:quadrivium_gold_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,52 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/dawnstone"
+    },
+    {
+      "tag": "c:ingots/dawnstone"
+    },
+    {
+      "tag": "c:ingots/demon"
+    },
+    {
+      "tag": "c:ingots/demon"
+    },
+    {
+      "tag": "c:gems/red_geode"
+    },
+    {
+      "tag": "c:gems/red_geode"
+    },
+    {
+      "item": "minecraft:magma_cream"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "embers",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "excessive_utilities",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "wyrmroost",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "silentcrossroads:infernal_dawnsteel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}
