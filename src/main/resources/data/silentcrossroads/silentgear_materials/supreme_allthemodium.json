@@ -75,17 +75,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
         },
         {
           "conditions": [],
@@ -144,17 +134,7 @@
         {
           "conditions": [],
           "level": 4,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 4,
           "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
         },
         {
           "conditions": [],

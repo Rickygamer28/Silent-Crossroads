@@ -65,11 +65,6 @@
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:jagged"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:second_wind"
         },
@@ -129,11 +124,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:jagged"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:second_wind"
         },
@@ -189,11 +179,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:soulbound"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:jagged"
         }
       ]
     }

@@ -142,7 +142,7 @@ Ninety-five alloy ingots made from two, three or four mods' metals, which only e
 
 The six alloys listed with a stage (early, mid, endgame) and no further mark come from the most widely used mods (Create, Applied Energistics 2, Botania, the Aether, Twilight Forest, Iron's Spells, Allthemodium, Mystical Agriculture, Draconic Evolution), so most packs can make them. The thirty marked early, mid or late after them each pair two metals no other alloy uses, from two mods no other alloy pairs; alloys made only of gems or crystals take the shape of an iron ingot.
 
-Each alloy sits at its strongest metal's tier and stage. Every stat is the best of its metals' plus 5% (two metals), 8% (three) or 10% (four), but never more than 5% past the top of that tier on the ladder, so an alloy doesn't skip a tier; endgame alloys stay under the top Allthemodium alloy. It carries its metals' signature traits.
+Each alloy sits at its strongest metal's tier and stage. Every stat is the best of its metals' plus 5% (two metals), 8% (three) or 10% (four), but never more than 5% past the top of that tier on the ladder, so an alloy doesn't skip a tier; endgame alloys stay under the top Allthemodium alloy. It carries its metals' signature traits, and has at most 6 traits with two metals, 7 with three and 8 with four (the signatures included), so mixing more metals doesn't just stack more traits.
 
 | Alloy | Made from | Catalyst |
 |---|---|---|

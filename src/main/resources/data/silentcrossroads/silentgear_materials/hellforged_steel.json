@@ -55,6 +55,11 @@
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:inferno_shell"
+        },
+        {
+          "conditions": [],
           "level": 2,
           "trait": "silentgear:fiery"
         },
@@ -62,16 +67,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:heat_resistant"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentcrossroads:inferno_shell"
         },
         {
           "conditions": [],

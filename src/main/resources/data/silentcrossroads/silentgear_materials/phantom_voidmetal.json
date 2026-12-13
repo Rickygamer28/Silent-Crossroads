@@ -71,16 +71,6 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:jagged"
         },
         {
@@ -141,16 +131,6 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:renew"
         },
         {
           "conditions": [],
@@ -218,7 +198,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:accelerate"
+          "trait": "silentgear:jagged"
         }
       ]
     }

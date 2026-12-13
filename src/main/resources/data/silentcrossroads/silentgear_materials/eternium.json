@@ -76,22 +76,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
@@ -155,22 +140,7 @@
         {
           "conditions": [],
           "level": 4,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 4,
           "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:lucky"
         },
         {
           "conditions": [],

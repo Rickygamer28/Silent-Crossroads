@@ -57,22 +57,17 @@
         {
           "conditions": [],
           "level": 1,
+          "trait": "silentcrossroads:knockback"
+        },
+        {
+          "conditions": [],
+          "level": 1,
           "trait": "silentgear:refractive"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:knockback"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:imperial"
         },
         {
           "conditions": [],
@@ -149,7 +144,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:refractive"
+          "trait": "silentcrossroads:knockback"
         }
       ]
     }

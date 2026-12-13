@@ -62,11 +62,6 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:heat_resistant"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:hard"
         },
         {
@@ -135,7 +130,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:heat_resistant"
+          "trait": "silentgear:hard"
         }
       ]
     }

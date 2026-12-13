@@ -61,27 +61,17 @@
         {
           "conditions": [],
           "level": 3,
+          "trait": "silentcrossroads:dragon_strike_ice"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentgear:chilled"
         },
         {
           "conditions": [],
           "level": 3,
           "trait": "silentgear:adamant"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:bastion"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:snow_walker"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentcrossroads:dragon_strike_ice"
         },
         {
           "conditions": [],
@@ -129,6 +119,11 @@
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dragon_strike_ice"
+        },
+        {
+          "conditions": [],
           "level": 4,
           "trait": "silentgear:chilled"
         },
@@ -136,21 +131,6 @@
           "conditions": [],
           "level": 4,
           "trait": "silentgear:adamant"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:bastion"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:snow_walker"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentcrossroads:dragon_strike_ice"
         },
         {
           "conditions": [],
@@ -173,7 +153,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:chilled"
+          "trait": "silentcrossroads:dragon_strike_ice"
         }
       ]
     },
@@ -203,12 +183,12 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:chilled"
+          "trait": "silentcrossroads:dragon_strike_ice"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:adamant"
+          "trait": "silentgear:chilled"
         }
       ]
     }

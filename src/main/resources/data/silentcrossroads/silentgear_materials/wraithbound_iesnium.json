@@ -66,16 +66,6 @@
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:lustrous"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentgear:cursed"
         },
