@@ -133,11 +133,12 @@ A(box([x,cy-0.4,cz-0.4],[x+0.45,cy+0.4,cz+0.4],'bit_tip',3,{'angle':45,'axis':'x
 A(box([x+0.45,cy-0.18,cz-0.18],[x+0.8,cy+0.18,cz+0.18],'bit_tip',3))
 # ---------------- grip (tinted 0) with rubber pads, trigger
 GR={'angle':-22.5,'axis':'z','origin':[4.5,8.0,8.0]}
-A(box([3.0,2.6,6.3],[6.0,8.0,9.7],'grip',0,GR))
+A(box([3.0,1.4,6.3],[6.0,9.0,9.7],'grip',0,GR))   # tilted: runs from inside the battery cap up into the housing
 A(box([3.3,3.0,6.0],[5.7,5.6,6.3],'rubber',None,GR)); A(box([3.3,3.0,9.7],[5.7,5.6,10.0],'rubber',None,GR))
 A(box([2.7,3.2,6.8],[3.0,6.6,9.2],'rubber',None,GR))          # back strip
 A(box([6.0,6.0,7.2],[6.8,7.4,8.8],'dark',None,GR))            # trigger
-A(box([7.6,7.7,7.4],[8.3,8.2,8.6],'led_white'))                # work light
+A(box([7.25,8.0,7.0],[8.4,8.75,9.0],'dark'))                     # work light housing, under the nose
+A(box([8.4,8.1,7.4],[8.6,8.6,8.6],'led_white'))                # work light
 # ---------------- battery pack (untinted) with release button, charge gauge, belt clip
 A(box([-0.2,0.0,4.9],[6.6,2.1,11.1],'battery'))
 A(box([0.3,2.1,5.4],[6.0,2.7,10.6],'body_dark',0))            # the foot of the housing on the battery
@@ -160,9 +161,11 @@ model = {
     "elements": els,
     "display": {
         # third person: pointing forward out of the fist, the grip in the hand
-        "thirdperson_righthand": {"rotation": [0, -90, 95], "translation": [0, 0, -1.5], "scale": [0.85, 0.85, 0.85]},
+        # checked with tools/art/hand_preview.py (vanilla's first/third person transforms): upright in the fist, bit
+        # forward, battery under the hand; in first person the whole drill shows at the lower right, bit at the crosshair
+        "thirdperson_righthand": {"rotation": [0, 90, 85], "translation": [0, 4, -3], "scale": [0.85, 0.85, 0.85]},
         # first person: pointing ahead like a tool held ready
-        "firstperson_righthand": {"rotation": [0, 95, 5], "translation": [1.13, 0.7, -2.5], "scale": [0.68, 0.68, 0.68]},
+        "firstperson_righthand": {"rotation": [5, 120, 12], "translation": [1, 1.5, -7], "scale": [0.62, 0.62, 0.62]},
         "gui": {"rotation": [15, -20, 0], "translation": [-0.75, 0.5, 0], "scale": [0.85, 0.85, 0.85]},
         "ground": {"rotation": [0, 0, 0], "translation": [0, 2, 0], "scale": [0.5, 0.5, 0.5]},
         "fixed": {"rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [0.9, 0.9, 0.9]},
@@ -185,7 +188,7 @@ def head_icon():
                 cone[(x, y)] = (t, s)
             elif -2.6 <= t < 0 and abs(s) <= 1.1:
                 cone[(x, y)] = (t, s)
-    head, bp = Image.new("RGBA", (W, W)), Image.new("RGBA", (W, W))
+    head = Image.new("RGBA", (W, W))
     for (x, y), (t, s) in cone.items():
         edge = any(q not in cone for q in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)))
         flute = t > 0.6 and int(math.floor(t - s * 0.9)) % 3 == 0
@@ -196,9 +199,31 @@ def head_icon():
         else:
             v = 125 if flute else (245 if s < 0 else 205)
         head.putpixel((x, y), (v, v, v, 255))
+    return head, blueprint_outline()
+
+
+def blueprint_outline():
+    """The drill head drawn the way Silent Gear draws its blueprints: a thin white outline on a 45 degree line,
+    a hollow shank from the lower left corner and a cone to the upper right, with two spiral flutes across it."""
+    x0, y0, rod, hw, tip = 1.0, 15.0, 4.3, 4.3, 14.5
+    r2 = math.sqrt(2)
+    Lc = (tip - x0) * r2
+    shape = {}
+    for y in range(16):
+        for x in range(16):
+            px, py = x + .5 - x0, y + .5 - y0
+            t, s = (px - py) / r2, (px + py) / r2
+            if 0 <= t < rod and abs(s) <= 1.0:
+                shape[(x, y)] = (t, s)
+            elif rod <= t <= Lc and abs(s) <= hw * (Lc - t) / (Lc - rod) + 0.2:
+                shape[(x, y)] = (t, s)
+    bp = Image.new("RGBA", (16, 16))
+    for (x, y), (t, s) in shape.items():
+        edge = any(q not in shape for q in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)))
+        flute = t > rod + 1 and any(abs(t + 0.7 * s - c) < 0.36 for c in (8.0, 11.5))
         if edge or flute:
             bp.putpixel((x, y), (255, 255, 255, 255))
-    return head, bp
+    return bp
 
 
 BODY_ICON = [
@@ -322,6 +347,14 @@ def main():
             save(name, {"parent": f"{NS}:item/drill_base", "elements": frame_elements(frame, flags)})
             keep.add(name)
     save("drill", {"parent": f"{NS}:item/drill_base", "elements": frame_elements(0, ()), "overrides": overrides})
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from model_check import pieces    # every part must touch the rest: no floating bits in any look
+    checks = [()] + [(f,) for f in UPGRADE_ORDER] + [tuple(UPGRADE_ORDER)]   # each upgrade must touch the drill itself
+    for flags in checks:
+        for frame in range(FRAMES):
+            loose = pieces(frame_elements(frame, flags), gap=0.02)
+            if len(loose) > 1:
+                raise SystemExit(f"drill look {flags} frame {frame} comes apart: {loose}")
     for old in os.listdir(models):     # looks from older layouts
         n = old[:-5]
         if (n.startswith("drill_spin_") or n.startswith("drill_wide")) and n not in keep:
