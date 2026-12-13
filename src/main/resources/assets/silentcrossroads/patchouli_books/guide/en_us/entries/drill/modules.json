@@ -1,0 +1,57 @@
+{
+  "name": "Upgrade Modules",
+  "icon": "silentcrossroads:drill_module_speed",
+  "category": "silentcrossroads:drill",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft a module together with the drill to install it, one level per craft. A module is iron round a $(l)tech component$() of a supported mod: a Mekanism circuit, Powah capacitor, Ender IO capacitor, AE2 processor, Refined Storage processor, Draconic core and others (a block of redstone works too). Area, Silk Touch and Fortune take an advanced one (or a block of diamond)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:drill/drill_module_speed",
+      "text": "$(l)Speed:$() +25% mining speed a level (up to 3)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:drill/drill_module_efficiency",
+      "text": "$(l)Efficiency:$() 20% less energy a block a level (up to 3)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:drill/drill_module_capacity",
+      "text": "$(l)Capacity:$() Holds 50% more than its battery a level (up to 3)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:drill/drill_module_area",
+      "text": "$(l)Area:$() Unlocks 5x5 area mining."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:drill/drill_module_silk_touch",
+      "text": "$(l)Silk Touch:$() Blocks drop themselves. Not together with Fortune."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:drill/drill_module_fortune",
+      "text": "$(l)Fortune:$() Fortune I, II, III on everything it mines (up to 3). Not with Silk Touch."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:drill/drill_module_auto_smelt",
+      "text": "$(l)Auto-smelt:$() Ores and raw ores come out smelted."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:drill/drill_module_void",
+      "text": "$(l)Void:$() Deletes cobblestone, dirt, netherrack and other junk stone."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:drill/drill_module_torch",
+      "text": "$(l)Torch:$() Places a torch from your inventory where it's dark underground."
+    }
+  ]
+}

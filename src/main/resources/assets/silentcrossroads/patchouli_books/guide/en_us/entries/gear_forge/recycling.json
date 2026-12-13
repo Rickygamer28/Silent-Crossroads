@@ -1,0 +1,17 @@
+{
+  "name": "Melting and Repairing Gear",
+  "icon": "minecraft:anvil",
+  "category": "silentcrossroads:gear_forge",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Melting:$() drop old Silent Gear tools, weapons or armor into the Foundry. The metal of their main part (head, blade or plates) comes back as fluid: three quarters of what went in, less the more worn they are, in whole nuggets. Rods, tips, coatings and materials that don't melt are lost. A drill with a battery in it doesn't melt, so take the battery out first."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Repairing:$() put damaged gear on a casting table as the cast and pour the molten metal its main part is made of over it (molten alloy of the right mix for alloys). It comes out fully repaired, for the share of that metal its wear stands for: a head of three iron ingots at half durability takes 140 mB. Gear whose head mixes materials uses Silent Gear's own repair instead."
+    }
+  ],
+  "flag": "mod:productivemetalworks"
+}

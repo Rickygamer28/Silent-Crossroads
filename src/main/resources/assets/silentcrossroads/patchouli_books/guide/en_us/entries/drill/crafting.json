@@ -1,0 +1,21 @@
+{
+  "name": "Building a Drill",
+  "icon": "silentcrossroads:drill_blueprint",
+  "category": "silentcrossroads:drill",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Shapeless: a $(l)Drill Head$(), a $(l)Drill Body$() and $(l)a battery$().$(br2)$(l)Drill Head:$() the Drill Blueprint and 4 main materials (or 360 mB in a Drill Head Cast). It sets the mining tier, speed and durability.$(br2)$(l)Drill Body:$() the Drill Body Blueprint and 2 rod materials, blaze rods included (or 180 mB of a metal in a Drill Body Cast). It sets the housing's colour and the rod's stats."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:drill/drill_blueprint",
+      "recipe2": "silentcrossroads:drill/drill_body_blueprint"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Blueprints are kept when you craft; templates (template boards instead of paper) are used up.$(br2)Then craft the head, the body and a battery together, in any order, to get the drill."
+    }
+  ]
+}

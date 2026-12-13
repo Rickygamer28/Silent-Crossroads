@@ -115,6 +115,8 @@ public final class MetalworksCompat {
         modBus.addListener(EventPriority.LOWEST, AlloyCasting::onCastingRecipe);
         // ...and molten blaze (or another melted rod item) into rod-part casts like the Drill Body cast
         modBus.addListener(EventPriority.LOWEST, RodSubstituteCasting::onCastingRecipe);
+        // ...and repairs Silent Gear gear poured over with its own metal
+        modBus.addListener(EventPriority.LOWEST, GearRepairCasting::onCastingRecipe);
 
         // Rebuild the fluid -> Silent Gear material table whenever recipes/tags reload
         NeoForge.EVENT_BUS.addListener((TagsUpdatedEvent event) -> {

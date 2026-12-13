@@ -115,6 +115,7 @@ public final class CastingCheck {
             if (body.isEmpty()) problems.add("drill_body_cast: molten blaze makes nothing in it");
             else out.accept("Molten blaze in the Drill Body cast makes: " + body.getHoverName().getString());
         }
+        checkGearMeltingAndRepair(level, out, problems);
         if (problems.isEmpty()) {
             out.accept("Casting check passed");
         } else {
@@ -135,6 +136,60 @@ public final class CastingCheck {
         } catch (Exception | LinkageError e) {
             SilentCrossroads.LOGGER.warn("Casting check: lookup failed for {} with {}", cast, fluid, e);
             return ItemStack.EMPTY;
+        }
+    }
+
+    /**
+     * An all-iron drill (no battery) at half durability melts into molten iron (three quarters of its head's four
+     * ingots, halved: 130 mB), and molten iron poured over it on a casting table repairs it fully for 180 mB.
+     */
+    private static void checkGearMeltingAndRepair(ServerLevel level, Consumer<String> out, List<String> problems) {
+        try {
+            var iron = net.silentchaos512.gear.gear.material.MaterialInstance.of(
+                    net.silentchaos512.gear.api.util.DataResource.material(ResourceLocation.fromNamespaceAndPath("silentgear", "iron")));
+            ItemStack head = io.github.rickygamer28.silentcrossroads.drill.DrillSetup.DRILL.mainPart().create(iron, 4);
+            ItemStack body = io.github.rickygamer28.silentcrossroads.drill.DrillSetup.BODY.get().create(iron, 2);
+            ItemStack drill = io.github.rickygamer28.silentcrossroads.drill.DrillAssemblyRecipe.build(head, body);
+            if (drill.isEmpty() || drill.getMaxDamage() <= 0) {
+                problems.add("gear melting check: couldn't build an iron drill");
+                return;
+            }
+            drill.setDamageValue(drill.getMaxDamage() / 2);
+            Fluid molten = MetalMaterialMap.fluidOf(level, iron.getId());
+            if (molten == null) {
+                problems.add("gear melting check: iron has no Foundry fluid");
+                return;
+            }
+            var melting = RecipeHelper.getItemMeltingRecipe(level, drill,
+                    new cy.jdkdigital.productivemetalworks.common.datamap.FuelMap(1500, 1f, 1f));
+            if (melting == null || melting.value().result.isEmpty() || !melting.value().result.get(0).is(molten)) {
+                problems.add("a worn iron drill doesn't melt into molten iron");
+            } else {
+                out.accept("A half-worn iron drill melts into " + melting.value().result.get(0).getAmount() + " mB of "
+                        + melting.value().result.get(0).getHoverName().getString());
+            }
+            var repair = GearRepairCasting.repairFor(level, drill, new FluidStack(molten, 1000));
+            ItemStack repaired = castResult(level, drill, molten);
+            if (repair == null || repaired.isEmpty() || repaired.getDamageValue() != 0) {
+                problems.add("pouring molten iron over a worn iron drill doesn't repair it");
+            } else {
+                out.accept("Pouring " + repair.amount() + " mB of molten iron repairs a half-worn iron drill");
+            }
+            // melting never pays back more than the repair cost
+            if (melting != null && repair != null && !melting.value().result.isEmpty()) {
+                ItemStack fresh = drill.copy();
+                fresh.setDamageValue(0);
+                var whole = RecipeHelper.getItemMeltingRecipe(level, fresh,
+                        new cy.jdkdigital.productivemetalworks.common.datamap.FuelMap(1500, 1f, 1f));
+                ItemStack broken = drill.copy();
+                broken.setDamageValue(broken.getMaxDamage() - 1);
+                var fullRepair = GearRepairCasting.repairFor(level, broken, new FluidStack(molten, 1000));
+                if (whole != null && fullRepair != null && whole.value().result.get(0).getAmount() >= fullRepair.amount()) {
+                    problems.add("melting a repaired drill gives back more than the repair cost");
+                }
+            }
+        } catch (Exception | LinkageError e) {
+            problems.add("gear melting check failed: " + e);
         }
     }
 

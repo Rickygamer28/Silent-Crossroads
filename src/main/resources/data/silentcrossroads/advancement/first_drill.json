@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:drill_head"
+    },
+    "title": "Bit by Bit",
+    "description": "Build a battery-powered drill",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "drill": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "silentcrossroads:drill"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "drill"
+    ]
+  ],
+  "parent": "silentcrossroads:root"
+}

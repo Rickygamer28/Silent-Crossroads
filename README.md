@@ -260,6 +260,10 @@ Ores, raw ores and storage blocks melt straight into the molten metal, so you do
 
 Most melt with lava (1500). Hotter metals (Dragonsteel, Cursium, Enderite, Supremium and up, the Allthemodium alloys and others) need Allthemodium's soul lava or high-powered heating coils (3000). No other mod's recipe can melt them colder.
 
+**Melting old gear:** Silent Gear tools, weapons and armor melt in the Foundry back into the metal of their main part (head, blade or plates): three quarters of what went in, less the more worn they are, rounded down to whole nuggets. Rods, tips, coatings and materials that don't melt are lost, and a drill with a battery in it doesn't melt (take the battery out first).
+
+**Repairing by pouring:** put damaged gear on a casting table as the cast and pour the molten metal its main part is made of over it (molten alloy of the right mix for alloys). It comes out fully repaired, for the share of that metal its wear stands for: a pickaxe head of three iron ingots at half durability takes 140 mB. Only gear whose main part is all one material repairs this way (mixed heads use Silent Gear's own repair), and melting never gives back as much as a repair costs, so the two can't be looped.
+
 ### Traits
 
 Nearly every material has a signature trait built on what its mod is known for (`tools/traits.py`, 287 traits). Most use Silent Gear's own effect types; seven new effect types add damage, repair and potion effects that depend on a condition (night, moon phase, rain, water, sunlight, sneaking and more), damage reduction against bosses and mob groups, pull-on-hit, Second Wind and Reveal.
@@ -385,7 +389,7 @@ A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything 
 
 ### Guide and advancements
 
-With **Patchouli** installed, craft a book with an iron ingot to get the **Silent Crossroads Guide** (it's also in the creative tab). It covers the materials, energy traits, settings, the Crossroads alloys, building and using the Gear Forge, and the add-on casts and weapons; pages for mods you don't have stay hidden. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller and your first add-on cast.
+With **Patchouli** installed, craft a book with an iron ingot to get the **Silent Crossroads Guide** (it's also in the creative tab). It covers the materials, energy traits, settings, the Crossroads alloys, building and using the Gear Forge, melting and repairing gear, the drill (parts, batteries, modules and readout), and the add-on casts and weapons; pages for mods you don't have stay hidden. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill.
 
 Planned ideas for later versions are in [ROADMAP.md](ROADMAP.md).
 

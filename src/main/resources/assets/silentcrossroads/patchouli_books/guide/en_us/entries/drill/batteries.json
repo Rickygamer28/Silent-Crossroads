@@ -1,0 +1,16 @@
+{
+  "name": "Batteries",
+  "icon": "minecraft:redstone_block",
+  "category": "silentcrossroads:drill",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Any battery item or block of a supported mod: Powah batteries and energy cells, Mekanism energy tablets and cubes, Draconic Evolution capacitors, Actually Additions batteries, Ender IO capacitor banks, Oritech batteries, Immersive Engineering capacitors, Flux Networks storages and Allthemodium capacitors (item tag silentcrossroads:drill_batteries)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The drill holds what its battery holds and keeps its charge. Each battery's tooltip says how much that is. A Draconic capacitor holds nothing until you install Energy modules in it.$(br2)Craft the drill with another battery to swap it: the old one comes back with the drill's charge in it. Craft the drill on its own to take the battery out."
+    }
+  ]
+}

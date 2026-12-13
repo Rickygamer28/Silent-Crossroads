@@ -39,7 +39,71 @@ CATEGORIES = {
     "gear_forge": ("The Gear Forge", "Mixing molten metals into alloys, with Productive Metalworks.",
                    "minecraft:blast_furnace", 2, "mod:productivemetalworks"),
     "addons": ("Add-on Gear", "Casts and fixes for other Silent Gear add-ons.", "minecraft:trident", 3, None),
+    "drill": ("The Drill", "A battery-powered Silent Gear drill, its parts, batteries and modules.",
+              f"{NS}:drill_head", 4, None),
 }
+
+MODULES = [("speed", "Speed", "+25% mining speed a level (up to 3)."),
+           ("efficiency", "Efficiency", "20% less energy a block a level (up to 3)."),
+           ("capacity", "Capacity", "Holds 50% more than its battery a level (up to 3)."),
+           ("area", "Area", "Unlocks 5x5 area mining."),
+           ("silk_touch", "Silk Touch", "Blocks drop themselves. Not together with Fortune."),
+           ("fortune", "Fortune", "Fortune I, II, III on everything it mines (up to 3). Not with Silk Touch."),
+           ("auto_smelt", "Auto-smelt", "Ores and raw ores come out smelted."),
+           ("void", "Void", "Deletes cobblestone, dirt, netherrack and other junk stone."),
+           ("torch", "Torch", "Places a torch from your inventory where it's dark underground.")]
+
+
+def drill_entries():
+    # one module a page: a crafting page has room for one recipe and a line or two under it
+    module_pages = [{"type": "patchouli:crafting", "recipe": f"{NS}:drill/drill_module_{mid}",
+                     "text": f"$(l){name}:$() {desc}"} for mid, name, desc in MODULES]
+    return {
+        "drill/overview": ("The Drill", f"{NS}:drill_head", None, text(
+            "A Silent Gear drill that runs on a battery. Compared with a pickaxe of the same head it mines "
+            "$(l)1.5x faster$() (more with Speed modules), digs everything a pickaxe $(l)and$() a shovel can, and "
+            "spends energy instead of durability while it has charge. With an empty battery the motor stalls: it "
+            "mines as slowly as your hand until you charge it.",
+            "$(l)Sneak + right-click:$() switch between 1x1, 3x3 and (with the Area module) 5x5. Wider areas mine "
+            "a little slower per swing but break many blocks at once; it skips blocks much harder than the one you "
+            "aim at.$(br2)$(l)Right-click:$() send drops straight to your inventory, or let them fall.",
+            "Energy per block is the block's hardness: Efficiency (the enchantment and the module) lowers it. Any "
+            "Forge Energy charger refills the drill.$(br2)Silent Gear's tips, coatings, grips, bindings and upgrades "
+            "work on it and show on the model: a tip colours the front of the bit, a coating the rest, and the Wide "
+            "Plate makes the bit bigger.")),
+        "drill/crafting": ("Building a Drill", f"{NS}:drill_blueprint", None, [
+            {"type": "patchouli:text", "text":
+                "Shapeless: a $(l)Drill Head$(), a $(l)Drill Body$() and $(l)a battery$().$(br2)$(l)Drill Head:$() the "
+                "Drill Blueprint and 4 main materials (or 360 mB in a Drill Head Cast). It sets the mining tier, "
+                "speed and durability.$(br2)$(l)Drill Body:$() the Drill Body Blueprint and 2 rod materials, blaze "
+                "rods included (or 180 mB of a metal in a Drill Body Cast). It sets the housing's colour and the rod's "
+                "stats."},
+            {"type": "patchouli:crafting", "recipe": f"{NS}:drill/drill_blueprint",
+             "recipe2": f"{NS}:drill/drill_body_blueprint"},
+            {"type": "patchouli:text", "text":
+                "Blueprints are kept when you craft; templates (template boards instead of paper) are used up.$(br2)"
+                "Then craft the head, the body and a battery together, in any order, to get the drill."}]),
+        "drill/batteries": ("Batteries", "minecraft:redstone_block", None, text(
+            "Any battery item or block of a supported mod: Powah batteries and energy cells, Mekanism energy "
+            "tablets and cubes, Draconic Evolution capacitors, Actually Additions batteries, Ender IO capacitor "
+            "banks, Oritech batteries, Immersive Engineering capacitors, Flux Networks storages and Allthemodium "
+            "capacitors (item tag silentcrossroads:drill_batteries).",
+            "The drill holds what its battery holds and keeps its charge. Each battery's tooltip says how much "
+            "that is. A Draconic capacitor holds nothing until you install Energy modules in it.$(br2)Craft the "
+            "drill with another battery to swap it: the old one comes back with the drill's charge in it. Craft "
+            "the drill on its own to take the battery out.")),
+        "drill/modules": ("Upgrade Modules", f"{NS}:drill_module_speed", None, [
+            {"type": "patchouli:text", "text":
+                "Craft a module together with the drill to install it, one level per craft. A module is iron round a "
+                "$(l)tech component$() of a supported mod: a Mekanism circuit, Powah capacitor, Ender IO capacitor, "
+                "AE2 processor, Refined Storage processor, Draconic core and others (a block of redstone works too). "
+                "Area, Silk Touch and Fortune take an advanced one (or a block of diamond)."},
+            *module_pages]),
+        "drill/readout": ("The Readout", "minecraft:clock", None, text(
+            "While you hold a drill, a small readout beside the hotbar shows its area mode, where drops go, the "
+            "Silk Touch, Fortune, Auto-smelt and Void modules it has, and an energy bar with its charge (red when "
+            "there's no battery).$(br2)Turn it off with $(l)drill_hud$() in the config.")),
+    }
 
 
 def entries():
@@ -100,6 +164,15 @@ def entries():
             "the cast makes that part too (blueprints are kept, templates used up).",
             "Silent Gear alloy ingots melt back into molten alloy of the same mix. Graded or starcharged ingots lose "
             "their grade and charge when melted, so grade and charge the cast part instead.")),
+        "gear_forge/recycling": ("Melting and Repairing Gear", "minecraft:anvil", "mod:productivemetalworks", text(
+            "$(l)Melting:$() drop old Silent Gear tools, weapons or armor into the Foundry. The metal of their main "
+            "part (head, blade or plates) comes back as fluid: three quarters of what went in, less the more worn "
+            "they are, in whole nuggets. Rods, tips, coatings and materials that don't melt are lost. A drill with a "
+            "battery in it doesn't melt, so take the battery out first.",
+            "$(l)Repairing:$() put damaged gear on a casting table as the cast and pour the molten metal its main part "
+            "is made of over it (molten alloy of the right mix for alloys). It comes out fully repaired, for the share "
+            "of that metal its wear stands for: a head of three iron ingots at half durability takes 140 mB. Gear whose "
+            "head mixes materials uses Silent Gear's own repair instead.")),
         "addons/casts": ("Casts for Add-on Gear", "minecraft:iron_ingot", "mod:sgearmetalworks", text(
             "With Silent Gear Metalworks, Silent Crossroads adds casts for every main part of $(l)ReverieGear$() "
             "(weapon heads and blades, limbs, barrels, spellbook covers, shield plates, armor plates and robe fabrics) "
@@ -115,6 +188,7 @@ def entries():
             "target's hurt cooldown.$(br2)$(l)Mode Pickaxe and Wide Excavator:$() each swing takes part of the time "
             "the extra blocks would take. Sneak to mine one block at full speed.$(br2)These are off when Reverie Gear "
             "Fixes is installed.")),
+        **drill_entries(),
     }
 
 
@@ -181,12 +255,14 @@ def advancements():
     advancement("first_cast", "gear_forge", f"{PMW}:ingot_cast", "Made to Measure",
                 "Get a cast for an add-on weapon or armor part", {"cast": has(f"#{NS}:casts")},
                 conditions=loaded(PMW, SGM))
+    advancement("first_drill", "root", f"{NS}:drill_head", "Bit by Bit",
+                "Build a battery-powered drill", {"drill": has(f"{NS}:drill")})
 
 
 def main():
     book()
     advancements()
-    print(len(entries()), "guide entries, 4 advancements")
+    print(len(entries()), "guide entries, 5 advancements")
 
 
 if __name__ == "__main__":

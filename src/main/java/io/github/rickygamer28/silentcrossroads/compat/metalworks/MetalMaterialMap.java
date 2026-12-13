@@ -44,6 +44,9 @@ public final class MetalMaterialMap {
 
     @Nullable
     private static Map<Fluid, Entry> cache;
+    /** The same table the other way round: material ID -> its fluid (rebuilt with the cache). */
+    @Nullable
+    private static Map<ResourceLocation, Fluid> byMaterial;
     /** Material ID -> lowest Foundry temperature its metal melts at. */
     private static Map<ResourceLocation, Integer> meltTemps = new HashMap<>();
 
@@ -51,6 +54,19 @@ public final class MetalMaterialMap {
 
     public static void invalidate() {
         cache = null;
+        byMaterial = null;
+    }
+
+    /** The Foundry fluid this Silent Gear material melts into (one unit is its Entry's unitAmount), or null. */
+    @Nullable
+    public static Fluid fluidOf(Level level, ResourceLocation materialId) {
+        Map<ResourceLocation, Fluid> map = byMaterial;
+        if (map == null) {
+            map = new HashMap<>();
+            for (Map.Entry<Fluid, Entry> e : getAll(level).entrySet()) map.putIfAbsent(e.getValue().materialId(), e.getKey());
+            byMaterial = map;
+        }
+        return map.get(materialId);
     }
 
     /** True if this Silent Gear material is a metal that melts into a Foundry fluid. */

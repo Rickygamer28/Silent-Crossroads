@@ -1,0 +1,20 @@
+{
+  "name": "The Drill",
+  "icon": "silentcrossroads:drill_head",
+  "category": "silentcrossroads:drill",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A Silent Gear drill that runs on a battery. Compared with a pickaxe of the same head it mines $(l)1.5x faster$() (more with Speed modules), digs everything a pickaxe $(l)and$() a shovel can, and spends energy instead of durability while it has charge. With an empty battery the motor stalls: it mines as slowly as your hand until you charge it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Sneak + right-click:$() switch between 1x1, 3x3 and (with the Area module) 5x5. Wider areas mine a little slower per swing but break many blocks at once; it skips blocks much harder than the one you aim at.$(br2)$(l)Right-click:$() send drops straight to your inventory, or let them fall."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Energy per block is the block's hardness: Efficiency (the enchantment and the module) lowers it. Any Forge Energy charger refills the drill.$(br2)Silent Gear's tips, coatings, grips, bindings and upgrades work on it and show on the model: a tip colours the front of the bit, a coating the rest, and the Wide Plate makes the bit bigger."
+    }
+  ]
+}

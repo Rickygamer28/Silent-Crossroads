@@ -4,6 +4,7 @@ import cy.jdkdigital.productivemetalworks.common.datamap.FuelMap;
 import cy.jdkdigital.productivemetalworks.recipe.ItemMeltingRecipe;
 import io.github.rickygamer28.silentcrossroads.SilentCrossroads;
 import io.github.rickygamer28.silentcrossroads.compat.metalworks.AlloyMelting;
+import io.github.rickygamer28.silentcrossroads.compat.metalworks.GearMelting;
 import io.github.rickygamer28.silentcrossroads.compat.metalworks.MeltingGuard;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.RecipeHolder;
@@ -22,9 +23,15 @@ public abstract class RecipeHelperMixin {
     @Inject(method = "getItemMeltingRecipe", at = @At("HEAD"), cancellable = true, remap = false)
     private static void silentcrossroads$meltAlloyIngots(Level level, ItemStack item, FuelMap fuelData,
                                                      CallbackInfoReturnable<RecipeHolder<ItemMeltingRecipe>> cir) {
-        if (!SilentCrossroads.metalworksLoaded || fuelData == null || !AlloyMelting.isAlloyIngot(item)) return;
+        if (!SilentCrossroads.metalworksLoaded || fuelData == null) return;
         try {
-            cir.setReturnValue(AlloyMelting.recipeFor(level, item, fuelData));
+            if (AlloyMelting.isAlloyIngot(item)) {
+                cir.setReturnValue(AlloyMelting.recipeFor(level, item, fuelData));
+            } else if (GearMelting.isGear(item)) {
+                // old Silent Gear gear melts back into its metals
+                var recipe = GearMelting.recipeFor(level, item, fuelData);
+                if (recipe != null) cir.setReturnValue(recipe);
+            }
         } catch (Exception e) {
             SilentCrossroads.LOGGER.warn("Could not work out how {} melts", item, e);
         }

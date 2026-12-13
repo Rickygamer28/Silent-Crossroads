@@ -1,0 +1,12 @@
+{
+  "name": "The Readout",
+  "icon": "minecraft:clock",
+  "category": "silentcrossroads:drill",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "While you hold a drill, a small readout beside the hotbar shows its area mode, where drops go, the Silk Touch, Fortune, Auto-smelt and Void modules it has, and an energy bar with its charge (red when there's no battery).$(br2)Turn it off with $(l)drill_hud$() in the config."
+    }
+  ]
+}
