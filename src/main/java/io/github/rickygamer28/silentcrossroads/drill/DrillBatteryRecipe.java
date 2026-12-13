@@ -60,7 +60,7 @@ public class DrillBatteryRecipe extends CustomRecipe {
         return stack.getCapability(Capabilities.EnergyStorage.ITEM);
     }
 
-    static int capacityOf(ItemStack stack) {
+    public static int capacityOf(ItemStack stack) {
         IEnergyStorage e = energyOf(stack.copyWithCount(1));
         return e == null ? 0 : e.getMaxEnergyStored();
     }

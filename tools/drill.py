@@ -178,6 +178,13 @@ def main():
     lang = json.load(open(lang_path))
     lang.update({
         f"item.{NS}.drill": "Drill",
+        # Silent Gear names gear and parts "<material> <thing>" from these
+        f"item.{NS}.drill.nameProper": "%s Drill",
+        f"item.{NS}.drill_head.nameProper": "%s Drill Head",
+        f"item.{NS}.drill_body.nameProper": "%s Drill Body",
+        f"tooltip.{NS}.battery.capacity": "Drill battery: holds %s FE",
+        f"tooltip.{NS}.battery.empty": "Drill battery, but it holds no energy yet",
+        f"tooltip.{NS}.battery.draconic": "Install Energy modules in it first",
         f"item.{NS}.drill_head": "Drill Head",
         f"item.{NS}.drill_blueprint": "Drill Blueprint",
         f"item.{NS}.drill_template": "Drill Template",

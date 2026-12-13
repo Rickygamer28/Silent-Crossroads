@@ -2,7 +2,19 @@ package io.github.rickygamer28.silentcrossroads.client;
 
 import io.github.rickygamer28.silentcrossroads.SilentCrossroads;
 import io.github.rickygamer28.silentcrossroads.drill.DrillSetup;
+import com.mojang.blaze3d.vertex.PoseStack;
+import io.github.rickygamer28.silentcrossroads.drill.DrillBatteryRecipe;
+import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.entity.HumanoidArm;
+import net.minecraft.world.item.ItemStack;
+import net.neoforged.neoforge.client.extensions.common.IClientItemExtensions;
+import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
+import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.LivingEntity;
@@ -30,6 +42,44 @@ public final class DrillClient {
     public static void register(IEventBus modBus) {
         modBus.addListener(DrillClient::onClientSetup);
         modBus.addListener(DrillClient::onItemColors);
+        modBus.addListener(DrillClient::onClientExtensions);
+        NeoForge.EVENT_BUS.addListener(DrillClient::onTooltip);
+    }
+
+    /**
+     * First person: the drill is held steady instead of swinging like a pickaxe on every hit, so the spinning bit
+     * stays in view; while it's mining it shakes a little. (Other players still see the arm swing.)
+     */
+    private static void onClientExtensions(RegisterClientExtensionsEvent event) {
+        event.registerItem(new IClientItemExtensions() {
+            @Override
+            public boolean applyForgeHandTransform(PoseStack poseStack, LocalPlayer player, HumanoidArm arm, ItemStack itemInHand,
+                                                   float partialTick, float equipProcess, float swingProcess) {
+                int side = arm == HumanoidArm.RIGHT ? 1 : -1;
+                poseStack.translate(side * 0.56F, -0.52F + equipProcess * -0.6F, -0.72F);   // vanilla's resting place
+                if (mining(player)) {
+                    double t = System.nanoTime() / 1.0e6;
+                    poseStack.translate(0.006 * Math.sin(t * 0.11), 0.006 * Math.sin(t * 0.17), -0.015);
+                }
+                return true;
+            }
+        }, DrillSetup.DRILL.gearItem());
+    }
+
+    /** Items that can power a drill say so, and say how much they hold (a Draconic capacitor holds nothing until it has Energy modules). */
+    private static void onTooltip(ItemTooltipEvent event) {
+        ItemStack stack = event.getItemStack();
+        if (stack.isEmpty() || !stack.is(DrillBatteryRecipe.BATTERIES)) return;
+        int capacity = DrillBatteryRecipe.capacityOf(stack);
+        if (capacity > 0) {
+            event.getToolTip().add(Component.translatable("tooltip.silentcrossroads.battery.capacity",
+                    String.format("%,d", capacity)).withStyle(ChatFormatting.GRAY));
+        } else {
+            event.getToolTip().add(Component.translatable("tooltip.silentcrossroads.battery.empty").withStyle(ChatFormatting.RED));
+            if ("draconicevolution".equals(BuiltInRegistries.ITEM.getKey(stack.getItem()).getNamespace())) {
+                event.getToolTip().add(Component.translatable("tooltip.silentcrossroads.battery.draconic").withStyle(ChatFormatting.GRAY));
+            }
+        }
     }
 
     /**
