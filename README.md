@@ -252,6 +252,69 @@ Mod-made metal rods (Allthemodium, Gobber, Immersive Mechanical and others) also
 
 Every metal and gem's **tool rod** and **tip** carry traits too: a rod gets the material's first tool trait and a tip its first two, one level below the material's own (Unbreakable never goes on a rod or tip).
 
+### Alloy set bonuses
+
+A full set of armor (all four pieces) whose plates are made of the same Crossroads alloy gets that alloy's **set bonus**. It's put together from **halves**: every metal in an alloy brings one, themed on what that metal is known for, so Hellforged Steel (Fiery + Ignitium) sets attackers on fire and Spirit Steel (Soul Stained Steel + Dark Steel) soaks a hit and hardens you. A half's level is the alloy's stage: I for iron tier and below, II diamond, III netherite, IV past netherite. Two metals with the same half merge into one, a level higher (at most V). The armor's tooltip shows the set bonus and how many pieces of it you're wearing, and each alloy's guide page lists it.
+
+Set bonuses aren't traits: they never take one of the alloy's trait slots (`set_bonuses` in the config turns them off). The alloys' old hand-picked set traits (Frostforged, Draconic Ward, Knight's Bulwark, Ender Wings) gave way to them, which freed a trait slot on nine alloys. Made by `tools/bonuses.py`.
+
+| Half | Brought by | Level I | Level V |
+|---|---|---|---|
+| Ember | Blazegold, Blazing Crystal, Dawnstone, Fiery, Fire Dragonsteel, Ignitium, Nether Gobber, Nichrome, Pyrium | Attackers burn for 3 s | Attackers burn for 7 s |
+| Frost | Froststeel, Ice Dragonsteel | Attackers get Slowness I for 3 s | Attackers get Slowness III for 3 s |
+| Soulguard | Soul Stained Steel, Soularium, Spirit Attuned Gem | Once every 30 s, a hit on you is cut by 50% | Once every 30 s, a hit on you is cut by 90% |
+| Void | Arcanus Dark Matter, Charged Void Metal, Void Metal | Attackers get Wither I for 3 s | Attackers get Wither II for 3 s |
+| Hallowed | Arcane Silver, Elementium, Hallowed Gold, Ichorium | Regeneration I below half health; +5% damage to undead | Regeneration II below half health; +25% damage to undead |
+| Storm | Charged Certus Quartz, Lightning Dragonsteel, Nitro Crystal | 5% chance to strike attackers with lightning (8 s cooldown) | 25% chance to strike attackers with lightning (8 s cooldown) |
+| Charged | Empowered Restonia Crystal, Energite, Energized Steel, Fluxite, Pulsating Crystal, Spirited Crystal, Vibrant Alloy | Speed I | Speed II |
+| Arcane | Arcane Crystal, Arcane Gold, Arcane Ingot, Mana Diamond, Mithminite, Mithril, Mithrillium, Salis Metal, Source Gem, Thaumium | 10% less magic damage | 50% less magic damage |
+| Verdant | Gaia Spirit Ingot, Manasteel, Prudentium, Steeleaf, Terrasteel | Each piece repairs 1 durability every 7 s | Each piece repairs 1 durability every 3 s |
+| Skyborne | Celestigem, Gravitite, Zanite | 25% less fall damage | 100% less fall damage |
+| Starlit | Celestial Crystal, Dream Metal, Infinity, Moonstone Shard, Rock Crystal, Starmetal | Night Vision | Night Vision and Luck IV |
+| Chrono | Amber, Ancient Metal, Artronic Gold, Forgotten Metal, Prescient Crystal, Time Crystal, Zeiton, Zeiton Steel | 4% chance to dodge a hit | 20% chance to dodge a hit |
+| Fortune | Cthonic Gold, Deorum, Empowered Emeradic Crystal, Perfect Buddysteel, Prosperity | Luck I | Luck V |
+| Dragonhide | Awakened Draconium, Draconium, Red Geode | 15% less fire and explosion damage | 75% less fire and explosion damage |
+| Bulwark | Allthemodium, Andesite Alloy, Bedrockium, Dark Steel, Duratium, Dwarven Mithril, Ferricore, Knightmetal, Obsidiansteel, Wrought Iron | 3% less damage from everything | 15% less damage from everything |
+| Chaos | Chaos Heart, Cinnabar, Primordial Pearl, Randomium | 10% chance to give attackers a random bad effect for 4 s | 50% chance to give attackers a random bad effect for 4 s |
+| Dense Matter | Dark Matter, Dwarf Star Alloy, Ianthium, Neutronium, Red Matter, Unobtainium, Violet Matter | Reflects 10% of the damage you take back at the attacker | Reflects 50% of the damage you take back at the attacker |
+| Bloodthirst | Cursium, Demon Metal, Malignant Pewter | Your melee hits heal you for 3% of their damage | Your melee hits heal you for 15% of their damage |
+| Ender | End Gobber, End Steel, Enderite, Iesnium, Purple Geode | 15% chance for projectiles to pass through you | 60% chance for projectiles to pass through you |
+| Nightstalker | Black Quartz, Dark Gem, Eclipse Alloy, Ghost Ingot, Shadow Gem, Utherium | +8% damage at night | +40% damage at night |
+| Overclock | Certus Quartz, Chrome, Fluix, Iridium, Quartz Enriched Copper, Quartz Enriched Iron | Haste I | Haste II |
+| Bounce | Pink Slime | Jump Boost I; 15% less fall damage | Jump Boost II; 75% less fall damage |
+| Warborn | Awakened Supremium, Crystal Matrix, Imperium, Insanium, Supremium, Unobtainium-Vibranium Alloy, Vibranium | +5% damage dealt | +25% damage dealt |
+
+### Trait combos
+
+Two particular traits on one piece of gear unlock a **combo**: an extra effect no material carries. The traits can come from any of the gear's parts (head, rod, tip, coating, grip, binding...), so combos reward mixing materials. Weapon combos work while the gear is in your main hand; armor combos work for every piece that has them, a quarter of the full effect per piece (potion effects need two pieces). Combos aren't traits, so they don't count toward any trait budget. The gear's tooltip shows its combos (`trait_combos` in the config turns them off).
+
+| Combo | Traits | Where | Effect |
+|---|---|---|---|
+| Thermal Shock | Fiery + Chilled | weapon or tool | +25% damage to burning targets, and hits slow them |
+| Holy Fire | Holy + Fiery | weapon or tool | +20% damage to undead |
+| Shatter | Crushing + Jagged | weapon or tool | Hits weaken the target |
+| Lucky Edge | Lucky + Sharp | weapon or tool | 10% chance for a hit to deal double damage |
+| Rot | Withering + Cursed | weapon or tool | Hits give Wither II |
+| Overdrive | Accelerate + Light | weapon or tool | Haste while held |
+| Starfall | Stellar + Moonwalker | weapon or tool | +20% damage at night |
+| Viper | Venom + Jagged | weapon or tool | Hits give Poison II |
+| Bloodlust | Mighty + Jagged | weapon or tool | Hits heal you for 5% of their damage |
+| Heavy Blow | Mighty + Crushing | weapon or tool | +15% damage to targets at full health |
+| Molten Shell | Fiery + Flame Ward | armor | Attackers burn (4 s with four pieces) |
+| Hoarfrost | Chilled + Snow Walker | armor | Attackers are slowed |
+| Fortress | Adamant + Bastion | armor | Up to 12% less damage from everything |
+| Living Metal | Renew + Organic | armor | Repairs 1 durability every 4 s |
+| Starsight | Stellar + Kitty Vision | armor | Night Vision (with two or more pieces) |
+| Sanctuary | Holy + Brilliant | armor | Regeneration below half health (with two or more pieces) |
+| Prism Ward | Refractive + Lustrous | armor | Reflects up to 20% of the damage you take |
+| Null Field | Void Ward + Refractive | armor | Up to 30% less magic damage |
+
+### Alloy blocks, armor and discovery
+
+- **Blocks:** nine alloy ingots make a **Block of** the alloy (and it crafts back into nine). With Productive Metalworks it melts in the Foundry into 810 mB of the molten alloy, and molten Crossroads alloy casts into the block in a **casting basin**. The block textures flow through the alloy's metals like its ingot.
+- **Armor colours:** worn armor made of a Crossroads alloy shows the alloy's colours flowing across it, through every one of its metals, instead of one flat colour. The texture is Silent Gear's own armor texture, recoloured on your computer while the game runs (nothing of Silent Gear's is copied into this mod).
+- **Discovery:** each alloy has its own page in the Silent Crossroads Guide, locked until you've held all of its metals. A **Crossroads Alloys** advancement tab fills in as you discover them (with a toast for each), and the page shows what the alloy is made of, its stats and its set bonus.
+
 ### In the Foundry (with Productive Metalworks)
 
 Every metal and gem material above, plus Fiery, Ironwood, Knightmetal, Steeleaf, Ignitium, Witherite and Ender IO's Redstone Alloy, melts in the Foundry and casts back: metals into ingots (ingot cast), nuggets and blocks, gems and crystals into gems (gem cast, 100 mB a gem, like Productive Metalworks' diamond) and blocks. With Silent Gear Metalworks installed, all of their parts (heads, rods, tips...) are cast like Silent Gear's own metals, and all of them can go into the Gear Forge. Mob drops, furs, fibres and other organic materials stay on the crafting table.
@@ -280,13 +343,13 @@ Traits that work in any pack (generic versions of mod traits): Second Wind, Stea
 
 Jewelry: rings and bracelets only run traits that tick or change stats, so ring settings only carry those (`works_on_jewelry` in `tools/traits.py` filters them, and every effect-while-worn trait also applies to jewelry). Gems whose traits only work on tools or armor carry them on a tip or coating instead.
 
-Other traits: Soulbound (the item stays with you when you die), Replant (harvesting a grown crop replants it), Radiation Shield (armor counts as Mekanism hazmat gear, 25% of a full suit per level), Wrench (sneak-right-click rotates a block), Spellbound (hits cast the Ars Nouveau spell book or parchment in your offhand) Dragon Strike (fire, ice or lightning breath on a hit every 4 seconds, on the dragonsteels and their alloys), Lich, Hydra and Snow Queen Bane (each on drops from the Twilight boss before), Mirrored (immune to the Gorgon's stare and the Cockatrice's Wither), Trophy Hunter (bosses may drop an extra drop), Bonded (gear grows stronger the more you use it) and full-set bonuses for the Dragonsteels, Knightmetal, End Gobber, Awakened Draconium, Red Matter and Frostforged Steel.
+Other traits: Soulbound (the item stays with you when you die), Replant (harvesting a grown crop replants it), Radiation Shield (armor counts as Mekanism hazmat gear, 25% of a full suit per level), Wrench (sneak-right-click rotates a block), Spellbound (hits cast the Ars Nouveau spell book or parchment in your offhand) Dragon Strike (fire, ice or lightning breath on a hit every 4 seconds, on the dragonsteels and their alloys), Lich, Hydra and Snow Queen Bane (each on drops from the Twilight boss before), Mirrored (immune to the Gorgon's stare and the Cockatrice's Wither), Trophy Hunter (bosses may drop an extra drop), Bonded (gear grows stronger the more you use it) and full-set bonuses for the Dragonsteels, Knightmetal, End Gobber, Awakened Draconium and Red Matter (Crossroads alloys have their own set bonuses instead, see above).
 
 To change traits, edit `tools/traits.py` and run `tools/generate_all.sh`, which rebuilds every generated material, trait and tag.
 
 ### Config
 
-`serverconfig/silentcrossroads-server.toml` in each world (also in the Mods list's config screen while in a world): disable any trait by id, multiply energy capacity and costs, damage bonuses, damage reduction, repair speed, kill and harvest rewards and cooldowns, turn off teleports, area mining, ME/RS links, Ender Pocket or Time Warp, set how fast add-on area tools mine, and show or hide unavailable materials in the material book. Changes apply without a restart.
+`serverconfig/silentcrossroads-server.toml` in each world (also in the Mods list's config screen while in a world): disable any trait by id, multiply energy capacity and costs, damage bonuses, damage reduction, repair speed, kill and harvest rewards and cooldowns, turn off teleports, area mining, ME/RS links, Ender Pocket or Time Warp, turn alloy set bonuses or trait combos off, set how fast add-on area tools mine, and show or hide unavailable materials in the material book. Changes apply without a restart.
 
 Most of these materials are ported from [SilentCompat](https://github.com/dragoni7/Silent-Compat) by dragoni7 (MIT), converted to Silent Gear 1.21 and rebalanced. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
@@ -389,7 +452,7 @@ A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything 
 
 ### Guide and advancements
 
-With **Patchouli** installed, craft a book with an iron ingot to get the **Silent Crossroads Guide** (it's also in the creative tab). It covers the materials, energy traits, settings, the Crossroads alloys, building and using the Gear Forge, melting and repairing gear, the drill (parts, batteries, modules and readout), and the add-on casts and weapons; pages for mods you don't have stay hidden. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill.
+With **Patchouli** installed, craft a book with an iron ingot to get the **Silent Crossroads Guide** (it's also in the creative tab). It covers the materials, energy traits, settings, the Crossroads alloys, building and using the Gear Forge, melting and repairing gear, the drill (parts, batteries, modules and readout), and the add-on casts and weapons; pages for mods you don't have stay hidden. Each Crossroads alloy has its own page, locked until you've held all of its metals. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill, and a Crossroads Alloys tab fills in as you discover alloys.
 
 Planned ideas for later versions are in [ROADMAP.md](ROADMAP.md).
 

@@ -113,6 +113,11 @@ public final class BonusEngine {
         return out;
     }
 
+    /** How many bonus effects are on for this entity (the server self-test, BonusCheck). */
+    static int activeCount(LivingEntity entity) {
+        return active(entity).size();
+    }
+
     private static Set<ResourceLocation> traitIds(ItemStack stack) {
         if (stack.isEmpty() || !GearHelper.isGear(stack)) return Set.of();
         List<TraitInstance> traits = TraitHelper.getTraits(stack);
