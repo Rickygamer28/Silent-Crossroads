@@ -300,6 +300,10 @@
     {
       "id": "silentcrossroads:drill_head_cast",
       "required": false
+    },
+    {
+      "id": "silentcrossroads:drill_body_cast",
+      "required": false
     }
   ]
 }

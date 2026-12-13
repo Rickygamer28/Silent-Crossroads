@@ -43,7 +43,7 @@ public class DrillBatteryRecipe extends CustomRecipe {
             if (s.getItem() instanceof DrillItem) {
                 if (!drill.isEmpty()) return null;
                 drill = s;
-            } else if (s.is(BATTERIES) && capacityOf(s) > 0) {
+            } else if (isBattery(s)) {
                 if (!battery.isEmpty()) return null;
                 battery = s;
             } else {
@@ -81,7 +81,17 @@ public class DrillBatteryRecipe extends CustomRecipe {
             drill.set(ModComponents.ENERGY.get(), Math.min(drill.getOrDefault(ModComponents.ENERGY.get(), 0), GearEnergy.capacity(drill)));
             return drill;
         }
-        ItemStack battery = f.battery().copyWithCount(1);
+        return withBattery(drill, f.battery());
+    }
+
+    /** True for an item that can power a drill: in the drill_batteries tag and holding Forge Energy. */
+    public static boolean isBattery(ItemStack stack) {
+        return !stack.isEmpty() && stack.is(BATTERIES) && capacityOf(stack) > 0;
+    }
+
+    /** The drill with this battery in it: it holds what the battery holds and takes its charge. */
+    public static ItemStack withBattery(ItemStack drill, ItemStack batteryStack) {
+        ItemStack battery = batteryStack.copyWithCount(1);
         IEnergyStorage e = energyOf(battery);
         int capacity = e == null ? 0 : e.getMaxEnergyStored();
         int stored = e == null ? 0 : e.getEnergyStored();

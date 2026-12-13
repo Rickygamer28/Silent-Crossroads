@@ -181,6 +181,68 @@ def head_icon():
     return head, bp
 
 
+BODY_ICON = [
+    "................",
+    "................",
+    "..OOOOOOOO......",
+    ".O11111111O.....",
+    ".O12222222OO....",
+    ".O2v2v2v22OO....",
+    ".O22222222O.....",
+    ".O33333333O.....",
+    "..OO3333OO......",
+    "....O333O.......",
+    "....O333O.......",
+    "....O3t3O.......",
+    "...O33333O......",
+    "...OOOOOOO......",
+    "................",
+    "................",
+]
+
+
+def body_icons():
+    """The Drill Body item (greyscale, tinted by its material) and its blueprint outline."""
+    tones = {"O": 50, "1": 238, "2": 205, "3": 165, "v": 70, "t": 60}
+    icon, bp = Image.new("RGBA", (16, 16)), Image.new("RGBA", (16, 16))
+    for y, row in enumerate(BODY_ICON):
+        for x, c in enumerate(row):
+            if c in tones:
+                v = tones[c]
+                icon.putpixel((x, y), (v, v, v, 255))
+                if c == "O" or c in "vt":
+                    bp.putpixel((x, y), (255, 255, 255, 255))
+    return icon, bp
+
+
+def module_icon(symbol, color):
+    """A drill module: a dark circuit board with gold pins and a coloured symbol."""
+    im = Image.new("RGBA", (16, 16))
+    for y in range(3, 13):
+        for x in range(2, 14):
+            edge = x in (2, 13) or y in (3, 12)
+            v = (30, 32, 36) if edge else ((52, 58, 56) if (x + y) % 5 else (60, 68, 64))
+            im.putpixel((x, y), v + (255,))
+    for x in range(4, 13, 2):                      # gold pins
+        im.putpixel((x, 13), (220, 180, 60, 255))
+        im.putpixel((x, 2), (220, 180, 60, 255))
+    for (x, y) in symbol:
+        im.putpixel((x, y), color + (255,))
+    return im
+
+
+MODULE_ICONS = {
+    "speed": ([(5, 5), (6, 6), (7, 7), (6, 8), (5, 9), (8, 5), (9, 6), (10, 7), (9, 8), (8, 9)], (250, 220, 60)),
+    "efficiency": ([(9, 5), (10, 5), (7, 6), (8, 6), (9, 6), (10, 6), (6, 7), (7, 7), (8, 7), (10, 7), (6, 8), (7, 8),
+                    (9, 8), (6, 9), (8, 9), (5, 10)], (90, 230, 110)),   # a leaf
+    "area": ([(x, y) for x in (5, 7, 9) for y in (5, 7, 9)] + [(x, y) for x in (6, 8, 10) for y in (6, 8, 10)][:0],
+             (80, 170, 250)),
+    "capacity": ([(x, y) for x in range(5, 11) for y in (5, 10)] + [(5, y) for y in range(5, 11)]
+                 + [(10, y) for y in range(5, 11)] + [(11, 7), (11, 8)] + [(x, y) for x in range(6, 9) for y in range(6, 10)],
+                 (235, 70, 60)),
+}
+
+
 def main():
     os.makedirs(os.path.join(TEX, "drill"), exist_ok=True)
     for old in os.listdir(os.path.join(TEX, "drill")):
@@ -190,6 +252,11 @@ def main():
     head, bp = head_icon()
     head.save(os.path.join(TEX, "drill", "head.png"))
     bp.save(os.path.join(TEX, "blueprint_drill.png"))
+    icon, body_bp = body_icons()
+    icon.save(os.path.join(TEX, "drill", "body_icon.png"))
+    body_bp.save(os.path.join(TEX, "blueprint_drill_body.png"))
+    for name, (symbol, color) in MODULE_ICONS.items():
+        module_icon(symbol, color).save(os.path.join(TEX, "drill", f"module_{name}.png"))
     # the spinning bit: drill_base holds the textures and display, drill.json the still model plus an override per
     # frame of the silentcrossroads:spin property (DrillClient.java), each frame turning the bit 22.5 degrees further
     models = os.path.join(RES, "models", "item")

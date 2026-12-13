@@ -1,0 +1,65 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mekanism:advanced_control_circuit",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_control_circuit",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_control_circuit",
+      "required": false
+    },
+    {
+      "id": "powah:capacitor_hardened",
+      "required": false
+    },
+    {
+      "id": "powah:capacitor_blazing",
+      "required": false
+    },
+    {
+      "id": "powah:capacitor_niotic",
+      "required": false
+    },
+    {
+      "id": "enderio:double_layer_capacitor",
+      "required": false
+    },
+    {
+      "id": "enderio:octadic_capacitor",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:advanced_coil",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:component_electronic_adv",
+      "required": false
+    },
+    {
+      "id": "ae2:engineering_processor",
+      "required": false
+    },
+    {
+      "id": "ae2:calculation_processor",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:advanced_processor",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:wyvern_core",
+      "required": false
+    },
+    {
+      "id": "minecraft:diamond_block",
+      "required": false
+    }
+  ]
+}

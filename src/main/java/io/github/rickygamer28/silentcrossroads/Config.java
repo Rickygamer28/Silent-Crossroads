@@ -40,6 +40,9 @@ public final class Config {
             .comment("Multiplies self-recharge (Pulse).")
             .defineInRange("recharge_multiplier", 1.0, 0.0, 100.0);
 
+    public static final ModConfigSpec.DoubleValue DRILL_SPEED = BUILDER
+            .comment("How much faster a powered drill mines than a pickaxe of the same head material (before Speed modules).")
+            .defineInRange("drill_speed_multiplier", 1.5, 0.1, 10.0);
     public static final ModConfigSpec.DoubleValue DRILL_ENERGY = BUILDER
             .comment("Forge Energy a drill spends per block, times (1 + the block's hardness); Efficiency lowers it 15% a level.")
             .defineInRange("drill_energy_per_block", 40.0, 0.0, 100000.0);

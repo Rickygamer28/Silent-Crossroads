@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "silentgear:blueprints/drill_body",
+  "key": {
+    "#": {
+      "tag": "silentgear:blueprint_paper"
+    },
+    "/": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "#/#",
+    "###",
+    "#/#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:drill_body_blueprint"
+  }
+}

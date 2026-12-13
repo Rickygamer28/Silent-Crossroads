@@ -2,9 +2,12 @@
 
 - the drill head: a blueprint (or template) and four main materials, like Silent Gear's other heads; Silent Gear
   Metalworks casts it too (tools/casts.py adds the Drill Head Cast) and the Gear Forge makes it from a blueprint
-- the drill: a drill head and a rod (the rod is its body and grip), or the quick recipe with the blueprint
-- the battery: a drill plus any item in silentcrossroads:drill_batteries (Forge Energy items and blocks of the mods
-  Silent Crossroads supports); a drill alone gives its battery back
+- the drill body: its blueprint (or template) and two of any rod material; it's the drill's rod-type part
+- the drill, shapeless: a drill head, a drill body and a battery (any item in silentcrossroads:drill_batteries: Forge
+  Energy items and blocks of the mods Silent Crossroads supports); a drill and a battery swaps it, a drill alone gives
+  its battery back
+- upgrade modules (speed, efficiency, area, capacity): iron round a tech component of a supported mod; a drill and a
+  module crafted together installs it
 - tips, coatings and upgrades go on in the smithing table as on Silent Gear's tools; salvaging takes it apart
 
 Run: python3 tools/drill.py
@@ -41,6 +44,38 @@ def write(path, obj):
         f.write("\n")
 
 
+BODY_MATERIALS = 2
+
+# tech components of the supported mods (read from their jars) that go in the middle of a module
+CORES = ["mekanism:basic_control_circuit", "powah:capacitor_basic", "enderio:basic_capacitor",
+         "actuallyadditions:basic_coil", "immersiveengineering:component_electronic", "ae2:logic_processor",
+         "refinedstorage:basic_processor", "draconicevolution:draconium_core", "oritech:processing_unit",
+         "fluxnetworks:flux_core", "minecraft:redstone_block"]
+ADVANCED_CORES = ["mekanism:advanced_control_circuit", "mekanism:elite_control_circuit",
+                  "mekanism:ultimate_control_circuit", "powah:capacitor_hardened", "powah:capacitor_blazing",
+                  "powah:capacitor_niotic", "enderio:double_layer_capacitor", "enderio:octadic_capacitor",
+                  "actuallyadditions:advanced_coil", "immersiveengineering:component_electronic_adv",
+                  "ae2:engineering_processor", "ae2:calculation_processor", "refinedstorage:advanced_processor",
+                  "draconicevolution:wyvern_core", "minecraft:diamond_block"]
+_I = {"tag": "c:ingots/iron"}
+_CORE = {"tag": f"{NS}:drill_module_cores"}
+MODULES = {
+    "speed": (["IRI", "SCS", "IRI"], {"I": _I, "R": {"tag": "c:dusts/redstone"}, "S": {"item": "minecraft:sugar"}, "C": _CORE}),
+    "efficiency": (["IGI", "LCL", "IGI"], {"I": _I, "G": {"tag": "c:dusts/glowstone"}, "L": {"tag": "c:gems/lapis"}, "C": _CORE}),
+    "capacity": (["IRI", "QCQ", "IRI"], {"I": _I, "R": {"tag": "c:dusts/redstone"}, "Q": {"tag": "c:gems/quartz"}, "C": _CORE}),
+    "area": (["IPI", "DCD", "IPI"], {"I": _I, "P": {"item": "minecraft:piston"}, "D": {"tag": "c:gems/diamond"},
+                                    "C": {"tag": f"{NS}:drill_module_advanced_cores"}}),
+}
+
+
+def body_material():
+    return {"type": f"{SG}:material", "gear_type": f"{NS}:drill", "part_type": f"{SG}:rod"}
+
+
+def body_blueprint():
+    return {"type": f"{SG}:blueprint", "gear_type": f"{NS}:drill", "part_type": f"{SG}:rod"}
+
+
 def material():
     return {"type": f"{SG}:material", "gear_type": f"{NS}:drill", "part_type": f"{SG}:main"}
 
@@ -54,14 +89,30 @@ def main():
     write(f"{r}/drill_head.json", {"type": f"{SG}:compound_part", "category": "equipment",
                                    "ingredients": [blueprint()] + [material()] * HEAD_MATERIALS,
                                    "result": {"count": 1, "id": f"{NS}:drill_head"}})
-    write(f"{r}/drill.json", {"type": f"{SG}:gear_crafting", "category": "equipment",
-                              "ingredients": [{"item": f"{NS}:drill_head"},
-                                              {"type": f"{SG}:part_type", "part_type": f"{SG}:rod"}],
-                              "result": {"count": 1, "id": f"{NS}:drill"}})
-    write(f"{r}/drill_quick.json", {"type": f"{SG}:gear_crafting", "category": "equipment",
-                                    "ingredients": [blueprint()] + [material()] * HEAD_MATERIALS
-                                                   + [{"type": f"{SG}:part_type", "part_type": f"{SG}:rod"}],
-                                    "result": {"count": 1, "id": f"{NS}:drill"}})
+    for stale in ("drill.json", "drill_quick.json"):   # the old head + rod recipes: a battery is needed now
+        if os.path.exists(os.path.join(ROOT, r, stale)):
+            os.remove(os.path.join(ROOT, r, stale))
+    write(f"{r}/drill_assembly.json", {"type": f"{NS}:drill_assembly", "category": "equipment"})
+    write(f"{r}/drill_module.json", {"type": f"{NS}:drill_module", "category": "equipment"})
+    # the drill body: its blueprint and two of any rod material (it's a rod-type part of the drill)
+    write(f"{r}/drill_body.json", {"type": f"{SG}:compound_part", "category": "equipment",
+                                   "ingredients": [body_blueprint()] + [body_material()] * BODY_MATERIALS,
+                                   "result": {"count": 1, "id": f"{NS}:drill_body"}})
+    for kind, tag in (("blueprint", f"{SG}:blueprint_paper"), ("template", f"{SG}:template_boards")):
+        write(f"{r}/drill_body_{kind}.json", {"type": "minecraft:crafting_shaped", "category": "misc",
+                                              "group": f"{SG}:blueprints/drill_body",
+                                              "key": {"#": {"tag": tag}, "/": {"tag": "c:rods/wooden"}},
+                                              "pattern": ["#/#", "###", "#/#"],
+                                              "result": {"count": 1, "id": f"{NS}:drill_body_{kind}"}})
+    # upgrade modules: iron round a tech component of any supported mod (vanilla fallbacks in the tags)
+    write(f"data/{NS}/tags/item/drill_module_cores.json",
+          {"replace": False, "values": [{"id": i, "required": False} for i in CORES]})
+    write(f"data/{NS}/tags/item/drill_module_advanced_cores.json",
+          {"replace": False, "values": [{"id": i, "required": False} for i in ADVANCED_CORES]})
+    for module, (pattern, key) in MODULES.items():
+        write(f"{r}/drill_module_{module}.json", {"type": "minecraft:crafting_shaped", "category": "equipment",
+                                                  "key": key, "pattern": pattern,
+                                                  "result": {"count": 1, "id": f"{NS}:drill_module_{module}"}})
     for kind, tag in (("blueprint", f"{SG}:blueprint_paper"), ("template", f"{SG}:template_boards")):
         write(f"{r}/drill_{kind}.json", {"type": "minecraft:crafting_shaped", "category": "misc",
                                          "group": f"{SG}:blueprints/drill",
@@ -79,6 +130,20 @@ def main():
                                       "gear": {"id": f"{NS}:drill"}, "template": {"item": "minecraft:stick"}})
     write(f"{r}/drill_salvaging.json", {"type": f"{SG}:salvaging/gear", "ingredient": {"item": f"{NS}:drill"}})
 
+    # Silent Gear part definitions: the head is the drill's main part, the body its rod
+    write(f"data/{NS}/silentgear_parts/drill_head.json", {
+        "type": f"{SG}:core", "crafting": {"can_salvage": True, "gear_type_blacklist": [],
+                                           "ingredient": {"item": f"{NS}:drill_head"}},
+        "display": {"name": {"translate": f"item.{NS}.drill_head"}, "name_prefix": ""},
+        "gear_type": f"{NS}:drill", "part_type": f"{SG}:main",
+        "properties": {"attack_damage": {"operation": "ADD", "value": 1.0},
+                       "attack_speed": {"operation": "ADD", "value": 1.2}, "repair_efficiency": 1.0}})
+    write(f"data/{NS}/silentgear_parts/drill_body.json", {
+        "type": f"{SG}:core", "crafting": {"can_salvage": True, "gear_type_blacklist": [],
+                                           "ingredient": {"item": f"{NS}:drill_body"}},
+        "display": {"name": {"translate": f"item.{NS}.drill_body"}, "name_prefix": ""},
+        "gear_type": f"{NS}:drill", "part_type": f"{SG}:rod", "properties": {}})
+
     # what it mines, what it is, what can power it
     write(f"data/{NS}/tags/block/mineable/drill.json",
           {"replace": False, "values": ["#minecraft:mineable/pickaxe", "#minecraft:mineable/shovel"]})
@@ -94,6 +159,15 @@ def main():
     # the drill's own model is 3D, made by tools/art/drill_art.py
     write(f"{m}/drill_head.json", {"parent": "minecraft:item/generated",
                                    "textures": {"layer0": f"{NS}:item/drill/head", "layer1": f"{SG}:item/part_marker"}})
+    write(f"{m}/drill_body.json", {"parent": "minecraft:item/generated",
+                                   "textures": {"layer0": f"{NS}:item/drill/body_icon", "layer1": f"{SG}:item/part_marker"}})
+    for kind in ("blueprint", "template"):
+        write(f"{m}/drill_body_{kind}.json", {"parent": "minecraft:item/generated",
+                                              "textures": {"layer0": f"{SG}:item/{kind}",
+                                                           "layer1": f"{NS}:item/blueprint_drill_body"}})
+    for module in MODULES:
+        write(f"{m}/drill_module_{module}.json", {"parent": "minecraft:item/generated",
+                                                   "textures": {"layer0": f"{NS}:item/drill/module_{module}"}})
     for kind in ("blueprint", "template"):
         write(f"{m}/drill_{kind}.json", {"parent": "minecraft:item/generated",
                                          "textures": {"layer0": f"{SG}:item/{kind}", "layer1": f"{NS}:item/blueprint_drill"}})
@@ -108,6 +182,25 @@ def main():
         f"gearType.{NS}.drill": "Drill",
         f"tooltip.{NS}.drill.battery": "Battery: %s",
         f"tooltip.{NS}.drill.no_battery": "No battery: craft it with a battery (Mekanism, Draconic Evolution, Powah...)",
+        f"item.{NS}.drill_body": "Drill Body",
+        f"item.{NS}.drill_body_blueprint": "Drill Body Blueprint",
+        f"item.{NS}.drill_body_template": "Drill Body Template",
+        f"item.{NS}.drill_module_speed": "Drill Speed Module",
+        f"item.{NS}.drill_module_efficiency": "Drill Efficiency Module",
+        f"item.{NS}.drill_module_area": "Drill Area Module",
+        f"item.{NS}.drill_module_capacity": "Drill Capacity Module",
+        f"item.{NS}.drill_module_speed.desc": "+25% mining speed per level",
+        f"item.{NS}.drill_module_efficiency.desc": "20% less energy per block per level",
+        f"item.{NS}.drill_module_area.desc": "Unlocks 5x5 area mining",
+        f"item.{NS}.drill_module_capacity.desc": "Holds 50% more energy than its battery per level",
+        f"tooltip.{NS}.drill_module.max": "Up to level %s",
+        f"tooltip.{NS}.drill_module.how": "Craft it together with a drill to install it",
+        f"tooltip.{NS}.drill.area": "Area: %sx%s (sneak + right-click to change)",
+        f"tooltip.{NS}.drill.collect_on": "Drops go to your inventory (right-click to turn off)",
+        f"tooltip.{NS}.drill.collect_off": "Drops fall on the ground (right-click to send them to your inventory)",
+        f"tooltip.{NS}.drill.module": "%s %s/%s",
+        f"message.{NS}.drill.collect_on": "Drill: drops go straight to your inventory",
+        f"message.{NS}.drill.collect_off": "Drill: drops fall on the ground",
     })
     with open(lang_path, "w") as f:
         json.dump(lang, f, indent=2)

@@ -27,6 +27,8 @@ public final class GearEnergy {
         long traits = (long) Math.max(0, total * Config.get(Config.ENERGY_CAPACITY));
         // a drill also holds what its battery holds
         long battery = stack.getOrDefault(ModComponents.DRILL_CAPACITY.get(), 0);
+        // the drill's Capacity module: 50% more a level
+        battery = Math.round(battery * (1 + 0.5 * io.github.rickygamer28.silentcrossroads.drill.DrillModule.CAPACITY.level(stack)));
         return (int) Math.min(Integer.MAX_VALUE, traits + battery);
     }
 

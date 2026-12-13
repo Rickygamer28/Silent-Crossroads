@@ -37,6 +37,17 @@ public final class ModComponents {
             COMPONENTS.registerComponentType("drill_capacity",
                     b -> b.persistent(Codec.INT).networkSynchronized(ByteBufCodecs.VAR_INT));
 
+    /** Upgrade modules put in a drill, by module name (speed, efficiency, area, capacity) to level. */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<java.util.Map<String, Integer>>> DRILL_MODULES =
+            COMPONENTS.registerComponentType("drill_modules",
+                    b -> b.persistent(Codec.unboundedMap(Codec.STRING, Codec.INT))
+                            .networkSynchronized(ByteBufCodecs.<io.netty.buffer.ByteBuf, String, Integer, java.util.Map<String, Integer>>map(
+                                    java.util.HashMap::new, ByteBufCodecs.STRING_UTF8, ByteBufCodecs.VAR_INT)));
+    /** Whether a drill puts what it mines straight into its user's inventory. */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<Boolean>> DRILL_COLLECT =
+            COMPONENTS.registerComponentType("drill_collect",
+                    b -> b.persistent(Codec.BOOL).networkSynchronized(ByteBufCodecs.BOOL));
+
     private ModComponents() {}
 
     public static void register(IEventBus modBus) {

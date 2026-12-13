@@ -325,12 +325,27 @@ Make a cast by pouring 360 mB of molten steel over the part on a casting table (
 
 ### Drill
 
-A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything a pickaxe or a shovel can. It has a detailed 3D model of a cordless drill (vented housing, torque collar, chuck, a long twist bit, rubber grip, trigger, work light, battery pack with charge gauge): the housing and grip take the rod material's colour and the bit the head material's. While you mine with it, the bit spins.
+A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything a pickaxe or a shovel can, faster, on battery power. It has a detailed 3D model of a cordless drill (vented housing, torque collar, chuck, a long twist bit, rubber grip, trigger, work light, battery pack with charge gauge); the housing and grip take the body's material colour and the bit the head's. While you mine with it, the bit spins.
 
-- **Drill Head:** a Drill Blueprint (or Template; it shows the drill head) and four of any main material, like Silent Gear's other heads. The material sets the harvest tier, mining speed and damage. With Silent Gear Metalworks it's also cast: make a **Drill Head Cast** by pouring 360 mB of molten steel over a drill head, then pour any castable metal or gem into it. The Gear Forge makes it from a blueprint too.
-- **Drill:** a drill head and a rod (the rod is the body and grip, and colours it), or the blueprint, four materials and a rod in one go. Tips, coatings and upgrades go on in the smithing table as on Silent Gear's tools.
-- **Battery:** craft the drill with any battery item or block of the mods Silent Crossroads supports: Mekanism energy tablets and energy cubes, Draconic Evolution capacitors, Powah batteries and energy cells, Actually Additions batteries, Ender IO capacitor banks, Oritech batteries, Immersive Engineering capacitors, Flux Networks flux storages, Allthemodium capacitors (tag `silentcrossroads:drill_batteries`). The drill then holds what the battery holds and takes its charge. Craft it with another battery to swap (the old one comes back, with the drill's charge in it); craft the drill on its own to take the battery out. Any FE charger refills it.
-- **Energy:** each block costs 40 FE times (1 + the block's hardness), 15% less per level of Efficiency (`drill_energy_per_block`), instead of durability. With no battery, or an empty one, the motor stalls: it digs no faster than a hand and wears its durability.
+**Crafting** (shapeless): **Drill Head + Drill Body + a battery**.
+
+- **Drill Head:** the Drill Blueprint (or Template) and 4 of any main material. The material sets the harvest tier, speed and damage. With Silent Gear Metalworks it's also cast in a **Drill Head Cast** (pour 360 mB of molten steel over a drill head to make the cast), and the Gear Forge makes it from the blueprint.
+- **Drill Body:** the Drill Body Blueprint (or Template) and 2 of any rod material (wood, bone, iron, gold, mod metals...). It's the drill's rod part, so it gives the rod material's stats and traits and colours the housing. Also cast in a **Drill Body Cast** with Metalworks, and made in the Gear Forge.
+- **Battery:** any battery item or block of the mods Silent Crossroads supports: Mekanism energy tablets and energy cubes, Draconic Evolution capacitors, Powah batteries and energy cells, Actually Additions batteries, Ender IO capacitor banks, Oritech batteries, Immersive Engineering capacitors, Flux Networks flux storages, Allthemodium capacitors (tag `silentcrossroads:drill_batteries`). The drill holds what the battery holds and takes its charge. Craft a drill with another battery to swap it (the old one comes back with the drill's charge in it), or craft the drill alone to take the battery out. Any FE charger refills it.
+
+**What it does:**
+
+- **Fast:** powered, it mines 50% faster than a pickaxe of the same head material (`drill_speed_multiplier`), and each block costs energy instead of durability: 40 FE times (1 + the block's hardness), 15% less per level of Efficiency (`drill_energy_per_block`). With no battery, or an empty one, the motor stalls: it digs no faster than a hand and wears its durability.
+- **Area modes:** sneak and right-click to switch between 1x1 and 3x3 (and 5x5 with the Area module). The extra blocks, in the plane facing you, cost their own energy; it skips blocks much harder than the one you aim at, and mines a little slower over a wider area.
+- **Drops to your inventory:** right-click to switch it on or off. What doesn't fit drops as usual.
+- **Upgrade modules:** craft a module together with the drill to install it, one level per craft:
+  - **Speed Module** (up to 3): +25% mining speed per level. Iron, redstone, sugar and a tech component.
+  - **Efficiency Module** (up to 3): 20% less energy per block per level. Iron, glowstone, lapis and a tech component.
+  - **Capacity Module** (up to 3): holds 50% more than its battery per level. Iron, redstone, quartz and a tech component.
+  - **Area Module** (1): unlocks 5x5. Iron, pistons, diamonds and an advanced tech component.
+
+  The tech component is any of: a Mekanism basic control circuit, Powah basic capacitor, Ender IO basic capacitor, Actually Additions basic coil, Immersive Engineering electronic component, AE2 logic processor, Refined Storage basic processor, Draconic Evolution draconium core, Oritech processing unit or Flux Networks flux core (a block of redstone works if you have none of those). The advanced one: Mekanism advanced, elite or ultimate circuits, Powah hardened, blazing or niotic capacitors, Ender IO double-layer or octadic capacitors, an Actually Additions advanced coil, an IE advanced electronic component, AE2 engineering or calculation processors, a Refined Storage advanced processor or a Draconic Evolution wyvern core (or a block of diamond). Tags: `silentcrossroads:drill_module_cores` and `silentcrossroads:drill_module_advanced_cores`.
+- Tips, coatings and upgrades go on in the smithing table as on Silent Gear's tools.
 
 ### Guide and advancements
 

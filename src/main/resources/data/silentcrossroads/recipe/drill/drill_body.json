@@ -1,0 +1,25 @@
+{
+  "type": "silentgear:compound_part",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "type": "silentgear:blueprint",
+      "gear_type": "silentcrossroads:drill",
+      "part_type": "silentgear:rod"
+    },
+    {
+      "type": "silentgear:material",
+      "gear_type": "silentcrossroads:drill",
+      "part_type": "silentgear:rod"
+    },
+    {
+      "type": "silentgear:material",
+      "gear_type": "silentcrossroads:drill",
+      "part_type": "silentgear:rod"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:drill_body"
+  }
+}

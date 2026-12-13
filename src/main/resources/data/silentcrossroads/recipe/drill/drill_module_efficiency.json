@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "G": {
+      "tag": "c:dusts/glowstone"
+    },
+    "L": {
+      "tag": "c:gems/lapis"
+    },
+    "C": {
+      "tag": "silentcrossroads:drill_module_cores"
+    }
+  },
+  "pattern": [
+    "IGI",
+    "LCL",
+    "IGI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:drill_module_efficiency"
+  }
+}

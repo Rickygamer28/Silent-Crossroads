@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "C": {
+      "tag": "silentcrossroads:drill_module_advanced_cores"
+    }
+  },
+  "pattern": [
+    "IPI",
+    "DCD",
+    "IPI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:drill_module_area"
+  }
+}

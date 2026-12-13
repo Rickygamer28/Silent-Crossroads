@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "S": {
+      "item": "minecraft:sugar"
+    },
+    "C": {
+      "tag": "silentcrossroads:drill_module_cores"
+    }
+  },
+  "pattern": [
+    "IRI",
+    "SCS",
+    "IRI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:drill_module_speed"
+  }
+}

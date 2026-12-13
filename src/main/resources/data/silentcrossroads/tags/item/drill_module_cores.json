@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mekanism:basic_control_circuit",
+      "required": false
+    },
+    {
+      "id": "powah:capacitor_basic",
+      "required": false
+    },
+    {
+      "id": "enderio:basic_capacitor",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:basic_coil",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:component_electronic",
+      "required": false
+    },
+    {
+      "id": "ae2:logic_processor",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:basic_processor",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:draconium_core",
+      "required": false
+    },
+    {
+      "id": "oritech:processing_unit",
+      "required": false
+    },
+    {
+      "id": "fluxnetworks:flux_core",
+      "required": false
+    },
+    {
+      "id": "minecraft:redstone_block",
+      "required": false
+    }
+  ]
+}

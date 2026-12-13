@@ -99,6 +99,9 @@ SHAPES = {
     "drill": [
         "..........XX", ".........XXX", "........XXX.", ".......XXXX.", "......XXXX..", ".....XXXX...",
         "..XXXXXXX...", ".XXXXXXX....", "XXXXXXX.....", "XX.XXX......", "....XX......", ".....X......"],
+    "drill_body": [
+        "............", "..XXXXXXX...", ".XXXXXXXXX..", ".XXXXXXXXXX.", ".XXXXXXXXX..", "..XXXXXXX...",
+        "....XXX.....", "....XXX.....", "...XXXX.....", "..XXXXXX....", "..XXXXXX....", "............"],
     "shuriken": [
         "XX..........", "XXX......XX.", ".XXX...XXXX.", "..XXXXXXXX..", "...XX..XX...", "...X....X...",
         "...XX..XX...", "..XXXXXXXX..", ".XXXX...XXX.", ".XX......XXX", "..........XX", "............"],
@@ -193,6 +196,8 @@ def main():
         casts.append((f"{gear}_cast", RG, f"{RG}:{part}", f"{RG}:{gear}", count, shape))
     casts.append(("shuriken_cast", SHURIKEN, f"{SHURIKEN}:shuriken_blade", f"{SHURIKEN}:shuriken", 1, "shuriken"))
     casts.append(("drill_head_cast", NS, f"{NS}:drill_head", f"{NS}:drill", 4, "drill"))   # our own drill
+    casts.append(("drill_body_cast", NS, f"{NS}:drill_body", f"{NS}:drill", 2, "drill_body"))
+    rod_parts = {"drill_body_cast"}   # casts of a rod-type part (the rest cast main parts)
 
     for d in ("recipe/cast_making", "recipe/part_casting"):
         full = os.path.join(ROOT, f"data/{NS}", d)
@@ -218,7 +223,7 @@ def main():
             "neoforge:conditions": loaded, "type": f"{SGM}:sg_gear_casting", "cast": {"item": cast},
             "consume_cast": False,
             "material": {"categories": ["casting"], "not_categories": ["infusing"], "gear_type": gear_type,
-                         "part_type": "silentgear:main"},
+                         "part_type": "silentgear:rod" if cast_id in rod_parts else "silentgear:main"},
             "material_count": count, "result": {"id": part, "count": 1}})
         # each cast has its own texture: in game it's cut from the part's blueprint (CastShapeSource); this drawn
         # one is the fallback
@@ -229,7 +234,7 @@ def main():
             gear = gear_type.split(":")[1]
             blueprints[cast_id] = f"{RG}:item/blueprint_{gear}"
         elif mod == NS:
-            blueprints[cast_id] = f"{NS}:item/blueprint_{gear_type.split(':')[1]}"
+            blueprints[cast_id] = f"{NS}:item/blueprint_{cast_id[:-5].replace('_head', '')}"
         lang[f"item.{NS}.{cast_id}"] = f"{title(cast_id[:-5])} Cast"
 
     write(f"assets/{NS}/cast_shapes.json", {"casts": blueprints})

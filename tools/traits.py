@@ -1045,7 +1045,7 @@ CONFIG_LANG = {
     C + "section.silentcrossroads.server.toml.title": "Silent Crossroads trait settings",
     C + "disabled_traits": "Disabled traits",
     C + "energy": "Energy", C + "capacity_multiplier": "Capacity multiplier", C + "cost_multiplier": "Cost multiplier",
-    C + "recharge_multiplier": "Self-recharge multiplier", C + "drill_energy_per_block": "Drill energy per block",
+    C + "recharge_multiplier": "Self-recharge multiplier", C + "drill_energy_per_block": "Drill energy per block", C + "drill_speed_multiplier": "Drill speed multiplier",
     C + "combat": "Combat", C + "damage_bonus_multiplier": "Damage bonus multiplier",
     C + "damage_reduction_multiplier": "Damage reduction multiplier",
     C + "second_wind_cooldown_multiplier": "Second Wind cooldown multiplier",

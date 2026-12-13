@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "silentcrossroads"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "sgearmetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "reverie_gear_fixes"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "item": "silentcrossroads:drill_body"
+  },
+  "consume_cast": true,
+  "fluid": {
+    "amount": 360,
+    "tag": "c:molten_steel"
+  },
+  "result": {
+    "id": "silentcrossroads:drill_body_cast",
+    "count": 1
+  }
+}

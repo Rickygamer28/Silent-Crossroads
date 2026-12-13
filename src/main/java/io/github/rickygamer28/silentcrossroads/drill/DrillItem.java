@@ -29,10 +29,12 @@ import java.util.function.Supplier;
 
 /**
  * A Silent Gear drill, after Super Multi Drills: its head is made of any main material (which sets its harvest tier,
- * speed and damage) and it mines everything a pickaxe or shovel can. It runs on the battery put in it in the crafting
- * grid (any Forge Energy item or block in the silentcrossroads:drill_batteries tag): powered, each block costs energy
- * by its hardness instead of durability; with no battery or an empty one the motor stalls and it digs no faster than
- * a hand, wearing its durability. Any FE charger refills it.
+ * speed and damage), its body of any rod material, and it mines everything a pickaxe or shovel can. It runs on the
+ * battery it's built with (any Forge Energy item or block in the silentcrossroads:drill_batteries tag): powered, it
+ * mines faster than a pickaxe of its head (drill_speed_multiplier) and each block costs energy by its hardness instead
+ * of durability; with no battery or an empty one the motor stalls and it digs no faster than a hand, wearing its
+ * durability. Sneak + right-click switches 1x1 / 3x3 / 5x5 (DrillEvents mines the rest); right-click switches drops
+ * going straight into the inventory. Upgrade modules (DrillModule) add speed, efficiency, 5x5 and capacity.
  */
 public class DrillItem extends GearPickaxeItem {
     public static final TagKey<Block> MINEABLE = TagKey.create(Registries.BLOCK, SilentCrossroads.id("mineable/drill"));
@@ -66,19 +68,65 @@ public class DrillItem extends GearPickaxeItem {
         return hasBattery(stack) && GearEnergy.stored(stack) >= Math.max(1, Config.get(Config.DRILL_ENERGY));
     }
 
+    /** 0 for 1x1, 1 for 3x3, 2 for 5x5 (needs the Area module). */
+    public static int radius(ItemStack stack) {
+        return Math.max(0, Math.min(maxRadius(stack), stack.getOrDefault(ModComponents.MINE_RADIUS.get(), 0)));
+    }
+
+    static int maxRadius(ItemStack stack) {
+        return DrillModule.AREA.level(stack) > 0 ? 2 : 1;
+    }
+
+    public static boolean collects(ItemStack stack) {
+        return stack.getOrDefault(ModComponents.DRILL_COLLECT.get(), false);
+    }
+
     @Override
     public float getDestroySpeed(ItemStack stack, BlockState state) {
-        return powered(stack) ? super.getDestroySpeed(stack, state) : 1f;   // the motor stalls without power
+        if (!powered(stack)) return 1f;   // the motor stalls without power
+        float speed = super.getDestroySpeed(stack, state);
+        if (speed <= 1f) return speed;    // not a block it mines
+        // faster than a pickaxe of the same head, more with Speed modules, slower over a wider area
+        float bonus = (float) (Config.get(Config.DRILL_SPEED) * (1 + 0.25 * DrillModule.SPEED.level(stack)));
+        float area = switch (radius(stack)) { case 1 -> 0.6f; case 2 -> 0.35f; default -> 1f; };
+        return speed * bonus * area;
+    }
+
+    /** Energy one block costs this drill: its hardness, less with Efficiency (enchantment and modules). */
+    static int cost(ItemStack stack, Level level, BlockState state, BlockPos pos) {
+        int efficiency = level.registryAccess().lookup(Registries.ENCHANTMENT)
+                .flatMap(reg -> reg.get(Enchantments.EFFICIENCY))
+                .map(stack::getEnchantmentLevel).orElse(0);
+        float factor = Math.max(0.1f, 1f - 0.15f * efficiency) * Math.max(0.3f, 1f - 0.2f * DrillModule.EFFICIENCY.level(stack));
+        return Math.max(1, (int) Math.round(baseCost(state, level, pos) * factor * Config.get(Config.ENERGY_COST)));
+    }
+
+    @Override
+    public net.minecraft.world.InteractionResultHolder<ItemStack> use(Level level, net.minecraft.world.entity.player.Player player,
+                                                                      net.minecraft.world.InteractionHand hand) {
+        ItemStack stack = player.getItemInHand(hand);
+        if (!level.isClientSide) {
+            if (player.isShiftKeyDown()) {
+                // sneak + right-click: 1x1, 3x3, then 5x5 with the Area module
+                int next = (radius(stack) + 1) % (maxRadius(stack) + 1);
+                stack.set(ModComponents.MINE_RADIUS.get(), next);
+                int size = next * 2 + 1;
+                player.displayClientMessage(Component.translatable("message.silentcrossroads.area_mine", size, size), true);
+            } else {
+                // right-click: drops straight into your inventory, on or off
+                boolean on = !collects(stack);
+                stack.set(ModComponents.DRILL_COLLECT.get(), on);
+                player.displayClientMessage(Component.translatable(on ? "message.silentcrossroads.drill.collect_on"
+                        : "message.silentcrossroads.drill.collect_off"), true);
+            }
+        }
+        return net.minecraft.world.InteractionResultHolder.sidedSuccess(stack, level.isClientSide);
     }
 
     @Override
     public boolean mineBlock(ItemStack stack, Level level, BlockState state, BlockPos pos, LivingEntity entity) {
         if (!level.isClientSide && hasBattery(stack) && state.getDestroySpeed(level, pos) != 0f) {
-            int efficiency = level.registryAccess().lookup(Registries.ENCHANTMENT)
-                    .flatMap(reg -> reg.get(Enchantments.EFFICIENCY))
-                    .map(stack::getEnchantmentLevel).orElse(0);
-            int cost = Math.max(1, Math.round(baseCost(state, level, pos) * Math.max(0.1f, 1f - 0.15f * efficiency)));
-            if (GearEnergy.spend(stack, (int) Math.round(cost * Config.get(Config.ENERGY_COST)))) return true;
+            if (GearEnergy.spend(stack, cost(stack, level, state, pos))) return true;
         }
         return super.mineBlock(stack, level, state, pos, entity);
     }
@@ -110,6 +158,15 @@ public class DrillItem extends GearPickaxeItem {
                 ? Component.translatable("tooltip.silentcrossroads.drill.no_battery").withStyle(ChatFormatting.GRAY)
                 : Component.translatable("tooltip.silentcrossroads.drill.battery", battery.getHoverName())
                         .withStyle(ChatFormatting.GRAY));
+        int size = radius(stack) * 2 + 1;
+        tooltip.add(Component.translatable("tooltip.silentcrossroads.drill.area", size, size).withStyle(ChatFormatting.GRAY));
+        tooltip.add(Component.translatable(collects(stack) ? "tooltip.silentcrossroads.drill.collect_on"
+                : "tooltip.silentcrossroads.drill.collect_off").withStyle(ChatFormatting.GRAY));
+        for (DrillModule m : DrillModule.values()) {
+            int lvl = m.level(stack);
+            if (lvl > 0) tooltip.add(Component.translatable("tooltip.silentcrossroads.drill.module",
+                    Component.translatable("item.silentcrossroads.drill_module_" + m.id), lvl, m.maxLevel).withStyle(ChatFormatting.DARK_AQUA));
+        }
         super.appendHoverText(stack, context, tooltip, flag);
     }
 }
