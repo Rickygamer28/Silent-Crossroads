@@ -112,22 +112,33 @@ def first_person(model, textures, tints, display, swing=0.0):
 
 SKIN, SHIRT, PANTS, HAIR, SHOE = (196, 150, 118), (60, 160, 170), (60, 60, 150), (70, 50, 35), (90, 90, 90)
 
-def third_person(model, textures, tints, display, yaw=0.0):
+def third_person(model, textures, tints, display, yaw=0.0, pose="item"):
     E = Ry(180 - yaw) @ S(-1, -1, 1) @ S(0.9375) @ T(0, -1.501, 0)
     def part(pivot, rot=(0, 0, 0)):
         return E @ T(*(v / 16 for v in pivot)) @ Rz(math.degrees(rot[2])) @ Ry(math.degrees(rot[1])) @ Rx(math.degrees(rot[0]))
     arm_rot = (-math.pi / 10, 0, 0)          # HumanoidModel ArmPose.ITEM: xRot*0.5 - pi/10
+    left_rot = (0, 0, 0)
+    if pose == "crossbow":                   # AnimationUtils.animateCrossbowHold, head straight ahead
+        arm_rot = (-math.pi / 2 + 0.1, -0.3, 0)
+        left_rot = (-1.5, 0.6, 0)
     q = []
     q += box_quads([-4, -8, -4], [4, 0, 4], part((0, 0, 0)), SKIN)
     q += box_quads([-4.2, -8.2, -4.2], [4.2, -6, 4.2], part((0, 0, 0)), HAIR)
     q += box_quads([-4, 0, -2], [4, 12, 2], part((0, 0, 0)), SHIRT)
     q += box_quads([-3, -2, -2], [1, 4, 2], part((-5, 2, 0), arm_rot), SHIRT)
     q += box_quads([-3, 4, -2], [1, 10, 2], part((-5, 2, 0), arm_rot), SKIN)
-    q += box_quads([-1, -2, -2], [3, 4, 2], part((5, 2, 0)), SHIRT)
-    q += box_quads([-1, 4, -2], [3, 10, 2], part((5, 2, 0)), SKIN)
+    q += box_quads([-1, -2, -2], [3, 4, 2], part((5, 2, 0), left_rot), SHIRT)
+    q += box_quads([-1, 4, -2], [3, 10, 2], part((5, 2, 0), left_rot), SKIN)
     for x in (-1.9, 1.9):
         q += box_quads([-2, 0, -2], [2, 10, 2], part((x, 12, 0)), PANTS)
         q += box_quads([-2, 10, -2], [2, 12, 2], part((x, 12, 0)), SHOE)
-    H = part((-5, 2, 0), arm_rot) @ Rx(-90) @ Ry(180) @ T(1 / 16, 0.125, -0.625)
+    H = hand_frame(arm_rot, yaw)
     H = H @ item_transform(display["thirdperson_righthand"]) @ T(-.5, -.5, -.5)
     return q + item_quads(model, textures, tints, H)
+
+def hand_frame(arm_rot, yaw=0.0):
+    """World transform of the right hand, where a third person item's display transform starts."""
+    E = Ry(180 - yaw) @ S(-1, -1, 1) @ S(0.9375) @ T(0, -1.501, 0)
+    P = E @ T(-5 / 16, 2 / 16, 0) @ Rz(math.degrees(arm_rot[2])) @ Ry(math.degrees(arm_rot[1])) @ Rx(math.degrees(arm_rot[0]))
+    return P @ Rx(-90) @ Ry(180) @ T(1 / 16, 0.125, -0.625)
+

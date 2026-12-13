@@ -8,6 +8,7 @@ python3 parts.py
 python3 alloys.py
 python3 casts.py
 python3 drill.py
+python3 art/drill_art.py      # the drill's 3D models (every upgrade look and spin frame), icons and blueprint
 python3 guide.py
 python3 traits.py
 python3 foundry_all.py
