@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:pulse_quartz_copper_ingot"
+    },
+    "title": "Discovered: Pulse Quartz Copper",
+    "description": "Held Quartz Enriched Copper, Pulsating Crystal and Time Crystal",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "quartz_enriched_copper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/quartz_enriched_copper"
+          }
+        ]
+      }
+    },
+    "pulsating_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/pulsating_crystal"
+          }
+        ]
+      }
+    },
+    "time_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/time_crystal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "quartz_enriched_copper"
+    ],
+    [
+      "pulsating_crystal"
+    ],
+    [
+      "time_crystal"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "refinedstorage"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "justdirethings"
+    }
+  ]
+}

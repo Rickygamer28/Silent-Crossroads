@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:starborn_vibranium_block",
+      "required": false
+    }
+  ]
+}

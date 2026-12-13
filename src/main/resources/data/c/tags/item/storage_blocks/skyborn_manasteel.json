@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:skyborn_manasteel_block",
+      "required": false
+    }
+  ]
+}

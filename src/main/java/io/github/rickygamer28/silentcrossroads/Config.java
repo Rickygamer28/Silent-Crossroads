@@ -65,6 +65,19 @@ public final class Config {
             .defineInRange("second_wind_cooldown_multiplier", 1.0, 0.0, 100.0);
 
     static {
+        BUILDER.pop().push("bonuses");
+    }
+
+    public static final ModConfigSpec.BooleanValue SET_BONUSES = BUILDER
+            .comment("Alloy set bonuses: a full set of armor whose plates are one Crossroads alloy gets a bonus put together",
+                    "from its metals' halves (shown in the armor's tooltip).")
+            .define("set_bonuses", true);
+    public static final ModConfigSpec.BooleanValue TRAIT_COMBOS = BUILDER
+            .comment("Trait combos: two particular traits on one piece of gear unlock an extra effect (shown in its tooltip).",
+                    "Combos are not traits and don't take a trait slot.")
+            .define("trait_combos", true);
+
+    static {
         BUILDER.pop().push("repair");
     }
 

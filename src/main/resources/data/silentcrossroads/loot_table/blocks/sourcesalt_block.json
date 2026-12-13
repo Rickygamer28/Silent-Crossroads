@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "ars_nouveau",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturgetechcompats",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "name": "silentcrossroads:sourcesalt_block",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "silentcrossroads:blocks/sourcesalt_block",
+  "type": "minecraft:block"
+}

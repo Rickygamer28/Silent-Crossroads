@@ -1,0 +1,20 @@
+{
+  "name": "Spellwoven Zeiton",
+  "icon": "silentcrossroads:spellwoven_zeiton_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 85,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:spellwoven_zeiton_ingot",
+      "text": "Made from Arcane Ingot, Zeiton, Mithrillium and Source Gem, with Lapis Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1882 durability, 4.5 attack, 11.5 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Spellwoven Zeiton plates gives:$(br2)$(l)Arcane IV:$() 40% less magic damage.$(br)$(l)Chrono II:$() 8% chance to dodge a hit.$(br2)Nine ingots make a $(l)Block of Spellwoven Zeiton$(). With Productive Metalworks, the block melts in the Foundry and molten Spellwoven Zeiton casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:irons_spellbooks,mod:timevortex,mod:thaumadditions,mod:ars_nouveau",
+  "advancement": "silentcrossroads:alloys/spellwoven_zeiton"
+}

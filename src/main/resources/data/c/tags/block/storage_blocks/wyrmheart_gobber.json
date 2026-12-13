@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:wyrmheart_gobber_block",
+      "required": false
+    }
+  ]
+}

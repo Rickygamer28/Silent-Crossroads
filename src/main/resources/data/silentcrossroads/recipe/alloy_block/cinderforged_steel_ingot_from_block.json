@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/cinderforged_steel"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "enderio",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "immersive_mechanical",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:cinderforged_steel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

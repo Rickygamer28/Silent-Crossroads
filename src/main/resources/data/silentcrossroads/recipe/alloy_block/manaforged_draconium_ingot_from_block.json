@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/manaforged_draconium"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "botania",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "draconicevolution",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:manaforged_draconium_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

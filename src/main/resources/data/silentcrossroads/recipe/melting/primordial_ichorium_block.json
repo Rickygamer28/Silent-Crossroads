@@ -1,0 +1,28 @@
+{
+  "ingredient": {
+    "tag": "c:storage_blocks/primordial_ichorium"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1500,
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturgetinker",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": [
+    {
+      "amount": 810,
+      "id": "silentcrossroads:molten_primordial_ichorium"
+    }
+  ],
+  "type": "productivemetalworks:item_melting"
+}

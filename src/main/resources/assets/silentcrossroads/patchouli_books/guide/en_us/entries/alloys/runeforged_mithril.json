@@ -1,0 +1,20 @@
+{
+  "name": "Runeforged Mithril",
+  "icon": "silentcrossroads:runeforged_mithril_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 51,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:runeforged_mithril_ingot",
+      "text": "Made from Dwarven Mithril and Arcane Ingot, with Book in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1658 durability, 3.5 attack, 11 mining speed, 21 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Runeforged Mithril plates gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a $(l)Block of Runeforged Mithril$(). With Productive Metalworks, the block melts in the Foundry and molten Runeforged Mithril casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:embers,mod:irons_spellbooks",
+  "advancement": "silentcrossroads:alloys/runeforged_mithril"
+}

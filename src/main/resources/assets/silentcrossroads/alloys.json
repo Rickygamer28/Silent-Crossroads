@@ -1,6 +1,10 @@
 [
   {
     "catalyst": "minecraft:soul_sand",
+    "colors": [
+      "4E525E",
+      "A070E0"
+    ],
     "id": "spirit_steel",
     "inputs": [
       "c:molten_soul_stained_steel",
@@ -15,6 +19,10 @@
   },
   {
     "catalyst": "minecraft:redstone",
+    "colors": [
+      "5E4A8C",
+      "E0B23A"
+    ],
     "id": "arcane_conduit",
     "inputs": [
       "c:molten_thaumium",
@@ -29,6 +37,10 @@
   },
   {
     "catalyst": "minecraft:glowstone_dust",
+    "colors": [
+      "2B3F8C",
+      "8A4FD8"
+    ],
     "id": "starlit_fluix",
     "inputs": [
       "c:molten_starmetal",
@@ -43,6 +55,10 @@
   },
   {
     "catalyst": "minecraft:amethyst_shard",
+    "colors": [
+      "F2D27A",
+      "E8A93C"
+    ],
     "id": "sanctified_gold",
     "inputs": [
       "c:molten_hallowed_gold",
@@ -57,6 +73,10 @@
   },
   {
     "catalyst": "minecraft:blue_ice",
+    "colors": [
+      "9FD8F0",
+      "6E7F5A"
+    ],
     "id": "frostforged_steel",
     "inputs": [
       "c:molten_dragonsteel_ice",
@@ -71,6 +91,10 @@
   },
   {
     "catalyst": "minecraft:ender_eye",
+    "colors": [
+      "2A1F33",
+      "6B2E6E"
+    ],
     "id": "voidcursed_metal",
     "inputs": [
       "c:molten_cursium",
@@ -85,6 +109,10 @@
   },
   {
     "catalyst": "minecraft:dragon_breath",
+    "colors": [
+      "1C1826",
+      "8A40E0"
+    ],
     "id": "draconic_matter",
     "inputs": [
       "c:molten_draconium",
@@ -99,6 +127,10 @@
   },
   {
     "catalyst": "minecraft:nether_star",
+    "colors": [
+      "E0702A",
+      "A3121A"
+    ],
     "id": "awakened_red_matter",
     "inputs": [
       "c:molten_awakened_draconium",
@@ -113,6 +145,10 @@
   },
   {
     "catalyst": "minecraft:blaze_powder",
+    "colors": [
+      "E04A1A",
+      "3A1A14"
+    ],
     "id": "hellforged_steel",
     "inputs": [
       "c:molten_fiery",
@@ -127,6 +163,10 @@
   },
   {
     "catalyst": "minecraft:lightning_rod",
+    "colors": [
+      "8A5AE0",
+      "E0C84A"
+    ],
     "id": "stormcharged_steel",
     "inputs": [
       "c:molten_dragonsteel_lightning",
@@ -141,6 +181,10 @@
   },
   {
     "catalyst": "minecraft:phantom_membrane",
+    "colors": [
+      "2A2050",
+      "6A8AE0"
+    ],
     "id": "eclipsed_starmetal",
     "inputs": [
       "c:molten_eclipse_alloy",
@@ -155,6 +199,10 @@
   },
   {
     "catalyst": "minecraft:crying_obsidian",
+    "colors": [
+      "2A2A30",
+      "C9A66B"
+    ],
     "id": "abyssal_bedrockium",
     "inputs": [
       "c:molten_bedrockium",
@@ -169,6 +217,10 @@
   },
   {
     "catalyst": "minecraft:emerald",
+    "colors": [
+      "4CB84C",
+      "C9D6A3"
+    ],
     "id": "elvenguard_steel",
     "inputs": [
       "c:molten_terrasteel",
@@ -183,6 +235,10 @@
   },
   {
     "catalyst": "minecraft:feather",
+    "colors": [
+      "D05AC8",
+      "A9C7E0"
+    ],
     "id": "skyborne_mithril",
     "inputs": [
       "c:molten_gravitite",
@@ -197,6 +253,10 @@
   },
   {
     "catalyst": "minecraft:magma_cream",
+    "colors": [
+      "E8B04A",
+      "D84A1A"
+    ],
     "id": "sunforged_pyrium",
     "inputs": [
       "c:molten_dawnstone",
@@ -211,6 +271,10 @@
   },
   {
     "catalyst": "minecraft:ender_pearl",
+    "colors": [
+      "4A8CE0",
+      "7A4ABF"
+    ],
     "id": "manaforged_draconium",
     "inputs": [
       "c:molten_manasteel",
@@ -225,6 +289,10 @@
   },
   {
     "catalyst": "minecraft:echo_shard",
+    "colors": [
+      "E8A83A",
+      "3FD8C8"
+    ],
     "id": "overcharged_allthemodium",
     "inputs": [
       "c:molten_allthemodium",
@@ -239,6 +307,11 @@
   },
   {
     "catalyst": "minecraft:copper_ingot",
+    "colors": [
+      "8A8A92",
+      "B86A3A",
+      "D8D8E8"
+    ],
     "id": "ironclad_composite",
     "inputs": [
       "c:molten_wrought_iron",
@@ -255,6 +328,11 @@
   },
   {
     "catalyst": "minecraft:soul_soil",
+    "colors": [
+      "5AE0C8",
+      "6A4A8A",
+      "7A5A3A"
+    ],
     "id": "wraithbound_iesnium",
     "inputs": [
       "c:molten_iesnium",
@@ -271,6 +349,11 @@
   },
   {
     "catalyst": "minecraft:amethyst_shard",
+    "colors": [
+      "2B3F8C",
+      "C88AE8",
+      "3AC8D8"
+    ],
     "id": "dreamstar_zeiton",
     "inputs": [
       "c:molten_starmetal",
@@ -287,6 +370,12 @@
   },
   {
     "catalyst": "minecraft:redstone_block",
+    "colors": [
+      "E0C84A",
+      "8AE04A",
+      "3FD8C8",
+      "8A4FD8"
+    ],
     "id": "resonant_conductium",
     "inputs": [
       "c:molten_energized_steel",
@@ -305,6 +394,11 @@
   },
   {
     "catalyst": "minecraft:popped_chorus_fruit",
+    "colors": [
+      "B04AE0",
+      "E8E0B0",
+      "3A2A5A"
+    ],
     "id": "endbound_alloy",
     "inputs": [
       "c:molten_gobber_end",
@@ -321,6 +415,11 @@
   },
   {
     "catalyst": "minecraft:nether_star",
+    "colors": [
+      "8A2AC8",
+      "3AD86A",
+      "F07A1E"
+    ],
     "id": "sovereign_alloy",
     "inputs": [
       "c:molten_insanium",
@@ -337,6 +436,11 @@
   },
   {
     "catalyst": "minecraft:flowering_azalea",
+    "colors": [
+      "4A8CE0",
+      "E0A82A",
+      "6AB83A"
+    ],
     "id": "bloomsteel",
     "inputs": [
       "c:molten_manasteel",
@@ -353,6 +457,11 @@
   },
   {
     "catalyst": "minecraft:lapis_lazuli",
+    "colors": [
+      "5E4A8C",
+      "A9D0E0",
+      "E8A93C"
+    ],
     "id": "aurelian_thaumium",
     "inputs": [
       "c:molten_thaumium",
@@ -369,6 +478,11 @@
   },
   {
     "catalyst": "minecraft:magma_block",
+    "colors": [
+      "3A3A40",
+      "F0A030",
+      "B0A8A0"
+    ],
     "id": "cinderforged_steel",
     "inputs": [
       "c:molten_dark_steel",
@@ -385,6 +499,11 @@
   },
   {
     "catalyst": "minecraft:phantom_membrane",
+    "colors": [
+      "6A4AC8",
+      "2A1F33",
+      "C8E8F0"
+    ],
     "id": "phantom_voidmetal",
     "inputs": [
       "c:molten_charged_void_metal",
@@ -401,6 +520,10 @@
   },
   {
     "catalyst": "minecraft:quartz",
+    "colors": [
+      "A8A89A",
+      "B8D8F0"
+    ],
     "id": "quartzsteel",
     "inputs": [
       "c:molten_andesite_alloy",
@@ -415,6 +538,10 @@
   },
   {
     "catalyst": "minecraft:feather",
+    "colors": [
+      "4A8CE0",
+      "8A5AE0"
+    ],
     "id": "skyborn_manasteel",
     "inputs": [
       "c:molten_manasteel",
@@ -429,6 +556,10 @@
   },
   {
     "catalyst": "minecraft:amethyst_shard",
+    "colors": [
+      "F08AC8",
+      "8A4FD8"
+    ],
     "id": "elven_fluix",
     "inputs": [
       "c:molten_elementium",
@@ -443,6 +574,10 @@
   },
   {
     "catalyst": "minecraft:diamond",
+    "colors": [
+      "C9D6A3",
+      "A9C7E0"
+    ],
     "id": "knightly_mithril",
     "inputs": [
       "c:molten_knightmetal",
@@ -457,6 +592,10 @@
   },
   {
     "catalyst": "minecraft:nether_star",
+    "colors": [
+      "E8A83A",
+      "E02A2A"
+    ],
     "id": "supreme_allthemodium",
     "inputs": [
       "c:molten_allthemodium",
@@ -471,6 +610,10 @@
   },
   {
     "catalyst": "minecraft:dragon_breath",
+    "colors": [
+      "3AD86A",
+      "F07A1E"
+    ],
     "id": "draconic_vibranium",
     "inputs": [
       "c:molten_vibranium",
@@ -485,6 +628,10 @@
   },
   {
     "catalyst": "minecraft:blaze_powder",
+    "colors": [
+      "F49600",
+      "B4263C"
+    ],
     "id": "hearthfire_cinnabar",
     "inputs": [
       "c:molten_blazing_crystal",
@@ -499,6 +646,10 @@
   },
   {
     "catalyst": "minecraft:packed_ice",
+    "colors": [
+      "90B9E0",
+      "0D938D"
+    ],
     "id": "frostpulse_steel",
     "inputs": [
       "c:molten_froststeel",
@@ -513,6 +664,10 @@
   },
   {
     "catalyst": "minecraft:clock",
+    "colors": [
+      "EE921A",
+      "17E517"
+    ],
     "id": "chrono_gold",
     "inputs": [
       "c:molten_artronic_gold",
@@ -527,6 +682,10 @@
   },
   {
     "catalyst": "minecraft:glow_ink_sac",
+    "colors": [
+      "604C83",
+      "4A9EFF"
+    ],
     "id": "moonsilver",
     "inputs": [
       "c:molten_arcane_silver",
@@ -541,6 +700,10 @@
   },
   {
     "catalyst": "minecraft:honeycomb",
+    "colors": [
+      "F0B067",
+      "E27500"
+    ],
     "id": "ambergild",
     "inputs": [
       "c:molten_arcane_gold",
@@ -555,6 +718,10 @@
   },
   {
     "catalyst": "minecraft:tinted_glass",
+    "colors": [
+      "C15B36",
+      "415764"
+    ],
     "id": "shadowquartz_copper",
     "inputs": [
       "c:molten_quartz_enriched_copper",
@@ -569,6 +736,10 @@
   },
   {
     "catalyst": "minecraft:lapis_lazuli",
+    "colors": [
+      "941F90",
+      "C65FCB"
+    ],
     "id": "sourcesalt",
     "inputs": [
       "c:molten_source_gem",
@@ -583,6 +754,10 @@
   },
   {
     "catalyst": "minecraft:rabbit_foot",
+    "colors": [
+      "597777",
+      "B4B4B4"
+    ],
     "id": "fortune_crystal",
     "inputs": [
       "c:molten_prosperity",
@@ -597,6 +772,10 @@
   },
   {
     "catalyst": "minecraft:redstone_torch",
+    "colors": [
+      "C1DBFF",
+      "8ABBEF"
+    ],
     "id": "arc_chrome",
     "inputs": [
       "c:molten_chrome",
@@ -611,6 +790,10 @@
   },
   {
     "catalyst": "minecraft:ink_sac",
+    "colors": [
+      "040404",
+      "7065FF"
+    ],
     "id": "umbral_arcanite",
     "inputs": [
       "c:molten_dark_gem",
@@ -625,6 +808,10 @@
   },
   {
     "catalyst": "minecraft:fire_charge",
+    "colors": [
+      "DD1F18",
+      "E32400"
+    ],
     "id": "crimson_wyrmstone",
     "inputs": [
       "c:molten_red_geode",
@@ -639,6 +826,10 @@
   },
   {
     "catalyst": "minecraft:magma_block",
+    "colors": [
+      "6D4E8D",
+      "FFD100"
+    ],
     "id": "hellbound_obsidian",
     "inputs": [
       "c:molten_obsidiansteel",
@@ -653,6 +844,10 @@
   },
   {
     "catalyst": "minecraft:soul_torch",
+    "colors": [
+      "FAEA2E",
+      "A89CBA"
+    ],
     "id": "soulgilt",
     "inputs": [
       "c:molten_cthonic_gold",
@@ -667,6 +862,10 @@
   },
   {
     "catalyst": "minecraft:spyglass",
+    "colors": [
+      "00639D",
+      "37C5BB"
+    ],
     "id": "celestial_concord",
     "inputs": [
       "c:molten_celestial_crystal",
@@ -681,6 +880,10 @@
   },
   {
     "catalyst": "minecraft:book",
+    "colors": [
+      "DCF5C1",
+      "496FC2"
+    ],
     "id": "runeforged_mithril",
     "inputs": [
       "c:molten_dwarven_mithril",
@@ -695,6 +898,10 @@
   },
   {
     "catalyst": "minecraft:wither_rose",
+    "colors": [
+      "DC584A",
+      "B240FF"
+    ],
     "id": "shadow_utherium",
     "inputs": [
       "c:molten_utherium",
@@ -709,6 +916,10 @@
   },
   {
     "catalyst": "minecraft:slime_ball",
+    "colors": [
+      "C073C1",
+      "C03BBB"
+    ],
     "id": "chaos_slimesteel",
     "inputs": [
       "c:molten_pink_slime",
@@ -723,6 +934,10 @@
   },
   {
     "catalyst": "minecraft:prismarine_crystals",
+    "colors": [
+      "675D58",
+      "00E4E5"
+    ],
     "id": "mana_iridium",
     "inputs": [
       "c:molten_iridium",
@@ -737,6 +952,10 @@
   },
   {
     "catalyst": "minecraft:redstone_block",
+    "colors": [
+      "BF00FF",
+      "00FC00"
+    ],
     "id": "spirit_dynamo",
     "inputs": [
       "c:molten_energite",
@@ -751,6 +970,10 @@
   },
   {
     "catalyst": "minecraft:chorus_fruit",
+    "colors": [
+      "586C7A",
+      "783BA4"
+    ],
     "id": "vortex_steel",
     "inputs": [
       "c:molten_zeiton_steel",
@@ -765,6 +988,10 @@
   },
   {
     "catalyst": "minecraft:totem_of_undying",
+    "colors": [
+      "28AB8A",
+      "0F0F0F"
+    ],
     "id": "elder_gaiasteel",
     "inputs": [
       "c:molten_forgotten_metal",
@@ -779,6 +1006,10 @@
   },
   {
     "catalyst": "minecraft:ghast_tear",
+    "colors": [
+      "F08A5C",
+      "E06D1B"
+    ],
     "id": "primordial_ichorium",
     "inputs": [
       "c:molten_primordial_pearl",
@@ -793,6 +1024,10 @@
   },
   {
     "catalyst": "minecraft:netherite_scrap",
+    "colors": [
+      "504A7A",
+      "412D5C"
+    ],
     "id": "collapsar_steel",
     "inputs": [
       "c:molten_dwarf_star_alloy",
@@ -807,6 +1042,10 @@
   },
   {
     "catalyst": "minecraft:tnt",
+    "colors": [
+      "970000",
+      "E04029"
+    ],
     "id": "nitroflame_dragonsteel",
     "inputs": [
       "c:molten_nitro_crystal",
@@ -821,6 +1060,10 @@
   },
   {
     "catalyst": "minecraft:sculk_catalyst",
+    "colors": [
+      "360048",
+      "5F0033"
+    ],
     "id": "umbral_mithminite",
     "inputs": [
       "c:molten_arcanus_dark_matter",
@@ -835,6 +1078,10 @@
   },
   {
     "catalyst": "minecraft:golden_apple",
+    "colors": [
+      "0092F4",
+      "FB8462"
+    ],
     "id": "imperial_perfection",
     "inputs": [
       "c:molten_imperium",
@@ -849,6 +1096,10 @@
   },
   {
     "catalyst": "minecraft:blaze_rod",
+    "colors": [
+      "E01BED",
+      "FF714E"
+    ],
     "id": "wyrmheart_gobber",
     "inputs": [
       "c:molten_purple_geode",
@@ -863,6 +1114,10 @@
   },
   {
     "catalyst": "minecraft:emerald_block",
+    "colors": [
+      "5CCE89",
+      "47CF43"
+    ],
     "id": "prescient_emerald",
     "inputs": [
       "c:molten_prescient_crystal",
@@ -877,6 +1132,10 @@
   },
   {
     "catalyst": "minecraft:end_crystal",
+    "colors": [
+      "212121",
+      "6A00DC"
+    ],
     "id": "chaotic_violet_matter",
     "inputs": [
       "c:molten_chaos_heart",
@@ -891,6 +1150,10 @@
   },
   {
     "catalyst": "minecraft:beacon",
+    "colors": [
+      "4FC1A4",
+      "6C1CE1"
+    ],
     "id": "matrix_unobtainium",
     "inputs": [
       "c:molten_crystal_matrix",
@@ -905,6 +1168,11 @@
   },
   {
     "catalyst": "minecraft:copper_ingot",
+    "colors": [
+      "C1DBFF",
+      "829789",
+      "B3E8DE"
+    ],
     "id": "gearwright_alloy",
     "inputs": [
       "c:molten_chrome",
@@ -921,6 +1189,11 @@
   },
   {
     "catalyst": "minecraft:glow_berries",
+    "colors": [
+      "604C83",
+      "D97F28",
+      "625197"
+    ],
     "id": "sanctum_silver",
     "inputs": [
       "c:molten_arcane_silver",
@@ -937,6 +1210,11 @@
   },
   {
     "catalyst": "minecraft:fire_charge",
+    "colors": [
+      "E99053",
+      "EE921A",
+      "F49600"
+    ],
     "id": "solar_ember",
     "inputs": [
       "c:molten_blazegold",
@@ -953,6 +1231,11 @@
   },
   {
     "catalyst": "minecraft:snowball",
+    "colors": [
+      "90B9E0",
+      "BA9566",
+      "8ABBEF"
+    ],
     "id": "frostcircuit_steel",
     "inputs": [
       "c:molten_froststeel",
@@ -969,6 +1252,11 @@
   },
   {
     "catalyst": "minecraft:moss_block",
+    "colors": [
+      "636363",
+      "3A63DA",
+      "597777"
+    ],
     "id": "mossbound_iron",
     "inputs": [
       "c:molten_wrought_iron",
@@ -985,6 +1273,11 @@
   },
   {
     "catalyst": "minecraft:feather",
+    "colors": [
+      "B4B4B4",
+      "4A9EFF",
+      "7A36E0"
+    ],
     "id": "skyglass",
     "inputs": [
       "c:molten_rock_crystal",
@@ -1001,6 +1294,11 @@
   },
   {
     "catalyst": "minecraft:bone",
+    "colors": [
+      "AB8A60",
+      "040404",
+      "415764"
+    ],
     "id": "grimsteel",
     "inputs": [
       "c:molten_soularium",
@@ -1017,6 +1315,12 @@
   },
   {
     "catalyst": "minecraft:book",
+    "colors": [
+      "F0B067",
+      "EBB02F",
+      "C65FCB",
+      "941F90"
+    ],
     "id": "quadrivium_gold",
     "inputs": [
       "c:molten_arcane_gold",
@@ -1035,6 +1339,11 @@
   },
   {
     "catalyst": "minecraft:comparator",
+    "colors": [
+      "C15B36",
+      "0D938D",
+      "17E517"
+    ],
     "id": "pulse_quartz_copper",
     "inputs": [
       "c:molten_quartz_enriched_copper",
@@ -1051,6 +1360,12 @@
   },
   {
     "catalyst": "minecraft:smooth_stone",
+    "colors": [
+      "636363",
+      "C1DBFF",
+      "BA9566",
+      "8ABBEF"
+    ],
     "id": "bulwark_steel",
     "inputs": [
       "c:molten_wrought_iron",
@@ -1069,6 +1384,11 @@
   },
   {
     "catalyst": "minecraft:amethyst_shard",
+    "colors": [
+      "3299FF",
+      "99CDD9",
+      "00E4E5"
+    ],
     "id": "runic_starsteel",
     "inputs": [
       "c:molten_starmetal",
@@ -1085,6 +1405,12 @@
   },
   {
     "catalyst": "minecraft:soul_lantern",
+    "colors": [
+      "CE7CEE",
+      "432469",
+      "59A4A0",
+      "B240FF"
+    ],
     "id": "netherveil_steel",
     "inputs": [
       "c:molten_soul_stained_steel",
@@ -1103,6 +1429,11 @@
   },
   {
     "catalyst": "minecraft:redstone_block",
+    "colors": [
+      "675D58",
+      "586C7A",
+      "BF00FF"
+    ],
     "id": "quantum_iridite",
     "inputs": [
       "c:molten_iridium",
@@ -1119,6 +1450,11 @@
   },
   {
     "catalyst": "minecraft:magma_cream",
+    "colors": [
+      "FFB648",
+      "FFD100",
+      "DD1F18"
+    ],
     "id": "infernal_dawnsteel",
     "inputs": [
       "c:molten_dawnstone",
@@ -1135,6 +1471,11 @@
   },
   {
     "catalyst": "minecraft:emerald",
+    "colors": [
+      "E7FCCD",
+      "00D61C",
+      "C543A8"
+    ],
     "id": "verdant_knightsteel",
     "inputs": [
       "c:molten_knightmetal",
@@ -1151,6 +1492,11 @@
   },
   {
     "catalyst": "minecraft:phantom_membrane",
+    "colors": [
+      "37C5BB",
+      "AD2AA2",
+      "00FC00"
+    ],
     "id": "zephyr_celestium",
     "inputs": [
       "c:molten_celestigem",
@@ -1167,6 +1513,12 @@
   },
   {
     "catalyst": "minecraft:crying_obsidian",
+    "colors": [
+      "8108E5",
+      "807882",
+      "D0A953",
+      "6D4E8D"
+    ],
     "id": "dreadbastion_alloy",
     "inputs": [
       "c:molten_malignant_pewter",
@@ -1185,6 +1537,11 @@
   },
   {
     "catalyst": "minecraft:rabbit_foot",
+    "colors": [
+      "C03BBB",
+      "FF80D7",
+      "00639D"
+    ],
     "id": "prismatic_chaos",
     "inputs": [
       "c:molten_randomium",
@@ -1201,6 +1558,12 @@
   },
   {
     "catalyst": "minecraft:lapis_block",
+    "colors": [
+      "496FC2",
+      "4FA3BD",
+      "358EB0",
+      "941F90"
+    ],
     "id": "spellwoven_zeiton",
     "inputs": [
       "c:molten_arcane_ingot",
@@ -1219,6 +1582,11 @@
   },
   {
     "catalyst": "minecraft:slime_block",
+    "colors": [
+      "C073C1",
+      "783BA4",
+      "FAEA2E"
+    ],
     "id": "bouncing_gildsteel",
     "inputs": [
       "c:molten_pink_slime",
@@ -1235,6 +1603,11 @@
   },
   {
     "catalyst": "minecraft:lightning_rod",
+    "colors": [
+      "EBB9DB",
+      "2BB93B",
+      "970000"
+    ],
     "id": "stormbloom_dragonsteel",
     "inputs": [
       "c:molten_dragonsteel_lightning",
@@ -1251,6 +1624,10 @@
   },
   {
     "catalyst": "minecraft:blue_ice",
+    "colors": [
+      "3AFFC8",
+      "0F0F0F"
+    ],
     "id": "glacial_gaiasteel",
     "inputs": [
       "c:molten_dragonsteel_ice",
@@ -1265,6 +1642,12 @@
   },
   {
     "catalyst": "minecraft:ender_eye",
+    "colors": [
+      "6D9195",
+      "68E1B7",
+      "432469",
+      "E01BED"
+    ],
     "id": "umbral_eclipse",
     "inputs": [
       "c:molten_eclipse_alloy",
@@ -1283,6 +1666,12 @@
   },
   {
     "catalyst": "minecraft:heavy_core",
+    "colors": [
+      "412D5C",
+      "B5B5B5",
+      "504A7A",
+      "AEB2CD"
+    ],
     "id": "event_horizon_alloy",
     "inputs": [
       "c:molten_duratium",
@@ -1301,6 +1690,11 @@
   },
   {
     "catalyst": "minecraft:dragon_breath",
+    "colors": [
+      "4C0E80",
+      "D6AF39",
+      "FBAD24"
+    ],
     "id": "wyrmflame_draconium",
     "inputs": [
       "c:molten_draconium",
@@ -1317,6 +1711,11 @@
   },
   {
     "catalyst": "minecraft:end_crystal",
+    "colors": [
+      "4FC1A4",
+      "E06D1B",
+      "F08A5C"
+    ],
     "id": "ichorglass_matrix",
     "inputs": [
       "c:molten_crystal_matrix",
@@ -1333,6 +1732,11 @@
   },
   {
     "catalyst": "minecraft:enchanted_golden_apple",
+    "colors": [
+      "960CF2",
+      "FB8462",
+      "47CF43"
+    ],
     "id": "bountiful_insanite",
     "inputs": [
       "c:molten_insanium",
@@ -1349,6 +1753,11 @@
   },
   {
     "catalyst": "minecraft:wither_skeleton_skull",
+    "colors": [
+      "39D2B2",
+      "28AB8A",
+      "3A173E"
+    ],
     "id": "doomforged_matter",
     "inputs": [
       "c:molten_cursium",
@@ -1365,6 +1774,11 @@
   },
   {
     "catalyst": "minecraft:nether_star",
+    "colors": [
+      "26DE88",
+      "33D29C",
+      "3299FF"
+    ],
     "id": "starborn_vibranium",
     "inputs": [
       "c:molten_vibranium",
@@ -1381,6 +1795,12 @@
   },
   {
     "catalyst": "minecraft:beacon",
+    "colors": [
+      "FF8B04",
+      "212121",
+      "FFE000",
+      "FDE940"
+    ],
     "id": "chaosforged_allthemodium",
     "inputs": [
       "c:molten_allthemodium",
@@ -1399,6 +1819,11 @@
   },
   {
     "catalyst": "minecraft:nether_star",
+    "colors": [
+      "4A4A52",
+      "F07A1E",
+      "C01818"
+    ],
     "id": "neutronic_draconium",
     "inputs": [
       "c:molten_neutronium",
@@ -1415,6 +1840,11 @@
   },
   {
     "catalyst": "minecraft:heavy_core",
+    "colors": [
+      "F0F0F0",
+      "3AD8A8",
+      "FF5050"
+    ],
     "id": "eternium",
     "inputs": [
       "c:molten_infinity",

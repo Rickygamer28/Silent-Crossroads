@@ -1,0 +1,32 @@
+{
+  "ingredient": {
+    "tag": "c:storage_blocks/wraithbound_iesnium"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1600,
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "occultism",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "malum",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "enderio",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": [
+    {
+      "amount": 810,
+      "id": "silentcrossroads:molten_wraithbound_iesnium"
+    }
+  ],
+  "type": "productivemetalworks:item_melting"
+}

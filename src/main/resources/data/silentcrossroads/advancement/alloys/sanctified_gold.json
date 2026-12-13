@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:sanctified_gold_ingot"
+    },
+    "title": "Discovered: Sanctified Gold",
+    "description": "Held Hallowed Gold and Deorum",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "hallowed_gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/hallowed_gold"
+          }
+        ]
+      }
+    },
+    "deorum": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/deorum"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "hallowed_gold"
+    ],
+    [
+      "deorum"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    }
+  ]
+}

@@ -107,7 +107,9 @@ jobs:
           print(f"{len(ours)} mention silentcrossroads")
           drill_ok = any("[drill check] passed" in l for l in log)
           print(f"Drill check passed: {drill_ok}")
-          if not started or ours or not drill_ok:
+          bonus_ok = any("[bonus check] passed" in l for l in log)
+          print(f"Bonus check passed: {bonus_ok}")
+          if not started or ours or not drill_ok or not bonus_ok:
               sys.exit(1)
           EOF
 

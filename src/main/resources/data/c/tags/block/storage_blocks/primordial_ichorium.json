@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:primordial_ichorium_block",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:stormbloom_dragonsteel_block",
+      "required": false
+    }
+  ]
+}

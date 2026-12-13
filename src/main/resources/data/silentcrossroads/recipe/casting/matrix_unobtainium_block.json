@@ -1,0 +1,27 @@
+{
+  "cast": [],
+  "consume_cast": false,
+  "fluid": {
+    "amount": 810,
+    "tag": "c:molten_matrix_unobtainium"
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "avaritia",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "allthemodium",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:matrix_unobtainium_block"
+  },
+  "type": "productivemetalworks:block_casting"
+}

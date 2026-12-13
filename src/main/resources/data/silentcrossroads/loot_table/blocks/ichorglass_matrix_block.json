@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "avaritia",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturgetinker",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "name": "silentcrossroads:ichorglass_matrix_block",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "silentcrossroads:blocks/ichorglass_matrix_block",
+  "type": "minecraft:block"
+}

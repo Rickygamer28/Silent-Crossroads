@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:wraithbound_iesnium_block",
+      "required": false
+    }
+  ]
+}

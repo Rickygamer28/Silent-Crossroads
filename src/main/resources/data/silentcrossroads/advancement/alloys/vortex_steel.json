@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:vortex_steel_ingot"
+    },
+    "title": "Discovered: Vortex Steel",
+    "description": "Held Zeiton Steel and Ianthium",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "zeiton_steel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/zeiton_steel"
+          }
+        ]
+      }
+    },
+    "ianthium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/ianthium"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "zeiton_steel"
+    ],
+    [
+      "ianthium"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "timevortex"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "projectexpansion"
+    }
+  ]
+}

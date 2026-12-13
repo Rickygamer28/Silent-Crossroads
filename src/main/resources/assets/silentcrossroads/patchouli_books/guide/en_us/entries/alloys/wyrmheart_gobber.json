@@ -1,0 +1,20 @@
+{
+  "name": "Wyrmheart Gobber",
+  "icon": "silentcrossroads:wyrmheart_gobber_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 63,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:wyrmheart_gobber_ingot",
+      "text": "Made from Purple Geode and Nether Gobber, with Blaze Rod in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3885 durability, 9 attack, 19 mining speed, 26 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Wyrmheart Gobber plates gives:$(br2)$(l)Ender III:$() 45% chance for projectiles to pass through you.$(br)$(l)Ember III:$() Attackers burn for 5 s.$(br2)Nine ingots make a $(l)Block of Wyrmheart Gobber$(). With Productive Metalworks, the block melts in the Foundry and molten Wyrmheart Gobber casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:wyrmroost,mod:gobber2",
+  "advancement": "silentcrossroads:alloys/wyrmheart_gobber"
+}

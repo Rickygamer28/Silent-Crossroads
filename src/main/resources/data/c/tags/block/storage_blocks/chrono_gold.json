@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:chrono_gold_block",
+      "required": false
+    }
+  ]
+}

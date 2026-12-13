@@ -1,0 +1,20 @@
+{
+  "name": "Stormbloom Dragonsteel",
+  "icon": "silentcrossroads:stormbloom_dragonsteel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 87,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:stormbloom_dragonsteel_ingot",
+      "text": "Made from Lightning Dragonsteel, Terrasteel and Nitro Crystal, with Lightning Rod in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8640 durability, 22.5 attack, 19.5 mining speed, 39 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Stormbloom Dragonsteel plates gives:$(br2)$(l)Storm IV:$() 20% chance to strike attackers with lightning (8 s cooldown).$(br)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br2)Nine ingots make a $(l)Block of Stormbloom Dragonsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Stormbloom Dragonsteel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:iceandfire,mod:botania,mod:powah",
+  "advancement": "silentcrossroads:alloys/stormbloom_dragonsteel"
+}

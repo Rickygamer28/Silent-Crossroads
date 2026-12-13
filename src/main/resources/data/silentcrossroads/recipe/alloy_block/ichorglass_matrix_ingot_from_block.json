@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/ichorglass_matrix"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "avaritia",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturgetinker",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:ichorglass_matrix_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

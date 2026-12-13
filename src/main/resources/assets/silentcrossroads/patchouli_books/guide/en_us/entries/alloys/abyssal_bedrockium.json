@@ -1,0 +1,20 @@
+{
+  "name": "Abyssal Bedrockium",
+  "icon": "silentcrossroads:abyssal_bedrockium_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:abyssal_bedrockium_ingot",
+      "text": "Made from Bedrockium and Ancient Metal, with Crying Obsidian in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3758 durability, 8.5 attack, 13.5 mining speed, 25 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Abyssal Bedrockium plates gives:$(br2)$(l)Bulwark III:$() 9% less damage from everything.$(br)$(l)Chrono III:$() 12% chance to dodge a hit.$(br2)Nine ingots make a $(l)Block of Abyssal Bedrockium$(). With Productive Metalworks, the block melts in the Foundry and molten Abyssal Bedrockium casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:excessive_utilities,mod:cataclysm",
+  "advancement": "silentcrossroads:alloys/abyssal_bedrockium"
+}

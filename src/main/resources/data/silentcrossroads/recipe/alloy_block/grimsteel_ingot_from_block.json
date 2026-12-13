@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/grimsteel"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "enderio",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "evilcraft",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "actuallyadditions",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:grimsteel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

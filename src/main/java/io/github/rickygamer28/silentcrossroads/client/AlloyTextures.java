@@ -12,6 +12,10 @@ public final class AlloyTextures {
 
     public static void register(IEventBus modBus) {
         modBus.addListener(AlloyTextures::onSpriteSourceTypes);
+        // the alloy armor textures are copies of Silent Gear's, recoloured: make them again after a resource reload
+        modBus.addListener((net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent event) ->
+                event.registerReloadListener((net.minecraft.server.packs.resources.ResourceManagerReloadListener)
+                        manager -> AlloyArmorTextures.clear()));
     }
 
     private static void onSpriteSourceTypes(RegisterSpriteSourceTypesEvent event) {

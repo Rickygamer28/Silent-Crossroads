@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/frostpulse_steel"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "undergarden",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "enderio",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:frostpulse_steel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

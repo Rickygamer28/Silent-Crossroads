@@ -19,7 +19,9 @@ import java.util.List;
  */
 public final class AlloyItems {
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(SilentCrossroads.MOD_ID);
+    private static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(SilentCrossroads.MOD_ID);
     private static final List<DeferredItem<Item>> REGISTERED = new ArrayList<>();
+    private static final List<DeferredItem<net.minecraft.world.item.BlockItem>> BLOCK_ITEMS = new ArrayList<>();
     private static final List<Recipe> RECIPES = new ArrayList<>();
 
     /**
@@ -54,6 +56,11 @@ public final class AlloyItems {
         return REGISTERED;
     }
 
+    /** The alloy storage blocks (9 ingots each), as items; registered with their ingots. */
+    public static List<DeferredItem<net.minecraft.world.item.BlockItem>> blocks() {
+        return BLOCK_ITEMS;
+    }
+
     /** The alloys whose mods are all installed. */
     public static List<Recipe> recipes() {
         return RECIPES;
@@ -67,6 +74,13 @@ public final class AlloyItems {
             String id = alloy.id();
             DeferredItem<Item> ingot = ITEMS.registerSimpleItem(id + "_ingot");
             REGISTERED.add(ingot);
+            // the storage block: a metal block like iron's, mined with an iron pickaxe or better
+            var block = BLOCKS.registerSimpleBlock(id + "_block", net.minecraft.world.level.block.state.BlockBehaviour.Properties.of()
+                    .mapColor(net.minecraft.world.level.material.MapColor.METAL)
+                    .requiresCorrectToolForDrops()
+                    .strength(5f, 6f)
+                    .sound(net.minecraft.world.level.block.SoundType.METAL));
+            BLOCK_ITEMS.add(ITEMS.registerSimpleBlockItem(block));
             RECIPES.add(new Recipe(id, alloy.inputs().stream().map(AlloyItems::fluidTag).toList(),
                     ResourceLocation.parse(alloy.output()),
                     ResourceLocation.fromNamespaceAndPath(SilentCrossroads.MOD_ID, id + "_ingot")));
@@ -79,6 +93,7 @@ public final class AlloyItems {
         }
         SilentCrossroads.LOGGER.info("Silent Crossroads: {} of {} alloys have all their mods installed and are registered",
                 REGISTERED.size(), AlloyData.ALLOYS.size());
+        BLOCKS.register(modBus);
         ITEMS.register(modBus);
         modBus.addListener(AlloyItems::onCreativeTab);
         if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
@@ -94,6 +109,9 @@ public final class AlloyItems {
     private static void onCreativeTab(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             for (DeferredItem<Item> item : REGISTERED) event.accept(item);
+        }
+        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+            for (var block : BLOCK_ITEMS) event.accept(block);
         }
     }
 }

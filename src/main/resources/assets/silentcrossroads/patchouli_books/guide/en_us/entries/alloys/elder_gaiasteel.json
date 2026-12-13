@@ -1,0 +1,20 @@
+{
+  "name": "Elder Gaiasteel",
+  "icon": "silentcrossroads:elder_gaiasteel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 57,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:elder_gaiasteel_ingot",
+      "text": "Made from Forgotten Metal and Gaia Spirit Ingot, with Totem Of Undying in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3758 durability, 8.5 attack, 19 mining speed, 25 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Elder Gaiasteel plates gives:$(br2)$(l)Chrono III:$() 12% chance to dodge a hit.$(br)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br2)Nine ingots make a $(l)Block of Elder Gaiasteel$(). With Productive Metalworks, the block melts in the Foundry and molten Elder Gaiasteel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:undergarden,mod:botania",
+  "advancement": "silentcrossroads:alloys/elder_gaiasteel"
+}

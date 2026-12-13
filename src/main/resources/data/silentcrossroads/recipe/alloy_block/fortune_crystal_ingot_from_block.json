@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/fortune_crystal"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "mysticalagriculture",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "astralsorcery",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:fortune_crystal_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,35 @@
+{
+  "cast": [],
+  "consume_cast": false,
+  "fluid": {
+    "amount": 810,
+    "tag": "c:molten_spellwoven_zeiton"
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "irons_spellbooks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "timevortex",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumadditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ars_nouveau",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:spellwoven_zeiton_block"
+  },
+  "type": "productivemetalworks:block_casting"
+}

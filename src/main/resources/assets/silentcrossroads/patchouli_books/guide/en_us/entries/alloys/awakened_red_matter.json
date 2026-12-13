@@ -1,0 +1,20 @@
+{
+  "name": "Awakened Red Matter",
+  "icon": "silentcrossroads:awakened_red_matter_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:awakened_red_matter_ingot",
+      "text": "Made from Awakened Draconium and Red Matter, with Nether Star in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 17 attack, 26 mining speed, 35 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Awakened Red Matter plates gives:$(br2)$(l)Dragonhide IV:$() 60% less fire and explosion damage.$(br)$(l)Dense Matter IV:$() Reflects 40% of the damage you take back at the attacker.$(br2)Nine ingots make a $(l)Block of Awakened Red Matter$(). With Productive Metalworks, the block melts in the Foundry and molten Awakened Red Matter casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:draconicevolution,mod:projecte",
+  "advancement": "silentcrossroads:alloys/awakened_red_matter"
+}

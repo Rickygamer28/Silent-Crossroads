@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:bountiful_insanite_ingot"
+    },
+    "title": "Discovered: Bountiful Insanite",
+    "description": "Held Insanium, Perfect Buddysteel and Empowered Emeradic Crystal",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "insanium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/insanium"
+          }
+        ]
+      }
+    },
+    "perfect_buddysteel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/perfect_buddysteel"
+          }
+        ]
+      }
+    },
+    "empowered_emeradic_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/empowered_emeradic_crystal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "insanium"
+    ],
+    [
+      "perfect_buddysteel"
+    ],
+    [
+      "empowered_emeradic_crystal"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagradditions"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "buddycards"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "actuallyadditions"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Chaotic Violet Matter",
+  "icon": "silentcrossroads:chaotic_violet_matter_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 65,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:chaotic_violet_matter_ingot",
+      "text": "Made from Chaos Heart and Violet Matter, with End Crystal in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 25 attack, 50 mining speed, 40 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Chaotic Violet Matter plates gives:$(br2)$(l)Chaos IV:$() 40% chance to give attackers a random bad effect for 4 s.$(br)$(l)Dense Matter IV:$() Reflects 40% of the damage you take back at the attacker.$(br2)Nine ingots make a $(l)Block of Chaotic Violet Matter$(). With Productive Metalworks, the block melts in the Foundry and molten Chaotic Violet Matter casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:draconicadditions,mod:projectexpansion",
+  "advancement": "silentcrossroads:alloys/chaotic_violet_matter"
+}

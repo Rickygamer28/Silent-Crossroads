@@ -1,0 +1,28 @@
+{
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:ingots/stormcharged_steel"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "iceandfire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "powah",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:stormcharged_steel_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

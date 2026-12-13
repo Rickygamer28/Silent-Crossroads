@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:sourcesalt_ingot"
+    },
+    "title": "Discovered: Sourcesalt",
+    "description": "Held Source Gem and Salis Metal",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "source_gem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/source"
+          }
+        ]
+      }
+    },
+    "salis": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/salis"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "source_gem"
+    ],
+    [
+      "salis"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturgetechcompats"
+    }
+  ]
+}

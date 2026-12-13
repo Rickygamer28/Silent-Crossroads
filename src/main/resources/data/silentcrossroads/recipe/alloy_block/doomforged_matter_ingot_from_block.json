@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/doomforged_matter"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "cataclysm",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "undergarden",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "projecte",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:doomforged_matter_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

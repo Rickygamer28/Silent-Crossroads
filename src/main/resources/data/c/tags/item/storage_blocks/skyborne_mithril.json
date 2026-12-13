@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:skyborne_mithril_block",
+      "required": false
+    }
+  ]
+}

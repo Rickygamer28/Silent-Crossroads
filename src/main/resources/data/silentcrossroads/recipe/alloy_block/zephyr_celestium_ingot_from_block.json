@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/zephyr_celestium"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "aether",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "powah",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:zephyr_celestium_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

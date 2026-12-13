@@ -1,0 +1,20 @@
+{
+  "name": "Arc Chrome",
+  "icon": "silentcrossroads:arc_chrome_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 45,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:arc_chrome_ingot",
+      "text": "Made from Chrome and Charged Certus Quartz, with Redstone Torch in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 674 durability, 3 attack, 8.5 mining speed, 19 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Arc Chrome plates gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Storm I:$() 5% chance to strike attackers with lightning (8 s cooldown).$(br2)Nine ingots make a $(l)Block of Arc Chrome$(). With Productive Metalworks, the block melts in the Foundry and molten Arc Chrome casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:immersive_mechanical,mod:ae2",
+  "advancement": "silentcrossroads:alloys/arc_chrome"
+}

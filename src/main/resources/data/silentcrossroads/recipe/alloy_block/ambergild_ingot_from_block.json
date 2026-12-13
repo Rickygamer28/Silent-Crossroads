@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/ambergild"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "eidolon_repraised",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:ambergild_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

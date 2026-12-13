@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:umbral_mithminite_ingot"
+    },
+    "title": "Discovered: Umbral Mithminite",
+    "description": "Held Arcanus Dark Matter and Mithminite",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "arcanus_dark_matter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/arcanus_dark_matter"
+          }
+        ]
+      }
+    },
+    "mithminite": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/mithminite"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "arcanus_dark_matter"
+    ],
+    [
+      "mithminite"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumadditions"
+    }
+  ]
+}

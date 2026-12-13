@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/chaotic_violet_matter"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "draconicadditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "projectexpansion",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:chaotic_violet_matter_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

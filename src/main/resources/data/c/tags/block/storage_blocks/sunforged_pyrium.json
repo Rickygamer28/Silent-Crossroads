@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:sunforged_pyrium_block",
+      "required": false
+    }
+  ]
+}

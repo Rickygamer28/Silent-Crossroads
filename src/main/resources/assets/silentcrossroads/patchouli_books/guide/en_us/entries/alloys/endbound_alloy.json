@@ -1,0 +1,20 @@
+{
+  "name": "Endbound Alloy",
+  "icon": "silentcrossroads:endbound_alloy_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 25,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:endbound_alloy_ingot",
+      "text": "Made from End Gobber, End Steel and Enderite, with Popped Chorus Fruit in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3885 durability, 9 attack, 19 mining speed, 26 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Endbound Alloy plates gives:$(br2)$(l)Ender V:$() 60% chance for projectiles to pass through you.$(br2)Nine ingots make a $(l)Block of Endbound Alloy$(). With Productive Metalworks, the block melts in the Foundry and molten Endbound Alloy casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:gobber2,mod:enderio,mod:cataclysm",
+  "advancement": "silentcrossroads:alloys/endbound_alloy"
+}

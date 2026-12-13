@@ -1,0 +1,20 @@
+{
+  "name": "Zephyr Celestium",
+  "icon": "silentcrossroads:zephyr_celestium_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 82,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:zephyr_celestium_ingot",
+      "text": "Made from Celestigem, Gravitite and Spirited Crystal, with Phantom Membrane in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1848 durability, 4.5 attack, 13.5 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Zephyr Celestium plates gives:$(br2)$(l)Skyborne III:$() 75% less fall damage.$(br)$(l)Charged II:$() Speed I.$(br2)Nine ingots make a $(l)Block of Zephyr Celestium$(). With Productive Metalworks, the block melts in the Foundry and molten Zephyr Celestium casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:justdirethings,mod:aether,mod:powah",
+  "advancement": "silentcrossroads:alloys/zephyr_celestium"
+}

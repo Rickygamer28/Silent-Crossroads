@@ -1,0 +1,88 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:event_horizon_alloy_ingot"
+    },
+    "title": "Discovered: Event Horizon Alloy",
+    "description": "Held Duratium, Bedrockium, Dwarf Star Alloy and Neutronium",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "duratium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/duratium"
+          }
+        ]
+      }
+    },
+    "bedrockium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/bedrockium"
+          }
+        ]
+      }
+    },
+    "dwarf_star_alloy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/dwarf_star_alloy"
+          }
+        ]
+      }
+    },
+    "neutronium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/neutronium"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "duratium"
+    ],
+    [
+      "bedrockium"
+    ],
+    [
+      "dwarf_star_alloy"
+    ],
+    [
+      "neutronium"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "excessive_utilities"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "timevortex"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "avaritia"
+    }
+  ]
+}

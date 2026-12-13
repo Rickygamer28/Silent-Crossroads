@@ -55,11 +55,6 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:set_draconic"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentgear:mighty"
         },
@@ -112,11 +107,6 @@
       "ranged_damage": 6.5,
       "rarity": 105.0,
       "traits": [
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:set_draconic"
-        },
         {
           "conditions": [],
           "level": 4,

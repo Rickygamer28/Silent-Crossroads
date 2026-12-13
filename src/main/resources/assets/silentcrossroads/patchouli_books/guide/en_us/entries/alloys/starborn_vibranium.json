@@ -1,0 +1,20 @@
+{
+  "name": "Starborn Vibranium",
+  "icon": "silentcrossroads:starborn_vibranium_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 95,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:starborn_vibranium_ingot",
+      "text": "Made from Vibranium, End Gobber and Starmetal, with Nether Star in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 27 attack, 21.5 mining speed, 41 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Starborn Vibranium plates gives:$(br2)$(l)Warborn IV:$() +20% damage dealt.$(br)$(l)Ender IV:$() 60% chance for projectiles to pass through you.$(br)$(l)Starlit IV:$() Night Vision and Luck III.$(br2)Nine ingots make a $(l)Block of Starborn Vibranium$(). With Productive Metalworks, the block melts in the Foundry and molten Starborn Vibranium casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:allthemodium,mod:gobber2,mod:astralsorcery",
+  "advancement": "silentcrossroads:alloys/starborn_vibranium"
+}

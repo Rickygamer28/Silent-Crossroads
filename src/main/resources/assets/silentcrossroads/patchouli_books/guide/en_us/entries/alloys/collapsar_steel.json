@@ -1,0 +1,20 @@
+{
+  "name": "Collapsar Steel",
+  "icon": "silentcrossroads:collapsar_steel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 59,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:collapsar_steel_ingot",
+      "text": "Made from Dwarf Star Alloy and Duratium, with Netherite Scrap in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3630 durability, 8 attack, 16.5 mining speed, 25 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Collapsar Steel plates gives:$(br2)$(l)Dense Matter III:$() Reflects 30% of the damage you take back at the attacker.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a $(l)Block of Collapsar Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Collapsar Steel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:timevortex,mod:oritech",
+  "advancement": "silentcrossroads:alloys/collapsar_steel"
+}

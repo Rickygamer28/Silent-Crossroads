@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/prismatic_chaos"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "randomium",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ae2",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "astralsorcery",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:prismatic_chaos_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

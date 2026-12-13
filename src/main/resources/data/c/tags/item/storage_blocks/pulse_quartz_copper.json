@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:pulse_quartz_copper_block",
+      "required": false
+    }
+  ]
+}

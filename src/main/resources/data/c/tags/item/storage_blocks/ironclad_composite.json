@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:ironclad_composite_block",
+      "required": false
+    }
+  ]
+}

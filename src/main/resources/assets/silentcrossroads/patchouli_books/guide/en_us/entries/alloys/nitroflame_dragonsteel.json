@@ -1,0 +1,20 @@
+{
+  "name": "Nitroflame Dragonsteel",
+  "icon": "silentcrossroads:nitroflame_dragonsteel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 60,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:nitroflame_dragonsteel_ingot",
+      "text": "Made from Nitro Crystal and Fire Dragonsteel, with Tnt in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8400 durability, 22 attack, 19 mining speed, 38 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Nitroflame Dragonsteel plates gives:$(br2)$(l)Storm III:$() 15% chance to strike attackers with lightning (8 s cooldown).$(br)$(l)Ember III:$() Attackers burn for 5 s.$(br2)Nine ingots make a $(l)Block of Nitroflame Dragonsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Nitroflame Dragonsteel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:powah,mod:iceandfire",
+  "advancement": "silentcrossroads:alloys/nitroflame_dragonsteel"
+}

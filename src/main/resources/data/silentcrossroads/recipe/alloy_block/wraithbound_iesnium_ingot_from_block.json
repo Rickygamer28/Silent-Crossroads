@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/wraithbound_iesnium"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "occultism",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "malum",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "enderio",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:wraithbound_iesnium_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,27 @@
+{
+  "cast": [],
+  "consume_cast": false,
+  "fluid": {
+    "amount": 810,
+    "tag": "c:molten_primordial_ichorium"
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturge",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumaturgetinker",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:primordial_ichorium_block"
+  },
+  "type": "productivemetalworks:block_casting"
+}

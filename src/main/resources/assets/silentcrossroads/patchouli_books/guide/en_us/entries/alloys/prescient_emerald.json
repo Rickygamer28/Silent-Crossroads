@@ -1,0 +1,20 @@
+{
+  "name": "Prescient Emerald",
+  "icon": "silentcrossroads:prescient_emerald_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 64,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:prescient_emerald_ingot",
+      "text": "Made from Prescient Crystal and Empowered Emeradic Crystal, with Emerald Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 2419 durability, 7 attack, 16.5 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Prescient Emerald plates gives:$(br2)$(l)Chrono III:$() 12% chance to dodge a hit.$(br)$(l)Fortune III:$() Luck III.$(br2)Nine ingots make a $(l)Block of Prescient Emerald$(). With Productive Metalworks, the block melts in the Foundry and molten Prescient Emerald casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:enderio,mod:actuallyadditions",
+  "advancement": "silentcrossroads:alloys/prescient_emerald"
+}

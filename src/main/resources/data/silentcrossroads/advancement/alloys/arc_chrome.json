@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:arc_chrome_ingot"
+    },
+    "title": "Discovered: Arc Chrome",
+    "description": "Held Chrome and Charged Certus Quartz",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "chrome": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/chrome"
+          }
+        ]
+      }
+    },
+    "charged_certus_quartz": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/charged_certus_quartz"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "chrome"
+    ],
+    [
+      "charged_certus_quartz"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersive_mechanical"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ]
+}

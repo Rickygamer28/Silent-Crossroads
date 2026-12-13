@@ -1,0 +1,31 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/umbral_eclipse"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "justdirethings",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "iceandfire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "voidinspire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "wyrmroost",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:umbral_eclipse_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

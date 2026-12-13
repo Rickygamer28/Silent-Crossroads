@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:knightly_mithril_block",
+      "required": false
+    }
+  ]
+}

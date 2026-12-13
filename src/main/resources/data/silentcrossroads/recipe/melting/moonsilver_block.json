@@ -1,0 +1,28 @@
+{
+  "ingredient": {
+    "tag": "c:storage_blocks/moonsilver"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1000,
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "voidinspire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "pastel",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": [
+    {
+      "amount": 810,
+      "id": "silentcrossroads:molten_moonsilver"
+    }
+  ],
+  "type": "productivemetalworks:item_melting"
+}

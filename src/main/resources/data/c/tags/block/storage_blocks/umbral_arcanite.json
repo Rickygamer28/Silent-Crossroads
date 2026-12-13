@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:umbral_arcanite_block",
+      "required": false
+    }
+  ]
+}

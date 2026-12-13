@@ -1,0 +1,20 @@
+{
+  "name": "Infernal Dawnsteel",
+  "icon": "silentcrossroads:infernal_dawnsteel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 80,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:infernal_dawnsteel_ingot",
+      "text": "Made from Dawnstone, Demon Metal and Red Geode, with Magma Cream in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 9 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Infernal Dawnsteel plates gives:$(br2)$(l)Ember II:$() Attackers burn for 4 s.$(br)$(l)Bloodthirst II:$() Your melee hits heal you for 6% of their damage.$(br)$(l)Dragonhide II:$() 30% less fire and explosion damage.$(br2)Nine ingots make a $(l)Block of Infernal Dawnsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Infernal Dawnsteel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:embers,mod:excessive_utilities,mod:wyrmroost",
+  "advancement": "silentcrossroads:alloys/infernal_dawnsteel"
+}

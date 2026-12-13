@@ -1,0 +1,20 @@
+{
+  "name": "Spirit Steel",
+  "icon": "silentcrossroads:spirit_steel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:spirit_steel_ingot",
+      "text": "Made from Soul Stained Steel and Dark Steel, with Soul Sand in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 3 attack, 8.5 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Spirit Steel plates gives:$(br2)$(l)Soulguard II:$() Once every 30 s, a hit on you is cut by 60%.$(br)$(l)Bulwark II:$() 6% less damage from everything.$(br2)Nine ingots make a $(l)Block of Spirit Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Spirit Steel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:malum,mod:enderio",
+  "advancement": "silentcrossroads:alloys/spirit_steel"
+}

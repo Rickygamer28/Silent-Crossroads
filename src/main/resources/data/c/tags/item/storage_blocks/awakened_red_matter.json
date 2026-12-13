@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:awakened_red_matter_block",
+      "required": false
+    }
+  ]
+}

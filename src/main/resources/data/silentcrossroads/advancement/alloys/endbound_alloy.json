@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:endbound_alloy_ingot"
+    },
+    "title": "Discovered: Endbound Alloy",
+    "description": "Held End Gobber, End Steel and Enderite",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "gobber_end": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/gobber_end"
+          }
+        ]
+      }
+    },
+    "end_steel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/end_steel"
+          }
+        ]
+      }
+    },
+    "enderite": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/enderite"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "gobber_end"
+    ],
+    [
+      "end_steel"
+    ],
+    [
+      "enderite"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gobber2"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ]
+}

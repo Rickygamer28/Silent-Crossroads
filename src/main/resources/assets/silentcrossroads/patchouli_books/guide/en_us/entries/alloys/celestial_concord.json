@@ -1,0 +1,20 @@
+{
+  "name": "Celestial Concord",
+  "icon": "silentcrossroads:celestial_concord_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:celestial_concord_ingot",
+      "text": "Made from Celestial Crystal and Celestigem, with Spyglass in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1639 durability, 4 attack, 11 mining speed, 22 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Celestial Concord plates gives:$(br2)$(l)Starlit II:$() Night Vision and Luck I.$(br)$(l)Skyborne II:$() 50% less fall damage.$(br2)Nine ingots make a $(l)Block of Celestial Concord$(). With Productive Metalworks, the block melts in the Foundry and molten Celestial Concord casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:astralsorcery,mod:justdirethings",
+  "advancement": "silentcrossroads:alloys/celestial_concord"
+}

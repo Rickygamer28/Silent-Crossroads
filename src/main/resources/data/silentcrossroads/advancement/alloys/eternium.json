@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:eternium_ingot"
+    },
+    "title": "Discovered: Eternium",
+    "description": "Held Infinity, Unobtainium-Vibranium Alloy and Awakened Supremium",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "infinity": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/infinity"
+          }
+        ]
+      }
+    },
+    "unobtainium_vibranium_alloy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/unobtainium_vibranium_alloy"
+          }
+        ]
+      }
+    },
+    "awakened_supremium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/awakened_supremium"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "infinity"
+    ],
+    [
+      "unobtainium_vibranium_alloy"
+    ],
+    [
+      "awakened_supremium"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "avaritia"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    }
+  ]
+}

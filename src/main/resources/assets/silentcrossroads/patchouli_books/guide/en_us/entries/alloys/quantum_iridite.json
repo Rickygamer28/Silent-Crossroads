@@ -1,0 +1,20 @@
+{
+  "name": "Quantum Iridite",
+  "icon": "silentcrossroads:quantum_iridite_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 79,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:quantum_iridite_ingot",
+      "text": "Made from Iridium, Zeiton Steel and Energite, with Redstone Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 13 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Quantum Iridite plates gives:$(br2)$(l)Overclock II:$() Haste I.$(br)$(l)Chrono II:$() 8% chance to dodge a hit.$(br)$(l)Charged II:$() Speed I.$(br2)Nine ingots make a $(l)Block of Quantum Iridite$(). With Productive Metalworks, the block melts in the Foundry and molten Quantum Iridite casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:alltheores,mod:timevortex,mod:oritech",
+  "advancement": "silentcrossroads:alloys/quantum_iridite"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Moonsilver",
+  "icon": "silentcrossroads:moonsilver_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:moonsilver_ingot",
+      "text": "Made from Arcane Silver and Moonstone Shard, with Glow Ink Sac in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 569 durability, 3 attack, 11 mining speed, 17 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Moonsilver plates gives:$(br2)$(l)Hallowed I:$() Regeneration I below half health; +5% damage to undead.$(br)$(l)Starlit I:$() Night Vision.$(br2)Nine ingots make a $(l)Block of Moonsilver$(). With Productive Metalworks, the block melts in the Foundry and molten Moonsilver casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:voidinspire,mod:pastel",
+  "advancement": "silentcrossroads:alloys/moonsilver"
+}

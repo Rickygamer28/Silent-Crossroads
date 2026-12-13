@@ -1,0 +1,20 @@
+{
+  "name": "Pulse Quartz Copper",
+  "icon": "silentcrossroads:pulse_quartz_copper_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 75,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:pulse_quartz_copper_ingot",
+      "text": "Made from Quartz Enriched Copper, Pulsating Crystal and Time Crystal, with Comparator in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 603 durability, 3 attack, 12.5 mining speed, 16 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Pulse Quartz Copper plates gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Charged I:$() Speed I.$(br)$(l)Chrono I:$() 4% chance to dodge a hit.$(br2)Nine ingots make a $(l)Block of Pulse Quartz Copper$(). With Productive Metalworks, the block melts in the Foundry and molten Pulse Quartz Copper casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:refinedstorage,mod:enderio,mod:justdirethings",
+  "advancement": "silentcrossroads:alloys/pulse_quartz_copper"
+}

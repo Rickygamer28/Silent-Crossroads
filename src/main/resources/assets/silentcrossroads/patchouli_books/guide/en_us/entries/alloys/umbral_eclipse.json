@@ -1,0 +1,20 @@
+{
+  "name": "Umbral Eclipse",
+  "icon": "silentcrossroads:umbral_eclipse_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 89,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:umbral_eclipse_ingot",
+      "text": "Made from Eclipse Alloy, Ghost Ingot, Charged Void Metal and Purple Geode, with Ender Eye in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3885 durability, 9 attack, 19 mining speed, 26 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Umbral Eclipse plates gives:$(br2)$(l)Nightstalker IV:$() +32% damage at night.$(br)$(l)Void III:$() Attackers get Wither II for 3 s.$(br)$(l)Ender III:$() 45% chance for projectiles to pass through you.$(br2)Nine ingots make a $(l)Block of Umbral Eclipse$(). With Productive Metalworks, the block melts in the Foundry and molten Umbral Eclipse casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:justdirethings,mod:iceandfire,mod:voidinspire,mod:wyrmroost",
+  "advancement": "silentcrossroads:alloys/umbral_eclipse"
+}

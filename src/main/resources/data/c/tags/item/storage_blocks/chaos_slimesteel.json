@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:chaos_slimesteel_block",
+      "required": false
+    }
+  ]
+}

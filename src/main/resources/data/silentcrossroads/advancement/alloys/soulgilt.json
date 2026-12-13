@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:soulgilt_ingot"
+    },
+    "title": "Discovered: Soulgilt",
+    "description": "Held Cthonic Gold and Spirit Attuned Gem",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "cthonic_gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/cthonic_gold"
+          }
+        ]
+      }
+    },
+    "spirit_attuned_gem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/spirit_attuned_gem"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cthonic_gold"
+    ],
+    [
+      "spirit_attuned_gem"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
+    }
+  ]
+}

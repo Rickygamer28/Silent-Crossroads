@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:fortune_crystal_block",
+      "required": false
+    }
+  ]
+}

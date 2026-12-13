@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:eclipsed_starmetal_ingot"
+    },
+    "title": "Discovered: Eclipsed Starmetal",
+    "description": "Held Eclipse Alloy and Starmetal",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "eclipse_alloy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/eclipsealloy"
+          }
+        ]
+      }
+    },
+    "starmetal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/starmetal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "eclipse_alloy"
+    ],
+    [
+      "starmetal"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "justdirethings"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "astralsorcery"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Netherveil Steel",
+  "icon": "silentcrossroads:netherveil_steel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 78,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:netherveil_steel_ingot",
+      "text": "Made from Soul Stained Steel, Void Metal, Iesnium and Shadow Gem, with Soul Lantern in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1717 durability, 4.5 attack, 11.5 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Netherveil Steel plates gives:$(br2)$(l)Soulguard II:$() Once every 30 s, a hit on you is cut by 60%.$(br)$(l)Void II:$() Attackers get Wither I for 3 s.$(br)$(l)Ender II:$() 30% chance for projectiles to pass through you.$(br)$(l)Nightstalker II:$() +16% damage at night.$(br2)Nine ingots make a $(l)Block of Netherveil Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Netherveil Steel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:malum,mod:thaumaturge,mod:occultism,mod:eidolon_repraised",
+  "advancement": "silentcrossroads:alloys/netherveil_steel"
+}

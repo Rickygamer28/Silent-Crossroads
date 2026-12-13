@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:event_horizon_alloy_block",
+      "required": false
+    }
+  ]
+}

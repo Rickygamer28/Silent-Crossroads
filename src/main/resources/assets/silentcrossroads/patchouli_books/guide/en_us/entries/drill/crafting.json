@@ -2,7 +2,7 @@
   "name": "Building a Drill",
   "icon": "silentcrossroads:drill_blueprint",
   "category": "silentcrossroads:drill",
-  "sortnum": 11,
+  "sortnum": 106,
   "pages": [
     {
       "type": "patchouli:text",

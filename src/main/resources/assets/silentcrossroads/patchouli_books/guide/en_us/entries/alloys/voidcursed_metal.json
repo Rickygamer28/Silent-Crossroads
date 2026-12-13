@@ -1,0 +1,20 @@
+{
+  "name": "Voidcursed Metal",
+  "icon": "silentcrossroads:voidcursed_metal_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:voidcursed_metal_ingot",
+      "text": "Made from Cursium and Void Metal, with Ender Eye in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3120 durability, 8 attack, 15 mining speed, 25 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Voidcursed Metal plates gives:$(br2)$(l)Bloodthirst III:$() Your melee hits heal you for 9% of their damage.$(br)$(l)Void III:$() Attackers get Wither II for 3 s.$(br2)Nine ingots make a $(l)Block of Voidcursed Metal$(). With Productive Metalworks, the block melts in the Foundry and molten Voidcursed Metal casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:cataclysm,mod:thaumaturge",
+  "advancement": "silentcrossroads:alloys/voidcursed_metal"
+}

@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:starborn_vibranium_ingot"
+    },
+    "title": "Discovered: Starborn Vibranium",
+    "description": "Held Vibranium, End Gobber and Starmetal",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "vibranium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/vibranium"
+          }
+        ]
+      }
+    },
+    "gobber_end": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/gobber_end"
+          }
+        ]
+      }
+    },
+    "starmetal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/starmetal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "vibranium"
+    ],
+    [
+      "gobber_end"
+    ],
+    [
+      "starmetal"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gobber2"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "astralsorcery"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/event_horizon_alloy"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "oritech",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "excessive_utilities",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "timevortex",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "avaritia",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:event_horizon_alloy_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

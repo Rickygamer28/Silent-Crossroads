@@ -1,0 +1,20 @@
+{
+  "name": "Runic Starsteel",
+  "icon": "silentcrossroads:runic_starsteel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 77,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:runic_starsteel_ingot",
+      "text": "Made from Starmetal, Mithril and Mana Diamond, with Amethyst Shard in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1848 durability, 4.5 attack, 13 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Runic Starsteel plates gives:$(br2)$(l)Starlit II:$() Night Vision and Luck I.$(br)$(l)Arcane III:$() 30% less magic damage.$(br2)Nine ingots make a $(l)Block of Runic Starsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Runic Starsteel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:astralsorcery,mod:irons_spellbooks,mod:botania",
+  "advancement": "silentcrossroads:alloys/runic_starsteel"
+}

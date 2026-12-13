@@ -1,0 +1,20 @@
+{
+  "name": "Fortune Crystal",
+  "icon": "silentcrossroads:fortune_crystal_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 44,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:fortune_crystal_ingot",
+      "text": "Made from Prosperity and Rock Crystal, with Rabbit Foot in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 481 durability, 3 attack, 10.5 mining speed, 16 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Fortune Crystal plates gives:$(br2)$(l)Fortune I:$() Luck I.$(br)$(l)Starlit I:$() Night Vision.$(br2)Nine ingots make a $(l)Block of Fortune Crystal$(). With Productive Metalworks, the block melts in the Foundry and molten Fortune Crystal casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:mysticalagriculture,mod:astralsorcery",
+  "advancement": "silentcrossroads:alloys/fortune_crystal"
+}

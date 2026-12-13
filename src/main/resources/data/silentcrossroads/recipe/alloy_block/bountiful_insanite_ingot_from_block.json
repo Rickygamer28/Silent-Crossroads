@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/bountiful_insanite"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "mysticalagradditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "buddycards",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "actuallyadditions",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "silentcrossroads:bountiful_insanite_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

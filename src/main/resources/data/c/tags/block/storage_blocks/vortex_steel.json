@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:vortex_steel_block",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:dreamstar_zeiton_ingot"
+    },
+    "title": "Discovered: Dreamstar Zeiton",
+    "description": "Held Starmetal, Dream Metal and Zeiton",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "starmetal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/starmetal"
+          }
+        ]
+      }
+    },
+    "dream_metal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/dream"
+          }
+        ]
+      }
+    },
+    "zeiton": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/zeiton"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "starmetal"
+    ],
+    [
+      "dream_metal"
+    ],
+    [
+      "zeiton"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "astralsorcery"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "voidinspire"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "timevortex"
+    }
+  ]
+}

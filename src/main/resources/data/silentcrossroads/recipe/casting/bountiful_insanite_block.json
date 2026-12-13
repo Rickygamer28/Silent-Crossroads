@@ -1,0 +1,31 @@
+{
+  "cast": [],
+  "consume_cast": false,
+  "fluid": {
+    "amount": 810,
+    "tag": "c:molten_bountiful_insanite"
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "mysticalagradditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "buddycards",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "actuallyadditions",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:bountiful_insanite_block"
+  },
+  "type": "productivemetalworks:block_casting"
+}

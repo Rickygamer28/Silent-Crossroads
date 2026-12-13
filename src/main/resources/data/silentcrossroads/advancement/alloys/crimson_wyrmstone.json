@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:crimson_wyrmstone_ingot"
+    },
+    "title": "Discovered: Crimson Wyrmstone",
+    "description": "Held Red Geode and Empowered Restonia Crystal",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "red_geode": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/red_geode"
+          }
+        ]
+      }
+    },
+    "empowered_restonia_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/empowered_restonia_crystal"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "red_geode"
+    ],
+    [
+      "empowered_restonia_crystal"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wyrmroost"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "actuallyadditions"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:chaotic_violet_matter_ingot"
+    },
+    "title": "Discovered: Chaotic Violet Matter",
+    "description": "Held Chaos Heart and Violet Matter",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "chaos_heart": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/chaos_heart"
+          }
+        ]
+      }
+    },
+    "violet_matter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/violet_matter"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "chaos_heart"
+    ],
+    [
+      "violet_matter"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicadditions"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "projectexpansion"
+    }
+  ]
+}

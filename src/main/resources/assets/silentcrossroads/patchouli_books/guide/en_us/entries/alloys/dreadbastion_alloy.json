@@ -1,0 +1,20 @@
+{
+  "name": "Dreadbastion Alloy",
+  "icon": "silentcrossroads:dreadbastion_alloy_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 83,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:dreadbastion_alloy_ingot",
+      "text": "Made from Malignant Pewter, Dark Steel, Ancient Metal and Obsidiansteel, with Crying Obsidian in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 9 mining speed, 23 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Dreadbastion Alloy plates gives:$(br2)$(l)Bloodthirst II:$() Your melee hits heal you for 6% of their damage.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br)$(l)Chrono II:$() 8% chance to dodge a hit.$(br2)Nine ingots make a $(l)Block of Dreadbastion Alloy$(). With Productive Metalworks, the block melts in the Foundry and molten Dreadbastion Alloy casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:malum,mod:enderio,mod:cataclysm,mod:forbidden_arcanus",
+  "advancement": "silentcrossroads:alloys/dreadbastion_alloy"
+}

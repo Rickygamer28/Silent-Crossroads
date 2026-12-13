@@ -1,0 +1,20 @@
+{
+  "name": "Neutronic Draconium",
+  "icon": "silentcrossroads:neutronic_draconium_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 97,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:neutronic_draconium_ingot",
+      "text": "Made from Neutronium, Awakened Draconium and Red Matter, with Nether Star in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 10260 durability, 81 attack, 81 mining speed, 56 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Neutronic Draconium plates gives:$(br2)$(l)Dense Matter V:$() Reflects 50% of the damage you take back at the attacker.$(br)$(l)Dragonhide IV:$() 60% less fire and explosion damage.$(br2)Nine ingots make a $(l)Block of Neutronic Draconium$(). With Productive Metalworks, the block melts in the Foundry and molten Neutronic Draconium casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:avaritia,mod:draconicevolution,mod:projecte",
+  "advancement": "silentcrossroads:alloys/neutronic_draconium"
+}

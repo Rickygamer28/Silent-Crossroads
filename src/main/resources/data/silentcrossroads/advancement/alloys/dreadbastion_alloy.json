@@ -1,0 +1,88 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:dreadbastion_alloy_ingot"
+    },
+    "title": "Discovered: Dreadbastion Alloy",
+    "description": "Held Malignant Pewter, Dark Steel, Ancient Metal and Obsidiansteel",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "malignant_pewter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/malignant_pewter"
+          }
+        ]
+      }
+    },
+    "dark_steel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/dark_steel"
+          }
+        ]
+      }
+    },
+    "ancient_metal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/ancient_metal"
+          }
+        ]
+      }
+    },
+    "obsidiansteel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/obsidiansteel"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "malignant_pewter"
+    ],
+    [
+      "dark_steel"
+    ],
+    [
+      "ancient_metal"
+    ],
+    [
+      "obsidiansteel"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    }
+  ]
+}

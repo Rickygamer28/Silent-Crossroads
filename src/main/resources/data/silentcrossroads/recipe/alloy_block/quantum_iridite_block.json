@@ -1,0 +1,32 @@
+{
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:ingots/quantum_iridite"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "alltheores",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "timevortex",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "oritech",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:quantum_iridite_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}
