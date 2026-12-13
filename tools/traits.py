@@ -1077,6 +1077,8 @@ def sg_max_levels():
 def stage_of(mid, mat):
     import trait_sets
     from alloy_defs import BY_ID
+    if mid in trait_sets.STAGE:  # set by hand (an alloy whose tier sits below one of its metals' stage)
+        return trait_sets.STAGE[mid]
     if mid in BY_ID:  # a Crossroads alloy: its strongest parent's stage
         parents = [json.load(open(os.path.join(MATS, f"{p}.json"))) for p in BY_ID[mid].parents]
         return max((stage_of(p, m) for p, m in zip(BY_ID[mid].parents, parents)), key="EMLX".index)

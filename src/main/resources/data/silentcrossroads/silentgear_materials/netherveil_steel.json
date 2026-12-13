@@ -51,7 +51,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:weakening"
         },
         {
@@ -61,7 +61,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:jagged"
         },
         {
@@ -71,32 +71,22 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:holy"
-        },
-        {
-          "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:spirit_reaper"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:void_hunger"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:otherworld_sight"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:shade"
         }
       ]
@@ -109,7 +99,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:weakening"
         }
       ]
@@ -139,12 +129,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:weakening"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:jagged"
         }
       ]

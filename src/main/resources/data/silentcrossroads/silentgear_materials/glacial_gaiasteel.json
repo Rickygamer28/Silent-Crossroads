@@ -80,16 +80,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:frostbite"
         }
@@ -146,16 +136,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:snow_walker"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:renew"
         },
         {
           "conditions": [],

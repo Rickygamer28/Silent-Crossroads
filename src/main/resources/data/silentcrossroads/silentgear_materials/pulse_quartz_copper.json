@@ -73,11 +73,6 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:conductive"
         },
         {

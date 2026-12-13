@@ -71,21 +71,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:soul_forged"
         },
@@ -117,15 +102,15 @@
       "armor/chestplate": 15.0,
       "armor/helmet": 8.0,
       "armor/leggings": 12.0,
-      "armor_durability": 155.0,
+      "armor_durability": 160.0,
       "armor_toughness": 26.5,
       "attack_damage": 26.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 8731.0,
+      "durability": 9001.0,
       "enchantment_value": 30.0,
-      "harvest_speed": 34.0,
+      "harvest_speed": 50.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "c:incorrect_for_vibranium_tool",
         "level_hint": "6",
@@ -152,21 +137,6 @@
           "conditions": [],
           "level": 4,
           "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
         },
         {
           "conditions": [],

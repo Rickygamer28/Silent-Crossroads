@@ -80,16 +80,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:stormcaller"
         },
@@ -151,16 +141,6 @@
           "conditions": [],
           "level": 4,
           "trait": "silentgear:magnetic"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:light"
         },
         {
           "conditions": [],

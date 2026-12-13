@@ -79,7 +79,9 @@ def alloy_material(alloy):
             best = min(best, max(max(values), caps[key] * BAND_SLACK))
         cap = num(top.get(key))
         if cap and alloy.id not in ENDGAME:
-            best = min(best, cap * 0.97)
+            # held just under the top Allthemodium alloy, but never below its own strongest metal: an alloy of an
+            # endgame metal (neutronium, crystal matrix, chaos heart, insanium) stays at least as good as that metal
+            best = min(best, max(cap * 0.97, max(values)))
         main[key] = float(round(best)) if key in ("durability", "armor", "armor_durability", "magic_armor") \
             else round(best * 2) / 2
     main["enchantment_value"] = max(num(m.get("enchantment_value")) or 0 for m in mains)

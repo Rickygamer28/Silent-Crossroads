@@ -77,11 +77,6 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:sturdy"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:static_charge"
         },
         {

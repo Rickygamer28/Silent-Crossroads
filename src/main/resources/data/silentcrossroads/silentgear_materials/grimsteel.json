@@ -72,11 +72,6 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:ancient"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:soul_binding"
         },
         {

@@ -70,21 +70,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:hard"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:ancient"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:second_wind"
         },
@@ -146,21 +131,6 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:forgotten_wrath"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:hard"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:ancient"
         },
         {
           "conditions": [],
