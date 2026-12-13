@@ -27,6 +27,16 @@ public final class ModComponents {
             COMPONENTS.registerComponentType("storage_link",
                     b -> b.persistent(GlobalPos.CODEC).networkSynchronized(GlobalPos.STREAM_CODEC));
 
+    /** The battery installed in a drill (any Forge Energy item or block from the drill_batteries tag). */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<net.minecraft.world.item.ItemStack>> DRILL_BATTERY =
+            COMPONENTS.registerComponentType("drill_battery",
+                    b -> b.persistent(net.minecraft.world.item.ItemStack.CODEC)
+                            .networkSynchronized(net.minecraft.world.item.ItemStack.STREAM_CODEC));
+    /** How much Forge Energy the installed battery holds, so the drill holds as much. */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> DRILL_CAPACITY =
+            COMPONENTS.registerComponentType("drill_capacity",
+                    b -> b.persistent(Codec.INT).networkSynchronized(ByteBufCodecs.VAR_INT));
+
     private ModComponents() {}
 
     public static void register(IEventBus modBus) {

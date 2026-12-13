@@ -96,6 +96,9 @@ SHAPES = {
     "star": [
         ".....XX.....", ".....XX.....", "....XXXX....", "....XXXX....", "XXXXXXXXXXXX", "XXXXX..XXXXX",
         "....XXXX....", "....XXXX....", ".....XX.....", ".....XX.....", "............", "............"],
+    "drill": [
+        "..........XX", ".........XXX", "........XXX.", ".......XXXX.", "......XXXX..", ".....XXXX...",
+        "..XXXXXXX...", ".XXXXXXX....", "XXXXXXX.....", "XX.XXX......", "....XX......", ".....X......"],
     "shuriken": [
         "XX..........", "XXX......XX.", ".XXX...XXXX.", "..XXXXXXXX..", "...XX..XX...", "...X....X...",
         "...XX..XX...", "..XXXXXXXX..", ".XXXX...XXX.", ".XX......XXX", "..........XX", "............"],
@@ -189,6 +192,7 @@ def main():
     for gear, part, count, shape in REVERIE:
         casts.append((f"{gear}_cast", RG, f"{RG}:{part}", f"{RG}:{gear}", count, shape))
     casts.append(("shuriken_cast", SHURIKEN, f"{SHURIKEN}:shuriken_blade", f"{SHURIKEN}:shuriken", 1, "shuriken"))
+    casts.append(("drill_head_cast", NS, f"{NS}:drill_head", f"{NS}:drill", 4, "drill"))   # our own drill
 
     for d in ("recipe/cast_making", "recipe/part_casting"):
         full = os.path.join(ROOT, f"data/{NS}", d)
@@ -224,6 +228,8 @@ def main():
         if mod == RG:
             gear = gear_type.split(":")[1]
             blueprints[cast_id] = f"{RG}:item/blueprint_{gear}"
+        elif mod == NS:
+            blueprints[cast_id] = f"{NS}:item/blueprint_{gear_type.split(':')[1]}"
         lang[f"item.{NS}.{cast_id}"] = f"{title(cast_id[:-5])} Cast"
 
     write(f"assets/{NS}/cast_shapes.json", {"casts": blueprints})

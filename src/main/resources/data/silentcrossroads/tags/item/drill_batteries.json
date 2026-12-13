@@ -1,0 +1,169 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "powah:battery_starter",
+      "required": false
+    },
+    {
+      "id": "powah:battery_basic",
+      "required": false
+    },
+    {
+      "id": "powah:battery_hardened",
+      "required": false
+    },
+    {
+      "id": "powah:battery_blazing",
+      "required": false
+    },
+    {
+      "id": "powah:battery_niotic",
+      "required": false
+    },
+    {
+      "id": "powah:battery_spirited",
+      "required": false
+    },
+    {
+      "id": "powah:battery_nitro",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cell_starter",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cell_basic",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cell_hardened",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cell_blazing",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cell_niotic",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cell_spirited",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cell_nitro",
+      "required": false
+    },
+    {
+      "id": "mekanism:energy_tablet",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_energy_cube",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_energy_cube",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_energy_cube",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_energy_cube",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:wyvern_capacitor",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:draconic_capacitor",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:chaotic_capacitor",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:single_battery",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:double_battery",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:triple_battery",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:quadruple_battery",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:quintuple_battery",
+      "required": false
+    },
+    {
+      "id": "enderio:basic_capacitor_bank",
+      "required": false
+    },
+    {
+      "id": "enderio:advanced_capacitor_bank",
+      "required": false
+    },
+    {
+      "id": "enderio:vibrant_capacitor_bank",
+      "required": false
+    },
+    {
+      "id": "oritech:basic_battery",
+      "required": false
+    },
+    {
+      "id": "oritech:advanced_battery",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:capacitor_lv",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:capacitor_mv",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:capacitor_hv",
+      "required": false
+    },
+    {
+      "id": "fluxnetworks:basic_flux_storage",
+      "required": false
+    },
+    {
+      "id": "fluxnetworks:herculean_flux_storage",
+      "required": false
+    },
+    {
+      "id": "fluxnetworks:gargantuan_flux_storage",
+      "required": false
+    },
+    {
+      "id": "allthemodium:allthemodium_capacitor",
+      "required": false
+    },
+    {
+      "id": "allthemodium:vibranium_capacitor",
+      "required": false
+    },
+    {
+      "id": "allthemodium:unobtainium_capacitor",
+      "required": false
+    }
+  ]
+}

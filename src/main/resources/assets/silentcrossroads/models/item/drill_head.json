@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "silentcrossroads:item/drill/main",
+    "layer1": "silentcrossroads:item/drill/_highlight",
+    "layer2": "silentgear:item/part_marker"
+  }
+}

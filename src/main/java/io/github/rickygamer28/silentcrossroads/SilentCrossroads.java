@@ -24,6 +24,7 @@ public class SilentCrossroads {
         io.github.rickygamer28.silentcrossroads.trait.SilentCrossroadsTraits.register(modBus);
         io.github.rickygamer28.silentcrossroads.trait.ModComponents.register(modBus);
         AlloyItems.register(modBus);
+        io.github.rickygamer28.silentcrossroads.drill.DrillSetup.register(modBus);
         CrossroadsTab.register(modBus);
         modBus.addListener(io.github.rickygamer28.silentcrossroads.trait.GearEnergy::registerCapabilities);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.register(io.github.rickygamer28.silentcrossroads.trait.TraitEvents.class);

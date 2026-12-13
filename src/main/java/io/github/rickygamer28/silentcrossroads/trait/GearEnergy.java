@@ -15,8 +15,8 @@ import net.silentchaos512.gear.api.item.GearItem;
 import java.util.List;
 
 /**
- * Forge Energy on Silent Gear items. Gear holds energy only while it has a trait with an energy_storage hook; the
- * capacity is the sum of those traits' value_per_level times their level. Any FE charger can fill it.
+ * Forge Energy on Silent Gear items. Gear holds energy while it has a trait with an energy_storage hook (the sum of
+ * those traits' value_per_level times their level) or, for a drill, a battery. Any FE charger can fill it.
  */
 public final class GearEnergy {
     private GearEnergy() {}
@@ -24,7 +24,10 @@ public final class GearEnergy {
     public static int capacity(ItemStack stack) {
         float total = 0f;
         for (TraitScan.Found f : TraitScan.find(stack, ModHookEffect.Hook.ENERGY_STORAGE)) total += f.value();
-        return (int) Math.max(0, Math.min(Integer.MAX_VALUE, total * Config.get(Config.ENERGY_CAPACITY)));
+        long traits = (long) Math.max(0, total * Config.get(Config.ENERGY_CAPACITY));
+        // a drill also holds what its battery holds
+        long battery = stack.getOrDefault(ModComponents.DRILL_CAPACITY.get(), 0);
+        return (int) Math.min(Integer.MAX_VALUE, traits + battery);
     }
 
     public static int stored(ItemStack stack) {

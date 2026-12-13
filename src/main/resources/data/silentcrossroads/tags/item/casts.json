@@ -296,6 +296,10 @@
     {
       "id": "silentcrossroads:shuriken_cast",
       "required": false
+    },
+    {
+      "id": "silentcrossroads:drill_head_cast",
+      "required": false
     }
   ]
 }

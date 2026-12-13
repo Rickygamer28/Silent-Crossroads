@@ -82,5 +82,6 @@ public final class CastData {
             new Entry("robe_chestplate_cast", "reveriegear"),
             new Entry("robe_leggings_cast", "reveriegear"),
             new Entry("robe_boots_cast", "reveriegear"),
-            new Entry("shuriken_cast", "sg_addon_shuriken"));
+            new Entry("shuriken_cast", "sg_addon_shuriken"),
+            new Entry("drill_head_cast", "silentcrossroads"));
 }

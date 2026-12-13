@@ -72,6 +72,7 @@
     "robe_helmet_cast": "reveriegear:item/blueprint_robe_helmet",
     "robe_chestplate_cast": "reveriegear:item/blueprint_robe_chestplate",
     "robe_leggings_cast": "reveriegear:item/blueprint_robe_leggings",
-    "robe_boots_cast": "reveriegear:item/blueprint_robe_boots"
+    "robe_boots_cast": "reveriegear:item/blueprint_robe_boots",
+    "drill_head_cast": "silentcrossroads:item/blueprint_drill"
   }
 }
