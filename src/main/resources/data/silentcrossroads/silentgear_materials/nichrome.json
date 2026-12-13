@@ -79,7 +79,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:heat_resistant"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -102,7 +109,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 11.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:heat_resistant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

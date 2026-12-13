@@ -101,7 +101,14 @@
           "value": -0.1
         }
       ],
-      "rarity": 4.0
+      "rarity": 4.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:wrench"
+        }
+      ]
     },
     "silentgear:tip": {
       "armor_durability": {
@@ -132,7 +139,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 2.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:wrench"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

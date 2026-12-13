@@ -97,7 +97,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 3147.0,
+      "durability": 3120.0,
       "enchantment_value": 22.0,
       "harvest_speed": 15.0,
       "harvest_tier": {
@@ -153,7 +153,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:soulbound"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -162,7 +169,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 450.0
+        "value": 446.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -176,7 +183,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 22.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:soulbound"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:jagged"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

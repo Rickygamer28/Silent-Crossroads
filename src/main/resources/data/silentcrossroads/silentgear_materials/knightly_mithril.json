@@ -94,7 +94,14 @@
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
       },
-      "rarity": 50.0
+      "rarity": 50.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:swift_casting"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

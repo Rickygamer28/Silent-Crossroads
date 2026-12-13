@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagradditions"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/raw_insanium"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/raw_insanium"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 2400,
+  "result": [
+    {
+      "amount": 1620,
+      "id": "silentcrossroads:molten_insanium"
+    }
+  ]
+}

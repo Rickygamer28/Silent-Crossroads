@@ -1,0 +1,72 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "cloth",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/fireproof_scalemail"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFA84A2A",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.fireproof_scalemail"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.3
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 3.0
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 20.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:fireproof"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flame_ward"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:heat_resistant"
+        }
+      ]
+    },
+    "silentgear:lining": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flame_ward"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:heat_resistant"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

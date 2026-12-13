@@ -162,7 +162,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -185,7 +192,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 24.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

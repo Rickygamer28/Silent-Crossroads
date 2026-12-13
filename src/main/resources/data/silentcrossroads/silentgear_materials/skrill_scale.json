@@ -1,0 +1,57 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/skrill_scale"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF7A5AB8",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.skrill_scale"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.25
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 2.5
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 18.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:static_charge"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:light"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

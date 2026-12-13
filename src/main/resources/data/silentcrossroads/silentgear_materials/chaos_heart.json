@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "gem",
-      "endgame"
+      "endgame",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -147,7 +148,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:energy_core"
+        }
+      ]
     },
     "silentgear:setting": {
       "traits": [
@@ -179,7 +187,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 25.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:energy_core"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:mighty"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

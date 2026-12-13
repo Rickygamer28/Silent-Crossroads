@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ores/spirit_attuned_gem"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:ores/spirit_attuned_gem"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1200,
+  "result": [
+    {
+      "amount": 300,
+      "id": "silentcrossroads:molten_spirit_attuned_gem"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "randomium"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "silentcrossroads:materials/randomium"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "silentcrossroads:materials/randomium"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1200,
+  "result": [
+    {
+      "amount": 100,
+      "id": "silentcrossroads:molten_randomium"
+    }
+  ]
+}

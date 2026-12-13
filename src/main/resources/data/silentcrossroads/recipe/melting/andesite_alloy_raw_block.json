@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/raw_andesite_alloy"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/raw_andesite_alloy"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 800,
+  "result": [
+    {
+      "amount": 1620,
+      "id": "silentcrossroads:molten_andesite_alloy"
+    }
+  ]
+}

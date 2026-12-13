@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:molten_niotic_crystal",
+      "required": false
+    }
+  ]
+}

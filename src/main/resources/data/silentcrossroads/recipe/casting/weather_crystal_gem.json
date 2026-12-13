@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    }
+  ],
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "item": "productivemetalworks:gem_cast"
+  },
+  "consume_cast": false,
+  "fluid": {
+    "amount": 100,
+    "tag": "c:molten_weather_crystal"
+  },
+  "result": {
+    "count": 1,
+    "id": "enderio:weather_crystal"
+  }
+}

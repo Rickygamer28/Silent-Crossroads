@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "gem",
-      "intermediate"
+      "intermediate",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -74,7 +75,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        }
+      ]
     },
     "silentgear:setting": {
       "traits": [
@@ -111,7 +119,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 8.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:imperial"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

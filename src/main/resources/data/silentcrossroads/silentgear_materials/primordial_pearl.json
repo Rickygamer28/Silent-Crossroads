@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "gem",
-      "endgame"
+      "endgame",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -91,7 +92,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2997.0,
+      "durability": 2971.0,
       "enchantment_value": 30.0,
       "harvest_speed": 15.5,
       "harvest_tier": {
@@ -137,7 +138,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:renew"
+        }
+      ]
     },
     "silentgear:setting": {
       "traits": [
@@ -155,7 +163,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 450.0
+        "value": 446.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -169,7 +177,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 24.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:stellar"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

@@ -28,6 +28,10 @@ public final class MoltenMetals {
         for (MoltenMetalsData.Spec spec : MoltenMetalsData.ALL) {
             metal(spec.name(), spec.color(), spec.light(), spec.temperature());
         }
+        // every other Crossroads metal and gem, so all of them go in the Foundry (tools/foundry_all.py)
+        for (MoltenMetalsData.Spec spec : MoltenMetalsAuto.ALL) {
+            metal(spec.name(), spec.color(), spec.light(), spec.temperature());
+        }
     }
 
     /** One molten metal: its fluid type, still and flowing fluids, and its colour for rendering. */

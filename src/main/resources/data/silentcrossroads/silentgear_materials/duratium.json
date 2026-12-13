@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "metal",
-      "endgame"
+      "endgame",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -86,7 +87,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 3466.0,
+      "durability": 3457.0,
       "enchantment_value": 14.0,
       "harvest_speed": 15.5,
       "harvest_tier": {
@@ -132,7 +133,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:second_wind"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -141,7 +149,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 520.0
+        "value": 519.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -155,7 +163,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 21.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:second_wind"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:sturdy"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:molten_pulsating_crystal",
+      "required": false
+    }
+  ]
+}

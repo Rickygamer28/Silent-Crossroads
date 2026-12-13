@@ -8,14 +8,6 @@
     {
       "id": "solarflux:photovoltaic_cell_4",
       "required": false
-    },
-    {
-      "id": "solarflux:photovoltaic_cell_5",
-      "required": false
-    },
-    {
-      "id": "solarflux:photovoltaic_cell_6",
-      "required": false
     }
   ]
 }

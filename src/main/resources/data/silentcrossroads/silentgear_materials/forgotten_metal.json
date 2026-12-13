@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "metal",
-      "endgame"
+      "endgame",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -127,7 +128,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:forgotten_wrath"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -150,7 +158,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 20.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:forgotten_wrath"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:utheric"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

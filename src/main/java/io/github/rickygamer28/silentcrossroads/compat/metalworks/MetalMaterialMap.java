@@ -29,6 +29,7 @@ import java.util.Map;
  */
 public final class MetalMaterialMap {
     private static final TagKey<Item> INGOTS = TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", "ingots"));
+    private static final TagKey<Item> GEMS = TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", "gems"));
 
     /**
      * A Foundry fluid that can be used in the Gear Forge. Holds the material's ID, not the Material object:
@@ -88,8 +89,10 @@ public final class MetalMaterialMap {
             try {
                 if (!material.isSimple()) continue;
 
-                // Only materials the Metal Alloyer would accept (metals and metal dusts)
-                if (!Const.METAL_ALLOY_MAKER_INFO.acceptsMaterial(MaterialInstance.of(DataResource.material(id)))) continue;
+                // Only metals and gems (what the Metal Alloyer or the Recrystallizer would accept)
+                MaterialInstance instance = MaterialInstance.of(DataResource.material(id));
+                if (!Const.METAL_ALLOY_MAKER_INFO.acceptsMaterial(instance)
+                        && !Const.GEM_ALLOY_MAKER_INFO.acceptsMaterial(instance)) continue;
 
                 for (ItemStack stack : material.getIngredient().getItems()) {
                     if (stack.isEmpty()) continue;
@@ -102,9 +105,9 @@ public final class MetalMaterialMap {
                     temps.merge(id, temp, Math::min);
 
                     Entry existing = map.get(molten.getFluid());
-                    boolean isIngot = stack.is(INGOTS);
-                    // Prefer ingots as the reference item, so one unit = one ingot
-                    if (existing == null || (isIngot && !existing.exampleItem().is(INGOTS))) {
+                    boolean isIngot = stack.is(INGOTS) || stack.is(GEMS);
+                    // Prefer ingots and gems as the reference item, so one unit = one ingot or one gem
+                    if (existing == null || (isIngot && !existing.exampleItem().is(INGOTS) && !existing.exampleItem().is(GEMS))) {
                         map.put(molten.getFluid(), new Entry(id, stack.copyWithCount(1), molten.getAmount()));
                         if (existing == null) count++;
                     }

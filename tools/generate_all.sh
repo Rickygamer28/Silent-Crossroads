@@ -9,4 +9,5 @@ python3 alloys.py
 python3 casts.py
 python3 guide.py
 python3 traits.py
+python3 foundry_all.py
 python3 balance.py --report > /tmp/balance_report.txt

@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "metal",
-      "endgame"
+      "endgame",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -122,7 +123,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -145,7 +153,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 24.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:sturdy"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

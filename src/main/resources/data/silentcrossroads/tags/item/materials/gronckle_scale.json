@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bookofdragons:gronckle_scales",
+      "required": false
+    }
+  ]
+}

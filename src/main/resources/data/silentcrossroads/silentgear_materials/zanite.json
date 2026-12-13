@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "gem",
-      "intermediate"
+      "intermediate",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -69,7 +70,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:zanite_edge"
+        }
+      ]
     },
     "silentgear:setting": {
       "traits": [
@@ -106,7 +114,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 9.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:zanite_edge"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

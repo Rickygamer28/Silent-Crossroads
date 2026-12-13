@@ -178,7 +178,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:light"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -187,7 +194,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 370.0
+        "value": 373.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -201,7 +208,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 21.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

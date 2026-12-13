@@ -158,7 +158,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:mana_mend"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -181,7 +188,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 21.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:mana_mend"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:adamant"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

@@ -158,7 +158,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dragon_strike_lightning"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -181,7 +188,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 24.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dragon_strike_lightning"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:accelerate"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

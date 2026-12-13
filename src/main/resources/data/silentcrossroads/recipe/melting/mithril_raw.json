@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:raw_materials/mithril"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:raw_materials/mithril"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1100,
+  "result": [
+    {
+      "amount": 180,
+      "id": "silentcrossroads:molten_mithril"
+    }
+  ]
+}

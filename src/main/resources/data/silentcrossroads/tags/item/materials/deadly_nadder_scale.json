@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bookofdragons:deadlynadder_scales",
+      "required": false
+    }
+  ]
+}

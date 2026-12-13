@@ -1,0 +1,69 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "synthetic",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/elite_photovoltaic_cell"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF5A3A9A",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.elite_photovoltaic_cell"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.2
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 2.0
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 20.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:solar_cell"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:light"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.2
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 160.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:solar_cell"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

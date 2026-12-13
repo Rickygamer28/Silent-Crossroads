@@ -92,7 +92,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 3172.0,
+      "durability": 3154.0,
       "enchantment_value": 20.0,
       "harvest_speed": 17.0,
       "harvest_tier": {
@@ -138,7 +138,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -147,7 +154,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 476.0
+        "value": 473.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -161,7 +168,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 22.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:reach"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

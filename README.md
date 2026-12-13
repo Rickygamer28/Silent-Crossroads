@@ -14,7 +14,7 @@ Silent Crossroads adds Silent Gear materials for items from other mods. Each one
 | L_Ender's Cataclysm | Ignitium, Witherite, Monstrous Horn |
 | Create | Andesite Alloy |
 | Mowzie's Mobs | Naga Fang, Ice Crystal (tip), Luminous Jelly (binding), Elokosa Paw (tip), Bluff Rod (handle) |
-| Dragons of Berk | Deathgripper Venom (tip) |
+| Book of Dragons | Scales of all ten dragons (coatings: Terrible Terror and Hobgobbler early; Gronckle, Deadly Nadder, Speed Stinger, Whispering Death and Hideous Zippleback mid; Monstrous Nightmare, Skrill and Night Fury late) and Fireproof Scalemail (lining and coating) |
 | Supplementaries | Flax (binding and bow string) |
 
 ### 0.18: everything else the supported mods had
@@ -57,9 +57,8 @@ A check of every supported mod for items that make sense as materials added thes
 | Frostmaw's Wrath | Hits give Slowness II and Mining Fatigue | Ice Crystal (Mowzie's Mobs) |
 | Elokosa Hunt | More damage at night; Speed at night | Elokosa Paw (Mowzie's Mobs) |
 | Bioluminescent | Night vision in the dark | Luminous Jelly (Mowzie's Mobs) |
-| Gronckle Forged | Faster movement; chance not to use durability | Gronckle Iron (Dragons of Berk) |
-| Belzium Plating | Armor toughness and knockback resistance | Belzium (Dragons of Berk) |
-| Deathgrip Venom | Poison and near-paralysis | Deathgripper Venom (Dragons of Berk) |
+| Gronckle Forged | Faster movement; chance not to use durability | Gronckle Iron (Book of Dragons) |
+| Paralytic Venom | Hits nearly paralyse the target | Speed Stinger Scales (Book of Dragons) |
 | Infinity Edge | +20% damage per level to bosses | Infinity (Avaritia) |
 | Endest Warp | Sneak and jump to blink 5 blocks per level | Endest Pearl (Avaritia) |
 | Dragon's Vigor | Regeneration while health is low | Fire, Ice and Lightning Dragon Hearts, Hydra Heart (Ice and Fire) |
@@ -68,7 +67,7 @@ A check of every supported mod for items that make sense as materials added thes
 | Solar Flare | More damage by day; fire resistance in sunlight | Sun Crystal (Excessive Utilities) |
 | Mermaid's Grace | Dolphin's Grace in water | Mermaid's Gem (Pastel) |
 | Matter Mastery | Haste and more block reach | ProjectExpansion's matters |
-| Flux Networks / Solar Flux Reborn | Flux Dust (tip), Photovoltaic Cell (tip and coating, with Solar Cell energy that recharges in sunlight) |
+| Flux Networks / Solar Flux Reborn | Flux Dust (tip); Basic, regular and Elite Photovoltaic Cells (cells I–II, III–IV and V–VI; tip and coating, with Solar Cell energy that recharges in sunlight, stronger each step) |
 | Vanilla | Chains, Ender Pearl, Nether Star, Echo Shard, Heart of the Sea, Nautilus Shell and more |
 
 ### More metals
@@ -96,7 +95,7 @@ A check of every supported mod for items that make sense as materials added thes
 | Botania (Revived) | Manasteel, Elementium, Terrasteel, Gaia Spirit Ingot, Mana Diamond, Dragonstone |
 | Embers / Iron's Spells | Dawnstone, Dwarven Mithril; Arcane Ingot, Mithril, Pyrium |
 | Oritech / Industrial Foregoing | Energite, Fluxite, Adamant, Duratium, Prometheum; Pink Slime |
-| Dragons of Berk / Randomium | Gronckle Iron, Belzium; Randomium (gem, with Chaos Strike) |
+| Book of Dragons / Randomium | Gronckle Iron; Randomium (gem, with Chaos Strike) |
 | Avaritia (Re:Avaritia) | Crystal Matrix, Neutronium and Infinity (as strong as Avaritia's own tools: Infinity has +100 attack and 100 mining speed, Unbreakable); Blaze Cube, Endest Pearl and Diamond Lattice (tips), Infinity Catalyst (coating) |
 
 Up to the netherite tier, their stats sit on one ladder built around Silent Gear's own metals (`LADDER` in `tools/add_metals.py`): iron tier 250 to 650 durability, diamond tier 900 to 1800, netherite tier 2000 to 3700 (tyrian steel is 3652). A material whose mod has gear of its own takes that gear's numbers, read from the mod's jar (`tools/native_gear.py`), converted to Silent Gear's scale for its tier: vanilla iron and diamond gear match Silent Gear's own, and vanilla netherite gear sits in the middle of Silent Gear's netherite tier. They stay within 5% of their tier, and their armor follows their place in it. Materials without gear of their own keep their order in their tier, and one crafted from another is never weaker than it. Buddysteel, Inferium and Prudentium are diamond tier and Tertium, Perfect Buddysteel, Gobber and Ghost Ingot netherite tier, as strong as their own gear (2026-12 balance review; Void Metal keeps its stats, since Thaumaturge's void tools repair themselves). `tools/balance_review.py` writes the review report.

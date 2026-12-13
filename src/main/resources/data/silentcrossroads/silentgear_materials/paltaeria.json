@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "gem",
-      "advanced"
+      "advanced",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -74,7 +75,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
+        }
+      ]
     },
     "silentgear:setting": {
       "traits": [
@@ -106,7 +114,14 @@
       "rarity": {
         "operation": "ADD",
         "value": 16.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

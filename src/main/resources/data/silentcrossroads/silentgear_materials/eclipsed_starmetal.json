@@ -148,7 +148,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:stellar"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -171,7 +178,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 21.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:renew"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

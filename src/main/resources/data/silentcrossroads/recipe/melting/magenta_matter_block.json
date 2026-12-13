@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "projectexpansion"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/magenta_matter"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/magenta_matter"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1500,
+  "result": [
+    {
+      "amount": 810,
+      "id": "silentcrossroads:molten_magenta_matter"
+    }
+  ]
+}

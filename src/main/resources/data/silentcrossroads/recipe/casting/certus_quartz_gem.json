@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:gems/certus_quartz"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "item": "productivemetalworks:gem_cast"
+  },
+  "consume_cast": false,
+  "fluid": {
+    "amount": 100,
+    "tag": "c:molten_certus_quartz"
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:certus_quartz_crystal"
+  }
+}

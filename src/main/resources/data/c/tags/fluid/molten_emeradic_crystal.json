@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:molten_emeradic_crystal",
+      "required": false
+    }
+  ]
+}

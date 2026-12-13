@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "solarflux:photovoltaic_cell_1",
+      "required": false
+    },
+    {
+      "id": "solarflux:photovoltaic_cell_2",
+      "required": false
+    }
+  ]
+}

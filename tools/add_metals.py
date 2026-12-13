@@ -15,12 +15,14 @@ Stats are balanced against Silent Gear 1.21's own metals:
 import json
 import math
 import os
+import foundry_all  # noqa: E402  (shared Foundry amounts and ore forms)
 
 HERE = os.path.dirname(__file__)
 ROOT = os.path.join(HERE, "..", "src/main/resources")
 JAVA = os.path.join(HERE, "..", "src/main/java/io/github/rickygamer28/silentcrossroads/compat/metalworks/MoltenMetalsData.java")
 NS = "silentcrossroads"
 PMW = "productivemetalworks"
+GEM_FLUIDS = {"fluix", "fluxite", "certus_quartz", "zanite"}   # gems whose ingredient tag isn't c:gems/
 INGOT, NUGGET, BLOCK = 90, 10, 810
 
 TIERS = {
@@ -264,13 +266,10 @@ MATERIALS = {
                   [("silentgear:mighty", 3), ("silentgear:renew", 2)], cats=("metal", "endgame"), casting=False,
                   ingredient="silentcrossroads:materials/infinity"),
 
-    # ---- 0.17: Dragons of Berk, Randomium
-    "gronckle_iron": m("Gronckle Iron", "dragonsofberk", 0xFF9DAAB2, "diamond", 1450, 3.5, 9.5, 19, 3.0, 14, 60,
+    # ---- 0.17: Book of Dragons (was Dragons of Berk), Randomium
+    "gronckle_iron": m("Gronckle Iron", "bookofdragons", 0xFF9DAAB2, "diamond", 1450, 3.5, 9.5, 19, 3.0, 14, 60,
                        [("silentgear:light", 1), ("silentgear:sturdy", 2)], casting=False,
                        ingredient="silentcrossroads:materials/gronckle_iron"),
-    "belzium": m("Belzium", "dragonsofberk", 0xFF8A62C8, "netherite", 2850, 7.5, 13.0, 23, 9.0, 16, 85,
-                 [("silentgear:sturdy", 2), ("silentgear:adamant", 1)], cats=("metal", "endgame"), casting=False,
-                 ingredient="silentcrossroads:materials/belzium"),
     "randomium": m("Randomium", "randomium", 0xFFB966C1, "diamond", 1100, 3.5, 10.0, 18, 2.0, 24, 70,
                    [("silentgear:lucky", 2)], cats=("gem",), casting=False, ingredient="silentcrossroads:materials/randomium"),
 
@@ -298,10 +297,9 @@ GEM_TAGS = {
     "silentcrossroads:materials/arcane_ingot": ["irons_spellbooks:arcane_ingot"],
     # Iron's Spells' own metals only, since their traits come from Iron's Spells
     "silentcrossroads:materials/mithril": ["irons_spellbooks:mithril_ingot"],
-    "silentcrossroads:materials/gronckle_iron": ["dragonsofberk:gronckle_iron"],
+    "silentcrossroads:materials/gronckle_iron": ["bookofdragons:gronckle_iron"],
     "silentcrossroads:materials/crystal_matrix": ["avaritia:crystal_matrix_ingot"],
     "silentcrossroads:materials/infinity": ["avaritia:infinity_ingot"],
-    "silentcrossroads:materials/belzium": ["dragonsofberk:belzium"],
     "silentcrossroads:materials/randomium": ["randomium:randomium"],
     "silentcrossroads:materials/pyrium": ["irons_spellbooks:pyrium_ingot"],
     "ingots/unstable_ingot": ["excessive_utilities:unstable_ingot"],
@@ -663,12 +661,21 @@ def main():
         for tag, item in ctags.items():
             write(f"data/c/tags/item/{tag}.json", {"replace": False, "values": [{"id": item, "required": False}]})
 
+        # gems (Fluix, Certus Quartz...) melt 100 mB a gem and cast in the gem cast, like Productive Metalworks' diamond
+        main_tag = forms["ingot"][1:] if "ingot" in forms else None
+        is_gem = bool(main_tag) and (main_tag.startswith("c:gems/") or fid in GEM_FLUIDS)
+        one = foundry_all.GEM if is_gem else INGOT
+        block = foundry_all.GEM_BLOCK if is_gem else BLOCK
         for form, source in forms.items():
-            amount = {"ingot": INGOT, "nugget": NUGGET, "block": BLOCK}.get(form)
+            amount = {"ingot": one, "nugget": NUGGET, "block": block}.get(form)
             if form == "raw":
                 source, amount = source
             tag = source[1:]
-            write(f"data/{NS}/recipe/melting/{fid}_{form}.json", {
+            name = "gem" if form == "ingot" and is_gem else form
+            stale = os.path.join(ROOT, f"data/{NS}/recipe/melting/{fid}_ingot.json")
+            if name == "gem" and os.path.exists(stale):
+                os.remove(stale)
+            write(f"data/{NS}/recipe/melting/{fid}_{name}.json", {
                 "neoforge:conditions": loaded(PMW, mod) + [not_empty(tag)],
                 "type": f"{PMW}:item_melting",
                 "ingredient": {"tag": tag},
@@ -676,6 +683,12 @@ def main():
                 "minimum_temperature": temp,
                 "result": [{"amount": amount, "id": fluid}],
             })
+        # ores, raw ores and blocks melt straight into the metal, with Productive Metalworks' iron multipliers
+        if main_tag:
+            have = set(forms) | ({"raw"} if "raw" in forms else set())
+            for form, recipe in foundry_all.ore_forms(fluid, mod, temp, main_tag.rsplit("/", 1)[-1],
+                                                      "gem" if is_gem else "metal", have):
+                write(f"data/{NS}/recipe/melting/{fid}_{form}.json", recipe)
 
         # Casting back. Result items come from the tag the recipe melts, resolved at load time is not
         # possible, so cast into the mod's own item.
@@ -684,9 +697,9 @@ def main():
             short = tag.split(":", 1)[1]
             return ctags.get(short) or CAST_RESULTS.get((fid, form))
 
-        for form, cast, kind, amount in (("ingot", f"{PMW}:ingot_cast", "item_casting", INGOT),
+        for form, cast, kind, amount in (("ingot", f"{PMW}:{'gem' if is_gem else 'ingot'}_cast", "item_casting", one),
                                           ("nugget", f"{PMW}:nugget_cast", "item_casting", NUGGET),
-                                          ("block", None, "block_casting", BLOCK)):
+                                          ("block", None, "block_casting", block)):
             if form not in forms:
                 continue
             item = first_item(form)
@@ -695,10 +708,15 @@ def main():
             recipe = {"neoforge:conditions": loaded(PMW, mod) + [not_empty(forms[form][1:])], "type": f"{PMW}:{kind}",
                       "cast": {"item": cast} if cast else [], "consume_cast": False,
                       "fluid": {"amount": amount, "tag": fluid_tag}, "result": {"count": 1, "id": item}}
-            write(f"data/{NS}/recipe/casting/{fid}_{form}.json", recipe)
+            name = "gem" if form == "ingot" and is_gem else form
+            stale = os.path.join(ROOT, f"data/{NS}/recipe/casting/{fid}_ingot.json")
+            if name == "gem" and os.path.exists(stale):
+                os.remove(stale)
+            write(f"data/{NS}/recipe/casting/{fid}_{name}.json", recipe)
 
         units[fluid] = {"neoforge:conditions": loaded(PMW),
-                        "units": [{"amount": NUGGET, "unit": "nugget"}, {"amount": INGOT, "unit": "ingot"},
+                        "units": [{"amount": one, "unit": "gem"}, {"amount": block, "unit": "block"}] if is_gem else
+                                 [{"amount": NUGGET, "unit": "nugget"}, {"amount": INGOT, "unit": "ingot"},
                                   {"amount": BLOCK, "unit": "block"}]}
         lang[f"fluid_type.{NS}.molten_{fid}"] = english
         java_rows.append(f'            new Spec("{fid}", 0x{color:08X}, {light}, {temp})')

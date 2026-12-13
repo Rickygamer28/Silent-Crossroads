@@ -1,0 +1,1448 @@
+{
+ "adamant": {
+  "block": "oritech:adamant_block",
+  "item": "oritech:adamant_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "oritech",
+  "tag": "c:ingots/adamant"
+ },
+ "adaminite": {
+  "block": "thaumadditions:adaminite_block",
+  "item": "thaumadditions:adaminite_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "thaumadditions",
+  "nugget": "thaumadditions:adaminite_nugget",
+  "tag": "c:ingots/adaminite"
+ },
+ "allthemodium": {
+  "block": "allthemodium:allthemodium_block",
+  "item": "allthemodium:allthemodium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "allthemodium",
+  "nugget": "allthemodium:allthemodium_nugget",
+  "tag": "c:ingots/allthemodium"
+ },
+ "amber": {
+  "block": "thaumaturge:amber_block",
+  "item": "thaumaturge:amber",
+  "kind": "gem",
+  "melts": false,
+  "mod": "thaumaturge",
+  "tag": "c:gems/amber"
+ },
+ "ancient_metal": {
+  "block": "cataclysm:ancient_metal_block",
+  "item": "cataclysm:ancient_metal_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "cataclysm",
+  "nugget": "cataclysm:ancient_metal_nugget",
+  "tag": "c:ingots/ancient_metal"
+ },
+ "andesite_alloy": {
+  "block": "create:andesite_alloy_block",
+  "item": "create:andesite_alloy",
+  "kind": "metal",
+  "melts": true,
+  "mod": "create",
+  "tag": "silentcrossroads:materials/andesite_alloy"
+ },
+ "arcane_crystal": {
+  "block": "forbidden_arcanus:arcane_crystal_block",
+  "item": "forbidden_arcanus:arcane_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "forbidden_arcanus",
+  "tag": "c:gems/arcane_crystal"
+ },
+ "arcane_gold": {
+  "block": "eidolon_repraised:arcane_gold_block",
+  "item": "eidolon_repraised:arcane_gold_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "eidolon_repraised",
+  "nugget": "eidolon_repraised:arcane_gold_nugget",
+  "tag": "c:ingots/arcane_gold"
+ },
+ "arcane_ingot": {
+  "item": "irons_spellbooks:arcane_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "irons_spellbooks",
+  "tag": "silentcrossroads:materials/arcane_ingot"
+ },
+ "arcane_silver": {
+  "item": "voidinspire:arcane_silver_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "voidinspire",
+  "nugget": "voidinspire:arcane_silver_nugget",
+  "tag": "c:ingots/arcane_silver"
+ },
+ "arcanus_dark_matter": {
+  "item": "forbidden_arcanus:dark_matter",
+  "kind": "gem",
+  "melts": false,
+  "mod": "forbidden_arcanus",
+  "tag": "silentcrossroads:materials/arcanus_dark_matter"
+ },
+ "artron_crystal": {
+  "item": "timevortex:artron_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "timevortex",
+  "tag": "c:gems/artron_crystal"
+ },
+ "artronic_gold": {
+  "item": "timevortex:artronic_gold_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "timevortex",
+  "tag": "c:ingots/artronic_gold"
+ },
+ "awakened_draconium": {
+  "block": "draconicevolution:awakened_draconium_block",
+  "item": "draconicevolution:awakened_draconium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "draconicevolution",
+  "nugget": "draconicevolution:awakened_draconium_nugget",
+  "tag": "c:ingots/draconium_awakened"
+ },
+ "awakened_supremium": {
+  "item": "mysticalagriculture:awakened_supremium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "mysticalagriculture",
+  "nugget": "mysticalagriculture:awakened_supremium_nugget",
+  "tag": "c:ingots/awakened_supremium"
+ },
+ "bedrockium": {
+  "item": "excessive_utilities:bedrockium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "excessive_utilities",
+  "tag": "c:ingots/bedrockium"
+ },
+ "black_quartz": {
+  "block": "actuallyadditions:black_quartz_block",
+  "item": "actuallyadditions:black_quartz",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "c:gems/black_quartz"
+ },
+ "black_steel": {
+  "block": "cataclysm:black_steel_block",
+  "item": "cataclysm:black_steel_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "cataclysm",
+  "nugget": "cataclysm:black_steel_nugget",
+  "tag": "c:ingots/black_steel"
+ },
+ "blazegold": {
+  "block": "justdirethings:blazegold_block",
+  "item": "justdirethings:blazegold_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "justdirethings",
+  "tag": "c:ingots/blazegold"
+ },
+ "blazing_crystal": {
+  "item": "powah:crystal_blazing",
+  "kind": "gem",
+  "melts": false,
+  "mod": "powah",
+  "tag": "c:gems/blazing_crystal"
+ },
+ "blue_geode": {
+  "item": "wyrmroost:blue_geode",
+  "kind": "gem",
+  "melts": false,
+  "mod": "wyrmroost",
+  "tag": "c:gems/blue_geode"
+ },
+ "blue_matter": {
+  "item": "projectexpansion:blue_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/blue_matter"
+ },
+ "buddysteel": {
+  "item": "buddycards:buddysteel_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "buddycards",
+  "tag": "c:ingots/buddysteel"
+ },
+ "celestial_crystal": {
+  "item": "astralsorcery:celestial_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "astralsorcery",
+  "tag": "c:gems/celestial_crystal"
+ },
+ "celestigem": {
+  "item": "justdirethings:celestigem",
+  "kind": "gem",
+  "melts": false,
+  "mod": "justdirethings",
+  "tag": "c:gems/celestigem"
+ },
+ "certus_quartz": {
+  "block": "ae2:quartz_block",
+  "item": "ae2:certus_quartz_crystal",
+  "kind": "gem",
+  "melts": true,
+  "mod": "ae2",
+  "tag": "c:gems/certus_quartz"
+ },
+ "chaos_heart": {
+  "item": "draconicadditions:chaos_heart",
+  "kind": "gem",
+  "melts": false,
+  "mod": "draconicadditions",
+  "tag": "c:gems/chaos_heart"
+ },
+ "charged_buddysteel": {
+  "item": "buddycards:charged_buddysteel_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "buddycards",
+  "tag": "silentcrossroads:materials/charged_buddysteel"
+ },
+ "charged_certus_quartz": {
+  "item": "ae2:charged_certus_quartz_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "ae2",
+  "tag": "c:gems/charged_certus_quartz"
+ },
+ "charged_void_metal": {
+  "item": "voidinspire:charged_void_metal",
+  "kind": "metal",
+  "melts": true,
+  "mod": "voidinspire",
+  "tag": "c:ingots/charged_void_metal"
+ },
+ "chrome": {
+  "item": "immersive_mechanical:ingot_chrome",
+  "kind": "metal",
+  "melts": true,
+  "mod": "immersive_mechanical",
+  "nugget": "immersive_mechanical:nugget_chrome",
+  "tag": "c:ingots/chrome"
+ },
+ "cinnabar": {
+  "block": "alltheores:cinnabar_block",
+  "item": "alltheores:cinnabar",
+  "kind": "gem",
+  "melts": false,
+  "mod": "alltheores",
+  "tag": "c:gems/cinnabar"
+ },
+ "citrine_shard": {
+  "item": "pastel:citrine_shard",
+  "kind": "gem",
+  "melts": false,
+  "mod": "pastel",
+  "tag": "silentcrossroads:gems/citrine_shard"
+ },
+ "cloggrum": {
+  "block": "undergarden:cloggrum_block",
+  "item": "undergarden:cloggrum_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "undergarden",
+  "nugget": "undergarden:cloggrum_nugget",
+  "tag": "c:ingots/cloggrum"
+ },
+ "conductive_alloy": {
+  "block": "enderio:conductive_alloy_block",
+  "item": "enderio:conductive_alloy_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "enderio",
+  "nugget": "enderio:conductive_alloy_nugget",
+  "tag": "c:ingots/conductive_alloy"
+ },
+ "constantan": {
+  "block": "alltheores:constantan_block",
+  "item": "alltheores:constantan_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "alltheores",
+  "nugget": "alltheores:constantan_nugget",
+  "tag": "c:ingots/constantan"
+ },
+ "corrupted_arcane_crystal": {
+  "block": "forbidden_arcanus:corrupted_arcane_crystal_block",
+  "item": "forbidden_arcanus:corrupted_arcane_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "forbidden_arcanus",
+  "tag": "c:gems/corrupted_arcane_crystal"
+ },
+ "crimson_alloy": {
+  "item": "voidinspire:crimson_alloy_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "voidinspire",
+  "nugget": "voidinspire:crimson_alloy_nugget",
+  "tag": "c:ingots/crimson_alloy"
+ },
+ "crimson_metal": {
+  "block": "thaumaturgetechcompats:crimson_block",
+  "item": "thaumaturgetechcompats:crimson_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "thaumaturgetechcompats",
+  "nugget": "thaumaturgetechcompats:crimson_nugget",
+  "tag": "c:ingots/crimson"
+ },
+ "crystal_matrix": {
+  "item": "avaritia:crystal_matrix_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "avaritia",
+  "tag": "silentcrossroads:materials/crystal_matrix"
+ },
+ "cthonic_gold": {
+  "item": "malum:cthonic_gold",
+  "kind": "gem",
+  "melts": false,
+  "mod": "malum",
+  "tag": "c:gems/cthonic_gold"
+ },
+ "cursium": {
+  "block": "cataclysm:cursium_block",
+  "item": "cataclysm:cursium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "cataclysm",
+  "tag": "c:ingots/cursium"
+ },
+ "cyan_matter": {
+  "item": "projectexpansion:cyan_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/cyan_matter"
+ },
+ "dark_gem": {
+  "block": "evilcraft:dark_block",
+  "item": "evilcraft:dark_gem",
+  "kind": "gem",
+  "melts": false,
+  "mod": "evilcraft",
+  "tag": "c:gems/dark_gem"
+ },
+ "dark_matter": {
+  "block": "projecte:dark_matter_block",
+  "item": "projecte:dark_matter",
+  "kind": "metal",
+  "melts": true,
+  "mod": "projecte",
+  "tag": "c:ingots/dark_matter"
+ },
+ "dark_power_gem": {
+  "item": "evilcraft:dark_power_gem",
+  "kind": "gem",
+  "melts": false,
+  "mod": "evilcraft",
+  "tag": "silentcrossroads:materials/dark_power_gem"
+ },
+ "dark_steel": {
+  "block": "enderio:dark_steel_block",
+  "item": "enderio:dark_steel_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "enderio",
+  "nugget": "enderio:dark_steel_nugget",
+  "tag": "c:ingots/dark_steel"
+ },
+ "dawnstone": {
+  "block": "embers:dawnstone_block",
+  "item": "embers:dawnstone_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "embers",
+  "nugget": "embers:dawnstone_nugget",
+  "tag": "c:ingots/dawnstone"
+ },
+ "demon_metal": {
+  "item": "excessive_utilities:demon_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "excessive_utilities",
+  "nugget": "excessive_utilities:demon_nugget",
+  "tag": "c:ingots/demon"
+ },
+ "deorum": {
+  "block": "forbidden_arcanus:deorum_block",
+  "item": "forbidden_arcanus:deorum_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "forbidden_arcanus",
+  "nugget": "forbidden_arcanus:deorum_nugget",
+  "tag": "c:ingots/deorum"
+ },
+ "diamatine_crystal": {
+  "block": "actuallyadditions:diamatine_crystal_block",
+  "item": "actuallyadditions:diamatine_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "c:gems/diamatine_crystal"
+ },
+ "draconium": {
+  "block": "draconicevolution:draconium_block",
+  "item": "draconicevolution:draconium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "draconicevolution",
+  "nugget": "draconicevolution:draconium_nugget",
+  "tag": "c:ingots/draconium"
+ },
+ "dragonsteel_fire": {
+  "block": "iceandfire:dragonsteel_fire_block",
+  "item": "iceandfire:dragonsteel_fire_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "iceandfire",
+  "tag": "c:ingots/dragonsteel_fire"
+ },
+ "dragonsteel_ice": {
+  "block": "iceandfire:dragonsteel_ice_block",
+  "item": "iceandfire:dragonsteel_ice_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "iceandfire",
+  "tag": "c:ingots/dragonsteel_ice"
+ },
+ "dragonsteel_lightning": {
+  "block": "iceandfire:dragonsteel_lightning_block",
+  "item": "iceandfire:dragonsteel_lightning_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "iceandfire",
+  "tag": "c:ingots/dragonsteel_lightning"
+ },
+ "dragonstone": {
+  "block": "botania:dragonstone_block",
+  "item": "botania:dragonstone",
+  "kind": "gem",
+  "melts": false,
+  "mod": "botania",
+  "tag": "c:gems/dragonstone"
+ },
+ "dream_metal": {
+  "item": "voidinspire:dream_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "voidinspire",
+  "tag": "c:ingots/dream"
+ },
+ "duratium": {
+  "block": "oritech:duratium_block",
+  "item": "oritech:duratium_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "oritech",
+  "tag": "c:ingots/duratium"
+ },
+ "dwarf_star_alloy": {
+  "item": "timevortex:dwarf_star_alloy_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "timevortex",
+  "tag": "c:ingots/dwarf_star_alloy"
+ },
+ "dwarven_mithril": {
+  "block": "embers:mithril_block",
+  "item": "embers:mithril_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "embers",
+  "nugget": "embers:mithril_nugget",
+  "tag": "c:ingots/dwarven_mithril"
+ },
+ "eclipse_alloy": {
+  "block": "justdirethings:eclipsealloy_block",
+  "item": "justdirethings:eclipsealloy_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "justdirethings",
+  "tag": "c:ingots/eclipsealloy"
+ },
+ "elementium": {
+  "block": "botania:elementium_block",
+  "item": "botania:elementium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "botania",
+  "nugget": "botania:elementium_nugget",
+  "tag": "c:ingots/elementium"
+ },
+ "emeradic_crystal": {
+  "block": "actuallyadditions:emeradic_crystal_block",
+  "item": "actuallyadditions:emeradic_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "c:gems/emeradic_crystal"
+ },
+ "empowered_diamatine_crystal": {
+  "block": "actuallyadditions:empowered_diamatine_crystal_block",
+  "item": "actuallyadditions:empowered_diamatine_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "silentcrossroads:materials/empowered_diamatine_crystal"
+ },
+ "empowered_emeradic_crystal": {
+  "block": "actuallyadditions:empowered_emeradic_crystal_block",
+  "item": "actuallyadditions:empowered_emeradic_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "silentcrossroads:materials/empowered_emeradic_crystal"
+ },
+ "empowered_enori_crystal": {
+  "block": "actuallyadditions:empowered_enori_crystal_block",
+  "item": "actuallyadditions:empowered_enori_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "silentcrossroads:materials/empowered_enori_crystal"
+ },
+ "empowered_palis_crystal": {
+  "block": "actuallyadditions:empowered_palis_crystal_block",
+  "item": "actuallyadditions:empowered_palis_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "silentcrossroads:materials/empowered_palis_crystal"
+ },
+ "empowered_restonia_crystal": {
+  "block": "actuallyadditions:empowered_restonia_crystal_block",
+  "item": "actuallyadditions:empowered_restonia_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "silentcrossroads:materials/empowered_restonia_crystal"
+ },
+ "empowered_void_crystal": {
+  "block": "actuallyadditions:empowered_void_crystal_block",
+  "item": "actuallyadditions:empowered_void_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "silentcrossroads:materials/empowered_void_crystal"
+ },
+ "enchanted_metal": {
+  "item": "excessive_utilities:enchanted_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "excessive_utilities",
+  "tag": "c:ingots/enchanted_metal"
+ },
+ "end_steel": {
+  "block": "enderio:end_steel_block",
+  "item": "enderio:end_steel_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "enderio",
+  "nugget": "enderio:end_steel_nugget",
+  "tag": "c:ingots/end_steel"
+ },
+ "ender_crystal": {
+  "item": "enderio:ender_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "enderio",
+  "tag": "c:gems/ender_crystal"
+ },
+ "enderite": {
+  "block": "cataclysm:enderite_block",
+  "item": "cataclysm:enderite_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "cataclysm",
+  "tag": "c:ingots/enderite"
+ },
+ "energetic_alloy": {
+  "block": "enderio:energetic_alloy_block",
+  "item": "enderio:energetic_alloy_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "enderio",
+  "nugget": "enderio:energetic_alloy_nugget",
+  "tag": "c:ingots/energetic_alloy"
+ },
+ "energite": {
+  "block": "oritech:energite_block",
+  "item": "oritech:energite_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "oritech",
+  "tag": "c:ingots/energite"
+ },
+ "energized_steel": {
+  "block": "powah:energized_steel_block",
+  "item": "powah:steel_energized",
+  "kind": "metal",
+  "melts": true,
+  "mod": "powah",
+  "tag": "c:ingots/energized_steel"
+ },
+ "enori_crystal": {
+  "block": "actuallyadditions:enori_crystal_block",
+  "item": "actuallyadditions:enori_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "c:gems/enori_crystal"
+ },
+ "enticing_crystal": {
+  "item": "enderio:enticing_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "enderio",
+  "tag": "c:gems/enticing_crystal"
+ },
+ "evil_infused_iron": {
+  "item": "excessive_utilities:evil_infused_iron_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "excessive_utilities",
+  "nugget": "excessive_utilities:evil_infused_iron_nugget",
+  "tag": "c:ingots/evil_infused_iron"
+ },
+ "fading_matter": {
+  "item": "projectexpansion:fading_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/fading_matter"
+ },
+ "ferricore": {
+  "block": "justdirethings:ferricore_block",
+  "item": "justdirethings:ferricore_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "justdirethings",
+  "tag": "c:ingots/ferricore"
+ },
+ "fibric": {
+  "block": "thaumaturgetechcompats:fibric_block",
+  "item": "thaumaturgetechcompats:fibric_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "thaumaturgetechcompats",
+  "nugget": "thaumaturgetechcompats:fibric_nugget",
+  "tag": "c:ingots/fibric"
+ },
+ "fluix": {
+  "item": "ae2:fluix_crystal",
+  "kind": "gem",
+  "melts": true,
+  "mod": "ae2",
+  "tag": "c:gems/fluix"
+ },
+ "fluorite": {
+  "block": "alltheores:fluorite_block",
+  "item": "alltheores:fluorite",
+  "kind": "gem",
+  "melts": false,
+  "mod": "alltheores",
+  "tag": "c:gems/fluorite"
+ },
+ "fluxite": {
+  "block": "oritech:fluxite_block",
+  "item": "oritech:fluxite",
+  "kind": "gem",
+  "melts": true,
+  "mod": "oritech",
+  "tag": "c:gems/fluxite"
+ },
+ "forgotten_metal": {
+  "block": "undergarden:forgotten_block",
+  "item": "undergarden:forgotten_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "undergarden",
+  "nugget": "undergarden:forgotten_nugget",
+  "tag": "c:ingots/forgotten_metal"
+ },
+ "froststeel": {
+  "block": "undergarden:froststeel_block",
+  "item": "undergarden:froststeel_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "undergarden",
+  "nugget": "undergarden:froststeel_nugget",
+  "tag": "c:ingots/froststeel"
+ },
+ "gaia": {
+  "item": "botania:gaia_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "botania",
+  "tag": "c:ingots/gaia"
+ },
+ "ghost_ingot": {
+  "item": "iceandfire:ghost_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "iceandfire",
+  "tag": "c:ingots/ghost"
+ },
+ "gobber": {
+  "block": "gobber2:gobber2_block",
+  "item": "gobber2:gobber2_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "gobber2",
+  "tag": "c:ingots/gobber"
+ },
+ "gobber_end": {
+  "block": "gobber2:gobber2_block_end",
+  "item": "gobber2:gobber2_ingot_end",
+  "kind": "metal",
+  "melts": true,
+  "mod": "gobber2",
+  "tag": "c:ingots/gobber_end"
+ },
+ "gobber_nether": {
+  "block": "gobber2:gobber2_block_nether",
+  "item": "gobber2:gobber2_ingot_nether",
+  "kind": "metal",
+  "melts": true,
+  "mod": "gobber2",
+  "tag": "c:ingots/gobber_nether"
+ },
+ "gravitite": {
+  "item": "aether:enchanted_gravitite",
+  "kind": "metal",
+  "melts": true,
+  "mod": "aether",
+  "tag": "c:ingots/gravitite"
+ },
+ "green_matter": {
+  "item": "projectexpansion:green_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/green_matter"
+ },
+ "gronckle_iron": {
+  "item": "bookofdragons:gronckle_iron",
+  "kind": "metal",
+  "melts": false,
+  "mod": "bookofdragons",
+  "tag": "silentcrossroads:materials/gronckle_iron"
+ },
+ "hallowed_gold": {
+  "block": "malum:block_of_hallowed_gold",
+  "item": "malum:hallowed_gold_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "malum",
+  "nugget": "malum:hallowed_gold_nugget",
+  "tag": "c:ingots/hallowed_gold"
+ },
+ "ianthium": {
+  "block": "projectexpansion:ianthium_block",
+  "item": "projectexpansion:ianthium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "projectexpansion",
+  "nugget": "projectexpansion:ianthium_nugget",
+  "tag": "c:ingots/ianthium"
+ },
+ "ichorium": {
+  "item": "thaumaturgetinker:ichorium",
+  "kind": "metal",
+  "melts": false,
+  "mod": "thaumaturgetinker",
+  "tag": "silentcrossroads:materials/ichorium"
+ },
+ "iesnium": {
+  "block": "occultism:iesnium_block",
+  "item": "occultism:iesnium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "occultism",
+  "nugget": "occultism:iesnium_nugget",
+  "tag": "c:ingots/iesnium"
+ },
+ "imperium": {
+  "item": "mysticalagriculture:imperium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "mysticalagriculture",
+  "nugget": "mysticalagriculture:imperium_nugget",
+  "tag": "c:ingots/imperium"
+ },
+ "inferium": {
+  "item": "mysticalagriculture:inferium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "mysticalagriculture",
+  "nugget": "mysticalagriculture:inferium_nugget",
+  "tag": "c:ingots/inferium"
+ },
+ "infinity": {
+  "item": "avaritia:infinity_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "avaritia",
+  "tag": "silentcrossroads:materials/infinity"
+ },
+ "insanium": {
+  "item": "mysticalagradditions:insanium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "mysticalagradditions",
+  "nugget": "mysticalagradditions:insanium_nugget",
+  "tag": "c:ingots/insanium"
+ },
+ "iridium": {
+  "block": "alltheores:iridium_block",
+  "item": "alltheores:iridium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "alltheores",
+  "nugget": "alltheores:iridium_nugget",
+  "tag": "c:ingots/iridium"
+ },
+ "knightly_ingot": {
+  "block": "twilightforest:knightmetal_block",
+  "item": "twilightforest:knightmetal_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "twilightforest",
+  "tag": "c:ingots/knightmetal"
+ },
+ "lime_matter": {
+  "item": "projectexpansion:lime_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/lime_matter"
+ },
+ "magenta_matter": {
+  "item": "projectexpansion:magenta_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/magenta_matter"
+ },
+ "malignant_pewter": {
+  "block": "malum:block_of_malignant_pewter",
+  "item": "malum:malignant_pewter_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "malum",
+  "nugget": "malum:malignant_pewter_nugget",
+  "tag": "c:ingots/malignant_pewter"
+ },
+ "mana_diamond": {
+  "block": "botania:mana_diamond_block",
+  "item": "botania:mana_diamond",
+  "kind": "gem",
+  "melts": false,
+  "mod": "botania",
+  "tag": "c:gems/mana_diamond"
+ },
+ "manasteel": {
+  "block": "botania:manasteel_block",
+  "item": "botania:manasteel_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "botania",
+  "nugget": "botania:manasteel_nugget",
+  "tag": "c:ingots/manasteel"
+ },
+ "mithminite": {
+  "block": "thaumadditions:mithminite_block",
+  "item": "thaumadditions:mithminite_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "thaumadditions",
+  "nugget": "thaumadditions:mithminite_nugget",
+  "tag": "c:ingots/mithminite"
+ },
+ "mithril": {
+  "item": "irons_spellbooks:mithril_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "irons_spellbooks",
+  "tag": "silentcrossroads:materials/mithril"
+ },
+ "mithrillium": {
+  "block": "thaumadditions:mithrillium_block",
+  "item": "thaumadditions:mithrillium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "thaumadditions",
+  "nugget": "thaumadditions:mithrillium_nugget",
+  "tag": "c:ingots/mithrillium"
+ },
+ "moonstone_shard": {
+  "item": "pastel:moonstone_shard",
+  "kind": "gem",
+  "melts": false,
+  "mod": "pastel",
+  "tag": "silentcrossroads:gems/moonstone_shard"
+ },
+ "myalite_crystal": {
+  "item": "quark:myalite_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "quark",
+  "tag": "c:gems/myalite_crystal"
+ },
+ "neutronium": {
+  "block": "avaritia:neutron",
+  "item": "avaritia:neutron_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "avaritia",
+  "nugget": "avaritia:neutron_nugget",
+  "tag": "c:ingots/neutronium"
+ },
+ "nichrome": {
+  "item": "immersive_mechanical:ingot_nichrome",
+  "kind": "metal",
+  "melts": true,
+  "mod": "immersive_mechanical",
+  "nugget": "immersive_mechanical:nugget_nichrome",
+  "tag": "c:ingots/nichrome"
+ },
+ "niotic_crystal": {
+  "item": "powah:crystal_niotic",
+  "kind": "gem",
+  "melts": false,
+  "mod": "powah",
+  "tag": "c:gems/niotic_crystal"
+ },
+ "nitro_crystal": {
+  "item": "powah:crystal_nitro",
+  "kind": "gem",
+  "melts": false,
+  "mod": "powah",
+  "tag": "c:gems/nitro_crystal"
+ },
+ "obsidiansteel": {
+  "block": "forbidden_arcanus:obsidiansteel_block",
+  "item": "forbidden_arcanus:obsidiansteel_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "forbidden_arcanus",
+  "tag": "c:ingots/obsidiansteel"
+ },
+ "onyx_shard": {
+  "item": "pastel:onyx_shard",
+  "kind": "gem",
+  "melts": false,
+  "mod": "pastel",
+  "tag": "silentcrossroads:gems/onyx_shard"
+ },
+ "orange_matter": {
+  "item": "projectexpansion:orange_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/orange_matter"
+ },
+ "palis_crystal": {
+  "block": "actuallyadditions:palis_crystal_block",
+  "item": "actuallyadditions:palis_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "c:gems/palis_crystal"
+ },
+ "paltaeria": {
+  "item": "pastel:paltaeria_gem",
+  "kind": "gem",
+  "melts": false,
+  "mod": "pastel",
+  "tag": "silentcrossroads:gems/paltaeria"
+ },
+ "perfect_buddysteel": {
+  "item": "buddycards:perfect_buddysteel_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "buddycards",
+  "tag": "c:ingots/perfect_buddysteel"
+ },
+ "pewter": {
+  "block": "eidolon_repraised:pewter_block",
+  "item": "eidolon_repraised:pewter_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "eidolon_repraised",
+  "nugget": "eidolon_repraised:pewter_nugget",
+  "tag": "c:ingots/pewter"
+ },
+ "pink_matter": {
+  "item": "projectexpansion:pink_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/pink_matter"
+ },
+ "pink_slime": {
+  "item": "industrialforegoing:pink_slime_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "industrialforegoing",
+  "tag": "c:ingots/pink_slime"
+ },
+ "prescient_crystal": {
+  "item": "enderio:prescient_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "enderio",
+  "tag": "c:gems/prescient_crystal"
+ },
+ "primordial_pearl": {
+  "item": "thaumaturge:primordial_pearl",
+  "kind": "gem",
+  "melts": false,
+  "mod": "thaumaturge",
+  "tag": "c:gems/primordial_pearl"
+ },
+ "prometheum": {
+  "item": "oritech:prometheum_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "oritech",
+  "tag": "c:ingots/prometheum"
+ },
+ "prosperity": {
+  "item": "mysticalagriculture:prosperity_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "mysticalagriculture",
+  "nugget": "mysticalagriculture:prosperity_nugget",
+  "tag": "c:ingots/prosperity"
+ },
+ "prudentium": {
+  "item": "mysticalagriculture:prudentium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "mysticalagriculture",
+  "nugget": "mysticalagriculture:prudentium_nugget",
+  "tag": "c:ingots/prudentium"
+ },
+ "pulsating_alloy": {
+  "block": "enderio:pulsating_alloy_block",
+  "item": "enderio:pulsating_alloy_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "enderio",
+  "nugget": "enderio:pulsating_alloy_nugget",
+  "tag": "c:ingots/pulsating_alloy"
+ },
+ "pulsating_crystal": {
+  "item": "enderio:pulsating_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "enderio",
+  "tag": "c:gems/pulsating_crystal"
+ },
+ "purple_geode": {
+  "item": "wyrmroost:purple_geode",
+  "kind": "gem",
+  "melts": false,
+  "mod": "wyrmroost",
+  "tag": "c:gems/purple_geode"
+ },
+ "purple_matter": {
+  "item": "projectexpansion:purple_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/purple_matter"
+ },
+ "pyrium": {
+  "item": "irons_spellbooks:pyrium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "irons_spellbooks",
+  "tag": "silentcrossroads:materials/pyrium"
+ },
+ "quartz_enriched_copper": {
+  "item": "refinedstorage:quartz_enriched_copper",
+  "kind": "metal",
+  "melts": true,
+  "mod": "refinedstorage",
+  "tag": "c:ingots/quartz_enriched_copper"
+ },
+ "quartz_enriched_iron": {
+  "item": "refinedstorage:quartz_enriched_iron",
+  "kind": "metal",
+  "melts": true,
+  "mod": "refinedstorage",
+  "tag": "c:ingots/quartz_enriched_iron"
+ },
+ "randomium": {
+  "item": "randomium:randomium",
+  "kind": "gem",
+  "melts": false,
+  "mod": "randomium",
+  "tag": "silentcrossroads:materials/randomium"
+ },
+ "red_geode": {
+  "item": "wyrmroost:red_geode",
+  "kind": "gem",
+  "melts": false,
+  "mod": "wyrmroost",
+  "tag": "c:gems/red_geode"
+ },
+ "red_matter": {
+  "block": "projecte:red_matter_block",
+  "item": "projecte:red_matter",
+  "kind": "metal",
+  "melts": true,
+  "mod": "projecte",
+  "tag": "c:ingots/red_matter"
+ },
+ "regalium": {
+  "block": "undergarden:regalium_block",
+  "item": "undergarden:regalium_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "undergarden",
+  "tag": "c:gems/regalium"
+ },
+ "restonia_crystal": {
+  "block": "actuallyadditions:restonia_crystal_block",
+  "item": "actuallyadditions:restonia_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "c:gems/restonia_crystal"
+ },
+ "rifting": {
+  "block": "thaumaturgetechcompats:rifting_block",
+  "item": "thaumaturgetechcompats:rifting_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "thaumaturgetechcompats",
+  "nugget": "thaumaturgetechcompats:rifting_nugget",
+  "tag": "c:ingots/rifting"
+ },
+ "rock_crystal": {
+  "item": "astralsorcery:rock_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "astralsorcery",
+  "tag": "c:gems/rock_crystal"
+ },
+ "salis": {
+  "block": "thaumaturgetechcompats:salis_block",
+  "item": "thaumaturgetechcompats:salis_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "thaumaturgetechcompats",
+  "nugget": "thaumaturgetechcompats:salis_nugget",
+  "tag": "c:ingots/salis"
+ },
+ "selenite": {
+  "item": "hexerei:selenite_shard",
+  "kind": "gem",
+  "melts": false,
+  "mod": "hexerei",
+  "tag": "c:gems/selenite"
+ },
+ "shadow_gem": {
+  "block": "eidolon_repraised:shadow_gem_block",
+  "item": "eidolon_repraised:shadow_gem",
+  "kind": "gem",
+  "melts": false,
+  "mod": "eidolon_repraised",
+  "tag": "c:gems/shadow_gem"
+ },
+ "silverleaf": {
+  "item": "voidinspire:silverleaf_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "voidinspire",
+  "nugget": "voidinspire:silverleaf_nugget",
+  "tag": "c:ingots/silverleaf"
+ },
+ "soul_stained_steel": {
+  "block": "malum:block_of_soul_stained_steel",
+  "item": "malum:soul_stained_steel_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "malum",
+  "nugget": "malum:soul_stained_steel_nugget",
+  "tag": "c:ingots/soul_stained_steel"
+ },
+ "soularium": {
+  "block": "enderio:soularium_block",
+  "item": "enderio:soularium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "enderio",
+  "nugget": "enderio:soularium_nugget",
+  "tag": "c:ingots/soularium"
+ },
+ "soulium": {
+  "item": "mysticalagriculture:soulium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "mysticalagriculture",
+  "nugget": "mysticalagriculture:soulium_nugget",
+  "tag": "c:ingots/soulium"
+ },
+ "source_gem": {
+  "block": "ars_nouveau:source_gem_block",
+  "item": "ars_nouveau:source_gem",
+  "kind": "gem",
+  "melts": false,
+  "mod": "ars_nouveau",
+  "tag": "c:gems/source"
+ },
+ "spirit_attuned_gem": {
+  "item": "occultism:spirit_attuned_gem",
+  "kind": "gem",
+  "melts": false,
+  "mod": "occultism",
+  "tag": "c:gems/spirit_attuned_gem"
+ },
+ "spirited_crystal": {
+  "item": "powah:crystal_spirited",
+  "kind": "gem",
+  "melts": false,
+  "mod": "powah",
+  "tag": "c:gems/spirited_crystal"
+ },
+ "starmetal": {
+  "item": "astralsorcery:starmetal_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "astralsorcery",
+  "tag": "c:ingots/starmetal"
+ },
+ "stratine": {
+  "item": "pastel:stratine_gem",
+  "kind": "gem",
+  "melts": false,
+  "mod": "pastel",
+  "tag": "silentcrossroads:gems/stratine"
+ },
+ "supremium": {
+  "item": "mysticalagriculture:supremium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "mysticalagriculture",
+  "nugget": "mysticalagriculture:supremium_nugget",
+  "tag": "c:ingots/supremium"
+ },
+ "terrasteel": {
+  "block": "botania:terrasteel_block",
+  "item": "botania:terrasteel_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "botania",
+  "nugget": "botania:terrasteel_nugget",
+  "tag": "c:ingots/terrasteel"
+ },
+ "tertium": {
+  "item": "mysticalagriculture:tertium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "mysticalagriculture",
+  "nugget": "mysticalagriculture:tertium_nugget",
+  "tag": "c:ingots/tertium"
+ },
+ "thaumium": {
+  "block": "thaumaturge:metal_thaumium",
+  "item": "thaumaturge:ingot_thaumium",
+  "kind": "metal",
+  "melts": true,
+  "mod": "thaumaturge",
+  "nugget": "thaumaturge:nugget_thaumium",
+  "tag": "c:ingots/thaumium"
+ },
+ "time_crystal": {
+  "item": "justdirethings:time_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "justdirethings",
+  "tag": "c:gems/time_crystal"
+ },
+ "topaz_shard": {
+  "item": "pastel:topaz_shard",
+  "kind": "gem",
+  "melts": false,
+  "mod": "pastel",
+  "tag": "silentcrossroads:gems/topaz_shard"
+ },
+ "true_perfect_buddysteel": {
+  "item": "buddycards:true_perfect_buddysteel_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "buddycards",
+  "tag": "silentcrossroads:materials/true_perfect_buddysteel"
+ },
+ "unobtainium": {
+  "block": "allthemodium:unobtainium_block",
+  "item": "allthemodium:unobtainium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "allthemodium",
+  "nugget": "allthemodium:unobtainium_nugget",
+  "tag": "c:ingots/unobtainium"
+ },
+ "unobtainium_allthemodium_alloy": {
+  "block": "allthemodium:unobtainium_allthemodium_alloy_block",
+  "item": "allthemodium:unobtainium_allthemodium_alloy_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "allthemodium",
+  "tag": "c:ingots/unobtainium_allthemodium_alloy"
+ },
+ "unobtainium_vibranium_alloy": {
+  "block": "allthemodium:unobtainium_vibranium_alloy_block",
+  "item": "allthemodium:unobtainium_vibranium_alloy_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "allthemodium",
+  "tag": "c:ingots/unobtainium_vibranium_alloy"
+ },
+ "unstable_ingot": {
+  "item": "excessive_utilities:unstable_ingot",
+  "kind": "metal",
+  "melts": false,
+  "mod": "excessive_utilities",
+  "tag": "c:ingots/unstable_ingot"
+ },
+ "utherium": {
+  "block": "undergarden:utherium_block",
+  "item": "undergarden:utherium_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "undergarden",
+  "tag": "c:gems/utherium"
+ },
+ "vibranium": {
+  "block": "allthemodium:vibranium_block",
+  "item": "allthemodium:vibranium_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "allthemodium",
+  "nugget": "allthemodium:vibranium_nugget",
+  "tag": "c:ingots/vibranium"
+ },
+ "vibranium_allthemodium_alloy": {
+  "block": "allthemodium:vibranium_allthemodium_alloy_block",
+  "item": "allthemodium:vibranium_allthemodium_alloy_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "allthemodium",
+  "tag": "c:ingots/vibranium_allthemodium_alloy"
+ },
+ "vibrant_alloy": {
+  "block": "enderio:vibrant_alloy_block",
+  "item": "enderio:vibrant_alloy_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "enderio",
+  "nugget": "enderio:vibrant_alloy_nugget",
+  "tag": "c:ingots/vibrant_alloy"
+ },
+ "vibrant_crystal": {
+  "item": "enderio:vibrant_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "enderio",
+  "tag": "c:gems/vibrant_crystal"
+ },
+ "violet_matter": {
+  "item": "projectexpansion:violet_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/violet_matter"
+ },
+ "void_crystal": {
+  "block": "actuallyadditions:void_crystal_block",
+  "item": "actuallyadditions:void_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "actuallyadditions",
+  "tag": "c:gems/void_crystal"
+ },
+ "void_metal": {
+  "block": "thaumaturge:metal_void",
+  "item": "thaumaturge:ingot_void",
+  "kind": "metal",
+  "melts": true,
+  "mod": "thaumaturge",
+  "nugget": "thaumaturge:nugget_void",
+  "tag": "c:ingots/void_metal"
+ },
+ "weather_crystal": {
+  "item": "enderio:weather_crystal",
+  "kind": "gem",
+  "melts": false,
+  "mod": "enderio",
+  "tag": "c:gems/weather_crystal"
+ },
+ "white_matter": {
+  "item": "projectexpansion:white_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/white_matter"
+ },
+ "wrought_iron": {
+  "item": "twilightforest:wrought_iron_bar",
+  "kind": "metal",
+  "melts": true,
+  "mod": "twilightforest",
+  "tag": "c:ingots/wrought_iron"
+ },
+ "yellow_matter": {
+  "item": "projectexpansion:yellow_matter",
+  "kind": "metal",
+  "melts": false,
+  "mod": "projectexpansion",
+  "tag": "silentcrossroads:materials/yellow_matter"
+ },
+ "zanite": {
+  "item": "aether:zanite_gemstone",
+  "kind": "gem",
+  "melts": true,
+  "mod": "aether",
+  "tag": "c:gems/zanite"
+ },
+ "zeiton": {
+  "block": "timevortex:zeiton_block",
+  "item": "timevortex:zeiton_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "timevortex",
+  "tag": "c:ingots/zeiton"
+ },
+ "zeiton_steel": {
+  "item": "timevortex:zeiton_steel_ingot",
+  "kind": "metal",
+  "melts": true,
+  "mod": "timevortex",
+  "tag": "c:ingots/zeiton_steel"
+ }
+}

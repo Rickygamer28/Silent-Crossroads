@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "metal",
-      "endgame"
+      "endgame",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -86,7 +87,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2176.0,
+      "durability": 2182.0,
       "enchantment_value": 20.0,
       "harvest_speed": 14.5,
       "harvest_tier": {
@@ -127,7 +128,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:pyromancy"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -136,7 +144,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 326.0
+        "value": 327.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -150,7 +158,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 20.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:pyromancy"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:fiery"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

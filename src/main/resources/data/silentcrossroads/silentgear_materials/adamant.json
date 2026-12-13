@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "metal",
-      "endgame"
+      "endgame",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -85,13 +86,13 @@
       "armor/chestplate": 8.0,
       "armor/helmet": 4.0,
       "armor/leggings": 6.0,
-      "armor_durability": 57.0,
+      "armor_durability": 58.0,
       "armor_toughness": 11.0,
       "attack_damage": 7.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2821.0,
+      "durability": 2850.0,
       "enchantment_value": 18.0,
       "harvest_speed": 15.5,
       "harvest_tier": {
@@ -137,7 +138,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:energite_cell"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -146,7 +154,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 423.0
+        "value": 428.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -160,7 +168,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 20.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:energite_cell"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:adamant"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

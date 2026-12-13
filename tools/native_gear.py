@@ -69,11 +69,10 @@ NATIVE = {
     "tertium": (4000, 14.0, 9.0, "Mystical Agriculture tertium tools"),
     "imperium": (6000, 19.0, 13.0, "Mystical Agriculture imperium tools"),
     "soulium": (400, 5.0, 3.0, "Mystical Agriculture soulium tools"),
-    # Embers, Ender IO, Dragons of Berk
+    # Embers, Ender IO, Book of Dragons
     "dawnstone": (644, 7.5, 2.5, "Embers dawnstone tools"),
     "dark_steel": (2000, 8.0, 3.0, "Ender IO dark steel tools"),
-    "gronckle_iron": (1561, 12.0, 2.0, "Dragons of Berk gronckle iron tools"),
-    "belzium": (2031, 12.0, 3.0, "Dragons of Berk belzium tools"),
+    "gronckle_iron": (1561, 12.0, 2.0, "gronckle iron tools (Dragons of Berk's numbers; Book of Dragons has no tools)"),
     # Thaumaturge (void tools repair themselves, hence their low durability)
     "thaumium": (500, 7.0, 2.5, "Thaumaturge thaumium tools"),
     "void_metal": (150, 8.0, 3.0, "Thaumaturge void metal tools (self-repairing)"),

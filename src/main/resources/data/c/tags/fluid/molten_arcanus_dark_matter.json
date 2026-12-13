@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:molten_arcanus_dark_matter",
+      "required": false
+    }
+  ]
+}

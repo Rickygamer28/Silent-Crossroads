@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:nuggets/adamant"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:nuggets/adamant"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1500,
+  "result": [
+    {
+      "amount": 10,
+      "id": "silentcrossroads:molten_adamant"
+    }
+  ]
+}

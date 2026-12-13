@@ -690,11 +690,8 @@ trait("bioluminescent", "Bioluminescent", "Night vision in the dark", [ceffect("
 trait("gronckle_forged", "Gronckle Forged", "Light and tough like Gronckle iron: faster movement and a chance not "
       "to use durability", [attr("minecraft:generic.movement_speed", [0.02, 0.04, 0.06], op="add_multiplied_base"),
                             durability(0.05)])
-trait("belzium_plating", "Belzium Plating", "Armor: more toughness and knockback resistance",
-      [attr("minecraft:generic.armor_toughness", [1.0, 2.0, 3.0], key="armor/armor"),
-       attr("minecraft:generic.knockback_resistance", [0.05, 0.1, 0.15], key="armor/armor")])
-trait("deathgrip_venom", "Deathgrip Venom", "Hits poison the target and nearly paralyse it",
-      [target("minecraft:poison", 3), target("minecraft:slowness", 2, amplifier=2)], conditions=TOOL)
+trait("paralytic_venom", "Paralytic Venom", "Hits nearly paralyse the target, like a Speed Stinger's sting",
+      [target("minecraft:slowness", 2, amplifier=3), target("minecraft:weakness", 2)], conditions=TOOL)
 trait("infinity_edge", "Infinity Edge", "20% more damage per level to bosses", [cdmg(0.2, target_tag="c:bosses")],
       conditions=TOOL)
 trait("endest_warp", "Endest Warp", "Sneak and jump to blink 5 blocks ahead per level (2 s cooldown)",
@@ -1107,6 +1104,32 @@ JEWELRY_HOOKS = {"energy_effect", "aureal_regen", "constellation", "ward_shell"}
 JEWELRY_SKIPPED = []
 
 
+AUTO_ROD_TIP = {}
+# Silent Gear traits that only do something on armor or curios
+SG_NOT_TOOL = {"bastion", "turtle", "swift_swim", "moonwalker", "snow_walker", "flame_ward", "kitty_vision",
+               "void_ward", "cure_poison", "cure_wither", "flutter", "floatstoner"}
+
+
+def works_on_tools(full):
+    ns_, tid = full.split(":")
+    if tid in ("unbreakable", "indestructible"):   # too strong to put on any gear through a two-ingot part
+        return False
+    if ns_ == "silentgear":
+        return tid not in SG_NOT_TOOL
+    t = TRAITS.get(tid)
+    if not t:
+        return True
+    if t["conditions"] == ARMOR:
+        return False
+    keys = []
+    for e in t["effects"]:
+        keys += list(e.get("attribute_modifiers", {})) + list(e.get("potion_effects", {}))
+        if not e.get("attribute_modifiers") and not e.get("potion_effects"):
+            keys.append("any")
+    armorish = ("armor", "silentgear:armor", "silentgear:curio")
+    return not (keys and all(str(k).startswith(armorish) for k in keys))
+
+
 def works_on_jewelry(full):
     ns_, tid = full.split(":")
     if ns_ == "silentgear":
@@ -1181,6 +1204,14 @@ def apply_sets():
         if main_specs and "coating" not in parts and "silentgear:coating" in props:
             props["silentgear:coating"]["traits"] = [entry(sp, stage, -1) for sp in main_specs]
             AUTO_COATING[mid] = True
+        # tool rods and tips (the upgrades Silent Gear Metalworks casts from any castable metal or gem): the material's
+        # first tool traits one level lower, one on a rod and two on a tip
+        for part, count in (("rod", 1), ("tip", 2)):
+            key = f"silentgear:{part}"
+            if main_specs and part not in parts and key in props and not props[key].get("traits"):
+                usable = [e for e in (entry(sp, stage, -1) for sp in main_specs) if works_on_tools(e["trait"])]
+                props[key]["traits"] = usable[:count]
+                AUTO_ROD_TIP[f"{mid}/{part}"] = len(usable[:count])
         if main_specs and "setting" not in parts and "silentgear:setting" in props:
             # a gem's ring setting: its first two main traits that work on jewelry
             usable = [e for e in (entry(sp, stage, -1) for sp in main_specs) if works_on_jewelry(e["trait"])]

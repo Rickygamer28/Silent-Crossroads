@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:raw_materials/dragonsteel_lightning"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:raw_materials/dragonsteel_lightning"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 2000,
+  "result": [
+    {
+      "amount": 180,
+      "id": "silentcrossroads:molten_dragonsteel_lightning"
+    }
+  ]
+}

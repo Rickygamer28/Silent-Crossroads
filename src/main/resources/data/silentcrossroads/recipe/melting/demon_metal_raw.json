@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "excessive_utilities"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:raw_materials/demon"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:raw_materials/demon"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1400,
+  "result": [
+    {
+      "amount": 180,
+      "id": "silentcrossroads:molten_demon_metal"
+    }
+  ]
+}

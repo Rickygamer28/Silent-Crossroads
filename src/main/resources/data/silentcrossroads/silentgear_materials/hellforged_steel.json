@@ -94,7 +94,14 @@
         "operation": "MULTIPLY_TOTAL",
         "value": 0.23
       },
-      "rarity": 60.0
+      "rarity": 60.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:dragon_strike_fire"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

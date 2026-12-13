@@ -192,7 +192,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:recall"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -215,7 +222,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 20.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:recall"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:reach"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

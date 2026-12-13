@@ -172,7 +172,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:replant"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -195,7 +202,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 22.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:replant"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:fortunate"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "timevortex"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:nuggets/dwarf_star_alloy"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:nuggets/dwarf_star_alloy"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 2200,
+  "result": [
+    {
+      "amount": 10,
+      "id": "silentcrossroads:molten_dwarf_star_alloy"
+    }
+  ]
+}

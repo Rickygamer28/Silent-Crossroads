@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "metal",
-      "advanced"
+      "advanced",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -74,7 +75,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:arcane_focus"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -97,7 +105,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 14.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:arcane_focus"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:mana_well"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

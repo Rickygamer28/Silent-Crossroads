@@ -3,7 +3,8 @@
     "can_salvage": true,
     "categories": [
       "metal",
-      "advanced"
+      "advanced",
+      "casting"
     ],
     "gear_type_blacklist": [],
     "ingredient": {
@@ -74,7 +75,14 @@
       "durability": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.2
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -97,7 +105,19 @@
       "rarity": {
         "operation": "ADD",
         "value": 16.0
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"
