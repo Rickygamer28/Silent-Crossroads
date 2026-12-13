@@ -1,109 +1,172 @@
-"""Draws the drill textures (our own art): the body and grip (rod layer, tinted by the rod material), the bit (main
-layer, tinted by the head material), the untinted details (chuck, vents, battery pack, charge light, shine), and the
-drill head blueprint (the bit alone, with its flutes), which the Drill Head Cast is also cut from.
+"""The drill's 3D model and textures (our own art), and the drill head and blueprint icons.
 
-Run: python3 tools/art/drill_art.py   (PREVIEW=1 also writes /tmp/drill_preview.png)
+The drill is a cordless power drill built of cubes, pointing along +X: a motor housing, back cap with vents, chuck,
+a long bit of rings in two shades (like spiral flutes), a pistol grip with a trigger, and a battery pack with a red
+stripe and a green charge light. Faces with tintindex 0 (housing, grip) take the rod material's colour and tintindex 1
+(the bit) the head material's, through Silent Gear's own item colours, so the textures here are greyscale; the chuck,
+trigger and battery keep their own colours.
+
+Run: python3 tools/art/drill_art.py   (PREVIEW=1 also renders /tmp/drill_preview.png with tools/art/model_preview.py)
 """
-import os
-from PIL import Image
-G = """
-...............b
-.............bbb
-............bbbb
-...........bbbbb
-..........bbbbb.
-.........bbbbbb.
-........bbbbbb..
-.......cccccc...
-......hcccchh...
-....hhhhhhhhh...
-...hhhhhhhhh....
-..hhhhhhhhh.....
-..hhhhhhggg.....
-...hhh..gggg....
-.......ppppp....
-.......ppppp....
-"""
-rows=G.strip("\n").split("\n")
-assert len(rows)==16 and all(len(r)==16 for r in rows), [len(r) for r in rows]
-W=16
-reg={(x,y):c for y,r in enumerate(rows) for x,c in enumerate(r) if c!='.'}
-def isedge(x,y,group):
-    return any(reg.get(p) not in group for p in ((x+1,y),(x-1,y),(x,y+1),(x,y-1)))
-rod=Image.new('RGBA',(W,W)); main=Image.new('RGBA',(W,W)); hi=Image.new('RGBA',(W,W))
-def put(im,x,y,v,a=255):
-    if isinstance(v,tuple): im.putpixel((x,y),v)
-    else: im.putpixel((x,y),(v,v,v,a))
-BODY={'h','g','c','p'}
-for (x,y),c in reg.items():
-    if c=='b':
-        if isedge(x,y,{'b'}) and not any(reg.get(p)=='c' for p in ((x+1,y),(x-1,y),(x,y+1),(x,y-1))):
-            put(main,x,y,72)
-        else:
-            band=(x-y)%3
-            v=[240,195,120][band]
-            if (x+y)>=17: v=int(v*0.82)       # lower side in shade
-            put(main,x,y,v)
-            if band==0 and (x+y)<=15: put(hi,x,y,(255,255,255,140))
-    elif c=='c':
-        dark=isedge(x,y,BODY|{'b'})
-        put(hi,x,y,(40,40,46,255) if dark else ((150,152,160,255) if (x+y)<=14 else (95,97,105,255)))
-    elif c=='p':   # battery pack: dark casing, untinted
-        put(hi,x,y,(28,28,32,255) if isedge(x,y,BODY) else (62,64,70,255))
-    else:
-        if isedge(x,y,BODY): put(rod,x,y,48)
-        else:
-            s=x+y
-            if c=='h': v=235 if s<=12 else 212 if s<=14 else 186 if s<=16 else 158
-            else: v=180 if x<=9 and s<=21 else 140
-            put(rod,x,y,v)
-# details on the housing (untinted): vent slots and a trigger
-for (x,y) in [(5,11),(6,10),(6,12),(7,11)]:
-    if reg.get((x,y))=='h' and not isedge(x,y,BODY): hi.putpixel((x,y),(30,30,34,170))
-for (x,y) in [(8,13)]:
-    if reg.get((x,y)): hi.putpixel((x,y),(35,35,38,230))
-hi.putpixel((10,14),(90,235,110,255))   # the battery's charge light
-hi.putpixel((9,14),(70,170,85,255))
-# the housing's back cap, a shade darker
-for (x,y) in [(3,11),(3,12),(4,12),(4,13),(3,10)]:
-    if reg.get((x,y))=='h' and not isedge(x,y,BODY): rod.putpixel((x,y),(150,150,150,255))
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src", "main", "resources", "assets",
-                   "silentcrossroads", "textures", "item")
-os.makedirs(os.path.join(OUT, "drill"), exist_ok=True)
-for n, im in (("drill/rod", rod), ("drill/main", main), ("drill/_highlight", hi)):
-    im.save(os.path.join(OUT, n + ".png"))
-# blueprint: a drill bit drawn large (a cone from the shank at the lower left to the tip at the upper right), its
-# outline and the edges of its spiral flutes, like Silent Gear's blueprints show a part's lines
+import json
 import math
-bp = Image.new("RGBA", (W, W))
-x0, y0, x1, y1 = 2.0, 14.0, 14.6, 1.4
-L = math.hypot(x1 - x0, y1 - y0); ux, uy = (x1 - x0) / L, (y1 - y0) / L; nx, ny = -uy, ux
-cone = {}
-for y in range(W):
-    for x in range(W):
-        px, py = x + 0.5 - x0, y + 0.5 - y0
-        t, s_ = px * ux + py * uy, px * nx + py * ny
-        if 0 <= t <= L and abs(s_) <= 3.4 * (1 - t / L) + 0.3:
-            cone[(x, y)] = (t, s_)
-        elif -2.6 <= t < 0 and abs(s_) <= 1.1:     # the shank the chuck grips
-            cone[(x, y)] = (t, s_)
-for (x, y), (t, s_) in cone.items():
-    edge = any(q not in cone for q in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)))
-    flute = t > 0.6 and int(math.floor(t - s_ * 0.9)) % 3 == 0
-    if edge or flute:
-        bp.putpixel((x, y), (255, 255, 255, 255))
-bp.save(os.path.join(OUT, "blueprint_drill.png"))
-if os.environ.get("PREVIEW") is None:
-    raise SystemExit
-def tint(im,c):
-    o=Image.new('RGBA',(W,W))
+import os
+import random
+import sys
+
+from PIL import Image
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+RES = os.path.join(HERE, "..", "..", "src", "main", "resources", "assets", "silentcrossroads")
+TEX = os.path.join(RES, "textures", "item")
+NS = "silentcrossroads"
+W=16
+def img(fn):
+    im=Image.new('RGBA',(W,W))
     for y in range(W):
         for x in range(W):
-            r_,g_,b_,a_=im.getpixel((x,y))
-            if a_: o.putpixel((x,y),(r_*c[0]//255,g_*c[1]//255,b_*c[2]//255,a_))
-    return o
-P=Image.new('RGBA',(5*W*10,W*10),(139,139,139,255))
-for i,(rc,mc) in enumerate([((150,110,70),(215,215,225)),((120,120,130),(80,220,220)),((90,60,40),(255,190,60)),((60,60,70),(170,60,230)),((200,200,205),(230,60,60))]):
-    c=Image.new('RGBA',(W,W)); c.alpha_composite(tint(rod,rc)); c.alpha_composite(tint(main,mc)); c.alpha_composite(hi)
-    P.alpha_composite(c.resize((W*9,W*9),Image.NEAREST),(i*W*10+5,5))
-P.save('/tmp/drill_preview.png')
+            c=fn(x,y)
+            if c is not None: im.putpixel((x,y),c if len(c)==4 else c+(255,))
+    return im
+rnd=random.Random(3)
+# body: light plastic with a darker lower band and a subtle edge frame (tinted by the rod material)
+def body(x,y):
+    v=225 if y<5 else 200 if y<11 else 170
+    if x in (0,15) or y in (0,15): v-=40
+    v+=rnd.choice((0,0,-4,4))
+    return (v,v,v)
+# grip: rubbery ribs
+def grip(x,y):
+    v=185 if (y%3)!=0 else 150
+    if x in (0,15): v-=30
+    return (v,v,v)
+# bit: spiral flutes, diagonal stripes (tinted by the head material)
+def bit(x,y):
+    v=245 if (x+y)%3 else 215
+    return (v,v,v)
+# metal (untinted): steel with grooves
+def metal(x,y):
+    v=170 if (x%4) else 110
+    if y in (0,15): v-=30
+    return (v,v+2,v+8)
+def dark(x,y):
+    v=60 if (x%3) else 45
+    return (v,v,v+4)
+# vents on the back cap
+def cap(x,y):
+    if 3<=x<=12 and y%3==1: return (28,28,32)
+    return (70,72,78)
+def battery(x,y):
+    if y in (6,7): return (175,40,40)   # a red stripe
+    return (55,57,63) if (x+y)%7 else (65,67,73)
+def led(x,y): return (90,240,110)
+def bitdark(x,y):
+    v=135 if (x+y)%3 else 115
+    return (v,v,v)
+def bitlight(x,y): return None
+tex={n:img(f) for n,f in dict(body=body,grip=grip,bit=bit,bitdark=bitdark,metal=metal,dark=dark,cap=cap,battery=battery,led=led).items()}
+
+def box(f,t,texname,tint=None,rot=None,faces=None):
+    el={'from':f,'to':t,'faces':{}}
+    for side in (faces or ['north','south','east','west','up','down']):
+        fc={'texture':'#'+texname}
+        if tint is not None: fc['tintindex']=tint
+        el['faces'][side]=fc
+    if rot: el['rotation']=rot
+    return el
+GR={'angle':-22.5,'axis':'z','origin':[5,8,8]}
+els=[
+ box([1.5,8,5.5],[8,13,10.5],'body',0),                # motor housing
+ box([2,13,6],[7.5,13.5,10],'body',0),                 # rounded top
+ box([2,7.5,6],[7.5,8,10],'body',0),                   # rounded bottom
+ box([2,8.5,5],[7.5,12.5,5.5],'body',0),               # rounded sides
+ box([2,8.5,10.5],[7.5,12.5,11],'body',0),
+ box([0.75,8.5,6],[1.5,12.5,10],'cap'),                # back cap with vents
+ box([8,8.5,6.25],[9,12.5,9.75],'dark'),               # nose collar
+ box([9,8.75,6.25],[10.75,12.25,9.75],"metal"),          # chuck
+]
+# the bit: a long cone of rings, light and dark in turn like spiral flutes (tinted by the head material)
+x=10.75; r=1.9; k=0
+while x<16:
+    w=0.85
+    els.append(box([x,10.5-r,8-r],[min(16,x+w),10.5+r,8+r],'bit' if k%2==0 else 'bitdark',1))
+    x+=w; r=max(0.3,r-0.27); k+=1
+els+=[
+ box([3.5,2,6.25],[6.5,8,9.75],'grip',0,GR),           # grip
+ box([6.5,5.5,7.25],[7.25,7,8.75],'dark',None,GR),     # trigger
+ box([0,0,5.25],[6,2.4,10.75],'battery'),               # battery pack
+ box([6,0.8,7.5],[6.25,1.6,8.5],'led'),                # charge light
+]
+
+model = {
+    "textures": {"particle": f"{NS}:item/drill/body", **{n: f"{NS}:item/drill/{n}" for n in tex}},
+    "elements": els,
+    "display": {
+        # third person: pointing forward out of the fist, the grip in the hand
+        "thirdperson_righthand": {"rotation": [0, -90, 95], "translation": [0, 0, -1.5], "scale": [0.85, 0.85, 0.85]},
+        # first person: pointing ahead like a tool held ready
+        "firstperson_righthand": {"rotation": [0, 95, 5], "translation": [1.13, 0.7, -2.5], "scale": [0.68, 0.68, 0.68]},
+        "gui": {"rotation": [15, -20, 0], "translation": [0, 0.5, 0], "scale": [1.0, 1.0, 1.0]},
+        "ground": {"rotation": [0, 0, 0], "translation": [0, 2, 0], "scale": [0.5, 0.5, 0.5]},
+        "fixed": {"rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [0.9, 0.9, 0.9]},
+        "head": {"rotation": [0, -90, 0], "translation": [0, 8, 0], "scale": [0.8, 0.8, 0.8]},
+    },
+}
+
+
+def head_icon():
+    """The drill head item and blueprint: a big bit, a cone from its shank (lower left) to its tip (upper right)."""
+    W = 16
+    x0, y0, x1, y1 = 2.0, 14.0, 14.6, 1.4
+    L = math.hypot(x1 - x0, y1 - y0); ux, uy = (x1 - x0) / L, (y1 - y0) / L; nx, ny = -uy, ux
+    cone = {}
+    for y in range(W):
+        for x in range(W):
+            px, py = x + 0.5 - x0, y + 0.5 - y0
+            t, s = px * ux + py * uy, px * nx + py * ny
+            if 0 <= t <= L and abs(s) <= 3.4 * (1 - t / L) + 0.3:
+                cone[(x, y)] = (t, s)
+            elif -2.6 <= t < 0 and abs(s) <= 1.1:
+                cone[(x, y)] = (t, s)
+    head, bp = Image.new("RGBA", (W, W)), Image.new("RGBA", (W, W))
+    for (x, y), (t, s) in cone.items():
+        edge = any(q not in cone for q in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)))
+        flute = t > 0.6 and int(math.floor(t - s * 0.9)) % 3 == 0
+        if t < 0:
+            v = 70 if edge else 150                       # shank
+        elif edge:
+            v = 80
+        else:
+            v = 125 if flute else (245 if s < 0 else 205)
+        head.putpixel((x, y), (v, v, v, 255))
+        if edge or flute:
+            bp.putpixel((x, y), (255, 255, 255, 255))
+    return head, bp
+
+
+def main():
+    os.makedirs(os.path.join(TEX, "drill"), exist_ok=True)
+    for old in os.listdir(os.path.join(TEX, "drill")):
+        os.remove(os.path.join(TEX, "drill", old))
+    for n, t in tex.items():
+        t.save(os.path.join(TEX, "drill", n + ".png"))
+    head, bp = head_icon()
+    head.save(os.path.join(TEX, "drill", "head.png"))
+    bp.save(os.path.join(TEX, "blueprint_drill.png"))
+    with open(os.path.join(RES, "models", "item", "drill.json"), "w") as f:
+        json.dump(model, f, indent=1)
+        f.write("\n")
+    if os.environ.get("PREVIEW"):
+        sys.path.insert(0, HERE)
+        import model_preview as R
+        mats = [((150, 110, 70), (215, 215, 225)), ((120, 120, 130), (80, 220, 220)), ((90, 60, 40), (255, 190, 60)),
+                ((60, 60, 70), (170, 60, 230)), ((200, 200, 205), (230, 60, 60))]
+        texmap = {n: t for n, t in tex.items()}
+        P = Image.new("RGBA", (len(mats) * 260, 260), (139, 139, 139, 255))
+        for j, (rc, mc) in enumerate(mats):
+            P.alpha_composite(R.render(model, texmap, {0: rc, 1: mc}, rot=(15, -20, 0)), (j * 260, 0))
+        P.save("/tmp/drill_preview.png")
+
+
+if __name__ == "__main__":
+    main()

@@ -89,14 +89,11 @@ def main():
         ns, path = tag.split(":")
         write(f"data/{ns}/tags/item/{path}.json", {"replace": False, "values": [f"{NS}:drill"]})
 
-    # models: rod (body and grip), head (bit) and the shading, tinted like Silent Gear's tools (0 rod, 1 main)
+    # models: the drill head icon (tinted by its material) and the blueprints
     m = f"assets/{NS}/models/item"
-    write(f"{m}/drill.json", {"parent": "minecraft:item/handheld",
-                              "textures": {"layer0": f"{NS}:item/drill/rod", "layer1": f"{NS}:item/drill/main",
-                                           "layer2": f"{NS}:item/drill/_highlight"}})
+    # the drill's own model is 3D, made by tools/art/drill_art.py
     write(f"{m}/drill_head.json", {"parent": "minecraft:item/generated",
-                                   "textures": {"layer0": f"{NS}:item/drill/main", "layer1": f"{NS}:item/drill/_highlight",
-                                                "layer2": f"{SG}:item/part_marker"}})
+                                   "textures": {"layer0": f"{NS}:item/drill/head", "layer1": f"{SG}:item/part_marker"}})
     for kind in ("blueprint", "template"):
         write(f"{m}/drill_{kind}.json", {"parent": "minecraft:item/generated",
                                          "textures": {"layer0": f"{SG}:item/{kind}", "layer1": f"{NS}:item/blueprint_drill"}})
