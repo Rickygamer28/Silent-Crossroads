@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/claws"
+    "layer0": "silentcrossroads:item/cast/tidal_claws_cast"
   }
 }

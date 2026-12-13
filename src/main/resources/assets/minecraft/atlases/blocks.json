@@ -2,6 +2,9 @@
   "sources": [
     {
       "type": "silentcrossroads:alloy_fusion"
+    },
+    {
+      "type": "silentcrossroads:cast_shapes"
     }
   ]
 }

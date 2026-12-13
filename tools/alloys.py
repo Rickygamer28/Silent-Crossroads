@@ -187,7 +187,9 @@ def main():
     write(f"assets/{NS}/alloy_fusion.json", {"alloys": [
         {"id": a.id, "fusion": a.id not in DRAWN, **style(a), "parents": [{"texture": TEXTURES[p], "ingot": p not in NON_INGOT, "detail": FUSION_DETAILS.get(p)}
                                  for p in a.parents]} for a in ALLOYS]})
-    write(f"assets/minecraft/atlases/blocks.json", {"sources": [{"type": f"{NS}:alloy_fusion"}]})
+    # in-game textures: alloy ingots fused from their metals, add-on casts cut from their blueprints (tools/casts.py)
+    write(f"assets/minecraft/atlases/blocks.json", {"sources": [{"type": f"{NS}:alloy_fusion"},
+                                                                {"type": f"{NS}:cast_shapes"}]})
     write(f"assets/{NS}/lang/en_us.json", lang)
     write(f"assets/{NS}/alloys.json", listing)
     # the same list compiled in, so registering the ingots never depends on reading a resource at startup

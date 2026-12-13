@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/blade"
+    "layer0": "silentcrossroads:item/cast/summon_sword_cast"
   }
 }

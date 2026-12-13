@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/shield"
+    "layer0": "silentcrossroads:item/cast/flame_bulwark_cast"
   }
 }

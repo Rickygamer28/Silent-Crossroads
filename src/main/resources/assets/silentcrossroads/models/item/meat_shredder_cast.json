@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/saw"
+    "layer0": "silentcrossroads:item/cast/meat_shredder_cast"
   }
 }

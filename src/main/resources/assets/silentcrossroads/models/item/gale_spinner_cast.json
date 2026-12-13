@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/spinner"
+    "layer0": "silentcrossroads:item/cast/gale_spinner_cast"
   }
 }

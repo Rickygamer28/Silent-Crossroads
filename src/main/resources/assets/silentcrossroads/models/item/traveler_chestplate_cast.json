@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/chestplate"
+    "layer0": "silentcrossroads:item/cast/traveler_chestplate_cast"
   }
 }

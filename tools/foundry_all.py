@@ -50,7 +50,7 @@ def base_name(tag):
 
 
 def loaded(*mods):
-    return [{"type": "neoforge:mod_loaded", "modid": m} for m in dict.fromkeys(mods)]
+    return [{"type": "neoforge:mod_loaded", "modid": m} for m in dict.fromkeys(mods) if m]
 
 
 def not_empty(tag):

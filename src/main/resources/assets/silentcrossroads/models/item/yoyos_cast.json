@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/yoyo"
+    "layer0": "silentcrossroads:item/cast/yoyos_cast"
   }
 }

@@ -196,8 +196,11 @@ def main():
             for f in os.listdir(full):
                 os.remove(os.path.join(full, f))
 
-    for shape in SHAPES:
-        cast_texture(shape, os.path.join(ROOT, f"assets/{NS}/textures/item/cast/{shape}.png"))
+    tex = os.path.join(ROOT, f"assets/{NS}/textures/item/cast")
+    if os.path.isdir(tex):
+        for f in os.listdir(tex):
+            os.remove(os.path.join(tex, f))
+    blueprints = {}
 
     for cast_id, mod, part, gear_type, count, shape in casts:
         cast = f"{NS}:{cast_id}"
@@ -213,10 +216,17 @@ def main():
             "material": {"categories": ["casting"], "not_categories": ["infusing"], "gear_type": gear_type,
                          "part_type": "silentgear:main"},
             "material_count": count, "result": {"id": part, "count": 1}})
+        # each cast has its own texture: in game it's cut from the part's blueprint (CastShapeSource); this drawn
+        # one is the fallback
+        cast_texture(shape, os.path.join(ROOT, f"assets/{NS}/textures/item/cast/{cast_id}.png"))
         write(f"assets/{NS}/models/item/{cast_id}.json",
-              {"parent": "minecraft:item/generated", "textures": {"layer0": f"{NS}:item/cast/{shape}"}})
+              {"parent": "minecraft:item/generated", "textures": {"layer0": f"{NS}:item/cast/{cast_id}"}})
+        if mod == RG:
+            gear = gear_type.split(":")[1]
+            blueprints[cast_id] = f"{RG}:item/blueprint_{gear}"
         lang[f"item.{NS}.{cast_id}"] = f"{title(cast_id[:-5])} Cast"
 
+    write(f"assets/{NS}/cast_shapes.json", {"casts": blueprints})
     values = [{"id": f"{NS}:{c[0]}", "required": False} for c in casts]
     write(f"data/{NS}/tags/item/casts.json", {"replace": False, "values": values})
     write(f"data/{SGM}/tags/item/casts.json", {"replace": False, "values": [f"#{NS}:casts"]})

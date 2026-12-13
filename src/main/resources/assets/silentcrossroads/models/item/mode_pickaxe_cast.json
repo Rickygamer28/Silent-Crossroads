@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/pick"
+    "layer0": "silentcrossroads:item/cast/mode_pickaxe_cast"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/barrel"
+    "layer0": "silentcrossroads:item/cast/pump_charge_shotgun_cast"
   }
 }

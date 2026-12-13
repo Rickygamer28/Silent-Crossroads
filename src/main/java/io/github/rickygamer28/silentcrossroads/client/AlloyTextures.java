@@ -5,7 +5,8 @@ import net.minecraft.resources.ResourceLocation;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.client.event.RegisterSpriteSourceTypesEvent;
 
-/** Client only: registers the sprite source that builds the alloy ingot textures (AlloyFusionSource). */
+/** Client only: registers the sprite sources that build the alloy ingot textures (AlloyFusionSource) and the add-on
+ * part casts' textures (CastShapeSource). */
 public final class AlloyTextures {
     private AlloyTextures() {}
 
@@ -15,5 +16,6 @@ public final class AlloyTextures {
 
     private static void onSpriteSourceTypes(RegisterSpriteSourceTypesEvent event) {
         event.register(ResourceLocation.fromNamespaceAndPath(SilentCrossroads.MOD_ID, "alloy_fusion"), AlloyFusionSource.TYPE);
+        event.register(ResourceLocation.fromNamespaceAndPath(SilentCrossroads.MOD_ID, "cast_shapes"), CastShapeSource.TYPE);
     }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/excavator"
+    "layer0": "silentcrossroads:item/cast/wide_excavator_cast"
   }
 }

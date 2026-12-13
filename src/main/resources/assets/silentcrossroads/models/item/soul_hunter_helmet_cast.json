@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/helmet"
+    "layer0": "silentcrossroads:item/cast/soul_hunter_helmet_cast"
   }
 }

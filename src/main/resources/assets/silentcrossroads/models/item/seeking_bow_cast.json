@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/limb"
+    "layer0": "silentcrossroads:item/cast/seeking_bow_cast"
   }
 }

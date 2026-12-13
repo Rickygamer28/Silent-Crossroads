@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/wavy"
+    "layer0": "silentcrossroads:item/cast/flamberge_cast"
   }
 }

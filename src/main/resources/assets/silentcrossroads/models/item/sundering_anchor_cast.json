@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/anchor"
+    "layer0": "silentcrossroads:item/cast/sundering_anchor_cast"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "silentcrossroads:item/cast/spear"
+    "layer0": "silentcrossroads:item/cast/soul_spear_cast"
   }
 }
