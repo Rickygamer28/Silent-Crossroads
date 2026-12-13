@@ -1,23 +1,5 @@
 {
- "textures": {
-  "particle": "silentcrossroads:item/drill/body",
-  "body": "silentcrossroads:item/drill/body",
-  "body_dark": "silentcrossroads:item/drill/body_dark",
-  "grip": "silentcrossroads:item/drill/grip",
-  "bit": "silentcrossroads:item/drill/bit",
-  "bit_tip": "silentcrossroads:item/drill/bit_tip",
-  "rubber": "silentcrossroads:item/drill/rubber",
-  "metal": "silentcrossroads:item/drill/metal",
-  "collar": "silentcrossroads:item/drill/collar",
-  "vents": "silentcrossroads:item/drill/vents",
-  "cap": "silentcrossroads:item/drill/cap",
-  "dark": "silentcrossroads:item/drill/dark",
-  "battery": "silentcrossroads:item/drill/battery",
-  "red": "silentcrossroads:item/drill/red",
-  "led": "silentcrossroads:item/drill/led",
-  "led_off": "silentcrossroads:item/drill/led_off",
-  "led_white": "silentcrossroads:item/drill/led_white"
- },
+ "parent": "silentcrossroads:item/drill_base",
  "elements": [
   {
    "from": [
@@ -719,7 +701,7 @@
     }
    },
    "rotation": {
-    "angle": 0,
+    "angle": 0.0,
     "axis": "x",
     "origin": [
      11.9,
@@ -766,7 +748,7 @@
     }
    },
    "rotation": {
-    "angle": 45,
+    "angle": -45.0,
     "axis": "x",
     "origin": [
      12.6,
@@ -813,7 +795,7 @@
     }
    },
    "rotation": {
-    "angle": 0,
+    "angle": 0.0,
     "axis": "x",
     "origin": [
      13.299999999999999,
@@ -860,7 +842,7 @@
     }
    },
    "rotation": {
-    "angle": 45,
+    "angle": -45.0,
     "axis": "x",
     "origin": [
      13.999999999999998,
@@ -907,7 +889,7 @@
     }
    },
    "rotation": {
-    "angle": 0,
+    "angle": 0.0,
     "axis": "x",
     "origin": [
      14.699999999999998,
@@ -954,7 +936,7 @@
     }
    },
    "rotation": {
-    "angle": 45,
+    "angle": -45.0,
     "axis": "x",
     "origin": [
      15.399999999999997,
@@ -1001,7 +983,7 @@
     }
    },
    "rotation": {
-    "angle": 0,
+    "angle": 0.0,
     "axis": "x",
     "origin": [
      16.099999999999998,
@@ -1048,7 +1030,7 @@
     }
    },
    "rotation": {
-    "angle": 45,
+    "angle": -45.0,
     "axis": "x",
     "origin": [
      16.799999999999997,
@@ -1095,7 +1077,7 @@
     }
    },
    "rotation": {
-    "angle": 45,
+    "angle": -45.0,
     "axis": "x",
     "origin": [
      17.499999999999996,
@@ -1584,108 +1566,24 @@
    }
   }
  ],
- "display": {
-  "thirdperson_righthand": {
-   "rotation": [
-    0,
-    -90,
-    95
-   ],
-   "translation": [
-    0,
-    0,
-    -1.5
-   ],
-   "scale": [
-    0.85,
-    0.85,
-    0.85
-   ]
+ "overrides": [
+  {
+   "predicate": {
+    "silentcrossroads:spin": 0.25
+   },
+   "model": "silentcrossroads:item/drill_spin_1"
   },
-  "firstperson_righthand": {
-   "rotation": [
-    0,
-    95,
-    5
-   ],
-   "translation": [
-    1.13,
-    0.7,
-    -2.5
-   ],
-   "scale": [
-    0.68,
-    0.68,
-    0.68
-   ]
+  {
+   "predicate": {
+    "silentcrossroads:spin": 0.5
+   },
+   "model": "silentcrossroads:item/drill_spin_2"
   },
-  "gui": {
-   "rotation": [
-    15,
-    -20,
-    0
-   ],
-   "translation": [
-    -0.75,
-    0.5,
-    0
-   ],
-   "scale": [
-    0.85,
-    0.85,
-    0.85
-   ]
-  },
-  "ground": {
-   "rotation": [
-    0,
-    0,
-    0
-   ],
-   "translation": [
-    0,
-    2,
-    0
-   ],
-   "scale": [
-    0.5,
-    0.5,
-    0.5
-   ]
-  },
-  "fixed": {
-   "rotation": [
-    0,
-    0,
-    0
-   ],
-   "translation": [
-    0,
-    0,
-    0
-   ],
-   "scale": [
-    0.9,
-    0.9,
-    0.9
-   ]
-  },
-  "head": {
-   "rotation": [
-    0,
-    -90,
-    0
-   ],
-   "translation": [
-    0,
-    8,
-    0
-   ],
-   "scale": [
-    0.8,
-    0.8,
-    0.8
-   ]
+  {
+   "predicate": {
+    "silentcrossroads:spin": 0.75
+   },
+   "model": "silentcrossroads:item/drill_spin_3"
   }
- }
+ ]
 }

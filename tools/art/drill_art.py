@@ -22,6 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(HERE, "..", "..", "src", "main", "resources", "assets", "silentcrossroads")
 TEX = os.path.join(RES, "textures", "item")
 NS = "silentcrossroads"
+FRAMES = 4   # DrillClient.FRAMES
 W=16
 rnd=random.Random(7)
 def img(fn):
@@ -189,9 +190,27 @@ def main():
     head, bp = head_icon()
     head.save(os.path.join(TEX, "drill", "head.png"))
     bp.save(os.path.join(TEX, "blueprint_drill.png"))
-    with open(os.path.join(RES, "models", "item", "drill.json"), "w") as f:
-        json.dump(model, f, indent=1)
-        f.write("\n")
+    # the spinning bit: drill_base holds the textures and display, drill.json the still model plus an override per
+    # frame of the silentcrossroads:spin property (DrillClient.java), each frame turning the bit 22.5 degrees further
+    models = os.path.join(RES, "models", "item")
+    def save(name, obj):
+        with open(os.path.join(models, name + ".json"), "w") as f:
+            json.dump(obj, f, indent=1)
+            f.write("\n")
+    save("drill_base", {"textures": model["textures"], "display": model["display"]})
+    for frame in range(FRAMES):
+        frame_els = json.loads(json.dumps(els))
+        for el in frame_els:
+            r = el.get("rotation")
+            if r and r["axis"] == "x":
+                r["angle"] = ((r["angle"] + 22.5 * frame + 45) % 90) - 45
+        obj = {"parent": f"{NS}:item/drill_base", "elements": frame_els}
+        if frame == 0:
+            obj["overrides"] = [{"predicate": {f"{NS}:spin": f / FRAMES}, "model": f"{NS}:item/drill_spin_{f}"}
+                                for f in range(1, FRAMES)]
+            save("drill", obj)
+        else:
+            save(f"drill_spin_{frame}", obj)
     if os.environ.get("PREVIEW"):
         sys.path.insert(0, HERE)
         import model_preview as R

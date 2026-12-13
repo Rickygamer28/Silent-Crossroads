@@ -46,6 +46,9 @@ public final class DrillSetup {
         GEAR_TYPES.register(modBus);
         ITEMS.register(modBus);
         SERIALIZERS.register(modBus);
+        if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
+            io.github.rickygamer28.silentcrossroads.client.DrillClient.register(modBus);   // the bit spins while mining
+        }
     }
 
     /** The drill (an iron one, like Silent Gear's own creative tab shows its tools), its head and its blueprints. */
