@@ -2,7 +2,10 @@ package io.github.rickygamer28.silentcrossroads.drill;
 
 import io.github.rickygamer28.silentcrossroads.SilentCrossroads;
 import net.minecraft.server.MinecraftServer;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.CraftingRecipe;
 import net.minecraft.world.item.crafting.CraftingBookCategory;
 import net.minecraft.world.item.crafting.CraftingInput;
 import net.minecraft.world.level.block.Blocks;
@@ -39,10 +42,30 @@ public final class DrillCheck {
         }
     }
 
+    /** Checks that the recipe with this id takes these items (shapeless, in a 3x3 grid) and makes this item. */
+    @SuppressWarnings("unchecked")
+    private static void crafts(MinecraftServer server, List<String> problems, String id, List<ItemStack> items, Item result, String what) {
+        var holder = server.getRecipeManager().byKey(SilentCrossroads.id(id)).orElse(null);
+        if (holder == null || !(holder.value() instanceof CraftingRecipe recipe)) {
+            problems.add(what + ": recipe " + id + " is missing");
+            return;
+        }
+        List<ItemStack> grid = new ArrayList<>(items);
+        while (grid.size() < 9) grid.add(ItemStack.EMPTY);
+        CraftingInput input = CraftingInput.of(3, 3, grid);
+        if (!recipe.matches(input, server.overworld())) {
+            problems.add(what + ": " + id + " doesn't take it");
+            return;
+        }
+        ItemStack out = recipe.assemble(input, server.registryAccess());
+        if (!out.is(result)) problems.add(what + ": " + id + " makes " + out + " instead");
+        else SilentCrossroads.LOGGER.info("[drill check] {} works ({})", what, out.getHoverName().getString());
+    }
+
     private static void run(MinecraftServer server, List<String> problems) {
         for (String id : List.of("drill/drill_head", "drill/drill_body", "drill/drill_assembly", "drill/drill_battery",
                 "drill/drill_module", "drill/drill_blueprint", "drill/drill_template", "drill/drill_body_blueprint",
-                "drill/drill_body_template", "drill/drill_module_speed", "drill/drill_module_efficiency",
+                "drill/drill_body_template", "drill/drill_body_rods", "drill/drill_module_speed", "drill/drill_module_efficiency",
                 "drill/drill_module_area", "drill/drill_module_capacity")) {
             if (server.getRecipeManager().byKey(SilentCrossroads.id(id)).isEmpty()) problems.add("recipe " + id + " didn't load");
         }
@@ -71,6 +94,17 @@ public final class DrillCheck {
         if (assembly.matches(CraftingInput.of(2, 1, List.of(head, body)), server.overworld())) {
             problems.add("a drill can be built without a battery");
         }
+
+        // crafting the parts the way a player does: Silent Gear's recipes with iron, ours with blaze rods
+        ItemStack bodyBp = new ItemStack(DrillSetup.BODY_BLUEPRINT.get());
+        ItemStack headBp = new ItemStack(DrillSetup.DRILL.blueprint());
+        ItemStack iron = new ItemStack(Items.IRON_INGOT);
+        crafts(server, problems, "drill/drill_body", List.of(bodyBp, iron, iron), DrillSetup.BODY.get(), "a Drill Body from 2 iron ingots");
+        crafts(server, problems, "drill/drill_body_rods", List.of(bodyBp, new ItemStack(Items.BLAZE_ROD), new ItemStack(Items.BLAZE_ROD)),
+                DrillSetup.BODY.get(), "a Drill Body from 2 blaze rods");
+        crafts(server, problems, "drill/drill_body_rods", List.of(bodyBp, new ItemStack(Items.BLAZE_ROD), iron),
+                DrillSetup.BODY.get(), "a Drill Body from a blaze rod and an iron ingot");
+        crafts(server, problems, "drill/drill_head", List.of(headBp, iron, iron, iron, iron), DrillSetup.DRILL.mainPart(), "a Drill Head from 4 iron ingots");
 
         DrillModuleRecipe moduleRecipe = new DrillModuleRecipe(CraftingBookCategory.EQUIPMENT);
         for (DrillModule m : DrillModule.values()) {

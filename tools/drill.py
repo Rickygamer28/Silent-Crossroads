@@ -94,6 +94,8 @@ def main():
             os.remove(os.path.join(ROOT, r, stale))
     write(f"{r}/drill_assembly.json", {"type": f"{NS}:drill_assembly", "category": "equipment"})
     write(f"{r}/drill_module.json", {"type": f"{NS}:drill_module", "category": "equipment"})
+    # blueprint + two rods where a rod can be a ready-made one like a blaze rod (DrillBodyRecipe)
+    write(f"{r}/drill_body_rods.json", {"type": f"{NS}:drill_body_rods", "category": "equipment"})
     # the drill body: its blueprint and two of any rod material (it's a rod-type part of the drill)
     write(f"{r}/drill_body.json", {"type": f"{SG}:compound_part", "category": "equipment",
                                    "ingredients": [body_blueprint()] + [body_material()] * BODY_MATERIALS,

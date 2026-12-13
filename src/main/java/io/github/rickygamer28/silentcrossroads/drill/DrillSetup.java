@@ -58,6 +58,8 @@ public final class DrillSetup {
             SERIALIZERS.register("drill_battery", () -> new SimpleCraftingRecipeSerializer<>(DrillBatteryRecipe::new));
     public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<DrillAssemblyRecipe>> ASSEMBLY_RECIPE =
             SERIALIZERS.register("drill_assembly", () -> new SimpleCraftingRecipeSerializer<>(DrillAssemblyRecipe::new));
+    public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<DrillBodyRecipe>> BODY_RECIPE =
+            SERIALIZERS.register("drill_body_rods", () -> new SimpleCraftingRecipeSerializer<>(DrillBodyRecipe::new));
     public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<DrillModuleRecipe>> MODULE_RECIPE =
             SERIALIZERS.register("drill_module", () -> new SimpleCraftingRecipeSerializer<>(DrillModuleRecipe::new));
 

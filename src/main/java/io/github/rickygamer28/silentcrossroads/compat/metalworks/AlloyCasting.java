@@ -76,7 +76,7 @@ public final class AlloyCasting {
     }
 
     @Nullable
-    private static BlueprintParts.PartInfo partFor(Level level, ItemStack cast) {
+    static BlueprintParts.PartInfo partFor(Level level, ItemStack cast) {
         if (cast.getItem() instanceof IBlueprint) {
             return BlueprintParts.find(level, cast);
         }

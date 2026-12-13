@@ -107,6 +107,14 @@ public final class CastingCheck {
             out.accept("Add-on part casts: " + filled + "/" + CastItems.casts().size() + " take molten iron, "
                     + makeable + "/" + CastItems.casts().size() + " can be made");
         }
+        // molten blaze (melted blaze rods) into the Drill Body cast: a blaze rod Drill Body
+        Fluid blaze = firstFluid("c:molten_blaze");
+        Item bodyCast = BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath(SilentCrossroads.MOD_ID, "drill_body_cast"));
+        if (blaze != null && bodyCast != Items.AIR) {
+            ItemStack body = castResult(level, new ItemStack(bodyCast), blaze);
+            if (body.isEmpty()) problems.add("drill_body_cast: molten blaze makes nothing in it");
+            else out.accept("Molten blaze in the Drill Body cast makes: " + body.getHoverName().getString());
+        }
         if (problems.isEmpty()) {
             out.accept("Casting check passed");
         } else {

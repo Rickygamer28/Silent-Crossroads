@@ -113,9 +113,14 @@ public final class MetalworksCompat {
 
         // Lets Metalworks casting tables cast molten alloy into parts and alloy ingots
         modBus.addListener(EventPriority.LOWEST, AlloyCasting::onCastingRecipe);
+        // ...and molten blaze (or another melted rod item) into rod-part casts like the Drill Body cast
+        modBus.addListener(EventPriority.LOWEST, RodSubstituteCasting::onCastingRecipe);
 
         // Rebuild the fluid -> Silent Gear material table whenever recipes/tags reload
-        NeoForge.EVENT_BUS.addListener((TagsUpdatedEvent event) -> MetalMaterialMap.invalidate());
+        NeoForge.EVENT_BUS.addListener((TagsUpdatedEvent event) -> {
+            MetalMaterialMap.invalidate();
+            RodSubstituteCasting.invalidate();
+        });
         NeoForge.EVENT_BUS.addListener(CastingCheck::onRegisterCommands);
         NeoForge.EVENT_BUS.addListener(CastingCheck::onServerStarted);
 
