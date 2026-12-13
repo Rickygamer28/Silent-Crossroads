@@ -68,7 +68,7 @@ jobs:
         working-directory: server
         run: |
           echo "eula=true" > eula.txt
-          echo "-Dsilentcrossroads.selftest=true" >> user_jvm_args.txt
+          printf "\n-Dsilentcrossroads.selftest=true\n" >> user_jvm_args.txt   # on its own line, not after a comment
           printf "online-mode=false\nlevel-type=minecraft\\:flat\nspawn-protection=0\n" > server.properties
           # "stop" is queued on the console and runs as soon as the server is up
           (sleep 5; echo "silentcrossroads check_casting"; sleep 3; echo stop) | timeout 900 ./run.sh nogui > console.log 2>&1 || true
