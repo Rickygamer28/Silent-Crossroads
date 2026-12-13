@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "C": {
+      "tag": "silentcrossroads:drill_module_cores"
+    }
+  },
+  "pattern": [
+    "IBI",
+    "FCF",
+    "IBI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:drill_module_auto_smelt"
+  }
+}

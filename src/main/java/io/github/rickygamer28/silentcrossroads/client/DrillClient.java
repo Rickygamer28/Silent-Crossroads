@@ -43,6 +43,7 @@ public final class DrillClient {
         modBus.addListener(DrillClient::onClientSetup);
         modBus.addListener(DrillClient::onItemColors);
         modBus.addListener(DrillClient::onClientExtensions);
+        modBus.addListener(DrillHud::onRegisterLayers);
         NeoForge.EVENT_BUS.addListener(DrillClient::onTooltip);
     }
 

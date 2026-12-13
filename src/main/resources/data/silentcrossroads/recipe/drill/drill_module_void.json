@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "O": {
+      "tag": "c:obsidians"
+    },
+    "E": {
+      "tag": "c:ender_pearls"
+    },
+    "C": {
+      "tag": "silentcrossroads:drill_module_cores"
+    }
+  },
+  "pattern": [
+    "IOI",
+    "ECE",
+    "IOI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:drill_module_void"
+  }
+}

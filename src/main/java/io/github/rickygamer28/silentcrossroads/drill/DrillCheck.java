@@ -66,7 +66,8 @@ public final class DrillCheck {
         for (String id : List.of("drill/drill_head", "drill/drill_body", "drill/drill_assembly", "drill/drill_battery",
                 "drill/drill_module", "drill/drill_blueprint", "drill/drill_template", "drill/drill_body_blueprint",
                 "drill/drill_body_template", "drill/drill_body_rods", "drill/drill_module_speed", "drill/drill_module_efficiency",
-                "drill/drill_module_area", "drill/drill_module_capacity")) {
+                "drill/drill_module_area", "drill/drill_module_capacity", "drill/drill_module_silk_touch", "drill/drill_module_fortune",
+                "drill/drill_module_auto_smelt", "drill/drill_module_void", "drill/drill_module_torch")) {
             if (server.getRecipeManager().byKey(SilentCrossroads.id(id)).isEmpty()) problems.add("recipe " + id + " didn't load");
         }
 
@@ -120,6 +121,17 @@ public final class DrillCheck {
             }
             CraftingInput over = CraftingInput.of(2, 1, List.of(upgraded, new ItemStack(DrillSetup.MODULES.get(m).get())));
             if (moduleRecipe.matches(over, server.overworld())) problems.add(m.id + " module goes past its maximum");
+        }
+        // Silk Touch and Fortune don't go together
+        ItemStack silky = DrillModule.SILK_TOUCH.install(drill.copy());
+        if (silky.isEmpty() || !DrillModule.FORTUNE.install(silky).isEmpty()) problems.add("a Silk Touch drill takes a Fortune module");
+        ItemStack lucky = DrillModule.FORTUNE.install(drill.copy());
+        if (lucky.isEmpty() || !DrillModule.SILK_TOUCH.install(lucky).isEmpty()) problems.add("a Fortune drill takes a Silk Touch module");
+        // Auto-smelt turns raw iron into iron ingots; Void deletes cobblestone but keeps raw iron
+        ItemStack smelted = DrillEvents.smelted(server.overworld(), new ItemStack(Items.RAW_IRON, 3));
+        if (!smelted.is(Items.IRON_INGOT) || smelted.getCount() != 3) problems.add("auto-smelt makes " + smelted + " of 3 raw iron");
+        if (!new ItemStack(Items.COBBLESTONE).is(DrillEvents.VOID_ITEMS) || new ItemStack(Items.RAW_IRON).is(DrillEvents.VOID_ITEMS)) {
+            problems.add("the drill_void tag is wrong");
         }
     }
 }

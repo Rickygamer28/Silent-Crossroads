@@ -46,6 +46,9 @@ public final class Config {
     public static final ModConfigSpec.DoubleValue DRILL_ENERGY = BUILDER
             .comment("Forge Energy a drill spends per block, times (1 + the block's hardness); Efficiency lowers it 15% a level.")
             .defineInRange("drill_energy_per_block", 40.0, 0.0, 100000.0);
+    public static final ModConfigSpec.BooleanValue DRILL_HUD = BUILDER
+            .comment("Show the drill's readout (area mode, where drops go, modules, energy) beside the hotbar while you hold one.")
+            .define("drill_hud", true);
 
     static {
         BUILDER.pop().push("combat");

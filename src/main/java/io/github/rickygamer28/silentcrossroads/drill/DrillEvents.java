@@ -1,5 +1,15 @@
 package io.github.rickygamer28.silentcrossroads.drill;
 
+import io.github.rickygamer28.silentcrossroads.SilentCrossroads;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.crafting.RecipeType;
+import net.minecraft.world.item.crafting.SingleRecipeInput;
+import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.level.block.Block;
+import java.util.List;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -61,6 +71,61 @@ public final class DrillEvents {
         } finally {
             MINING_AREA.set(false);
         }
+    }
+
+    public static final TagKey<Item> VOID_ITEMS = TagKey.create(Registries.ITEM, SilentCrossroads.id("drill_void"));
+    private static final TagKey<Item> ORES = TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", "ores"));
+    private static final TagKey<Item> RAW = TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", "raw_materials"));
+
+    /**
+     * The drop modules, before collecting: Silk Touch and Fortune re-roll the block's drops as if the drill had that
+     * enchantment; Auto-smelt smelts ores and raw ores (what a furnace would); Void deletes junk stone.
+     */
+    @SubscribeEvent(priority = EventPriority.HIGH)
+    public static void onModuleDrops(BlockDropsEvent event) {
+        ItemStack tool = event.getTool();
+        if (!(tool.getItem() instanceof DrillItem)) return;
+        ServerLevel level = event.getLevel();
+        int silk = DrillModule.SILK_TOUCH.level(tool), fortune = DrillModule.FORTUNE.level(tool);
+        if (silk > 0 || fortune > 0) {
+            ItemStack enchanted = tool.copy();
+            var enchantments = level.registryAccess().registryOrThrow(Registries.ENCHANTMENT);
+            if (silk > 0) enchanted.enchant(enchantments.getHolderOrThrow(Enchantments.SILK_TOUCH), 1);
+            if (fortune > 0) enchanted.enchant(enchantments.getHolderOrThrow(Enchantments.FORTUNE), fortune);
+            BlockPos pos = event.getPos();
+            List<ItemStack> drops = Block.getDrops(event.getState(), level, pos, event.getBlockEntity(), event.getBreaker(), enchanted);
+            event.getDrops().clear();
+            for (ItemStack stack : drops) {
+                if (stack.isEmpty()) continue;
+                ItemEntity entity = new ItemEntity(level, pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, stack);
+                entity.setDefaultPickUpDelay();
+                event.getDrops().add(entity);
+            }
+            if (silk > 0) event.setDroppedExperience(0);   // no ore experience for a block that drops itself
+        }
+        boolean smelt = DrillModule.AUTO_SMELT.level(tool) > 0, voids = DrillModule.VOID.level(tool) > 0;
+        if (!smelt && !voids) return;
+        Iterator<ItemEntity> it = event.getDrops().iterator();
+        while (it.hasNext()) {
+            ItemEntity drop = it.next();
+            ItemStack stack = drop.getItem();
+            if (voids && stack.is(VOID_ITEMS)) {
+                it.remove();
+            } else if (smelt && (stack.is(ORES) || stack.is(RAW))) {
+                ItemStack result = smelted(level, stack);
+                if (!result.isEmpty()) drop.setItem(result);
+            }
+        }
+    }
+
+    /** What a furnace makes of this stack, the whole stack at once; empty if it doesn't smelt. */
+    public static ItemStack smelted(ServerLevel level, ItemStack stack) {
+        return level.getRecipeManager().getRecipeFor(RecipeType.SMELTING, new SingleRecipeInput(stack.copyWithCount(1)), level)
+                .map(holder -> {
+                    ItemStack out = holder.value().getResultItem(level.registryAccess());
+                    return out.isEmpty() ? ItemStack.EMPTY : out.copyWithCount(out.getCount() * stack.getCount());
+                })
+                .orElse(ItemStack.EMPTY);
     }
 
     @SubscribeEvent(priority = EventPriority.LOW)

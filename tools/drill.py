@@ -65,7 +65,18 @@ MODULES = {
     "capacity": (["IRI", "QCQ", "IRI"], {"I": _I, "R": {"tag": "c:dusts/redstone"}, "Q": {"tag": "c:gems/quartz"}, "C": _CORE}),
     "area": (["IPI", "DCD", "IPI"], {"I": _I, "P": {"item": "minecraft:piston"}, "D": {"tag": "c:gems/diamond"},
                                     "C": {"tag": f"{NS}:drill_module_advanced_cores"}}),
+    # Silk Touch and Fortune cost like the enchantments are worth: an advanced core and gems
+    "silk_touch": (["IEI", "SCS", "IEI"], {"I": _I, "E": {"tag": "c:gems/emerald"}, "S": {"tag": "c:strings"},
+                                          "C": {"tag": f"{NS}:drill_module_advanced_cores"}}),
+    "fortune": (["IGI", "LCL", "IGI"], {"I": _I, "G": {"tag": "c:ingots/gold"}, "L": {"tag": "c:storage_blocks/lapis"},
+                                       "C": {"tag": f"{NS}:drill_module_advanced_cores"}}),
+    "auto_smelt": (["IBI", "FCF", "IBI"], {"I": _I, "B": {"item": "minecraft:blaze_powder"}, "F": {"item": "minecraft:furnace"}, "C": _CORE}),
+    "void": (["IOI", "ECE", "IOI"], {"I": _I, "O": {"tag": "c:obsidians"}, "E": {"tag": "c:ender_pearls"}, "C": _CORE}),
+    "torch": (["ITI", "GCG", "ITI"], {"I": _I, "T": {"item": "minecraft:torch"}, "G": {"tag": "c:dusts/glowstone"}, "C": _CORE}),
 }
+# what the Void module deletes (packs can add to the tag)
+VOID_ITEMS = ["#c:cobblestones", "minecraft:cobbled_deepslate", "minecraft:dirt", "minecraft:netherrack", "minecraft:granite",
+              "minecraft:diorite", "minecraft:andesite", "minecraft:tuff", "minecraft:calcite", "minecraft:blackstone"]
 
 
 def body_material():
@@ -111,6 +122,7 @@ def main():
           {"replace": False, "values": [{"id": i, "required": False} for i in CORES]})
     write(f"data/{NS}/tags/item/drill_module_advanced_cores.json",
           {"replace": False, "values": [{"id": i, "required": False} for i in ADVANCED_CORES]})
+    write(f"data/{NS}/tags/item/drill_void.json", {"replace": False, "values": VOID_ITEMS})
     for module, (pattern, key) in MODULES.items():
         write(f"{r}/drill_module_{module}.json", {"type": "minecraft:crafting_shaped", "category": "equipment",
                                                   "key": key, "pattern": pattern,
@@ -202,6 +214,23 @@ def main():
         f"item.{NS}.drill_module_efficiency.desc": "20% less energy per block per level",
         f"item.{NS}.drill_module_area.desc": "Unlocks 5x5 area mining",
         f"item.{NS}.drill_module_capacity.desc": "Holds 50% more energy than its battery per level",
+        f"hud.{NS}.drill.inventory": "To inventory",
+        f"hud.{NS}.drill.ground": "Drops",
+        f"hud.{NS}.drill.silk": "Silk Touch",
+        f"hud.{NS}.drill.fortune": "Fortune %s",
+        f"hud.{NS}.drill.smelt": "Smelt",
+        f"hud.{NS}.drill.void": "Void",
+        f"hud.{NS}.drill.no_battery": "No battery",
+        f"item.{NS}.drill_module_silk_touch": "Drill Silk Touch Module",
+        f"item.{NS}.drill_module_fortune": "Drill Fortune Module",
+        f"item.{NS}.drill_module_auto_smelt": "Drill Auto-smelt Module",
+        f"item.{NS}.drill_module_void": "Drill Void Module",
+        f"item.{NS}.drill_module_torch": "Drill Torch Module",
+        f"item.{NS}.drill_module_silk_touch.desc": "Blocks drop themselves, like Silk Touch (not with Fortune)",
+        f"item.{NS}.drill_module_fortune.desc": "Fortune I, II, III on what it mines (not with Silk Touch)",
+        f"item.{NS}.drill_module_auto_smelt.desc": "Ores and raw ores come out smelted",
+        f"item.{NS}.drill_module_void.desc": "Deletes cobblestone, dirt, netherrack and other junk stone",
+        f"item.{NS}.drill_module_torch.desc": "Places a torch from your inventory at your feet where it's dark underground",
         f"tooltip.{NS}.drill_module.max": "Up to level %s",
         f"tooltip.{NS}.drill_module.how": "Craft it together with a drill to install it",
         f"tooltip.{NS}.drill.area": "Area: %sx%s (sneak + right-click to change)",

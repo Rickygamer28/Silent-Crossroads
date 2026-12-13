@@ -34,7 +34,8 @@ import java.util.function.Supplier;
  * mines faster than a pickaxe of its head (drill_speed_multiplier) and each block costs energy by its hardness instead
  * of durability; with no battery or an empty one the motor stalls and it digs no faster than a hand, wearing its
  * durability. Sneak + right-click switches 1x1 / 3x3 / 5x5 (DrillEvents mines the rest); right-click switches drops
- * going straight into the inventory. Upgrade modules (DrillModule) add speed, efficiency, 5x5 and capacity.
+ * going straight into the inventory. Upgrade modules (DrillModule) add speed, efficiency, 5x5, capacity, Silk Touch or
+ * Fortune, auto-smelting, voiding junk stone and torch placing.
  */
 public class DrillItem extends GearPickaxeItem {
     public static final TagKey<Block> MINEABLE = TagKey.create(Registries.BLOCK, SilentCrossroads.id("mineable/drill"));
@@ -60,7 +61,7 @@ public class DrillItem extends GearPickaxeItem {
         return Math.max(1, Math.round((float) (Config.get(Config.DRILL_ENERGY) * (1f + hardness))));
     }
 
-    static boolean hasBattery(ItemStack stack) {
+    public static boolean hasBattery(ItemStack stack) {
         return stack.getOrDefault(ModComponents.DRILL_CAPACITY.get(), 0) > 0;
     }
 
@@ -121,6 +122,30 @@ public class DrillItem extends GearPickaxeItem {
             }
         }
         return net.minecraft.world.InteractionResultHolder.sidedSuccess(stack, level.isClientSide);
+    }
+
+    /** Torch module: in your hand, powered, somewhere dark and roofed over, it puts a torch from your inventory at your feet. */
+    @Override
+    public void inventoryTick(ItemStack stack, Level level, net.minecraft.world.entity.Entity entity, int slot, boolean selected) {
+        super.inventoryTick(stack, level, entity, slot, selected);
+        if (level.isClientSide || !selected || level.getGameTime() % 10 != 0) return;
+        if (!(entity instanceof net.minecraft.world.entity.player.Player player) || player.isSpectator()) return;
+        if (DrillModule.TORCH.level(stack) <= 0 || !powered(stack)) return;
+        BlockPos pos = player.blockPosition();
+        // dark (block light 7 or less) and away from the sky, so it lights caves and tunnels but not fields at night
+        if (level.getBrightness(net.minecraft.world.level.LightLayer.BLOCK, pos) > 7
+                || level.getBrightness(net.minecraft.world.level.LightLayer.SKY, pos) > 7) return;
+        BlockState torch = net.minecraft.world.level.block.Blocks.TORCH.defaultBlockState();
+        if (!level.getBlockState(pos).canBeReplaced() || !level.getFluidState(pos).isEmpty() || !torch.canSurvive(level, pos)) return;
+        var inventory = player.getInventory();
+        int found = -1;
+        for (int i = 0; i < inventory.getContainerSize() && found < 0; i++) {
+            if (inventory.getItem(i).is(net.minecraft.world.item.Items.TORCH)) found = i;
+        }
+        if (found < 0 && !player.getAbilities().instabuild) return;
+        if (!level.setBlock(pos, torch, 3)) return;
+        if (found >= 0 && !player.getAbilities().instabuild) inventory.getItem(found).shrink(1);
+        level.playSound(null, pos, net.minecraft.sounds.SoundEvents.WOOD_PLACE, net.minecraft.sounds.SoundSource.BLOCKS, 0.8f, 1.2f);
     }
 
     @Override

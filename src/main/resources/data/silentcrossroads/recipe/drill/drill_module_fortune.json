@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "L": {
+      "tag": "c:storage_blocks/lapis"
+    },
+    "C": {
+      "tag": "silentcrossroads:drill_module_advanced_cores"
+    }
+  },
+  "pattern": [
+    "IGI",
+    "LCL",
+    "IGI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:drill_module_fortune"
+  }
+}

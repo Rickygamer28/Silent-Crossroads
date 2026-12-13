@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "E": {
+      "tag": "c:gems/emerald"
+    },
+    "S": {
+      "tag": "c:strings"
+    },
+    "C": {
+      "tag": "silentcrossroads:drill_module_advanced_cores"
+    }
+  },
+  "pattern": [
+    "IEI",
+    "SCS",
+    "IEI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:drill_module_silk_touch"
+  }
+}
