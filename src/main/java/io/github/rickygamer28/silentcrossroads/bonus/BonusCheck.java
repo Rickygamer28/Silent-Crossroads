@@ -34,10 +34,20 @@ public final class BonusCheck {
     /** Thaumium (Arcane I) + Energized Steel (Charged I): iron tier, 10% less magic damage and Speed. */
     private static final String ALLOY = "arcane_conduit";
 
+    /** The damage the test zombie is about to take, read after every other handler (armor comes later). */
+    private static volatile Zombie target;
+    private static volatile float seen = -1f;
+
     private BonusCheck() {}
+
+    private static void capture(net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent event) {
+        if (event.getEntity() == target) seen = event.isCanceled() ? 0f : event.getAmount();
+    }
 
     public static void onServerStarted(ServerStartedEvent event) {
         if (!Boolean.getBoolean("silentcrossroads.selftest")) return;
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST, true,
+                net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent.class, BonusCheck::capture);
         List<String> problems = new ArrayList<>();
         try {
             run(event.getServer(), problems);
@@ -96,13 +106,14 @@ public final class BonusCheck {
         int on = BonusEngine.activeCount(zombie);
         if (on != expected) problems.add("a full set of " + ALLOY + " turns on " + on + " bonuses, not " + expected);
 
-        // 10 magic damage (armor doesn't stop it) is cut 10% by Arcane I
+        // 10 magic damage is cut 10% by Arcane I before armor (Silent Gear's magic armor takes its share after)
         zombie.setHealth(zombie.getMaxHealth());
-        float before = zombie.getHealth();
+        target = zombie;
+        seen = -1f;
         zombie.hurt(server.overworld().damageSources().magic(), 10f);
-        float taken = before - zombie.getHealth();
-        if (Math.abs(taken - 9f) > 0.01f) problems.add("a full set took " + taken + " of 10 magic damage, not 9");
-        else SilentCrossroads.LOGGER.info("[bonus check] a full set of {} took {} of 10 magic damage", ALLOY, taken);
+        target = null;
+        if (Math.abs(seen - 9f) > 0.01f) problems.add("a full set let " + seen + " of 10 magic damage through, not 9");
+        else SilentCrossroads.LOGGER.info("[bonus check] a full set of {} cut 10 magic damage to {}", ALLOY, seen);
 
         zombie.setItemSlot(EquipmentSlot.HEAD, ItemStack.EMPTY);
         if (BonusEngine.activeCount(zombie) != 0) problems.add("three pieces still give the set bonus");
