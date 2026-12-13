@@ -95,7 +95,7 @@ jobs:
                   hits.append("\n".join(block))
           print(f"Server started: {started}")
           for l in log:
-              if re.search(r"Decoded \d+ (traits|materials)|compatibility|Silent Crossroads", l):
+              if re.search(r"Decoded \d+ (traits|materials)|compatibility|Silent Crossroads|drill check", l):
                   print(l[:300])
           ours_loaded = sum(1 for l in log if re.search(r'Decoding (material|trait) "silentcrossroads:', l))
           print(f"Silent Crossroads materials and traits decoded: {ours_loaded}")
@@ -105,7 +105,9 @@ jobs:
               print(h[:1500])
           ours = [h for h in hits if "silentcrossroads" in h]
           print(f"{len(ours)} mention silentcrossroads")
-          if not started or ours:
+          drill_ok = any("[drill check] passed" in l for l in log)
+          print(f"Drill check passed: {drill_ok}")
+          if not started or ours or not drill_ok:
               sys.exit(1)
           EOF
 
