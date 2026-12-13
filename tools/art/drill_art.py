@@ -4,8 +4,8 @@ The drill is a cordless power drill built of 41 cubes, pointing along +X: a roun
 grilles, a vented rear cap and a forward/reverse switch; a ribbed torque collar and a knurled chuck; a long twist bit
 made of square segments turned in turn by 45 degrees, thinning to a point (it reaches past the block's edge); a pistol
 grip with rubber pads, a trigger and a work light; and a battery pack with a red band, release button and a three-light
-charge gauge. Faces with tintindex 0 (housing, grip) take the rod material's colour and tintindex 1
-(the bit) the head material's, through Silent Gear's own item colours, so the textures here are greyscale; the chuck,
+charge gauge. Faces with tintindex 0 (housing, grip) take the body's colour, tintindex 1 (the back two
+thirds of the bit) the coating's or else the head's, and tintindex 3 (the front third) the tip upgrade's or else the head's, through Silent Gear's own item colours, so the textures here are greyscale; the chuck,
 trigger and battery keep their own colours.
 
 Run: python3 tools/art/drill_art.py   (PREVIEW=1 also renders /tmp/drill_preview.png with tools/art/model_preview.py)
@@ -115,12 +115,15 @@ A(box([11.2,9.5,7.0],[11.9,11.5,9.0],'metal'))                # chuck nose
 cy,cz=10.5,8.0
 x=11.9; half=1.25; k=0
 angles=[0,45]
+# the bit's front third takes the tip upgrade's colour (tintindex 3), the rest the coating's (tintindex 1); without
+# them both show the head material (DrillClient's item colours)
+TIP_FROM = 11.9 + (18.1 - 11.9) * 2 / 3
 while x<17.3:
     w=0.7
-    A(box([x,cy-half,cz-half],[x+w,cy+half,cz+half],'bit',1,{'angle':angles[k%len(angles)],'axis':'x','origin':[x,cy,cz]}))
+    A(box([x,cy-half,cz-half],[x+w,cy+half,cz+half],'bit',3 if x >= TIP_FROM else 1,{'angle':angles[k%len(angles)],'axis':'x','origin':[x,cy,cz]}))
     x+=w; half=max(0.45,half-0.11); k+=1
-A(box([x,cy-0.4,cz-0.4],[x+0.45,cy+0.4,cz+0.4],'bit_tip',1,{'angle':45,'axis':'x','origin':[x,cy,cz]}))
-A(box([x+0.45,cy-0.18,cz-0.18],[x+0.8,cy+0.18,cz+0.18],'bit_tip',1))
+A(box([x,cy-0.4,cz-0.4],[x+0.45,cy+0.4,cz+0.4],'bit_tip',3,{'angle':45,'axis':'x','origin':[x,cy,cz]}))
+A(box([x+0.45,cy-0.18,cz-0.18],[x+0.8,cy+0.18,cz+0.18],'bit_tip',3))
 # ---------------- grip (tinted 0) with rubber pads, trigger
 GR={'angle':-22.5,'axis':'z','origin':[4.5,8.0,8.0]}
 A(box([3.0,2.6,6.3],[6.0,8.0,9.7],'grip',0,GR))

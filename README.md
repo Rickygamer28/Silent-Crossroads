@@ -345,7 +345,7 @@ A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything 
   - **Area Module** (1): unlocks 5x5. Iron, pistons, diamonds and an advanced tech component.
 
   The tech component is any of: a Mekanism basic control circuit, Powah basic capacitor, Ender IO basic capacitor, Actually Additions basic coil, Immersive Engineering electronic component, AE2 logic processor, Refined Storage basic processor, Draconic Evolution draconium core, Oritech processing unit or Flux Networks flux core (a block of redstone works if you have none of those). The advanced one: Mekanism advanced, elite or ultimate circuits, Powah hardened, blazing or niotic capacitors, Ender IO double-layer or octadic capacitors, an Actually Additions advanced coil, an IE advanced electronic component, AE2 engineering or calculation processors, a Refined Storage advanced processor or a Draconic Evolution wyvern core (or a block of diamond). Tags: `silentcrossroads:drill_module_cores` and `silentcrossroads:drill_module_advanced_cores`.
-- Tips, coatings and upgrades go on in the smithing table as on Silent Gear's tools.
+- Tips, coatings and upgrades go on in the smithing table as on Silent Gear's tools. A tip colours the front third of the bit, a coating the other two thirds.
 
 ### Guide and advancements
 

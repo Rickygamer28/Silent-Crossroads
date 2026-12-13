@@ -959,27 +959,27 @@
    "faces": {
     "north": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     },
     "south": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     },
     "east": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     },
     "west": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     },
     "up": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     },
     "down": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     }
    },
    "rotation": {
@@ -1006,27 +1006,27 @@
    "faces": {
     "north": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     },
     "south": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     },
     "east": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     },
     "west": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     },
     "up": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     },
     "down": {
      "texture": "#bit",
-     "tintindex": 1
+     "tintindex": 3
     }
    },
    "rotation": {
@@ -1053,27 +1053,27 @@
    "faces": {
     "north": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     },
     "south": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     },
     "east": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     },
     "west": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     },
     "up": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     },
     "down": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     }
    },
    "rotation": {
@@ -1100,27 +1100,27 @@
    "faces": {
     "north": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     },
     "south": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     },
     "east": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     },
     "west": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     },
     "up": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     },
     "down": {
      "texture": "#bit_tip",
-     "tintindex": 1
+     "tintindex": 3
     }
    }
   },

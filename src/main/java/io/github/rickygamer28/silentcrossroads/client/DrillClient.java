@@ -8,6 +8,9 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.LivingEntity;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
+import net.silentchaos512.gear.client.util.GearColorUtils;
+import net.silentchaos512.gear.setup.gear.PartTypes;
+import net.silentchaos512.gear.util.GearData;
 
 /**
  * Client only: the drill's bit spins while it's mining. The item property silentcrossroads:spin steps through four
@@ -24,6 +27,22 @@ public final class DrillClient {
 
     public static void register(IEventBus modBus) {
         modBus.addListener(DrillClient::onClientSetup);
+        modBus.addListener(DrillClient::onItemColors);
+    }
+
+    /**
+     * The drill's colours (this mod loads after Silent Gear, so these replace Silent Gear's for the drill): 0 the body,
+     * 1 the back two thirds of the bit (the coating, or the head), 3 the front third (the tip upgrade, or the head).
+     */
+    private static void onItemColors(net.neoforged.neoforge.client.event.RegisterColorHandlersEvent.Item event) {
+        event.register((stack, tint) -> 0xFF000000 | switch (tint) {
+            case 0 -> GearColorUtils.getBlendedColorForPartInGear(stack, PartTypes.ROD.get());
+            case 1 -> GearColorUtils.getBlendedColorForPartInGear(stack,
+                    GearData.hasPartOfType(stack, PartTypes.COATING.get()) ? PartTypes.COATING.get() : PartTypes.MAIN.get());
+            case 3 -> GearColorUtils.getBlendedColorForPartInGear(stack,
+                    GearData.hasPartOfType(stack, PartTypes.TIP.get()) ? PartTypes.TIP.get() : PartTypes.MAIN.get());
+            default -> 0xFFFFFF;
+        }, DrillSetup.DRILL.gearItem());
     }
 
     private static void onClientSetup(FMLClientSetupEvent event) {
