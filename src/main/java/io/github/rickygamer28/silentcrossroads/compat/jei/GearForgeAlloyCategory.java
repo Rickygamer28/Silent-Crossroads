@@ -64,7 +64,7 @@ public class GearForgeAlloyCategory implements IRecipeCategory<AlloyItems.Recipe
         return HEIGHT;
     }
 
-    @SuppressWarnings("unused")
+    @SuppressWarnings({"unused", "removal"})
     public IDrawable getBackground() {
         return background;
     }

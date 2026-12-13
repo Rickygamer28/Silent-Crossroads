@@ -62,7 +62,37 @@ public final class DrillCheck {
         else SilentCrossroads.LOGGER.info("[drill check] {} works ({})", what, out.getHoverName().getString());
     }
 
+    /**
+     * The stand-ins that switch off other add-ons' copies of our materials (resources/compat/) must decode, or Silent
+     * Gear logs an error for each when those add-ons are installed. The add-ons aren't on the test server, so decode
+     * two of them here with Silent Gear's own material codec.
+     */
+    private static void checkStandIns(MinecraftServer server, List<String> problems) {
+        for (String path : List.of("/compat/dragons_sgear_compat/data/silentgear/silentgear_materials/dragon_bone.json",
+                "/compat/thealestsilentaddons/data/thealestsilentaddons/silentgear_materials/frozen_bone.json")) {
+            try (var in = DrillCheck.class.getResourceAsStream(path)) {
+                if (in == null) {
+                    problems.add("stand-in " + path + " is missing");
+                    continue;
+                }
+                var json = com.google.gson.JsonParser.parseReader(new java.io.InputStreamReader(in, java.nio.charset.StandardCharsets.UTF_8)).getAsJsonObject();
+                var serializer = net.silentchaos512.gear.setup.SgRegistries.MATERIAL_SERIALIZER.get(
+                        net.minecraft.resources.ResourceLocation.parse(json.get("type").getAsString()));
+                if (serializer == null) {
+                    problems.add("stand-in " + path + " has an unknown type");
+                    continue;
+                }
+                var ops = server.registryAccess().createSerializationContext(com.mojang.serialization.JsonOps.INSTANCE);
+                var result = serializer.codec().codec().parse(ops, json);
+                result.error().ifPresent(e -> problems.add("stand-in " + path + " doesn't decode: " + e.message()));
+            } catch (Exception e) {
+                problems.add("stand-in " + path + ": " + e);
+            }
+        }
+    }
+
     private static void run(MinecraftServer server, List<String> problems) {
+        checkStandIns(server, problems);
         for (String id : List.of("drill/drill_head", "drill/drill_body", "drill/drill_assembly", "drill/drill_battery",
                 "drill/drill_module", "drill/drill_blueprint", "drill/drill_template", "drill/drill_body_blueprint",
                 "drill/drill_body_template", "drill/drill_body_rods", "drill/drill_module_speed", "drill/drill_module_efficiency",

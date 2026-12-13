@@ -46,7 +46,7 @@ public final class MetalworksCompat {
     private static final DeferredRegister<MenuType<?>> MENUS = DeferredRegister.create(Registries.MENU, SilentCrossroads.MOD_ID);
     private static final DeferredRegister<FluidType> FLUID_TYPES = DeferredRegister.create(NeoForgeRegistries.Keys.FLUID_TYPES, SilentCrossroads.MOD_ID);
     private static final DeferredRegister<Fluid> FLUIDS = DeferredRegister.create(Registries.FLUID, SilentCrossroads.MOD_ID);
-    private static final DeferredRegister.DataComponents COMPONENTS = DeferredRegister.createDataComponents(SilentCrossroads.MOD_ID);
+    private static final DeferredRegister.DataComponents COMPONENTS = DeferredRegister.createDataComponents(net.minecraft.core.registries.Registries.DATA_COMPONENT_TYPE, SilentCrossroads.MOD_ID);
 
     /** The Silent Gear materials a molten alloy is made of, in their reduced ratio (iron, iron, copper = 2:1). */
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<List<ResourceLocation>>> ALLOY_MATERIALS = COMPONENTS.registerComponentType("alloy_materials",

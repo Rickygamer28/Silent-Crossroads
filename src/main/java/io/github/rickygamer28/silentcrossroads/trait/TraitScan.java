@@ -1,5 +1,9 @@
 package io.github.rickygamer28.silentcrossroads.trait;
 
+import com.google.common.collect.MapMaker;
+import java.util.EnumMap;
+import java.util.Map;
+import java.util.concurrent.ConcurrentMap;
 import io.github.rickygamer28.silentcrossroads.Config;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
@@ -25,18 +29,49 @@ public final class TraitScan {
 
     private TraitScan() {}
 
+    /**
+     * Our hooks on a gear's traits, by hook, cached per trait list. Silent Gear keeps a gear's traits as one list in
+     * its properties component and replaces the list (never changes it) when the gear changes, so the list object
+     * identifies them: the weak identity map drops an entry once no stack holds that list any more. Energy, mining
+     * speed and capability checks ask this many times a tick, and each answer used to walk every trait and effect.
+     */
+    private record Entry(ModHookEffect effect, int level) {}
+    private record Index(Object config, Map<ModHookEffect.Hook, List<Entry>> byHook) {}
+    private static final ConcurrentMap<Object, Index> CACHE = new MapMaker().weakKeys().makeMap();
+
+    /** Forget every cached trait index: after a data reload, trait effects are new objects. */
+    public static void clearCache() {
+        CACHE.clear();
+    }
+
     public static List<Found> find(ItemStack stack, ModHookEffect.Hook hook) {
-        List<Found> out = new ArrayList<>();
-        if (stack.isEmpty() || !GearHelper.isGear(stack)) return out;
-        for (TraitInstance instance : TraitHelper.getTraits(stack)) {
+        if (stack.isEmpty() || !GearHelper.isGear(stack)) return List.of();
+        List<TraitInstance> traits = TraitHelper.getTraits(stack);
+        if (traits.isEmpty()) return List.of();
+        Object config = Config.disabledKey();
+        Index index = CACHE.get(traits);
+        if (index == null || index.config() != config) {
+            index = index(traits, config);
+            CACHE.put(traits, index);
+        }
+        List<Entry> entries = index.byHook().get(hook);
+        if (entries == null) return List.of();
+        List<Found> out = new ArrayList<>(entries.size());
+        for (Entry e : entries) out.add(new Found(e.effect(), e.level(), stack));
+        return out;
+    }
+
+    private static Index index(List<TraitInstance> traits, Object config) {
+        Map<ModHookEffect.Hook, List<Entry>> byHook = new EnumMap<>(ModHookEffect.Hook.class);
+        for (TraitInstance instance : traits) {
             if (!instance.isValid()) continue;
             for (TraitEffect effect : instance.getTrait().getEffects()) {
-                if (effect instanceof ModHookEffect hookEffect && hookEffect.hook() == hook && !Config.disabled(effect)) {
-                    out.add(new Found(hookEffect, instance.getLevel(), stack));
+                if (effect instanceof ModHookEffect hookEffect && !Config.disabled(effect)) {
+                    byHook.computeIfAbsent(hookEffect.hook(), h -> new ArrayList<>()).add(new Entry(hookEffect, instance.getLevel()));
                 }
             }
         }
-        return out;
+        return new Index(config, byHook);
     }
 
     /** Main hand only: weapons and tools. */

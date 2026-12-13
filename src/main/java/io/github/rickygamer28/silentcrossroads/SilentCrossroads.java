@@ -28,6 +28,9 @@ public class SilentCrossroads {
         CrossroadsTab.register(modBus);
         modBus.addListener(io.github.rickygamer28.silentcrossroads.trait.GearEnergy::registerCapabilities);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.register(io.github.rickygamer28.silentcrossroads.trait.TraitEvents.class);
+        // trait effects are rebuilt on every data reload: drop the cached trait indexes then
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.TagsUpdatedEvent e) ->
+                io.github.rickygamer28.silentcrossroads.trait.TraitScan.clearCache());
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.trait.GearEnergy::onTooltip);
         if (ModList.get().isLoaded("reveriegear")) {
             net.neoforged.neoforge.common.NeoForge.EVENT_BUS.register(io.github.rickygamer28.silentcrossroads.compat.addons.AreaToolBalance.class);

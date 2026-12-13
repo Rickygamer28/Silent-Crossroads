@@ -176,6 +176,11 @@ public final class Config {
     private static Set<String> disabled = Set.of();
 
     /** Whether the trait this effect belongs to is in disabled_traits. */
+    /** Changes whenever the disabled-traits list does (the list object is replaced on every config load). */
+    public static Object disabledKey() {
+        return SPEC.isLoaded() ? DISABLED_TRAITS.get() : null;
+    }
+
     public static boolean disabled(TraitEffect effect) {
         if (!SPEC.isLoaded()) return false;
         List<? extends String> list = DISABLED_TRAITS.get();

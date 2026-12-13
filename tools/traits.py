@@ -1254,6 +1254,8 @@ def main():
         "jei.silentcrossroads.gear_forge_alloys": "Gear Forge: Crossroads Alloys",
         "jei.silentcrossroads.gear_forge_alloys.tip": "Pour both metals into the Gear Forge basin in equal amounts and Mix; cast the molten alloy on an ingot cast",
         "message.silentcrossroads.gear_forge.crossroads_ratio": "%s needs equal amounts of each of its metals",
+        # stand-ins for other add-ons' materials of items Silent Crossroads already covers (resources/compat/)
+        "material.silentcrossroads.switched_off": "Switched off (Silent Crossroads covers this item)",
         **CONFIG_LANG,
     })
     write(f"assets/{NS}/lang/en_us.json", lang)

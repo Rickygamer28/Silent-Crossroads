@@ -1,0 +1,18 @@
+{
+  "type": "silentgear:simple",
+  "crafting": {
+    "can_salvage": false,
+    "categories": [],
+    "gear_type_blacklist": [],
+    "ingredient": [],
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF808080",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.switched_off"
+    },
+    "name_prefix": ""
+  }
+}

@@ -12,7 +12,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 /** Data stored on Silent Gear items by our traits. */
 public final class ModComponents {
     private static final DeferredRegister.DataComponents COMPONENTS =
-            DeferredRegister.createDataComponents(SilentCrossroads.MOD_ID);
+            DeferredRegister.createDataComponents(net.minecraft.core.registries.Registries.DATA_COMPONENT_TYPE, SilentCrossroads.MOD_ID);
 
     /** Forge Energy held by gear with an energy trait. */
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> ENERGY =

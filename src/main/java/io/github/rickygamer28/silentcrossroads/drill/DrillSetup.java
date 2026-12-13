@@ -74,6 +74,8 @@ public final class DrillSetup {
         ITEMS.register(modBus);
         SERIALIZERS.register(modBus);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.register(DrillEvents.class);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.TagsUpdatedEvent e) ->
+                RodSubstitutes.clearCache());
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(DrillCheck::onServerStarted);
         if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
             io.github.rickygamer28.silentcrossroads.client.DrillClient.register(modBus);   // the bit spins while mining
