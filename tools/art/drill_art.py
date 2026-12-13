@@ -23,6 +23,8 @@ RES = os.path.join(HERE, "..", "..", "src", "main", "resources", "assets", "sile
 TEX = os.path.join(RES, "textures", "item")
 NS = "silentcrossroads"
 FRAMES = 4   # DrillClient.FRAMES
+WIDE_SCALE = 1.45   # how much thicker the bit is with the Wide Plate upgrade
+UPGRADE_ORDER = ["wide", "magnetic", "red_card", "road_maker", "binding"]   # DrillClient's item properties
 W=16
 rnd=random.Random(7)
 def img(fn):
@@ -50,9 +52,9 @@ def bit(x,y):            # twist bit: bright land, darker flute
     return g(v)
 def bit_tip(x,y): return g(250 if (x+y)%3 else 205)
 # ---- untinted
-def rubber(x,y):
-    v=58 if (x+y)%4 else 48
-    return (v,v,v+3)
+def rubber(x,y):          # light grey: tinted dark rubber, or a Grip part's colour (DrillClient tintindex 4)
+    v=225 if (x+y)%4 else 190
+    return (v,v,v)
 def metal(x,y):          # chuck: knurled steel
     v=200 if (x+y)%2 else 150
     if y in (0,15): v-=40
@@ -78,7 +80,12 @@ def led(x,y): return (110,245,120)
 def led_off(x,y): return (40,90,48)
 def led_white(x,y): return (250,248,220)
 def clip(x,y): return (150,152,160) if y%5 else (110,112,120)
-tex={n:img(f) for n,f in dict(body=body,body_dark=body_dark,grip=grip,bit=bit,bit_tip=bit_tip,rubber=rubber,
+def mag_red(x,y): return (200,40,40) if (x+y)%5 else (170,30,30)
+def mag_tip(x,y): return (210,212,220)
+def card(x,y): return (250,250,250) if 6<=y<=8 else (215,35,35)
+def hazard(x,y): return (240,200,30) if ((x+y)//3)%2 else (30,30,30)
+def cord(x,y): v=235 if (x+y)%3 else 195; return (v,v,v)
+tex={n:img(f) for n,f in dict(mag_red=mag_red,mag_tip=mag_tip,card=card,hazard=hazard,cord=cord,body=body,body_dark=body_dark,grip=grip,bit=bit,bit_tip=bit_tip,rubber=rubber,
      metal=metal,collar=collar,vents=vents,cap=cap,dark=dark,battery=battery,red=red,led=led,led_off=led_off,led_white=led_white).items()}
 ALL=['north','south','east','west','up','down']
 def box(f,t,texname,tint=None,rot=None,faces=ALL,tex_by_face=None):
@@ -138,6 +145,16 @@ A(box([6.6,0.6,7.0],[7.0,1.5,9.0],'red'))                     # release button
 for i,t in enumerate(('led','led','led_off')):                # charge gauge on the side
     A(box([0.6+i*0.8,0.8,11.1],[1.1+i*0.8,1.3,11.2],t))
 
+_GR = {'angle': -22.5, 'axis': 'z', 'origin': [4.5, 8.0, 8.0]}
+UPGRADE_PARTS = {
+    "wide": [],
+    "magnetic": [box([3, 14.4, 7.4], [6, 15, 8.6], 'mag_red'), box([3, 13.4, 7.4], [3.6, 14.4, 8.6], 'mag_red'),
+                 box([5.4, 13.4, 7.4], [6, 14.4, 8.6], 'mag_red'), box([3, 13.2, 7.4], [3.6, 13.6, 8.6], 'mag_tip'),
+                 box([5.4, 13.2, 7.4], [6, 13.6, 8.6], 'mag_tip')],
+    "red_card": [box([2.4, 9.2, 11.4], [5.6, 12.8, 11.6], 'card')],
+    "road_maker": [box([0.3, 0.3, 11.1], [6.3, 1.9, 11.25], 'hazard'), box([0.3, 0.3, 4.75], [6.3, 1.9, 4.9], 'hazard')],
+    "binding": [box([2.9, 6.2, 6.2], [6.1, 6.6, 9.8], 'cord', 5, _GR), box([2.9, 5.4, 6.2], [6.1, 5.8, 9.8], 'cord', 5, _GR)],
+}
 model = {
     "textures": {"particle": f"{NS}:item/drill/body", **{n: f"{NS}:item/drill/{n}" for n in tex}},
     "elements": els,
@@ -265,22 +282,50 @@ def main():
     models = os.path.join(RES, "models", "item")
     def save(name, obj):
         with open(os.path.join(models, name + ".json"), "w") as f:
-            json.dump(obj, f, indent=1)
+            json.dump(obj, f, separators=(",", ":"))   # compact: there are 128 of these
             f.write("\n")
     save("drill_base", {"textures": model["textures"], "display": model["display"]})
-    for frame in range(FRAMES):
-        frame_els = json.loads(json.dumps(els))
-        for el in frame_els:
+    # every look the drill can have: the spinning bit (silentcrossroads:spin, four frames) times the upgrades that show
+    # (each an item property, DrillClient.java): a magnet on top, a red card in the side, hazard stripes on the battery,
+    # a cord wrapped round the grip (tinted by the binding), and a 45% thicker bit for the Wide Plate. The grip's rubber
+    # pads are tinted by a Grip part (tintindex 4), so that needs no extra models.
+    def frame_elements(frame, flags):
+        out = json.loads(json.dumps(els))
+        for el in out:
+            tex_name = next(iter(el["faces"].values()))["texture"]
             r = el.get("rotation")
             if r and r["axis"] == "x":
                 r["angle"] = ((r["angle"] + 22.5 * frame + 45) % 90) - 45
-        obj = {"parent": f"{NS}:item/drill_base", "elements": frame_els}
-        if frame == 0:
-            obj["overrides"] = [{"predicate": {f"{NS}:spin": f / FRAMES}, "model": f"{NS}:item/drill_spin_{f}"}
-                                for f in range(1, FRAMES)]
-            save("drill", obj)
-        else:
-            save(f"drill_spin_{frame}", obj)
+            if "wide" in flags and tex_name in ("#bit", "#bit_tip"):
+                for axis, centre in ((1, cy), (2, cz)):
+                    for key in ("from", "to"):
+                        el[key][axis] = round(centre + (el[key][axis] - centre) * WIDE_SCALE, 3)
+            if tex_name == "#rubber":
+                for f in el["faces"].values():
+                    f["tintindex"] = 4
+        for flag in UPGRADE_ORDER:
+            if flag in flags:
+                out += json.loads(json.dumps(UPGRADE_PARTS[flag]))
+        return out
+    combos = sorted((tuple(f for i, f in enumerate(UPGRADE_ORDER) if mask >> i & 1) for mask in range(1 << len(UPGRADE_ORDER))),
+                    key=lambda c: (len(c), [UPGRADE_ORDER.index(f) for f in c]))
+    overrides, keep = [], set()
+    for flags in combos:            # the last matching override wins: plainer looks first, then frames in order
+        for frame in range(FRAMES):
+            name = "drill" + "".join("_" + f for f in flags) + (f"_spin_{frame}" if frame else "")
+            if name == "drill":
+                continue
+            pred = {f"{NS}:{f}": 1 for f in flags}
+            if frame:
+                pred[f"{NS}:spin"] = frame / FRAMES
+            overrides.append({"predicate": pred, "model": f"{NS}:item/{name}"})
+            save(name, {"parent": f"{NS}:item/drill_base", "elements": frame_elements(frame, flags)})
+            keep.add(name)
+    save("drill", {"parent": f"{NS}:item/drill_base", "elements": frame_elements(0, ()), "overrides": overrides})
+    for old in os.listdir(models):     # looks from older layouts
+        n = old[:-5]
+        if (n.startswith("drill_spin_") or n.startswith("drill_wide")) and n not in keep:
+            os.remove(os.path.join(models, old))
     if os.environ.get("PREVIEW"):
         sys.path.insert(0, HERE)
         import model_preview as R

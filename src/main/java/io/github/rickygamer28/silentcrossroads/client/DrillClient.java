@@ -13,7 +13,9 @@ import net.silentchaos512.gear.setup.gear.PartTypes;
 import net.silentchaos512.gear.util.GearData;
 
 /**
- * Client only: the drill's bit spins while it's mining. The item property silentcrossroads:spin steps through four
+ * Client only: the drill's looks. Its bit spins while it's mining, and upgrades show on it (Wide Plate: a bigger bit;
+ * Magnetic: a magnet on top; Red Card: a card in the side; Road Maker: hazard stripes; Binding: a cord on the grip).
+ * Its bit spins while it's mining. The item property silentcrossroads:spin steps through four
  * frames (0, 0.25, 0.5, 0.75) while the holder is breaking a block (for you) or swinging (for other players), and
  * stays at 0 otherwise; the drill's model swaps to a copy with the bit turned 22.5 degrees further for each frame
  * (tools/art/drill_art.py writes them), so it turns a quarter of the way round every four steps.
@@ -41,6 +43,11 @@ public final class DrillClient {
                     GearData.hasPartOfType(stack, PartTypes.COATING.get()) ? PartTypes.COATING.get() : PartTypes.MAIN.get());
             case 3 -> GearColorUtils.getBlendedColorForPartInGear(stack,
                     GearData.hasPartOfType(stack, PartTypes.TIP.get()) ? PartTypes.TIP.get() : PartTypes.MAIN.get());
+            // 4: the grip's rubber pads take a Grip part's colour; 5: the cord round the grip, a Binding's
+            case 4 -> GearData.hasPartOfType(stack, PartTypes.GRIP.get())
+                    ? GearColorUtils.getBlendedColorForPartInGear(stack, PartTypes.GRIP.get()) : 0x34343A;   // plain dark rubber
+            case 5 -> GearData.hasPartOfType(stack, PartTypes.BINDING.get())
+                    ? GearColorUtils.getBlendedColorForPartInGear(stack, PartTypes.BINDING.get()) : 0xFFFFFF;
             default -> 0xFFFFFF;
         }, DrillSetup.DRILL.gearItem());
     }
@@ -52,6 +59,22 @@ public final class DrillClient {
             long frame = (System.currentTimeMillis() / FRAME_MS) % FRAMES;
             return frame / (float) FRAMES;
         }));
+        // upgrades that show on the drill: the model has a look for every combination (tools/art/drill_art.py)
+        event.enqueueWork(() -> {
+            upgrade("wide", "wide_plate_upgrade");
+            upgrade("magnetic", "magnetic_upgrade");
+            upgrade("red_card", "red_card_upgrade");
+            upgrade("road_maker", "road_maker_upgrade");
+            ItemProperties.register(DrillSetup.DRILL.gearItem(), SilentCrossroads.id("binding"),
+                    (stack, level, entity, seed) -> GearData.hasPartOfType(stack, PartTypes.BINDING.get()) ? 1f : 0f);
+        });
+    }
+
+    /** Item property {@code silentcrossroads:<property>}: 1 when the drill has that Silent Gear upgrade part. */
+    private static void upgrade(String property, String part) {
+        ResourceLocation id = ResourceLocation.fromNamespaceAndPath("silentgear", part);
+        ItemProperties.register(DrillSetup.DRILL.gearItem(), SilentCrossroads.id(property), (stack, level, entity, seed) ->
+                GearData.hasPart(stack, PartTypes.MISC_UPGRADE.get(), p -> id.equals(p.getId())) ? 1f : 0f);
     }
 
     private static boolean mining(LivingEntity living) {
