@@ -165,7 +165,7 @@ model = {
         # forward, battery under the hand; in first person the whole drill shows at the lower right, bit at the crosshair
         "thirdperson_righthand": {"rotation": [0, 90, 85], "translation": [0, 4, -3], "scale": [0.85, 0.85, 0.85]},
         # first person: pointing ahead like a tool held ready
-        "firstperson_righthand": {"rotation": [5, 120, 12], "translation": [1, 1.5, -7], "scale": [0.62, 0.62, 0.62]},
+        "firstperson_righthand": {"rotation": [5, 105, 10], "translation": [-3.5, 1.5, -10], "scale": [0.62, 0.62, 0.62]},
         "gui": {"rotation": [15, -20, 0], "translation": [-0.75, 0.5, 0], "scale": [0.85, 0.85, 0.85]},
         "ground": {"rotation": [0, 0, 0], "translation": [0, 2, 0], "scale": [0.5, 0.5, 0.5]},
         "fixed": {"rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [0.9, 0.9, 0.9]},
