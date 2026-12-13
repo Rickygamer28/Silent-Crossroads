@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:hearthfire_cinnabar_ingot",
+      "required": false
+    }
+  ]
+}

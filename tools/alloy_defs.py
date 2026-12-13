@@ -97,6 +97,40 @@ ALLOYS = [
           ("allthemodium", "mysticalagriculture"), "minecraft:nether_star", ("E8A83A", "E02A2A")),
     Alloy("draconic_vibranium", "Draconic Vibranium", ("vibranium", "awakened_draconium"),
           ("allthemodium", "draconicevolution"), "minecraft:dragon_breath", ("3AD86A", "F07A1E")),
+    # 0.27: thirty more, from new pairs of metals and mods (ten early, ten mid, ten late)
+    # --- early
+    Alloy("hearthfire_cinnabar", "Hearthfire Cinnabar", ('blazing_crystal', 'cinnabar'), ('powah', 'alltheores'), "minecraft:blaze_powder", ('F49600', 'B4263C')),
+    Alloy("frostpulse_steel", "Frostpulse Steel", ('froststeel', 'pulsating_crystal'), ('undergarden', 'enderio'), "minecraft:packed_ice", ('90B9E0', '0D938D')),
+    Alloy("chrono_gold", "Chrono Gold", ('artronic_gold', 'time_crystal'), ('timevortex', 'justdirethings'), "minecraft:clock", ('EE921A', '17E517')),
+    Alloy("moonsilver", "Moonsilver", ('arcane_silver', 'moonstone_shard'), ('voidinspire', 'pastel'), "minecraft:glow_ink_sac", ('604C83', '4A9EFF')),
+    Alloy("ambergild", "Ambergild", ('arcane_gold', 'amber'), ('eidolon_repraised', 'thaumaturge'), "minecraft:honeycomb", ('F0B067', 'E27500')),
+    Alloy("shadowquartz_copper", "Shadowquartz Copper", ('quartz_enriched_copper', 'black_quartz'), ('refinedstorage', 'actuallyadditions'), "minecraft:tinted_glass", ('C15B36', '415764')),
+    Alloy("sourcesalt", "Sourcesalt", ('source_gem', 'salis'), ('ars_nouveau', 'thaumaturgetechcompats'), "minecraft:lapis_lazuli", ('941F90', 'C65FCB')),
+    Alloy("fortune_crystal", "Fortune Crystal", ('prosperity', 'rock_crystal'), ('mysticalagriculture', 'astralsorcery'), "minecraft:rabbit_foot", ('597777', 'B4B4B4')),
+    Alloy("arc_chrome", "Arc Chrome", ('chrome', 'charged_certus_quartz'), ('immersive_mechanical', 'ae2'), "minecraft:redstone_torch", ('C1DBFF', '8ABBEF')),
+    Alloy("umbral_arcanite", "Umbral Arcanite", ('dark_gem', 'arcane_crystal'), ('evilcraft', 'forbidden_arcanus'), "minecraft:ink_sac", ('040404', '7065FF')),
+    # --- mid
+    Alloy("crimson_wyrmstone", "Crimson Wyrmstone", ('red_geode', 'empowered_restonia_crystal'), ('wyrmroost', 'actuallyadditions'), "minecraft:fire_charge", ('DD1F18', 'E32400')),
+    Alloy("hellbound_obsidian", "Hellbound Obsidian", ('obsidiansteel', 'demon_metal'), ('forbidden_arcanus', 'excessive_utilities'), "minecraft:magma_block", ('6D4E8D', 'FFD100')),
+    Alloy("soulgilt", "Soulgilt", ('cthonic_gold', 'spirit_attuned_gem'), ('malum', 'occultism'), "minecraft:soul_torch", ('FAEA2E', 'A89CBA')),
+    Alloy("celestial_concord", "Celestial Concord", ('celestial_crystal', 'celestigem'), ('astralsorcery', 'justdirethings'), "minecraft:spyglass", ('00639D', '37C5BB')),
+    Alloy("runeforged_mithril", "Runeforged Mithril", ('dwarven_mithril', 'arcane_ingot'), ('embers', 'irons_spellbooks'), "minecraft:book", ('DCF5C1', '496FC2')),
+    Alloy("shadow_utherium", "Shadow Utherium", ('utherium', 'shadow_gem'), ('undergarden', 'eidolon_repraised'), "minecraft:wither_rose", ('DC584A', 'B240FF')),
+    Alloy("chaos_slimesteel", "Chaos Slimesteel", ('pink_slime', 'randomium'), ('industrialforegoing', 'randomium'), "minecraft:slime_ball", ('C073C1', 'C03BBB')),
+    Alloy("mana_iridium", "Mana Iridium", ('iridium', 'mana_diamond'), ('alltheores', 'botania'), "minecraft:prismarine_crystals", ('675D58', '00E4E5')),
+    Alloy("spirit_dynamo", "Spirit Dynamo", ('energite', 'spirited_crystal'), ('oritech', 'powah'), "minecraft:redstone_block", ('BF00FF', '00FC00')),
+    Alloy("vortex_steel", "Vortex Steel", ('zeiton_steel', 'ianthium'), ('timevortex', 'projectexpansion'), "minecraft:chorus_fruit", ('586C7A', '783BA4')),
+    # --- late
+    Alloy("elder_gaiasteel", "Elder Gaiasteel", ('forgotten_metal', 'gaia'), ('undergarden', 'botania'), "minecraft:totem_of_undying", ('28AB8A', '0F0F0F')),
+    Alloy("primordial_ichorium", "Primordial Ichorium", ('primordial_pearl', 'ichorium'), ('thaumaturge', 'thaumaturgetinker'), "minecraft:ghast_tear", ('F08A5C', 'E06D1B')),
+    Alloy("collapsar_steel", "Collapsar Steel", ('dwarf_star_alloy', 'duratium'), ('timevortex', 'oritech'), "minecraft:netherite_scrap", ('504A7A', '412D5C')),
+    Alloy("nitroflame_dragonsteel", "Nitroflame Dragonsteel", ('nitro_crystal', 'dragonsteel_fire'), ('powah', 'iceandfire'), "minecraft:tnt", ('970000', 'E04029')),
+    Alloy("umbral_mithminite", "Umbral Mithminite", ('arcanus_dark_matter', 'mithminite'), ('forbidden_arcanus', 'thaumadditions'), "minecraft:sculk_catalyst", ('360048', '5F0033')),
+    Alloy("imperial_perfection", "Imperial Perfection", ('imperium', 'perfect_buddysteel'), ('mysticalagriculture', 'buddycards'), "minecraft:golden_apple", ('0092F4', 'FB8462')),
+    Alloy("wyrmheart_gobber", "Wyrmheart Gobber", ('purple_geode', 'gobber_nether'), ('wyrmroost', 'gobber2'), "minecraft:blaze_rod", ('E01BED', 'FF714E')),
+    Alloy("prescient_emerald", "Prescient Emerald", ('prescient_crystal', 'empowered_emeradic_crystal'), ('enderio', 'actuallyadditions'), "minecraft:emerald_block", ('5CCE89', '47CF43')),
+    Alloy("chaotic_violet_matter", "Chaotic Violet Matter", ('chaos_heart', 'violet_matter'), ('draconicadditions', 'projectexpansion'), "minecraft:end_crystal", ('212121', '6A00DC')),
+    Alloy("matrix_unobtainium", "Matrix Unobtainium", ('crystal_matrix', 'unobtainium'), ('avaritia', 'allthemodium'), "minecraft:beacon", ('4FC1A4', '6C1CE1')),
     # endgame: past the usual cap (ENDGAME below)
     Alloy("neutronic_draconium", "Neutronic Draconium", ("neutronium", "awakened_draconium", "red_matter"),
           ("avaritia", "draconicevolution", "projecte"), "minecraft:nether_star", ("4A4A52", "F07A1E", "C01818")),
@@ -123,7 +157,20 @@ DRAWN = set()
 #   base_texture: a texture (from the game or a mod) that gives the shape and shading instead of a parent, where no
 #         parent is an ingot
 FUSION_STYLE = {
-    "quartzsteel": {"base_texture": "minecraft:item/iron_ingot"},   # andesite alloy is a chunk, certus a crystal
+    "quartzsteel": {"base_texture": "minecraft:item/iron_ingot"},
+    # 0.27 alloys made only of gems and crystals take the iron ingot's shape too
+    "nitroflame_dragonsteel": {"base_texture": "minecraft:item/iron_ingot", "details": []},   # fire dragonsteel is a burst
+    "wyrmheart_gobber": {"base": "gobber_nether", "details": []},
+    "hearthfire_cinnabar": {"base_texture": "minecraft:item/iron_ingot"},
+    "shadowquartz_copper": {"base_texture": "minecraft:item/iron_ingot"},
+    "umbral_arcanite": {"base_texture": "minecraft:item/iron_ingot"},
+    "crimson_wyrmstone": {"base_texture": "minecraft:item/iron_ingot"},
+    "soulgilt": {"base_texture": "minecraft:item/iron_ingot"},
+    "celestial_concord": {"base_texture": "minecraft:item/iron_ingot"},
+    "shadow_utherium": {"base_texture": "minecraft:item/iron_ingot"},
+    "primordial_ichorium": {"base_texture": "minecraft:item/iron_ingot"},
+    "prescient_emerald": {"base_texture": "minecraft:item/iron_ingot"},
+    "chaotic_violet_matter": {"base_texture": "minecraft:item/iron_ingot"},   # andesite alloy is a chunk, certus a crystal
     "neutronic_draconium": {"colors": ["neutronium", "awakened_draconium"], "details": []},   # neutronium's pale rim
     "eternium": {"base": "unobtainium_vibranium_alloy", "colors": ["unobtainium_vibranium_alloy"],
                  "rainbow_rim": ["infinity"]},
@@ -141,6 +188,7 @@ EXTERNAL_MOLTEN = {
     "c:ingots/allthemodium": ("allthemodium", "allthemodium:molten_allthemodium", 3000),
     "c:ingots/vibranium": ("allthemodium", "allthemodium:molten_vibranium", 3000),
     "c:ingots/unobtainium": ("allthemodium", "allthemodium:molten_unobtainium", 3000),
+    "c:ingots/iridium": ("productivemetalworks", "productivemetalworks:molten_iridium", 1000),
 }
 
 BY_ID = {a.id: a for a in ALLOYS}

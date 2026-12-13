@@ -733,6 +733,12 @@ def main():
         write(f"data/c/tags/fluid/molten_{tag.split('/')[-1]}.json",
               {"replace": False, "values": [{"id": fluid, "required": False}]})
     mats = os.path.join(ROOT, f"data/{NS}/silentgear_materials")
+    # metals and gems that got their molten form from tools/foundry_all.py melt at their stage's temperature
+    for _mid, _r in json.load(open(os.path.join(HERE, "foundry_items.json"))).items():
+        _path = os.path.join(mats, f"{_mid}.json")
+        if _r["tag"] not in tag_temp and os.path.exists(_path):
+            _cats = json.load(open(_path))["crafting"]["categories"]
+            tag_temp[_r["tag"]] = foundry_all.TEMP[next((c for c in _cats if c in foundry_all.TEMP), "intermediate")]
     for a in ALLOYS:
         temps = []
         for parent in a.parents:

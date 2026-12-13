@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:gems/chaos_heart"
+    },
+    {
+      "tag": "c:gems/chaos_heart"
+    },
+    {
+      "tag": "silentcrossroads:materials/violet_matter"
+    },
+    {
+      "tag": "silentcrossroads:materials/violet_matter"
+    },
+    {
+      "item": "minecraft:end_crystal"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "draconicadditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "projectexpansion",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:chaotic_violet_matter_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

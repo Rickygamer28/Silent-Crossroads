@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:mana_iridium_ingot",
+      "required": false
+    }
+  ]
+}

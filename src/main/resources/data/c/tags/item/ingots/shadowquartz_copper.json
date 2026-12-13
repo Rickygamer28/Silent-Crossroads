@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:shadowquartz_copper_ingot",
+      "required": false
+    }
+  ]
+}

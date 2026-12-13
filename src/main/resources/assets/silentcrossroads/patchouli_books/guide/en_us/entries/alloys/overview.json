@@ -34,7 +34,27 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Knightly Mithril$(): Knightly Ingot + Mithril$(br)$(l)Supreme Allthemodium$(): Allthemodium + Supremium$(br)$(l)Draconic Vibranium$(): Vibranium + Awakened Draconium$(br)$(l)Neutronic Draconium$(): Neutronium + Awakened Draconium$(br)$(l)Eternium$(): Infinity + Unobtainium Vibranium Alloy"
+      "text": "$(l)Knightly Mithril$(): Knightly Ingot + Mithril$(br)$(l)Supreme Allthemodium$(): Allthemodium + Supremium$(br)$(l)Draconic Vibranium$(): Vibranium + Awakened Draconium$(br)$(l)Hearthfire Cinnabar$(): Blazing Crystal + Cinnabar$(br)$(l)Frostpulse Steel$(): Froststeel + Pulsating Crystal$(br)$(l)Chrono Gold$(): Artronic Gold + Time Crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Moonsilver$(): Arcane Silver + Moonstone Shard$(br)$(l)Ambergild$(): Arcane Gold + Amber$(br)$(l)Shadowquartz Copper$(): Quartz Enriched Copper + Black Quartz$(br)$(l)Sourcesalt$(): Source Gem + Salis$(br)$(l)Fortune Crystal$(): Prosperity + Rock Crystal$(br)$(l)Arc Chrome$(): Chrome + Charged Certus Quartz"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Umbral Arcanite$(): Dark Gem + Arcane Crystal$(br)$(l)Crimson Wyrmstone$(): Red Geode + Empowered Restonia Crystal$(br)$(l)Hellbound Obsidian$(): Obsidiansteel + Demon Metal$(br)$(l)Soulgilt$(): Cthonic Gold + Spirit Attuned Gem$(br)$(l)Celestial Concord$(): Celestial Crystal + Celestigem$(br)$(l)Runeforged Mithril$(): Dwarven Mithril + Arcane Ingot"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Shadow Utherium$(): Utherium + Shadow Gem$(br)$(l)Chaos Slimesteel$(): Pink Slime + Randomium$(br)$(l)Mana Iridium$(): Iridium + Mana Diamond$(br)$(l)Spirit Dynamo$(): Energite + Spirited Crystal$(br)$(l)Vortex Steel$(): Zeiton Steel + Ianthium$(br)$(l)Elder Gaiasteel$(): Forgotten Metal + Gaia"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Primordial Ichorium$(): Primordial Pearl + Ichorium$(br)$(l)Collapsar Steel$(): Dwarf Star Alloy + Duratium$(br)$(l)Nitroflame Dragonsteel$(): Nitro Crystal + Dragonsteel Fire$(br)$(l)Umbral Mithminite$(): Arcanus Dark Matter + Mithminite$(br)$(l)Imperial Perfection$(): Imperium + Perfect Buddysteel$(br)$(l)Wyrmheart Gobber$(): Purple Geode + Gobber Nether"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Prescient Emerald$(): Prescient Crystal + Empowered Emeradic Crystal$(br)$(l)Chaotic Violet Matter$(): Chaos Heart + Violet Matter$(br)$(l)Matrix Unobtainium$(): Crystal Matrix + Unobtainium$(br)$(l)Neutronic Draconium$(): Neutronium + Awakened Draconium$(br)$(l)Eternium$(): Infinity + Unobtainium Vibranium Alloy"
     }
   ]
 }

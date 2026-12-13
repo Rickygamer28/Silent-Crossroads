@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:ambergild_ingot",
+      "required": false
+    }
+  ]
+}

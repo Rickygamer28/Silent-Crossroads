@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:prescient_emerald_ingot",
+      "required": false
+    }
+  ]
+}

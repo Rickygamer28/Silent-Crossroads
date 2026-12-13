@@ -1,0 +1,201 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "casting",
+      "endgame",
+      "metal"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/matrix_unobtainium"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/unobtainium"
+      }
+    }
+  },
+  "display": {
+    "color": "#FF9A9DE0",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.matrix_unobtainium"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.6
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 14.0
+      },
+      "attack_damage": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.48
+      },
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.6
+      },
+      "enchantment_value": {
+        "operation": "ADD",
+        "value": 5.0
+      },
+      "harvest_speed": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.24
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:overreach"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:void_ward"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:worldbreaker"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:unbreakable"
+        }
+      ]
+    },
+    "silentgear:main": {
+      "armor": 48.0,
+      "armor/boots": 8.0,
+      "armor/chestplate": 17.0,
+      "armor/helmet": 9.0,
+      "armor/leggings": 14.0,
+      "armor_durability": 155.0,
+      "armor_toughness": 33.5,
+      "attack_damage": 52.5,
+      "attack_speed": 0.0,
+      "charging_value": 0.8,
+      "draw_speed": 0.0,
+      "durability": 8731.0,
+      "enchantment_value": 32.0,
+      "harvest_speed": 34.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
+      },
+      "magic_armor": 19.0,
+      "magic_damage": 31.5,
+      "projectile_accuracy": 1.0,
+      "projectile_speed": 1.0,
+      "ranged_damage": 17.5,
+      "rarity": 105.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:overreach"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:void_ward"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:worldbreaker"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:unbreakable"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.2
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:worldbreaker"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 8.8
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 1350.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 3.3
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 25.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:worldbreaker"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:overreach"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

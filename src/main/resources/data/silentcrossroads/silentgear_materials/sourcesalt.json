@@ -1,0 +1,148 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "casting",
+      "gem",
+      "intermediate",
+      "metal"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/sourcesalt"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF8DE5C9",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.sourcesalt"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:main": {
+      "armor": 17.0,
+      "armor/boots": 2.0,
+      "armor/chestplate": 7.0,
+      "armor/helmet": 2.0,
+      "armor/leggings": 6.0,
+      "armor_durability": 20.0,
+      "armor_toughness": 1.5,
+      "attack_damage": 3.0,
+      "attack_speed": 0.0,
+      "charging_value": 1.0,
+      "draw_speed": -0.4,
+      "durability": 586.0,
+      "enchantment_value": 26.0,
+      "harvest_speed": 8.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "magic_armor": 10.0,
+      "magic_damage": 3.0,
+      "projectile_accuracy": 1.0,
+      "projectile_speed": 0.9,
+      "ranged_damage": 2.5,
+      "rarity": 55.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:mana_regen"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:source_attuned"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:salis_mundus"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "harvest_speed": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.2
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:source_attuned"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:source_attuned"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:mana_regen"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "armor_durability": {
+        "operation": "ADD",
+        "value": -9.0
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": -256.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 1.0
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "magic_damage": {
+        "operation": "ADD",
+        "value": 2.0
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 5.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:source_attuned"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:salis_mundus"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

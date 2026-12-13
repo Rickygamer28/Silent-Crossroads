@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/pink_slime"
+    },
+    {
+      "tag": "c:ingots/pink_slime"
+    },
+    {
+      "tag": "silentcrossroads:materials/randomium"
+    },
+    {
+      "tag": "silentcrossroads:materials/randomium"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "industrialforegoing",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "randomium",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:chaos_slimesteel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

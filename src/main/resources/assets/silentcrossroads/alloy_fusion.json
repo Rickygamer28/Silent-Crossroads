@@ -1067,6 +1067,821 @@
     },
     {
       "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "hearthfire_cinnabar",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "powah:item/crystal_blazing"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "alltheores:item/cinnabar"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "frostpulse_steel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "undergarden:item/froststeel_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "enderio:item/pulsating_crystal"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "chrono_gold",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "timevortex:item/artronic_gold_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "justdirethings:item/time_crystal_shard"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "moonsilver",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "voidinspire:item/arcane_silver_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "pastel:item/moonstone_shard"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "ambergild",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "eidolon_repraised:item/arcane_gold_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "thaumaturge:item/amber"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "shadowquartz_copper",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "refinedstorage:item/quartz_enriched_copper"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "actuallyadditions:item/black_quartz"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "sourcesalt",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "ars_nouveau:item/source_gem"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "thaumaturgetechcompats:item/salis_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "fortune_crystal",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "mysticalagriculture:item/prosperity_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "astralsorcery:item/rock_crystal"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "arc_chrome",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "immersive_mechanical:item/ingot_chrome"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "ae2:item/certus_quartz_crystal_charged"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "umbral_arcanite",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "evilcraft:item/dark_gem"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "forbidden_arcanus:item/arcane_crystal"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "crimson_wyrmstone",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "wyrmroost:item/red_geode"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "actuallyadditions:item/empowered_restonia_crystal"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "hellbound_obsidian",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "forbidden_arcanus:item/obsidiansteel_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "excessive_utilities:item/demon_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "soulgilt",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "malum:item/cthonic_gold"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "occultism:item/spirit_attuned_gem"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "celestial_concord",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "astralsorcery:item/celestial_crystal"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "justdirethings:item/celestigem"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "runeforged_mithril",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "embers:item/ingot_mithril"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "irons_spellbooks:item/arcane_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "shadow_utherium",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "undergarden:item/utherium_crystal"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "eidolon_repraised:item/shadow_gem"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "chaos_slimesteel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "industrialforegoing:item/pink_slime_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "randomium:item/randomium"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "mana_iridium",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "alltheores:item/iridium_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "botania:item/mana_diamond"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "spirit_dynamo",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "oritech:item/energite_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "powah:item/crystal_spirited"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "vortex_steel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "timevortex:item/zeiton_steel_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "projectexpansion:item/ianthium_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "elder_gaiasteel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "undergarden:item/forgotten_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "botania:item/gaia_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "primordial_ichorium",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "thaumaturge:item/primordial_pearl"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "thaumaturgetinker:items/ichorium"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "collapsar_steel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "timevortex:item/dwarf_star_alloy_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "oritech:item/duratium_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [],
+      "fusion": true,
+      "id": "nitroflame_dragonsteel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "powah:item/crystal_nitro"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "iceandfire:item/dragonsteel_fire_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "umbral_mithminite",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "forbidden_arcanus:item/dark_matter"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "thaumadditions:item/mithminite_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "imperial_perfection",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "mysticalagriculture:item/imperium_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "buddycards:item/perfect_buddysteel_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": 1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [],
+      "fusion": true,
+      "id": "wyrmheart_gobber",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "wyrmroost:item/purple_geode"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "gobber2:item/gobber2_ingot_nether"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "prescient_emerald",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "enderio:item/prescient_crystal"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "actuallyadditions:item/empowered_emeradic_crystal"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "base_texture": "minecraft:item/iron_ingot",
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "chaotic_violet_matter",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "draconicadditions:item/crafting/chaos_heart"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "projectexpansion:item/matter/violet"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "matrix_unobtainium",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "avaritia:item/resource/crystal/crystal_matrix_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "allthemodium:item/unobtainium_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
       "colors": [
         0,
         1

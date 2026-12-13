@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/arcane_silver"
+    },
+    {
+      "tag": "c:ingots/arcane_silver"
+    },
+    {
+      "tag": "silentcrossroads:gems/moonstone_shard"
+    },
+    {
+      "tag": "silentcrossroads:gems/moonstone_shard"
+    },
+    {
+      "item": "minecraft:glow_ink_sac"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "voidinspire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "pastel",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:moonsilver_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

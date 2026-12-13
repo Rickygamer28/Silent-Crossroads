@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:gems/prescient_crystal"
+    },
+    {
+      "tag": "c:gems/prescient_crystal"
+    },
+    {
+      "tag": "silentcrossroads:materials/empowered_emeradic_crystal"
+    },
+    {
+      "tag": "silentcrossroads:materials/empowered_emeradic_crystal"
+    },
+    {
+      "item": "minecraft:emerald_block"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "enderio",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "actuallyadditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:prescient_emerald_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

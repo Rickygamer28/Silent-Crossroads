@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:gems/blazing_crystal"
+    },
+    {
+      "tag": "c:gems/blazing_crystal"
+    },
+    {
+      "tag": "c:gems/cinnabar"
+    },
+    {
+      "tag": "c:gems/cinnabar"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "powah",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "alltheores",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:hearthfire_cinnabar_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

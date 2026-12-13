@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/forgotten_metal"
+    },
+    {
+      "tag": "c:ingots/forgotten_metal"
+    },
+    {
+      "tag": "c:ingots/gaia"
+    },
+    {
+      "tag": "c:ingots/gaia"
+    },
+    {
+      "item": "minecraft:totem_of_undying"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "undergarden",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "botania",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:elder_gaiasteel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

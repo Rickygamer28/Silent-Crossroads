@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:nitroflame_dragonsteel_ingot",
+      "required": false
+    }
+  ]
+}

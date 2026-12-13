@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/dwarf_star_alloy"
+    },
+    {
+      "tag": "c:ingots/dwarf_star_alloy"
+    },
+    {
+      "tag": "c:ingots/duratium"
+    },
+    {
+      "tag": "c:ingots/duratium"
+    },
+    {
+      "item": "minecraft:netherite_scrap"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "timevortex",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "oritech",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:collapsar_steel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

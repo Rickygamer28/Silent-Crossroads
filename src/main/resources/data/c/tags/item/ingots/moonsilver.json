@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:moonsilver_ingot",
+      "required": false
+    }
+  ]
+}

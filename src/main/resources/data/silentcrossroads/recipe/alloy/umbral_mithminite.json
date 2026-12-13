@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "silentcrossroads:materials/arcanus_dark_matter"
+    },
+    {
+      "tag": "silentcrossroads:materials/arcanus_dark_matter"
+    },
+    {
+      "tag": "c:ingots/mithminite"
+    },
+    {
+      "tag": "c:ingots/mithminite"
+    },
+    {
+      "item": "minecraft:sculk_catalyst"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "forbidden_arcanus",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "thaumadditions",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:umbral_mithminite_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

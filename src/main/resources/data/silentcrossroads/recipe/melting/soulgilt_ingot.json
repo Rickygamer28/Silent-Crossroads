@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:ingots/soulgilt"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1200,
+  "result": [
+    {
+      "amount": 90,
+      "id": "silentcrossroads:molten_soulgilt"
+    }
+  ]
+}

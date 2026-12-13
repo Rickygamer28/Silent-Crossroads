@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/chrome"
+    },
+    {
+      "tag": "c:ingots/chrome"
+    },
+    {
+      "tag": "c:gems/charged_certus_quartz"
+    },
+    {
+      "tag": "c:gems/charged_certus_quartz"
+    },
+    {
+      "item": "minecraft:redstone_torch"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "immersive_mechanical",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ae2",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:arc_chrome_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

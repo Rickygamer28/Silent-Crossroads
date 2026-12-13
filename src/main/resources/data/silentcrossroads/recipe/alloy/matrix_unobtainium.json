@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "silentcrossroads:materials/crystal_matrix"
+    },
+    {
+      "tag": "silentcrossroads:materials/crystal_matrix"
+    },
+    {
+      "tag": "c:ingots/unobtainium"
+    },
+    {
+      "tag": "c:ingots/unobtainium"
+    },
+    {
+      "item": "minecraft:beacon"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "avaritia",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "allthemodium",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:matrix_unobtainium_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

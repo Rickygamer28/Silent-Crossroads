@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:arc_chrome_ingot",
+      "required": false
+    }
+  ]
+}
