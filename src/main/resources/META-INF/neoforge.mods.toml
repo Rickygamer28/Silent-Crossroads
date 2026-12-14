@@ -1,7 +1,7 @@
 modLoader = "javafml"
 loaderVersion = "[4,)"
 license = "All Rights Reserved"
-issueTrackerURL = "https://github.com/Rickygamer28/Silent-Compat/issues"
+issueTrackerURL = "https://github.com/Rickygamer28/Silent-Crossroads/issues"
 
 [[mods]]
 modId = "${mod_id}"
@@ -9,10 +9,12 @@ version = "${mod_version}"
 displayName = "${mod_name}"
 authors = "Rickygamer28"
 description = '''
-Silent Gear add-on: materials for items from other mods (Twilight Forest, Alex's Mobs, Ars Nouveau,
-Cataclysm, Create and vanilla), with new traits. With Productive Metalworks installed it also adds the
-Gear Forge, an alloy mixer for the Foundry.
+Silent Gear add-on: hundreds of Silent Gear materials, with their own traits, for the metals, gems and mob
+drops of other mods, plus Crossroads Alloys made from two to four mods' metals, alloy set bonuses, trait
+combos, the Drill, and (with Productive Metalworks) the Gear Forge and casting for every material.
 '''
+logoFile = "silentcrossroads_logo.png"
+displayURL = "https://github.com/Rickygamer28/Silent-Crossroads"
 credits = "Many materials ported from SilentCompat by dragoni7 (MIT)"
 
 [[dependencies.${mod_id}]]
