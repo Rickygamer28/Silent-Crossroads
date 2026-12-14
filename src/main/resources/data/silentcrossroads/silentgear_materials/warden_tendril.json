@@ -36,11 +36,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:sturdy"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentcrossroads:sculk_silence"
         }
       ]

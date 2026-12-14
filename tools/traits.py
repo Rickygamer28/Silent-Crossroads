@@ -750,8 +750,11 @@ MB = "add_multiplied_base"
 trait("sacred_spirit", "Sacred Spirit", "More healing received; more damage to undead",
       [attr("malum:healing_received", [0.05, 0.1, 0.15], op=MB), cdmg(0.1, target_tag="minecraft:undead")],
       mod="malum")
-trait("wicked_spirit", "Wicked Spirit", "A little more attack damage; hits weaken the target",
-      [attr("minecraft:generic.attack_damage", [0.5, 1.0, 1.5]), target("minecraft:weakness", 2)], mod="malum")
+trait("wicked_spirit", "Wicked Spirit", "A little more attack damage from the weapon in hand (less from rings); hits "
+      "weaken the target",
+      [attr("minecraft:generic.attack_damage", [0.5, 1.0, 1.5], key="tool/mainhand"),
+       attr("minecraft:generic.attack_damage", [0.25, 0.5, 0.75], key="curio/any"), target("minecraft:weakness", 2)],
+      mod="malum")
 trait("arcane_spirit", "Arcane Spirit", "More Arcane Resonance and Soul Ward capacity",
       [attr("malum:arcane_resonance", [0.05, 0.1, 0.15], op=MB), attr("malum:soul_ward_capacity", [1.0, 2.0, 3.0])],
       mod="malum")
@@ -783,17 +786,22 @@ trait("ignis_vis", "Ignis", "Burn for less time; weapons set targets alight",
       mod="thaumaturge")
 trait("ordo_vis", "Ordo", "Less damage taken; immune to Flux Taint and Vis Exhaust",
       [reduce(0.02), cancel("thaumaturge:flux_taint", "thaumaturge:vis_exhaust")], mod="thaumaturge")
-trait("perditio_vis", "Perditio", "A little more attack damage; hits wither the target",
-      [attr("minecraft:generic.attack_damage", [0.5, 1.0, 1.5]), target("minecraft:wither", 2)], mod="thaumaturge")
-trait("terra_vis", "Terra", "More health; chance to not use durability",
-      [attr("minecraft:generic.max_health", [1.0, 2.0, 3.0]), durability(0.05)], mod="thaumaturge")
-trait("vitium_vis", "Vitium", "Much more attack damage, at the cost of luck",
-      [attr("minecraft:generic.attack_damage", [1.0, 2.0, 3.0]), attr("minecraft:generic.luck", [-1.0, -2.0, -3.0])],
+trait("perditio_vis", "Perditio", "A little more attack damage from the weapon in hand (less from rings); hits "
+      "wither the target",
+      [attr("minecraft:generic.attack_damage", [0.5, 1.0, 1.5], key="tool/mainhand"),
+       attr("minecraft:generic.attack_damage", [0.25, 0.5, 0.75], key="curio/any"), target("minecraft:wither", 2)],
       mod="thaumaturge")
+trait("terra_vis", "Terra", "A little more health; chance to not use durability",
+      [attr("minecraft:generic.max_health", [0.5, 1.0, 1.5]), durability(0.05)], mod="thaumaturge")
+trait("vitium_vis", "Vitium", "More attack damage from the weapon in hand (less from rings), at the cost of luck",
+      [attr("minecraft:generic.attack_damage", [1.0, 2.0, 3.0], key="tool/mainhand"),
+       attr("minecraft:generic.attack_damage", [0.5, 1.0, 1.5], key="curio/any"),
+       attr("minecraft:generic.luck", [-1.0, -2.0, -3.0])], mod="thaumaturge")
 
 # 0.36: Vanilla Backport's Creaking Heart keeps its Creaking from harm while night lasts
-trait("heartwood", "Heartwood", "Resistance at night, like a Creaking guarded by its heart; armor takes a little less "
-      "damage", [ceffect("minecraft:resistance", "night"), reduce(0.02)])
+trait("heartwood", "Heartwood", "Bark-hard: a little more armor and less damage taken, and it mends itself at night "
+      "like a Creaking's heart", [attr("minecraft:generic.armor", [1.0, 2.0, 3.0]), reduce(0.02),
+                                 crepair(20, "night")])
 
 
 def set_bonus(tid, name, desc, effects):

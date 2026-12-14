@@ -45,7 +45,7 @@ P = {
                      {"binding": ["flexible"], "cord": []}),
     "warden_tendril": ("Warden Tendril", 0xFF036F71, ["organic", "fiber", "endgame"],
                        ["apothic_enchanting:warden_tendril"], "L",
-                       {"binding": ["flexible", "sturdy", "sc:sculk_silence"], "cord": []}),
+                       {"binding": ["flexible", "sc:sculk_silence"], "cord": []}),
     # ---- grips and linings
     "tattered_cloth": ("Tattered Cloth", 0xFF615F5E, ["cloth", "basic"], ["eidolon_repraised:tattered_cloth"], "E",
                        {"grip": ["flexible"], "lining": ["flexible", "sc:chant_ward"]}),
