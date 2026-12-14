@@ -72,22 +72,22 @@ public final class CraftingCheck {
             return;
         }
         CraftingInput input = CraftingInput.of(3, 2, List.of(
-                blueprint, new ItemStack(Items.IRON_INGOT), new ItemStack(Items.IRON_INGOT),
-                new ItemStack(Items.IRON_INGOT), new ItemStack(Items.STICK), ItemStack.EMPTY));
+                blueprint, new ItemStack(Items.FLINT), new ItemStack(Items.FLINT),
+                new ItemStack(Items.FLINT), new ItemStack(Items.STICK), ItemStack.EMPTY));
         ResourceLocation pickaxe = ResourceLocation.fromNamespaceAndPath("silentgear", "pickaxe");
         boolean crafted = server.getRecipeManager().getRecipesFor(RecipeType.CRAFTING, input, server.overworld()).stream()
                 .map(h -> h.value().assemble(input, server.registryAccess()))
                 .anyMatch(out -> !out.isEmpty() && pickaxe.equals(BuiltInRegistries.ITEM.getKey(out.getItem())));
         if (!crafted) {
-            problems.add("iron pickaxe (blueprint + 3 iron ingots + vanilla stick) does not craft");
+            problems.add("flint pickaxe (blueprint + 3 flint + vanilla stick) does not craft");
             ItemStack stick = new ItemStack(Items.STICK);
-            ItemStack iron = new ItemStack(Items.IRON_INGOT);
+            ItemStack flint = new ItemStack(Items.FLINT);
             MaterialInstance stickMat = MaterialInstance.from(stick);
-            MaterialInstance ironMat = MaterialInstance.from(iron);
+            MaterialInstance flintMat = MaterialInstance.from(flint);
             PartInstance stickPart = PartInstance.from(stick);
-            SilentCrossroads.LOGGER.error("[crafting check] stick as material: {}, as part: {}; iron ingot as material: {}",
+            SilentCrossroads.LOGGER.error("[crafting check] stick as material: {}, as part: {}; flint as material: {}",
                     stickMat == null ? "none" : stickMat.getId(), stickPart == null ? "none" : stickPart.getId(),
-                    ironMat == null ? "none" : ironMat.getId());
+                    flintMat == null ? "none" : flintMat.getId());
             server.getRecipeManager().byKey(ResourceLocation.fromNamespaceAndPath("silentgear", "gear/pickaxe_quick")).ifPresentOrElse(h -> {
                 boolean matches = false;
                 String out;
