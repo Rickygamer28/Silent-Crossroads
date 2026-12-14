@@ -10,28 +10,13 @@ jobs:
         with: {distribution: temurin, java-version: 21}
       - name: Dump
         run: |
-          mr() { curl -fsSL "https://api.modrinth.com/v2/project/$1/version?loaders=%5B%22neoforge%22%5D&game_versions=%5B%221.21.1%22%5D" \
-            | python3 -c "import json,sys; v=json.load(sys.stdin)[0]; print(v['version_number'], v['files'][0]['url'], file=sys.stderr); print(v['files'][0]['url'])"; }
-          curl -fsSL -o ek.jar "$(mr epic-knights-shields-armor-and-weapons)"
           curl -fsSL -o pmw.jar "https://www.cursemaven.com/curse/maven/productive-metalworks-1184570/7884786/productive-metalworks-1184570-7884786.jar"
-          mkdir ek pmw; (cd ek && unzip -q ../ek.jar); (cd pmw && unzip -q ../pmw.jar 'data/*' 'assets/*/lang/*' || true)
-          echo "##### mods.toml"; cat ek/META-INF/neoforge.mods.toml | grep -E "modId|version|displayName" | head
-          echo "##### namespaces"; ls ek/data ek/assets
-          echo "##### lang: materials and crafting items"
-          python3 - <<'PY'
-          import json, glob
-          for f in glob.glob("ek/assets/*/lang/en_us.json"):
-              d = json.load(open(f))
-              print(f, len(d), "keys")
-              for k, v in sorted(d.items()):
-                  if k.startswith("item.") and any(w in k for w in ("steel", "chain", "ring", "plate", "lacquer", "hilt", "ingot", "nugget", "leather_strip", "pole")) and not any(w in k for w in ("helmet", "chestplate", "leggings", "boots", "armet", "barbute", "sallet", "bascinet")):
-                      print("  ", k, "=", v)
-          PY
-          echo "##### every item tag file that mentions steel, chainmail or plate (and all c: tags)"
-          for f in $(find ek/data -path "*tags/item*" -name "*.json"); do
-            if grep -qiE "steel|chain|plate|ring" "$f" || echo "$f" | grep -q "data/c/"; then echo "== $f"; tr -d '\n ' < "$f" | head -c 1500; echo; fi
-          done
-          echo "##### steel recipes"
-          for f in $(grep -rlE '"magistuarmory:steel_ingot"|"magistuarmory:steel_chainmail"' ek/data --include=*.json | grep recipe | head -12); do echo "== $f"; tr -d '\n ' < "$f" | head -c 700; echo; done
-          echo "##### textures"; find ek/assets -path "*textures/item*" | grep -iE "steel_ingot|steel_nugget|steel_chainmail|steel_plate|steel_ring|lacquer" 
-          echo "##### PMW: steel anywhere"; grep -rliE "steel" pmw/data | head -20; grep -h -o '"[^"]*steel[^"]*"' pmw/assets/*/lang/en_us.json | sort -u | head
+          curl -fsSL -o sgm.jar "https://www.cursemaven.com/curse/maven/silent-gear-metalworks-1199188/7897500/silent-gear-metalworks-1199188-7897500.jar"
+          mkdir pmw sgm; (cd pmw && unzip -q ../pmw.jar); (cd sgm && unzip -q ../sgm.jar)
+          echo "##### pmw melting steel"; cat pmw/data/productivemetalworks/recipe/melting/ingots/steel.json; echo
+          echo "##### pmw casting recipes (names)"; find pmw/data -path "*recipe/casting*" | sed 's|.*/recipe/||' | sort | head -60
+          echo "##### pmw fluids mentioning steel"; grep -rhoi '"[^"]*steel[^"]*"' pmw/assets/*/lang/en_us.json | sort -u
+          echo "##### pmw java classes with Fluid in name"; find pmw -name "*.class" | grep -iE "fluid|Fluids|Registry" | head -20
+          echo "##### pmw fluid registration strings containing steel"; for c in $(find pmw -name "*.class" | grep -iE "fluid" ); do strings "$c" | grep -i "steel" | sed "s|^|$c: |"; done | head
+          echo "##### a casting recipe sample"; f=$(find pmw/data -path "*recipe/casting*" -name "*.json" | head -1); echo $f; cat $f
+          echo "##### sgm: steel and generic casting"; grep -rli steel sgm/data sgm/assets 2>/dev/null | head; find sgm/data -name "*.json" | head -30
