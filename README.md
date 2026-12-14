@@ -133,9 +133,15 @@ AE2 Certus, Charged Certus and Fluix, the six Ender IO crystals, Malum Cthonic G
 
 Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handles, its dragon scales (one coating per element: the fire, ice and lightning colours each protect armor against their own element and dragon's breath), Hydra and Sea Serpent Fangs, Dread Shards, Deathworm Chitin, Siren Tears and Cockatrice Eyes; Cataclysm's Essence of the Storm, Void Core, Lava Power Cell, Chitin Claw, Void Jaw, Blazing Bone, Dying Ember, Lacrima and Amethyst Crab Shell; and Twilight Forest's Fiery Blood, Fiery Tears, Exanimate Essence, Borer Essence and Knightmetal Shards.
 
+### Epic Knights: Shields, Armor and Weapons
+
+- **Steel:** Silent Gear's own **Steel** material already takes Epic Knights' steel ingot (Epic Knights tags it `c:ingots/steel`), so Silent Crossroads doesn't add a second one: Epic Knights' steel makes Silent Gear Steel parts (iron tier, 500 durability, Malleable). With Productive Metalworks it already melts and casts back into Epic Knights' steel ingots, nuggets and plates (Productive Metalworks' own recipes), and Silent Crossroads links Steel to Molten Steel, so Steel parts cast and Steel goes into the Gear Forge.
+- **Steel Chainmail lining:** Epic Knights' Steel Chainmail is a Silent Gear armor **lining**: +0.5 armor toughness, +5 armor durability and **Chainmail** II (6% less damage from arrows and other projectiles, 4% less from melee hits).
+- **Steel alloys:** Templar Steel (with Malum's Hallowed Gold), Sherwood Steel (with Twilight Forest's Steeleaf) and Dragonslayer Steel (with Ice and Fire's Fire Dragonsteel). They carry **Armor Breaker** (more damage to well-armored targets, like Epic Knights' armor-piercing weapons) and steel brings the **Bulwark** half to their set bonuses. They're in the alloy table below.
+
 ### Crossroads alloys
 
-Ninety-five alloy ingots made from two, three or four mods' metals, which only exist when all of their mods are installed.
+Ninety-eight alloy ingots made from two, three or four mods' metals, which only exist when all of their mods are installed.
 
 - **Without Productive Metalworks:** crafting table, 2 of each metal and a catalyst make one ingot per metal (2, 3 or 4).
 - **With Productive Metalworks:** the crafting recipe is off and the **Gear Forge** makes them. Melt its metals in the Foundry, pull equal amounts of each into the Gear Forge basin (in any order) and press Mix; the Foundry gets half as much molten alloy as went in, which casts into alloy ingots on an ingot cast (and the ingots melt back). Every input metal melts, including Fluix, Bedrockium, Terrasteel, Manasteel, Gravitite, Mithril, Pyrium, Dawnstone and Fluxite (Allthemodium and Vibranium melt into Allthemodium's own fluids). With JEI installed, a "Gear Forge: Crossroads Alloys" page shows every recipe.
@@ -239,6 +245,9 @@ Each alloy sits at its strongest metal's tier and stage. Every stat is the best 
 | Doomforged Matter (late) | Cataclysm Cursium + Undergarden Forgotten Metal + ProjectE Dark Matter | Wither Skeleton Skull |
 | Starborn Vibranium (late) | Vibranium + End Gobber + Astral Sorcery Starmetal | Nether Star |
 | Chaosforged Allthemodium (late) | Allthemodium + Draconic Additions Chaos Heart + Draconic Evolution Awakened Draconium + ProjectE Red Matter | Beacon |
+| Templar Steel (early) | Malum Hallowed Gold + Epic Knights Steel | Gold Nugget |
+| Sherwood Steel (mid) | Twilight Forest Steeleaf + Epic Knights Steel | Oak Sapling |
+| Dragonslayer Steel (late) | Ice and Fire Fire Dragonsteel + Epic Knights Steel | Blaze Powder |
 | **Neutronic Draconium** (endgame) | Avaritia Neutronium + Awakened Draconium + Red Matter | Nether Star |
 | **Eternium** (endgame) | Avaritia Infinity + Unobtainium-Vibranium Alloy + Mystical Agriculture Awakened Supremium | Heavy Core |
 

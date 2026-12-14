@@ -1,0 +1,82 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "casting",
+      "intermediate",
+      "metal",
+      "organic"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/sherwood_steel"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF558755",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.sherwood_steel"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:fletching": {
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.2,
+      "rarity": 40.0
+    },
+    "silentgear:main": {
+      "armor": 21.0,
+      "armor_durability": 21.0,
+      "armor_toughness": 4.0,
+      "attack_damage": 4.0,
+      "attack_speed": 0.2,
+      "attack_speed/axe": -0.1,
+      "charging_value": 1.2,
+      "draw_speed": 0.2,
+      "durability": 945.0,
+      "enchantment_value": 17.0,
+      "harvest_speed": 9.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "twilightforest:incorrect_for_steeleaf_tool",
+        "level_hint": "3",
+        "name": "steeleaf"
+      },
+      "magic_armor": 7.0,
+      "magic_damage": 2.0,
+      "ranged_damage": 2.0,
+      "rarity": 45.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:armor_breaker"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:photosynthesis"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

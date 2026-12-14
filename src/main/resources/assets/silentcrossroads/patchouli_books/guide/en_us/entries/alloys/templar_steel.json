@@ -1,0 +1,20 @@
+{
+  "name": "Templar Steel",
+  "icon": "silentcrossroads:templar_steel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 97,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:templar_steel_ingot",
+      "text": "Made from Hallowed Gold and Steel, with Gold Nugget in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 525 durability, 4 attack, 12 mining speed, 20 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Templar Steel plates gives:$(br2)$(l)Hallowed I:$() Regeneration I below half health; +5% damage to undead.$(br)$(l)Bulwark I:$() 3% less damage from everything.$(br2)Nine ingots make a $(l)Block of Templar Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Templar Steel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:malum,mod:magistuarmory",
+  "advancement": "silentcrossroads:alloys/templar_steel"
+}

@@ -31,6 +31,7 @@ public class SilentCrossroads {
         // alloy set bonuses and trait combos (not traits: worked out from the gear worn and held)
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.register(io.github.rickygamer28.silentcrossroads.bonus.BonusEngine.class);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.bonus.BonusCheck::onServerStarted);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.compat.EpicKnightsCheck::onServerStarted);
         // trait effects are rebuilt on every data reload: drop the cached trait indexes then
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.TagsUpdatedEvent e) ->
                 io.github.rickygamer28.silentcrossroads.trait.TraitScan.clearCache());

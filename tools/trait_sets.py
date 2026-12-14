@@ -485,6 +485,10 @@ t("wraithbound_iesnium", main=["sc:soulbound", "sc:weakening", "void_ward", "cur
 t("dreamstar_zeiton", main=["stellar", "moonwalker", "kitty_vision", "accelerate"])
 t("resonant_conductium", main=["sc:flux_capacitor", "accelerate", "light", "lustrous", "refractive", "magnetic"])
 t("endbound_alloy", main=["sc:recall", "void_ward", "reach"])
+# Epic Knights' steel alloys: armor breaking, like its armor-piercing weapons
+t("templar_steel", main=["sc:armor_breaker", "holy", "adamant", "sturdy"])
+t("sherwood_steel", main=["sc:armor_breaker", "renew", "light", "sturdy"])
+t("dragonslayer_steel", main=["sc:armor_breaker", "flame_ward", "mighty", "adamant"])
 t("bloomsteel", main=["sc:mana_mend", "sc:replant", "sc:bountiful_harvest", "organic", "fortunate", "flexible"])
 t("aurelian_thaumium", main=["holy", "lustrous", "brilliant", "light"])
 t("cinderforged_steel", main=["fiery", "flame_ward", "hard", "sturdy", "malleable"])

@@ -374,6 +374,18 @@
       "required": false
     },
     {
+      "id": "silentcrossroads:templar_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sherwood_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:dragonslayer_steel_ingot",
+      "required": false
+    },
+    {
       "id": "silentcrossroads:neutronic_draconium_ingot",
       "required": false
     },

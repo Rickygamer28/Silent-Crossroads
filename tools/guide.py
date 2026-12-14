@@ -318,7 +318,8 @@ def advancements():
     for a in ALLOYS:
         metals = {}
         for p in a.parents:
-            ing = json.load(open(os.path.join(ROOT, f"data/{NS}/silentgear_materials/{p}.json")))["crafting"]["ingredient"]
+            from alloy_defs import material_file
+            ing = json.load(open(material_file(p, ROOT)))["crafting"]["ingredient"]
             metals[p] = has("#" + ing["tag"] if "tag" in ing else ing["item"])
         advancement(f"alloys/{a.id}", "alloys/root", f"{NS}:{a.id}_ingot", f"Discovered: {a.name}",
                     f"Held {listed([name_of(p) for p in a.parents])}", metals, conditions=loaded(*a.mods),

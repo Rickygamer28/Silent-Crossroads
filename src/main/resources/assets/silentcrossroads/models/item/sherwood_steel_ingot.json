@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "silentcrossroads:item/alloy/sherwood_steel"
+  }
+}

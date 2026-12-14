@@ -1818,6 +1818,60 @@
     "tint": "CC763B"
   },
   {
+    "catalyst": "minecraft:gold_nugget",
+    "colors": [
+      "F2D27A",
+      "8E8E8E"
+    ],
+    "id": "templar_steel",
+    "inputs": [
+      "c:molten_hallowed_gold",
+      "c:molten_steel"
+    ],
+    "mods": [
+      "malum",
+      "magistuarmory"
+    ],
+    "output": "silentcrossroads:molten_templar_steel",
+    "tint": "B1A36E"
+  },
+  {
+    "catalyst": "minecraft:oak_sapling",
+    "colors": [
+      "52873A",
+      "8E8E8E"
+    ],
+    "id": "sherwood_steel",
+    "inputs": [
+      "c:molten_steeleaf",
+      "c:molten_steel"
+    ],
+    "mods": [
+      "twilightforest",
+      "magistuarmory"
+    ],
+    "output": "silentcrossroads:molten_sherwood_steel",
+    "tint": "64755D"
+  },
+  {
+    "catalyst": "minecraft:blaze_powder",
+    "colors": [
+      "E04029",
+      "8E8E8E"
+    ],
+    "id": "dragonslayer_steel",
+    "inputs": [
+      "c:molten_dragonsteel_fire",
+      "c:molten_steel"
+    ],
+    "mods": [
+      "iceandfire",
+      "magistuarmory"
+    ],
+    "output": "silentcrossroads:molten_dragonslayer_steel",
+    "tint": "968683"
+  },
+  {
     "catalyst": "minecraft:nether_star",
     "colors": [
       "4A4A52",

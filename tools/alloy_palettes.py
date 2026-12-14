@@ -6,6 +6,8 @@ glowing outline, starmetal's stars, ...), which the alloy shows where it sits on
 """
 
 PARENTS = {
+    # Epic Knights' steel ingot (Silent Gear's Steel material)
+    "steel": (["292929", "434343", "595959", "707070", "A9A9A9", "EAEAEA"], "8E8E8E", None),
     "blazing_crystal": (['751B0D', '972821', 'BA3724', 'CC451D', 'F8BF0E', 'EBE722'], "F49600", None),
     "cinnabar": (['441618', '690D18', '900F26', 'B4263C', 'D1716E', 'F7DCB1'], "B4263C", None),
     "froststeel": (['343C5C', '4F5781', '6988B0', '84A5C5', 'B9D3EC', 'E6EDFF'], "90B9E0", None),
@@ -148,6 +150,7 @@ DETAIL_COLORS = {
 
 # Where each parent's item texture is (read from the installed mod at load time; nothing is copied into this mod).
 TEXTURES = {
+    "steel": "magistuarmory:item/steel_ingot",
     "blazing_crystal": "powah:item/crystal_blazing",
     "cinnabar": "alltheores:item/cinnabar",
     "froststeel": "undergarden:item/froststeel_ingot",

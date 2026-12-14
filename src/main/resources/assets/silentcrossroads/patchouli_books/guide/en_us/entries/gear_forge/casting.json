@@ -2,7 +2,7 @@
   "name": "Casting Molten Alloy",
   "icon": "minecraft:anvil",
   "category": "silentcrossroads:gear_forge",
-  "sortnum": 101,
+  "sortnum": 104,
   "pages": [
     {
       "type": "patchouli:text",

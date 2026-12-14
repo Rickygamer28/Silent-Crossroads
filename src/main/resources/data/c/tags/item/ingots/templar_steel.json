@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:templar_steel_ingot",
+      "required": false
+    }
+  ]
+}

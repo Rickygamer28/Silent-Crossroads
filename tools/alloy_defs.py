@@ -11,6 +11,21 @@ has parents (two metal ingots per alloy ingot), in the crafting grid or the Gear
 """
 
 
+# Alloy metals that are another mod's Silent Gear material, not one of ours: a copy of that material's file for the
+# generator to read its stats, name and ingredient (it isn't shipped: the game uses the other mod's own material).
+EXTERNAL = {
+    "steel": "external/silentgear_steel.json",   # Silent Gear's Steel (c:ingots/steel: Epic Knights' steel, and others')
+}
+
+
+def material_file(mid, root):
+    """The material file for an alloy metal: ours, or the copy of another mod's (EXTERNAL)."""
+    import os
+    if mid in EXTERNAL:
+        return os.path.join(os.path.dirname(os.path.abspath(__file__)), EXTERNAL[mid])
+    return os.path.join(root, "data", "silentcrossroads", "silentgear_materials", f"{mid}.json")
+
+
 class Alloy:
     def __init__(self, id, name, parents, mods, catalyst, colors):
         assert 2 <= len(parents) <= 4 and len(mods) == len(parents) and len(colors) == len(parents), id
@@ -165,6 +180,13 @@ ALLOYS = [
     Alloy("doomforged_matter", "Doomforged Matter", ('cursium', 'forgotten_metal', 'dark_matter'), ('cataclysm', 'undergarden', 'projecte'), "minecraft:wither_skeleton_skull", ('39D2B2', '28AB8A', '3A173E')),
     Alloy("starborn_vibranium", "Starborn Vibranium", ('vibranium', 'gobber_end', 'starmetal'), ('allthemodium', 'gobber2', 'astralsorcery'), "minecraft:nether_star", ('26DE88', '33D29C', '3299FF')),
     Alloy("chaosforged_allthemodium", "Chaosforged Allthemodium", ('allthemodium', 'chaos_heart', 'awakened_draconium', 'red_matter'), ('allthemodium', 'draconicadditions', 'draconicevolution', 'projecte'), "minecraft:beacon", ('FF8B04', '212121', 'FFE000', 'FDE940')),
+    # Epic Knights' steel (Silent Gear's Steel material: see EXTERNAL) with a knightly partner
+    Alloy("templar_steel", "Templar Steel", ("hallowed_gold", "steel"), ("malum", "magistuarmory"),
+          "minecraft:gold_nugget", ("F2D27A", "8E8E8E")),
+    Alloy("sherwood_steel", "Sherwood Steel", ("steeleaf_ingot", "steel"), ("twilightforest", "magistuarmory"),
+          "minecraft:oak_sapling", ("52873A", "8E8E8E")),
+    Alloy("dragonslayer_steel", "Dragonslayer Steel", ("dragonsteel_fire", "steel"), ("iceandfire", "magistuarmory"),
+          "minecraft:blaze_powder", ("E04029", "8E8E8E")),
     # endgame: past the usual cap (ENDGAME below)
     Alloy("neutronic_draconium", "Neutronic Draconium", ("neutronium", "awakened_draconium", "red_matter"),
           ("avaritia", "draconicevolution", "projecte"), "minecraft:nether_star", ("4A4A52", "F07A1E", "C01818")),
@@ -234,6 +256,7 @@ EXTERNAL_MOLTEN = {
     "c:ingots/vibranium": ("allthemodium", "allthemodium:molten_vibranium", 3000),
     "c:ingots/unobtainium": ("allthemodium", "allthemodium:molten_unobtainium", 3000),
     "c:ingots/iridium": ("productivemetalworks", "productivemetalworks:molten_iridium", 1000),
+    "c:ingots/steel": ("productivemetalworks", "productivemetalworks:molten_steel", 1000),
 }
 
 BY_ID = {a.id: a for a in ALLOYS}

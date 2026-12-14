@@ -324,6 +324,8 @@ trait("enori", "Enori", "More armor", [attr("minecraft:generic.armor", [1.0, 2.0
 trait("infernal", "Infernal", "Fire resistance while worn", [wielder("minecraft:fire_resistance", [1])])
 trait("wicked", "Wicked", "More damage at night; withers targets", [cdmg(0.15, "night"), target("minecraft:wither", 2)],
       conditions=TOOL)
+trait("chainmail", "Chainmail", "Less damage from arrows and melee hits, like a mail shirt under plate",
+      [reduce(0.03, projectiles=True), reduce(0.02, melee=True)], conditions=ARMOR)
 trait("temporal_guard", "Temporal Guard", "Less damage from projectiles", [reduce(0.025, projectiles=True)],
       conditions=ARMOR)
 trait("artron_spark", "Artron Spark", "Faster attacks", [attr("minecraft:generic.attack_speed", [0.1, 0.2, 0.3], op="add_multiplied_base")])
@@ -1080,7 +1082,8 @@ def stage_of(mid, mat):
     if mid in trait_sets.STAGE:  # set by hand (an alloy whose tier sits below one of its metals' stage)
         return trait_sets.STAGE[mid]
     if mid in BY_ID:  # a Crossroads alloy: its strongest parent's stage
-        parents = [json.load(open(os.path.join(MATS, f"{p}.json"))) for p in BY_ID[mid].parents]
+        from alloy_defs import material_file
+        parents = [json.load(open(material_file(p, ROOT))) for p in BY_ID[mid].parents]
         return max((stage_of(p, m) for p, m in zip(BY_ID[mid].parents, parents)), key="EMLX".index)
     if mid in trait_sets.STAGE:
         return trait_sets.STAGE[mid]

@@ -2,7 +2,7 @@
   "name": "Eternium",
   "icon": "silentcrossroads:eternium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 98,
+  "sortnum": 101,
   "pages": [
     {
       "type": "patchouli:spotlight",

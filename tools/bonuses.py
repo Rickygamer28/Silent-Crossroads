@@ -214,7 +214,7 @@ METAL_HALF = {
     # dragons
     "awakened_draconium": "dragon", "draconium": "dragon", "red_geode": "dragon",
     # sturdy metals
-    "knightly_ingot": "bulwark", "dark_steel": "bulwark", "allthemodium": "bulwark", "wrought_iron": "bulwark",
+    "steel": "bulwark", "knightly_ingot": "bulwark", "dark_steel": "bulwark", "allthemodium": "bulwark", "wrought_iron": "bulwark",
     "bedrockium": "bulwark", "ferricore": "bulwark", "andesite_alloy": "bulwark", "obsidiansteel": "bulwark",
     "duratium": "bulwark", "dwarven_mithril": "bulwark",
     # chaos
