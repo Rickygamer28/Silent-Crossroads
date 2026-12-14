@@ -1,0 +1,21 @@
+{
+  "name": "Spirits and Primal Crystals",
+  "icon": "minecraft:amethyst_shard",
+  "category": "silentcrossroads:basics",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Malum's nine $(l)spirits$() and Thaumaturge's seven $(l)primal vis crystals$() (Aer, Aqua, Ignis, Ordo, Perditio, Terra, Vitium) are Silent Gear materials. Each brings one trait of its own: Sacred heals and smites undead, Aerial and Aer make you lighter on your feet, Infernal and Ignis burn, and so on."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear only puts $(l)settings$() on rings, bracelets and necklaces, so on jewelry they are the gem setting. On tools and armor they go on as a $(l)coating$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A full set of armor with all four $(l)coatings$() made from the same spirit or crystal gets a $(l)coating set$() bonus on top, whatever the plates are made of. Each coated piece's tooltip shows it and how many pieces you're wearing."
+    }
+  ],
+  "flag": "|mod:malum,mod:thaumaturge"
+}

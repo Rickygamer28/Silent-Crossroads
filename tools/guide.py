@@ -177,8 +177,17 @@ def entries():
             "mining and the add-on weapon changes.",
             "$(l)/silentcrossroads check_casting$() (operators) asks Productive Metalworks' casting table, for every "
             "Crossroads alloy and every add-on cast, whether casting works, and lists anything that doesn't.")),
+        "basics/spirits": ("Spirits and Primal Crystals", "minecraft:amethyst_shard", "|mod:malum,mod:thaumaturge", text(
+            "Malum's nine $(l)spirits$() and Thaumaturge's seven $(l)primal vis crystals$() (Aer, Aqua, Ignis, Ordo, "
+            "Perditio, Terra, Vitium) are Silent Gear materials. Each brings one trait of its own: Sacred heals and "
+            "smites undead, Aerial and Aer make you lighter on your feet, Infernal and Ignis burn, and so on.",
+            "Silent Gear only puts $(l)settings$() on rings, bracelets and necklaces, so on jewelry they are the gem "
+            "setting. On tools and armor they go on as a $(l)coating$().",
+            "A full set of armor with all four $(l)coatings$() made from the same spirit or crystal gets a "
+            "$(l)coating set$() bonus on top, whatever the plates are made of. Each coated piece's tooltip shows it "
+            "and how many pieces you're wearing.")),
         "alloys/overview": ("Crossroads Alloys", "minecraft:gold_ingot", None, text(
-            "Ninety-five alloys made from two to four mods' metals. An alloy only exists when all of its mods are "
+            "Ninety-eight alloys made from two to four mods' metals. An alloy only exists when all of its mods are "
             "installed. It sits at its strongest metal's tier, a step above it (a bigger step from three or four "
             "metals), and carries its metals' signature traits.",
             "$(l)Without Productive Metalworks:$() craft 2 of each metal and a catalyst into one ingot per metal.$(br2)"

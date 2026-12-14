@@ -2,12 +2,12 @@
   "name": "Chaos Slimesteel",
   "icon": "silentcrossroads:chaos_slimesteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 53,
+  "sortnum": 54,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:chaos_slimesteel_ingot",
-      "text": "Made from Pink Slime and Randomium, with Slime Ball in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1177 durability, 3.5 attack, 11 mining speed, 20 armor."
+      "text": "Made from Pink Slime and Randomium, with Slime Ball in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1196 durability, 3.5 attack, 11 mining speed, 20 armor."
     },
     {
       "type": "patchouli:text",

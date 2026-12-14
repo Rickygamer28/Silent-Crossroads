@@ -1,0 +1,37 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.aqua_vis.desc"
+  },
+  "effects": [
+    {
+      "amplifier": 0,
+      "condition": {
+        "kind": "in_water"
+      },
+      "effect": "minecraft:dolphins_grace",
+      "scale_amplifier": false,
+      "type": "silentcrossroads:conditional_wielder_effect"
+    },
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.oxygen_bonus",
+            "operation": "add_value",
+            "values": [
+              1.0,
+              2.0,
+              3.0
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.aqua_vis"
+  }
+}

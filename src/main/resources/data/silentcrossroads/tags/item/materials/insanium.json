@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/insanium",
+    {
+      "id": "#c:gems/insanium",
+      "required": false
+    }
+  ]
+}

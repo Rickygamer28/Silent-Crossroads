@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/imperium",
+    {
+      "id": "#c:gems/imperium",
+      "required": false
+    }
+  ]
+}

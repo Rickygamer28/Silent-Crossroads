@@ -2,7 +2,7 @@
   "name": "Ichorglass Matrix",
   "icon": "silentcrossroads:ichorglass_matrix_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 92,
+  "sortnum": 93,
   "pages": [
     {
       "type": "patchouli:spotlight",

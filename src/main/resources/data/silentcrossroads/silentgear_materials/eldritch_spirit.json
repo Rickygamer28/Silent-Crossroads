@@ -1,0 +1,66 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/eldritch_spirit"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF7A2DE0",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.eldritch_spirit"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.15
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 12.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:eldritch_spirit"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:mighty"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:eldritch_spirit"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:mighty"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

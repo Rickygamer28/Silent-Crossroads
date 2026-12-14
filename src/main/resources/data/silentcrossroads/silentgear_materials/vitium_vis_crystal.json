@@ -1,0 +1,66 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/vitium_vis_crystal"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF800080",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.vitium_vis_crystal"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.15
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 12.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:vitium_vis"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cursed"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:vitium_vis"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cursed"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

@@ -2,11 +2,11 @@
   "name": "Crossroads Alloys",
   "icon": "minecraft:gold_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 3,
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Ninety-five alloys made from two to four mods' metals. An alloy only exists when all of its mods are installed. It sits at its strongest metal's tier, a step above it (a bigger step from three or four metals), and carries its metals' signature traits."
+      "text": "Ninety-eight alloys made from two to four mods' metals. An alloy only exists when all of its mods are installed. It sits at its strongest metal's tier, a step above it (a bigger step from three or four metals), and carries its metals' signature traits."
     },
     {
       "type": "patchouli:text",

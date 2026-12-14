@@ -51,6 +51,24 @@ public final class AlloyGear {
         }
     }
 
+    /**
+     * The Silent Crossroads material the armor's coating is made of (for the coating sets of Malum spirits and
+     * Thaumaturge crystals); null if it has no coating or the coating isn't one of ours.
+     */
+    @Nullable
+    public static String coatingMaterial(ItemStack stack) {
+        if (stack.isEmpty() || !(stack.getItem() instanceof GearArmorItem)) return null;
+        PartInstance coating = part(stack, PartTypes.COATING.get());
+        if (coating == null) return null;
+        try {
+            MaterialInstance material = coating.getPrimaryMaterial();
+            ResourceLocation id = material == null ? null : material.getId();
+            return id != null && SilentCrossroads.MOD_ID.equals(id.getNamespace()) ? id.getPath() : null;
+        } catch (RuntimeException e) {
+            return null;
+        }
+    }
+
     /** The colours an alloy's look flows through, one per metal, as 0xRRGGBB. */
     public static List<Integer> colors(String alloyId) {
         AlloyData.Entry entry = BY_ID.get(alloyId);

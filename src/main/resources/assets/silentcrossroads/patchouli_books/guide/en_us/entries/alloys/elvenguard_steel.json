@@ -2,7 +2,7 @@
   "name": "Elvenguard Steel",
   "icon": "silentcrossroads:elvenguard_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 16,
+  "sortnum": 17,
   "pages": [
     {
       "type": "patchouli:spotlight",

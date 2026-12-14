@@ -2,7 +2,7 @@
   "name": "Phantom Voidmetal",
   "icon": "silentcrossroads:phantom_voidmetal_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 30,
+  "sortnum": 31,
   "pages": [
     {
       "type": "patchouli:spotlight",

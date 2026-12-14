@@ -2,7 +2,7 @@
   "name": "Stormcharged Steel",
   "icon": "silentcrossroads:stormcharged_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 13,
+  "sortnum": 14,
   "pages": [
     {
       "type": "patchouli:spotlight",

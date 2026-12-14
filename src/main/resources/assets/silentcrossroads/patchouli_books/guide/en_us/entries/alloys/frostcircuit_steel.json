@@ -2,12 +2,12 @@
   "name": "Frostcircuit Steel",
   "icon": "silentcrossroads:frostcircuit_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 70,
+  "sortnum": 71,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:frostcircuit_steel_ingot",
-      "text": "Made from Froststeel, Energized Steel and Charged Certus Quartz, with Snowball in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 652 durability, 3 attack, 11.5 mining speed, 18 armor."
+      "text": "Made from Froststeel, Energized Steel and Charged Certus Quartz, with Snowball in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 660 durability, 3 attack, 11.5 mining speed, 18 armor."
     },
     {
       "type": "patchouli:text",

@@ -15,6 +15,7 @@ import net.silentchaos512.gear.gear.part.PartInstance;
 import net.silentchaos512.gear.item.GearItemSet;
 import net.silentchaos512.gear.item.gear.GearArmorItem;
 import net.silentchaos512.gear.setup.GearItemSets;
+import net.silentchaos512.gear.setup.SgItems;
 import net.silentchaos512.gear.setup.SgRegistries;
 
 import java.util.ArrayList;
@@ -27,12 +28,15 @@ import java.util.Set;
  * Checks at server start, when the JVM runs with -Dsilentcrossroads.selftest=true (the CI server test does), that set
  * bonuses and combos really work: every alloy has a set bonus, every combo names traits that exist, a full set of
  * Arcane Conduit armor is recognised (and its worn colour is the alloy's flow, so the armor mixin is applied), the set
- * bonus switches on with four pieces and off with three, and it really cuts magic damage. Anything wrong is logged as
+ * bonus switches on with four pieces and off with three, and it really cuts magic damage; and a full set coated
+ * with one Malum spirit adds that coating set's bonus. Anything wrong is logged as
  * an error, which fails the CI run.
  */
 public final class BonusCheck {
     /** Thaumium (Arcane I) + Energized Steel (Charged I): iron tier, 10% less magic damage and Speed. */
     private static final String ALLOY = "arcane_conduit";
+    /** A coating set (BonusData.COAT_SETS): Regeneration at low health and more damage to undead. */
+    private static final String COAT = "sacred_spirit";
 
     /** The damage the test zombie is about to take, read after every other handler (armor comes later). */
     private static volatile Zombie target;
@@ -117,6 +121,36 @@ public final class BonusCheck {
 
         zombie.setItemSlot(EquipmentSlot.HEAD, ItemStack.EMPTY);
         if (BonusEngine.activeCount(zombie) != 0) problems.add("three pieces still give the set bonus");
+
+        // coating sets: the same plates with a Sacred Spirit coating on every piece add that coating's bonus
+        for (String coat : BonusData.COAT_SETS.keySet()) {
+            if (SgRegistries.MATERIAL.get(SilentCrossroads.id(coat)) == null) problems.add("coating set " + coat + ": no such material");
+        }
+        ResourceLocation coatId = SilentCrossroads.id(COAT);
+        if (SgRegistries.MATERIAL.get(coatId) != null) {
+            MaterialInstance coatMaterial = MaterialInstance.of(DataResource.material(coatId));
+            for (int i = 0; i < 4; i++) {
+                PartInstance plates = PartInstance.from(sets.get(i).mainPart().create(material, 1));
+                PartInstance coating = PartInstance.from(SgItems.COATING.get().create(coatMaterial, 1));
+                if (plates == null || coating == null) {
+                    problems.add("couldn't make " + COAT + " coated armor");
+                    break;
+                }
+                ItemStack piece = sets.get(i).gearItem().construct(List.of(plates, coating));
+                if (!COAT.equals(AlloyGear.coatingMaterial(piece))) {
+                    problems.add(sets.get(i).name() + " coated with " + COAT + " isn't recognised as that coating");
+                }
+                zombie.setItemSlot(slots[i], piece);
+            }
+            int coatExpected = expected + BonusData.COAT_SETS.get(COAT).size();
+            int coatOn = BonusEngine.activeCount(zombie);
+            if (coatOn != coatExpected) {
+                problems.add("a full " + COAT + " coated set turns on " + coatOn + " bonuses, not " + coatExpected);
+            } else {
+                SilentCrossroads.LOGGER.info("[bonus check] a full {} coated set adds its {} bonuses", COAT,
+                        BonusData.COAT_SETS.get(COAT).size());
+            }
+        }
         zombie.discard();
     }
 }

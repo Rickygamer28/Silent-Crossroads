@@ -2,7 +2,7 @@
   "name": "Wyrmflame Draconium",
   "icon": "silentcrossroads:wyrmflame_draconium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 91,
+  "sortnum": 92,
   "pages": [
     {
       "type": "patchouli:spotlight",

@@ -254,4 +254,23 @@ public final class BonusData {
                     List.of(new Bonus(Bonus.Kind.REFLECT, 0.2f, 0.0f, 0, "", 0, ""))),
             new Combo("null_field", ResourceLocation.parse("silentgear:void_ward"), ResourceLocation.parse("silentgear:refractive"), true,
                     List.of(new Bonus(Bonus.Kind.REDUCE, 0.3f, 0.0f, 0, "", 0, "magic"))));
+
+    /** Four armor pieces coated with the same material (a Malum spirit or a Thaumaturge primal crystal), by id. */
+    public static final Map<String, List<Bonus>> COAT_SETS = Map.ofEntries(
+            Map.entry("sacred_spirit", List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:regeneration", 0, "low_health"), new Bonus(Bonus.Kind.DAMAGE, 0.1f, 0.0f, 0, "", 0, "undead"))),
+            Map.entry("wicked_spirit", List.of(new Bonus(Bonus.Kind.ATTACKER_EFFECT, 0.0f, 1.0f, 3, "minecraft:weakness", 0, ""), new Bonus(Bonus.Kind.LIFESTEAL, 0.05f, 0.0f, 0, "", 0, ""))),
+            Map.entry("arcane_spirit", List.of(new Bonus(Bonus.Kind.REDUCE, 0.1f, 0.0f, 0, "", 0, "magic"), new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:luck", 0, ""))),
+            Map.entry("eldritch_spirit", List.of(new Bonus(Bonus.Kind.DAMAGE, 0.08f, 0.0f, 0, "", 0, ""), new Bonus(Bonus.Kind.CRIT, 0.5f, 0.1f, 0, "", 0, ""))),
+            Map.entry("aqueous_spirit", List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:water_breathing", 0, "in_water"), new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:dolphins_grace", 0, "in_water"))),
+            Map.entry("aerial_spirit", List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:speed", 0, ""), new Bonus(Bonus.Kind.REDUCE, 0.5f, 0.0f, 0, "", 0, "fall"))),
+            Map.entry("earthen_spirit", List.of(new Bonus(Bonus.Kind.REDUCE, 0.08f, 0.0f, 0, "", 0, ""), new Bonus(Bonus.Kind.REDUCE, 0.3f, 0.0f, 0, "", 0, "explosion"))),
+            Map.entry("infernal_spirit", List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:fire_resistance", 0, ""), new Bonus(Bonus.Kind.IGNITE_ATTACKER, 0.0f, 0.0f, 4, "", 0, ""))),
+            Map.entry("umbral_spirit", List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:night_vision", 0, ""), new Bonus(Bonus.Kind.DODGE, 0.0f, 0.08f, 0, "", 0, ""))),
+            Map.entry("aer_vis_crystal", List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:jump_boost", 0, ""), new Bonus(Bonus.Kind.REDUCE, 0.5f, 0.0f, 0, "", 0, "fall"))),
+            Map.entry("aqua_vis_crystal", List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:conduit_power", 0, "in_water"))),
+            Map.entry("ignis_vis_crystal", List.of(new Bonus(Bonus.Kind.REDUCE, 0.3f, 0.0f, 0, "", 0, "fire"), new Bonus(Bonus.Kind.IGNITE_ATTACKER, 0.0f, 0.0f, 4, "", 0, ""))),
+            Map.entry("ordo_vis_crystal", List.of(new Bonus(Bonus.Kind.REDUCE, 0.1f, 0.0f, 0, "", 0, ""), new Bonus(Bonus.Kind.SOAK, 0.5f, 0.0f, 30, "", 0, ""))),
+            Map.entry("perditio_vis_crystal", List.of(new Bonus(Bonus.Kind.ATTACKER_EFFECT, 0.0f, 1.0f, 3, "minecraft:wither", 0, ""), new Bonus(Bonus.Kind.DAMAGE, 0.05f, 0.0f, 0, "", 0, ""))),
+            Map.entry("terra_vis_crystal", List.of(new Bonus(Bonus.Kind.REDUCE, 0.06f, 0.0f, 0, "", 0, ""), new Bonus(Bonus.Kind.REPAIR, 1.0f, 0.0f, 10, "", 0, ""))),
+            Map.entry("vitium_vis_crystal", List.of(new Bonus(Bonus.Kind.DAMAGE, 0.15f, 0.0f, 0, "", 0, ""), new Bonus(Bonus.Kind.RANDOM_ATTACKER_EFFECT, 0.0f, 0.2f, 4, "", 0, ""), new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:unluck", 0, ""))));
 }

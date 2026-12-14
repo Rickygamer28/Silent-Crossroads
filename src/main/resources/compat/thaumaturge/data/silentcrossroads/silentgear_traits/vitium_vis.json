@@ -1,0 +1,44 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.vitium_vis.desc"
+  },
+  "effects": [
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "operation": "add_value",
+            "values": [
+              1.0,
+              2.0,
+              3.0
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    },
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.luck",
+            "operation": "add_value",
+            "values": [
+              -1.0,
+              -2.0,
+              -3.0
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.vitium_vis"
+  }
+}

@@ -2,7 +2,7 @@
   "name": "Shadow Utherium",
   "icon": "silentcrossroads:shadow_utherium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 52,
+  "sortnum": 53,
   "pages": [
     {
       "type": "patchouli:spotlight",

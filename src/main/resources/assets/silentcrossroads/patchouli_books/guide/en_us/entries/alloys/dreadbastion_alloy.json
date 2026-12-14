@@ -2,7 +2,7 @@
   "name": "Dreadbastion Alloy",
   "icon": "silentcrossroads:dreadbastion_alloy_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 83,
+  "sortnum": 84,
   "pages": [
     {
       "type": "patchouli:spotlight",

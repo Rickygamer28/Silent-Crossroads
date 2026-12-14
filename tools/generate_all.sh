@@ -13,4 +13,5 @@ python3 guide.py
 python3 traits.py
 python3 bonuses.py      # alloy set bonuses and trait combos (BonusData.java, tooltip text)
 python3 foundry_all.py
+python3 extras.py       # second ingredients (MA gemstones, attuned crystals)
 python3 balance.py --report > /tmp/balance_report.txt

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/prosperity",
+    {
+      "id": "#c:gems/prosperity",
+      "required": false
+    }
+  ]
+}

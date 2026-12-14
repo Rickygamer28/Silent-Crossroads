@@ -2,7 +2,7 @@
   "name": "Neutronic Draconium",
   "icon": "silentcrossroads:neutronic_draconium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 100,
+  "sortnum": 101,
   "pages": [
     {
       "type": "patchouli:spotlight",

@@ -2,12 +2,12 @@
   "name": "Pulse Quartz Copper",
   "icon": "silentcrossroads:pulse_quartz_copper_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 75,
+  "sortnum": 76,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:pulse_quartz_copper_ingot",
-      "text": "Made from Quartz Enriched Copper, Pulsating Crystal and Time Crystal, with Comparator in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 603 durability, 3 attack, 12.5 mining speed, 16 armor."
+      "text": "Made from Quartz Enriched Copper, Pulsating Crystal and Time Crystal, with Comparator in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 610 durability, 3 attack, 12.5 mining speed, 16 armor."
     },
     {
       "type": "patchouli:text",

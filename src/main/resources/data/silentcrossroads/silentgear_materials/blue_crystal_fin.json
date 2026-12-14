@@ -1,0 +1,30 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/blue_crystal_fin"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF8BC3EF",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.blue_crystal_fin"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:fletching": {
+      "projectile_accuracy": 1.25,
+      "projectile_speed": 1.15
+    }
+  },
+  "type": "silentgear:simple"
+}

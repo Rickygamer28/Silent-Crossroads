@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:gems/celestial_crystal",
+    {
+      "id": "astralsorcery:attuned_celestial_crystal",
+      "required": false
+    }
+  ]
+}

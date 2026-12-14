@@ -2,7 +2,7 @@
   "name": "Sunforged Pyrium",
   "icon": "silentcrossroads:sunforged_pyrium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 18,
+  "sortnum": 19,
   "pages": [
     {
       "type": "patchouli:spotlight",

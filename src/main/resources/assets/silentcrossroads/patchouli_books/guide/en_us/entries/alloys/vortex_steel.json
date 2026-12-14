@@ -2,7 +2,7 @@
   "name": "Vortex Steel",
   "icon": "silentcrossroads:vortex_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 56,
+  "sortnum": 57,
   "pages": [
     {
       "type": "patchouli:spotlight",

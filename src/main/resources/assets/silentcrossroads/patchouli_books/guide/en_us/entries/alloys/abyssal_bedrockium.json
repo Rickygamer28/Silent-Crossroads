@@ -2,7 +2,7 @@
   "name": "Abyssal Bedrockium",
   "icon": "silentcrossroads:abyssal_bedrockium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 15,
+  "sortnum": 16,
   "pages": [
     {
       "type": "patchouli:spotlight",

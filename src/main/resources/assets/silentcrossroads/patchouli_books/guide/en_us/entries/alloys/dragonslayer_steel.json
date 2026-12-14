@@ -2,7 +2,7 @@
   "name": "Dragonslayer Steel",
   "icon": "silentcrossroads:dragonslayer_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 99,
+  "sortnum": 100,
   "pages": [
     {
       "type": "patchouli:spotlight",

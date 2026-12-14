@@ -8,7 +8,7 @@
     ],
     "gear_type_blacklist": [],
     "ingredient": {
-      "tag": "c:ingots/tertium"
+      "tag": "silentcrossroads:materials/tertium"
     },
     "part_substitutes": {}
   },

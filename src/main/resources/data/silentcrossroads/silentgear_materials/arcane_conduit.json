@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 634.0,
+      "durability": 642.0,
       "enchantment_value": 25.0,
       "harvest_speed": 11.0,
       "harvest_tier": {
@@ -63,6 +63,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:vis_weave"
         },
         {
           "conditions": [],

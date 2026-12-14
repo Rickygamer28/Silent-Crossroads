@@ -2,7 +2,7 @@
   "name": "Prescient Emerald",
   "icon": "silentcrossroads:prescient_emerald_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 64,
+  "sortnum": 65,
   "pages": [
     {
       "type": "patchouli:spotlight",

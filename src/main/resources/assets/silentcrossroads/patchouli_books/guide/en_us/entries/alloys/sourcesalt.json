@@ -2,12 +2,12 @@
   "name": "Sourcesalt",
   "icon": "silentcrossroads:sourcesalt_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 43,
+  "sortnum": 44,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:sourcesalt_ingot",
-      "text": "Made from Source Gem and Salis Metal, with Lapis Lazuli in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 586 durability, 3 attack, 8.5 mining speed, 17 armor."
+      "text": "Made from Source Gem and Salis Metal, with Lapis Lazuli in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 593 durability, 3 attack, 9 mining speed, 17 armor."
     },
     {
       "type": "patchouli:text",

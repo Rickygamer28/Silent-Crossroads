@@ -2,12 +2,12 @@
   "name": "Moonsilver",
   "icon": "silentcrossroads:moonsilver_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 40,
+  "sortnum": 41,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:moonsilver_ingot",
-      "text": "Made from Arcane Silver and Moonstone Shard, with Glow Ink Sac in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 569 durability, 3 attack, 11 mining speed, 17 armor."
+      "text": "Made from Arcane Silver and Moonstone Shard, with Glow Ink Sac in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 580 durability, 3 attack, 11 mining speed, 17 armor."
     },
     {
       "type": "patchouli:text",

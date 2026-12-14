@@ -2,12 +2,12 @@
   "name": "Dreamstar Zeiton",
   "icon": "silentcrossroads:dreamstar_zeiton_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 23,
+  "sortnum": 24,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:dreamstar_zeiton_ingot",
-      "text": "Made from Starmetal, Dream Metal and Zeiton, with Amethyst Shard in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1705 durability, 4.5 attack, 13 mining speed, 22 armor."
+      "text": "Made from Starmetal, Dream Metal and Zeiton, with Amethyst Shard in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1716 durability, 4.5 attack, 13 mining speed, 22 armor."
     },
     {
       "type": "patchouli:text",

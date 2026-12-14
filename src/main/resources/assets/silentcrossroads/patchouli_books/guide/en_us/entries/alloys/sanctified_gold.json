@@ -2,12 +2,12 @@
   "name": "Sanctified Gold",
   "icon": "silentcrossroads:sanctified_gold_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 7,
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:sanctified_gold_ingot",
-      "text": "Made from Hallowed Gold and Deorum, with Amethyst Shard in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 481 durability, 3 attack, 12 mining speed, 17 armor."
+      "text": "Made from Hallowed Gold and Deorum, with Amethyst Shard in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 497 durability, 3 attack, 12 mining speed, 17 armor."
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "companions:relic_gold",
+      "required": false
+    }
+  ]
+}

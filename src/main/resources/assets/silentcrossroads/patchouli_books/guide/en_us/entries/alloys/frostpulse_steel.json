@@ -2,7 +2,7 @@
   "name": "Frostpulse Steel",
   "icon": "silentcrossroads:frostpulse_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 38,
+  "sortnum": 39,
   "pages": [
     {
       "type": "patchouli:spotlight",

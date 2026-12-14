@@ -2,7 +2,7 @@
   "name": "Collapsar Steel",
   "icon": "silentcrossroads:collapsar_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 59,
+  "sortnum": 60,
   "pages": [
     {
       "type": "patchouli:spotlight",

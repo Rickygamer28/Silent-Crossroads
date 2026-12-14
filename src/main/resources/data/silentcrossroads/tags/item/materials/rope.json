@@ -6,10 +6,6 @@
       "required": false
     },
     {
-      "id": "create:rope",
-      "required": false
-    },
-    {
       "id": "quark:rope",
       "required": false
     }

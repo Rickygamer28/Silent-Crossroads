@@ -1,0 +1,30 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/wilden_wing"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF5A4632",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.wilden_wing"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:fletching": {
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.15
+    }
+  },
+  "type": "silentgear:simple"
+}

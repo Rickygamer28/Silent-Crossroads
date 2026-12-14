@@ -2,7 +2,7 @@
   "name": "Starborn Vibranium",
   "icon": "silentcrossroads:starborn_vibranium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 95,
+  "sortnum": 96,
   "pages": [
     {
       "type": "patchouli:spotlight",

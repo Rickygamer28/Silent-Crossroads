@@ -2,7 +2,7 @@
   "name": "Sherwood Steel",
   "icon": "silentcrossroads:sherwood_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 98,
+  "sortnum": 99,
   "pages": [
     {
       "type": "patchouli:spotlight",

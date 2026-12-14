@@ -2,7 +2,7 @@
   "name": "Building the Gear Forge",
   "icon": "silentcrossroads:gear_forge_controller",
   "category": "silentcrossroads:gear_forge",
-  "sortnum": 102,
+  "sortnum": 103,
   "pages": [
     {
       "type": "patchouli:text",

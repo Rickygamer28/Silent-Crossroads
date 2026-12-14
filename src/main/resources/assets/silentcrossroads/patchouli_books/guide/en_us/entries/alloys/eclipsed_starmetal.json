@@ -2,7 +2,7 @@
   "name": "Eclipsed Starmetal",
   "icon": "silentcrossroads:eclipsed_starmetal_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 14,
+  "sortnum": 15,
   "pages": [
     {
       "type": "patchouli:spotlight",

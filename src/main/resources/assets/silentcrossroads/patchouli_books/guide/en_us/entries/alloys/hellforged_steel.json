@@ -2,7 +2,7 @@
   "name": "Hellforged Steel",
   "icon": "silentcrossroads:hellforged_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 12,
+  "sortnum": 13,
   "pages": [
     {
       "type": "patchouli:spotlight",

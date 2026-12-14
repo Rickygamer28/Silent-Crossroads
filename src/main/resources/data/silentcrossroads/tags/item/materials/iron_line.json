@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tide:iron_line",
+      "required": false
+    }
+  ]
+}

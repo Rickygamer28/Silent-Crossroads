@@ -1,0 +1,36 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.sacred_spirit.desc"
+  },
+  "effects": [
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "malum:healing_received",
+            "operation": "add_multiplied_base",
+            "values": [
+              0.05,
+              0.1,
+              0.15
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    },
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "always"
+      },
+      "target_tag": "minecraft:undead",
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.sacred_spirit"
+  }
+}

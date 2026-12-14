@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "undergarden:goo_ball",
+      "required": false
+    }
+  ]
+}

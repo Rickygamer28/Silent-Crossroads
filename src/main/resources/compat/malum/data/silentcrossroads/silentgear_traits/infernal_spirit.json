@@ -1,0 +1,38 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.infernal_spirit.desc"
+  },
+  "effects": [
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.burning_time",
+            "operation": "add_multiplied_base",
+            "values": [
+              -0.2,
+              -0.4,
+              -0.6
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    },
+    {
+      "enchantments": {
+        "minecraft:fire_aspect": [
+          1,
+          1,
+          2
+        ]
+      },
+      "type": "silentgear:enchantment"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.infernal_spirit"
+  }
+}

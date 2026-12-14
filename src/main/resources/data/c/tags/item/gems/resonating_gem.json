@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "astralsorcery:resonating_gem",
+      "required": false
+    }
+  ]
+}

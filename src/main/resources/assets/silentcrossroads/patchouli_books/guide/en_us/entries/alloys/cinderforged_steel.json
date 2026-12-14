@@ -2,7 +2,7 @@
   "name": "Cinderforged Steel",
   "icon": "silentcrossroads:cinderforged_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 29,
+  "sortnum": 30,
   "pages": [
     {
       "type": "patchouli:spotlight",

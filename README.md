@@ -129,7 +129,7 @@ AE2 Certus, Charged Certus and Fluix, the six Ender IO crystals, Malum Cthonic G
 
 ### Handles, bindings, grips, fletchings, coatings and tips
 
-139 part-only materials from mod items (`tools/parts.py`): metal, wood and bone rods, strings, silks, ropes and vines, leathers, furs and magic fabrics, feathers, scales, shells and boss drops as coatings, teeth, claws and spikes as tips, and boss eyes, tears and cores as jewelry settings.
+272 part-only materials from mod items (`tools/parts.py`): metal, wood and bone rods, strings, silks, ropes and vines, leathers, furs and magic fabrics, feathers, scales, shells and boss drops as coatings, teeth, claws and spikes as tips, and boss eyes, tears and cores as jewelry settings.
 
 Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handles, its dragon scales (one coating per element: the fire, ice and lightning colours each protect armor against their own element and dragon's breath), Hydra and Sea Serpent Fangs, Dread Shards, Deathworm Chitin, Siren Tears and Cockatrice Eyes; Cataclysm's Essence of the Storm, Void Core, Lava Power Cell, Chitin Claw, Void Jaw, Blazing Bone, Dying Ember, Lacrima and Amethyst Crab Shell; and Twilight Forest's Fiery Blood, Fiery Tears, Exanimate Essence, Borer Essence and Knightmetal Shards.
 
@@ -138,6 +138,35 @@ Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handle
 - **Steel:** Silent Gear's own **Steel** material already takes Epic Knights' steel ingot (Epic Knights tags it `c:ingots/steel`), so Silent Crossroads doesn't add a second one: Epic Knights' steel makes Silent Gear Steel parts (iron tier, 500 durability, Malleable). With Productive Metalworks it already melts and casts back into Epic Knights' steel ingots, nuggets and plates (Productive Metalworks' own recipes), and Silent Crossroads links Steel to Molten Steel, so Steel parts cast and Steel goes into the Gear Forge.
 - **Steel Chainmail lining:** Epic Knights' Steel Chainmail is a Silent Gear armor **lining**: +0.5 armor toughness, +5 armor durability and **Chainmail** II (6% less damage from arrows and other projectiles, 4% less from melee hits).
 - **Steel alloys:** Templar Steel (with Malum's Hallowed Gold), Sherwood Steel (with Twilight Forest's Steeleaf) and Dragonslayer Steel (with Ice and Fire's Fire Dragonsteel). They carry **Armor Breaker** (more damage to well-armored targets, like Epic Knights' armor-piercing weapons) and steel brings the **Bulwark** half to their set bonuses. They're in the alloy table below.
+
+### 0.35: more pack items, Malum spirits and Thaumaturge primal crystals
+
+- **New metals and gems** (on the same stat ladder as every other metal, ranked inside their tier, with about as many traits as the rest of their tier): Undergarden **Rogdorium**, Companions **Relic Gold**, Immersive Engineering **HOP Graphite**, Malum **Blazing Quartz**, **Refined Soulstone** and **Brilliance**, Thaumaturge **Quicksilver**, Astral Sorcery **Resonating Gem**, Eidolon **Soul Shard**, Pastel **Bismuth Crystal**, Apotheosis **Luminous Crystal** and Powah **Uraninite**. Malum's gems carry Malum's attributes: Blazing Quartz has Infernal Spirit, Refined Soulstone has Soul Ward Halo and Brilliance has Earthen Resonance.
+- **Second ingredients:** Mystical Agriculture's gemstones make the material of their tier, like its ingots (Inferium Gemstone = Inferium), and Astral Sorcery's attuned crystals count as the plain Rock and Celestial Crystal.
+- **Plastic** rods also take Industrial Foregoing plastic, Mekanism HDPE sheets and rods, and plastic plates (Immersive Engineering duroplast).
+- **New parts:** Chaos Fragment and Antimatter coatings, Pewter Inlay coating, Ember Shard and Spikey Claws tips, Tide's fishing lines as a bow-string ladder (plain, copper, iron, golden, diamond), Twistytwig, Esoteric Spool (Soul Weave), Blank Thread (Mana Weave) and Warden Tendril bindings and strings, Tattered Cloth, Wicked Weave, Hogskin and Twilight Forest's tanned and treated leather grips and linings, Maze Slime and Goo linings (bouncy, +0.5 toughness), Wilden Wing and Blue Crystal Fin fletchings, a Fish Bone rod and a Lesser Soul Gem setting. Their stats follow the same stage steps as the other part materials (`tools/compat_035.py`).
+- **Vis Weave** (Thaumaturge's vis discount) is now on Thaumium and Void Metal too; the five alloys it pushed over their trait budget each dropped one flavor trait.
+- **Malum spirits and primal vis crystals:** all nine Malum spirits and Thaumaturge's seven primal crystals are materials. Silent Gear only has settings on rings, bracelets and necklaces, so each one is a jewelry **setting** and, for tools and armor, a **coating**. Each brings its own trait (Sacred: more healing and damage to undead; Wicked: weakens targets; Arcane: Arcane Resonance and Soul Ward; Eldritch: more spirits and scythe proficiency; Aqueous and Aqua: water; Aerial and Aer: speed, safe falls and jumps; Earthen: toughness and knockback resistance; Infernal and Ignis: burn less and set targets alight; Umbral: night vision and damage in the dark; Ordo: less damage and no Flux Taint; Perditio: withering hits; Terra: health and durability; Vitium: a lot more damage for less luck). Their coatings are a little weaker than other mid-game coatings, since the trait is the point.
+- **Coating sets:** four armor pieces coated with the same spirit or crystal get a bonus of their own, whatever the plates are made of (on top of any alloy set bonus). The armor tooltip shows it and how many pieces you wear. `set_bonuses` in the config turns these off too.
+
+| Coating | Full set |
+|---|---|
+| Sacred Spirit | Regeneration at low health; +10% damage to undead |
+| Wicked Spirit | Attackers are weakened; hits heal you for 5% of their damage |
+| Arcane Spirit | -10% magic damage; Luck |
+| Eldritch Spirit | +8% damage; 10% chance of +50% damage |
+| Aqueous Spirit | Water Breathing and Dolphin's Grace in water |
+| Aerial Spirit | Speed; -50% fall damage |
+| Earthen Spirit | -8% damage taken; -30% explosion damage |
+| Infernal Spirit | Fire Resistance; attackers catch fire |
+| Umbral Spirit | Night Vision; 8% chance to dodge a hit |
+| Aer Vis Crystal | Jump Boost; -50% fall damage |
+| Aqua Vis Crystal | Conduit Power in water |
+| Ignis Vis Crystal | -30% fire damage; attackers catch fire |
+| Ordo Vis Crystal | -10% damage taken; once every 30 s a hit is halved |
+| Perditio Vis Crystal | Attackers wither; +5% damage |
+| Terra Vis Crystal | -6% damage taken; each piece repairs 1 durability every 10 s |
+| Vitium Vis Crystal | +15% damage; attackers may get a random harmful effect; Bad Luck |
 
 ### Crossroads alloys
 

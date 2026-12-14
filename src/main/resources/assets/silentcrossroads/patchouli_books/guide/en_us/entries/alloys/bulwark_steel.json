@@ -2,7 +2,7 @@
   "name": "Bulwark Steel",
   "icon": "silentcrossroads:bulwark_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 76,
+  "sortnum": 77,
   "pages": [
     {
       "type": "patchouli:spotlight",

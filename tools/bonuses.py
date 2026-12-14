@@ -287,6 +287,46 @@ COMBOS = [
 # ---------------------------------------------------------------- building
 
 
+# Full armor sets whose four coatings are the same Malum spirit or Thaumaturge primal crystal (tools/compat_035.py):
+# coating material id -> (effects, tooltip text). Worked out like the alloy set bonuses (BonusEngine).
+COAT_SETS = {
+    "sacred_spirit": ([B("POTION", effect="minecraft:regeneration", filter="low_health"), B("DAMAGE", value=0.1, filter="undead")],
+                      "Regeneration at low health; +10% damage to undead"),
+    "wicked_spirit": ([B("ATTACKER_EFFECT", chance=1, seconds=3, effect="minecraft:weakness"), B("LIFESTEAL", value=0.05)],
+                      "Attackers are weakened; hits heal you for 5% of their damage"),
+    "arcane_spirit": ([B("REDUCE", value=0.1, filter="magic"), B("POTION", effect="minecraft:luck")],
+                      "-10% magic damage; Luck"),
+    "eldritch_spirit": ([B("DAMAGE", value=0.08), B("CRIT", value=0.5, chance=0.1)],
+                        "+8% damage; 10% chance of +50% damage"),
+    "aqueous_spirit": ([B("POTION", effect="minecraft:water_breathing", filter="in_water"),
+                        B("POTION", effect="minecraft:dolphins_grace", filter="in_water")],
+                       "Water Breathing and Dolphin's Grace in water"),
+    "aerial_spirit": ([B("POTION", effect="minecraft:speed"), B("REDUCE", value=0.5, filter="fall")],
+                      "Speed; -50% fall damage"),
+    "earthen_spirit": ([B("REDUCE", value=0.08), B("REDUCE", value=0.3, filter="explosion")],
+                       "-8% damage taken; -30% explosion damage"),
+    "infernal_spirit": ([B("POTION", effect="minecraft:fire_resistance"), B("IGNITE_ATTACKER", seconds=4)],
+                        "Fire Resistance; attackers catch fire"),
+    "umbral_spirit": ([B("POTION", effect="minecraft:night_vision"), B("DODGE", chance=0.08)],
+                      "Night Vision; 8% chance to dodge a hit"),
+    "aer_vis_crystal": ([B("POTION", effect="minecraft:jump_boost"), B("REDUCE", value=0.5, filter="fall")],
+                        "Jump Boost; -50% fall damage"),
+    "aqua_vis_crystal": ([B("POTION", effect="minecraft:conduit_power", filter="in_water")],
+                         "Conduit Power in water"),
+    "ignis_vis_crystal": ([B("REDUCE", value=0.3, filter="fire"), B("IGNITE_ATTACKER", seconds=4)],
+                          "-30% fire damage; attackers catch fire"),
+    "ordo_vis_crystal": ([B("REDUCE", value=0.1), B("SOAK", value=0.5, seconds=30)],
+                         "-10% damage taken; once every 30 s a hit is halved"),
+    "perditio_vis_crystal": ([B("ATTACKER_EFFECT", chance=1, seconds=3, effect="minecraft:wither"), B("DAMAGE", value=0.05)],
+                             "Attackers wither; +5% damage"),
+    "terra_vis_crystal": ([B("REDUCE", value=0.06), B("REPAIR", value=1, seconds=10)],
+                          "-6% damage taken; each piece repairs 1 durability every 10 s"),
+    "vitium_vis_crystal": ([B("DAMAGE", value=0.15), B("RANDOM_ATTACKER_EFFECT", chance=0.2, seconds=4),
+                            B("POTION", effect="minecraft:unluck")],
+                           "+15% damage; attackers may get a random harmful effect; Bad Luck"),
+}
+
+
 def tier_level(alloy_id):
     main = json.load(open(os.path.join(MATS, f"{alloy_id}.json")))["properties"]["silentgear:main"]
     hint = int(main["harvest_tier"]["level_hint"])
@@ -320,7 +360,7 @@ def trait_id(t):
 def main():
     lang_path = os.path.join(ROOT, f"assets/{NS}/lang/en_us.json")
     lang = json.load(open(lang_path))
-    for key in [k for k in lang if k.startswith(f"set.{NS}.") or k.startswith(f"combo.{NS}.")]:
+    for key in [k for k in lang if k.startswith(f"set.{NS}.") or k.startswith(f"combo.{NS}.") or k.startswith(f"coat.{NS}.")]:
         del lang[key]
     lang[f"set.{NS}.title"] = "Set bonus: %s Plate (%s/4)"
     lang[f"set.{NS}.half"] = "%s %s: %s"
@@ -336,6 +376,9 @@ def main():
         lang[f"set.{NS}.half.{h}"] = name
         for lvl in range(1, 6):
             lang[f"set.{NS}.half.{h}.{lvl}"] = fn(lvl)[1]
+    lang[f"coat.{NS}.title"] = "Coating set: %s (%s/4)"
+    for mid, (effects, desc) in COAT_SETS.items():
+        lang[f"coat.{NS}.{mid}"] = desc
     for cid, name, a, b, worn, effects, desc in COMBOS:
         lang[f"combo.{NS}.{cid}"] = name
         lang[f"combo.{NS}.{cid}.desc"] = desc
@@ -352,6 +395,9 @@ def main():
         f'            new Combo("{cid}", ResourceLocation.parse("{trait_id(a)}"), ResourceLocation.parse("{trait_id(b)}"), '
         f'{"true" if worn else "false"},\n                    List.of(' + ", ".join(java_bonus(x) for x in effects) + "))"
         for cid, name, a, b, worn, effects, desc in COMBOS)
+    coat_rows = ",\n".join(
+        f'            Map.entry("{mid}", List.of(' + ", ".join(java_bonus(x) for x in effects) + "))"
+        for mid, (effects, desc) in COAT_SETS.items())
     os.makedirs(os.path.dirname(JAVA), exist_ok=True)
     with open(JAVA, "w") as f:
         f.write(f"""package io.github.rickygamer28.silentcrossroads.bonus;
@@ -380,10 +426,14 @@ public final class BonusData {{
 
     public static final List<Combo> COMBOS = List.of(
 {combo_rows});
+
+    /** Four armor pieces coated with the same material (a Malum spirit or a Thaumaturge primal crystal), by id. */
+    public static final Map<String, List<Bonus>> COAT_SETS = Map.ofEntries(
+{coat_rows});
 }}
 """)
     halves_used = sorted({h for _, hs, _ in sets for h, _ in hs})
-    print(f"{len(sets)} set bonuses from {len(halves_used)} halves, {len(COMBOS)} combos")
+    print(f"{len(sets)} set bonuses from {len(halves_used)} halves, {len(COMBOS)} combos, {len(COAT_SETS)} coating sets")
 
 
 if __name__ == "__main__":

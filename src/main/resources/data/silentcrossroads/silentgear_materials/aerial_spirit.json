@@ -1,0 +1,66 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/aerial_spirit"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF4AE8D8",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.aerial_spirit"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.15
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 12.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:aerial_spirit"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:moonwalker"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:aerial_spirit"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:moonwalker"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

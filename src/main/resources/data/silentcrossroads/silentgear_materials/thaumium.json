@@ -67,6 +67,11 @@
         {
           "conditions": [],
           "level": 1,
+          "trait": "silentcrossroads:vis_weave"
+        },
+        {
+          "conditions": [],
+          "level": 1,
           "trait": "silentcrossroads:vis_attuned"
         }
       ]

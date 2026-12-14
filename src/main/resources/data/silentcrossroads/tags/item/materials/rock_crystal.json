@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:gems/rock_crystal",
+    {
+      "id": "astralsorcery:attuned_rock_crystal",
+      "required": false
+    }
+  ]
+}

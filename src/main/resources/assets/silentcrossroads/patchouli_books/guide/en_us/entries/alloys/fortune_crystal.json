@@ -2,12 +2,12 @@
   "name": "Fortune Crystal",
   "icon": "silentcrossroads:fortune_crystal_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 44,
+  "sortnum": 45,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:fortune_crystal_ingot",
-      "text": "Made from Prosperity and Rock Crystal, with Rabbit Foot in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 481 durability, 3 attack, 10.5 mining speed, 16 armor."
+      "text": "Made from Prosperity and Rock Crystal, with Rabbit Foot in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 497 durability, 3 attack, 10.5 mining speed, 16 armor."
     },
     {
       "type": "patchouli:text",

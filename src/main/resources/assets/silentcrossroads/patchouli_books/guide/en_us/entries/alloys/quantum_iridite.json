@@ -2,7 +2,7 @@
   "name": "Quantum Iridite",
   "icon": "silentcrossroads:quantum_iridite_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 79,
+  "sortnum": 80,
   "pages": [
     {
       "type": "patchouli:spotlight",

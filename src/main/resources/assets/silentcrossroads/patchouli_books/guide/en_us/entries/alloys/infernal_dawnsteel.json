@@ -2,7 +2,7 @@
   "name": "Infernal Dawnsteel",
   "icon": "silentcrossroads:infernal_dawnsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 80,
+  "sortnum": 81,
   "pages": [
     {
       "type": "patchouli:spotlight",

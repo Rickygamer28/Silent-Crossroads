@@ -24,10 +24,6 @@
     {
       "id": "antarchy:spiraling_vines",
       "required": false
-    },
-    {
-      "id": "allthemodium:ancient_cavevines",
-      "required": false
     }
   ]
 }

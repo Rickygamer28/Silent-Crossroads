@@ -2,7 +2,7 @@
   "name": "ReverieGear Weapons",
   "icon": "minecraft:trident",
   "category": "silentcrossroads:addons",
-  "sortnum": 107,
+  "sortnum": 108,
   "pages": [
     {
       "type": "patchouli:text",
