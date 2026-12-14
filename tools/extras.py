@@ -18,6 +18,10 @@ EXTRAS = {
     "celestial_crystal": ["astralsorcery:attuned_celestial_crystal"],
 }
 
+# items a material's usual tag also holds but that make another material (NeoForge tags can remove entries):
+# AE2 puts the charged crystal in c:gems/certus_quartz too, but it is the Charged Certus Quartz material
+REMOVE = {"certus_quartz": ["ae2:charged_certus_quartz_crystal"]}
+
 
 def write(path, obj):
     with open(path, "w") as f:
@@ -38,7 +42,7 @@ def tags():
 
 
 def main():
-    for mid, extra in EXTRAS.items():
+    for mid, extra in {**EXTRAS, **{m: [] for m in REMOVE if m not in EXTRAS}}.items():
         path = os.path.join(ROOT, f"data/{NS}/silentgear_materials/{mid}.json")
         mat = json.load(open(path))
         ing = mat["crafting"]["ingredient"]
@@ -48,10 +52,13 @@ def main():
         first = "#" + ing["tag"] if "tag" in ing else ing["item"]
         tag_path = os.path.join(ROOT, f"data/{NS}/tags/item/materials/{mid}.json")
         os.makedirs(os.path.dirname(tag_path), exist_ok=True)
-        write(tag_path, {"replace": False, "values": [first] + [{"id": i, "required": False} for i in extra]})
+        tag = {"replace": False, "values": [first] + [{"id": i, "required": False} for i in extra]}
+        if mid in REMOVE:
+            tag["remove"] = [{"id": i, "required": False} for i in REMOVE[mid]]
+        write(tag_path, tag)
         mat["crafting"]["ingredient"] = {"tag": own}
         write(path, mat)
-    print(len(EXTRAS), "materials with extra ingredients;", tags(), "tags for other mods")
+    print(len(EXTRAS), "materials with extra ingredients,", len(REMOVE), "narrowed;", tags(), "tags for other mods")
 
 
 main()

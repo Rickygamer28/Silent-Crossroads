@@ -4,10 +4,6 @@
     {
       "id": "powah:crystal_blazing",
       "required": false
-    },
-    {
-      "id": "powah:blazing_crystal",
-      "required": false
     }
   ]
 }

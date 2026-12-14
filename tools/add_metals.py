@@ -281,9 +281,9 @@ MATERIALS = {
 GEM_TAGS = {
     "gems/celestigem": ["justdirethings:celestigem"],
     "gems/time_crystal": ["justdirethings:time_crystal"],
-    "gems/blazing_crystal": ["powah:crystal_blazing", "powah:blazing_crystal"],
-    "gems/niotic_crystal": ["powah:crystal_niotic", "powah:niotic_crystal"],
-    "gems/spirited_crystal": ["powah:crystal_spirited", "powah:spirited_crystal"],
+    "gems/blazing_crystal": ["powah:crystal_blazing"],
+    "gems/niotic_crystal": ["powah:crystal_niotic"],
+    "gems/spirited_crystal": ["powah:crystal_spirited"],
     "gems/nitro_crystal": ["powah:crystal_nitro"],
     "ingots/bedrockium": ["excessive_utilities:bedrockium_ingot"],
     "gems/zanite": ["aether:zanite_gemstone"],
