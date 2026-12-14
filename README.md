@@ -129,7 +129,7 @@ AE2 Certus, Charged Certus and Fluix, the six Ender IO crystals, Malum Cthonic G
 
 ### Handles, bindings, grips, fletchings, coatings and tips
 
-272 part-only materials from mod items (`tools/parts.py`): metal, wood and bone rods, strings, silks, ropes and vines, leathers, furs and magic fabrics, feathers, scales, shells and boss drops as coatings, teeth, claws and spikes as tips, and boss eyes, tears and cores as jewelry settings.
+311 part-only materials from mod items (`tools/parts.py`): metal, wood and bone rods, strings, silks, ropes and vines, leathers, furs and magic fabrics, feathers, scales, shells and boss drops as coatings, teeth, claws and spikes as tips, and boss eyes, tears and cores as jewelry settings.
 
 Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handles, its dragon scales (one coating per element: the fire, ice and lightning colours each protect armor against their own element and dragon's breath), Hydra and Sea Serpent Fangs, Dread Shards, Deathworm Chitin, Siren Tears and Cockatrice Eyes; Cataclysm's Essence of the Storm, Void Core, Lava Power Cell, Chitin Claw, Void Jaw, Blazing Bone, Dying Ember, Lacrima and Amethyst Crab Shell; and Twilight Forest's Fiery Blood, Fiery Tears, Exanimate Essence, Borer Essence and Knightmetal Shards.
 
