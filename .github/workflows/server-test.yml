@@ -58,7 +58,7 @@ jobs:
             modrinth epic-knights-shields-armor-and-weapons ""
             modrinth architectury-api ""
             modrinth cloth-config ""
-            modrinth the-twilight-forest ""
+            get the-twilight-forest 227639 6472889   # 4.7.3196 for 1.21.1
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
             get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
           fi
