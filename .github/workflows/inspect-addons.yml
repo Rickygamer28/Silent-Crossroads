@@ -10,13 +10,46 @@ jobs:
         with: {distribution: temurin, java-version: 21}
       - name: Dump
         run: |
-          curl -fsSL -o pmw.jar "https://www.cursemaven.com/curse/maven/productive-metalworks-1184570/7884786/productive-metalworks-1184570-7884786.jar"
-          curl -fsSL -o sgm.jar "https://www.cursemaven.com/curse/maven/silent-gear-metalworks-1199188/7897500/silent-gear-metalworks-1199188-7897500.jar"
-          mkdir pmw sgm; (cd pmw && unzip -q ../pmw.jar); (cd sgm && unzip -q ../sgm.jar)
-          echo "##### pmw melting steel"; cat pmw/data/productivemetalworks/recipe/melting/ingots/steel.json; echo
-          echo "##### pmw casting recipes (names)"; find pmw/data -path "*recipe/casting*" | sed 's|.*/recipe/||' | sort | head -60
-          echo "##### pmw fluids mentioning steel"; grep -rhoi '"[^"]*steel[^"]*"' pmw/assets/*/lang/en_us.json | sort -u
-          echo "##### pmw java classes with Fluid in name"; find pmw -name "*.class" | grep -iE "fluid|Fluids|Registry" | head -20
-          echo "##### pmw fluid registration strings containing steel"; for c in $(find pmw -name "*.class" | grep -iE "fluid" ); do strings "$c" | grep -i "steel" | sed "s|^|$c: |"; done | head
-          echo "##### a casting recipe sample"; f=$(find pmw/data -path "*recipe/casting*" -name "*.json" | head -1); echo $f; cat $f
-          echo "##### sgm: steel and generic casting"; grep -rli steel sgm/data sgm/assets 2>/dev/null | head; find sgm/data -name "*.json" | head -30
+          mr() { curl -fsSL "https://api.modrinth.com/v2/project/$1/version?loaders=%5B%22neoforge%22%5D&game_versions=%5B%221.21.1%22%5D" | python3 -c "import json,sys; print(json.load(sys.stdin)[0]['files'][0]['url'])"; }
+          curl -fsSL -o ek.jar "$(mr epic-knights-shields-armor-and-weapons)"
+          mkdir ek; (cd ek && unzip -q ../ek.jar 'assets/magistuarmory/textures/item/*')
+          python3 - <<'PY'
+          import zlib, struct
+          def png(path):
+              b = open(path, "rb").read(); pos = 8; chunks = {}; idat = b""
+              while pos < len(b):
+                  n, t = struct.unpack(">I4s", b[pos:pos+8]); data = b[pos+8:pos+8+n]; pos += 12 + n
+                  if t == b"IHDR": w, h, depth, ctype = struct.unpack(">IIBB", data[:10])
+                  elif t == b"PLTE": pal = [data[i:i+3] for i in range(0, len(data), 3)]
+                  elif t == b"tRNS": trns = data
+                  elif t == b"IDAT": idat += data
+              raw = zlib.decompress(idat); bpp = {6: 4, 2: 3, 3: 1, 4: 2, 0: 1}[ctype]
+              stride = w * bpp; rows = []; prev = bytearray(stride); i = 0
+              for y in range(h):
+                  f = raw[i]; line = bytearray(raw[i+1:i+1+stride]); i += 1 + stride
+                  for x in range(stride):
+                      a = line[x-bpp] if x >= bpp else 0; up = prev[x]; c = prev[x-bpp] if x >= bpp else 0
+                      if f == 1: line[x] = (line[x] + a) & 255
+                      elif f == 2: line[x] = (line[x] + up) & 255
+                      elif f == 3: line[x] = (line[x] + (a + up) // 2) & 255
+                      elif f == 4:
+                          p = a + up - c; pa, pb, pc = abs(p-a), abs(p-up), abs(p-c)
+                          line[x] = (line[x] + (a if pa <= pb and pa <= pc else up if pb <= pc else c)) & 255
+                  rows.append(line); prev = line
+              px = []
+              for line in rows:
+                  for x in range(w):
+                      if ctype == 6: r, g, bb, al = line[x*4:x*4+4]
+                      elif ctype == 2: r, g, bb = line[x*3:x*3+3]; al = 255
+                      elif ctype == 3:
+                          k = line[x]; r, g, bb = pal[k]; al = trns[k] if 'trns' in dir() and k < len(trns) else 255
+                      else: continue
+                      if al > 0: px.append((r, g, bb))
+              return px
+          for n in ("steel_ingot", "steel_chainmail", "steel_plate"):
+              px = png(f"ek/assets/magistuarmory/textures/item/{n}.png")
+              cs = {}
+              for p in px: cs[p] = cs.get(p, 0) + 1
+              lum = lambda c: 0.299*c[0] + 0.587*c[1] + 0.114*c[2]
+              print(n, len(px), "pixels:", " ".join(f"{'%02X%02X%02X' % c}x{k}" for c, k in sorted(cs.items(), key=lambda t: lum(t[0]))))
+          PY
