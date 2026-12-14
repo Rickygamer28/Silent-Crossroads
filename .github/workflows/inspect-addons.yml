@@ -10,14 +10,28 @@ jobs:
         with: {distribution: temurin, java-version: 21}
       - name: Dump
         run: |
-          curl -fsSL -o rg.jar "https://www.cursemaven.com/curse/maven/reveriegear-1541739/10104287/reveriegear-1541739-10104287.jar"
-          curl -fsSL -o fx.jar "https://www.cursemaven.com/curse/maven/reverie-gear-fixes-1819379/9884026/reverie-gear-fixes-1819379-9884026.jar"
-          mkdir rg fx; (cd rg && unzip -q ../rg.jar 'com/*'); (cd fx && unzip -q ../fx.jar 'com/*' 'assets/*/lang/en_us.json')
-          G=com.drowningfish233.reveriegear.item.gear
-          for c in RFGearModePickaxe 'RFGearModePickaxe$MiningMode' RFGearLungeSpearItem RFGearGaleSpinner; do
-            echo "##### $c"; javap -p -c -cp rg "$G.$c" | grep -vE "^\s+[0-9]+: (aload|astore|iload|istore|dup|pop|return|areturn|ireturn|fload|fstore|dload|dstore|i2f|f2d|d2f|iconst|fconst|dconst|ifeq|ifne|goto|if_|checkcast|new|ifnull|ifnonnull|athrow|arraylength|aaload|iinc|fmul|dmul|fadd|dadd|fsub|dsub|fdiv|ddiv|imul|iadd|isub|dcmp|fcmp|l2i|i2d|d2i)" | head -260
+          mr() { curl -fsSL "https://api.modrinth.com/v2/project/$1/version?loaders=%5B%22neoforge%22%5D&game_versions=%5B%221.21.1%22%5D" \
+            | python3 -c "import json,sys; v=json.load(sys.stdin)[0]; print(v['version_number'], v['files'][0]['url'], file=sys.stderr); print(v['files'][0]['url'])"; }
+          curl -fsSL -o ek.jar "$(mr epic-knights-shields-armor-and-weapons)"
+          curl -fsSL -o pmw.jar "https://www.cursemaven.com/curse/maven/productive-metalworks-1184570/7884786/productive-metalworks-1184570-7884786.jar"
+          mkdir ek pmw; (cd ek && unzip -q ../ek.jar); (cd pmw && unzip -q ../pmw.jar 'data/*' 'assets/*/lang/*' || true)
+          echo "##### mods.toml"; cat ek/META-INF/neoforge.mods.toml | grep -E "modId|version|displayName" | head
+          echo "##### namespaces"; ls ek/data ek/assets
+          echo "##### lang: materials and crafting items"
+          python3 - <<'PY'
+          import json, glob
+          for f in glob.glob("ek/assets/*/lang/en_us.json"):
+              d = json.load(open(f))
+              print(f, len(d), "keys")
+              for k, v in sorted(d.items()):
+                  if k.startswith("item.") and any(w in k for w in ("steel", "chain", "ring", "plate", "lacquer", "hilt", "ingot", "nugget", "leather_strip", "pole")) and not any(w in k for w in ("helmet", "chestplate", "leggings", "boots", "armet", "barbute", "sallet", "bascinet")):
+                      print("  ", k, "=", v)
+          PY
+          echo "##### every item tag file that mentions steel, chainmail or plate (and all c: tags)"
+          for f in $(find ek/data -path "*tags/item*" -name "*.json"); do
+            if grep -qiE "steel|chain|plate|ring" "$f" || echo "$f" | grep -q "data/c/"; then echo "== $f"; tr -d '\n ' < "$f" | head -c 1500; echo; fi
           done
-          echo "##### wide"; javap -p -c -cp rg com.drowningfish233.reveriegear.registry.RFItems | grep -n -B2 -A8 "wide_excavator" | head -40
-          echo "##### mixins"
-          for f in $(cd fx && find com -path "*mixin*" -name "*.class"); do c=$(echo ${f%.class} | tr / .); echo "=== $c"; javap -v -p -cp fx "$c" | grep -E "^  (public|private|protected|static).*\(|RuntimeVisible|Lorg/spongepowered|= class|com/drowningfish|net/silentchaos|utf8 .*(Lcom/drown|Lnet/silent|method|target)" | head -30; done
-          echo "##### lang"; cat fx/assets/*/lang/en_us.json
+          echo "##### steel recipes"
+          for f in $(grep -rlE '"magistuarmory:steel_ingot"|"magistuarmory:steel_chainmail"' ek/data --include=*.json | grep recipe | head -12); do echo "== $f"; tr -d '\n ' < "$f" | head -c 700; echo; done
+          echo "##### textures"; find ek/assets -path "*textures/item*" | grep -iE "steel_ingot|steel_nugget|steel_chainmail|steel_plate|steel_ring|lacquer" 
+          echo "##### PMW: steel anywhere"; grep -rliE "steel" pmw/data | head -20; grep -h -o '"[^"]*steel[^"]*"' pmw/assets/*/lang/en_us.json | sort -u | head
