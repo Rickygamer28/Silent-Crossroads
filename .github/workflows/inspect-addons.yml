@@ -10,46 +10,9 @@ jobs:
         with: {distribution: temurin, java-version: 21}
       - name: Dump
         run: |
-          mr() { curl -fsSL "https://api.modrinth.com/v2/project/$1/version?loaders=%5B%22neoforge%22%5D&game_versions=%5B%221.21.1%22%5D" | python3 -c "import json,sys; print(json.load(sys.stdin)[0]['files'][0]['url'])"; }
-          curl -fsSL -o ek.jar "$(mr epic-knights-shields-armor-and-weapons)"
-          mkdir ek; (cd ek && unzip -q ../ek.jar 'assets/magistuarmory/textures/item/*')
-          python3 - <<'PY'
-          import zlib, struct
-          def png(path):
-              b = open(path, "rb").read(); pos = 8; chunks = {}; idat = b""
-              while pos < len(b):
-                  n, t = struct.unpack(">I4s", b[pos:pos+8]); data = b[pos+8:pos+8+n]; pos += 12 + n
-                  if t == b"IHDR": w, h, depth, ctype = struct.unpack(">IIBB", data[:10])
-                  elif t == b"PLTE": pal = [data[i:i+3] for i in range(0, len(data), 3)]
-                  elif t == b"tRNS": trns = data
-                  elif t == b"IDAT": idat += data
-              raw = zlib.decompress(idat); bpp = {6: 4, 2: 3, 3: 1, 4: 2, 0: 1}[ctype]
-              stride = w * bpp; rows = []; prev = bytearray(stride); i = 0
-              for y in range(h):
-                  f = raw[i]; line = bytearray(raw[i+1:i+1+stride]); i += 1 + stride
-                  for x in range(stride):
-                      a = line[x-bpp] if x >= bpp else 0; up = prev[x]; c = prev[x-bpp] if x >= bpp else 0
-                      if f == 1: line[x] = (line[x] + a) & 255
-                      elif f == 2: line[x] = (line[x] + up) & 255
-                      elif f == 3: line[x] = (line[x] + (a + up) // 2) & 255
-                      elif f == 4:
-                          p = a + up - c; pa, pb, pc = abs(p-a), abs(p-up), abs(p-c)
-                          line[x] = (line[x] + (a if pa <= pb and pa <= pc else up if pb <= pc else c)) & 255
-                  rows.append(line); prev = line
-              px = []
-              for line in rows:
-                  for x in range(w):
-                      if ctype == 6: r, g, bb, al = line[x*4:x*4+4]
-                      elif ctype == 2: r, g, bb = line[x*3:x*3+3]; al = 255
-                      elif ctype == 3:
-                          k = line[x]; r, g, bb = pal[k]; al = trns[k] if 'trns' in dir() and k < len(trns) else 255
-                      else: continue
-                      if al > 0: px.append((r, g, bb))
-              return px
-          for n in ("steel_ingot", "steel_chainmail", "steel_plate"):
-              px = png(f"ek/assets/magistuarmory/textures/item/{n}.png")
-              cs = {}
-              for p in px: cs[p] = cs.get(p, 0) + 1
-              lum = lambda c: 0.299*c[0] + 0.587*c[1] + 0.114*c[2]
-              print(n, len(px), "pixels:", " ".join(f"{'%02X%02X%02X' % c}x{k}" for c, k in sorted(cs.items(), key=lambda t: lum(t[0]))))
-          PY
+          curl -fsSL -o pmw.jar "https://www.cursemaven.com/curse/maven/productive-metalworks-1184570/7884786/productive-metalworks-1184570-7884786.jar"
+          mkdir pmw; (cd pmw && unzip -q ../pmw.jar 'assets/*/lang/en_us.json' 'data/productivemetalworks/recipe/casting/cast/*' 'data/productivemetalworks/recipe/melting/plates/steel.json' 'data/productivemetalworks/recipe/casting/create_ironworks/steel_sheet.json')
+          echo "##### cast items"; grep -o '"item.productivemetalworks.[a-z_]*cast[a-z_]*"[^,]*' pmw/assets/productivemetalworks/lang/en_us.json
+          echo "##### plates cast recipe"; cat pmw/data/productivemetalworks/recipe/casting/cast/plates.json
+          echo "##### plate melting"; cat pmw/data/productivemetalworks/recipe/melting/plates/steel.json
+          echo "##### create ironworks steel sheet casting"; cat pmw/data/productivemetalworks/recipe/casting/create_ironworks/steel_sheet.json
