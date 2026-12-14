@@ -5,18 +5,33 @@
   },
   "effects": [
     {
-      "amplifier": 0,
-      "condition": {
-        "kind": "night"
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.armor",
+            "operation": "add_value",
+            "values": [
+              1.0,
+              2.0,
+              3.0
+            ]
+          }
+        ]
       },
-      "effect": "minecraft:resistance",
-      "scale_amplifier": false,
-      "type": "silentcrossroads:conditional_wielder_effect"
+      "type": "silentgear:attribute"
     },
     {
       "dodge_chance_per_level": 0.0,
       "reduction_per_level": 0.02,
       "type": "silentcrossroads:damage_reduction"
+    },
+    {
+      "amount": 1,
+      "condition": {
+        "kind": "night"
+      },
+      "interval_ticks": 400,
+      "type": "silentcrossroads:conditional_repair"
     }
   ],
   "max_level": 3,

@@ -11,9 +11,9 @@
             "attribute": "minecraft:generic.max_health",
             "operation": "add_value",
             "values": [
+              0.5,
               1.0,
-              2.0,
-              3.0
+              1.5
             ]
           }
         ]
