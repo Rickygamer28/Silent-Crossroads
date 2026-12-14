@@ -11,8 +11,6 @@ jobs:
       - name: Dump
         run: |
           curl -fsSL -o pmw.jar "https://www.cursemaven.com/curse/maven/productive-metalworks-1184570/7884786/productive-metalworks-1184570-7884786.jar"
-          mkdir pmw; (cd pmw && unzip -q ../pmw.jar 'assets/*/lang/en_us.json' 'data/productivemetalworks/recipe/casting/cast/*' 'data/productivemetalworks/recipe/melting/plates/steel.json' 'data/productivemetalworks/recipe/casting/create_ironworks/steel_sheet.json')
-          echo "##### cast items"; grep -o '"item.productivemetalworks.[a-z_]*cast[a-z_]*"[^,]*' pmw/assets/productivemetalworks/lang/en_us.json
-          echo "##### plates cast recipe"; cat pmw/data/productivemetalworks/recipe/casting/cast/plates.json
-          echo "##### plate melting"; cat pmw/data/productivemetalworks/recipe/melting/plates/steel.json
-          echo "##### create ironworks steel sheet casting"; cat pmw/data/productivemetalworks/recipe/casting/create_ironworks/steel_sheet.json
+          mkdir pmw; (cd pmw && unzip -q ../pmw.jar 'data/*')
+          echo "##### casting recipes that use molten steel"
+          for f in $(grep -rlE 'molten_steel' pmw/data --include=*.json | grep "/casting/"); do printf "%s  " "${f#pmw/data/productivemetalworks/recipe/}"; python3 -c "import json,sys; d=json.load(open('$f')); print(d.get('neoforge:conditions'), d['cast'], d['result']['id'])"; done
