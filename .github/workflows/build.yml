@@ -23,6 +23,14 @@ jobs:
       - name: Build
         run: gradle build --stacktrace
 
+      - name: Check jar contents
+        run: |
+          JAR=$(ls build/libs/silentcrossroads-*.jar | grep -v -E 'sources|javadoc' | head -1)
+          echo "Checking $JAR"
+          for f in META-INF/THIRD_PARTY_NOTICES.md silentcrossroads_logo.png META-INF/neoforge.mods.toml; do
+            unzip -l "$JAR" | grep -q " $f$" && echo "ok: $f" || { echo "missing from jar: $f"; exit 1; }
+          done
+
       - name: Upload jar
         uses: actions/upload-artifact@v4
         with:
