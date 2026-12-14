@@ -12,6 +12,7 @@ import net.neoforged.neoforge.event.server.ServerStartedEvent;
 import net.silentchaos512.gear.api.material.Material;
 import net.silentchaos512.gear.api.part.PartType;
 import net.silentchaos512.gear.gear.material.MaterialInstance;
+import net.silentchaos512.gear.gear.part.PartInstance;
 import net.silentchaos512.gear.setup.SgRegistries;
 
 import java.util.ArrayList;
@@ -52,6 +53,8 @@ public final class CraftingCheck {
                 Optional<Ingredient> sub = material.getPartSubstitute(partType);
                 if (sub.isEmpty()) continue;
                 for (ItemStack stack : sub.get().getItems()) {
+                    // an empty tag shows as a barrier: that substitute's mod isn't installed
+                    if (stack.is(Items.BARRIER)) continue;
                     checked++;
                     MaterialInstance mat = MaterialInstance.from(stack);
                     if (mat != null && SilentCrossroads.MOD_ID.equals(mat.getId().getNamespace())) {
@@ -75,6 +78,30 @@ public final class CraftingCheck {
         boolean crafted = server.getRecipeManager().getRecipesFor(RecipeType.CRAFTING, input, server.overworld()).stream()
                 .map(h -> h.value().assemble(input, server.registryAccess()))
                 .anyMatch(out -> !out.isEmpty() && pickaxe.equals(BuiltInRegistries.ITEM.getKey(out.getItem())));
-        if (!crafted) problems.add("iron pickaxe (blueprint + 3 iron ingots + vanilla stick) does not craft");
+        if (!crafted) {
+            problems.add("iron pickaxe (blueprint + 3 iron ingots + vanilla stick) does not craft");
+            ItemStack stick = new ItemStack(Items.STICK);
+            ItemStack iron = new ItemStack(Items.IRON_INGOT);
+            MaterialInstance stickMat = MaterialInstance.from(stick);
+            MaterialInstance ironMat = MaterialInstance.from(iron);
+            PartInstance stickPart = PartInstance.from(stick);
+            SilentCrossroads.LOGGER.error("[crafting check] stick as material: {}, as part: {}; iron ingot as material: {}",
+                    stickMat == null ? "none" : stickMat.getId(), stickPart == null ? "none" : stickPart.getId(),
+                    ironMat == null ? "none" : ironMat.getId());
+            server.getRecipeManager().byKey(ResourceLocation.fromNamespaceAndPath("silentgear", "gear/pickaxe_quick")).ifPresentOrElse(h -> {
+                boolean matches = false;
+                String out;
+                try {
+                    @SuppressWarnings("unchecked")
+                    net.minecraft.world.item.crafting.Recipe<CraftingInput> r = (net.minecraft.world.item.crafting.Recipe<CraftingInput>) h.value();
+                    matches = r.matches(input, server.overworld());
+                    out = String.valueOf(r.assemble(input, server.registryAccess()));
+                } catch (Throwable t) {
+                    out = "crashed: " + t;
+                }
+                SilentCrossroads.LOGGER.error("[crafting check] silentgear:gear/pickaxe_quick ({}) matches: {}, gives {}",
+                        h.value().getClass().getSimpleName(), matches, out);
+            }, () -> SilentCrossroads.LOGGER.error("[crafting check] no recipe silentgear:gear/pickaxe_quick"));
+        }
     }
 }
