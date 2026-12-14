@@ -1,0 +1,52 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/spiny_shell"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF728896",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.spiny_shell"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.2
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 2.0
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 15.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:spiked"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:sturdy"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

@@ -1,0 +1,40 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/bone_heart"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF9B9275",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.bone_heart"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cure_wither"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:bastion"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

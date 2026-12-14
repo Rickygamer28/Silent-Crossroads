@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aquaculture:nether_star_hook",
+      "required": false
+    }
+  ]
+}

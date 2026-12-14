@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aquaculture:gold_hook",
+      "required": false
+    }
+  ]
+}

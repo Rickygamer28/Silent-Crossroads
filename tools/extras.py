@@ -25,6 +25,18 @@ def write(path, obj):
         f.write("\n")
 
 
+def tags():
+    """Other mods' item tags that Silent Gear gear belongs in (tools/compat_036.py TAGS)."""
+    import sys
+    sys.path.insert(0, os.path.dirname(__file__))
+    from compat_036 import TAGS
+    for path, items in TAGS.items():
+        full = os.path.join(ROOT, path)
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        write(full, {"replace": False, "values": [{"id": i, "required": False} for i in items]})
+    return len(TAGS)
+
+
 def main():
     for mid, extra in EXTRAS.items():
         path = os.path.join(ROOT, f"data/{NS}/silentgear_materials/{mid}.json")
@@ -39,7 +51,7 @@ def main():
         write(tag_path, {"replace": False, "values": [first] + [{"id": i, "required": False} for i in extra]})
         mat["crafting"]["ingredient"] = {"tag": own}
         write(path, mat)
-    print(len(EXTRAS), "materials with extra ingredients")
+    print(len(EXTRAS), "materials with extra ingredients;", tags(), "tags for other mods")
 
 
 main()

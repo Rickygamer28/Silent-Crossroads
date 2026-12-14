@@ -26,6 +26,8 @@ public class SilentCrossroads {
         AlloyItems.register(modBus);
         io.github.rickygamer28.silentcrossroads.drill.DrillSetup.register(modBus);
         CrossroadsTab.register(modBus);
+        // the item predicate LambDynamicLights uses for glowing gear (compat/dynlights; harmless without it)
+        io.github.rickygamer28.silentcrossroads.compat.dynlights.GearLight.register(modBus);
         modBus.addListener(io.github.rickygamer28.silentcrossroads.trait.GearEnergy::registerCapabilities);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.register(io.github.rickygamer28.silentcrossroads.trait.TraitEvents.class);
         // alloy set bonuses and trait combos (not traits: worked out from the gear worn and held)
