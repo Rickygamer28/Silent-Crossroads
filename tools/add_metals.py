@@ -742,7 +742,8 @@ def main():
     for a in ALLOYS:
         temps = []
         for parent in a.parents:
-            tag = json.load(open(os.path.join(mats, f"{parent}.json")))["crafting"]["ingredient"].get("tag")
+            from alloy_defs import material_file
+            tag = json.load(open(material_file(parent, ROOT)))["crafting"]["ingredient"].get("tag")
             if tag not in tag_temp:
                 raise SystemExit(f"alloy {a.id}: parent {parent} ({tag}) has no molten metal")
             temps.append(tag_temp[tag])

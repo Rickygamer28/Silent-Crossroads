@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/dragonsteel_fire"
+    },
+    {
+      "tag": "c:ingots/dragonsteel_fire"
+    },
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "iceandfire",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "magistuarmory",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:dragonslayer_steel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

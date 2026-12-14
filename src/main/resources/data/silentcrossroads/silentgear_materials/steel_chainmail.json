@@ -1,0 +1,43 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/steel_chainmail"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF6C6C6C",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.steel_chainmail"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:lining": {
+      "armor_durability": {
+        "operation": "ADD",
+        "value": 5.0
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 0.5
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:chainmail"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

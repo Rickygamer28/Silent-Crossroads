@@ -22,7 +22,8 @@ STAGE_ORDER = "EMLX"
 
 
 def load(mid):
-    return json.load(open(os.path.join(MATS, f"{mid}.json")))
+    from alloy_defs import material_file
+    return json.load(open(material_file(mid, ROOT)))
 
 
 def write(path, obj):

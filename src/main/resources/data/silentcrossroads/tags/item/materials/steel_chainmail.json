@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "magistuarmory:steel_chainmail",
+      "required": false
+    }
+  ]
+}

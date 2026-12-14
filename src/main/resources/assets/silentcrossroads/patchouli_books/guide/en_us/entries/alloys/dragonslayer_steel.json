@@ -1,0 +1,20 @@
+{
+  "name": "Dragonslayer Steel",
+  "icon": "silentcrossroads:dragonslayer_steel_ingot",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:dragonslayer_steel_ingot",
+      "text": "Made from Fire Dragonsteel and Steel, with Blaze Powder in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8400 durability, 22 attack, 19 mining speed, 38 armor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of armor with Dragonslayer Steel plates gives:$(br2)$(l)Ember III:$() Attackers burn for 5 s.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a $(l)Block of Dragonslayer Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Dragonslayer Steel casts back into it in a casting basin."
+    }
+  ],
+  "flag": "&mod:iceandfire,mod:magistuarmory",
+  "advancement": "silentcrossroads:alloys/dragonslayer_steel"
+}

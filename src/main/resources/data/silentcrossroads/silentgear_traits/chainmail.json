@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "gear_type": "silentgear:armor",
+      "type": "silentgear:gear_type"
+    }
+  ],
+  "description": {
+    "translate": "trait.silentcrossroads.chainmail.desc"
+  },
+  "effects": [
+    {
+      "dodge_chance_per_level": 0.0,
+      "projectiles_only": true,
+      "reduction_per_level": 0.03,
+      "type": "silentcrossroads:damage_reduction"
+    },
+    {
+      "dodge_chance_per_level": 0.0,
+      "melee_only": true,
+      "reduction_per_level": 0.02,
+      "type": "silentcrossroads:damage_reduction"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.chainmail"
+  }
+}

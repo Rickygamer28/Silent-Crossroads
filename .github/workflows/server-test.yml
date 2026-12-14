@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        setup: [silentgear-only, with-metalworks, with-ars-nouveau]
+        setup: [silentgear-only, with-metalworks, with-ars-nouveau, with-epic-knights]
     steps:
       - uses: actions/checkout@v4
 
@@ -52,6 +52,15 @@ jobs:
             modrinth ars-nouveau 5.14.0
             modrinth curios 9.6
             modrinth geckolib 4.9
+          fi
+          if [ "${{ matrix.setup }}" = "with-epic-knights" ]; then
+            # Epic Knights (steel, chainmail) with the Foundry and Twilight Forest, so Sherwood Steel is in the game
+            modrinth epic-knights-shields-armor-and-weapons ""
+            modrinth architectury-api ""
+            modrinth cloth-config ""
+            get the-twilight-forest 227639 6472889   # 4.7.3196 for 1.21.1
+            get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
+            get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
           fi
           if [ "${{ matrix.setup }}" = "with-metalworks" ]; then
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
@@ -109,7 +118,12 @@ jobs:
           print(f"Drill check passed: {drill_ok}")
           bonus_ok = any("[bonus check] passed" in l for l in log)
           print(f"Bonus check passed: {bonus_ok}")
-          if not started or ours or not drill_ok or not bonus_ok:
+          for l in log:
+              if "[epic knights check]" in l:
+                  print(l[:300])
+          ek_ok = "${{ matrix.setup }}" != "with-epic-knights" or any("[epic knights check] passed" in l for l in log)
+          print(f"Epic Knights check passed: {ek_ok}")
+          if not started or ours or not drill_ok or not bonus_ok or not ek_ok:
               sys.exit(1)
           EOF
 

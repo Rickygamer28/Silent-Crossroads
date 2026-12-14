@@ -12,7 +12,7 @@ or a renamed item only means the material has nothing to craft it from.
 import json
 import os
 
-INDEXES = [f"/home/claude/scripts/jarindex{i}.json" for i in (1, 2, 3)]
+INDEXES = [f"/home/claude/scripts/jarindex{i}.json" for i in (1, 2, 3)]  # built by tools/build_jarindex.py
 
 
 def pack_tags():

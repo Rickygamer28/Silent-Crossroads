@@ -196,6 +196,9 @@ final class MoltenMetalsData {
             new Spec("doomforged_matter", 0xFF39D2B2, 10, 2500),
             new Spec("starborn_vibranium", 0xFF26DE88, 10, 3000),
             new Spec("chaosforged_allthemodium", 0xFFFF8B04, 10, 3000),
+            new Spec("templar_steel", 0xFFF2D27A, 10, 1000),
+            new Spec("sherwood_steel", 0xFF52873A, 10, 1000),
+            new Spec("dragonslayer_steel", 0xFFE04029, 10, 2000),
             new Spec("neutronic_draconium", 0xFF4A4A52, 10, 3000),
             new Spec("eternium", 0xFFF0F0F0, 10, 3000)
     );

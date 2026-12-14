@@ -129,6 +129,10 @@ PARTS = {
                    {"binding": binding(0.05, 0.0, ("organic", 1), ("flexible", 1)), "cord": cord(0.05)}),
 
     # ---- grips and armor linings
+    # Epic Knights' Steel Chainmail (nine steel rings): a mail lining under the plates, tougher than cloth
+    "steel_chainmail": ("Steel Chainmail", 0xFF6C6C6C, ["metal", "intermediate"], ["magistuarmory:steel_chainmail"],
+                        {"lining": {"armor_toughness": op("ADD", 0.5), "armor_durability": op("ADD", 5.0),
+                                    "traits": traits((f"{NS}:chainmail", 2))}}),
     "troll_leather": ("Troll Leather", 0xFF6A7A5A, ["organic", "cloth", "advanced"],
                       ["iceandfire:troll_leather_forest", "iceandfire:troll_leather_frost",
                        "iceandfire:troll_leather_mountain"],

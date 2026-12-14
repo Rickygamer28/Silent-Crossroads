@@ -3017,6 +3017,87 @@
         0,
         1
       ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "templar_steel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "malum:item/hallowed_gold_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "magistuarmory:item/steel_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "sherwood_steel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "twilightforest:item/steeleaf_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "magistuarmory:item/steel_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "dragonslayer_steel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "iceandfire:item/dragonsteel_fire_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "magistuarmory:item/steel_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
       "details": [],
       "fusion": true,
       "id": "neutronic_draconium",
