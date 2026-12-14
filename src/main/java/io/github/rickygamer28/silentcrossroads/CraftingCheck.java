@@ -24,8 +24,8 @@ import java.util.Optional;
  * this mod's materials don't break Silent Gear's own crafting. Silent Gear reads every item in a gear recipe as a
  * material before it looks for parts, so a material of ours that claims an item another material uses as a part
  * substitute (the vanilla stick is wood's rod) turns that item into a head material and the recipe fails. So: no item
- * that is any material's part substitute may count as one of our materials, and a pickaxe made the quick way (blueprint,
- * three iron ingots, a vanilla stick) must really craft. Anything wrong is logged as an error, which fails the CI run.
+ * that is any material's part substitute may count as one of our materials, and a flint pickaxe made the quick way (blueprint,
+ * three flint, a vanilla stick) must really craft (flint, as Metalworks makes metals cast-only). Anything wrong is logged as an error, which fails the CI run.
  */
 public final class CraftingCheck {
     private CraftingCheck() {}
