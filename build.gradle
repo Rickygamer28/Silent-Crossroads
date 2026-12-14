@@ -34,9 +34,10 @@ repositories {
         }
         filter {
             includeGroupByRegex 'dev\\.lambdaurora.*'
-            includeGroupByRegex 'dev\\.yumi.*'
         }
     }
+    // the Yumi libraries LambDynamicLights' API uses (dev.yumi.commons) are on Maven Central
+    mavenCentral()
 }
 
 neoForge {
