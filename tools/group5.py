@@ -329,6 +329,15 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
     gem("uraninite", "Uraninite", "powah", 0xFF04A74E, "iron", 600, 3.5, 7.5, 15, 1.0, 16, 45,
         T(("silentgear:accelerate", 1), ("silentgear:jagged", 1)), ["powah:uraninite"])
 
+    # ---------------------------------------------------------------- 0.36: Born in Chaos and Aquaculture 2
+    metal("dark_metal", "Dark Metal", "born_in_chaos_v1", 0xFF73727D, "diamond", 1100, 4.0, 8.5, 19, 2.0, 12, 50,
+          T(("silentgear:hard", 1), ("silentgear:sturdy", 1)), 1350, ingot="born_in_chaos_v1:dark_metal_ingot",
+          nugget="born_in_chaos_v1:dark_metal_nugget", block="born_in_chaos_v1:dark_metal_block")
+    # Neptunium: Aquaculture's treasure metal, a little better than diamond (its tools: 2500 uses)
+    metal("neptunium", "Neptunium", "aquaculture", 0xFF1CD8A5, "diamond", 1700, 4.5, 10.0, 21, 3.0, 16, 65,
+          T(("silentgear:aquatic", 1), ("silentgear:swift_swim", 1)), 1300,
+          nugget="aquaculture:neptunium_nugget", block="aquaculture:neptunium_block")
+
     # Wyrmroost platinum is untagged; joining it to c:ingots/platinum lets the existing platinum material use it
     GEM_TAGS["c:ingots/platinum"] = ["wyrmroost:platinum_ingot"]
     GEM_TAGS["c:storage_blocks/platinum"] = ["wyrmroost:platinum_block"]

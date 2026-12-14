@@ -791,6 +791,10 @@ trait("vitium_vis", "Vitium", "Much more attack damage, at the cost of luck",
       [attr("minecraft:generic.attack_damage", [1.0, 2.0, 3.0]), attr("minecraft:generic.luck", [-1.0, -2.0, -3.0])],
       mod="thaumaturge")
 
+# 0.36: Vanilla Backport's Creaking Heart keeps its Creaking from harm while night lasts
+trait("heartwood", "Heartwood", "Resistance at night, like a Creaking guarded by its heart; armor takes a little less "
+      "damage", [ceffect("minecraft:resistance", "night"), reduce(0.02)])
+
 
 def set_bonus(tid, name, desc, effects):
     """A full set of armor with this trait gives these potion effects ([effect, level], ...)."""
@@ -841,7 +845,8 @@ give("dragonhide", 1, "arcane_dragon_scale", part="coating")
 give("ordo_seal", 1, "amber")
 give("tainted", 1, "taint_fibre", part="binding")
 give("vis_weave", 1, "thaumic_fabric", part="lining")
-give("vis_weave", 1, "thaumium", "void_metal")  # 0.35: Thaumaturge's own metals lower vis costs too
+give("vis_weave", 1, "thaumium", "void_metal")
+give("silver_bane", 1, "dark_metal")  # 0.36: Born in Chaos's dark metal, forged against its undead hordes  # 0.35: Thaumaturge's own metals lower vis costs too
 # 0.35: Malum's crafting gems carry Malum's attributes
 give("infernal_spirit", 1, "blazing_quartz")
 give("soul_ward_halo", 1, "refined_soulstone")

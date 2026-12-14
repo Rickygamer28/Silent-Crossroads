@@ -52,3 +52,7 @@ side = "BOTH"
 
 [[mixins]]
 config = "silentcrossroads.mixins.json"
+
+# LambDynamicLights finds our dynamic light setup here (compat/dynlights/GearDynamicLights), only when it's installed
+[modproperties.${mod_id}."yumi:entrypoints"]
+"lambdynlights:initializer" = "io.github.rickygamer28.silentcrossroads.compat.dynlights.GearDynamicLights"

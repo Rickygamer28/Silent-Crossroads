@@ -102,14 +102,25 @@ for _a, _c, _t, _x in VIS:
     P[f"{_a}_vis_crystal"] = (f"{_a.title()} Vis Crystal", _c, ["gem", "advanced"], [f"thaumaturge:crystal_{_a}"], "M",
                               {"setting": [f"sc:{_t}", _x], "coating": [f"sc:{_t}", _x]})
 
+# 0.36: Born in Chaos, Aquaculture 2, Quark, Supplementaries and Vanilla Backport parts (tools/compat_036.py), built
+# with the same stage steps
+import compat_036 as _c36  # noqa: E402
+
+assert not set(_c36.P) & set(P), set(_c36.P) & set(P)
+P.update(_c36.P)
+for _mid, _items in _c36.EXTRA_ITEMS.items():
+    P[_mid] = P[_mid][:3] + (P[_mid][3] + _items,) + P[_mid][4:]
+
 # material id -> trait id, for the matching-coat armor bonus (SpiritSets.java)
 COAT_SETS = {**{f"{s}_spirit": t for s, _, t, _ in SPIRITS}, **{f"{a}_vis_crystal": t for a, _, t, _ in VIS}}
 
 # Tide line bow strings climb by metal
 CORD = {"fishing_line": 0.1, "copper_line": 0.12, "iron_line": 0.15, "golden_line": 0.2, "diamond_line": 0.25,
-        "twistytwig": 0.1, "blank_thread": 0.15}
+        "twistytwig": 0.1, "blank_thread": 0.15, "algae": 0.1, "resin": 0.1}
 FLETCHING = {"wilden_wing": (1.15, 1.1), "blue_crystal_fin": (1.15, 1.25)}
 SPIRIT_COAT = (0.15, 1.5, 12)
+# rods by stage, like the handles in parts.py (Cuttlebone, Frozen Bone, Blazing Bone, Netherite Rod)
+ROD = {"E": (0.05, 0.05, 0.1), "M": (0.15, 0.15, 0.05), "L": (0.25, 0.25, 0.1), "X": (0.35, 0.2, 0.1)}
 # a fragment stays under the whole Chaos Shard's coating (0.4, 4.0, 30)
 COAT_OVERRIDE = {"chaos_fragment": (0.3, 3.0, 22)}  # a little under a mid-game coating: the trait is the point
 
@@ -139,7 +150,7 @@ def parts(tip, coating, setting, binding, cord, grip, lining, fletching, rod, op
             elif part == "fletching":
                 props["fletching"] = fletching(*FLETCHING.get(mid, FLETCH.get(stage, (1.1, 1.1))))
             elif part == "rod":
-                props["rod"] = rod(0.05, 0.05, 0.1)
+                props["rod"] = rod(*ROD[stage])
         out[mid] = (name, color, cats, items, props)
     return out
 
@@ -162,4 +173,4 @@ MAIN_SETS = [
     ("bismuth_crystal", {"main": ["refractive", "lustrous", "crushing", "brilliant"], "setting": ["lucky", "sc:gilded"]}),
     ("luminous_crystal", {"main": ["lustrous", "lucky", "sc:experience_mend", "brilliant"]}),
     ("uraninite", {"main": ["accelerate", "jagged", "sc:radiation_shield", "hard"], "setting": ["magnetic", "mighty"]}),
-]
+] + _c36.MAIN_SETS

@@ -91,6 +91,8 @@ final class MoltenMetalsData {
             new Spec("rogdorium", 0xFF6D8DA3, 8, 1100),
             new Spec("relic_gold", 0xFFD2BA2F, 8, 1000),
             new Spec("hop_graphite", 0xFF2E2E2E, 8, 1200),
+            new Spec("dark_metal", 0xFF73727D, 8, 1350),
+            new Spec("neptunium", 0xFF1CD8A5, 8, 1300),
             new Spec("bedrockium", 0xFF4A4A4A, 4, 3000),
             new Spec("fluix", 0xFF8A4FD8, 10, 1200),
             new Spec("terrasteel", 0xFF4CB84C, 9, 1300),

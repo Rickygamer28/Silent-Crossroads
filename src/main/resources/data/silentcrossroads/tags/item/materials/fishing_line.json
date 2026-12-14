@@ -4,6 +4,10 @@
     {
       "id": "tide:fishing_line",
       "required": false
+    },
+    {
+      "id": "aquaculture:fishing_line",
+      "required": false
     }
   ]
 }

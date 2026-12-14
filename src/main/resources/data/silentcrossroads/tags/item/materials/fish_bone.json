@@ -4,6 +4,10 @@
     {
       "id": "tide:fish_bone",
       "required": false
+    },
+    {
+      "id": "aquaculture:fish_bones",
+      "required": false
     }
   ]
 }

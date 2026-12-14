@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aquaculture:obsidian_hook",
+      "required": false
+    },
+    {
+      "id": "aquaculture:double_obsidian_hook",
+      "required": false
+    }
+  ]
+}

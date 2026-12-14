@@ -24,6 +24,19 @@ repositories {
             includeGroup 'curse.maven'
         }
     }
+    // LambDynamicLights' API (compat/dynlights) and the Yumi libraries it uses
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = 'Gegy'
+                url = 'https://maven.gegy.dev/releases/'
+            }
+        }
+        filter {
+            includeGroupByRegex 'dev\\.lambdaurora.*'
+            includeGroupByRegex 'dev\\.yumi.*'
+        }
+    }
 }
 
 neoForge {
@@ -55,6 +68,12 @@ dependencies {
     compileOnly "curse.maven:productive-metalworks-1184570:${metalworks_file}"
     // JEI 19.21.0.247 for NeoForge 1.21.1: the Gear Forge alloy page (compat/jei), loaded only when JEI is installed
     compileOnly "curse.maven:jei-238222:5846880"
+    // LambDynamicLights 4.8 API (mojmap): glowing Silent Gear gear (compat/dynlights), only loaded by LambDynamicLights
+    compileOnly("dev.lambdaurora.lambdynamiclights:lambdynamiclights-api:${lambdynlights_version}") {
+        attributes {
+            attribute(Attribute.of('net.minecraft.mappings', String), 'mojmap')
+        }
+    }
 }
 
 tasks.withType(JavaCompile).configureEach {
