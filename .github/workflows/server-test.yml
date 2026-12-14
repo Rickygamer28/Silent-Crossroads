@@ -118,12 +118,14 @@ jobs:
           print(f"Drill check passed: {drill_ok}")
           bonus_ok = any("[bonus check] passed" in l for l in log)
           print(f"Bonus check passed: {bonus_ok}")
+          craft_ok = any("[crafting check] passed" in l for l in log)
+          print(f"Crafting check passed: {craft_ok}")
           for l in log:
               if "[epic knights check]" in l:
                   print(l[:300])
           ek_ok = "${{ matrix.setup }}" != "with-epic-knights" or any("[epic knights check] passed" in l for l in log)
           print(f"Epic Knights check passed: {ek_ok}")
-          if not started or ours or not drill_ok or not bonus_ok or not ek_ok:
+          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok:
               sys.exit(1)
           EOF
 

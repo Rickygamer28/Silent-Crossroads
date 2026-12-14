@@ -80,7 +80,7 @@ def tip(dur, atk, *tr):
 # id: (name, colour, categories, items or #tag, {part: properties})
 PARTS = {
     # ---- handles
-    "treated_wood": ("Treated Wood", 0xFF8A5A32, ["organic", "wood", "basic"], "#c:rods/wooden",
+    "treated_wood": ("Treated Wood", 0xFF8A5A32, ["organic", "wood", "basic"], "#c:rods/treated_wood",
                      {"rod": rod(0.15, 0.1, 0.0, ("flexible", 2), ("sturdy", 1))}),
     "plastic": ("Plastic", 0xFFE8E8E8, ["synthetic", "intermediate"],
                 ["#c:rods/plastic", "#c:plastics", "industrialforegoing:plastic", "mekanism:hdpe_sheet",
