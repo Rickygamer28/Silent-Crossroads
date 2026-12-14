@@ -1,71 +1,101 @@
-"""Silent Crossroads logo, v3: Silent Gear's own pickaxe and sword item textures (MIT, SilentChaos512) at their real
-16x16 size, tinted with two alloy colours the way the game tints them, crossed on a 24x24 canvas. Every pixel of the
-image is the same size: the canvas is drawn at texture scale and enlarged as a whole."""
-import math
-from PIL import Image
-import sys
-T = sys.argv[1] if len(sys.argv) > 1 else "/tmp/sgtex/assets/silentgear/textures/item/"  # Silent Gear jar, extracted
-N = 24
-def lerp(a, b, t): return tuple(int(round(a[i] + (b[i] - a[i]) * t)) for i in range(len(a)))
-def hexc(h): return ((h >> 16) & 255, (h >> 8) & 255, h & 255)
+"""Silent Crossroads logo: the Gear Forge Controller (its own lit front and bracket overlay) on an original dark
+brick base, rendered at an angle like a block in the inventory."""
+import math, sys
+from PIL import Image, ImageDraw
+import os
+TEX = os.path.join(os.path.dirname(__file__), "..", "..", "src/main/resources/assets/silentcrossroads/textures/block/")
 
-def layer(tool, name, tint=None, flow=None, boost=1.0):
-    im = Image.open(f"{T}{tool}/{name}.png").convert("RGBA"); px = im.load()
+def bricks():
+    """Original 16x16 dark forge bricks: staggered rows, 3px bricks over 1px mortar."""
+    im = Image.new("RGBA", (16, 16)); px = im.load()
+    tones = [(58, 52, 62), (50, 45, 54), (64, 57, 66), (46, 42, 50), (55, 49, 58)]
+    mortar = (24, 21, 28)
     for y in range(16):
+        row = y // 4
         for x in range(16):
-            r, g, b, a = px[x, y]
-            if not a: continue
-            c = lerp(flow[0], flow[1], max(0, min(1, (x + 15 - y) / 26))) if flow else tint
-            if c:
-                px[x, y] = tuple(min(255, int(v * cc / 255 * boost)) for v, cc in zip((r, g, b), c)) + (a,)
+            if y % 4 == 3:
+                px[x, y] = mortar + (255,); continue
+            off = 4 if row % 2 else 0
+            bx = (x + off) % 16
+            if bx % 8 == 7:
+                px[x, y] = mortar + (255,); continue
+            brick = (row * 3 + (x + off) // 8) % len(tones)
+            c = tones[brick]
+            if y % 4 == 0: c = tuple(min(255, v + 12) for v in c)        # lit top edge of each brick
+            if y % 4 == 2: c = tuple(max(0, v - 8) for v in c)           # shaded bottom row
+            if (x * 7 + y * 13) % 11 == 0: c = tuple(max(0, v - 6) for v in c)  # speckle
+            px[x, y] = c + (255,)
     return im
 
-def tool(kind, flow):
+def face(*layers, shade=1.0, keep_last=False):
     out = Image.new("RGBA", (16, 16))
-    for name, tint, fl, k in [("rod_generic_lc", hexc(0xA0703E), None, 1.15),
-                              ("main_generic_hc", None, flow, 1.6),
-                              ("guard_generic_hc", hexc(0xF2C862), None, 1.25),
-                              ("binding_generic", hexc(0xF2ECDC), None, 1.0),
-                              ("_highlight", None, None, 1.0)]:
-        try: out.alpha_composite(layer(kind, name, tint, fl, k))
-        except FileNotFoundError: pass
+    for i, l in enumerate(layers):
+        im = l.copy()
+        if shade != 1.0 and not (keep_last and i == len(layers) - 1):
+            p = im.load()
+            for y in range(16):
+                for x in range(16):
+                    r, g, b, a = p[x, y]
+                    if a: p[x, y] = (int(r * shade), int(g * shade), int(b * shade), a)
+        out.alpha_composite(im)
     return out
 
-def make(second, out_path, ring=True):
-    img = Image.new("RGBA", (N, N)); px = img.load()
-    c0 = (N - 1) / 2
-    # rounded square: slate, a little lighter at the top; a lighter two-tone disc behind the tools
-    for y in range(N):
-        for x in range(N):
-            r = 4; cx = min(max(x, r), N - 1 - r); cy = min(max(y, r), N - 1 - r)
-            if (x - cx) ** 2 + (y - cy) ** 2 > r * r + 1: continue
-            col = lerp((44, 50, 78), (26, 28, 46), y / (N - 1))
-            d = math.hypot(x - c0, y - c0)
-            if d <= 9.6:
-                col = (74, 84, 124) if d <= 8.4 else (58, 66, 100)
-                if d <= 8.4 and (x - c0) + (y - c0) > 3:   # shaded lower-right half of the disc
-                    col = (64, 73, 110)
-            px[x, y] = col + (255,)
-    # border
-    for y in range(N):
-        for x in range(N):
-            if px[x, y][3] and any(not (0 <= x + dx < N and 0 <= y + dy < N) or px[x + dx, y + dy][3] == 0
-                                   for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
-                px[x, y] = (10, 10, 18, 255)
-    pick = tool("pickaxe", (hexc(0x4CF2DA), hexc(0x5C8EFF))).transpose(Image.FLIP_LEFT_RIGHT)
-    other = tool(second, (hexc(0xF7CF5C), hexc(0xA864F2)))
-    tl = Image.new("RGBA", (N, N))
-    tl.alpha_composite(other, (6, 3)); tl.alpha_composite(pick, (2, 3))
-    # 1px dark outline round the tools
-    tp = tl.load()
-    for y in range(N):
-        for x in range(N):
-            if tp[x, y][3] == 0 and px[x, y][3] and any(0 <= x + dx < N and 0 <= y + dy < N and tp[x + dx, y + dy][3]
-                                                         for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
-                px[x, y] = (14, 12, 22, 255)
-    img.alpha_composite(tl)
-    big = img.resize((N * 21, N * 21), Image.NEAREST)
-    canvas = Image.new("RGBA", (512, 512)); canvas.alpha_composite(big, (4, 4))
-    canvas.save(out_path)
+def project(size, edge):
+    c, s = math.cos(math.radians(30)), 0.5
+    cx, cy = size / 2, size / 2 + edge * 0.02
+    def P(x, y, z):  # cube coords 0..1 (y up) -> screen
+        return (cx + (x - z) * edge * c, cy + (x + z) * edge * s - (y - 0.5) * edge * 1.0 - edge * 0.5 + edge * 0.5)
+    return P
 
-make("sword", "src/main/resources/silentcrossroads_logo.png", ring=False)
+def put_face(canvas, tex, p00, p10, p01):
+    """Map texture (u right, v down) so that (0,0)->p00, (16,0)->p10, (0,16)->p01."""
+    ax, ay = (p10[0] - p00[0]) / 16, (p10[1] - p00[1]) / 16
+    bx, by = (p01[0] - p00[0]) / 16, (p01[1] - p00[1]) / 16
+    det = ax * by - bx * ay
+    # inverse: screen -> texture
+    ia, ib, ic = by / det, -bx / det, (bx * p00[1] - by * p00[0]) / det
+    id_, ie, if_ = -ay / det, ax / det, (ay * p00[0] - ax * p00[1]) / det
+    W, H = canvas.size
+    warped = tex.transform((W, H), Image.AFFINE, (ia, ib, ic, id_, ie, if_), resample=Image.NEAREST)
+    mask = Image.new("L", (W, H), 0)
+    p11 = (p10[0] + p01[0] - p00[0], p10[1] + p01[1] - p00[1])
+    ImageDraw.Draw(mask).polygon([p00, p10, p11, p01], fill=255)
+    canvas.paste(warped, (0, 0), Image.composite(warped, Image.new("RGBA", (W, H)), mask).split()[3])
+
+def render(size=512, edge=236, background=True):
+    if background: edge = 200
+    base = bricks()
+    over = Image.open(TEX + "gear_forge_bricks_overlay.png").convert("RGBA")
+    front = Image.open(TEX + "gear_forge_controller_front_on.png").convert("RGBA")
+    top = face(base, over, shade=1.0)
+    left = face(base, over, front, shade=0.8, keep_last=True)   # the lit front keeps its glow
+    right = face(base, over, shade=0.6)
+    canvas = Image.new("RGBA", (size, size))
+    if background:
+        d = ImageDraw.Draw(canvas)
+        d.rounded_rectangle((6, 6, size - 7, size - 7), radius=84, fill=(30, 32, 50, 255), outline=(10, 10, 18, 255), width=10)
+        # stepped warm glow behind the lit front (solid rings, no blending)
+        for r, col in ((232, (44, 40, 60)), (212, (70, 50, 56)), (194, (104, 62, 46))):
+            d.ellipse((size / 2 - r, size / 2 - r, size / 2 + r, size / 2 + r), fill=col + (255,))
+    c, s = math.cos(math.radians(30)), 0.5
+    cx, cy = size / 2, size / 2
+    def P(x, y, z):
+        return (cx + (x - z) * edge * c, cy + (x + z) * edge * s * 1.0 - y * edge - edge * 0.0 + edge * 0.0 - (edge * 0.5 - edge * s))
+    # centre the cube vertically: top vertex P(0,1,0), bottom vertex P(1,0,1)
+    top_y, bot_y = P(0, 1, 0)[1], P(1, 0, 1)[1]
+    shift = (size - (top_y + bot_y)) / 2
+    Q = lambda x, y, z: (P(x, y, z)[0], P(x, y, z)[1] + shift)
+    # top face (y=1): u along x, v along z, seen from above: (0,0)=back corner
+    put_face(canvas, top, Q(0, 1, 0), Q(1, 1, 0), Q(0, 1, 1))
+    # left face (z=1), facing the viewer on the left: u along x, v down
+    put_face(canvas, left, Q(0, 1, 1), Q(1, 1, 1), Q(0, 0, 1))
+    # right face (x=1): u from z=1 to z=0, v down
+    put_face(canvas, right, Q(1, 1, 1), Q(1, 1, 0), Q(1, 0, 1))
+    # crisp dark outline of the silhouette
+    hexo = [Q(0, 1, 0), Q(1, 1, 0), Q(1, 0, 0), Q(1, 0, 1), Q(0, 0, 1), Q(0, 1, 1)]
+    ImageDraw.Draw(canvas).line(hexo + [hexo[0]], fill=(10, 8, 16, 255), width=6, joint="curve")
+    return canvas
+
+if __name__ == "__main__":
+    out = sys.argv[1] if len(sys.argv) > 1 else "src/main/resources/silentcrossroads_logo.png"
+    render().save(out)
