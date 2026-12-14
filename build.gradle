@@ -92,3 +92,10 @@ tasks.named('processResources', ProcessResources) {
         expand(props)
     }
 }
+
+// Third-party notices (SilentCompat's MIT license) travel inside the jar with the material data ported from it
+tasks.named('jar', Jar).configure {
+    from(rootProject.file('THIRD_PARTY_NOTICES.md')) {
+        into 'META-INF'
+    }
+}
