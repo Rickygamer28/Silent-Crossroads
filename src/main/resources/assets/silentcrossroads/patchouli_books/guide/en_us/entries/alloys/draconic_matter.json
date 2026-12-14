@@ -2,7 +2,7 @@
   "name": "Draconic Matter",
   "icon": "silentcrossroads:draconic_matter_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 10,
+  "sortnum": 11,
   "pages": [
     {
       "type": "patchouli:spotlight",

@@ -1,0 +1,48 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "basic"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/ember_shard"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFE55108",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.ember_shard"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.0
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 70.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:emberforged"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:fiery"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

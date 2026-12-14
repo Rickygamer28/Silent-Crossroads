@@ -1,0 +1,59 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.wicked_spirit.desc"
+  },
+  "effects": [
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "operation": "add_value",
+            "values": [
+              0.5,
+              1.0,
+              1.5
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    },
+    {
+      "effects_by_level": {
+        "silentgear:all": {
+          "1": [
+            {
+              "amplifier": 0,
+              "duration": 40,
+              "id": "minecraft:weakness",
+              "show_icon": true
+            }
+          ],
+          "2": [
+            {
+              "amplifier": 0,
+              "duration": 80,
+              "id": "minecraft:weakness",
+              "show_icon": true
+            }
+          ],
+          "3": [
+            {
+              "amplifier": 0,
+              "duration": 120,
+              "id": "minecraft:weakness",
+              "show_icon": true
+            }
+          ]
+        }
+      },
+      "type": "silentgear:target_effect"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.wicked_spirit"
+  }
+}

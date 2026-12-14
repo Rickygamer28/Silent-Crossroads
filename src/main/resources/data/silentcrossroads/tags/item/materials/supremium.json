@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/supremium",
+    {
+      "id": "#c:gems/supremium",
+      "required": false
+    }
+  ]
+}

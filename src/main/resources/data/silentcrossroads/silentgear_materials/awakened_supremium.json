@@ -8,7 +8,7 @@
     ],
     "gear_type_blacklist": [],
     "ingredient": {
-      "tag": "c:ingots/awakened_supremium"
+      "tag": "silentcrossroads:materials/awakened_supremium"
     },
     "part_substitutes": {}
   },

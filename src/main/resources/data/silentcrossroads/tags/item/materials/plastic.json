@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:rods/plastic",
+      "required": false
+    },
+    {
+      "id": "#c:plastics",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:plastic",
+      "required": false
+    },
+    {
+      "id": "mekanism:hdpe_sheet",
+      "required": false
+    },
+    {
+      "id": "mekanism:hdpe_rod",
+      "required": false
+    },
+    {
+      "id": "#c:plates/plastic",
+      "required": false
+    }
+  ]
+}

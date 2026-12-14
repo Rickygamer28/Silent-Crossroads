@@ -2,7 +2,7 @@
   "name": "Doomforged Matter",
   "icon": "silentcrossroads:doomforged_matter_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 94,
+  "sortnum": 95,
   "pages": [
     {
       "type": "patchouli:spotlight",

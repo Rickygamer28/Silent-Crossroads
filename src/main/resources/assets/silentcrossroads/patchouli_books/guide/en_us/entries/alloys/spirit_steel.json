@@ -2,7 +2,7 @@
   "name": "Spirit Steel",
   "icon": "silentcrossroads:spirit_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 4,
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:spotlight",

@@ -2,12 +2,12 @@
   "name": "Skyglass",
   "icon": "silentcrossroads:skyglass_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 72,
+  "sortnum": 73,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:skyglass_ingot",
-      "text": "Made from Rock Crystal, Moonstone Shard and Zanite, with Feather in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 495 durability, 3 attack, 11 mining speed, 16 armor."
+      "text": "Made from Rock Crystal, Moonstone Shard and Zanite, with Feather in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 511 durability, 3 attack, 11 mining speed, 16 armor."
     },
     {
       "type": "patchouli:text",

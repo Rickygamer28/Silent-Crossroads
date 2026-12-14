@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/inferium",
+    {
+      "id": "#c:gems/inferium",
+      "required": false
+    }
+  ]
+}

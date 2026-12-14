@@ -2,7 +2,7 @@
   "name": "Nitroflame Dragonsteel",
   "icon": "silentcrossroads:nitroflame_dragonsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 60,
+  "sortnum": 61,
   "pages": [
     {
       "type": "patchouli:spotlight",

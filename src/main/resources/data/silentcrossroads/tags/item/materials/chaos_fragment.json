@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "draconicevolution:medium_chaos_frag",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:large_chaos_frag",
+      "required": false
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "name": "Imperial Perfection",
   "icon": "silentcrossroads:imperial_perfection_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 62,
+  "sortnum": 63,
   "pages": [
     {
       "type": "patchouli:spotlight",

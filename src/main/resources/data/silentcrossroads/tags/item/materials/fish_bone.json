@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tide:fish_bone",
+      "required": false
+    }
+  ]
+}

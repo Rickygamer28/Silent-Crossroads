@@ -2,7 +2,7 @@
   "name": "Melting and Repairing Gear",
   "icon": "minecraft:anvil",
   "category": "silentcrossroads:gear_forge",
-  "sortnum": 105,
+  "sortnum": 106,
   "pages": [
     {
       "type": "patchouli:text",

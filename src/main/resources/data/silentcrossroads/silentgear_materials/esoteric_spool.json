@@ -1,0 +1,54 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "fiber",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/esoteric_spool"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF5A3A6A",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.esoteric_spool"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:binding": {
+      "magic_armor": {
+        "operation": "ADD",
+        "value": 2.0
+      },
+      "repair_efficiency": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.1
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:soul_weave"
+        }
+      ]
+    },
+    "silentgear:cord": {
+      "draw_speed": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.2
+      }
+    }
+  },
+  "type": "silentgear:simple"
+}

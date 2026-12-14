@@ -1,0 +1,61 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/infernal_spirit"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFFF8C1A",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.infernal_spirit"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.15
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 12.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:infernal_spirit"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flame_ward"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:infernal_spirit"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

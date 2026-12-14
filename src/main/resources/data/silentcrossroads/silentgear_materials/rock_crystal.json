@@ -8,7 +8,7 @@
     ],
     "gear_type_blacklist": [],
     "ingredient": {
-      "tag": "c:gems/rock_crystal"
+      "tag": "silentcrossroads:materials/rock_crystal"
     },
     "part_substitutes": {}
   },
@@ -29,12 +29,12 @@
       "armor/helmet": 3.0,
       "armor/leggings": 4.0,
       "armor_durability": 18.0,
-      "armor_toughness": 1.0,
+      "armor_toughness": 0.5,
       "attack_damage": 3.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 458.0,
+      "durability": 473.0,
       "enchantment_value": 22.0,
       "harvest_speed": 10.0,
       "harvest_tier": {
@@ -105,7 +105,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 69.0
+        "value": 71.0
       },
       "harvest_speed": {
         "operation": "ADD",

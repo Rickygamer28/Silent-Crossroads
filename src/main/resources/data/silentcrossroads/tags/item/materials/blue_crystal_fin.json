@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "starcatcher:blue_crystal_fin",
+      "required": false
+    }
+  ]
+}

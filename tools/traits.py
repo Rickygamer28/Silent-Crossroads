@@ -744,6 +744,53 @@ trait("spellbound", "Spellbound", "Hits cast the spell of the Ars Nouveau spell 
       "using your mana (3 s cooldown, half a second less per level)", [hook("spellbound", interval=3)],
       conditions=TOOL)
 
+# 0.35: Malum spirits and Thaumaturge primal crystals (ring settings and coatings, tools/compat_035.py). Each mixes
+# an attribute (works on rings, armor and held tools) with something for weapons.
+MB = "add_multiplied_base"
+trait("sacred_spirit", "Sacred Spirit", "More healing received; more damage to undead",
+      [attr("malum:healing_received", [0.05, 0.1, 0.15], op=MB), cdmg(0.1, target_tag="minecraft:undead")],
+      mod="malum")
+trait("wicked_spirit", "Wicked Spirit", "A little more attack damage; hits weaken the target",
+      [attr("minecraft:generic.attack_damage", [0.5, 1.0, 1.5]), target("minecraft:weakness", 2)], mod="malum")
+trait("arcane_spirit", "Arcane Spirit", "More Arcane Resonance and Soul Ward capacity",
+      [attr("malum:arcane_resonance", [0.05, 0.1, 0.15], op=MB), attr("malum:soul_ward_capacity", [1.0, 2.0, 3.0])],
+      mod="malum")
+trait("eldritch_spirit", "Eldritch Spirit", "More spirits from kills and better scythe handling; more damage",
+      [attr("malum:spirit_spoils", [0.5, 1.0, 1.5]), attr("malum:scythe_proficiency", [0.5, 1.0, 1.5]), cdmg(0.05)],
+      mod="malum")
+trait("aqueous_spirit", "Aqueous Spirit", "Hold your breath longer and move faster in water",
+      [attr("minecraft:generic.oxygen_bonus", [1.0, 2.0, 3.0]),
+       attr("minecraft:generic.water_movement_efficiency", [0.15, 0.3, 0.45])], mod="malum")
+trait("aerial_spirit", "Aerial Spirit", "Faster movement and longer safe falls",
+      [attr("minecraft:generic.movement_speed", [0.03, 0.06, 0.09], op=MB),
+       attr("minecraft:generic.safe_fall_distance", [1.0, 2.0, 3.0])], mod="malum")
+trait("earthen_spirit", "Earthen Spirit", "More armor toughness and knockback resistance",
+      [attr("minecraft:generic.armor_toughness", [0.5, 1.0, 1.5], key="armor/armor"),
+       attr("minecraft:generic.knockback_resistance", [0.05, 0.1, 0.15])], mod="malum")
+trait("infernal_spirit", "Infernal Spirit", "Burn for less time; weapons set targets alight",
+      [attr("minecraft:generic.burning_time", [-0.2, -0.4, -0.6], op=MB), enchant("minecraft:fire_aspect", [1, 1, 2])],
+      mod="malum")
+trait("umbral_spirit", "Umbral Spirit", "Night vision and more damage in the dark",
+      [ceffect("minecraft:night_vision", "dark"), cdmg(0.1, "dark")], mod="malum")
+trait("aer_vis", "Aer", "Faster movement and higher jumps",
+      [attr("minecraft:generic.movement_speed", [0.03, 0.06, 0.09], op=MB),
+       attr("minecraft:generic.jump_strength", [0.05, 0.1, 0.15], op=MB)], mod="thaumaturge")
+trait("aqua_vis", "Aqua", "Dolphin's Grace in water and more air",
+      [ceffect("minecraft:dolphins_grace", "in_water"), attr("minecraft:generic.oxygen_bonus", [1.0, 2.0, 3.0])],
+      mod="thaumaturge")
+trait("ignis_vis", "Ignis", "Burn for less time; weapons set targets alight",
+      [attr("minecraft:generic.burning_time", [-0.15, -0.3, -0.45], op=MB), enchant("minecraft:fire_aspect", [1, 1, 2])],
+      mod="thaumaturge")
+trait("ordo_vis", "Ordo", "Less damage taken; immune to Flux Taint and Vis Exhaust",
+      [reduce(0.02), cancel("thaumaturge:flux_taint", "thaumaturge:vis_exhaust")], mod="thaumaturge")
+trait("perditio_vis", "Perditio", "A little more attack damage; hits wither the target",
+      [attr("minecraft:generic.attack_damage", [0.5, 1.0, 1.5]), target("minecraft:wither", 2)], mod="thaumaturge")
+trait("terra_vis", "Terra", "More health; chance to not use durability",
+      [attr("minecraft:generic.max_health", [1.0, 2.0, 3.0]), durability(0.05)], mod="thaumaturge")
+trait("vitium_vis", "Vitium", "Much more attack damage, at the cost of luck",
+      [attr("minecraft:generic.attack_damage", [1.0, 2.0, 3.0]), attr("minecraft:generic.luck", [-1.0, -2.0, -3.0])],
+      mod="thaumaturge")
+
 
 def set_bonus(tid, name, desc, effects):
     """A full set of armor with this trait gives these potion effects ([effect, level], ...)."""
@@ -794,6 +841,13 @@ give("dragonhide", 1, "arcane_dragon_scale", part="coating")
 give("ordo_seal", 1, "amber")
 give("tainted", 1, "taint_fibre", part="binding")
 give("vis_weave", 1, "thaumic_fabric", part="lining")
+give("vis_weave", 1, "thaumium", "void_metal")  # 0.35: Thaumaturge's own metals lower vis costs too
+# 0.35: Malum's crafting gems carry Malum's attributes
+give("infernal_spirit", 1, "blazing_quartz")
+give("soul_ward_halo", 1, "refined_soulstone")
+give("earthen_resonance", 1, "raw_brilliance")
+give("soul_weave", 1, "esoteric_spool", part="binding")
+give("mana_weave", 1, "blank_thread", part="binding")
 give("adamant_will", 2, "adaminite")
 give("primal_surge", 2, "mithminite")
 give("frostproof", 1, "zeith_fur", part="lining")

@@ -82,7 +82,9 @@ PARTS = {
     # ---- handles
     "treated_wood": ("Treated Wood", 0xFF8A5A32, ["organic", "wood", "basic"], "#c:rods/wooden",
                      {"rod": rod(0.15, 0.1, 0.0, ("flexible", 2), ("sturdy", 1))}),
-    "plastic": ("Plastic", 0xFFE8E8E8, ["synthetic", "intermediate"], "#c:rods/plastic",
+    "plastic": ("Plastic", 0xFFE8E8E8, ["synthetic", "intermediate"],
+                ["#c:rods/plastic", "#c:plastics", "industrialforegoing:plastic", "mekanism:hdpe_sheet",
+                 "mekanism:hdpe_rod", "#c:plates/plastic"],
                 {"rod": rod(0.15, 0.05, 0.1, ("flexible", 3), ("light", 1))}),
     "prismarine_rod": ("Prismarine Rod", 0xFF5AB8A8, ["gem", "intermediate"], "#c:rods/prismarine",
                        {"rod": rod(0.1, 0.1, 0.0, ("aquatic", 2))}),
@@ -121,11 +123,11 @@ PARTS = {
     "red_thread": ("Red Thread", 0xFFC83030, ["organic", "fiber", "intermediate"], ["twilightforest:red_thread"],
                    {"binding": binding(0.1, 0.0, ("lucky", 1), ("flexible", 2)), "cord": cord(0.15)}),
     "rope": ("Rope", 0xFFA88A5A, ["organic", "fiber", "basic"],
-             ["#c:ropes", "create:rope", "quark:rope"],
+             ["#c:ropes", "quark:rope"],
              {"binding": binding(0.05, 0.0, ("sturdy", 1), ("flexible", 1)), "cord": cord(0.05)}),
     "wild_vines": ("Wild Vines", 0xFF4A8A3A, ["organic", "fiber", "basic"],
                    ["quark:cut_vine", "hexerei:willow_vines", "antarchy:creepvine", "antarchy:gorevine",
-                    "antarchy:molting_vines", "antarchy:spiraling_vines", "allthemodium:ancient_cavevines"],
+                    "antarchy:molting_vines", "antarchy:spiraling_vines"],
                    {"binding": binding(0.05, 0.0, ("organic", 1), ("flexible", 1)), "cord": cord(0.05)}),
 
     # ---- grips and armor linings
@@ -489,6 +491,14 @@ import compat_018  # noqa: E402
 _new = compat_018.parts(tip, coating, setting, binding, cord, grip, lining, fletching)
 assert not set(_new) & set(PARTS), set(_new) & set(PARTS)
 _ported = set(__import__("re").findall(r'^\s*"([a-z0-9_]+)": \("', open(os.path.join(os.path.dirname(__file__), "port_materials.py")).read(), __import__("re").M))
+assert not set(_new) & _ported, set(_new) & _ported
+PARTS.update(_new)
+
+# 0.35: more crafting items, Malum spirits and Thaumaturge primal crystals (tools/compat_035.py)
+import compat_035  # noqa: E402
+
+_new = compat_035.parts(tip, coating, setting, binding, cord, grip, lining, fletching, rod, op)
+assert not set(_new) & set(PARTS), set(_new) & set(PARTS)
 assert not set(_new) & _ported, set(_new) & _ported
 PARTS.update(_new)
 

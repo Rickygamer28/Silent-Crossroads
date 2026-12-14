@@ -468,7 +468,7 @@ t("arcane_conduit", main=["lustrous", "accelerate", "renew"])
 t("starlit_fluix", main=["stellar", "refractive", "lustrous"])
 t("sanctified_gold", main=["sc:trophy_hunter", "holy", "brilliant", "lucky"])
 t("frostforged_steel", main=["sc:dragon_strike_ice", "chilled", "adamant"])
-t("voidcursed_metal", main=["sc:soulbound", "void_ward", "cursed"])
+t("voidcursed_metal", main=["sc:soulbound", "void_ward"])
 t("draconic_matter", main=["magnetic", "hard", "mighty"])
 t("hellforged_steel", main=["sc:dragon_strike_fire", "sc:inferno_shell", "fiery", "flame_ward", "magmatic"])
 t("stormcharged_steel", main=["sc:dragon_strike_lightning", "sc:stormcaller", "accelerate", "sc:insulated", "jagged"])
@@ -490,9 +490,9 @@ t("templar_steel", main=["sc:armor_breaker", "holy", "adamant", "sturdy"])
 t("sherwood_steel", main=["sc:armor_breaker", "renew", "light", "sturdy"])
 t("dragonslayer_steel", main=["sc:armor_breaker", "flame_ward", "mighty", "adamant"])
 t("bloomsteel", main=["sc:mana_mend", "sc:replant", "sc:bountiful_harvest", "organic", "fortunate", "flexible"])
-t("aurelian_thaumium", main=["holy", "lustrous", "brilliant", "light"])
+t("aurelian_thaumium", main=["holy", "lustrous", "brilliant"])
 t("cinderforged_steel", main=["fiery", "flame_ward", "hard", "sturdy", "malleable"])
-t("phantom_voidmetal", main=["void_ward", "moonwalker", "light", "jagged"])
+t("phantom_voidmetal", main=["void_ward", "moonwalker", "jagged"])
 t("neutronic_draconium", main=["sc:unbreakable", "sc:dense", "mighty", "crushing"])
 t("eternium", main=["sc:unbreakable", "sc:infinity_edge", "sc:collapsing_star", "sc:overreach", "mighty", "crushing"])
 t("quartzsteel", main=["sc:wrench", "sc:knockback", "refractive", "malleable"])
@@ -535,7 +535,7 @@ t("chaotic_violet_matter", main=["sc:chaotic_overload", "sc:energy_core", "sc:ma
 t("matrix_unobtainium", main=["sc:unbreakable", "sc:worldbreaker", "sc:overreach", "crushing", "refractive", "void_ward"])
 # 0.31 alloys
 t("gearwright_alloy", main=["sc:wrench", "sc:knockback", "hard", "magnetic"])
-t("sanctum_silver", main=["holy+1", "lustrous", "renew", "brilliant"])
+t("sanctum_silver", main=["holy+1", "lustrous", "renew"])
 t("solar_ember", main=["sc:blazing_charge", "fiery", "flame_ward", "heat_resistant", "brilliant"])
 t("frostcircuit_steel", main=["sc:froststeel_chill", "sc:deep_freeze", "chilled", "accelerate", "refractive"])
 t("mossbound_iron", main=["sc:bonded", "sc:mana_mend", "lucky", "fortunate", "sturdy"])
@@ -545,7 +545,7 @@ t("quadrivium_gold", main=["sc:spellbound", "sc:mana_regen", "holy", "lucky"])
 t("pulse_quartz_copper", main=["sc:conductive", "accelerate", "refractive", "malleable", "lustrous"])
 t("bulwark_steel", main=["sc:bonded", "hard", "sturdy", "bastion"])
 t("runic_starsteel", main=["sc:swift_casting", "sc:mana_well", "sc:mana_mend", "stellar", "lustrous", "light"])
-t("netherveil_steel", stage="M", main=["sc:weakening", "void_ward", "jagged", "kitty_vision"])
+t("netherveil_steel", stage="M", main=["sc:weakening", "void_ward", "jagged"])
 t("quantum_iridite", main=["sc:energite_cell", "sc:radiation_shield", "accelerate", "hard", "sturdy"])
 t("infernal_dawnsteel", main=["sc:emberforged", "fiery", "heat_resistant", "flame_ward", "malleable"])
 t("verdant_knightsteel", main=["sc:replant", "sc:pixie_grace", "adamant", "organic", "lucky"])
@@ -585,6 +585,14 @@ for _mid, _stage, _parts in compat_018.MAIN_SETS:
     t(_mid, stage=_stage, **_parts) if _stage else t(_mid, **_parts)
 for _mid, _name, _color, _tier, _base in compat_018.EMPOWERED:
     t(_mid, **S[_base])
+
+# 0.35 (tools/compat_035.py)
+import compat_035  # noqa: E402
+
+for _mid, _stage, _parts in compat_035.sets():
+    t(_mid, stage=_stage, **_parts)
+for _mid, _parts in compat_035.MAIN_SETS:
+    t(_mid, **_parts)
 
 # Signature traits that are strong per level: capped below their stage level.
 # Dodge stacks on all four armor pieces, so 2 levels already give a 20% (Foresight) or 16% (Void Rift) chance.

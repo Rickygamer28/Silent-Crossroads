@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/tertium",
+    {
+      "id": "#c:gems/tertium",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.arcane_spirit.desc"
+  },
+  "effects": [
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "malum:arcane_resonance",
+            "operation": "add_multiplied_base",
+            "values": [
+              0.05,
+              0.1,
+              0.15
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    },
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "malum:soul_ward_capacity",
+            "operation": "add_value",
+            "values": [
+              1.0,
+              2.0,
+              3.0
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.arcane_spirit"
+  }
+}

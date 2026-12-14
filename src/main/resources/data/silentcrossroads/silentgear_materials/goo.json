@@ -1,0 +1,44 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "basic"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/goo"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF6E674E",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.goo"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:lining": {
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 0.5
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:bounce"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:slime_bounce"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

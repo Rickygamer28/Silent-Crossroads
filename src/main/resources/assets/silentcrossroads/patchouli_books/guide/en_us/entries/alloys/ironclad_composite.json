@@ -2,7 +2,7 @@
   "name": "Ironclad Composite",
   "icon": "silentcrossroads:ironclad_composite_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 21,
+  "sortnum": 22,
   "pages": [
     {
       "type": "patchouli:spotlight",

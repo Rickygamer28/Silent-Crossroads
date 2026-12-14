@@ -2,7 +2,7 @@
   "name": "Voidcursed Metal",
   "icon": "silentcrossroads:voidcursed_metal_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 9,
+  "sortnum": 10,
   "pages": [
     {
       "type": "patchouli:spotlight",

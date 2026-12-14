@@ -2,7 +2,7 @@
   "name": "Celestial Concord",
   "icon": "silentcrossroads:celestial_concord_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 50,
+  "sortnum": 51,
   "pages": [
     {
       "type": "patchouli:spotlight",

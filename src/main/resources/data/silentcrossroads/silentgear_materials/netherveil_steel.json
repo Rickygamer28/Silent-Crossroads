@@ -66,13 +66,13 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:kitty_vision"
+          "level": 2,
+          "trait": "silentcrossroads:spirit_reaper"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:spirit_reaper"
+          "trait": "silentcrossroads:vis_weave"
         },
         {
           "conditions": [],

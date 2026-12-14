@@ -2,7 +2,7 @@
   "name": "Templar Steel",
   "icon": "silentcrossroads:templar_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 97,
+  "sortnum": 98,
   "pages": [
     {
       "type": "patchouli:spotlight",

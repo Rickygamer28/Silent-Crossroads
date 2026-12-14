@@ -32,7 +32,6 @@ BATTERIES = [
     "oritech:basic_battery", "oritech:advanced_battery",
     "immersiveengineering:capacitor_lv", "immersiveengineering:capacitor_mv", "immersiveengineering:capacitor_hv",
     *(f"fluxnetworks:{t}_flux_storage" for t in ("basic", "herculean", "gargantuan")),
-    *(f"allthemodium:{t}_capacitor" for t in ("allthemodium", "vibranium", "unobtainium")),
 ]
 
 

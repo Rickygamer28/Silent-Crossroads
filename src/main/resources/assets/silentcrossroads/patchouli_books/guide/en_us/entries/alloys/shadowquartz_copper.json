@@ -2,12 +2,12 @@
   "name": "Shadowquartz Copper",
   "icon": "silentcrossroads:shadowquartz_copper_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 42,
+  "sortnum": 43,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:shadowquartz_copper_ingot",
-      "text": "Made from Quartz Enriched Copper and Black Quartz, with Tinted Glass in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 302 durability, 3 attack, 7 mining speed, 14 armor."
+      "text": "Made from Quartz Enriched Copper and Black Quartz, with Tinted Glass in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 303 durability, 3 attack, 7 mining speed, 15 armor."
     },
     {
       "type": "patchouli:text",

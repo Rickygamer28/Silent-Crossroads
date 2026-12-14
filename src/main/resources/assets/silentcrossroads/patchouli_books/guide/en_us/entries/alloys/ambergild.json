@@ -2,12 +2,12 @@
   "name": "Ambergild",
   "icon": "silentcrossroads:ambergild_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 41,
+  "sortnum": 42,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:ambergild_ingot",
-      "text": "Made from Arcane Gold and Amber, with Honeycomb in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 352 durability, 2 attack, 12 mining speed, 14 armor."
+      "text": "Made from Arcane Gold and Amber, with Honeycomb in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 365 durability, 2 attack, 12 mining speed, 15 armor."
     },
     {
       "type": "patchouli:text",

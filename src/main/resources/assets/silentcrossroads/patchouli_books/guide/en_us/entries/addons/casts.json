@@ -2,7 +2,7 @@
   "name": "Casts for Add-on Gear",
   "icon": "minecraft:iron_ingot",
   "category": "silentcrossroads:addons",
-  "sortnum": 106,
+  "sortnum": 107,
   "pages": [
     {
       "type": "patchouli:text",

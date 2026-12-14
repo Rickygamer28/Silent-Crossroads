@@ -2,7 +2,7 @@
   "name": "Upgrade Modules",
   "icon": "silentcrossroads:drill_module_speed",
   "category": "silentcrossroads:drill",
-  "sortnum": 111,
+  "sortnum": 112,
   "pages": [
     {
       "type": "patchouli:text",

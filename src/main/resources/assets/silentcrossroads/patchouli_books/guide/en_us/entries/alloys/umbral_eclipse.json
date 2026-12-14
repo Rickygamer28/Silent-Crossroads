@@ -2,7 +2,7 @@
   "name": "Umbral Eclipse",
   "icon": "silentcrossroads:umbral_eclipse_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 89,
+  "sortnum": 90,
   "pages": [
     {
       "type": "patchouli:spotlight",

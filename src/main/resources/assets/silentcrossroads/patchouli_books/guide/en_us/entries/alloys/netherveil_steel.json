@@ -2,7 +2,7 @@
   "name": "Netherveil Steel",
   "icon": "silentcrossroads:netherveil_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 78,
+  "sortnum": 79,
   "pages": [
     {
       "type": "patchouli:spotlight",

@@ -301,6 +301,34 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
         100, T(("silentgear:mighty", 3), ("silentgear:void_ward", 1), ("silentgear:accelerate", 2)),
         ["draconicadditions:chaos_heart"], cats=("gem", "endgame"))
 
+    # ---------------------------------------------------------------- 0.35: more of the pack's crafting materials
+    SC = "silentcrossroads"
+    metal("rogdorium", "Rogdorium", "undergarden", 0xFF6D8DA3, "iron", 700, 3.0, 7.0, 17, 1.0, 18, 45,
+          T(("silentgear:sturdy", 1), ("silentgear:malleable", 1)), 1100)
+    metal("relic_gold", "Relic Gold", "companions", 0xFFD2BA2F, "iron", 350, 2.0, 12.0, 12, 0.0, 30, 50,
+          T(("silentgear:gold_digger", 1), ("silentgear:brilliant", 1)), 1000, ingot="companions:relic_gold")
+    metal("hop_graphite", "HOP Graphite", "immersiveengineering", 0xFF2E2E2E, "iron", 400, 2.0, 7.0, 13, 0.5, 14, 35,
+          T(("silentgear:light", 2), ("silentgear:flexible", 1)), 1200)
+    # Malum's crafting gems (their Malum attribute traits are given in traits.py)
+    gem("blazing_quartz", "Blazing Quartz", "malum", 0xFFFAB73E, "iron", 450, 3.0, 8.0, 14, 0.5, 20, 45,
+        T(("silentgear:fiery", 1), ("silentgear:lustrous", 1)), ["malum:blazing_quartz"])
+    gem("refined_soulstone", "Refined Soulstone", "malum", 0xFF704172, "iron", 500, 3.0, 7.5, 15, 1.0, 22, 45,
+        T(("silentgear:lustrous", 1), (f"{SC}:weakening", 1)), ["malum:refined_soulstone"])
+    gem("raw_brilliance", "Brilliance", "malum", 0xFF5E8080, "iron", 400, 2.5, 8.0, 14, 0.5, 28, 50,
+        T(("silentgear:lucky", 1), ("silentgear:brilliant", 1)), ["malum:raw_brilliance"])
+    gem("quicksilver", "Quicksilver", "thaumaturge", 0xFFD5D5F9, "iron", 400, 2.5, 10.0, 13, 0.5, 26, 50,
+        T(("silentgear:accelerate", 1), ("silentgear:light", 1)), ["thaumaturge:quicksilver"], tag="c:gems/quicksilver")
+    gem("resonating_gem", "Resonating Gem", "astralsorcery", 0xFF1D4E7A, "diamond", 1300, 4.5, 10.0, 19, 2.0, 24, 60,
+        T(("silentgear:stellar", 1), ("silentgear:refractive", 1)), ["astralsorcery:resonating_gem"])
+    gem("soul_shard", "Soul Shard", "eidolon_repraised", 0xFFA86EC7, "iron", 450, 3.0, 7.5, 14, 0.5, 22, 40,
+        T(("silentgear:cursed", 1), (f"{SC}:weakening", 1)), ["eidolon_repraised:soul_shard"])
+    gem("bismuth_crystal", "Bismuth Crystal", "pastel", 0xFF535A8F, "diamond", 1100, 4.0, 9.5, 19, 2.0, 22, 55,
+        T(("silentgear:refractive", 1), ("silentgear:lustrous", 1)), ["pastel:bismuth_crystal"])
+    gem("luminous_crystal", "Luminous Crystal", "apotheosis", 0xFF6D61F8, "diamond", 1000, 3.5, 10.0, 18, 1.5, 30, 60,
+        T(("silentgear:lustrous", 2), ("silentgear:lucky", 1)), ["apotheosis:luminous_crystal_shard"])
+    gem("uraninite", "Uraninite", "powah", 0xFF04A74E, "iron", 600, 3.5, 7.5, 15, 1.0, 16, 45,
+        T(("silentgear:accelerate", 1), ("silentgear:jagged", 1)), ["powah:uraninite"])
+
     # Wyrmroost platinum is untagged; joining it to c:ingots/platinum lets the existing platinum material use it
     GEM_TAGS["c:ingots/platinum"] = ["wyrmroost:platinum_ingot"]
     GEM_TAGS["c:storage_blocks/platinum"] = ["wyrmroost:platinum_block"]

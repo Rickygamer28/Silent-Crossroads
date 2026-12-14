@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/soulium",
+    {
+      "id": "#c:gems/soulium",
+      "required": false
+    }
+  ]
+}

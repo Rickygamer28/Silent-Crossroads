@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "eidolon_repraised:lesser_soul_gem",
+      "required": false
+    }
+  ]
+}

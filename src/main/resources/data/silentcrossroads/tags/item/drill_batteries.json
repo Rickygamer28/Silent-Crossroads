@@ -152,18 +152,6 @@
     {
       "id": "fluxnetworks:gargantuan_flux_storage",
       "required": false
-    },
-    {
-      "id": "allthemodium:allthemodium_capacitor",
-      "required": false
-    },
-    {
-      "id": "allthemodium:vibranium_capacitor",
-      "required": false
-    },
-    {
-      "id": "allthemodium:unobtainium_capacitor",
-      "required": false
     }
   ]
 }

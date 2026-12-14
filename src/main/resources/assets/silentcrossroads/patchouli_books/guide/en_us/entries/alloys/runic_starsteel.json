@@ -2,12 +2,12 @@
   "name": "Runic Starsteel",
   "icon": "silentcrossroads:runic_starsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 77,
+  "sortnum": 78,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:runic_starsteel_ingot",
-      "text": "Made from Starmetal, Mithril and Mana Diamond, with Amethyst Shard in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1848 durability, 4.5 attack, 13 mining speed, 23 armor."
+      "text": "Made from Starmetal, Mithril and Mana Diamond, with Amethyst Shard in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1853 durability, 4.5 attack, 13 mining speed, 23 armor."
     },
     {
       "type": "patchouli:text",

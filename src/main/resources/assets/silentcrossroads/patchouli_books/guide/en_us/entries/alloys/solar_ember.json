@@ -2,7 +2,7 @@
   "name": "Solar Ember",
   "icon": "silentcrossroads:solar_ember_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 69,
+  "sortnum": 70,
   "pages": [
     {
       "type": "patchouli:spotlight",

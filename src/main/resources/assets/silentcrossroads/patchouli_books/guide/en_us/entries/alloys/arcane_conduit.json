@@ -2,12 +2,12 @@
   "name": "Arcane Conduit",
   "icon": "silentcrossroads:arcane_conduit_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 5,
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:arcane_conduit_ingot",
-      "text": "Made from Thaumium and Energized Steel, with Redstone in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 634 durability, 3 attack, 11 mining speed, 18 armor."
+      "text": "Made from Thaumium and Energized Steel, with Redstone in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 642 durability, 3 attack, 11 mining speed, 18 armor."
     },
     {
       "type": "patchouli:text",

@@ -2,7 +2,7 @@
   "name": "Bloomsteel",
   "icon": "silentcrossroads:bloomsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 27,
+  "sortnum": 28,
   "pages": [
     {
       "type": "patchouli:spotlight",

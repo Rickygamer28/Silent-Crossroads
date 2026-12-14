@@ -2,7 +2,7 @@
   "name": "Quartzsteel",
   "icon": "silentcrossroads:quartzsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 31,
+  "sortnum": 32,
   "pages": [
     {
       "type": "patchouli:spotlight",

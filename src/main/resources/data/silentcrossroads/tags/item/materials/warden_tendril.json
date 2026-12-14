@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "apothic_enchanting:warden_tendril",
+      "required": false
+    }
+  ]
+}

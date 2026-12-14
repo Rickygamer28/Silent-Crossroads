@@ -39,7 +39,7 @@ import java.util.Optional;
 import java.util.Set;
 
 /**
- * Runs alloy set bonuses and trait combos (BonusData). Neither is a Silent Gear trait: they are worked out from the
+ * Runs alloy set bonuses, coating sets and trait combos (BonusData). Neither is a Silent Gear trait: they are worked out from the
  * gear a player wears and holds whenever they matter, so they never take a trait slot.
  */
 public final class BonusEngine {
@@ -77,6 +77,22 @@ public final class BonusEngine {
             BonusData.SetBonus set = alloy == null ? null : BonusData.SETS.get(alloy);
             if (set != null) {
                 for (Bonus b : set.bonuses()) out.add(new Active(b, 1f, pieces));
+            }
+            // four coatings of the same spirit or primal crystal, whatever the plates are made of
+            String coat = null;
+            List<ItemStack> coated = new ArrayList<>(4);
+            for (EquipmentSlot slot : ARMOR) {
+                ItemStack stack = entity.getItemBySlot(slot);
+                String c = AlloyGear.coatingMaterial(stack);
+                if (c == null || !BonusData.COAT_SETS.containsKey(c) || (coat != null && !coat.equals(c))) {
+                    coat = null;
+                    break;
+                }
+                coat = c;
+                coated.add(stack);
+            }
+            if (coat != null) {
+                for (Bonus b : BonusData.COAT_SETS.get(coat)) out.add(new Active(b, 1f, coated));
             }
         }
         if (Config.get(Config.TRAIT_COMBOS)) {
@@ -344,6 +360,22 @@ public final class BonusEngine {
                             Component.translatable("set.silentcrossroads.half." + half.id() + "." + half.level())))
                             .withStyle(style));
                 }
+            }
+        }
+        if (Config.get(Config.SET_BONUSES) && stack.getItem() instanceof GearArmorItem) {
+            String coat = AlloyGear.coatingMaterial(stack);
+            if (coat != null && BonusData.COAT_SETS.containsKey(coat)) {
+                int worn = 0;
+                Player player = event.getEntity();
+                if (player != null) {
+                    for (EquipmentSlot slot : ARMOR) {
+                        if (coat.equals(AlloyGear.coatingMaterial(player.getItemBySlot(slot)))) worn++;
+                    }
+                }
+                tip.add(Component.translatable("coat.silentcrossroads.title",
+                        Component.translatable("material.silentcrossroads." + coat), worn).withStyle(ChatFormatting.LIGHT_PURPLE));
+                tip.add(Component.literal("  ").append(Component.translatable("coat.silentcrossroads." + coat))
+                        .withStyle(worn == 4 ? ChatFormatting.YELLOW : ChatFormatting.GRAY));
             }
         }
         if (Config.get(Config.TRAIT_COMBOS)) {

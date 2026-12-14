@@ -66,17 +66,17 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:jagged"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:overcharge"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:vis_weave"
         },
         {
           "conditions": [],
@@ -130,17 +130,17 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:jagged"
         },
         {
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:overcharge"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:vis_weave"
         },
         {
           "conditions": [],
@@ -163,7 +163,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:light"
+          "trait": "silentgear:jagged"
         }
       ]
     },
@@ -190,11 +190,6 @@
         "value": 21.0
       },
       "traits": [
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:light"
-        },
         {
           "conditions": [],
           "level": 2,

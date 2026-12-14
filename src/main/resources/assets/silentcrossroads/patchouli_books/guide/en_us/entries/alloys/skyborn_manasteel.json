@@ -2,7 +2,7 @@
   "name": "Skyborn Manasteel",
   "icon": "silentcrossroads:skyborn_manasteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 32,
+  "sortnum": 33,
   "pages": [
     {
       "type": "patchouli:spotlight",

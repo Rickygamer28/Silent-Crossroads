@@ -2,12 +2,12 @@
   "name": "Arc Chrome",
   "icon": "silentcrossroads:arc_chrome_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 45,
+  "sortnum": 46,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:arc_chrome_ingot",
-      "text": "Made from Chrome and Charged Certus Quartz, with Redstone Torch in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 674 durability, 3 attack, 8.5 mining speed, 19 armor."
+      "text": "Made from Chrome and Charged Certus Quartz, with Redstone Torch in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 675 durability, 3 attack, 9 mining speed, 19 armor."
     },
     {
       "type": "patchouli:text",

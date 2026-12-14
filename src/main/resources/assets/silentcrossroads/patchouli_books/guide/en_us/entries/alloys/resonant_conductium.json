@@ -2,12 +2,12 @@
   "name": "Resonant Conductium",
   "icon": "silentcrossroads:resonant_conductium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 24,
+  "sortnum": 25,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:resonant_conductium_ingot",
-      "text": "Made from Energized Steel, Vibrant Alloy, Fluxite and Fluix, with Redstone Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1461 durability, 4.5 attack, 13.5 mining speed, 21 armor."
+      "text": "Made from Energized Steel, Vibrant Alloy, Fluxite and Fluix, with Redstone Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1485 durability, 4.5 attack, 13.5 mining speed, 21 armor."
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,24 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.ordo_vis.desc"
+  },
+  "effects": [
+    {
+      "dodge_chance_per_level": 0.0,
+      "reduction_per_level": 0.02,
+      "type": "silentcrossroads:damage_reduction"
+    },
+    {
+      "cleared_effects": [
+        "thaumaturge:flux_taint",
+        "thaumaturge:vis_exhaust"
+      ],
+      "type": "silentgear:cancel_effects"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.ordo_vis"
+  }
+}

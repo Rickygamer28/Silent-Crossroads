@@ -2,7 +2,7 @@
   "name": "Endbound Alloy",
   "icon": "silentcrossroads:endbound_alloy_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 25,
+  "sortnum": 26,
   "pages": [
     {
       "type": "patchouli:spotlight",

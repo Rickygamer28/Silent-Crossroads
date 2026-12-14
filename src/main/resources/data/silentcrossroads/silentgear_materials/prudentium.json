@@ -8,7 +8,7 @@
     ],
     "gear_type_blacklist": [],
     "ingredient": {
-      "tag": "c:ingots/prudentium"
+      "tag": "silentcrossroads:materials/prudentium"
     },
     "part_substitutes": {}
   },

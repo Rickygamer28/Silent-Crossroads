@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/awakened_supremium",
+    {
+      "id": "#c:gems/awakened_supremium",
+      "required": false
+    }
+  ]
+}

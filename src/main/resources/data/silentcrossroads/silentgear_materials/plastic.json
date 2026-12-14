@@ -7,7 +7,7 @@
     ],
     "gear_type_blacklist": [],
     "ingredient": {
-      "tag": "c:rods/plastic"
+      "tag": "silentcrossroads:materials/plastic"
     },
     "part_substitutes": {}
   },
