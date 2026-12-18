@@ -1,0 +1,43 @@
+{
+  "name": "Wyrmroost",
+  "icon": "wyrmroost:blue_geode",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 190,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wyrmroost brings 5 Silent Gear materials: Blue Geode, Dragon Soul Crystal, Drake Backplate, Purple Geode and Red Geode.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "wyrmroost:blue_geode",
+      "title": "Blue Geode",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1732 durability.$(br)$(l)Traits:$() Aquatic I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "wyrmroost:soul_crystal",
+      "title": "Dragon Soul Crystal",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "wyrmroost:drake_backplate",
+      "title": "Drake Backplate",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "wyrmroost:purple_geode",
+      "title": "Purple Geode",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(l)Traits:$() Void Ward I, Stellar I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "wyrmroost:red_geode",
+      "title": "Red Geode",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(l)Traits:$() Fiery I (head)."
+    }
+  ],
+  "flag": "mod:wyrmroost"
+}

@@ -2,22 +2,22 @@
   "name": "Prismatic Chaos",
   "icon": "silentcrossroads:prismatic_chaos_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 86,
+  "sortnum": 87,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:prismatic_chaos_ingot",
-      "text": "Made from Randomium, Fluix and Celestial Crystal, with Rabbit Foot in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1547 durability, 4.5 attack, 11.5 mining speed, 22 armor."
+      "text": "Made from Randomium, Fluix and Celestial Crystal, plus Rabbit Foot in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 1547 durability, 4.5 attack, 11.5 speed, 22 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:prismatic_chaos",
-      "text": "Prismatic Chaos gear as it looks in your game: with $(l)gear shading$() its metals (Randomium, Fluix and Celestial Crystal) flow along every part. Hover over a piece to see its name."
+      "text": "Prismatic Chaos gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1200$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Prismatic Chaos plates gives:$(br2)$(l)Chaos II:$() 20% chance to give attackers a random bad effect for 4 s.$(br)$(l)Overclock II:$() Haste I.$(br)$(l)Starlit II:$() Night Vision and Luck I.$(br2)Nine ingots make a $(l)Block of Prismatic Chaos$(). With Productive Metalworks, the block melts in the Foundry and molten Prismatic Chaos casts back into it in a casting basin."
+      "text": "A full set of Prismatic Chaos armor gives:$(br2)$(l)Chaos II:$() 20% chance to give attackers a random bad effect for 4 s.$(br)$(l)Overclock II:$() Haste I.$(br)$(l)Starlit II:$() Night Vision and Luck I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:randomium,mod:ae2,mod:astralsorcery",

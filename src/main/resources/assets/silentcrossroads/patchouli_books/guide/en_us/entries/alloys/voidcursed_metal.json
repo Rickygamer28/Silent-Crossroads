@@ -2,22 +2,22 @@
   "name": "Voidcursed Metal",
   "icon": "silentcrossroads:voidcursed_metal_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 11,
+  "sortnum": 12,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:voidcursed_metal_ingot",
-      "text": "Made from Cursium and Void Metal, with Ender Eye in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3120 durability, 8 attack, 15 mining speed, 25 armor."
+      "text": "Made from Cursium and Void Metal, plus Ender Eye in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 3120 durability, 8 attack, 15 speed, 25 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:voidcursed_metal",
-      "text": "Voidcursed Metal gear as it looks in your game: with $(l)gear shading$() its metals (Cursium and Void Metal) flow along every part. Hover over a piece to see its name."
+      "text": "Voidcursed Metal gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1800$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Voidcursed Metal plates gives:$(br2)$(l)Bloodthirst III:$() Your melee hits heal you for 9% of their damage.$(br)$(l)Void III:$() Attackers get Wither II for 3 s.$(br2)Nine ingots make a $(l)Block of Voidcursed Metal$(). With Productive Metalworks, the block melts in the Foundry and molten Voidcursed Metal casts back into it in a casting basin."
+      "text": "A full set of Voidcursed Metal armor gives:$(br2)$(l)Bloodthirst III:$() Your melee hits heal you for 9% of their damage.$(br)$(l)Void III:$() Attackers get Wither II for 3 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:cataclysm,mod:thaumaturge",

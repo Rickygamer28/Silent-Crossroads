@@ -1,0 +1,67 @@
+{
+  "name": "Forbidden Arcanus",
+  "icon": "forbidden_arcanus:arcane_crystal",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 145,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Forbidden Arcanus brings 9 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forbidden_arcanus:arcane_crystal",
+      "title": "Arcane Crystal",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 611 durability.$(br)$(l)Traits:$() Brilliant I, Lustrous I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forbidden_arcanus:dragon_scale",
+      "title": "Arcane Dragon Scale",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Fireproof I, Brilliant I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forbidden_arcanus:dark_matter",
+      "title": "Arcanus Dark Matter",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(l)Traits:$() Void Ward II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forbidden_arcanus:corrupted_arcane_crystal",
+      "title": "Corrupted Arcane Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(l)Traits:$() Cursed I, Brilliant I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forbidden_arcanus:deorum_ingot",
+      "title": "Deorum",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 473 durability.$(br)$(l)Traits:$() Holy I, Lucky II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forbidden_arcanus:edelwood_stick",
+      "title": "Edelwood",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Lucky I, Flexible II (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forbidden_arcanus:enchanted_soul",
+      "title": "Enchanted Soul",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forbidden_arcanus:obsidiansteel_ingot",
+      "title": "Obsidiansteel",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1664 durability.$(br)$(l)Traits:$() Sturdy II, Flame Ward I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forbidden_arcanus:xpetrified_orb",
+      "title": "Xpetrified Orb",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Coating, Setting."
+    }
+  ],
+  "flag": "mod:forbidden_arcanus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "How Set Bonuses Work",
+  "icon": "minecraft:netherite_chestplate",
+  "category": "silentcrossroads:bonuses",
+  "sortnum": 195,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Three kinds of bonus come from putting the right gear together:$(li)$(l)Alloy sets:$() a full set of armor whose plates are all one Crossroads alloy.$(li)$(l)Coating sets:$() four armor pieces coated with the same spirit or primal crystal.$(li)$(l)Trait combos:$() two traits on one piece of gear."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Alloy sets:$() each metal in the alloy brings a $(l)half$() of the set bonus (Ember, Frost, Arcane and so on). Two metals that bring the same half make it a level stronger, and a higher-tier alloy starts higher.$(br2)Every alloy's page in this book lists its set bonus, and so does its armor's tooltip."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bonuses switch on as you put the pieces on, and off as you take them off. Turn any of them off, or scale them, in the server config."
+    }
+  ]
+}

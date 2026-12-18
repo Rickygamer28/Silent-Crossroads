@@ -1,0 +1,85 @@
+{
+  "name": "EvilCraft",
+  "icon": "evilcraft:corrupted_tear",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 142,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "EvilCraft brings 12 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:corrupted_tear",
+      "title": "Corrupted Tear",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:dark_gem",
+      "title": "Dark Gem",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 473 durability.$(br)$(l)Traits:$() Cursed I, Void Ward I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:dark_power_gem",
+      "title": "Dark Power Gem",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1336 durability.$(br)$(l)Traits:$() Void Ward I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:dark_spike",
+      "title": "Dark Spike",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:dark_stick",
+      "title": "Dark Stick",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Cursed I, Flexible I (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:golden_string",
+      "title": "Golden String",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Brilliant I, Flexible II (binding)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:hardened_blood_shard",
+      "title": "Hardened Blood Shard",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:poison_sac",
+      "title": "Poison Sac",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:spikey_claws",
+      "title": "Spikey Claws",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:vengeance_essence",
+      "title": "Vengeance Essence",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:werewolf_bone",
+      "title": "Werewolf Bone",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Handle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "evilcraft:werewolf_fur",
+      "title": "Werewolf Fur",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Jagged I, Flexible II (grip); Snow Walker I (lining)."
+    }
+  ],
+  "flag": "mod:evilcraft"
+}

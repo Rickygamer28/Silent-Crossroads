@@ -1,0 +1,85 @@
+{
+  "name": "Book of Dragons",
+  "icon": "bookofdragons:deadlynadder_scales",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 128,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Book of Dragons brings 12 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:deadlynadder_scales",
+      "title": "Deadly Nadder Scales",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Jagged II (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:fireproof_scalemail",
+      "title": "Fireproof Scalemail",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating, Lining.$(br)$(l)Traits:$() Fireproof I, Flame Ward I (coating); Heat-Resistant II (lining)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:gronckle_iron",
+      "title": "Gronckle Iron",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(l)Traits:$() Light I, Sturdy II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:gronckle_scales",
+      "title": "Gronckle Scales",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Sturdy II (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:hideouszippleback_scales",
+      "title": "Hideous Zippleback Scales",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Venom II (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:hobgobbler_scales",
+      "title": "Hobgobbler Scales",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Lucky I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:monstrousnightmare_scales",
+      "title": "Monstrous Nightmare Scales",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Flame Ward I, Fiery II (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:nightfury_scales",
+      "title": "Night Fury Scales",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Kitty Vision I, Light II (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:skrill_scales",
+      "title": "Skrill Scales",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Accelerate II (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:speed_stinger_scales",
+      "title": "Speed Stinger Scales",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Light II (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:terrible_terror_scales",
+      "title": "Terrible Terror Scales",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Light I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:whisperingdeath_scales",
+      "title": "Whispering Death Scales",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Crushing II (coating)."
+    }
+  ],
+  "flag": "mod:bookofdragons"
+}

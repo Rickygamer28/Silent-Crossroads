@@ -2,22 +2,22 @@
   "name": "Supreme Allthemodium",
   "icon": "silentcrossroads:supreme_allthemodium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 37,
+  "sortnum": 38,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:supreme_allthemodium_ingot",
-      "text": "Made from Allthemodium and Supremium, with Nether Star in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 21 attack, 26 mining speed, 38 armor."
+      "text": "Made from Allthemodium and Supremium, plus Nether Star in the crafting grid, or mixed in the Gear Forge.$(br2)Endgame tier: 9001 durability, 21 attack, 26 speed, 38 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:supreme_allthemodium",
-      "text": "Supreme Allthemodium gear as it looks in your game: with $(l)gear shading$() its metals (Allthemodium and Supremium) flow along every part. Hover over a piece to see its name."
+      "text": "Supreme Allthemodium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)3000$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Supreme Allthemodium plates gives:$(br2)$(l)Bulwark IV:$() 12% less damage from everything.$(br)$(l)Warborn IV:$() +20% damage dealt.$(br2)Nine ingots make a $(l)Block of Supreme Allthemodium$(). With Productive Metalworks, the block melts in the Foundry and molten Supreme Allthemodium casts back into it in a casting basin."
+      "text": "A full set of Supreme Allthemodium armor gives:$(br2)$(l)Bulwark IV:$() 12% less damage from everything.$(br)$(l)Warborn IV:$() +20% damage dealt.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:allthemodium,mod:mysticalagriculture",

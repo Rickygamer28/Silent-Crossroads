@@ -2,22 +2,22 @@
   "name": "Bloomsteel",
   "icon": "silentcrossroads:bloomsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 29,
+  "sortnum": 30,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:bloomsteel_ingot",
-      "text": "Made from Manasteel, Prudentium and Steeleaf, with Flowering Azalea in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 12 mining speed, 23 armor."
+      "text": "Made from Manasteel, Prudentium and Steeleaf, plus Flowering Azalea in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 1890 durability, 4.5 attack, 12 speed, 23 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:bloomsteel",
-      "text": "Bloomsteel gear as it looks in your game: with $(l)gear shading$() its metals (Manasteel, Prudentium and Steeleaf) flow along every part. Hover over a piece to see its name."
+      "text": "Bloomsteel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1000$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Bloomsteel plates gives:$(br2)$(l)Verdant IV:$() Each piece repairs 1 durability every 4 s.$(br2)Nine ingots make a $(l)Block of Bloomsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Bloomsteel casts back into it in a casting basin."
+      "text": "A full set of Bloomsteel armor gives:$(br2)$(l)Verdant IV:$() Each piece repairs 1 durability every 4 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:botania,mod:mysticalagriculture,mod:twilightforest",

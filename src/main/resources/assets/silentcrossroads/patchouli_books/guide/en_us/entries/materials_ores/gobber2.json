@@ -1,0 +1,31 @@
+{
+  "name": "Gobber",
+  "icon": "gobber2:gobber2_ingot_end",
+  "category": "silentcrossroads:materials_ores",
+  "sortnum": 146,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gobber brings 3 Silent Gear materials: End Gobber, Gobber and Nether Gobber.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "gobber2:gobber2_ingot_end",
+      "title": "End Gobber",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Gobber End tier, 3885 durability.$(br)$(l)Traits:$() Void Ward I, Renew II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "gobber2:gobber2_ingot",
+      "title": "Gobber",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Gobber tier, 3885 durability.$(br)$(l)Traits:$() Lucky I, Flexible II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "gobber2:gobber2_ingot_nether",
+      "title": "Nether Gobber",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Gobber Nether tier, 3885 durability.$(br)$(l)Traits:$() Flame Ward I, Flexible III (head)."
+    }
+  ],
+  "flag": "mod:gobber2"
+}

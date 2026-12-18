@@ -1,0 +1,31 @@
+{
+  "name": "Solar Flux Reborn",
+  "icon": "solarflux:photovoltaic_cell_1",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 171,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Solar Flux Reborn brings 3 Silent Gear materials: Basic Photovoltaic Cell, Elite Photovoltaic Cell and Photovoltaic Cell.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "solarflux:photovoltaic_cell_1",
+      "title": "Basic Photovoltaic Cell",
+      "text": "Material, mid game.$(br)$(l)Parts:$() Tip, Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "solarflux:photovoltaic_cell_5",
+      "title": "Elite Photovoltaic Cell",
+      "text": "Material, endgame.$(br)$(l)Parts:$() Tip, Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "solarflux:photovoltaic_cell_3",
+      "title": "Photovoltaic Cell",
+      "text": "Material, late game.$(br)$(l)Parts:$() Tip, Coating."
+    }
+  ],
+  "flag": "mod:solarflux"
+}

@@ -2,11 +2,15 @@
   "name": "Spirits and Primal Crystals",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:basics",
-  "sortnum": 4,
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Malum's nine $(l)spirits$() and Thaumaturge's seven $(l)primal vis crystals$() (Aer, Aqua, Ignis, Ordo, Perditio, Terra, Vitium) are Silent Gear materials. Each brings one trait of its own: Sacred heals and smites undead, Aerial and Aer make you lighter on your feet, Infernal and Ignis burn, and so on."
+      "text": "Malum's nine $(l)spirits$() and Thaumaturge's seven $(l)primal vis crystals$() (Aer, Aqua, Ignis, Ordo, Perditio, Terra, Vitium) are Silent Gear materials."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each brings one trait of its own: Sacred heals and smites undead, Aerial and Aer make you lighter on your feet, Infernal and Ignis burn, and so on."
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,31 @@
+{
+  "name": "Mystical Agradditions",
+  "icon": "mysticalagradditions:dragon_scale",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 160,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mystical Agradditions brings 3 Silent Gear materials: Dragon Scale, Insanium and Withering Soul.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mysticalagradditions:dragon_scale",
+      "title": "Dragon Scale",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mysticalagradditions:insanium_ingot",
+      "title": "Insanium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(l)Traits:$() Organic III, Fortunate III, Accelerate I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mysticalagradditions:withering_soul",
+      "title": "Withering Soul",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip, Setting."
+    }
+  ],
+  "flag": "mod:mysticalagradditions"
+}

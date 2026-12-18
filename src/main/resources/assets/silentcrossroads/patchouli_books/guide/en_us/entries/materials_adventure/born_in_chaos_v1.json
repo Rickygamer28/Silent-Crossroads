@@ -1,0 +1,133 @@
+{
+  "name": "Born in Chaos",
+  "icon": "born_in_chaos_v1:bloody_gadfly_eye",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 129,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Born in Chaos brings 20 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:bloody_gadfly_eye",
+      "title": "Bloody Gadfly Eye",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:bone_handle",
+      "title": "Bone Handle",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Handle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:bone_heart",
+      "title": "Bone Heart",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:dark_metal_ingot",
+      "title": "Dark Metal",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(l)Traits:$() Hard I, Sturdy I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:armor_plate_from_dark_metal",
+      "title": "Dark Metal Armor Plate",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:dark_rod",
+      "title": "Dark Rod",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Handle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:diamond_termite_shard",
+      "title": "Diamond Termite Shard",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:ethereal_spirit",
+      "title": "Ethereal Spirit",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:fangofthe_hound_leader",
+      "title": "Fang of the Hound Leader",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:fused_bone",
+      "title": "Fused Bone",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Handle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:sea_terror_eye",
+      "title": "Glutton Fish Eye",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:krampus_horn",
+      "title": "Krampus Horn",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:lifestealer_bone",
+      "title": "Lifestealer Bone",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Handle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:monster_skin",
+      "title": "Monster Skin",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Grip, Lining."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:nightmare_claw",
+      "title": "Nightmare Claw",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:phantom_powder",
+      "title": "Phantom Powder",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:seedof_chaos",
+      "title": "Seed of Chaos",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:smoldering_infernal_ember",
+      "title": "Smoldering Infernal Ember",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:spider_mandible",
+      "title": "Spider Mandible",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "born_in_chaos_v1:spiny_shell",
+      "title": "Spiny Shell",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating."
+    }
+  ],
+  "flag": "mod:born_in_chaos_v1"
+}

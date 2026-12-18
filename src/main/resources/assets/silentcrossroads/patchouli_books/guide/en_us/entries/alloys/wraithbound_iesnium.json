@@ -2,22 +2,26 @@
   "name": "Wraithbound Iesnium",
   "icon": "silentcrossroads:wraithbound_iesnium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 24,
+  "sortnum": 25,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:wraithbound_iesnium_ingot",
-      "text": "Made from Iesnium, Malignant Pewter and Soularium, with Soul Soil in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 11 mining speed, 23 armor."
+      "text": "Made from Iesnium, Malignant Pewter and Soularium, plus Soul Soil in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 1890 durability, 4.5 attack, 11 speed, 23 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:wraithbound_iesnium",
-      "text": "Wraithbound Iesnium gear as it looks in your game: with $(l)gear shading$() its metals (Iesnium, Malignant Pewter and Soularium) flow along every part. Hover over a piece to see its name."
+      "text": "Wraithbound Iesnium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1600$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Wraithbound Iesnium plates gives:$(br2)$(l)Ender II:$() 30% chance for projectiles to pass through you.$(br)$(l)Bloodthirst II:$() Your melee hits heal you for 6% of their damage.$(br)$(l)Soulguard II:$() Once every 30 s, a hit on you is cut by 60%.$(br2)Nine ingots make a $(l)Block of Wraithbound Iesnium$(). With Productive Metalworks, the block melts in the Foundry and molten Wraithbound Iesnium casts back into it in a casting basin."
+      "text": "A full set of Wraithbound Iesnium armor gives:$(br2)$(l)Ender II:$() 30% chance for projectiles to pass through you.$(br)$(l)Bloodthirst II:$() Your melee hits heal you for 6% of their damage.$(br)$(l)Soulguard II:$() Once every 30 s, a hit on you is cut by 60%."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:occultism,mod:malum,mod:enderio",

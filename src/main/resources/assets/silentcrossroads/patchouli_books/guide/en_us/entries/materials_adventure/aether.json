@@ -1,0 +1,37 @@
+{
+  "name": "The Aether",
+  "icon": "aether:aerogel",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 180,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Aether brings 4 Silent Gear materials: Aerogel, Ambrosium, Gravitite and Zanite.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "aether:aerogel",
+      "title": "Aerogel",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "aether:ambrosium_shard",
+      "title": "Ambrosium",
+      "text": "Gem, early game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "aether:enchanted_gravitite",
+      "title": "Gravitite",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(l)Traits:$() Light II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "aether:zanite_gemstone",
+      "title": "Zanite",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 250 durability.$(br)$(l)Traits:$() Lustrous I (head)."
+    }
+  ],
+  "flag": "mod:aether"
+}

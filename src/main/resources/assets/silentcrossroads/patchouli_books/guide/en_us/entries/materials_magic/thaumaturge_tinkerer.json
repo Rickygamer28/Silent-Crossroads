@@ -1,0 +1,83 @@
+{
+  "name": "Thaumaturge Tinkerer",
+  "icon": "minecraft:experience_bottle",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 176,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Thaumaturge Tinkerer brings 5 Silent Gear materials: Celestial Pearl, Ichor, Ichor Cloth, Ichorcloth Rod and Ichorium.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge_tinkerer:sky_pearl",
+      "title": "Celestial Pearl",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting.",
+      "flag": "&mod:thaumaturge_tinkerer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturgictinkerer:sky_pearl",
+      "title": "Celestial Pearl",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting.",
+      "flag": "&mod:thaumaturgictinkerer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge_tinkerer:ichor",
+      "title": "Ichor",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip, Coating.",
+      "flag": "&mod:thaumaturge_tinkerer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturgictinkerer:ichor",
+      "title": "Ichor",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip, Coating.",
+      "flag": "&mod:thaumaturgictinkerer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge_tinkerer:ichor_cloth",
+      "title": "Ichor Cloth",
+      "text": "Cloth, endgame.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Renew I, Flexible III (grip); Light I (lining).",
+      "flag": "&mod:thaumaturge_tinkerer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturgictinkerer:ichor_cloth",
+      "title": "Ichor Cloth",
+      "text": "Cloth, endgame.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Renew I, Flexible III (grip); Light I (lining).",
+      "flag": "&mod:thaumaturgictinkerer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge_tinkerer:ichorcloth_rod",
+      "title": "Ichorcloth Rod",
+      "text": "Cloth, endgame.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Renew I, Light I (handle).",
+      "flag": "&mod:thaumaturge_tinkerer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturgictinkerer:ichorcloth_rod",
+      "title": "Ichorcloth Rod",
+      "text": "Cloth, endgame.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Renew I, Light I (handle).",
+      "flag": "&mod:thaumaturgictinkerer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge_tinkerer:ichor_ingot",
+      "title": "Ichorium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3396 durability.$(br)$(l)Traits:$() Renew II (head).",
+      "flag": "&mod:thaumaturge_tinkerer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturgictinkerer:ichorium_ingot",
+      "title": "Ichorium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3396 durability.$(br)$(l)Traits:$() Renew II (head).",
+      "flag": "&mod:thaumaturgictinkerer"
+    }
+  ],
+  "flag": "silentcrossroads_tinkerer"
+}

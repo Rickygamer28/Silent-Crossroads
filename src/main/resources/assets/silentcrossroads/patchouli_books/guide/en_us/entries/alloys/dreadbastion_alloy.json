@@ -2,22 +2,26 @@
   "name": "Dreadbastion Alloy",
   "icon": "silentcrossroads:dreadbastion_alloy_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 85,
+  "sortnum": 86,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:dreadbastion_alloy_ingot",
-      "text": "Made from Malignant Pewter, Dark Steel, Ancient Metal and Obsidiansteel, with Crying Obsidian in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 9 mining speed, 23 armor."
+      "text": "Made from Malignant Pewter, Dark Steel, Ancient Metal and Obsidiansteel, plus Crying Obsidian in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 1890 durability, 4.5 attack, 9 speed, 23 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:dreadbastion_alloy",
-      "text": "Dreadbastion Alloy gear as it looks in your game: with $(l)gear shading$() its metals (Malignant Pewter, Dark Steel, Ancient Metal and Obsidiansteel) flow along every part. Hover over a piece to see its name."
+      "text": "Dreadbastion Alloy gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1500$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Dreadbastion Alloy plates gives:$(br2)$(l)Bloodthirst II:$() Your melee hits heal you for 6% of their damage.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br)$(l)Chrono II:$() 8% chance to dodge a hit.$(br2)Nine ingots make a $(l)Block of Dreadbastion Alloy$(). With Productive Metalworks, the block melts in the Foundry and molten Dreadbastion Alloy casts back into it in a casting basin."
+      "text": "A full set of Dreadbastion Alloy armor gives:$(br2)$(l)Bloodthirst II:$() Your melee hits heal you for 6% of their damage.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br)$(l)Chrono II:$() 8% chance to dodge a hit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:malum,mod:enderio,mod:cataclysm,mod:forbidden_arcanus",

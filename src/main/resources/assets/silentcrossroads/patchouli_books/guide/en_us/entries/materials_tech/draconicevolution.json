@@ -1,0 +1,43 @@
+{
+  "name": "Draconic Evolution",
+  "icon": "draconicevolution:awakened_draconium_ingot",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 137,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Draconic Evolution brings 5 Silent Gear materials: Awakened Draconium, Chaos Fragment, Chaos Shard, Draconium and Dragon Heart.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "draconicevolution:awakened_draconium_ingot",
+      "title": "Awakened Draconium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(l)Traits:$() Magnetic III, Renew II, Flame Ward I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "draconicevolution:medium_chaos_frag",
+      "title": "Chaos Fragment",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "draconicevolution:chaos_shard",
+      "title": "Chaos Shard",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Coating.$(br)$(l)Traits:$() Void Ward I, Mighty I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "draconicevolution:draconium_ingot",
+      "title": "Draconium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(l)Traits:$() Magnetic II, Hard II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "draconicevolution:dragon_heart",
+      "title": "Dragon Heart",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating, Setting."
+    }
+  ],
+  "flag": "mod:draconicevolution"
+}

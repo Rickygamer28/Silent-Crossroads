@@ -2,22 +2,22 @@
   "name": "Aurelian Thaumium",
   "icon": "silentcrossroads:aurelian_thaumium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 30,
+  "sortnum": 31,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:aurelian_thaumium_ingot",
-      "text": "Made from Thaumium, Mithrillium and Deorum, with Lapis Lazuli in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1855 durability, 4.5 attack, 12 mining speed, 23 armor."
+      "text": "Made from Thaumium, Mithrillium and Deorum, plus Lapis Lazuli in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 1855 durability, 4.5 attack, 12 speed, 23 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:aurelian_thaumium",
-      "text": "Aurelian Thaumium gear as it looks in your game: with $(l)gear shading$() its metals (Thaumium, Mithrillium and Deorum) flow along every part. Hover over a piece to see its name."
+      "text": "Aurelian Thaumium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1500$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Aurelian Thaumium plates gives:$(br2)$(l)Arcane III:$() 30% less magic damage.$(br)$(l)Fortune II:$() Luck II.$(br2)Nine ingots make a $(l)Block of Aurelian Thaumium$(). With Productive Metalworks, the block melts in the Foundry and molten Aurelian Thaumium casts back into it in a casting basin."
+      "text": "A full set of Aurelian Thaumium armor gives:$(br2)$(l)Arcane III:$() 30% less magic damage.$(br)$(l)Fortune II:$() Luck II.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:thaumaturge,mod:thaumadditions,mod:forbidden_arcanus",

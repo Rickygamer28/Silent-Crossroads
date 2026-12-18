@@ -2,22 +2,22 @@
   "name": "Eclipsed Starmetal",
   "icon": "silentcrossroads:eclipsed_starmetal_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 16,
+  "sortnum": 17,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:eclipsed_starmetal_ingot",
-      "text": "Made from Eclipse Alloy and Starmetal, with Phantom Membrane in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3774 durability, 9 attack, 19 mining speed, 26 armor."
+      "text": "Made from Eclipse Alloy and Starmetal, plus Phantom Membrane in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 3774 durability, 9 attack, 19 speed, 26 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:eclipsed_starmetal",
-      "text": "Eclipsed Starmetal gear as it looks in your game: with $(l)gear shading$() its metals (Eclipse Alloy and Starmetal) flow along every part. Hover over a piece to see its name."
+      "text": "Eclipsed Starmetal gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1500$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Eclipsed Starmetal plates gives:$(br2)$(l)Nightstalker III:$() +24% damage at night.$(br)$(l)Starlit III:$() Night Vision and Luck II.$(br2)Nine ingots make a $(l)Block of Eclipsed Starmetal$(). With Productive Metalworks, the block melts in the Foundry and molten Eclipsed Starmetal casts back into it in a casting basin."
+      "text": "A full set of Eclipsed Starmetal armor gives:$(br2)$(l)Nightstalker III:$() +24% damage at night.$(br)$(l)Starlit III:$() Night Vision and Luck II.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:justdirethings,mod:astralsorcery",

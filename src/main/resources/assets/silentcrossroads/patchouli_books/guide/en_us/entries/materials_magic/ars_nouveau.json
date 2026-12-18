@@ -1,0 +1,85 @@
+{
+  "name": "Ars Nouveau",
+  "icon": "ars_nouveau:abjuration_essence",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 125,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ars Nouveau brings 12 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:abjuration_essence",
+      "title": "Abjuration Essence",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:air_essence",
+      "title": "Air Essence",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:blank_thread",
+      "title": "Blank Thread",
+      "text": "Fiber, mid game.$(br)$(l)Parts:$() Binding, Bowstring."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:conjuration_essence",
+      "title": "Conjuration Essence",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:earth_essence",
+      "title": "Earth Essence",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:fire_essence",
+      "title": "Fire Essence",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:magebloom_fiber",
+      "title": "Magebloom Fiber",
+      "text": "Fiber, mid game.$(br)$(l)Parts:$() Head, Grip, Binding, Lining, Bowstring.$(br)$(l)Head:$() 0 durability.$(br)$(l)Traits:$() Mana Regen I, Mana Boost I (head); Terminus I (grip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:manipulation_essence",
+      "title": "Manipulation Essence",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:source_gem",
+      "title": "Source Gem",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 300 durability.$(br)$(l)Traits:$() Brittle I, Mana Regen I, Mana Boost III (head); Lustrous IV (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:water_essence",
+      "title": "Water Essence",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:wilden_horn",
+      "title": "Wilden Horn",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:wilden_wing",
+      "title": "Wilden Wing",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Fletching."
+    }
+  ],
+  "flag": "mod:ars_nouveau"
+}

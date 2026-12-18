@@ -1,0 +1,61 @@
+{
+  "name": "Eidolon",
+  "icon": "eidolon_repraised:arcane_gold_ingot",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 138,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Eidolon brings 8 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eidolon_repraised:arcane_gold_ingot",
+      "title": "Arcane Gold",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 348 durability.$(br)$(l)Traits:$() Holy I, Brilliant I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eidolon_repraised:lesser_soul_gem",
+      "title": "Lesser Soul Gem",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eidolon_repraised:pewter_ingot",
+      "title": "Pewter",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 473 durability.$(br)$(l)Traits:$() Holy I, Malleable II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eidolon_repraised:pewter_inlay",
+      "title": "Pewter Inlay",
+      "text": "Metal, early game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eidolon_repraised:shadow_gem",
+      "title": "Shadow Gem",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(l)Traits:$() Cursed I, Jagged I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eidolon_repraised:soul_shard",
+      "title": "Soul Shard",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 348 durability.$(br)$(l)Traits:$() Cursed I, Weakening I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eidolon_repraised:tattered_cloth",
+      "title": "Tattered Cloth",
+      "text": "Cloth, early game.$(br)$(l)Parts:$() Grip, Lining."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eidolon_repraised:wicked_weave",
+      "title": "Wicked Weave",
+      "text": "Cloth, late game.$(br)$(l)Parts:$() Grip, Lining."
+    }
+  ],
+  "flag": "mod:eidolon_repraised"
+}

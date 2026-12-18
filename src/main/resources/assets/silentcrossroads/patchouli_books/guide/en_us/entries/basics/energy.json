@@ -2,7 +2,7 @@
   "name": "Energy Traits",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:basics",
-  "sortnum": 1,
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",

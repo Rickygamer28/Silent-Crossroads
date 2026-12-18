@@ -1,0 +1,37 @@
+{
+  "name": "Hot Metals",
+  "icon": "productivemetalworks:high_powered_heating_coil",
+  "category": "silentcrossroads:foundry",
+  "sortnum": 192,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "These melt above 1500, out of reach of lava and powered coils: use soul lava or high-powered heating coils (3000). Only the ones your pack has can be made.$(br2)$(li)$(l)1600:$() Iesnium, Netherveil Steel, Supremium and Wraithbound Iesnium",
+      "title": "Hot Metals"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)1800:$() Adaminite, Charged Void Metal, Cursium, Endbound Alloy, Enderite, Phantom Voidmetal, Umbral Eclipse and Voidcursed Metal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)2000:$() Awakened Supremium, Dragonslayer Steel, Fire Dragonsteel, Frostforged Steel, Glacial Gaiasteel, Ice Dragonsteel, Lightning Dragonsteel and Nitroflame Dragonsteel$(li)$(l)2000:$() Stormbloom Dragonsteel and Stormcharged Steel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)2200:$() Collapsar Steel, Dwarf Star Alloy, Mithminite and Umbral Mithminite$(li)$(l)2400:$() Bountiful Insanite and Insanium$(li)$(l)2500:$() Awakened Draconium, Dark Matter, Doomforged Matter and Draconic Matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)3000:$() Abyssal Bedrockium, Awakened Red Matter, Bedrockium, Chaosforged Allthemodium, Draconic Vibranium, Eternium, Event Horizon Alloy and Infinity"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)3000:$() Matrix Unobtainium, Neutronic Draconium, Neutronium, Overcharged Allthemodium, Red Matter, Sovereign Alloy, Starborn Vibranium and Supreme Allthemodium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)3000:$() Unobtainium-Allthemodium Alloy, Unobtainium-Vibranium Alloy and Vibranium-Allthemodium Alloy"
+    }
+  ]
+}

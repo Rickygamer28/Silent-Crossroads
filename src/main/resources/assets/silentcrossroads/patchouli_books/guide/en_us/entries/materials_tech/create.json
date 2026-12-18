@@ -1,0 +1,25 @@
+{
+  "name": "Create",
+  "icon": "create:andesite_alloy",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 133,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Create brings 2 Silent Gear materials: Andesite Alloy and Rose Quartz.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:andesite_alloy",
+      "title": "Andesite Alloy",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 180 durability.$(br)$(l)Traits:$() Crude II, Magnetic I (head); Malleable I (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:polished_rose_quartz",
+      "title": "Rose Quartz",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Coating, Setting."
+    }
+  ],
+  "flag": "mod:create"
+}

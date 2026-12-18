@@ -1,0 +1,20 @@
+{
+  "name": "What's New",
+  "icon": "minecraft:writable_book",
+  "category": "silentcrossroads:basics",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Gear shading:$() every part of Silent Gear gear is shaded in the colours of what it's made of, with vanilla-style shapes, on held, worn and flying gear. See $(l:silentcrossroads:basics/gear_shading)Gear Shading$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Add-ons:$() ReverieGear's 3D weapons and armor sets and the Shuriken add-on are shaded too, and a thrown Brontes keeps its materials.$(br2)$(l)More mods:$() Thaumaturge Tinkerer and Thaumaturgic Tinkerer both work for Ichorium, Ichor and the rest."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)This book:$() Materials by Mod, Set Bonuses and The Foundry are new sections, and alloy pages show their gear and melting temperature."
+    }
+  ]
+}

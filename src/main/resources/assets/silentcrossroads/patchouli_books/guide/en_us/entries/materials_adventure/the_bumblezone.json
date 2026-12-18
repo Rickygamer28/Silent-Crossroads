@@ -1,0 +1,37 @@
+{
+  "name": "The Bumblezone",
+  "icon": "the_bumblezone:bee_stinger",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 181,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Bumblezone brings 4 Silent Gear materials: Bee Stinger, Essence of the Bees, Glistering Honey Crystal and Honey Crystal.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "the_bumblezone:bee_stinger",
+      "title": "Bee Stinger",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "the_bumblezone:essence_of_the_bees",
+      "title": "Essence of the Bees",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "the_bumblezone:glistering_honey_crystal",
+      "title": "Glistering Honey Crystal",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "the_bumblezone:honey_crystal_shards",
+      "title": "Honey Crystal",
+      "text": "Gem, early game.$(br)$(l)Parts:$() Coating."
+    }
+  ],
+  "flag": "mod:the_bumblezone"
+}

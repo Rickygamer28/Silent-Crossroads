@@ -1,0 +1,7 @@
+{
+  "name": "Tech mods",
+  "description": "Machines, energy, matter and automation.",
+  "icon": "minecraft:redstone",
+  "sortnum": 1,
+  "parent": "silentcrossroads:materials"
+}

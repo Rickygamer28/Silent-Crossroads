@@ -2,22 +2,22 @@
   "name": "Arcane Conduit",
   "icon": "silentcrossroads:arcane_conduit_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 7,
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:arcane_conduit_ingot",
-      "text": "Made from Thaumium and Energized Steel, with Redstone in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 642 durability, 3 attack, 11 mining speed, 18 armor."
+      "text": "Made from Thaumium and Energized Steel, plus Redstone in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 642 durability, 3 attack, 11 speed, 18 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:arcane_conduit",
-      "text": "Arcane Conduit gear as it looks in your game: with $(l)gear shading$() its metals (Thaumium and Energized Steel) flow along every part. Hover over a piece to see its name."
+      "text": "Arcane Conduit gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1100$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Arcane Conduit plates gives:$(br2)$(l)Arcane I:$() 10% less magic damage.$(br)$(l)Charged I:$() Speed I.$(br2)Nine ingots make a $(l)Block of Arcane Conduit$(). With Productive Metalworks, the block melts in the Foundry and molten Arcane Conduit casts back into it in a casting basin."
+      "text": "A full set of Arcane Conduit armor gives:$(br2)$(l)Arcane I:$() 10% less magic damage.$(br)$(l)Charged I:$() Speed I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:thaumaturge,mod:powah",

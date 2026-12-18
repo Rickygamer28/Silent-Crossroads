@@ -1,0 +1,55 @@
+{
+  "name": "Deeper and Darker",
+  "icon": "deeperdarker:heart_of_the_deep",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 135,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Deeper and Darker brings 7 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "deeperdarker:heart_of_the_deep",
+      "title": "Heart of the Deep",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "deeperdarker:reinforced_echo_shard",
+      "title": "Reinforced Echo Shard",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "deeperdarker:resonarium_plate",
+      "title": "Resonarium",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "deeperdarker:sculk_bone",
+      "title": "Sculk Bone",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Handle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "deeperdarker:sculk_jaw",
+      "title": "Sculk Jaw",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "deeperdarker:soul_crystal",
+      "title": "Soul Crystal",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "deeperdarker:warden_carapace",
+      "title": "Warden Carapace",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating."
+    }
+  ],
+  "flag": "mod:deeperdarker"
+}

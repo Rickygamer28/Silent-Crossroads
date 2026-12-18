@@ -525,7 +525,16 @@ A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything 
 
 ### Guide and advancements
 
-With **Patchouli** installed, craft a book with an iron ingot to get the **Silent Crossroads Guide** (it's also in the creative tab). It covers the materials, energy traits, settings, the Crossroads alloys, building and using the Gear Forge, melting and repairing gear, the drill (parts, batteries, modules and readout), and the add-on casts and weapons; pages for mods you don't have stay hidden. Each Crossroads alloy has its own page, locked until you've held all of its metals. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill, and a Crossroads Alloys tab fills in as you discover alloys.
+With **Patchouli** installed, craft a book with an iron ingot to get the **Silent Crossroads Guide** (it's also in the creative tab). It covers:
+
+- **Getting Started:** what the mod adds, what's new, gear shading, energy traits and settings.
+- **Materials by Mod:** every material, grouped into magic, tech, adventure, ore and creature mods, one entry per mod and one page per material: the item, the parts it makes, its head stats and its main traits.
+- **Crossroads Alloys:** one page per alloy with its recipe, stats, gear preview, melting temperature and set bonus.
+- **Set Bonuses:** how alloy sets, coating sets and trait combos work, every bonus half by level and the metals that bring it, every combo and every coating set.
+- **The Foundry** (with Productive Metalworks): fuels and coils with their temperatures and costs, the metals that need more than 1500, what to check when something won't melt (heat, paying for the whole item at once, tank room), and amounts and casts.
+- **The Gear Forge**, **Add-on Gear** and **The Drill** (parts, batteries, modules and readout).
+
+Pages for mods you don't have stay hidden. Text pages are split automatically so nothing runs off the page. Each Crossroads alloy has its own page, locked until you've held all of its metals. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill, and a Crossroads Alloys tab fills in as you discover alloys.
 
 Planned ideas for later versions are in [ROADMAP.md](ROADMAP.md).
 

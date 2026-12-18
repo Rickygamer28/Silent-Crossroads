@@ -1,0 +1,31 @@
+{
+  "name": "Critters and Companions",
+  "icon": "crittersandcompanions:dragonfly_wing",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 134,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Critters and Companions brings 3 Silent Gear materials: Dragonfly Wing, Pearl and Silk.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "crittersandcompanions:dragonfly_wing",
+      "title": "Dragonfly Wing",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Fletching."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "crittersandcompanions:pearl",
+      "title": "Pearl",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "crittersandcompanions:silk",
+      "title": "Silk",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Flexible II, Light I (binding)."
+    }
+  ],
+  "flag": "mod:crittersandcompanions"
+}

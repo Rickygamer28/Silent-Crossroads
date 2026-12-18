@@ -2,22 +2,22 @@
   "name": "Glacial Gaiasteel",
   "icon": "silentcrossroads:glacial_gaiasteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 90,
+  "sortnum": 91,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:glacial_gaiasteel_ingot",
-      "text": "Made from Ice Dragonsteel and Gaia Spirit Ingot, with Blue Ice in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8400 durability, 22 attack, 19 mining speed, 38 armor."
+      "text": "Made from Ice Dragonsteel and Gaia Spirit Ingot, plus Blue Ice in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 8400 durability, 22 attack, 19 speed, 38 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:glacial_gaiasteel",
-      "text": "Glacial Gaiasteel gear as it looks in your game: with $(l)gear shading$() its metals (Ice Dragonsteel and Gaia Spirit Ingot) flow along every part. Hover over a piece to see its name."
+      "text": "Glacial Gaiasteel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)2000$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Glacial Gaiasteel plates gives:$(br2)$(l)Frost III:$() Attackers get Slowness III for 3 s.$(br)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br2)Nine ingots make a $(l)Block of Glacial Gaiasteel$(). With Productive Metalworks, the block melts in the Foundry and molten Glacial Gaiasteel casts back into it in a casting basin."
+      "text": "A full set of Glacial Gaiasteel armor gives:$(br2)$(l)Frost III:$() Attackers get Slowness III for 3 s.$(br)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:iceandfire,mod:botania",

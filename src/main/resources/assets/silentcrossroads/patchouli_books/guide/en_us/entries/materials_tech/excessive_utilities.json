@@ -1,0 +1,55 @@
+{
+  "name": "Excessive Utilities",
+  "icon": "excessive_utilities:bedrockium_ingot",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 143,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Excessive Utilities brings 7 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "excessive_utilities:bedrockium_ingot",
+      "title": "Bedrockium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(l)Traits:$() Heavy I, Adamant II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "excessive_utilities:demon_ingot",
+      "title": "Demon Metal",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(l)Traits:$() Fiery I, Cursed I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "excessive_utilities:enchanted_ingot",
+      "title": "Enchanted Metal",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 420 durability.$(br)$(l)Traits:$() Brilliant II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "excessive_utilities:evil_infused_iron_ingot",
+      "title": "Evil Infused Iron",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(l)Traits:$() Cursed II, Mighty I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "excessive_utilities:moon_stone",
+      "title": "Moon Stone",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "excessive_utilities:sun_crystal",
+      "title": "Sun Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "excessive_utilities:unstable_ingot",
+      "title": "Unstable Ingot",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 927 durability.$(br)$(l)Traits:$() Jagged II, Brittle I (head)."
+    }
+  ],
+  "flag": "mod:excessive_utilities"
+}

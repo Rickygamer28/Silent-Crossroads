@@ -1,0 +1,25 @@
+{
+  "name": "Immersive Mechanical",
+  "icon": "immersive_mechanical:ingot_chrome",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 151,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Immersive Mechanical brings 2 Silent Gear materials: Chrome and Nichrome.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "immersive_mechanical:ingot_chrome",
+      "title": "Chrome",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 643 durability.$(br)$(l)Traits:$() Hard I, Refractive I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "immersive_mechanical:ingot_nichrome",
+      "title": "Nichrome",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 650 durability.$(br)$(l)Traits:$() Heat-Resistant I, Flame Ward I (head)."
+    }
+  ],
+  "flag": "mod:immersive_mechanical"
+}

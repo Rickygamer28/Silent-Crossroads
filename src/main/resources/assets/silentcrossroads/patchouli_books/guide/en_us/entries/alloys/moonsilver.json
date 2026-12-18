@@ -2,22 +2,22 @@
   "name": "Moonsilver",
   "icon": "silentcrossroads:moonsilver_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 42,
+  "sortnum": 43,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:moonsilver_ingot",
-      "text": "Made from Arcane Silver and Moonstone Shard, with Glow Ink Sac in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 580 durability, 3 attack, 11 mining speed, 17 armor."
+      "text": "Made from Arcane Silver and Moonstone Shard, plus Glow Ink Sac in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 580 durability, 3 attack, 11 speed, 17 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:moonsilver",
-      "text": "Moonsilver gear as it looks in your game: with $(l)gear shading$() its metals (Arcane Silver and Moonstone Shard) flow along every part. Hover over a piece to see its name."
+      "text": "Moonsilver gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1000$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Moonsilver plates gives:$(br2)$(l)Hallowed I:$() Regeneration I below half health; +5% damage to undead.$(br)$(l)Starlit I:$() Night Vision.$(br2)Nine ingots make a $(l)Block of Moonsilver$(). With Productive Metalworks, the block melts in the Foundry and molten Moonsilver casts back into it in a casting basin."
+      "text": "A full set of Moonsilver armor gives:$(br2)$(l)Hallowed I:$() Regeneration I below half health; +5% damage to undead.$(br)$(l)Starlit I:$() Night Vision.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:voidinspire,mod:pastel",

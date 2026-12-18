@@ -1,0 +1,31 @@
+{
+  "name": "Starcatcher",
+  "icon": "starcatcher:blue_crystal_fin",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 172,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Starcatcher brings 3 Silent Gear materials: Blue Crystal Fin, Elderscale and Lava Crab Claw.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "starcatcher:blue_crystal_fin",
+      "title": "Blue Crystal Fin",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Fletching."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "starcatcher:elderscale",
+      "title": "Elderscale",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Aquatic I, Sturdy I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "starcatcher:lava_crab_claw",
+      "title": "Lava Crab Claw",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Fiery I (tip)."
+    }
+  ],
+  "flag": "mod:starcatcher"
+}

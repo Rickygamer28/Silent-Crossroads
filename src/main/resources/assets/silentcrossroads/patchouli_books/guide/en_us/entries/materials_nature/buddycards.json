@@ -1,0 +1,37 @@
+{
+  "name": "Buddycards",
+  "icon": "buddycards:buddysteel_ingot",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 131,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Buddycards brings 4 Silent Gear materials: Buddysteel, Charged Buddysteel, Perfect Buddysteel and True Perfect Buddysteel.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "buddycards:buddysteel_ingot",
+      "title": "Buddysteel",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(l)Traits:$() Lucky I, Malleable I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "buddycards:charged_buddysteel_ingot",
+      "title": "Charged Buddysteel",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(l)Traits:$() Lucky I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "buddycards:perfect_buddysteel_ingot",
+      "title": "Perfect Buddysteel",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(l)Traits:$() Lucky II, Fortunate I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "buddycards:true_perfect_buddysteel_ingot",
+      "title": "True Perfect Buddysteel",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(l)Traits:$() Lucky III (head)."
+    }
+  ],
+  "flag": "mod:buddycards"
+}

@@ -2,22 +2,22 @@
   "name": "Umbral Arcanite",
   "icon": "silentcrossroads:umbral_arcanite_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 48,
+  "sortnum": 49,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:umbral_arcanite_ingot",
-      "text": "Made from Dark Gem and Arcane Crystal, with Ink Sac in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 642 durability, 3 attack, 11 mining speed, 16 armor."
+      "text": "Made from Dark Gem and Arcane Crystal, plus Ink Sac in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 642 durability, 3 attack, 11 speed, 16 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:umbral_arcanite",
-      "text": "Umbral Arcanite gear as it looks in your game: with $(l)gear shading$() its metals (Dark Gem and Arcane Crystal) flow along every part. Hover over a piece to see its name."
+      "text": "Umbral Arcanite gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1000$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Umbral Arcanite plates gives:$(br2)$(l)Nightstalker I:$() +8% damage at night.$(br)$(l)Arcane I:$() 10% less magic damage.$(br2)Nine ingots make a $(l)Block of Umbral Arcanite$(). With Productive Metalworks, the block melts in the Foundry and molten Umbral Arcanite casts back into it in a casting basin."
+      "text": "A full set of Umbral Arcanite armor gives:$(br2)$(l)Nightstalker I:$() +8% damage at night.$(br)$(l)Arcane I:$() 10% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:evilcraft,mod:forbidden_arcanus",

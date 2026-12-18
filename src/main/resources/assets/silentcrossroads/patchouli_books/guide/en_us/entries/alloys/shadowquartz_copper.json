@@ -2,22 +2,22 @@
   "name": "Shadowquartz Copper",
   "icon": "silentcrossroads:shadowquartz_copper_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 44,
+  "sortnum": 45,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:shadowquartz_copper_ingot",
-      "text": "Made from Quartz Enriched Copper and Black Quartz, with Tinted Glass in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 303 durability, 3 attack, 7 mining speed, 15 armor."
+      "text": "Made from Quartz Enriched Copper and Black Quartz, plus Tinted Glass in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 303 durability, 3 attack, 7 speed, 15 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:shadowquartz_copper",
-      "text": "Shadowquartz Copper gear as it looks in your game: with $(l)gear shading$() its metals (Quartz Enriched Copper and Black Quartz) flow along every part. Hover over a piece to see its name."
+      "text": "Shadowquartz Copper gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1000$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Shadowquartz Copper plates gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Nightstalker I:$() +8% damage at night.$(br2)Nine ingots make a $(l)Block of Shadowquartz Copper$(). With Productive Metalworks, the block melts in the Foundry and molten Shadowquartz Copper casts back into it in a casting basin."
+      "text": "A full set of Shadowquartz Copper armor gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Nightstalker I:$() +8% damage at night.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:refinedstorage,mod:actuallyadditions",

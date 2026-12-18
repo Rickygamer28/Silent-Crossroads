@@ -2,15 +2,23 @@
   "name": "Gear Shading",
   "icon": "minecraft:iron_sword",
   "category": "silentcrossroads:basics",
-  "sortnum": 3,
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Silent Gear tints each part of a tool with one flat colour, so an alloy, a head made from several materials or a rainbow material all come out one colour. With Silent Crossroads every part is $(l)shaded$() instead, in the colours of the item it was made from: shadows and highlights in the material's own hues, every colour of a multi-colour item, and animated items animate."
+      "text": "Silent Gear tints each part of a tool with one flat colour, so an alloy, a head made from several materials or a rainbow material all come out one colour."
     },
     {
       "type": "patchouli:text",
-      "text": "It covers tools, bows, armor icons, curios, part items, worn armor and elytra, shields, arrows in flight, the trident and the drill. Swords, pickaxes, axes, shovels and hoes take $(l)vanilla's shapes$(); the other tools get stick-style handles.$(br2)Each player can tune it in the client settings (the Mods list's config screen): the shading strength, and each part of it on or off."
+      "text": "With Silent Crossroads every part is $(l)shaded$() instead, in the colours of the item it was made from: shadows and highlights in the material's own hues, every colour of a multi-colour item, and animated items animate."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It covers tools, bows, armor icons, curios, part items, worn armor and elytra, shields, arrows in flight, the trident and the drill. Swords, pickaxes, axes, shovels and hoes take $(l)vanilla's shapes$(); the other tools get stick-style handles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each player can tune it in the client settings (the Mods list's config screen): the shading strength, and each part of it on or off."
     },
     {
       "type": "silentcrossroads:gear_preview",

@@ -1,0 +1,85 @@
+{
+  "name": "Quark",
+  "icon": "quark:bonded_leather",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 168,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quark brings 12 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:bonded_leather",
+      "title": "Bonded Leather",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Flexible III (grip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:bottled_cloud",
+      "title": "Bottled Cloud",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:crab_leg",
+      "title": "Crab Leg",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Handle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:crab_shell",
+      "title": "Crab Shell",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:dragon_scale",
+      "title": "Ender Dragon Scale",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Void Ward I, Fireproof I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:diamond_heart",
+      "title": "Heart of Diamond",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:moss_paste",
+      "title": "Moss Paste",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Binding."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:myalite_crystal",
+      "title": "Myalite Crystal",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 348 durability.$(br)$(l)Traits:$() Refractive I, Lustrous I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:ravager_hide",
+      "title": "Ravager Hide",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Heavy I, Flexible II (grip); Bastion I (lining)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:rope",
+      "title": "Rope",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Sturdy I, Flexible I (binding)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:soul_bead",
+      "title": "Soul Bead",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "quark:cut_vine",
+      "title": "Wild Vines",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Organic I, Flexible I (binding)."
+    }
+  ],
+  "flag": "mod:quark"
+}

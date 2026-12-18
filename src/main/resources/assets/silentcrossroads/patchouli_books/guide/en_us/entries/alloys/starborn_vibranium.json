@@ -2,22 +2,22 @@
   "name": "Starborn Vibranium",
   "icon": "silentcrossroads:starborn_vibranium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 97,
+  "sortnum": 98,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:starborn_vibranium_ingot",
-      "text": "Made from Vibranium, End Gobber and Starmetal, with Nether Star in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 27 attack, 21.5 mining speed, 41 armor."
+      "text": "Made from Vibranium, End Gobber and Starmetal, plus Nether Star in the crafting grid, or mixed in the Gear Forge.$(br2)Endgame tier: 9001 durability, 27 attack, 21.5 speed, 41 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:starborn_vibranium",
-      "text": "Starborn Vibranium gear as it looks in your game: with $(l)gear shading$() its metals (Vibranium, End Gobber and Starmetal) flow along every part. Hover over a piece to see its name."
+      "text": "Starborn Vibranium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)3000$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Starborn Vibranium plates gives:$(br2)$(l)Warborn IV:$() +20% damage dealt.$(br)$(l)Ender IV:$() 60% chance for projectiles to pass through you.$(br)$(l)Starlit IV:$() Night Vision and Luck III.$(br2)Nine ingots make a $(l)Block of Starborn Vibranium$(). With Productive Metalworks, the block melts in the Foundry and molten Starborn Vibranium casts back into it in a casting basin."
+      "text": "A full set of Starborn Vibranium armor gives:$(br2)$(l)Warborn IV:$() +20% damage dealt.$(br)$(l)Ender IV:$() 60% chance for projectiles to pass through you.$(br)$(l)Starlit IV:$() Night Vision and Luck III.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:allthemodium,mod:gobber2,mod:astralsorcery",

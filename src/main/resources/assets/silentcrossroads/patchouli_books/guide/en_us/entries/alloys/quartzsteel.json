@@ -2,22 +2,22 @@
   "name": "Quartzsteel",
   "icon": "silentcrossroads:quartzsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 33,
+  "sortnum": 34,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:quartzsteel_ingot",
-      "text": "Made from Andesite Alloy and Certus Quartz, with Quartz in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 262 durability, 2 attack, 6.5 mining speed, 14 armor."
+      "text": "Made from Andesite Alloy and Certus Quartz, plus Quartz in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 262 durability, 2 attack, 6.5 speed, 14 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:quartzsteel",
-      "text": "Quartzsteel gear as it looks in your game: with $(l)gear shading$() its metals (Andesite Alloy and Certus Quartz) flow along every part. Hover over a piece to see its name."
+      "text": "Quartzsteel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)900$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Quartzsteel plates gives:$(br2)$(l)Bulwark I:$() 3% less damage from everything.$(br)$(l)Overclock I:$() Haste I.$(br2)Nine ingots make a $(l)Block of Quartzsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Quartzsteel casts back into it in a casting basin."
+      "text": "A full set of Quartzsteel armor gives:$(br2)$(l)Bulwark I:$() 3% less damage from everything.$(br)$(l)Overclock I:$() Haste I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:create,mod:ae2",

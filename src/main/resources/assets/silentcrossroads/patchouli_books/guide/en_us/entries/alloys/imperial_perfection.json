@@ -2,22 +2,22 @@
   "name": "Imperial Perfection",
   "icon": "silentcrossroads:imperial_perfection_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 64,
+  "sortnum": 65,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:imperial_perfection_ingot",
-      "text": "Made from Imperium and Perfect Buddysteel, with Golden Apple in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3885 durability, 9 attack, 19 mining speed, 26 armor."
+      "text": "Made from Imperium and Perfect Buddysteel, plus Golden Apple in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 3885 durability, 9 attack, 19 speed, 26 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:imperial_perfection",
-      "text": "Imperial Perfection gear as it looks in your game: with $(l)gear shading$() its metals (Imperium and Perfect Buddysteel) flow along every part. Hover over a piece to see its name."
+      "text": "Imperial Perfection gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1500$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Imperial Perfection plates gives:$(br2)$(l)Warborn III:$() +15% damage dealt.$(br)$(l)Fortune III:$() Luck III.$(br2)Nine ingots make a $(l)Block of Imperial Perfection$(). With Productive Metalworks, the block melts in the Foundry and molten Imperial Perfection casts back into it in a casting basin."
+      "text": "A full set of Imperial Perfection armor gives:$(br2)$(l)Warborn III:$() +15% damage dealt.$(br)$(l)Fortune III:$() Luck III.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:mysticalagriculture,mod:buddycards",

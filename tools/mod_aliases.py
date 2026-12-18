@@ -105,7 +105,8 @@ def run():
         s = open(f).read()
         t = s
         for main, (_other, flag, _items) in ALIASES.items():
-            t = re.sub(rf'mod:{main}(?=[,"])', flag, t)
+            # "&mod:..." (an AND of one) marks a page that is only for that mod, so it stays
+            t = re.sub(rf'(?<!&)mod:{main}(?=[,"])', flag, t)
         if t != s:
             open(f, "w").write(t)
             flags += 1

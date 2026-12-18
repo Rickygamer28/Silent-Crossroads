@@ -1,0 +1,49 @@
+{
+  "name": "Hybrid Aquatic",
+  "icon": "hybrid_aquatic:black_pearl",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 148,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hybrid Aquatic brings 6 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "hybrid_aquatic:black_pearl",
+      "title": "Black Pearl",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "hybrid_aquatic:coconut_crab_claw",
+      "title": "Crab Claw",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "hybrid_aquatic:cuttlebone",
+      "title": "Cuttlebone",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Handle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "hybrid_aquatic:karkinos_claw",
+      "title": "Karkinos Claw",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Crushing I (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "hybrid_aquatic:sea_urchin_spine",
+      "title": "Sea Urchin Spine",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "hybrid_aquatic:shark_tooth",
+      "title": "Shark Tooth",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Tip."
+    }
+  ],
+  "flag": "mod:hybrid_aquatic"
+}

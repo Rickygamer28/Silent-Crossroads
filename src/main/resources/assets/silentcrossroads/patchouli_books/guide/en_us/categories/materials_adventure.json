@@ -1,0 +1,7 @@
+{
+  "name": "Adventure and boss mods",
+  "description": "Dimensions, dragons and boss drops.",
+  "icon": "minecraft:wither_skeleton_skull",
+  "sortnum": 2,
+  "parent": "silentcrossroads:materials"
+}

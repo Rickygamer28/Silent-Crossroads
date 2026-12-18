@@ -1,0 +1,19 @@
+{
+  "name": "Industrial Foregoing",
+  "icon": "industrialforegoing:pink_slime_ingot",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 152,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Industrial Foregoing brings 1 Silent Gear material: Pink Slime.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "industrialforegoing:pink_slime_ingot",
+      "title": "Pink Slime",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1145 durability.$(br)$(l)Traits:$() Flexible II (head)."
+    }
+  ],
+  "flag": "mod:industrialforegoing"
+}

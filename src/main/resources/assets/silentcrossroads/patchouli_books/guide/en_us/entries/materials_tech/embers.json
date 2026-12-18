@@ -1,0 +1,49 @@
+{
+  "name": "Embers",
+  "icon": "embers:ashen_fabric",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 139,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Embers brings 6 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "embers:ashen_fabric",
+      "title": "Ashen Fabric",
+      "text": "Cloth, mid game.$(br)$(l)Parts:$() Grip, Lining."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "embers:dawnstone_ingot",
+      "title": "Dawnstone",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 855 durability.$(br)$(l)Traits:$() Heat-Resistant II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "embers:mithril_ingot",
+      "title": "Dwarven Mithril",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(l)Traits:$() Hard II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "embers:ember_crystal",
+      "title": "Ember Crystal",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "embers:ember_shard",
+      "title": "Ember Shard",
+      "text": "Gem, early game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "embers:inflictor_gem",
+      "title": "Inflictor Gem",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Coating, Setting."
+    }
+  ],
+  "flag": "mod:embers"
+}

@@ -2,22 +2,22 @@
   "name": "Crimson Wyrmstone",
   "icon": "silentcrossroads:crimson_wyrmstone_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 49,
+  "sortnum": 50,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:crimson_wyrmstone_ingot",
-      "text": "Made from Red Geode and Empowered Restonia Crystal, with Fire Charge in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 3.5 attack, 12.5 mining speed, 23 armor."
+      "text": "Made from Red Geode and Empowered Restonia Crystal, plus Fire Charge in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 1890 durability, 3.5 attack, 12.5 speed, 23 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:crimson_wyrmstone",
-      "text": "Crimson Wyrmstone gear as it looks in your game: with $(l)gear shading$() its metals (Red Geode and Empowered Restonia Crystal) flow along every part. Hover over a piece to see its name."
+      "text": "Crimson Wyrmstone gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1200$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Crimson Wyrmstone plates gives:$(br2)$(l)Dragonhide II:$() 30% less fire and explosion damage.$(br)$(l)Charged II:$() Speed I.$(br2)Nine ingots make a $(l)Block of Crimson Wyrmstone$(). With Productive Metalworks, the block melts in the Foundry and molten Crimson Wyrmstone casts back into it in a casting basin."
+      "text": "A full set of Crimson Wyrmstone armor gives:$(br2)$(l)Dragonhide II:$() 30% less fire and explosion damage.$(br)$(l)Charged II:$() Speed I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:wyrmroost,mod:actuallyadditions",

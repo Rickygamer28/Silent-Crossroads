@@ -1,0 +1,97 @@
+{
+  "name": "Thaumaturge",
+  "icon": "thaumaturge:crystal_aer",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 174,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Thaumaturge brings 14 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:crystal_aer",
+      "title": "Aer Vis Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:amber",
+      "title": "Amber",
+      "text": "Gem, early game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Stone tier, 180 durability.$(br)$(l)Traits:$() Light I, Organic I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:crystal_aqua",
+      "title": "Aqua Vis Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:crystal_ignis",
+      "title": "Ignis Vis Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:crystal_ordo",
+      "title": "Ordo Vis Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:crystal_perditio",
+      "title": "Perditio Vis Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:primordial_pearl",
+      "title": "Primordial Pearl",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(l)Traits:$() Renew III, Stellar II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:quicksilver",
+      "title": "Quicksilver",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 289 durability.$(br)$(l)Traits:$() Accelerate I, Light I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:taint_fibre",
+      "title": "Taint Fibre",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Cursed I, Flexible II (binding)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:crystal_terra",
+      "title": "Terra Vis Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:fabric",
+      "title": "Thaumic Fabric",
+      "text": "Cloth, mid game.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Flexible II (grip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:ingot_thaumium",
+      "title": "Thaumium",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 500 durability.$(br)$(l)Traits:$() Lustrous I, Malleable I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:crystal_vitium",
+      "title": "Vitium Vis Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumaturge:ingot_void",
+      "title": "Void Metal",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(l)Traits:$() Renew II, Cursed I (head)."
+    }
+  ],
+  "flag": "mod:thaumaturge"
+}

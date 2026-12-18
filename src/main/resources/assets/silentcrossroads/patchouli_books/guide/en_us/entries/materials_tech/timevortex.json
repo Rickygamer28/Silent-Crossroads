@@ -1,0 +1,43 @@
+{
+  "name": "Time Vortex",
+  "icon": "timevortex:artron_crystal",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 184,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Time Vortex brings 5 Silent Gear materials: Artron Crystal, Artronic Gold, Dwarf Star Alloy, Zeiton and Zeiton Steel.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "timevortex:artron_crystal",
+      "title": "Artron Crystal",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 565 durability.$(br)$(l)Traits:$() Accelerate I, Lustrous I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "timevortex:artronic_gold_ingot",
+      "title": "Artronic Gold",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 420 durability.$(br)$(l)Traits:$() Accelerate II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "timevortex:dwarf_star_alloy_ingot",
+      "title": "Dwarf Star Alloy",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(l)Traits:$() Hard II, Bastion I, Heavy I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "timevortex:zeiton_ingot",
+      "title": "Zeiton",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(l)Traits:$() Accelerate I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "timevortex:zeiton_steel_ingot",
+      "title": "Zeiton Steel",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1800 durability.$(br)$(l)Traits:$() Accelerate I, Sturdy I (head)."
+    }
+  ],
+  "flag": "mod:timevortex"
+}

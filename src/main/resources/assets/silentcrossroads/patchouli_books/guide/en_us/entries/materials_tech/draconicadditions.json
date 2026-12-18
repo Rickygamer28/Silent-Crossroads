@@ -1,0 +1,19 @@
+{
+  "name": "Draconic Additions",
+  "icon": "draconicadditions:chaos_heart",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 136,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Draconic Additions brings 1 Silent Gear material: Chaos Heart.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "draconicadditions:chaos_heart",
+      "title": "Chaos Heart",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Void Ward I, Accelerate II (head)."
+    }
+  ],
+  "flag": "mod:draconicadditions"
+}

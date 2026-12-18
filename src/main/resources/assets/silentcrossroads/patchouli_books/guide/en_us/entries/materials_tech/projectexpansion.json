@@ -1,0 +1,97 @@
+{
+  "name": "ProjectExpansion",
+  "icon": "projectexpansion:blue_matter",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 167,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ProjectExpansion brings 14 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:blue_matter",
+      "title": "Blue Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:cyan_matter",
+      "title": "Cyan Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:fading_matter",
+      "title": "Fading Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:final_star_shard",
+      "title": "Final Star Shard",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:green_matter",
+      "title": "Green Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:ianthium_ingot",
+      "title": "Ianthium",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(l)Traits:$() Lucky I, Accelerate I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:lime_matter",
+      "title": "Lime Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:magenta_matter",
+      "title": "Magenta Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:orange_matter",
+      "title": "Orange Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:pink_matter",
+      "title": "Pink Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:purple_matter",
+      "title": "Purple Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:violet_matter",
+      "title": "Violet Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:white_matter",
+      "title": "White Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projectexpansion:yellow_matter",
+      "title": "Yellow Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Hard III (head)."
+    }
+  ],
+  "flag": "mod:projectexpansion"
+}

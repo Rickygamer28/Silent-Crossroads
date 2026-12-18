@@ -1,0 +1,55 @@
+{
+  "name": "Thaumic Additions",
+  "icon": "thaumadditions:adaminite_ingot",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 177,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Thaumic Additions brings 7 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumadditions:adaminite_ingot",
+      "title": "Adaminite",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 2850 durability.$(br)$(l)Traits:$() Renew III, Mighty I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumadditions:adaminite_fabric",
+      "title": "Adaminite Fabric",
+      "text": "Cloth, endgame.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Renew I, Flexible III (grip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumadditions:mithminite_ingot",
+      "title": "Mithminite",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(l)Traits:$() Renew III, Stellar II, Void Ward I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumadditions:mithminite_fabric",
+      "title": "Mithminite Fabric",
+      "text": "Cloth, endgame.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Renew II, Flexible III (grip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumadditions:mithminite_handle",
+      "title": "Mithminite Handle",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Renew I, Stellar I (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumadditions:mithrillium_ingot",
+      "title": "Mithrillium",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(l)Traits:$() Renew II, Light I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumadditions:zeith_fur",
+      "title": "Zeith Fur",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Snow Walker I, Flexible III (grip)."
+    }
+  ],
+  "flag": "mod:thaumadditions"
+}

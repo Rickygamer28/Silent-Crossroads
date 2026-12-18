@@ -1,0 +1,55 @@
+{
+  "name": "Avaritia",
+  "icon": "avaritia:blaze_cube",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 127,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Avaritia brings 7 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "avaritia:blaze_cube",
+      "title": "Blaze Cube",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Fiery II (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "avaritia:crystal_matrix_ingot",
+      "title": "Crystal Matrix",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 8888 durability.$(br)$(l)Traits:$() Lustrous III, Refractive I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "avaritia:diamond_lattice",
+      "title": "Diamond Lattice",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Coating.$(br)$(l)Traits:$() Lustrous I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "avaritia:endest_pearl",
+      "title": "Endest Pearl",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting.$(br)$(l)Traits:$() Reach I (tip); Void Ward I (setting)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "avaritia:infinity_ingot",
+      "title": "Infinity",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium Alloy tier, 9999 durability.$(br)$(l)Traits:$() Mighty III, Renew II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "avaritia:infinity_catalyst",
+      "title": "Infinity Catalyst",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Mighty I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "avaritia:neutron_ingot",
+      "title": "Neutronium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium tier, 9500 durability.$(br)$(l)Traits:$() Heavy II, Crushing III (head)."
+    }
+  ],
+  "flag": "mod:avaritia"
+}

@@ -2,22 +2,22 @@
   "name": "Sourcesalt",
   "icon": "silentcrossroads:sourcesalt_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 45,
+  "sortnum": 46,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:sourcesalt_ingot",
-      "text": "Made from Source Gem and Salis Metal, with Lapis Lazuli in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 593 durability, 3 attack, 9 mining speed, 17 armor."
+      "text": "Made from Source Gem and Salis Metal, plus Lapis Lazuli in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 593 durability, 3 attack, 9 speed, 17 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:sourcesalt",
-      "text": "Sourcesalt gear as it looks in your game: with $(l)gear shading$() its metals (Source Gem and Salis Metal) flow along every part. Hover over a piece to see its name."
+      "text": "Sourcesalt gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1100$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Sourcesalt plates gives:$(br2)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a $(l)Block of Sourcesalt$(). With Productive Metalworks, the block melts in the Foundry and molten Sourcesalt casts back into it in a casting basin."
+      "text": "A full set of Sourcesalt armor gives:$(br2)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:ars_nouveau,mod:thaumaturgetechcompats",

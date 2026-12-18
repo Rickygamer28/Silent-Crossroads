@@ -1,0 +1,55 @@
+{
+  "name": "Allthemodium",
+  "icon": "allthemodium:allthemodium_ingot",
+  "category": "silentcrossroads:materials_ores",
+  "sortnum": 119,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Allthemodium brings 7 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "allthemodium:allthemodium_ingot",
+      "title": "Allthemodium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(l)Traits:$() Malleable IV, Crushing III, Brilliant I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "allthemodium:piglich_heart",
+      "title": "Piglich Heart",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "allthemodium:unobtainium_ingot",
+      "title": "Unobtainium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(l)Traits:$() Malleable V, Crushing V, Flame Ward I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "allthemodium:unobtainium_allthemodium_alloy_ingot",
+      "title": "Unobtainium-Allthemodium Alloy",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(l)Traits:$() Malleable V, Crushing V, Void Ward I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "allthemodium:unobtainium_vibranium_alloy_ingot",
+      "title": "Unobtainium-Vibranium Alloy",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(l)Traits:$() Malleable V, Crushing V, Void Ward I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "allthemodium:vibranium_ingot",
+      "title": "Vibranium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(l)Traits:$() Malleable V, Crushing IV, Flame Ward I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "allthemodium:vibranium_allthemodium_alloy_ingot",
+      "title": "Vibranium-Allthemodium Alloy",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(l)Traits:$() Malleable V, Crushing IV, Flame Ward I (head)."
+    }
+  ],
+  "flag": "mod:allthemodium"
+}

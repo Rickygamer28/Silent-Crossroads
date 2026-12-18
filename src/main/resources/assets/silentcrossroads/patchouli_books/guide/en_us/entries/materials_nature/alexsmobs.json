@@ -1,0 +1,217 @@
+{
+  "name": "Alex's Mobs",
+  "icon": "alexsmobs:bear_fur",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 117,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Alex's Mobs brings 34 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:bear_fur",
+      "title": "Bear Fur",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Head, Grip, Lining.$(br)$(l)Head:$() 0 durability.$(br)$(l)Traits:$() Rustic I (head); Soft I (grip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:bison_fur_block",
+      "title": "Bison Fur",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Rustic I, Flutter I, Snow Walker I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:bison_fur",
+      "title": "Bison Fur Strand",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Grip, Lining."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:blood_sac",
+      "title": "Blood Sac",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Bastion I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:centipede_leg",
+      "title": "Centipede",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Head, Lining.$(br)$(l)Head:$() Diamond tier, 0 durability.$(br)$(l)Traits:$() Kitty Vision I, Organic III, Flexible II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:cockroach_wing",
+      "title": "Cockroach Wing",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Head, Fletching.$(br)$(l)Head:$() 0 durability.$(br)$(l)Traits:$() Sturdy I, Light I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:crocodile_scute",
+      "title": "Crocodile",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Head.$(br)$(l)Head:$() 0 durability.$(br)$(l)Traits:$() Turtle I, Flexible I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:dropbear_claw",
+      "title": "Dropbear Claw",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Head, Tip.$(br)$(l)Traits:$() Sharp I (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:elastic_tendon",
+      "title": "Elastic Tendon",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Flexible V, Cursed III, Swiftness I (binding)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:emu_feather",
+      "title": "Emu Feather",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Fletching."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:farseer_arm",
+      "title": "Farseer Arm",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Flexible III, Rustic III, Weakening I (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:froststalker_horn",
+      "title": "Froststalker Horn",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Head, Tip.$(br)$(l)Traits:$() Chipping I, Synergistic III (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:gazelle_horn",
+      "title": "Gazelle Horn",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Head, Tip.$(br)$(l)Traits:$() Swiftness I (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:hemolymph_sac",
+      "title": "Hemolymph Sac",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Bastion II (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:kangaroo_hide",
+      "title": "Kangaroo Hide",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Flexible III (grip); Light I (lining)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:komodo_spit",
+      "title": "Komodo Spit",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Venom I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:lost_tentacle",
+      "title": "Lost Tentacle",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Flexible V, Swiftness I (binding); Aquatic III (bowstring)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:mimicream",
+      "title": "Mimicream",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Synergistic I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:moose_antler",
+      "title": "Moose Antler",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Head.$(br)$(l)Head:$() 0 durability.$(br)$(l)Traits:$() Crude II, Organic II, Knockback II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:raccoon_tail",
+      "title": "Racoon Tail",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Binding.$(br)$(l)Traits:$() Swift Sneak I (binding)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:roadrunner_feather",
+      "title": "Roadrunner Feather",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Fletching."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:rocky_shell",
+      "title": "Rocky Shell",
+      "text": "Stone, mid game.$(br)$(l)Parts:$() Head, Handle.$(br)$(l)Traits:$() Crushing III, Crude I (head); Chipping III (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:bone_serpent_tooth",
+      "title": "Serpent Tooth",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Head, Tip.$(br)$(l)Traits:$() Eroded II, Sharp II (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:serrated_shark_tooth",
+      "title": "Serrated Shark Tooth",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Head, Tip.$(br)$(l)Traits:$() Chipping II, Sharp III (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:fish_bones",
+      "title": "Skelewag Bone",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Chipping III (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:soul_heart",
+      "title": "Soul Heart",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:spiked_scute",
+      "title": "Spiked Scute",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Head.$(br)$(l)Head:$() 0 durability.$(br)$(l)Traits:$() Turtle I, Thorny I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:spiked_turtle_shell",
+      "title": "Spiked Turtle Shell",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:straddlite",
+      "title": "Straddlite",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Organic I, Crackler I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:tarantula_hawk_wing_fragment",
+      "title": "Tarantula Hawk Wing",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Head, Fletching.$(br)$(l)Head:$() 0 durability.$(br)$(l)Traits:$() Flexible I, Light II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:void_worm_mandible",
+      "title": "Void Worm",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Handle, Coating.$(br)$(l)Traits:$() Void Ward I, Adamant II, Spell Damage II (coating); Flexible II, Hard V (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:void_worm_eye",
+      "title": "Void Worm Eye",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:cachalot_whale_tooth",
+      "title": "Whale Tooth",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Head, Tip.$(br)$(l)Traits:$() Chipping II, Flexible III (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexsmobs:tarantula_hawk_wing",
+      "title": "Whole Tarantula Hawk Wing",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Fletching."
+    }
+  ],
+  "flag": "mod:alexsmobs"
+}

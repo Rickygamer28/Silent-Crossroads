@@ -1,0 +1,97 @@
+{
+  "name": "Pastel",
+  "icon": "pastel:bismuth_crystal",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 164,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pastel brings 14 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:bismuth_crystal",
+      "title": "Bismuth Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(l)Traits:$() Refractive I, Lustrous I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:citrine_shard",
+      "title": "Citrine Shard",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 348 durability.$(br)$(l)Traits:$() Brilliant I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:dragon_talon",
+      "title": "Dragon Talon",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:dragonbone",
+      "title": "Dragonbone",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Flexible III, Fireproof I (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:mermaids_gem",
+      "title": "Mermaid's Gem",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:moonstone_shard",
+      "title": "Moonstone Shard",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 348 durability.$(br)$(l)Traits:$() Moonwalker I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:onyx_shard",
+      "title": "Onyx Shard",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 348 durability.$(br)$(l)Traits:$() Hard I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:paltaeria_gem",
+      "title": "Paltaeria",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(l)Traits:$() Flutter I, Light II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:resonance_shard",
+      "title": "Resonance Shard",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:shimmerstone_gem",
+      "title": "Shimmerstone",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:star_fragment",
+      "title": "Star Fragment",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:storm_stone",
+      "title": "Storm Stone",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:stratine_gem",
+      "title": "Stratine",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(l)Traits:$() Heavy I, Fiery I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pastel:topaz_shard",
+      "title": "Topaz Shard",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 348 durability.$(br)$(l)Traits:$() Lustrous I (head)."
+    }
+  ],
+  "flag": "mod:pastel"
+}

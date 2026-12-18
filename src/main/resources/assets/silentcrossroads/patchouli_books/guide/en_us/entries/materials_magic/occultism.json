@@ -1,0 +1,31 @@
+{
+  "name": "Occultism",
+  "icon": "occultism:awakened_feather",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 162,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Occultism brings 3 Silent Gear materials: Awakened Feather, Iesnium and Spirit Attuned Gem.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "occultism:awakened_feather",
+      "title": "Awakened Feather",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Fletching."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "occultism:iesnium_ingot",
+      "title": "Iesnium",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(l)Traits:$() Accelerate I, Void Ward I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "occultism:spirit_attuned_gem",
+      "title": "Spirit Attuned Gem",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 927 durability.$(br)$(l)Traits:$() Void Ward I, Lucky I (head)."
+    }
+  ],
+  "flag": "mod:occultism"
+}

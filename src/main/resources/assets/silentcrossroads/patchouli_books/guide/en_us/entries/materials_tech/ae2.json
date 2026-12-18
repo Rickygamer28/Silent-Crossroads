@@ -1,0 +1,43 @@
+{
+  "name": "Applied Energistics 2",
+  "icon": "ae2:certus_quartz_crystal",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 123,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Applied Energistics 2 brings 5 Silent Gear materials: Certus Quartz, Charged Certus Quartz, Fluix, Fluix Pearl and Quartz Fiber.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ae2:certus_quartz_crystal",
+      "title": "Certus Quartz",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 250 durability.$(br)$(l)Traits:$() Refractive I, Brittle I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ae2:charged_certus_quartz_crystal",
+      "title": "Charged Certus Quartz",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 289 durability.$(br)$(l)Traits:$() Refractive I, Lustrous I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ae2:fluix_crystal",
+      "title": "Fluix",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 855 durability.$(br)$(l)Traits:$() Refractive II, Lustrous I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ae2:fluix_pearl",
+      "title": "Fluix Pearl",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ae2:quartz_fiber",
+      "title": "Quartz Fiber",
+      "text": "Fiber, mid game.$(br)$(l)Parts:$() Binding, Bowstring."
+    }
+  ],
+  "flag": "mod:ae2"
+}

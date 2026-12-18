@@ -2,7 +2,7 @@
   "name": "Crossroads Alloys",
   "icon": "minecraft:gold_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 5,
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
@@ -14,7 +14,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Each alloy gets its own page here once you've $(l)held all of its metals$(): the page shows what it's made of, its stats and its set bonus. A Crossroads Alloys advancement tab keeps track of the ones you've found.$(br2)A full set of armor made from one alloy gets a $(l)set bonus$(), put together from halves its metals bring. Its armor's tooltip shows the set bonus."
+      "text": "Each alloy gets its own page here once you've $(l)held all of its metals$(): the page shows what it's made of, its stats and its set bonus. A Crossroads Alloys advancement tab keeps track of the ones you've found."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A full set of armor made from one alloy gets a $(l)set bonus$(), put together from halves its metals bring. Its armor's tooltip shows the set bonus."
     }
   ]
 }

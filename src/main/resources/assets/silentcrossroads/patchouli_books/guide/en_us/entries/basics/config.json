@@ -2,7 +2,7 @@
   "name": "Settings and Checks",
   "icon": "minecraft:comparator",
   "category": "silentcrossroads:basics",
-  "sortnum": 2,
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",

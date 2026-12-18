@@ -1,0 +1,78 @@
+{
+  "name": "Vanilla",
+  "icon": "minecraft:chain",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 187,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vanilla brings 11 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:chain",
+      "title": "Chainmail",
+      "text": "Metal, early game.$(br)$(l)Parts:$() Head, Binding.$(br)$(l)Traits:$() Light I, Crude II (head); Hard I (binding)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:dried_kelp",
+      "title": "Dried Kelp",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Head, Grip, Lining, Fletching.$(br)$(l)Head:$() 0 durability.$(br)$(l)Traits:$() Soft V (grip); Crude I, Swift Swim III (lining)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:echo_shard",
+      "title": "Echo Shard",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Malleable IV, Flexible I, Ancient II (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:ender_pearl",
+      "title": "Ender Pearl",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Head, Setting.$(br)$(l)Traits:$() Brittle V, Moonwalker I (head); Mana Regen I, Mana Boost I (setting)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:heart_of_the_sea",
+      "title": "Heart of the Sea",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Setting.$(br)$(l)Traits:$() Swift Swim V, Bastion II, Mana Regen II (setting)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:magma_cream",
+      "title": "Magma Cream",
+      "text": "Slime, early game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Bounce I, Ignite I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:nautilus_shell",
+      "title": "Nautilus Shell",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Head, Setting.$(br)$(l)Traits:$() Chipping III, Aquatic V, Ancient II (head); Heavy I, Mana Regen I, Spell Damage II (setting)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:nether_star",
+      "title": "Nether Star",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip, Setting.$(br)$(l)Traits:$() Chipping II, Cursed II, Swiftness II (tip); Mighty II, Mana Regen I, Spell Damage II (setting)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:rotten_flesh",
+      "title": "Rotten Flesh",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Head, Grip, Lining.$(br)$(l)Head:$() 0 durability.$(br)$(l)Traits:$() Soft I (lining)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:twisting_vines",
+      "title": "Twisting Vines",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Binding.$(br)$(l)Traits:$() Racker I (binding)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:weeping_vines",
+      "title": "Weeping Vines",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Binding.$(br)$(l)Traits:$() Racker I (binding)."
+    }
+  ]
+}

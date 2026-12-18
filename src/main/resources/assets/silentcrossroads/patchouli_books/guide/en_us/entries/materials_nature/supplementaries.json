@@ -1,0 +1,31 @@
+{
+  "name": "Supplementaries",
+  "icon": "supplementaries:ash",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 173,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Supplementaries brings 3 Silent Gear materials: Ash, Flax Fibre and Lumisene.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "supplementaries:ash",
+      "title": "Ash",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Lining."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "supplementaries:flax",
+      "title": "Flax Fibre",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Binding, Bowstring."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "supplementaries:lumisene_bottle",
+      "title": "Lumisene",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating."
+    }
+  ],
+  "flag": "mod:supplementaries"
+}

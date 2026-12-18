@@ -1,0 +1,19 @@
+{
+  "name": "Knight Quest",
+  "icon": "knightquest:lizzy_scale",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 155,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Knight Quest brings 1 Silent Gear material: Lizzy Scale.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "knightquest:lizzy_scale",
+      "title": "Lizzy Scale",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Flexible I (coating)."
+    }
+  ],
+  "flag": "mod:knightquest"
+}

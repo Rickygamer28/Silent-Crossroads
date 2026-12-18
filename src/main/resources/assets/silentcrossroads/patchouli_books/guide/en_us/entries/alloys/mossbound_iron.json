@@ -2,22 +2,26 @@
   "name": "Mossbound Iron",
   "icon": "silentcrossroads:mossbound_iron_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 73,
+  "sortnum": 74,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:mossbound_iron_ingot",
-      "text": "Made from Wrought Iron, Manasteel and Prosperity, with Moss Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 376 durability, 2 attack, 9 mining speed, 17 armor."
+      "text": "Made from Wrought Iron, Manasteel and Prosperity, plus Moss Block in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 376 durability, 2 attack, 9 speed, 17 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:mossbound_iron",
-      "text": "Mossbound Iron gear as it looks in your game: with $(l)gear shading$() its metals (Wrought Iron, Manasteel and Prosperity) flow along every part. Hover over a piece to see its name."
+      "text": "Mossbound Iron gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1000$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Mossbound Iron plates gives:$(br2)$(l)Bulwark I:$() 3% less damage from everything.$(br)$(l)Verdant I:$() Each piece repairs 1 durability every 7 s.$(br)$(l)Fortune I:$() Luck I.$(br2)Nine ingots make a $(l)Block of Mossbound Iron$(). With Productive Metalworks, the block melts in the Foundry and molten Mossbound Iron casts back into it in a casting basin."
+      "text": "A full set of Mossbound Iron armor gives:$(br2)$(l)Bulwark I:$() 3% less damage from everything.$(br)$(l)Verdant I:$() Each piece repairs 1 durability every 7 s.$(br)$(l)Fortune I:$() Luck I."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:twilightforest,mod:botania,mod:mysticalagriculture",

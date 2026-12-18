@@ -1,0 +1,127 @@
+{
+  "name": "Twilight Forest",
+  "icon": "twilightforest:alpha_yeti_fur",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 185,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Twilight Forest brings 19 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:alpha_yeti_fur",
+      "title": "Alpha Yeti Fur",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Head, Grip, Lining.$(br)$(l)Head:$() 640 durability.$(br)$(l)Traits:$() Chilled I, Soft I, Mighty I (head); Sturdy II (grip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:arctic_fur",
+      "title": "Arctic Fur",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Head, Grip, Lining.$(br)$(l)Traits:$() Bastion I, Soft III, Snow Walker I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:borer_essence",
+      "title": "Borer Essence",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:carminite",
+      "title": "Carminite",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Coating, Setting.$(br)$(l)Head:$() Iron tier, 350 durability.$(br)$(l)Traits:$() Gold Digger IV, Mana Boost I, Spell Damage I (coating); Reach IV, Mana Regen I (setting)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:emperors_cloth",
+      "title": "Emperor's Cloth",
+      "text": "Cloth, late game.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Brilliant I, Flexible II (grip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:exanimate_essence",
+      "title": "Exanimate Essence",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:fiery_ingot",
+      "title": "Fiery",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle.$(br)$(l)Head:$() Fiery tier, 2000 durability.$(br)$(l)Traits:$() Fireproof I, Magmatic I, Fiery II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:fiery_blood",
+      "title": "Fiery Blood",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:fiery_tears",
+      "title": "Fiery Tears",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:ironwood_ingot",
+      "title": "Ironwood",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle.$(br)$(l)Head:$() Ironwood tier, 400 durability.$(br)$(l)Traits:$() Organic I, Malleable III, Renew I (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:knightmetal_ingot",
+      "title": "Knightmetal",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle.$(br)$(l)Head:$() Knightmetal tier, 1100 durability.$(br)$(l)Traits:$() Adamant II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:armor_shard",
+      "title": "Knightmetal Shard",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:maze_slime_ball",
+      "title": "Maze Slime",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Lining."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:naga_scale",
+      "title": "Naga Scale",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Head, Grip, Lining.$(br)$(l)Head:$() 440 durability.$(br)$(l)Traits:$() Flexible III, Flame Ward I, Mana Regen II (head); Ancient II (grip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:red_thread",
+      "title": "Red Thread",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Lucky I, Flexible II (binding)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:steeleaf_ingot",
+      "title": "Steeleaf",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Fletching.$(br)$(l)Head:$() Steeleaf tier, 900 durability.$(br)$(l)Traits:$() Organic I, Malleable III, Fortunate II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:tanned_leather",
+      "title": "Tanned Leather",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Grip, Lining."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:treated_leather",
+      "title": "Treated Leather",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Grip, Lining."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:wrought_iron_bar",
+      "title": "Wrought Iron",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 348 durability.$(br)$(l)Traits:$() Heavy I, Sturdy I (head)."
+    }
+  ],
+  "flag": "mod:twilightforest"
+}

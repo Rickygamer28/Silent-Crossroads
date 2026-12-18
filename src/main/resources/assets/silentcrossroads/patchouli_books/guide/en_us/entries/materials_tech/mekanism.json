@@ -1,0 +1,49 @@
+{
+  "name": "Mekanism",
+  "icon": "mekanism:pellet_antimatter",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 158,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mekanism brings 6 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mekanism:pellet_antimatter",
+      "title": "Antimatter",
+      "text": "Material, endgame.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mekanism:alloy_atomic",
+      "title": "Atomic Alloy",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mekanism:alloy_infused",
+      "title": "Infused Alloy",
+      "text": "Metal, early game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mekanism:hdpe_sheet",
+      "title": "Plastic",
+      "text": "Material, mid game.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Flexible III, Light I (handle)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mekanism:alloy_reinforced",
+      "title": "Reinforced Alloy",
+      "text": "Metal, mid game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mekanism:teleportation_core",
+      "title": "Teleportation Core",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Setting."
+    }
+  ],
+  "flag": "mod:mekanism"
+}

@@ -1,9 +1,10 @@
 {
   "name": "Silent Crossroads Guide",
-  "landing_text": "Silent Gear materials for the mods in your pack, Crossroads alloys, the Gear Forge and casts for add-on gear. Everything here only shows up when the mods it needs are installed.",
-  "version": 1,
+  "subtitle": "Silent Gear, crossed with your pack",
+  "landing_text": "Welcome! This book covers what Silent Crossroads adds to $(l)Silent Gear$(): materials from the mods in your pack, Crossroads alloys and their set bonuses, gear shading, the Foundry and the Gear Forge, add-on gear and the drill.$(br2)Only what your pack has shows up here. New to it? Start with $(l:silentcrossroads:basics/overview)Silent Crossroads$(/l).",
+  "version": 2,
   "use_resource_pack": true,
-  "show_progress": false,
+  "show_progress": true,
   "i18n": false,
   "model": "patchouli:book_brown",
   "creative_tab": "silentcrossroads:main"

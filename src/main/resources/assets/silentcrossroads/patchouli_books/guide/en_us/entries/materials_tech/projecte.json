@@ -1,0 +1,25 @@
+{
+  "name": "ProjectE",
+  "icon": "projecte:dark_matter",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 166,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ProjectE brings 2 Silent Gear materials: Dark Matter and Red Matter.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projecte:dark_matter",
+      "title": "Dark Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 7500 durability.$(br)$(l)Traits:$() Mighty II, Hard II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "projecte:red_matter",
+      "title": "Red Matter",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Accelerate II, Hard II (head)."
+    }
+  ],
+  "flag": "mod:projecte"
+}

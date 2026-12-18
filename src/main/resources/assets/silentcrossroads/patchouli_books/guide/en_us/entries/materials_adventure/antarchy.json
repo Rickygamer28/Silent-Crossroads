@@ -1,0 +1,103 @@
+{
+  "name": "Antarchy",
+  "icon": "antarchy:basilisk_fang",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 120,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Antarchy brings 15 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:basilisk_fang",
+      "title": "Basilisk Fang",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Venom II (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:blood_crystal_shard",
+      "title": "Blood Crystal Shard",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:emperor_scorpion_stinger",
+      "title": "Emperor Scorpion Stinger",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:hercules_horn",
+      "title": "Hercules Horn",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:chitin",
+      "title": "Insect Chitin",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:kraken_tooth",
+      "title": "Kraken Tooth",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Aquatic I, Jagged I (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:lucid_pearl",
+      "title": "Lucid Pearl",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:manticore_wing",
+      "title": "Manticore Wing",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Fletching."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:mantis_claw",
+      "title": "Mantis Claw",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Jagged II (tip)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:king_scale",
+      "title": "Monarch Scale",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Bastion I, Hard I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:nightmare_scale",
+      "title": "Nightmare Scale",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Cursed I, Void Ward I (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:primordial_scute",
+      "title": "Primordial Scute",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:tigers_eye",
+      "title": "Tiger's Eye",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:typhonite_spike",
+      "title": "Typhonite Spike",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:worm_tooth",
+      "title": "Worm Tooth",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Chipping I (tip)."
+    }
+  ],
+  "flag": "mod:antarchy"
+}

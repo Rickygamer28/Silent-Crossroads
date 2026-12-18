@@ -1,0 +1,7 @@
+{
+  "name": "Ore mods",
+  "description": "New ores and their metals.",
+  "icon": "minecraft:raw_iron",
+  "sortnum": 3,
+  "parent": "silentcrossroads:materials"
+}

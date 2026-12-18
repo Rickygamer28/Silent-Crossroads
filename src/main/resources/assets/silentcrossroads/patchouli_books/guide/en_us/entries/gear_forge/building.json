@@ -2,11 +2,15 @@
   "name": "Building the Gear Forge",
   "icon": "silentcrossroads:gear_forge_controller",
   "category": "silentcrossroads:gear_forge",
-  "sortnum": 104,
+  "sortnum": 105,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "A 3x3 structure, two layers high. The bottom layer is all $(l)Gear Forge Bricks$(). The top layer is a ring of bricks around an empty basin, with the $(l)Gear Forge Controller$() in the middle of one side, facing out.$(br2)At least one brick of the top ring has to be a $(l)Gear Forge Link$(), touching a Foundry Drain of a formed Foundry."
+      "text": "A 3x3 structure, two layers high. The bottom layer is all $(l)Gear Forge Bricks$(). The top layer is a ring of bricks around an empty basin, with the $(l)Gear Forge Controller$() in the middle of one side, facing out."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "At least one brick of the top ring has to be a $(l)Gear Forge Link$(), touching a Foundry Drain of a formed Foundry."
     },
     {
       "type": "patchouli:multiblock",
@@ -31,6 +35,16 @@
         }
       },
       "text": "Swap any top brick for a Gear Forge Link touching a Foundry Drain."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:gear_forge_controller",
+      "recipe2": "silentcrossroads:gear_forge_bricks"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentcrossroads:gear_forge_link",
+      "text": "The link passes molten metal between the Foundry and the basin."
     }
   ],
   "flag": "mod:productivemetalworks"

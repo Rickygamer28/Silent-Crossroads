@@ -1,0 +1,31 @@
+{
+  "name": "Thaumic Twilight",
+  "icon": "thaumictwilight:twilight_heart",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 178,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Thaumic Twilight brings 3 Silent Gear materials: Crepusculum Shard, Great Naga Scale and Twilight Crystal.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumictwilight:twilight_heart",
+      "title": "Crepusculum Shard",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumictwilight:great_naga_scale",
+      "title": "Great Naga Scale",
+      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Sturdy II (coating)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thaumictwilight:twilight_crystal",
+      "title": "Twilight Crystal",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+    }
+  ],
+  "flag": "mod:thaumictwilight"
+}

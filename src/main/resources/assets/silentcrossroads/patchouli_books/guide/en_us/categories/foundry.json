@@ -1,0 +1,7 @@
+{
+  "name": "The Foundry",
+  "description": "Melting and casting metals with Productive Metalworks: heat, fuel, amounts, and what to check when something won't melt.",
+  "icon": "productivemetalworks:casting_table",
+  "sortnum": 4,
+  "flag": "mod:productivemetalworks"
+}

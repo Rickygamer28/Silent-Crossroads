@@ -1,0 +1,19 @@
+{
+  "name": "Randomium",
+  "icon": "randomium:randomium",
+  "category": "silentcrossroads:materials_ores",
+  "sortnum": 169,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Randomium brings 1 Silent Gear material: Randomium.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "randomium:randomium",
+      "title": "Randomium",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(l)Traits:$() Lucky II (head)."
+    }
+  ],
+  "flag": "mod:randomium"
+}

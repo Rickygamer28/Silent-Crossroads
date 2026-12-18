@@ -1,0 +1,19 @@
+{
+  "name": "Apothic Enchanting",
+  "icon": "apothic_enchanting:warden_tendril",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 122,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Apothic Enchanting brings 1 Silent Gear material: Warden Tendril.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apothic_enchanting:warden_tendril",
+      "title": "Warden Tendril",
+      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Binding, Bowstring."
+    }
+  ],
+  "flag": "mod:apothic_enchanting"
+}

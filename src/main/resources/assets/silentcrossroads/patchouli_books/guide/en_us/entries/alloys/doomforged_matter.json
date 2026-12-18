@@ -2,22 +2,26 @@
   "name": "Doomforged Matter",
   "icon": "silentcrossroads:doomforged_matter_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 96,
+  "sortnum": 97,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:doomforged_matter_ingot",
-      "text": "Made from Cursium, Forgotten Metal and Dark Matter, with Wither Skeleton Skull in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8100 durability, 9.5 attack, 19.5 mining speed, 28 armor."
+      "text": "Made from Cursium, Forgotten Metal and Dark Matter, plus Wither Skeleton Skull in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 8100 durability, 9.5 attack, 19.5 speed, 28 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:doomforged_matter",
-      "text": "Doomforged Matter gear as it looks in your game: with $(l)gear shading$() its metals (Cursium, Forgotten Metal and Dark Matter) flow along every part. Hover over a piece to see its name."
+      "text": "Doomforged Matter gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)2500$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Doomforged Matter plates gives:$(br2)$(l)Bloodthirst III:$() Your melee hits heal you for 9% of their damage.$(br)$(l)Chrono III:$() 12% chance to dodge a hit.$(br)$(l)Dense Matter III:$() Reflects 30% of the damage you take back at the attacker.$(br2)Nine ingots make a $(l)Block of Doomforged Matter$(). With Productive Metalworks, the block melts in the Foundry and molten Doomforged Matter casts back into it in a casting basin."
+      "text": "A full set of Doomforged Matter armor gives:$(br2)$(l)Bloodthirst III:$() Your melee hits heal you for 9% of their damage.$(br)$(l)Chrono III:$() 12% chance to dodge a hit.$(br)$(l)Dense Matter III:$() Reflects 30% of the damage you take back at the attacker."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:cataclysm,mod:undergarden,mod:projecte",

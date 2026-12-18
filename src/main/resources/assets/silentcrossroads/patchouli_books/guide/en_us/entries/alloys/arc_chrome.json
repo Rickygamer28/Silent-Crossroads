@@ -2,22 +2,22 @@
   "name": "Arc Chrome",
   "icon": "silentcrossroads:arc_chrome_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 47,
+  "sortnum": 48,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:arc_chrome_ingot",
-      "text": "Made from Chrome and Charged Certus Quartz, with Redstone Torch in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 675 durability, 3 attack, 9 mining speed, 19 armor."
+      "text": "Made from Chrome and Charged Certus Quartz, plus Redstone Torch in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 675 durability, 3 attack, 9 speed, 19 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:arc_chrome",
-      "text": "Arc Chrome gear as it looks in your game: with $(l)gear shading$() its metals (Chrome and Charged Certus Quartz) flow along every part. Hover over a piece to see its name."
+      "text": "Arc Chrome gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1300$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Arc Chrome plates gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Storm I:$() 5% chance to strike attackers with lightning (8 s cooldown).$(br2)Nine ingots make a $(l)Block of Arc Chrome$(). With Productive Metalworks, the block melts in the Foundry and molten Arc Chrome casts back into it in a casting basin."
+      "text": "A full set of Arc Chrome armor gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Storm I:$() 5% chance to strike attackers with lightning (8 s cooldown).$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:immersive_mechanical,mod:ae2",

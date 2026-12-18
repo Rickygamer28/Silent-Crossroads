@@ -1,0 +1,97 @@
+{
+  "name": "Iron's Spells",
+  "icon": "irons_spellbooks:arcane_essence",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 153,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Iron's Spells brings 14 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:arcane_essence",
+      "title": "Arcane Essence",
+      "text": "Gem, early game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:arcane_ingot",
+      "title": "Arcane Ingot",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 927 durability.$(br)$(l)Traits:$() Lustrous II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:cinder_essence",
+      "title": "Cinder Essence",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:divine_soulshard",
+      "title": "Divine Soulshard",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:energized_core",
+      "title": "Energized Core",
+      "text": "Gem, late game.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:frozen_bone",
+      "title": "Frozen Bone",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Handle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:hogskin",
+      "title": "Hogskin",
+      "text": "Mob drop, early game.$(br)$(l)Parts:$() Grip, Lining."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:icy_fang",
+      "title": "Icy Fang",
+      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:magic_cloth",
+      "title": "Magic Cloth",
+      "text": "Cloth, mid game.$(br)$(l)Parts:$() Grip, Lining."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:mithril_ingot",
+      "title": "Mithril",
+      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(l)Traits:$() Light II (head)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:mithril_weave",
+      "title": "Mithril Weave",
+      "text": "Cloth, late game.$(br)$(l)Parts:$() Binding, Bowstring."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:permafrost_shard",
+      "title": "Permafrost Shard",
+      "text": "Gem, mid game.$(br)$(l)Parts:$() Coating."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:dead_king_phylactery_shard",
+      "title": "Phylactery Shard",
+      "text": "Gem, endgame.$(br)$(l)Parts:$() Setting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:pyrium_ingot",
+      "title": "Pyrium",
+      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 2182 durability.$(br)$(l)Traits:$() Fiery I (head)."
+    }
+  ],
+  "flag": "mod:irons_spellbooks"
+}

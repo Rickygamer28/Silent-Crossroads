@@ -2,7 +2,7 @@
   "name": "The Readout",
   "icon": "minecraft:clock",
   "category": "silentcrossroads:drill",
-  "sortnum": 114,
+  "sortnum": 115,
   "pages": [
     {
       "type": "patchouli:text",

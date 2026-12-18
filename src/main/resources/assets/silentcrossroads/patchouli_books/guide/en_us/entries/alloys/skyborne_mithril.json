@@ -2,22 +2,22 @@
   "name": "Skyborne Mithril",
   "icon": "silentcrossroads:skyborne_mithril_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 19,
+  "sortnum": 20,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:skyborne_mithril_ingot",
-      "text": "Made from Gravitite and Mithril, with Feather in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1804 durability, 4 attack, 12.5 mining speed, 22 armor."
+      "text": "Made from Gravitite and Mithril, plus Feather in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 1804 durability, 4 attack, 12.5 speed, 22 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:skyborne_mithril",
-      "text": "Skyborne Mithril gear as it looks in your game: with $(l)gear shading$() its metals (Gravitite and Mithril) flow along every part. Hover over a piece to see its name."
+      "text": "Skyborne Mithril gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1100$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Skyborne Mithril plates gives:$(br2)$(l)Skyborne II:$() 50% less fall damage.$(br)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a $(l)Block of Skyborne Mithril$(). With Productive Metalworks, the block melts in the Foundry and molten Skyborne Mithril casts back into it in a casting basin."
+      "text": "A full set of Skyborne Mithril armor gives:$(br2)$(l)Skyborne II:$() 50% less fall damage.$(br)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:aether,mod:irons_spellbooks",
