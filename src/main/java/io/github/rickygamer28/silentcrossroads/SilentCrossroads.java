@@ -19,7 +19,10 @@ public class SilentCrossroads {
 
     public SilentCrossroads(IEventBus modBus, ModContainer container) {
         container.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, Config.SPEC);
-        if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) ConfigScreen.register(container);
+        if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
+            container.registerConfig(net.neoforged.fml.config.ModConfig.Type.CLIENT, ClientConfig.SPEC);
+            ConfigScreen.register(container);
+        }
         modBus.addListener(CompatPacks::onAddPackFinders);
         io.github.rickygamer28.silentcrossroads.trait.SilentCrossroadsTraits.register(modBus);
         io.github.rickygamer28.silentcrossroads.trait.ModComponents.register(modBus);

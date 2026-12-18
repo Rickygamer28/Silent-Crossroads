@@ -1,0 +1,172 @@
+package io.github.rickygamer28.silentcrossroads.client.shading;
+
+import com.mojang.blaze3d.platform.NativeImage;
+import com.mojang.serialization.MapCodec;
+import io.github.rickygamer28.silentcrossroads.SilentCrossroads;
+import net.minecraft.client.renderer.texture.SpriteContents;
+import net.minecraft.client.renderer.texture.atlas.SpriteSource;
+import net.minecraft.client.renderer.texture.atlas.SpriteSourceType;
+import net.minecraft.client.resources.metadata.animation.FrameSize;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.packs.resources.Resource;
+import net.minecraft.server.packs.resources.ResourceManager;
+import net.minecraft.server.packs.resources.ResourceMetadata;
+
+import java.io.InputStream;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+import java.util.Set;
+
+/**
+ * Builds the band sprites Crossroads gear shading draws with, when the block atlas is built: every Silent Gear part
+ * texture the gear renderer uses (silentgear:item/&lt;gear type&gt;/main_generic_hc and so on) is cut into bands
+ * ({@link GearShading#split}), and each band becomes a white mask sprite that is tinted with its own colour when the
+ * gear is drawn. Vanilla's sword, pickaxe, axe, shovel and hoe are read from the game's own textures (whatever resource
+ * pack is on) and split into head and handle the same way, for the vanilla-style shapes. Nothing is shipped: the
+ * sprites are made from the textures that are loaded. The bands are listed in {@link #index()} for the renderer.
+ */
+public final class GearBandSource implements SpriteSource {
+    public static final GearBandSource INSTANCE = new GearBandSource();
+    public static final SpriteSourceType TYPE = new SpriteSourceType(MapCodec.unit(INSTANCE));
+
+    /** Silent Gear part textures that get bands, and how many sections along the part each is cut into. */
+    private static final Map<String, Integer> PARTS = Map.ofEntries(
+            Map.entry("main_generic_hc", GearShading.SEGMENTS), Map.entry("main_generic_lc", GearShading.SEGMENTS),
+            Map.entry("rod_generic_hc", 1), Map.entry("rod_generic_lc", 1),
+            Map.entry("tip_sharp", 1), Map.entry("tip_smooth", 1), Map.entry("grip_wool", 1),
+            Map.entry("binding_generic", 1), Map.entry("fletching_generic", 1), Map.entry("adornment_generic", 1),
+            Map.entry("bowstring_string", 1));
+    /** Vanilla tools drawn with vanilla's shapes, and the Silent Gear gear type each stands for. */
+    public static final List<String> VANILLA_TOOLS = List.of("sword", "pickaxe", "axe", "shovel", "hoe");
+    /** Sections along a vanilla handle: the lower one takes a grip's colours, the upper one a binding's. */
+    public static final int HANDLE_SEGMENTS = 2;
+
+    /** A band sprite: its shade (0 darkest .. 1 brightest), section and place along the part, and atlas name. */
+    public record BandRef(double q, int segment, double t, ResourceLocation sprite) {}
+
+    /** All the bands of one texture (compared by identity: the renderer caches colours per band set). */
+    public static final class BandSet {
+        private final int segments;
+        private final List<BandRef> bands;
+
+        BandSet(int segments, List<BandRef> bands) {
+            this.segments = segments;
+            this.bands = bands;
+        }
+
+        public int segments() {
+            return segments;
+        }
+
+        public List<BandRef> bands() {
+            return bands;
+        }
+    }
+
+    private static volatile Map<ResourceLocation, BandSet> index = Map.of();
+
+    /**
+     * Bands by the texture they were cut from: Silent Gear's textures by their own sprite name
+     * (silentgear:item/sword/main_generic_hc), vanilla-style ones as silentcrossroads:vanilla/&lt;tool&gt;/head or /handle.
+     */
+    public static Map<ResourceLocation, BandSet> index() {
+        return index;
+    }
+
+    public static ResourceLocation vanillaKey(String tool, boolean head) {
+        return SilentCrossroads.id("vanilla/" + tool + (head ? "/head" : "/handle"));
+    }
+
+    private GearBandSource() {}
+
+    @Override
+    public SpriteSourceType type() {
+        return TYPE;
+    }
+
+    @Override
+    public void run(ResourceManager manager, Output output) {
+        Map<ResourceLocation, BandSet> made = new HashMap<>();
+        int sprites = 0;
+        // Silent Gear's part textures
+        Map<ResourceLocation, Resource> found = manager.listResources("textures/item",
+                loc -> loc.getNamespace().equals("silentgear") && loc.getPath().endsWith(".png"));
+        for (Map.Entry<ResourceLocation, Resource> e : found.entrySet()) {
+            ResourceLocation id = SpriteSource.TEXTURE_ID_CONVERTER.fileToId(e.getKey());   // silentgear:item/sword/main_generic_hc
+            String[] path = id.getPath().split("/");
+            if (path.length != 3) continue;                                                     // item/<gear type>/<part>
+            Integer segments = PARTS.get(path[2]);
+            if (segments == null) continue;
+            int[][] img = read(e.getValue());
+            if (img == null) continue;
+            sprites += add(output, made, id, img[0], img[1][0], segments, "sg/" + path[1] + "/" + path[2]);
+        }
+        // vanilla tools, for the vanilla-style shapes
+        for (String tool : VANILLA_TOOLS) {
+            int[][] iron = read(manager, "minecraft", "item/iron_" + tool);
+            int[][] gold = read(manager, "minecraft", "item/golden_" + tool);
+            int[][] diamond = read(manager, "minecraft", "item/diamond_" + tool);
+            if (iron == null || gold == null || diamond == null) continue;
+            int w = iron[1][0];
+            if (gold[1][0] != w || diamond[1][0] != w) continue;
+            int[][] parts = GearShading.vanillaParts(iron[0], gold[0], diamond[0]);
+            if (parts == null) continue;
+            sprites += add(output, made, vanillaKey(tool, true), parts[0], w, GearShading.SEGMENTS, "vanilla/" + tool + "/head");
+            sprites += add(output, made, vanillaKey(tool, false), parts[1], w, HANDLE_SEGMENTS, "vanilla/" + tool + "/handle");
+        }
+        index = Map.copyOf(made);
+        SilentCrossroads.LOGGER.info("Silent Crossroads: gear shading cut {} textures into {} band sprites", made.size(), sprites);
+    }
+
+    private static int add(Output output, Map<ResourceLocation, BandSet> made, ResourceLocation key, int[] argb, int w,
+                           int segments, String name) {
+        List<GearShading.Band> bands = GearShading.split(argb, w, w, segments);
+        if (bands.isEmpty()) return 0;
+        List<BandRef> refs = new ArrayList<>();
+        for (GearShading.Band band : bands) {
+            ResourceLocation sprite = SilentCrossroads.id("gearband/" + name + "/" + band.level() + "_" + band.segment());
+            int[] pixels = band.pixels();
+            output.add(sprite, loader -> {
+                NativeImage image = new NativeImage(w, w, true);      // zeroed: transparent
+                for (int p : pixels) image.setPixelRGBA(p % w, p / w, 0xFFFFFFFF);
+                return new SpriteContents(sprite, new FrameSize(w, w), image, ResourceMetadata.EMPTY);
+            });
+            refs.add(new BandRef(band.q(), band.segment(), band.t(segments), sprite));
+        }
+        made.put(key, new BandSet(segments, List.copyOf(refs)));
+        return refs.size();
+    }
+
+    private static int[][] read(ResourceManager manager, String ns, String path) {
+        ResourceLocation file = SpriteSource.TEXTURE_ID_CONVERTER.idToFile(ResourceLocation.fromNamespaceAndPath(ns, path));
+        Optional<Resource> res = manager.getResource(file);
+        return res.map(GearBandSource::read).orElse(null);
+    }
+
+    /** The texture's first frame as ARGB, and its size: {pixels, {width}}; null if it can't be read. */
+    private static int[][] read(Resource res) {
+        try (InputStream in = res.open(); NativeImage image = NativeImage.read(in)) {
+            int w = image.getWidth();
+            if (w <= 0 || image.getHeight() < w || w > 256) return null;
+            int[] px = new int[w * w];
+            for (int y = 0; y < w; y++) {
+                for (int x = 0; x < w; x++) px[y * w + x] = fromAbgr(image.getPixelRGBA(x, y));
+            }
+            return new int[][]{px, {w}};
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
+    static int fromAbgr(int abgr) {
+        return (abgr & 0xFF00FF00) | (abgr & 0xFF) << 16 | (abgr >> 16 & 0xFF);
+    }
+
+    /** Silent Gear part textures whose bands this source makes (for the renderer: which layers it can draw). */
+    public static Set<String> partNames() {
+        return PARTS.keySet();
+    }
+}

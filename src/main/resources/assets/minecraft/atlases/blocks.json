@@ -5,6 +5,9 @@
     },
     {
       "type": "silentcrossroads:cast_shapes"
+    },
+    {
+      "type": "silentcrossroads:gear_bands"
     }
   ]
 }

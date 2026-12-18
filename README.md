@@ -396,6 +396,16 @@ Other traits: Soulbound (the item stays with you when you die), Replant (harvest
 
 To change traits, edit `tools/traits.py` and run `tools/generate_all.sh`, which rebuilds every generated material, trait and tag.
 
+### Gear shading (0.37)
+
+Silent Gear draws each part of a tool as one grey texture tinted with one flat colour, so an alloy of three metals, a head made from three materials or a rainbow material like Infinity all show as one averaged colour. With Silent Crossroads, tools, armor icons and curios are drawn shaded instead:
+
+- Each part texture is cut into bands, one per shade and section along the part (made from the loaded textures when the game starts, nothing shipped), and each band gets its own colour: shadows darker and hue-shifted, highlights lighter and softer.
+- The colours come from the item the material was made from, so iron looks like the iron ingot and an item with several colours keeps them in the order they sit on it. Animated items (Infinity) animate the tool. Crossroads alloys show their metals along the part, and a head made from several materials shows each one.
+- Swords, pickaxes, axes, shovels and hoes take vanilla's shapes, read from the game's textures (resource packs carry over). A tip colours the end of the head, a grip the lower handle, a binding the upper handle.
+
+Both are client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen): `gear_shading` and `vanilla_shapes`. Bows, crossbows, slingshots and Reverie Gear's weapons have their own renderers and keep their look for now.
+
 ### Config
 
 `serverconfig/silentcrossroads-server.toml` in each world (also in the Mods list's config screen while in a world): disable any trait by id, multiply energy capacity and costs, damage bonuses, damage reduction, repair speed, kill and harvest rewards and cooldowns, turn off teleports, area mining, ME/RS links, Ender Pocket or Time Warp, turn alloy set bonuses or trait combos off, set how fast add-on area tools mine, and show or hide unavailable materials in the material book. Changes apply without a restart.
