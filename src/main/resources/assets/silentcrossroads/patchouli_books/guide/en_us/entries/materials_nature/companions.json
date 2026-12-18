@@ -12,25 +12,25 @@
       "type": "patchouli:spotlight",
       "item": "companions:antlion_fur",
       "title": "Antlion Fur",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Heat-Resistant I, Flexible II (grip)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Heat-Resistant I, Flexible II (grip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "companions:crystallized_blood",
       "title": "Crystallized Blood",
-      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "companions:old_cloth",
       "title": "Old Cloth",
-      "text": "Cloth, early game.$(br)$(l)Parts:$() Binding, Lining."
+      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining."
     },
     {
       "type": "patchouli:spotlight",
       "item": "companions:relic_gold",
       "title": "Relic Gold",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 263 durability.$(br)$(l)Traits:$() Gold Digger I, Brilliant I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 263 durability.$(br)$(metal)$(l)Traits:$() Gold Digger I, Brilliant I (head)."
     }
   ],
   "flag": "mod:companions"

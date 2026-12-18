@@ -12,19 +12,19 @@
       "type": "patchouli:spotlight",
       "item": "mysticalagradditions:dragon_scale",
       "title": "Dragon Scale",
-      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagradditions:insanium_ingot",
       "title": "Insanium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(l)Traits:$() Organic III, Fortunate III, Accelerate I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Organic III, Fortunate III, Accelerate I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagradditions:withering_soul",
       "title": "Withering Soul",
-      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
     }
   ],
   "flag": "mod:mysticalagradditions"

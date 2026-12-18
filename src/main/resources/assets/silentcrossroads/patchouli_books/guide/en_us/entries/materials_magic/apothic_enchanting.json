@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "apothic_enchanting:warden_tendril",
       "title": "Warden Tendril",
-      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Binding, Bowstring."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
     }
   ],
   "flag": "mod:apothic_enchanting"

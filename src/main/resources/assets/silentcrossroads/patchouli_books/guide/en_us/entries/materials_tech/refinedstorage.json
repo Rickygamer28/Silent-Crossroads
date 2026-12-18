@@ -12,13 +12,13 @@
       "type": "patchouli:spotlight",
       "item": "refinedstorage:quartz_enriched_copper",
       "title": "Quartz Enriched Copper",
-      "text": "Metal, early game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Stone tier, 220 durability.$(br)$(l)Traits:$() Refractive I (head)."
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Stone tier, 220 durability.$(br)$(metal)$(l)Traits:$() Refractive I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "refinedstorage:quartz_enriched_iron",
       "title": "Quartz Enriched Iron",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 473 durability.$(br)$(l)Traits:$() Refractive I, Sturdy I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Sturdy I (head)."
     }
   ],
   "flag": "mod:refinedstorage"

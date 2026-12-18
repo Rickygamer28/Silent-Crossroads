@@ -12,7 +12,7 @@
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:arc_chrome",
-      "text": "Arc Chrome gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1300$() in the Foundry."
+      "text": "Arc Chrome gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)1300$() in the Foundry."
     },
     {
       "type": "patchouli:text",

@@ -12,19 +12,19 @@
       "type": "patchouli:spotlight",
       "item": "crittersandcompanions:dragonfly_wing",
       "title": "Dragonfly Wing",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Fletching."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching."
     },
     {
       "type": "patchouli:spotlight",
       "item": "crittersandcompanions:pearl",
       "title": "Pearl",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "crittersandcompanions:silk",
       "title": "Silk",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Flexible II, Light I (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Light I (binding)."
     }
   ],
   "flag": "mod:crittersandcompanions"

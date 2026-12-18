@@ -12,31 +12,31 @@
       "type": "patchouli:spotlight",
       "item": "wyrmroost:blue_geode",
       "title": "Blue Geode",
-      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1732 durability.$(br)$(l)Traits:$() Aquatic I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1732 durability.$(br)$(metal)$(l)Traits:$() Aquatic I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "wyrmroost:soul_crystal",
       "title": "Dragon Soul Crystal",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "wyrmroost:drake_backplate",
       "title": "Drake Backplate",
-      "text": "Mob drop, late game.$(br)$(l)Parts:$() Coating."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "wyrmroost:purple_geode",
       "title": "Purple Geode",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(l)Traits:$() Void Ward I, Stellar I (head)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Stellar I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "wyrmroost:red_geode",
       "title": "Red Geode",
-      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(l)Traits:$() Fiery I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Fiery I (head)."
     }
   ],
   "flag": "mod:wyrmroost"

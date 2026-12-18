@@ -12,43 +12,43 @@
       "type": "patchouli:spotlight",
       "item": "oritech:adamant_ingot",
       "title": "Adamant",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 2850 durability.$(br)$(l)Traits:$() Hard III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2850 durability.$(br)$(metal)$(l)Traits:$() Hard III (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "oritech:carbon_fibre_strands",
       "title": "Carbon Fibre",
-      "text": "Fiber, late game.$(br)$(l)Parts:$() Binding, Bowstring."
+      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
     },
     {
       "type": "patchouli:spotlight",
       "item": "oritech:duratium_ingot",
       "title": "Duratium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3457 durability.$(br)$(l)Traits:$() Sturdy III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3457 durability.$(br)$(metal)$(l)Traits:$() Sturdy III (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "oritech:energite_ingot",
       "title": "Energite",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1145 durability.$(br)$(l)Traits:$() Accelerate II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1145 durability.$(br)$(metal)$(l)Traits:$() Accelerate II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "oritech:fluxite",
       "title": "Fluxite",
-      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 900 durability.$(br)$(l)Traits:$() Accelerate II (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 900 durability.$(br)$(metal)$(l)Traits:$() Accelerate II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "oritech:overcharged_crystal",
       "title": "Overcharged Crystal",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "oritech:prometheum_ingot",
       "title": "Prometheum",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3336 durability.$(br)$(l)Traits:$() Accelerate III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3336 durability.$(br)$(metal)$(l)Traits:$() Accelerate III (head)."
     }
   ],
   "flag": "mod:oritech"

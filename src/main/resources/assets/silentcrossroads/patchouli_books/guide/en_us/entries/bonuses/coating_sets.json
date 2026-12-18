@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "All four armor pieces coated with the same Malum spirit or Thaumaturge primal crystal, whatever the plates are made of.$(br2)$(li)$(l)Sacred Spirit:$() Regeneration at low health; +10% damage to undead.",
+      "text": "All four armor pieces coated with the same Malum spirit or Thaumaturge primal crystal, whatever the plates are made of.$(br)$(li)$(l)Sacred Spirit:$() Regeneration at low health; +10% damage to undead.",
       "title": "Coating Sets"
     },
     {

@@ -12,31 +12,31 @@
       "type": "patchouli:spotlight",
       "item": "ae2:certus_quartz_crystal",
       "title": "Certus Quartz",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 250 durability.$(br)$(l)Traits:$() Refractive I, Brittle I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 250 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Brittle I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ae2:charged_certus_quartz_crystal",
       "title": "Charged Certus Quartz",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 289 durability.$(br)$(l)Traits:$() Refractive I, Lustrous I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ae2:fluix_crystal",
       "title": "Fluix",
-      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 855 durability.$(br)$(l)Traits:$() Refractive II, Lustrous I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Refractive II, Lustrous I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ae2:fluix_pearl",
       "title": "Fluix Pearl",
-      "text": "Gem, late game.$(br)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ae2:quartz_fiber",
       "title": "Quartz Fiber",
-      "text": "Fiber, mid game.$(br)$(l)Parts:$() Binding, Bowstring."
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
     }
   ],
   "flag": "mod:ae2"

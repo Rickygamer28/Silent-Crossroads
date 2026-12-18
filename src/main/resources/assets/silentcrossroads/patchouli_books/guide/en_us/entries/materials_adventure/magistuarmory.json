@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "magistuarmory:steel_chainmail",
       "title": "Steel Chainmail",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Lining.$(br)$(l)Traits:$() Chainmail II (lining)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Chainmail II (lining)."
     }
   ],
   "flag": "mod:magistuarmory"

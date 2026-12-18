@@ -12,115 +12,115 @@
       "type": "patchouli:spotlight",
       "item": "cataclysm:amethyst_crab_shell",
       "title": "Amethyst Crab Shell",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Coating."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:ancient_metal_ingot",
       "title": "Ancient Metal",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 855 durability.$(br)$(l)Traits:$() Ancient II, Hard I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:black_steel_ingot",
       "title": "Black Steel",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 855 durability.$(br)$(l)Traits:$() Heavy I, Sturdy II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:blazing_bone",
       "title": "Blazing Bone",
-      "text": "Mob drop, late game.$(br)$(l)Parts:$() Handle."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:chitin_claw",
       "title": "Chitin Claw",
-      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:crystallized_coral_fragments",
       "title": "Crystallized Coral",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Coating."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:cursium_ingot",
       "title": "Cursium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(l)Traits:$() Withering I, Cursed I, Renew I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(metal)$(l)Traits:$() Withering I, Cursed I, Renew I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:dying_ember",
       "title": "Dying Ember",
-      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:enderite_ingot",
       "title": "Enderite",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(l)Traits:$() Void Ward I, Accelerate II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Accelerate II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:essence_of_the_storm",
       "title": "Essence of the Storm",
-      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:ignitium_ingot",
       "title": "Ignitium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Flame Ward I, Fiery I (coating)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flame Ward I, Fiery I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:koboleton_bone",
       "title": "Koboleton Bone",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Flexible II (handle)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:lacrima",
       "title": "Lacrima",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:lava_power_cell",
       "title": "Lava Power Cell",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:lionfish_spike",
       "title": "Lionfish Spike",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:monstrous_horn",
       "title": "Monstrous Horn",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Coating."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:void_core",
       "title": "Void Core",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:void_jaw",
       "title": "Void Jaw",
-      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
     },
     {
       "type": "patchouli:spotlight",
       "item": "cataclysm:witherite_ingot",
       "title": "Witherite",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Coating.$(br)$(l)Traits:$() Cure Wither I, Heavy I, Withering I (coating)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Cure Wither I, Heavy I, Withering I (coating)."
     }
   ],
   "flag": "mod:cataclysm"

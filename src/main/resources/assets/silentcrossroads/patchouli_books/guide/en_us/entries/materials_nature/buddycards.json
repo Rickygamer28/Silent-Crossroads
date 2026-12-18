@@ -12,25 +12,25 @@
       "type": "patchouli:spotlight",
       "item": "buddycards:buddysteel_ingot",
       "title": "Buddysteel",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(l)Traits:$() Lucky I, Malleable I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Malleable I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "buddycards:charged_buddysteel_ingot",
       "title": "Charged Buddysteel",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(l)Traits:$() Lucky I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Lucky I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "buddycards:perfect_buddysteel_ingot",
       "title": "Perfect Buddysteel",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(l)Traits:$() Lucky II, Fortunate I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Fortunate I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "buddycards:true_perfect_buddysteel_ingot",
       "title": "True Perfect Buddysteel",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(l)Traits:$() Lucky III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Lucky III (head)."
     }
   ],
   "flag": "mod:buddycards"

@@ -12,31 +12,31 @@
       "type": "patchouli:spotlight",
       "item": "immersiveengineering:ingot_constantan",
       "title": "Constantan",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 342 durability.$(br)$(l)Traits:$() Malleable II, Soft I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 342 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "immersiveengineering:hemp_fabric",
       "title": "Hemp Fabric",
-      "text": "Mob drop, early game.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Flexible II (grip); Light I (lining)."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II (grip); Light I (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "immersiveengineering:hemp_fiber",
       "title": "Hemp Fiber",
-      "text": "Mob drop, early game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Flexible II (binding)."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "immersiveengineering:ingot_hop_graphite",
       "title": "HOP Graphite",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 289 durability.$(br)$(l)Traits:$() Light II, Flexible I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Light II, Flexible I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "immersiveengineering:stick_treated",
       "title": "Treated Wood",
-      "text": "Mob drop, early game.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Flexible II, Sturdy I (handle)."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Sturdy I (handle)."
     }
   ],
   "flag": "mod:immersiveengineering"

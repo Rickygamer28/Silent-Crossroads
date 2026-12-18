@@ -10,6 +10,7 @@ python3 casts.py
 python3 drill.py
 python3 art/drill_art.py      # the drill's 3D models (every upgrade look and spin frame), icons and blueprint
 python3 guide.py
+python3 guide_theme.py
 python3 traits.py
 python3 bonuses.py      # alloy set bonuses and trait combos (BonusData.java, tooltip text)
 python3 foundry_all.py

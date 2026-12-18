@@ -12,7 +12,7 @@
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:bountiful_insanite",
-      "text": "Bountiful Insanite gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)2400$() in the Foundry, with soul lava or high-powered coils."
+      "text": "Bountiful Insanite gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)2400$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",

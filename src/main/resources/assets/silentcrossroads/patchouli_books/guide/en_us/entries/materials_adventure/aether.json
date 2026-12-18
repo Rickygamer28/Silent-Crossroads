@@ -12,25 +12,25 @@
       "type": "patchouli:spotlight",
       "item": "aether:aerogel",
       "title": "Aerogel",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Coating."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aether:ambrosium_shard",
       "title": "Ambrosium",
-      "text": "Gem, early game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aether:enchanted_gravitite",
       "title": "Gravitite",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(l)Traits:$() Light II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Light II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aether:zanite_gemstone",
       "title": "Zanite",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 250 durability.$(br)$(l)Traits:$() Lustrous I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 250 durability.$(br)$(metal)$(l)Traits:$() Lustrous I (head)."
     }
   ],
   "flag": "mod:aether"

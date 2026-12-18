@@ -12,73 +12,73 @@
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:abjuration_essence",
       "title": "Abjuration Essence",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:air_essence",
       "title": "Air Essence",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:blank_thread",
       "title": "Blank Thread",
-      "text": "Fiber, mid game.$(br)$(l)Parts:$() Binding, Bowstring."
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:conjuration_essence",
       "title": "Conjuration Essence",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:earth_essence",
       "title": "Earth Essence",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:fire_essence",
       "title": "Fire Essence",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:magebloom_fiber",
       "title": "Magebloom Fiber",
-      "text": "Fiber, mid game.$(br)$(l)Parts:$() Head, Grip, Binding, Lining, Bowstring.$(br)$(l)Head:$() 0 durability.$(br)$(l)Traits:$() Mana Regen I, Mana Boost I (head); Terminus I (grip)."
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Head, Grip, Binding, Lining, Bowstring.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Mana Regen I, Mana Boost I (head); Terminus I (grip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:manipulation_essence",
       "title": "Manipulation Essence",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:source_gem",
       "title": "Source Gem",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 300 durability.$(br)$(l)Traits:$() Brittle I, Mana Regen I, Mana Boost III (head); Lustrous IV (handle)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 300 durability.$(br)$(metal)$(l)Traits:$() Brittle I, Mana Regen I, Mana Boost III (head); Lustrous IV (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:water_essence",
       "title": "Water Essence",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:wilden_horn",
       "title": "Wilden Horn",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip."
     },
     {
       "type": "patchouli:spotlight",
       "item": "ars_nouveau:wilden_wing",
       "title": "Wilden Wing",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Fletching."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching."
     }
   ],
   "flag": "mod:ars_nouveau"

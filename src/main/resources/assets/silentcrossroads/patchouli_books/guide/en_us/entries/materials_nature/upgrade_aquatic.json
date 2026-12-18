@@ -12,13 +12,13 @@
       "type": "patchouli:spotlight",
       "item": "upgrade_aquatic:prismarine_rod",
       "title": "Prismarine Rod",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Aquatic II (handle)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Aquatic II (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "upgrade_aquatic:thrasher_tooth",
       "title": "Thrasher Tooth",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Jagged I (tip)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I (tip)."
     }
   ],
   "flag": "mod:upgrade_aquatic"

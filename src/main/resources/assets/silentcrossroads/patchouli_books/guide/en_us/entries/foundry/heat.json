@@ -7,7 +7,7 @@
     {
       "type": "patchouli:text",
       "title": "Heat and Fuel",
-      "text": "Every metal melts at a $(l)temperature$(): the Foundry's heat has to reach it. The heat comes from what fuels it:$(li)Lava: 1500$(li)Soul lava (Allthemodium): 3000$(li)Powered heating coil: 1500$(li)High-powered heating coil: 3000"
+      "text": "Every metal melts at a $(l)temperature$(): the Foundry's heat has to reach it. The heat comes from what fuels it:$(li)Lava: $(hot)1500$()$(li)Soul lava (Allthemodium): $(hot)3000$()$(li)Powered heating coil: $(hot)1500$()$(li)High-powered heating coil: $(hot)3000$()"
     },
     {
       "type": "patchouli:text",
@@ -19,7 +19,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Silent Crossroads' metals and gems melt at their stage's temperature:$(li)Early game: 800$(li)Mid game: 1000$(li)Late game: 1200$(li)Endgame: 1500$(br2)A few hotter ones need soul lava or high-powered coils: see $(l:silentcrossroads:foundry/hot)Hot Metals$(/l). An alloy melts at its hottest metal's temperature."
+      "text": "Silent Crossroads' metals and gems melt at their stage's temperature:$(li)Early game: $(hot)800$()$(li)Mid game: $(hot)1000$()$(li)Late game: $(hot)1200$()$(li)Endgame: $(hot)1500$()$(br2)A few hotter ones need soul lava or high-powered coils: see $(l:silentcrossroads:foundry/hot)Hot Metals$(/l). An alloy melts at its hottest metal's temperature."
     }
   ]
 }

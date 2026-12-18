@@ -12,61 +12,61 @@
       "type": "patchouli:spotlight",
       "item": "voidinspire:arcane_silver_ingot",
       "title": "Arcane Silver",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 552 durability.$(br)$(l)Traits:$() Holy II, Lustrous I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 552 durability.$(br)$(metal)$(l)Traits:$() Holy II, Lustrous I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:charged_void_metal",
       "title": "Charged Void Metal",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(l)Traits:$() Renew II, Accelerate II, Void Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(metal)$(l)Traits:$() Renew II, Accelerate II, Void Ward I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:crimson_alloy_ingot",
       "title": "Crimson Alloy",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(l)Traits:$() Jagged II, Cursed I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:crimson_eye",
       "title": "Crimson Eye",
-      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:dream_crystal",
       "title": "Dream Crystal",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:dream_ingot",
       "title": "Dream Metal",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(l)Traits:$() Moonwalker I, Lustrous II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I, Lustrous II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:enchanted_thaumic_fabric",
       "title": "Enchanted Fabric",
-      "text": "Cloth, late game.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Lucky I, Flexible II (grip); Void Ward I (lining)."
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible II (grip); Void Ward I (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:enchanted_string",
       "title": "Enchanted String",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Binding, Bowstring.$(br)$(l)Traits:$() Lucky I, Flexible II (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible II (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:void_core",
       "title": "Inspired Void Core",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:silverleaf_ingot",
       "title": "Silverleaf",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 473 durability.$(br)$(l)Traits:$() Light I, Holy I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Light I, Holy I (head)."
     }
   ],
   "flag": "mod:voidinspire"

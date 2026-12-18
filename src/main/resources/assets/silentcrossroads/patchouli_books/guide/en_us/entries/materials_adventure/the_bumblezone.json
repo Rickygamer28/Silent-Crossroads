@@ -12,25 +12,25 @@
       "type": "patchouli:spotlight",
       "item": "the_bumblezone:bee_stinger",
       "title": "Bee Stinger",
-      "text": "Mob drop, early game.$(br)$(l)Parts:$() Tip."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip."
     },
     {
       "type": "patchouli:spotlight",
       "item": "the_bumblezone:essence_of_the_bees",
       "title": "Essence of the Bees",
-      "text": "Gem, late game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "the_bumblezone:glistering_honey_crystal",
       "title": "Glistering Honey Crystal",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "the_bumblezone:honey_crystal_shards",
       "title": "Honey Crystal",
-      "text": "Gem, early game.$(br)$(l)Parts:$() Coating."
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Coating."
     }
   ],
   "flag": "mod:the_bumblezone"

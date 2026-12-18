@@ -12,49 +12,49 @@
       "type": "patchouli:spotlight",
       "item": "mysticalagriculture:awakened_supremium_ingot",
       "title": "Awakened Supremium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(l)Traits:$() Organic III, Fortunate II, Renew I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Organic III, Fortunate II, Renew I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagriculture:imperium_ingot",
       "title": "Imperium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(l)Traits:$() Organic II, Fortunate I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Organic II, Fortunate I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagriculture:inferium_ingot",
       "title": "Inferium",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(l)Traits:$() Organic I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Organic I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagriculture:prosperity_ingot",
       "title": "Prosperity",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 289 durability.$(br)$(l)Traits:$() Lucky II (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Lucky II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagriculture:prudentium_ingot",
       "title": "Prudentium",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(l)Traits:$() Organic I, Lucky I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Organic I, Lucky I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagriculture:soulium_ingot",
       "title": "Soulium",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 400 durability.$(br)$(l)Traits:$() Holy I, Organic I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 400 durability.$(br)$(metal)$(l)Traits:$() Holy I, Organic I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagriculture:supremium_ingot",
       "title": "Supremium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(l)Traits:$() Organic III, Fortunate II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Organic III, Fortunate II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagriculture:tertium_ingot",
       "title": "Tertium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(l)Traits:$() Organic II, Lucky I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Organic II, Lucky I (head)."
     }
   ],
   "flag": "mod:mysticalagriculture"

@@ -172,7 +172,7 @@ def alloy_entries():
                 f"{v['harvest_speed']:g} speed, {round(v['armor'] or 0)} armor."},
             {"type": f"{NS}:gear_preview", "material": f"{NS}:{a.id}", "text":
                 f"{a.name} gear, shaded in its metals' colours. Hover over a piece to see its name."
-                + (f"$(br2)Melts at $(l){temps[a.id]}$() in the Foundry"
+                + (f"$(br2)Melts at $(hot)$(l){temps[a.id]}$() in the Foundry"
                    f"{', with soul lava or high-powered coils' if temps[a.id] > 1500 else ''}." if a.id in temps else "")},
             {"type": "patchouli:text", "title": "Set Bonus", "text":
                 f"A full set of {a.name} armor gives:$(br2){set_lines}"
@@ -217,12 +217,12 @@ def material_card(mid):
     stage = next((STAGES[c] for c in cats if c in STAGES), None)
     props = {k.split(":", 1)[1]: v for k, v in d["properties"].items()}
     parts = [PARTS[p] for p in PARTS if p in props]
-    lines = [f"{kind}{', ' + stage if stage else ''}.", "$(l)Parts:$() " + ", ".join(parts) + "."]
+    lines = [f"{kind}{', ' + stage if stage else ''}.", "$(metal)$(l)Parts:$() " + ", ".join(parts) + "."]
     main = props.get("main")
     if main and "durability" in main:
         tier = main.get("harvest_tier", {}).get("name", "")
         dur = main["durability"]["value"] if isinstance(main["durability"], dict) else main["durability"]
-        lines.append(f"$(l)Head:$() {tier.replace('_', ' ').title() + ' tier, ' if tier else ''}{round(dur)} durability.")
+        lines.append(f"$(metal)$(l)Head:$() {tier.replace('_', ' ').title() + ' tier, ' if tier else ''}{round(dur)} durability.")
     shown, seen = [], set()
     for part in ("main", "coating", "rod", "tip", "grip", "binding", "lining", "setting", "cord", "fletching"):
         traits = [t for t in props.get(part, {}).get("traits", []) if t["trait"] not in seen][:3]
@@ -231,7 +231,7 @@ def material_card(mid):
             names = [f"{trait_name(t['trait'])} {ROMAN_LV[min(10, t.get('level', 1))]}" for t in traits]
             shown.append(f"{', '.join(names)} ({PARTS[part].lower()})")
     if shown:
-        lines.append("$(l)Traits:$() " + "; ".join(shown) + ".")
+        lines.append("$(metal)$(l)Traits:$() " + "; ".join(shown) + ".")
     return "$(br)".join(lines)
 
 
@@ -248,7 +248,7 @@ def melting_temperatures():
 
 def paged(title, lines, per_page=None, intro=None):
     """A list as one text page; fit_pages splits it over as many pages as it needs."""
-    page = {"type": "patchouli:text", "text": (intro + "$(br2)" if intro else "") + "".join(f"$(li){l}" for l in lines)}
+    page = {"type": "patchouli:text", "text": (intro + "$(br)" if intro else "") + "".join(f"$(li){l}" for l in lines)}
     if title:
         page["title"] = title
     return [page]
@@ -317,13 +317,13 @@ def foundry_entries():
     for t, names in sorted(hot.items()):
         names = sorted(names)
         for k in range(0, len(names), 8):
-            hot_lines.append(f"$(l){t}:$() {listed(names[k:k + 8])}")
-    stage_temps = "$(li)Early game: 800$(li)Mid game: 1000$(li)Late game: 1200$(li)Endgame: 1500"
+            hot_lines.append(f"$(hot)$(l){t}:$() {listed(names[k:k + 8])}")
+    stage_temps = "".join(f"$(li){n}: $(hot){t}$()" for n, t in (("Early game", 800), ("Mid game", 1000), ("Late game", 1200), ("Endgame", 1500)))
     return {
         "foundry/heat": ("Heat and Fuel", "minecraft:lava_bucket", None, [
             {"type": "patchouli:text", "title": "Heat and Fuel", "text":
                 "Every metal melts at a $(l)temperature$(): the Foundry's heat has to reach it. The heat comes from "
-                "what fuels it:" + "".join(f"$(li){n}: {t}" for n, t, _ in FUELS)},
+                "what fuels it:" + "".join(f"$(li){n}: $(hot){t}$()" for n, t, _ in FUELS)},
             {"type": "patchouli:text", "text":
                 "Melting costs fuel for every mB that comes out:" + "".join(f"$(li){n}: {c}" for n, _, c in FUELS) +
                 "$(br2)So a block costs nine times what an ingot does."},
@@ -611,13 +611,21 @@ def book():
         shutil.rmtree(out)
     write(f"data/{NS}/patchouli_books/guide/book.json", {
         "name": "Silent Crossroads Guide",
-        "subtitle": "Silent Gear, crossed with your pack",
-        "landing_text": "Welcome! This book covers what Silent Crossroads adds to $(l)Silent Gear$(): materials from the "
-                        "mods in your pack, Crossroads alloys and their set bonuses, gear shading, the Foundry and the "
-                        "Gear Forge, add-on gear and the drill.$(br2)Only what your pack has shows up here. New to it? "
-                        f"Start with $(l:{NS}:basics/overview)Silent Crossroads$(/l).",
+        "subtitle": "A smith's ledger",
+        "landing_text": "Forge notes for $(l)Silent Gear$(): the materials your pack brings, Crossroads alloys and their set "
+                        "bonuses, the Foundry, the Gear Forge, add-on gear and the drill.$(br2)Only what your pack has "
+                        f"shows up. New here? Start with $(l:{NS}:basics/overview)Silent Crossroads$(/l).",
         "version": 2, "use_resource_pack": True, "show_progress": True, "i18n": False,
-        "model": "patchouli:book_brown", "creative_tab": f"{NS}:main"})
+        # the look: tools/guide_theme.py draws the textures
+        "model": f"{NS}:guide_book",
+        "book_texture": f"{NS}:textures/gui/guide_book.png",
+        "filler_texture": f"{NS}:textures/gui/guide_filler.png",
+        "crafting_texture": f"{NS}:textures/gui/guide_crafting.png",
+        "text_color": "2E2923", "header_color": "7A3412", "nameplate_color": "FFD9A0",
+        "link_color": "1F6A80", "link_hover_color": "D0601E",
+        "progress_bar_color": "E0802E", "progress_bar_background": "3A4352",
+        "open_sound": "minecraft:block.smithing_table.use", "flip_sound": "minecraft:item.book.page_turn",
+        "macros": {"$(hot)": "$(#C0501A)", "$(cool)": "$(#2A6F8A)", "$(metal)": "$(#5A6475)"}, "creative_tab": f"{NS}:main"})
     for cid, (name, desc, icon, sort, flag, parent) in CATEGORIES.items():
         cat = {"name": name, "description": desc, "icon": icon, "sortnum": sort}
         if flag:

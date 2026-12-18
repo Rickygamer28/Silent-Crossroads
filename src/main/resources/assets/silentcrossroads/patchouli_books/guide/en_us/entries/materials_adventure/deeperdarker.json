@@ -12,43 +12,43 @@
       "type": "patchouli:spotlight",
       "item": "deeperdarker:heart_of_the_deep",
       "title": "Heart of the Deep",
-      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "deeperdarker:reinforced_echo_shard",
       "title": "Reinforced Echo Shard",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip."
     },
     {
       "type": "patchouli:spotlight",
       "item": "deeperdarker:resonarium_plate",
       "title": "Resonarium",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Coating."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "deeperdarker:sculk_bone",
       "title": "Sculk Bone",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Handle."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle."
     },
     {
       "type": "patchouli:spotlight",
       "item": "deeperdarker:sculk_jaw",
       "title": "Sculk Jaw",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Tip."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip."
     },
     {
       "type": "patchouli:spotlight",
       "item": "deeperdarker:soul_crystal",
       "title": "Soul Crystal",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "deeperdarker:warden_carapace",
       "title": "Warden Carapace",
-      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating."
     }
   ],
   "flag": "mod:deeperdarker"

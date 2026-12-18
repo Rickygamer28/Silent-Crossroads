@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Two traits on the same piece, from any of its parts. Held: tools and weapons in your main hand. Worn: each armor piece that has both.$(br2)$(li)$(l)Thermal Shock$() (Fiery + Chilled, held): +25% damage to burning targets, and hits slow them.",
+      "text": "Two traits on the same piece, from any of its parts. Held: tools and weapons in your main hand. Worn: each armor piece that has both.$(br)$(li)$(l)Thermal Shock$() (Fiery + Chilled, held): +25% damage to burning targets, and hits slow them.",
       "title": "Trait Combos"
     },
     {

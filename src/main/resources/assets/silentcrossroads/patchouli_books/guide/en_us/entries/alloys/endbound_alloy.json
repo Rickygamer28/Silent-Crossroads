@@ -12,7 +12,7 @@
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:endbound_alloy",
-      "text": "Endbound Alloy gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1800$() in the Foundry, with soul lava or high-powered coils."
+      "text": "Endbound Alloy gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)1800$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",

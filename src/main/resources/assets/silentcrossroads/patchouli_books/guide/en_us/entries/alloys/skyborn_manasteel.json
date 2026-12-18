@@ -12,7 +12,7 @@
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:skyborn_manasteel",
-      "text": "Skyborn Manasteel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)900$() in the Foundry."
+      "text": "Skyborn Manasteel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)900$() in the Foundry."
     },
     {
       "type": "patchouli:text",

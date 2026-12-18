@@ -12,7 +12,7 @@
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:elder_gaiasteel",
-      "text": "Elder Gaiasteel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(l)1500$() in the Foundry."
+      "text": "Elder Gaiasteel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)1500$() in the Foundry."
     },
     {
       "type": "patchouli:text",

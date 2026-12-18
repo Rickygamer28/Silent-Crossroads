@@ -534,7 +534,7 @@ With **Patchouli** installed, craft a book with an iron ingot to get the **Silen
 - **The Foundry** (with Productive Metalworks): fuels and coils with their temperatures and costs, the metals that need more than 1500, what to check when something won't melt (heat, paying for the whole item at once, tank room), and amounts and casts.
 - **The Gear Forge**, **Add-on Gear** and **The Drill** (parts, batteries, modules and readout).
 
-Pages for mods you don't have stay hidden. Text pages are split automatically so nothing runs off the page. Each Crossroads alloy has its own page, locked until you've held all of its metals. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill, and a Crossroads Alloys tab fills in as you discover alloys.
+Pages for mods you don't have stay hidden. Text pages are split automatically so nothing runs off the page. The book has its own look, drawn by `tools/guide_theme.py`: a smith's ledger with blued steel covers, copper rivets and corner plates, a molten seam down the spine, warm grey pages with a faint crossroads seal, copper slots and arrows on recipe pages, copper hover states, its own book item, and a smithing-table sound when it opens. Each Crossroads alloy has its own page, locked until you've held all of its metals. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill, and a Crossroads Alloys tab fills in as you discover alloys.
 
 Planned ideas for later versions are in [ROADMAP.md](ROADMAP.md).
 

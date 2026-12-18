@@ -12,19 +12,19 @@
       "type": "patchouli:spotlight",
       "item": "gobber2:gobber2_ingot_end",
       "title": "End Gobber",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Gobber End tier, 3885 durability.$(br)$(l)Traits:$() Void Ward I, Renew II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Gobber End tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Renew II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "gobber2:gobber2_ingot",
       "title": "Gobber",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Gobber tier, 3885 durability.$(br)$(l)Traits:$() Lucky I, Flexible II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Gobber tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "gobber2:gobber2_ingot_nether",
       "title": "Nether Gobber",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Gobber Nether tier, 3885 durability.$(br)$(l)Traits:$() Flame Ward I, Flexible III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Gobber Nether tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Flame Ward I, Flexible III (head)."
     }
   ],
   "flag": "mod:gobber2"

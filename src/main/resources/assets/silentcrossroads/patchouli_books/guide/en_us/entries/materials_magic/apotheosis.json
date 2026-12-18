@@ -12,25 +12,25 @@
       "type": "patchouli:spotlight",
       "item": "apotheosis:gem_dust",
       "title": "Gem Dust",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "apotheosis:godforged_pearl",
       "title": "Godforged Pearl",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
     },
     {
       "type": "patchouli:spotlight",
       "item": "apotheosis:luminous_crystal_shard",
       "title": "Luminous Crystal",
-      "text": "Gem, late game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Diamond tier, 927 durability.$(br)$(l)Traits:$() Lustrous II, Lucky I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Lucky I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "apotheosis:timeworn_fabric",
       "title": "Timeworn Fabric",
-      "text": "Cloth, late game.$(br)$(l)Parts:$() Grip, Lining."
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining."
     }
   ],
   "flag": "mod:apotheosis"

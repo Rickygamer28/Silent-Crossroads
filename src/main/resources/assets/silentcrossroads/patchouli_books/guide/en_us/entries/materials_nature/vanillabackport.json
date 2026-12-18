@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "minecraft:creaking_heart",
       "title": "Creaking Heart",
-      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip, Setting."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
     }
   ],
   "flag": "mod:vanillabackport"

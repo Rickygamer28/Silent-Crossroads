@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "industrialforegoing:pink_slime_ingot",
       "title": "Pink Slime",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1145 durability.$(br)$(l)Traits:$() Flexible II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1145 durability.$(br)$(metal)$(l)Traits:$() Flexible II (head)."
     }
   ],
   "flag": "mod:industrialforegoing"

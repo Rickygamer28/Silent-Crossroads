@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "draconicadditions:chaos_heart",
       "title": "Chaos Heart",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(l)Traits:$() Mighty III, Void Ward I, Accelerate II (head)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Mighty III, Void Ward I, Accelerate II (head)."
     }
   ],
   "flag": "mod:draconicadditions"

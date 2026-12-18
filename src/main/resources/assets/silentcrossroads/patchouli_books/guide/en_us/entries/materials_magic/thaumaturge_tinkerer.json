@@ -12,70 +12,70 @@
       "type": "patchouli:spotlight",
       "item": "thaumaturge_tinkerer:sky_pearl",
       "title": "Celestial Pearl",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.",
       "flag": "&mod:thaumaturge_tinkerer"
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturgictinkerer:sky_pearl",
       "title": "Celestial Pearl",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Setting.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.",
       "flag": "&mod:thaumaturgictinkerer"
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge_tinkerer:ichor",
       "title": "Ichor",
-      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip, Coating.",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.",
       "flag": "&mod:thaumaturge_tinkerer"
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturgictinkerer:ichor",
       "title": "Ichor",
-      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Tip, Coating.",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.",
       "flag": "&mod:thaumaturgictinkerer"
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge_tinkerer:ichor_cloth",
       "title": "Ichor Cloth",
-      "text": "Cloth, endgame.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Renew I, Flexible III (grip); Light I (lining).",
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Renew I, Flexible III (grip); Light I (lining).",
       "flag": "&mod:thaumaturge_tinkerer"
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturgictinkerer:ichor_cloth",
       "title": "Ichor Cloth",
-      "text": "Cloth, endgame.$(br)$(l)Parts:$() Grip, Lining.$(br)$(l)Traits:$() Renew I, Flexible III (grip); Light I (lining).",
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Renew I, Flexible III (grip); Light I (lining).",
       "flag": "&mod:thaumaturgictinkerer"
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge_tinkerer:ichorcloth_rod",
       "title": "Ichorcloth Rod",
-      "text": "Cloth, endgame.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Renew I, Light I (handle).",
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Renew I, Light I (handle).",
       "flag": "&mod:thaumaturge_tinkerer"
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturgictinkerer:ichorcloth_rod",
       "title": "Ichorcloth Rod",
-      "text": "Cloth, endgame.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Renew I, Light I (handle).",
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Renew I, Light I (handle).",
       "flag": "&mod:thaumaturgictinkerer"
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge_tinkerer:ichor_ingot",
       "title": "Ichorium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3396 durability.$(br)$(l)Traits:$() Renew II (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3396 durability.$(br)$(metal)$(l)Traits:$() Renew II (head).",
       "flag": "&mod:thaumaturge_tinkerer"
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturgictinkerer:ichorium_ingot",
       "title": "Ichorium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3396 durability.$(br)$(l)Traits:$() Renew II (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3396 durability.$(br)$(metal)$(l)Traits:$() Renew II (head).",
       "flag": "&mod:thaumaturgictinkerer"
     }
   ],

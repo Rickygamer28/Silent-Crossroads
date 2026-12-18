@@ -12,31 +12,31 @@
       "type": "patchouli:spotlight",
       "item": "mowziesmobs:bluff_rod",
       "title": "Bluff Rod",
-      "text": "Mob drop, late game.$(br)$(l)Parts:$() Handle.$(br)$(l)Traits:$() Flexible II (handle)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mowziesmobs:elokosa_paw",
       "title": "Elokosa Paw",
-      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Jagged I (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mowziesmobs:ice_crystal",
       "title": "Ice Crystal",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Chilled II (tip)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Chilled II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mowziesmobs:glowing_jelly",
       "title": "Luminous Jelly",
-      "text": "Mob drop, mid game.$(br)$(l)Parts:$() Binding.$(br)$(l)Traits:$() Flexible II (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Flexible II (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mowziesmobs:naga_fang",
       "title": "Naga Fang",
-      "text": "Mob drop, late game.$(br)$(l)Parts:$() Tip.$(br)$(l)Traits:$() Venom I (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I (tip)."
     }
   ],
   "flag": "mod:mowziesmobs"

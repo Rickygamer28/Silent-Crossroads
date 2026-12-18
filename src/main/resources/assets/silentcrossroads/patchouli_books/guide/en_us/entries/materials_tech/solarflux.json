@@ -12,19 +12,19 @@
       "type": "patchouli:spotlight",
       "item": "solarflux:photovoltaic_cell_1",
       "title": "Basic Photovoltaic Cell",
-      "text": "Material, mid game.$(br)$(l)Parts:$() Tip, Coating."
+      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Tip, Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "solarflux:photovoltaic_cell_5",
       "title": "Elite Photovoltaic Cell",
-      "text": "Material, endgame.$(br)$(l)Parts:$() Tip, Coating."
+      "text": "Material, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "solarflux:photovoltaic_cell_3",
       "title": "Photovoltaic Cell",
-      "text": "Material, late game.$(br)$(l)Parts:$() Tip, Coating."
+      "text": "Material, late game.$(br)$(metal)$(l)Parts:$() Tip, Coating."
     }
   ],
   "flag": "mod:solarflux"

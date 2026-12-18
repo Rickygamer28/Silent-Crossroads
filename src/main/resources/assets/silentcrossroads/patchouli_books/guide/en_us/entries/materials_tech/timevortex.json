@@ -12,31 +12,31 @@
       "type": "patchouli:spotlight",
       "item": "timevortex:artron_crystal",
       "title": "Artron Crystal",
-      "text": "Gem, mid game.$(br)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(l)Head:$() Iron tier, 565 durability.$(br)$(l)Traits:$() Accelerate I, Lustrous I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 565 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "timevortex:artronic_gold_ingot",
       "title": "Artronic Gold",
-      "text": "Metal, mid game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Iron tier, 420 durability.$(br)$(l)Traits:$() Accelerate II (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 420 durability.$(br)$(metal)$(l)Traits:$() Accelerate II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "timevortex:dwarf_star_alloy_ingot",
       "title": "Dwarf Star Alloy",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(l)Traits:$() Hard II, Bastion I, Heavy I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Hard II, Bastion I, Heavy I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "timevortex:zeiton_ingot",
       "title": "Zeiton",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(l)Traits:$() Accelerate I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Accelerate I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "timevortex:zeiton_steel_ingot",
       "title": "Zeiton Steel",
-      "text": "Metal, late game.$(br)$(l)Parts:$() Head, Handle, Tip.$(br)$(l)Head:$() Diamond tier, 1800 durability.$(br)$(l)Traits:$() Accelerate I, Sturdy I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1800 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Sturdy I (head)."
     }
   ],
   "flag": "mod:timevortex"

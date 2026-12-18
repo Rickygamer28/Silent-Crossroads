@@ -12,31 +12,31 @@
       "type": "patchouli:spotlight",
       "item": "draconicevolution:awakened_draconium_ingot",
       "title": "Awakened Draconium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(l)Traits:$() Magnetic III, Renew II, Flame Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Magnetic III, Renew II, Flame Ward I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "draconicevolution:medium_chaos_frag",
       "title": "Chaos Fragment",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Coating."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating."
     },
     {
       "type": "patchouli:spotlight",
       "item": "draconicevolution:chaos_shard",
       "title": "Chaos Shard",
-      "text": "Gem, endgame.$(br)$(l)Parts:$() Tip, Coating.$(br)$(l)Traits:$() Void Ward I, Mighty I (coating)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Void Ward I, Mighty I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "draconicevolution:draconium_ingot",
       "title": "Draconium",
-      "text": "Metal, endgame.$(br)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(l)Traits:$() Magnetic II, Hard II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(metal)$(l)Traits:$() Magnetic II, Hard II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "draconicevolution:dragon_heart",
       "title": "Dragon Heart",
-      "text": "Mob drop, endgame.$(br)$(l)Parts:$() Coating, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting."
     }
   ],
   "flag": "mod:draconicevolution"
