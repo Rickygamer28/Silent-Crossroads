@@ -98,9 +98,10 @@ public final class MaterialPalettes {
         String key = mat.getId() + "|" + BuiltInRegistries.ITEM.getKey(item.getItem());
         Palette cached = CACHE.get(key);
         if (cached != null) return cached;
-        int display = mat.getColor(gearType, partType) & 0xFFFFFF;
+        int display = 0xFFFFFF;
         Palette made;
         try {
+            display = mat.getColor(gearType, partType) & 0xFFFFFF;
             made = build(mat.getId(), item, display);
         } catch (Throwable t) {
             SilentCrossroads.LOGGER.debug("Silent Crossroads: gear shading couldn't read {}: {}", key, t.toString());
