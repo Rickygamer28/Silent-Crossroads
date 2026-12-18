@@ -148,7 +148,7 @@ public final class ProjectileShading {
                     if (alpha < 128) continue;
                     int i = levels.indexOf(GearShading.luminance(GearBandSource.fromAbgr(p)));
                     double rank = levels.size() > 1 ? (double) i / (levels.size() - 1) : 0.7;
-                    double q = 1 - (1 - rank) * depth;
+                    double q = GearShading.centred(rank, depth);
                     double t = y1 - y0 > 1 ? (double) (y - y0) / (y1 - y0 - 1) : 0.5;
                     int c = GearShading.colourAt(a.bases, q, t, a.soft);
                     image.setPixelRGBA(x, y, alpha << 24 | (c & 0xFF) << 16 | (c >> 8 & 0xFF) << 8 | (c >> 16 & 0xFF));

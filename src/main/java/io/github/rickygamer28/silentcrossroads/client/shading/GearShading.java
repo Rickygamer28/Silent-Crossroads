@@ -213,15 +213,24 @@ public final class GearShading {
 
     // ------------------------------------------------------------------------------------------ bands
 
+    /**
+     * A shade from a level's rank, only as deep as the texture's contrast: full depth gives the rank itself, less
+     * depth keeps the shades closer to the material's own colour (which sits at 0.62 on the ramp).
+     */
+    public static double centred(double rank, double depth) {
+        return 0.62 + (rank - 0.62) * depth;
+    }
+
     /** One band of a part texture: its shade level (0..levels-1), its section along the part, and its pixels. */
     public record Band(int level, int levels, int segment, int[] pixels, double depth) {
         /**
          * The band's shade, 0 = darkest .. 1 = brightest: its level's rank, with the shading only as deep as the
-         * texture's own contrast (a nearly flat texture, such as a binding's light greys, gets gentle shading).
+         * texture's own contrast (a nearly flat texture, such as a binding's light greys, gets gentle shading around
+         * the material's own colour).
          */
         public double q() {
             double rank = levels > 1 ? (double) level / (levels - 1) : 0.7;
-            return 1 - (1 - rank) * depth;
+            return centred(rank, depth);
         }
 
         /** The middle of the band's section along the part, 0..1. */
