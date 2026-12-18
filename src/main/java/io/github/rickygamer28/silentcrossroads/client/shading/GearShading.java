@@ -214,10 +214,14 @@ public final class GearShading {
     // ------------------------------------------------------------------------------------------ bands
 
     /** One band of a part texture: its shade level (0..levels-1), its section along the part, and its pixels. */
-    public record Band(int level, int levels, int segment, int[] pixels) {
-        /** The band's shade, 0 = darkest level, 1 = brightest. */
+    public record Band(int level, int levels, int segment, int[] pixels, double depth) {
+        /**
+         * The band's shade, 0 = darkest .. 1 = brightest: its level's rank, with the shading only as deep as the
+         * texture's own contrast (a nearly flat texture, such as a binding's light greys, gets gentle shading).
+         */
         public double q() {
-            return levels > 1 ? (double) level / (levels - 1) : 0.7;
+            double rank = levels > 1 ? (double) level / (levels - 1) : 0.7;
+            return 1 - (1 - rank) * depth;
         }
 
         /** The middle of the band's section along the part, 0..1. */
@@ -255,8 +259,11 @@ public final class GearShading {
             int seg = Math.min((int) (t * segments), segments - 1);
             groups.computeIfAbsent(((long) level << 16) | seg, k -> new ArrayList<>()).add(i);
         }
+        // how much contrast the texture has: full depth from 150 levels of brightness between its darkest and lightest
+        double depth = lv.isEmpty() ? 1 : Math.max(0.3, Math.min(1.0, (lv.get(lv.size() - 1) - lv.get(0)) / 150.0));
         List<Band> out = new ArrayList<>();
-        groups.forEach((key, px) -> out.add(new Band((int) (key >> 16), lv.size(), (int) (key & 0xFFFF), px.stream().mapToInt(Integer::intValue).toArray())));
+        groups.forEach((key, px) -> out.add(new Band((int) (key >> 16), lv.size(), (int) (key & 0xFFFF),
+                px.stream().mapToInt(Integer::intValue).toArray(), depth)));
         out.sort((x, y) -> x.level != y.level ? Integer.compare(x.level, y.level) : Integer.compare(x.segment, y.segment));
         return out;
     }
