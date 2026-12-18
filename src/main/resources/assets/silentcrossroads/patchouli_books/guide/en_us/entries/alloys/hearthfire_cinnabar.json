@@ -2,12 +2,17 @@
   "name": "Hearthfire Cinnabar",
   "icon": "silentcrossroads:hearthfire_cinnabar_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 38,
+  "sortnum": 39,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:hearthfire_cinnabar_ingot",
       "text": "Made from Blazing Crystal and Cinnabar, with Blaze Powder in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 441 durability, 3 attack, 11 mining speed, 15 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:hearthfire_cinnabar",
+      "text": "Hearthfire Cinnabar gear as it looks in your game: with $(l)gear shading$() its metals (Blazing Crystal and Cinnabar) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

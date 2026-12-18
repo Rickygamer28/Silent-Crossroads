@@ -2,12 +2,17 @@
   "name": "Starlit Fluix",
   "icon": "silentcrossroads:starlit_fluix_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 7,
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:starlit_fluix_ingot",
       "text": "Made from Starmetal and Fluix, with Glowstone Dust in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1661 durability, 4 attack, 11 mining speed, 21 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:starlit_fluix",
+      "text": "Starlit Fluix gear as it looks in your game: with $(l)gear shading$() its metals (Starmetal and Fluix) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

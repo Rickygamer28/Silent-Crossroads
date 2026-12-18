@@ -2,12 +2,17 @@
   "name": "Wyrmflame Draconium",
   "icon": "silentcrossroads:wyrmflame_draconium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 92,
+  "sortnum": 93,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:wyrmflame_draconium_ingot",
       "text": "Made from Draconium, Pyrium and Fiery, with Dragon Breath in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 2685 durability, 7.5 attack, 18.5 mining speed, 25 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:wyrmflame_draconium",
+      "text": "Wyrmflame Draconium gear as it looks in your game: with $(l)gear shading$() its metals (Draconium, Pyrium and Fiery) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

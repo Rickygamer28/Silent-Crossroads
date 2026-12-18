@@ -2,12 +2,17 @@
   "name": "Doomforged Matter",
   "icon": "silentcrossroads:doomforged_matter_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 95,
+  "sortnum": 96,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:doomforged_matter_ingot",
       "text": "Made from Cursium, Forgotten Metal and Dark Matter, with Wither Skeleton Skull in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8100 durability, 9.5 attack, 19.5 mining speed, 28 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:doomforged_matter",
+      "text": "Doomforged Matter gear as it looks in your game: with $(l)gear shading$() its metals (Cursium, Forgotten Metal and Dark Matter) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

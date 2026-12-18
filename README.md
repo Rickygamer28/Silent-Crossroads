@@ -415,7 +415,7 @@ Silent Gear draws each part of a tool as one grey texture tinted with one flat c
 - This mod's drill is shaded from its parts (body, bit, tip, grip pads and cord).
 - Parts painted in Silent Gear's paint mixer are shaded in their paint colour. Reverie's 3D weapons (the Cataclysm and Nether Expansion ones) keep their models' look.
 
-Both are client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen): `gear_shading` and `vanilla_shapes`.
+Client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen; changes apply at once): `gear_shading` (all of it), `shading_strength` (0 flat colours, 1 normal, up to 2 stronger), `shade_items`, `shade_worn_armor`, `shade_projectiles`, `shade_models`, and `vanilla_shapes`. The guide shows each alloy's gear as the game draws it, and has a Gear Shading entry.
 
 ### Config
 

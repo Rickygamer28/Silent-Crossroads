@@ -2,12 +2,17 @@
   "name": "Quantum Iridite",
   "icon": "silentcrossroads:quantum_iridite_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 80,
+  "sortnum": 81,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:quantum_iridite_ingot",
       "text": "Made from Iridium, Zeiton Steel and Energite, with Redstone Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 13 mining speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:quantum_iridite",
+      "text": "Quantum Iridite gear as it looks in your game: with $(l)gear shading$() its metals (Iridium, Zeiton Steel and Energite) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

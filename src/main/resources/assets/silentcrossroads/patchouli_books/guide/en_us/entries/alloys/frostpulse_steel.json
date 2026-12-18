@@ -2,12 +2,17 @@
   "name": "Frostpulse Steel",
   "icon": "silentcrossroads:frostpulse_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 39,
+  "sortnum": 40,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:frostpulse_steel_ingot",
       "text": "Made from Froststeel and Pulsating Crystal, with Packed Ice in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 604 durability, 3 attack, 10.5 mining speed, 18 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:frostpulse_steel",
+      "text": "Frostpulse Steel gear as it looks in your game: with $(l)gear shading$() its metals (Froststeel and Pulsating Crystal) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

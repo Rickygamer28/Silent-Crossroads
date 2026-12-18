@@ -146,6 +146,9 @@ def alloy_entries():
                 f"Gear Forge).$(br2){TIER_NAMES[min(5, int(main['harvest_tier']['level_hint']))]} tier: "
                 f"{round(v['durability'])} durability, {v['attack_damage']:g} attack, "
                 f"{v['harvest_speed']:g} mining speed, {round(v['armor'] or 0)} armor."},
+            {"type": f"{NS}:gear_preview", "material": f"{NS}:{a.id}", "text":
+                f"{a.name} gear as it looks in your game: with $(l)gear shading$() its metals ({listed(metals)}) flow "
+                f"along every part. Hover over a piece to see its name."},
             {"type": "patchouli:text", "title": "Set Bonus", "text":
                 f"A full set of armor with {a.name} plates gives:$(br2){set_lines}$(br2)Nine ingots make a "
                 f"$(l)Block of {a.name}$(). With Productive Metalworks, the block melts in the Foundry and molten {a.name} "
@@ -176,7 +179,29 @@ def entries():
             "turns any trait off, scales energy, damage bonuses, repair and rewards, and turns off teleports, area "
             "mining and the add-on weapon changes.",
             "$(l)/silentcrossroads check_casting$() (operators) asks Productive Metalworks' casting table, for every "
-            "Crossroads alloy and every add-on cast, whether casting works, and lists anything that doesn't.")),
+            "Crossroads alloy and every add-on cast, whether casting works, and lists anything that doesn't.",
+            "$(l)/silentcrossroads gear <type>$() (operators) gives Silent Gear gear with random materials it can be "
+            "made from: $(l)random$() or $(l)armor_set$() for the type, then $(l)material <id>$() for the head, or "
+            "$(l)mixed$() for a head of three materials with a tip, grip and binding, then a count and players.",
+            "Each player's own $(l)config/silentcrossroads-client.toml$() sets gear shading: on or off, its strength, "
+            "and on or off for held items, worn armor, arrows and the trident, and item models; and vanilla shapes.")),
+        "basics/gear_shading": ("Gear Shading", "minecraft:iron_sword", None, [
+            {"type": "patchouli:text", "text":
+                "Silent Gear tints each part of a tool with one flat colour, so an alloy, a head made from several "
+                "materials or a rainbow material all come out one colour. With Silent Crossroads every part is "
+                "$(l)shaded$() instead, in the colours of the item it was made from: shadows and highlights in the "
+                "material's own hues, every colour of a multi-colour item, and animated items animate."},
+            {"type": "patchouli:text", "text":
+                "It covers tools, bows, armor icons, curios, part items, worn armor and elytra, shields, arrows in "
+                "flight, the trident and the drill. Swords, pickaxes, axes, shovels and hoes take $(l)vanilla's "
+                "shapes$(); the other tools get stick-style handles.$(br2)Each player can tune it in the client "
+                "settings (the Mods list's config screen): the shading strength, and each part of it on or off."},
+            {"type": f"{NS}:gear_preview", "material": "silentgear:iron", "text": "Iron."},
+            {"type": f"{NS}:gear_preview", "material": "silentgear:gold", "text": "Gold: amber shadows, bright highlights."},
+            {"type": f"{NS}:gear_preview", "material": "silentgear:diamond", "text": "Diamond."},
+            {"type": f"{NS}:gear_preview", "material": "silentgear:crimson_steel", "text": "Crimson Steel."},
+            {"type": f"{NS}:gear_preview", "material": f"{NS}:infinity", "flag": "mod:avaritia",
+             "text": "Infinity: its ingot's animated rainbow runs over the gear."}]),
         "basics/spirits": ("Spirits and Primal Crystals", "minecraft:amethyst_shard", "|mod:malum,mod:thaumaturge", text(
             "Malum's nine $(l)spirits$() and Thaumaturge's seven $(l)primal vis crystals$() (Aer, Aqua, Ignis, Ordo, "
             "Perditio, Terra, Vitium) are Silent Gear materials. Each brings one trait of its own: Sacred heals and "
@@ -272,6 +297,11 @@ def book():
         if lock:
             entry["advancement"] = lock[0]
         write(f"assets/{NS}/patchouli_books/guide/en_us/entries/{path}.json", entry)
+    # the gear preview page: a row of real gear made from one material, drawn by the game (client/GuideGearPreview)
+    write(f"assets/{NS}/patchouli_books/guide/en_us/templates/gear_preview.json", {"components": [
+        {"type": "patchouli:custom", "class": f"io.github.rickygamer28.{NS}.client.GuideGearPreview",
+         "material": "#material", "gear": "#gear", "x": 0, "y": 6},
+        {"type": "patchouli:text", "text": "#text", "x": 0, "y": 42}]})
     write(f"data/{NS}/recipe/guide.json", {
         "neoforge:conditions": loaded("patchouli"), "type": "minecraft:crafting_shapeless", "category": "misc",
         "ingredients": [{"item": "minecraft:book"}, {"tag": "c:ingots/iron"}],

@@ -216,7 +216,7 @@ public final class BandedItemModels {
         if ((tintIndex & FLAG) == 0) return original.getColor(stack, tintIndex);
         int setId = tintIndex >> 12 & 0x3FFFF, orig = tintIndex >> 7 & 31, band = tintIndex & 127;
         try {
-            if (ClientConfig.shadingOn() && stack.getItem() instanceof CompoundPartItem partItem && orig == 0) {
+            if (ClientConfig.modelsOn() && stack.getItem() instanceof CompoundPartItem partItem && orig == 0) {
                 // a part item: its own materials (or paint)
                 GearBandSource.BandSet set = GearBandSource.byId(setId);
                 PartInstance part = PartInstance.from(stack);
@@ -228,7 +228,7 @@ public final class BandedItemModels {
                     return 0xFF000000 | CrossroadsGearRenderer.colours(bases, null, set, soft, Integer.MAX_VALUE)[band];
                 }
             }
-            if (ClientConfig.shadingOn() && stack.getItem() instanceof GearItem gear) {
+            if (ClientConfig.modelsOn() && stack.getItem() instanceof GearItem gear) {
                 GearBandSource.BandSet set = GearBandSource.byId(setId);
                 PartType pt = partFor(stack, orig);
                 PartInstance part = pt != null ? GearData.getConstruction(stack).getPartOfType(pt) : null;

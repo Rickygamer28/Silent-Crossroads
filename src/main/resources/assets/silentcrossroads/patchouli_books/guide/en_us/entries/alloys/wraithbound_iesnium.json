@@ -2,12 +2,17 @@
   "name": "Wraithbound Iesnium",
   "icon": "silentcrossroads:wraithbound_iesnium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 23,
+  "sortnum": 24,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:wraithbound_iesnium_ingot",
       "text": "Made from Iesnium, Malignant Pewter and Soularium, with Soul Soil in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 11 mining speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:wraithbound_iesnium",
+      "text": "Wraithbound Iesnium gear as it looks in your game: with $(l)gear shading$() its metals (Iesnium, Malignant Pewter and Soularium) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

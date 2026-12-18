@@ -2,12 +2,17 @@
   "name": "Bouncing Gildsteel",
   "icon": "silentcrossroads:bouncing_gildsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 87,
+  "sortnum": 88,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:bouncing_gildsteel_ingot",
       "text": "Made from Pink Slime, Ianthium and Cthonic Gold, with Slime Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1709 durability, 4.5 attack, 13 mining speed, 22 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:bouncing_gildsteel",
+      "text": "Bouncing Gildsteel gear as it looks in your game: with $(l)gear shading$() its metals (Pink Slime, Ianthium and Cthonic Gold) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

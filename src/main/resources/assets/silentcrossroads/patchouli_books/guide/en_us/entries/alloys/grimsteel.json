@@ -2,12 +2,17 @@
   "name": "Grimsteel",
   "icon": "silentcrossroads:grimsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 74,
+  "sortnum": 75,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:grimsteel_ingot",
       "text": "Made from Soularium, Dark Gem and Black Quartz, with Bone in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 610 durability, 3 attack, 8 mining speed, 16 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:grimsteel",
+      "text": "Grimsteel gear as it looks in your game: with $(l)gear shading$() its metals (Soularium, Dark Gem and Black Quartz) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

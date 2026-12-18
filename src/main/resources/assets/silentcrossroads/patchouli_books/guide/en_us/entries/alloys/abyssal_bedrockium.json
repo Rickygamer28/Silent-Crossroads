@@ -2,12 +2,17 @@
   "name": "Abyssal Bedrockium",
   "icon": "silentcrossroads:abyssal_bedrockium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 16,
+  "sortnum": 17,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:abyssal_bedrockium_ingot",
       "text": "Made from Bedrockium and Ancient Metal, with Crying Obsidian in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3758 durability, 8.5 attack, 13.5 mining speed, 25 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:abyssal_bedrockium",
+      "text": "Abyssal Bedrockium gear as it looks in your game: with $(l)gear shading$() its metals (Bedrockium and Ancient Metal) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

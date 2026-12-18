@@ -2,12 +2,17 @@
   "name": "Frostforged Steel",
   "icon": "silentcrossroads:frostforged_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 9,
+  "sortnum": 10,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:frostforged_steel_ingot",
       "text": "Made from Ice Dragonsteel and Knightmetal, with Blue Ice in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8400 durability, 22 attack, 19 mining speed, 38 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:frostforged_steel",
+      "text": "Frostforged Steel gear as it looks in your game: with $(l)gear shading$() its metals (Ice Dragonsteel and Knightmetal) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

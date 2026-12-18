@@ -2,12 +2,17 @@
   "name": "Sherwood Steel",
   "icon": "silentcrossroads:sherwood_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 99,
+  "sortnum": 100,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:sherwood_steel_ingot",
       "text": "Made from Steeleaf and Steel, with Oak Sapling in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 945 durability, 4 attack, 9.5 mining speed, 21 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:sherwood_steel",
+      "text": "Sherwood Steel gear as it looks in your game: with $(l)gear shading$() its metals (Steeleaf and Steel) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

@@ -2,12 +2,17 @@
   "name": "Netherveil Steel",
   "icon": "silentcrossroads:netherveil_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 79,
+  "sortnum": 80,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:netherveil_steel_ingot",
       "text": "Made from Soul Stained Steel, Void Metal, Iesnium and Shadow Gem, with Soul Lantern in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1717 durability, 4.5 attack, 11.5 mining speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:netherveil_steel",
+      "text": "Netherveil Steel gear as it looks in your game: with $(l)gear shading$() its metals (Soul Stained Steel, Void Metal, Iesnium and Shadow Gem) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

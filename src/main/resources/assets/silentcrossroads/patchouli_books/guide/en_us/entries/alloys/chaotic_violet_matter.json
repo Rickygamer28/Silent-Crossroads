@@ -2,12 +2,17 @@
   "name": "Chaotic Violet Matter",
   "icon": "silentcrossroads:chaotic_violet_matter_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 66,
+  "sortnum": 67,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:chaotic_violet_matter_ingot",
       "text": "Made from Chaos Heart and Violet Matter, with End Crystal in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 25 attack, 50 mining speed, 40 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:chaotic_violet_matter",
+      "text": "Chaotic Violet Matter gear as it looks in your game: with $(l)gear shading$() its metals (Chaos Heart and Violet Matter) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

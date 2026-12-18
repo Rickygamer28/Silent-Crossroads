@@ -2,12 +2,17 @@
   "name": "Infernal Dawnsteel",
   "icon": "silentcrossroads:infernal_dawnsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 81,
+  "sortnum": 82,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:infernal_dawnsteel_ingot",
       "text": "Made from Dawnstone, Demon Metal and Red Geode, with Magma Cream in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 4.5 attack, 9 mining speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:infernal_dawnsteel",
+      "text": "Infernal Dawnsteel gear as it looks in your game: with $(l)gear shading$() its metals (Dawnstone, Demon Metal and Red Geode) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

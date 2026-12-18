@@ -2,12 +2,17 @@
   "name": "Draconic Vibranium",
   "icon": "silentcrossroads:draconic_vibranium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 37,
+  "sortnum": 38,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:draconic_vibranium_ingot",
       "text": "Made from Vibranium and Awakened Draconium, with Dragon Breath in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 26 attack, 26 mining speed, 40 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:draconic_vibranium",
+      "text": "Draconic Vibranium gear as it looks in your game: with $(l)gear shading$() its metals (Vibranium and Awakened Draconium) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

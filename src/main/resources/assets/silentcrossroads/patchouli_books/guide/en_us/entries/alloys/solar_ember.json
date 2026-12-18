@@ -2,12 +2,17 @@
   "name": "Solar Ember",
   "icon": "silentcrossroads:solar_ember_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 70,
+  "sortnum": 71,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:solar_ember_ingot",
       "text": "Made from Blazegold, Artronic Gold and Blazing Crystal, with Fire Charge in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 682 durability, 3 attack, 12.5 mining speed, 19 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:solar_ember",
+      "text": "Solar Ember gear as it looks in your game: with $(l)gear shading$() its metals (Blazegold, Artronic Gold and Blazing Crystal) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

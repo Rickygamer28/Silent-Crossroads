@@ -2,12 +2,17 @@
   "name": "Ironclad Composite",
   "icon": "silentcrossroads:ironclad_composite_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 22,
+  "sortnum": 23,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:ironclad_composite_ingot",
       "text": "Made from Wrought Iron, Ferricore and Quartz Enriched Iron, with Copper Ingot in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 540 durability, 2.5 attack, 7.5 mining speed, 17 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:ironclad_composite",
+      "text": "Ironclad Composite gear as it looks in your game: with $(l)gear shading$() its metals (Wrought Iron, Ferricore and Quartz Enriched Iron) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

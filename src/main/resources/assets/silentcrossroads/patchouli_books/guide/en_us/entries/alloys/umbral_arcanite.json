@@ -2,12 +2,17 @@
   "name": "Umbral Arcanite",
   "icon": "silentcrossroads:umbral_arcanite_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 47,
+  "sortnum": 48,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:umbral_arcanite_ingot",
       "text": "Made from Dark Gem and Arcane Crystal, with Ink Sac in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 642 durability, 3 attack, 11 mining speed, 16 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:umbral_arcanite",
+      "text": "Umbral Arcanite gear as it looks in your game: with $(l)gear shading$() its metals (Dark Gem and Arcane Crystal) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

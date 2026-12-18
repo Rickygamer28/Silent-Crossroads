@@ -2,12 +2,17 @@
   "name": "Stormbloom Dragonsteel",
   "icon": "silentcrossroads:stormbloom_dragonsteel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 88,
+  "sortnum": 89,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:stormbloom_dragonsteel_ingot",
       "text": "Made from Lightning Dragonsteel, Terrasteel and Nitro Crystal, with Lightning Rod in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8640 durability, 22.5 attack, 19.5 mining speed, 39 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:stormbloom_dragonsteel",
+      "text": "Stormbloom Dragonsteel gear as it looks in your game: with $(l)gear shading$() its metals (Lightning Dragonsteel, Terrasteel and Nitro Crystal) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

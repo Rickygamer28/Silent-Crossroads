@@ -2,12 +2,17 @@
   "name": "Umbral Mithminite",
   "icon": "silentcrossroads:umbral_mithminite_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 62,
+  "sortnum": 63,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:umbral_mithminite_ingot",
       "text": "Made from Arcanus Dark Matter and Mithminite, with Sculk Catalyst in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3758 durability, 9 attack, 16.5 mining speed, 26 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:umbral_mithminite",
+      "text": "Umbral Mithminite gear as it looks in your game: with $(l)gear shading$() its metals (Arcanus Dark Matter and Mithminite) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

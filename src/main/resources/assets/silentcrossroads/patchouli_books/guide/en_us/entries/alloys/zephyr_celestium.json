@@ -2,12 +2,17 @@
   "name": "Zephyr Celestium",
   "icon": "silentcrossroads:zephyr_celestium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 83,
+  "sortnum": 84,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:zephyr_celestium_ingot",
       "text": "Made from Celestigem, Gravitite and Spirited Crystal, with Phantom Membrane in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1855 durability, 4.5 attack, 13.5 mining speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:zephyr_celestium",
+      "text": "Zephyr Celestium gear as it looks in your game: with $(l)gear shading$() its metals (Celestigem, Gravitite and Spirited Crystal) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

@@ -2,12 +2,17 @@
   "name": "Imperial Perfection",
   "icon": "silentcrossroads:imperial_perfection_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 63,
+  "sortnum": 64,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:imperial_perfection_ingot",
       "text": "Made from Imperium and Perfect Buddysteel, with Golden Apple in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3885 durability, 9 attack, 19 mining speed, 26 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:imperial_perfection",
+      "text": "Imperial Perfection gear as it looks in your game: with $(l)gear shading$() its metals (Imperium and Perfect Buddysteel) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

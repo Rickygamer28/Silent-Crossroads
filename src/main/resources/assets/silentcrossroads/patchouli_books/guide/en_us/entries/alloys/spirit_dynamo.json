@@ -2,12 +2,17 @@
   "name": "Spirit Dynamo",
   "icon": "silentcrossroads:spirit_dynamo_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 56,
+  "sortnum": 57,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:spirit_dynamo_ingot",
       "text": "Made from Energite and Spirited Crystal, with Redstone Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1804 durability, 4 attack, 13 mining speed, 21 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:spirit_dynamo",
+      "text": "Spirit Dynamo gear as it looks in your game: with $(l)gear shading$() its metals (Energite and Spirited Crystal) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

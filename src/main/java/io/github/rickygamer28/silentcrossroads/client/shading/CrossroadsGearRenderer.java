@@ -151,7 +151,7 @@ public final class CrossroadsGearRenderer {
 
     private static boolean render(Sg sg, ItemStack stack, ItemDisplayContext ctx, PoseStack pose, MultiBufferSource buffer,
                                   int light, int overlay, int pull) {
-        if (failed || !ClientConfig.shadingOn() || GearBandSource.index().isEmpty()) return false;
+        if (failed || !ClientConfig.itemsOn() || GearBandSource.index().isEmpty()) return false;
         if (!(stack.getItem() instanceof GearItem item)) return false;
         List<Op> ops;
         try {

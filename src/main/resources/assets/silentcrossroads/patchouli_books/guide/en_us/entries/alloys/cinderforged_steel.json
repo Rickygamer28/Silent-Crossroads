@@ -2,12 +2,17 @@
   "name": "Cinderforged Steel",
   "icon": "silentcrossroads:cinderforged_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 30,
+  "sortnum": 31,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:cinderforged_steel_ingot",
       "text": "Made from Dark Steel, Blazegold and Nichrome, with Magma Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1890 durability, 3 attack, 13 mining speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:cinderforged_steel",
+      "text": "Cinderforged Steel gear as it looks in your game: with $(l)gear shading$() its metals (Dark Steel, Blazegold and Nichrome) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

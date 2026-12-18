@@ -2,12 +2,17 @@
   "name": "Prismatic Chaos",
   "icon": "silentcrossroads:prismatic_chaos_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 85,
+  "sortnum": 86,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:prismatic_chaos_ingot",
       "text": "Made from Randomium, Fluix and Celestial Crystal, with Rabbit Foot in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1547 durability, 4.5 attack, 11.5 mining speed, 22 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:prismatic_chaos",
+      "text": "Prismatic Chaos gear as it looks in your game: with $(l)gear shading$() its metals (Randomium, Fluix and Celestial Crystal) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

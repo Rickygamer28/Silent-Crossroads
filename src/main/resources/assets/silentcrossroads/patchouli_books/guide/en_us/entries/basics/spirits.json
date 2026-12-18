@@ -2,7 +2,7 @@
   "name": "Spirits and Primal Crystals",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:basics",
-  "sortnum": 3,
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,12 +2,17 @@
   "name": "Sanctum Silver",
   "icon": "silentcrossroads:sanctum_silver_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 69,
+  "sortnum": 70,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:sanctum_silver_ingot",
       "text": "Made from Arcane Silver, Hallowed Gold and Thaumium, with Glow Berries in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 596 durability, 3 attack, 12.5 mining speed, 17 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:sanctum_silver",
+      "text": "Sanctum Silver gear as it looks in your game: with $(l)gear shading$() its metals (Arcane Silver, Hallowed Gold and Thaumium) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

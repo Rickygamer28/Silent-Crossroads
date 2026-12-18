@@ -55,7 +55,7 @@ public final class ProjectileShading {
     /** A flying arrow from its parts' colours (Silent Gear's arrow texture layout), or null to keep Silent Gear's look. */
     @Nullable
     public static ResourceLocation arrow(int rod, int tip, int fletching) {
-        if (!ClientConfig.shadingOn()) return null;
+        if (!ClientConfig.projectilesOn()) return null;
         int[] r = one(rod), t = one(tip), f = one(fletching);
         return get(ARROW, List.of(new Area(0, 0, 13, 5, r, true), new Area(5, 5, 6, 6, r, true), new Area(13, 0, 16, 5, t, false),
                 new Area(16, 0, 20, 5, f, true), new Area(0, 5, 5, 10, f, true)));
@@ -64,7 +64,7 @@ public final class ProjectileShading {
     /** A trident from its parts' colours (thrown), or null. Unset grip and tip colours fall back as Silent Gear's do. */
     @Nullable
     public static ResourceLocation trident(int rod, int grip, int spikes, int tip) {
-        if (!ClientConfig.shadingOn()) return null;
+        if (!ClientConfig.projectilesOn()) return null;
         int[] r = one(rod), g = grip == -1 ? r : one(grip), s = one(spikes), t = tip == -1 ? s : one(tip);
         return trident(r, g, s, t);
     }
@@ -72,7 +72,7 @@ public final class ProjectileShading {
     /** A held trident from its materials' colours, or null. */
     @Nullable
     public static ResourceLocation trident(ItemStack stack) {
-        if (!ClientConfig.shadingOn() || !(stack.getItem() instanceof GearItem gear)) return null;
+        if (!ClientConfig.projectilesOn() || !(stack.getItem() instanceof GearItem gear)) return null;
         try {
             var construction = GearData.getConstruction(stack);
             int[] rod = colours(construction.getPartOfType(PartTypes.ROD.get()), gear, PartTypes.ROD.get());

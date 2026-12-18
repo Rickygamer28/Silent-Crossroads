@@ -2,12 +2,17 @@
   "name": "Collapsar Steel",
   "icon": "silentcrossroads:collapsar_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 60,
+  "sortnum": 61,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:collapsar_steel_ingot",
       "text": "Made from Dwarf Star Alloy and Duratium, with Netherite Scrap in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3630 durability, 8 attack, 16.5 mining speed, 25 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:collapsar_steel",
+      "text": "Collapsar Steel gear as it looks in your game: with $(l)gear shading$() its metals (Dwarf Star Alloy and Duratium) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

@@ -2,12 +2,17 @@
   "name": "Bulwark Steel",
   "icon": "silentcrossroads:bulwark_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 77,
+  "sortnum": 78,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:bulwark_steel_ingot",
       "text": "Made from Wrought Iron, Chrome, Energized Steel and Certus Quartz, with Smooth Stone in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 682 durability, 3.5 attack, 11.5 mining speed, 19 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:bulwark_steel",
+      "text": "Bulwark Steel gear as it looks in your game: with $(l)gear shading$() its metals (Wrought Iron, Chrome, Energized Steel and Certus Quartz) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

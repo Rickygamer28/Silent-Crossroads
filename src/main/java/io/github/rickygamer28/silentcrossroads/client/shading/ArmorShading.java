@@ -33,7 +33,7 @@ public final class ArmorShading {
 
     /** Whether this armor is drawn shaded (then Silent Gear's tint must be white). */
     public static boolean applies(ItemStack stack) {
-        if (!ClientConfig.shadingOn() || !(stack.getItem() instanceof GearItem)) return false;
+        if (!ClientConfig.wornOn() || !(stack.getItem() instanceof GearItem)) return false;
         PartInstance part = GearData.getConstruction(stack).getCoatingOrMainPart();
         return part != null && !part.getMaterials().isEmpty();
     }

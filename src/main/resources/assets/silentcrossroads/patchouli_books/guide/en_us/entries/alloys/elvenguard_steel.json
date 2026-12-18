@@ -2,12 +2,17 @@
   "name": "Elvenguard Steel",
   "icon": "silentcrossroads:elvenguard_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 17,
+  "sortnum": 18,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:elvenguard_steel_ingot",
       "text": "Made from Terrasteel and Knightmetal, with Emerald in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3388 durability, 7.5 attack, 16.5 mining speed, 25 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:elvenguard_steel",
+      "text": "Elvenguard Steel gear as it looks in your game: with $(l)gear shading$() its metals (Terrasteel and Knightmetal) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

@@ -2,12 +2,17 @@
   "name": "Stormcharged Steel",
   "icon": "silentcrossroads:stormcharged_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 14,
+  "sortnum": 15,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:stormcharged_steel_ingot",
       "text": "Made from Lightning Dragonsteel and Energized Steel, with Lightning Rod in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8400 durability, 22 attack, 19 mining speed, 38 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:stormcharged_steel",
+      "text": "Stormcharged Steel gear as it looks in your game: with $(l)gear shading$() its metals (Lightning Dragonsteel and Energized Steel) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

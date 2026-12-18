@@ -2,12 +2,17 @@
   "name": "Soulgilt",
   "icon": "silentcrossroads:soulgilt_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 50,
+  "sortnum": 51,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:soulgilt_ingot",
       "text": "Made from Cthonic Gold and Spirit Attuned Gem, with Soul Torch in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1661 durability, 4 attack, 12.5 mining speed, 21 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:soulgilt",
+      "text": "Soulgilt gear as it looks in your game: with $(l)gear shading$() its metals (Cthonic Gold and Spirit Attuned Gem) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

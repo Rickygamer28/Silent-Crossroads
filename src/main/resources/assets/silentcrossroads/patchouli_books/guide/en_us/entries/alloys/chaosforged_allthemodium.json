@@ -2,12 +2,17 @@
   "name": "Chaosforged Allthemodium",
   "icon": "silentcrossroads:chaosforged_allthemodium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 97,
+  "sortnum": 98,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:chaosforged_allthemodium_ingot",
       "text": "Made from Allthemodium, Chaos Heart, Awakened Draconium and Red Matter, with Beacon in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 26.5 attack, 50 mining speed, 42 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:chaosforged_allthemodium",
+      "text": "Chaosforged Allthemodium gear as it looks in your game: with $(l)gear shading$() its metals (Allthemodium, Chaos Heart, Awakened Draconium and Red Matter) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

@@ -107,8 +107,16 @@ public final class GearShading {
         return fromLab(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f);
     }
 
+    /** How strong the shading is (the shading_strength option): 0 flat, 1 normal, 2 deeper. */
+    private static volatile double strength = 1.0;
+
+    public static void setStrength(double s) {
+        strength = Math.max(0, Math.min(2, s));
+    }
+
     /** The colour of a pixel at shade q and place t (0 = handle end, 1 = far end) on a part with these colours. */
     public static int colourAt(int[] bases, double q, double t, boolean soft) {
+        q = Math.max(0, Math.min(1, 0.62 + (q - 0.62) * strength));
         if (bases.length == 1) return shade(bases[0], q, soft);
         double s = Math.max(0, Math.min(1, t)) * (bases.length - 1);
         int i = Math.min((int) s, bases.length - 2);

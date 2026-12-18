@@ -2,7 +2,7 @@
   "name": "Batteries",
   "icon": "minecraft:redstone_block",
   "category": "silentcrossroads:drill",
-  "sortnum": 111,
+  "sortnum": 112,
   "pages": [
     {
       "type": "patchouli:text",

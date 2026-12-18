@@ -2,12 +2,17 @@
   "name": "Hellforged Steel",
   "icon": "silentcrossroads:hellforged_steel_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 13,
+  "sortnum": 14,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:hellforged_steel_ingot",
       "text": "Made from Fiery and Ignitium, with Blaze Powder in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 2100 durability, 6.5 attack, 13.5 mining speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:hellforged_steel",
+      "text": "Hellforged Steel gear as it looks in your game: with $(l)gear shading$() its metals (Fiery and Ignitium) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

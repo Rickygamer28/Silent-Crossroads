@@ -2,12 +2,17 @@
   "name": "Manaforged Draconium",
   "icon": "silentcrossroads:manaforged_draconium_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 20,
+  "sortnum": 21,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:manaforged_draconium_ingot",
       "text": "Made from Manasteel and Draconium, with Ender Pearl in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 2610 durability, 7.5 attack, 18 mining speed, 24 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:manaforged_draconium",
+      "text": "Manaforged Draconium gear as it looks in your game: with $(l)gear shading$() its metals (Manasteel and Draconium) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

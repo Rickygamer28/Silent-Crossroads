@@ -2,7 +2,7 @@
   "name": "Crossroads Alloys",
   "icon": "minecraft:gold_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 4,
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",

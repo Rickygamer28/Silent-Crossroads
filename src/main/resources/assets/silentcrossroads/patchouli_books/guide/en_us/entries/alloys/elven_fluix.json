@@ -2,12 +2,17 @@
   "name": "Elven Fluix",
   "icon": "silentcrossroads:elven_fluix_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 34,
+  "sortnum": 35,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:elven_fluix_ingot",
       "text": "Made from Elementium and Fluix, with Amethyst Shard in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 898 durability, 3 attack, 8 mining speed, 19 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:elven_fluix",
+      "text": "Elven Fluix gear as it looks in your game: with $(l)gear shading$() its metals (Elementium and Fluix) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",

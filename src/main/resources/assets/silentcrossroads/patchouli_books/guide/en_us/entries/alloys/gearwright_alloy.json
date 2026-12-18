@@ -2,12 +2,17 @@
   "name": "Gearwright Alloy",
   "icon": "silentcrossroads:gearwright_alloy_ingot",
   "category": "silentcrossroads:alloys",
-  "sortnum": 68,
+  "sortnum": 69,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:gearwright_alloy_ingot",
       "text": "Made from Chrome, Andesite Alloy and Ferricore, with Copper Ingot in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 682 durability, 3 attack, 9 mining speed, 19 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:gearwright_alloy",
+      "text": "Gearwright Alloy gear as it looks in your game: with $(l)gear shading$() its metals (Chrome, Andesite Alloy and Ferricore) flow along every part. Hover over a piece to see its name."
     },
     {
       "type": "patchouli:text",
