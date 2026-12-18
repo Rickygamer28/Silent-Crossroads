@@ -25,7 +25,8 @@ import java.util.Optional;
  * material before it looks for parts, so a material of ours that claims an item another material uses as a part
  * substitute (the vanilla stick is wood's rod) turns that item into a head material and the recipe fails. So: no item
  * that is any material's part substitute may count as one of our materials, and a flint pickaxe made the quick way (blueprint,
- * three flint, a vanilla stick) must really craft (flint, as Metalworks makes metals cast-only). Anything wrong is logged as an error, which fails the CI run.
+ * three flint, a vanilla stick) must really craft (flint, as Metalworks makes metals cast-only); and
+ * /silentcrossroads gear must be able to make gear of every common type. Anything wrong is logged as an error, which fails the CI run.
  */
 public final class CraftingCheck {
     private CraftingCheck() {}
@@ -78,6 +79,15 @@ public final class CraftingCheck {
         boolean crafted = server.getRecipeManager().getRecipesFor(RecipeType.CRAFTING, input, server.overworld()).stream()
                 .map(h -> h.value().assemble(input, server.registryAccess()))
                 .anyMatch(out -> !out.isEmpty() && pickaxe.equals(BuiltInRegistries.ITEM.getKey(out.getItem())));
+        // /silentcrossroads gear: one of every gear type, mixed materials
+        java.util.List<String> noGear = GearCommand.selfTest(server.overworld().getRandom());
+        int types = GearCommand.gearTypeCount();
+        if (types == 0) problems.add("the gear command finds no gear types");
+        for (String common : java.util.List.of("sword", "pickaxe", "helmet")) {
+            if (noGear.stream().anyMatch(f -> f.equals(common) || f.startsWith(common + " ("))) problems.add("the gear command can't make a " + common + ": " + noGear);
+        }
+        SilentCrossroads.LOGGER.info("[crafting check] gear command made {} of {} gear types{}", types - noGear.size(), types,
+                noGear.isEmpty() ? "" : "; not: " + noGear);
         if (!crafted) {
             problems.add("flint pickaxe (blueprint + 3 flint + vanilla stick) does not craft");
             ItemStack stick = new ItemStack(Items.STICK);

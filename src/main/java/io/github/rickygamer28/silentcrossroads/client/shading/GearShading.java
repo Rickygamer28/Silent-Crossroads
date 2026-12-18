@@ -1,0 +1,284 @@
+package io.github.rickygamer28.silentcrossroads.client.shading;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+/**
+ * The colour maths behind Crossroads gear shading, with no Minecraft classes in it (so it can be tested on its own).
+ * <ul>
+ * <li>{@link #shade}: a material colour at a shade from deepest shadow (0) to brightest highlight (1), worked out in
+ * OKLab: shadows darker and hue-shifted (warm colours towards amber, cool ones towards violet), highlights lighter,
+ * softer and a touch warmer.</li>
+ * <li>{@link #pickBases}: the main colours of a material's item texture, section by section along it, so an item with
+ * several colours (Infinity's rainbow, a two-tone ingot) keeps them in the order they sit on it.</li>
+ * <li>{@link #split}: a grey part texture cut into bands by shade level and by place along the part; each band is drawn
+ * as a white mask tinted with its own colour.</li>
+ * </ul>
+ * Colours are 0xRRGGBB ints; textures are ARGB int arrays, row by row.
+ */
+public final class GearShading {
+    private GearShading() {}
+
+    /** Sections along a part that can each get their own colour (for items and alloys with several). */
+    public static final int SEGMENTS = 6;
+
+    // ------------------------------------------------------------------------------------------ OKLab
+
+    private static double s2l(int c) {
+        double v = c / 255.0;
+        return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+    }
+
+    private static int l2s(double c) {
+        c = Math.max(0, Math.min(1, c));
+        c = c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055;
+        return (int) Math.round(c * 255);
+    }
+
+    public static double[] toLab(int rgb) {
+        double r = s2l(rgb >> 16 & 255), g = s2l(rgb >> 8 & 255), b = s2l(rgb & 255);
+        double l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b);
+        double m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b);
+        double s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+        return new double[]{
+                0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s,
+                1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s,
+                0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s};
+    }
+
+    public static int fromLab(double L, double a, double b) {
+        double l = Math.pow(L + 0.3963377774 * a + 0.2158037573 * b, 3);
+        double m = Math.pow(L - 0.1055613458 * a - 0.0638541728 * b, 3);
+        double s = Math.pow(L - 0.0894841775 * a - 1.2914855480 * b, 3);
+        int r = l2s(4.0767416621 * l - 3.3077118913 * m + 0.2309699292 * s);
+        int g = l2s(-1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s);
+        int bb = l2s(-0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s);
+        return r << 16 | g << 8 | bb;
+    }
+
+    private static double toward(double h, double target, double amount) {
+        double d = ((target - h + 540) % 360) - 180;
+        return h + d * amount;
+    }
+
+    // ------------------------------------------------------------------------------------------ the shade ramp
+
+    /**
+     * The colour at shade q (0 = deepest shadow, 1 = brightest highlight); the colour itself sits at q = 0.6 (0.78
+     * for dark colours, so most of a dark part stays near its own colour). soft: a narrower ramp with less hue shift,
+     * for handles.
+     */
+    public static int shade(int rgb, double q, boolean soft) {
+        double[] lab = toLab(rgb);
+        double L0 = lab[0], c0 = Math.hypot(lab[1], lab[2]);
+        double h0 = (Math.toDegrees(Math.atan2(lab[2], lab[1])) + 360) % 360;
+        boolean neutral = c0 < 0.012;
+        if (neutral) {          // greys and whites get a faint cool cast so their shadows aren't flat
+            c0 = 0.010;
+            h0 = 260.0;
+        }
+        boolean warm = h0 >= 25 && h0 < 160;
+        double mid = L0 > 0.68 ? 0.6 : 0.78;
+        double span = soft ? 0.6 : 1.0;
+        double L, c, h;
+        if (q < mid) {
+            double t = (mid - q) / mid * span;
+            L = L0 + (Math.max(0.12, L0 * 0.32) - L0) * t;
+            c = neutral ? c0 * (1 + 1.2 * t) : c0 * (1 + 0.20 * t);
+            h = toward(h0, warm ? 40 : 290, (warm ? 0.30 : 0.18) * t * (soft ? 0.5 : 1));
+            if (warm && h0 > 85) c *= 1 - 0.1 * t;      // yellows: golden-brown shadows, not olive
+        } else {
+            double t = (q - mid) / (1 - mid) * span;
+            double top = Math.min(0.97, L0 + (1 - L0) * (L0 > 0.7 ? 0.75 : 0.5));
+            L = L0 + (top - L0) * t;
+            c = c0 * (1 - 0.5 * t);
+            h = toward(h0, 95, 0.12 * t);
+        }
+        L = Math.max(0, Math.min(1, L));
+        c = Math.max(0, c);
+        double hr = Math.toRadians(h);
+        return fromLab(L, c * Math.cos(hr), c * Math.sin(hr));
+    }
+
+    public static int mixLab(int x, int y, double f) {
+        double[] a = toLab(x), b = toLab(y);
+        return fromLab(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f);
+    }
+
+    /** The colour of a pixel at shade q and place t (0 = handle end, 1 = far end) on a part with these colours. */
+    public static int colourAt(int[] bases, double q, double t, boolean soft) {
+        if (bases.length == 1) return shade(bases[0], q, soft);
+        double s = Math.max(0, Math.min(1, t)) * (bases.length - 1);
+        int i = Math.min((int) s, bases.length - 2);
+        double f = s - i;
+        f = f * f * (3 - 2 * f);
+        return mixLab(shade(bases[i], q, soft), shade(bases[i + 1], q, soft), f);
+    }
+
+    // ------------------------------------------------------------------------------------------ picking colours
+
+    /**
+     * The main colours of one frame of an item texture: the item is cut into 8 sections along it (left to right along
+     * the bar, as an ingot lies), and each section gives the average of its dominant colour group among its brighter
+     * pixels. Sections all close to each other merge into one colour; neighbouring repeats are dropped. Very dark
+     * colours are lifted so the shading stays readable.
+     */
+    public static int[] pickBases(int[] argb, int w, int h) {
+        List<double[]> labs = new ArrayList<>();
+        List<Double> along = new ArrayList<>();
+        double lo = Double.MAX_VALUE, hi = -Double.MAX_VALUE;
+        List<Double> axis = new ArrayList<>();
+        for (int y = 0; y < h; y++) {
+            for (int x = 0; x < w; x++) {
+                int p = argb[y * w + x];
+                if ((p >>> 24) <= 200) continue;
+                labs.add(toLab(p & 0xFFFFFF));
+                double v = x - 0.35 * y;
+                axis.add(v);
+                lo = Math.min(lo, v);
+                hi = Math.max(hi, v);
+            }
+        }
+        if (labs.isEmpty()) return new int[0];
+        for (double v : axis) along.add(hi > lo ? (v - lo) / (hi - lo) : 0.5);
+        double[] Ls = labs.stream().mapToDouble(l -> l[0]).sorted().toArray();
+        double loL = Ls[(int) (Ls.length * 0.45)], hiL = Ls[Math.max(0, (int) (Ls.length * 0.97) - 1)];
+        int slices = 8;
+        List<double[]> bases = new ArrayList<>();
+        for (int k = 0; k < slices; k++) {
+            List<double[]> sel = new ArrayList<>(), all = new ArrayList<>();
+            for (int i = 0; i < labs.size(); i++) {
+                double t = along.get(i);
+                if (t < (double) k / slices || t > (double) (k + 1) / slices + 1e-9) continue;
+                all.add(labs.get(i));
+                if (labs.get(i)[0] >= loL && labs.get(i)[0] <= hiL) sel.add(labs.get(i));
+            }
+            if (sel.isEmpty()) sel = all;
+            if (sel.isEmpty()) sel = List.of(labs.get(0));
+            Map<Integer, List<double[]>> bins = new HashMap<>();
+            for (double[] l : sel) {
+                double ch = Math.hypot(l[1], l[2]);
+                int key = ch < 0.04 ? -1 : (int) (((Math.toDegrees(Math.atan2(l[2], l[1])) + 360) % 360) / 30);
+                bins.computeIfAbsent(key, kk -> new ArrayList<>()).add(l);
+            }
+            List<double[]> best = null;
+            double bestW = -1;
+            for (List<double[]> v : bins.values()) {
+                double wsum = 0;
+                for (double[] l : v) wsum += 0.02 + Math.hypot(l[1], l[2]);
+                if (wsum > bestW) {
+                    bestW = wsum;
+                    best = v;
+                }
+            }
+            double L = 0, A = 0, B = 0;
+            for (double[] l : best) {
+                L += l[0];
+                A += l[1];
+                B += l[2];
+            }
+            bases.add(new double[]{Math.max(L / best.size(), 0.55), A / best.size(), B / best.size()});
+        }
+        double merge = 0.07, maxd = 0;
+        for (double[] p : bases) for (double[] q : bases) maxd = Math.max(maxd, dist(p, q));
+        List<double[]> out = new ArrayList<>();
+        if (maxd < merge) {
+            double L = 0, A = 0, B = 0;
+            for (double[] b : bases) {
+                L += b[0];
+                A += b[1];
+                B += b[2];
+            }
+            out.add(new double[]{L / bases.size(), A / bases.size(), B / bases.size()});
+        } else {
+            out.add(bases.get(0));
+            for (double[] b : bases.subList(1, bases.size())) if (dist(b, out.get(out.size() - 1)) >= merge * 0.6) out.add(b);
+        }
+        int[] res = new int[out.size()];
+        for (int i = 0; i < res.length; i++) res[i] = fromLab(out.get(i)[0], out.get(i)[1], out.get(i)[2]);
+        return res;
+    }
+
+    private static double dist(double[] p, double[] q) {
+        return Math.sqrt((p[0] - q[0]) * (p[0] - q[0]) + (p[1] - q[1]) * (p[1] - q[1]) + (p[2] - q[2]) * (p[2] - q[2]));
+    }
+
+    /** Chroma of a colour in OKLab (0 for greys). */
+    public static double chroma(int rgb) {
+        double[] l = toLab(rgb);
+        return Math.hypot(l[1], l[2]);
+    }
+
+    // ------------------------------------------------------------------------------------------ bands
+
+    /** One band of a part texture: its shade level (0..levels-1), its section along the part, and its pixels. */
+    public record Band(int level, int levels, int segment, int[] pixels) {
+        /** The band's shade, 0 = darkest level, 1 = brightest. */
+        public double q() {
+            return levels > 1 ? (double) level / (levels - 1) : 0.7;
+        }
+
+        /** The middle of the band's section along the part, 0..1. */
+        public double t(int segments) {
+            return segments > 1 ? (segment + 0.5) / segments : 0.5;
+        }
+    }
+
+    /**
+     * Cuts a grey texture (opaque pixels; their brightness is the shade) into bands: one per distinct brightness level
+     * and section along the part (x - y, handle end to far end). Pixels are indices into the texture (y * w + x).
+     */
+    public static List<Band> split(int[] argb, int w, int h, int segments) {
+        Map<Integer, Integer> levelOf = new HashMap<>();
+        List<Integer> lv = new ArrayList<>();
+        int lo = Integer.MAX_VALUE, hi = Integer.MIN_VALUE;
+        for (int i = 0; i < argb.length; i++) {
+            if ((argb[i] >>> 24) < 128) continue;
+            int lum = luminance(argb[i]);
+            if (!levelOf.containsKey(lum)) {
+                levelOf.put(lum, 0);
+                lv.add(lum);
+            }
+            int a = (i % w) - (i / w);
+            lo = Math.min(lo, a);
+            hi = Math.max(hi, a);
+        }
+        lv.sort(Integer::compare);
+        for (int k = 0; k < lv.size(); k++) levelOf.put(lv.get(k), k);
+        Map<Long, List<Integer>> groups = new HashMap<>();
+        for (int i = 0; i < argb.length; i++) {
+            if ((argb[i] >>> 24) < 128) continue;
+            int level = levelOf.get(luminance(argb[i]));
+            double t = hi > lo ? (double) ((i % w) - (i / w) - lo) / (hi - lo) : 0.5;
+            int seg = Math.min((int) (t * segments), segments - 1);
+            groups.computeIfAbsent(((long) level << 16) | seg, k -> new ArrayList<>()).add(i);
+        }
+        List<Band> out = new ArrayList<>();
+        groups.forEach((key, px) -> out.add(new Band((int) (key >> 16), lv.size(), (int) (key & 0xFFFF), px.stream().mapToInt(Integer::intValue).toArray())));
+        out.sort((x, y) -> x.level != y.level ? Integer.compare(x.level, y.level) : Integer.compare(x.segment, y.segment));
+        return out;
+    }
+
+    /** Perceived brightness of an ARGB pixel, 0..255 (levels of a grey texture keep their order). */
+    public static int luminance(int argb) {
+        return (int) Math.round(toLab(argb & 0xFFFFFF)[0] * 255);
+    }
+
+    /**
+     * Splits a vanilla tool into its head and its handle, using three of its versions: the handle is what the gold
+     * and diamond versions have in common, the head is the rest, with its shading from the iron version (vanilla's iron
+     * tools are plain greys). Returns {head, handle} as ARGB textures of the same size; null if the sizes differ.
+     */
+    public static int[][] vanillaParts(int[] iron, int[] gold, int[] diamond) {
+        if (iron.length != gold.length || iron.length != diamond.length) return null;
+        int[] head = new int[iron.length], handle = new int[iron.length];
+        for (int i = 0; i < iron.length; i++) {
+            if ((iron[i] >>> 24) < 128) continue;
+            if (gold[i] == diamond[i]) handle[i] = diamond[i];
+            else head[i] = iron[i];
+        }
+        return new int[][]{head, handle};
+    }
+}

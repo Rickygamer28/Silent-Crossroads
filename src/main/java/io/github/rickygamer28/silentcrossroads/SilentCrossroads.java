@@ -19,7 +19,10 @@ public class SilentCrossroads {
 
     public SilentCrossroads(IEventBus modBus, ModContainer container) {
         container.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, Config.SPEC);
-        if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) ConfigScreen.register(container);
+        if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
+            container.registerConfig(net.neoforged.fml.config.ModConfig.Type.CLIENT, ClientConfig.SPEC);
+            ConfigScreen.register(container);
+        }
         modBus.addListener(CompatPacks::onAddPackFinders);
         io.github.rickygamer28.silentcrossroads.trait.SilentCrossroadsTraits.register(modBus);
         io.github.rickygamer28.silentcrossroads.trait.ModComponents.register(modBus);
@@ -34,6 +37,7 @@ public class SilentCrossroads {
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.register(io.github.rickygamer28.silentcrossroads.bonus.BonusEngine.class);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.bonus.BonusCheck::onServerStarted);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.CraftingCheck::onServerStarted);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(GearCommand::register);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.compat.EpicKnightsCheck::onServerStarted);
         // trait effects are rebuilt on every data reload: drop the cached trait indexes then
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.TagsUpdatedEvent e) ->

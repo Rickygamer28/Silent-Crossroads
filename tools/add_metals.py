@@ -537,7 +537,6 @@ def rebalance(materials):
                 materials[mid][stat] = round(value) if stat in ("dur", "armor") else round(value * 2) / 2
     # materials with gear of their own in their mod: that gear on Silent Gear's scale (native_gear.py), with armor
     # following their place in the tier like their tools
-    import native_gear
     for mid, s in materials.items():
         if mid not in native_gear.NATIVE or mid in native_gear.KEEP or mid in TOP:
             continue

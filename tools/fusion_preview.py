@@ -14,7 +14,7 @@ import sys
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from PIL import Image, ImageDraw  # noqa: E402
+from PIL import Image  # noqa: E402
 
 from alloy_art import mix  # noqa: E402
 from alloy_defs import ALLOYS, DRAWN, FUSION_STYLE  # noqa: E402
