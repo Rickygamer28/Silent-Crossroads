@@ -153,7 +153,7 @@ public final class ReverieShading {
             PartInstance part = part(stack, type);
             int[] bases = CrossroadsGearRenderer.sample(part, ((GearItem) stack.getItem()).getGearType(), part.getType()).now();
             // never "soft" here: soft shading keeps a rod near its own colour, which lit up the sheets' dark frames
-            ResourceLocation made = sheet(texture, bases, WEAPON, 0);
+            ResourceLocation made = sheet(texture, bases, MODE_WEAPON, 0);
             return made != null ? made : texture;
         } catch (Throwable t) {
             return texture;
@@ -199,7 +199,7 @@ public final class ReverieShading {
             PartInstance part = GearData.getConstruction(stack).getCoatingOrMainPart();
             int[] bases = CrossroadsGearRenderer.sample(part, ((GearItem) stack.getItem()).getGearType(), part.getType()).now();
             int flat = net.silentchaos512.gear.client.util.GearColorUtils.getBlendedColorForPartInGear(stack, part.getType());
-            ResourceLocation made = sheet(texture, bases, COLOURED, flat & 0xFFFFFF);
+            ResourceLocation made = sheet(texture, bases, MODE_COLOURED, flat & 0xFFFFFF);
             return made != null ? made : texture;
         } catch (Throwable t) {
             return texture;
@@ -212,7 +212,7 @@ public final class ReverieShading {
         try {
             PartInstance part = GearData.getConstruction(stack).getCoatingOrMainPart();
             int[] bases = CrossroadsGearRenderer.sample(part, ((GearItem) stack.getItem()).getGearType(), part.getType()).now();
-            ResourceLocation made = sheet(texture, bases, GEO, 0);
+            ResourceLocation made = sheet(texture, bases, MODE_GEO, 0);
             return made != null ? made : texture;
         } catch (Throwable t) {
             return texture;
@@ -222,7 +222,7 @@ public final class ReverieShading {
     // ------------------------------------------------------------------------------------------ the textures
 
     /** How a sheet is shaded: a 3D weapon layer, a GeckoLib armor texture, another mod's coloured armor texture. */
-    private static final int WEAPON = 0, GEO = 1, COLOURED = 2;
+    private static final int MODE_WEAPON = 0, MODE_GEO = 1, MODE_COLOURED = 2;
 
     @Nullable
     private static ResourceLocation sheet(ResourceLocation base, int[] bases, int mode, int flat) {
@@ -246,7 +246,7 @@ public final class ReverieShading {
 
     @Nullable
     private static ResourceLocation make(ResourceLocation base, int[] bases, int mode, int flat, String key) {
-        boolean armor = mode == GEO;
+        boolean armor = mode == MODE_GEO;
         Optional<Resource> resource = Minecraft.getInstance().getResourceManager().getResource(base);
         if (resource.isEmpty()) return null;
         NativeImage image;
@@ -297,7 +297,7 @@ public final class ReverieShading {
                 if (a == 0) continue;
                 int argb = GearBandSource.fromAbgr(p);
                 int c;
-                if (mode == COLOURED && chroma(argb) > 60) {
+                if (mode == MODE_COLOURED && chroma(argb) > 60) {
                     // a coloured accent: Reverie's tint, multiplied as before
                     c = (argb >> 16 & 0xFF) * (flat >> 16 & 0xFF) / 255 << 16 | (argb >> 8 & 0xFF) * (flat >> 8 & 0xFF) / 255 << 8
                             | (argb & 0xFF) * (flat & 0xFF) / 255;
