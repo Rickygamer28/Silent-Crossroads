@@ -16,7 +16,10 @@
     "MaterialBookMixin",
     "CatalogMaterialsMixin",
     "GearItemRendererMixin",
-    "GearRangedItemRendererMixin"
+    "GearRangedItemRendererMixin",
+    "GearArrowRendererMixin",
+    "GearTridentRendererMixin",
+    "GearTridentProjectileRendererMixin"
   ],
   "plugin": "io.github.rickygamer28.silentcrossroads.mixinplugin.SilentCrossroadsMixinPlugin"
 }

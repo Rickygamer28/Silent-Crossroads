@@ -411,6 +411,8 @@ Silent Gear draws each part of a tool as one grey texture tinted with one flat c
 
 - Gear drawn by an ordinary item model gets it too: Silent Gear's shield and part items (tool heads, rods, bindings and the rest), and Reverie Gear's flat weapons and armor icons (each tinted face is drawn band by band).
 - Worn Silent Gear elytra are drawn (Silent Gear 4.2.6 and older don't draw them at all), shaded from the wings' material.
+- Arrows in flight and the trident's 3D model (in hand and thrown) are shaded too: in hand from its materials; arrows and thrown tridents from their parts' colours (that's all they carry).
+- This mod's drill is shaded from its parts (body, bit, tip, grip pads and cord).
 - Parts painted in Silent Gear's paint mixer are shaded in their paint colour. Reverie's 3D weapons (the Cataclysm and Nether Expansion ones) keep their models' look.
 
 Both are client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen): `gear_shading` and `vanilla_shapes`.

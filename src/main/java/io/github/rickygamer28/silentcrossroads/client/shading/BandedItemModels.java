@@ -31,6 +31,7 @@ import net.silentchaos512.gear.api.item.GearType;
 import net.silentchaos512.gear.api.part.PartType;
 import net.silentchaos512.gear.gear.part.PartInstance;
 import net.silentchaos512.gear.item.CompoundPartItem;
+import io.github.rickygamer28.silentcrossroads.drill.DrillItem;
 import net.silentchaos512.gear.item.gear.GearShieldItem;
 import net.silentchaos512.gear.setup.gear.PartTypes;
 import net.silentchaos512.gear.util.GearData;
@@ -43,7 +44,7 @@ import java.util.Map;
 
 /**
  * Gear shading for gear drawn by an ordinary item model instead of Silent Gear's renderers: Silent Gear's shield and
- * part items (tool heads, rods, bindings...), and Reverie Gear's flat weapons and armor icons. A part item's own tint 0
+ * part items (tool heads, rods, bindings...), this mod's drill, and Reverie Gear's flat weapons and armor icons. A part item's own tint 0
  * is the part itself. Their models tint whole faces with one colour per part (tint 0 the rod,
  * 1 the main part or coating, 3 the tip, 4 the grip; Silent Gear's colour handler). When models are baked, each such
  * model is wrapped: every tinted face is split into one face per band of its texture ({@link GearBandSource}) that has
@@ -74,8 +75,8 @@ public final class BandedItemModels {
         for (Map.Entry<ModelResourceLocation, BakedModel> e : event.getModels().entrySet()) {
             ModelResourceLocation mrl = e.getKey();
             if (!ModelResourceLocation.INVENTORY_VARIANT.equals(mrl.variant())) continue;
-            if (mrl.id().getNamespace().equals(SilentCrossroads.MOD_ID)) continue;     // the drill has a look of its own
             Item item = BuiltInRegistries.ITEM.get(mrl.id());
+            if (mrl.id().getNamespace().equals(SilentCrossroads.MOD_ID) && !(item instanceof DrillItem)) continue;
             if (!(item instanceof GearItem || item instanceof CompoundPartItem) || e.getValue().isCustomRenderer()) continue;
             e.setValue(new Banded(e.getValue()));
             n++;
@@ -210,7 +211,8 @@ public final class BandedItemModels {
         }
     }
 
-    private static int colour(ItemStack stack, int tintIndex, ItemColor original) {
+    /** The colour of a tint on a banded model; plain tints (and anything it can't shade) go to the original handler. */
+    public static int colour(ItemStack stack, int tintIndex, ItemColor original) {
         if ((tintIndex & FLAG) == 0) return original.getColor(stack, tintIndex);
         int setId = tintIndex >> 12 & 0x3FFFF, orig = tintIndex >> 7 & 31, band = tintIndex & 127;
         try {
@@ -250,6 +252,18 @@ public final class BandedItemModels {
     /** The part a tint stands for: Silent Gear's colour handler's (the shield's: 0 rod, 1 main). */
     @Nullable
     private static PartType partFor(ItemStack stack, int tint) {
+        if (stack.getItem() instanceof DrillItem) {
+            // the drill (DrillClient): 0 the body, 1 the back of the bit, 3 its front (a tip, or the head), 4 the grip
+            // pads, 5 the cord (a binding); pads and cord without those parts keep their own fixed colours
+            return switch (tint) {
+                case 0 -> PartTypes.ROD.get();
+                case 1 -> PartTypes.MAIN.get();
+                case 3 -> GearData.hasPartOfType(stack, PartTypes.TIP.get()) ? PartTypes.TIP.get() : PartTypes.MAIN.get();
+                case 4 -> GearData.hasPartOfType(stack, PartTypes.GRIP.get()) ? PartTypes.GRIP.get() : null;
+                case 5 -> GearData.hasPartOfType(stack, PartTypes.BINDING.get()) ? PartTypes.BINDING.get() : null;
+                default -> null;
+            };
+        }
         if (stack.getItem() instanceof GearShieldItem) {
             return tint == 0 ? PartTypes.ROD.get() : tint == 1 ? PartTypes.MAIN.get() : null;
         }

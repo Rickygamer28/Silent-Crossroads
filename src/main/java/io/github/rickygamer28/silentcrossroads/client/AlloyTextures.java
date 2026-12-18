@@ -22,6 +22,7 @@ public final class AlloyTextures {
                             io.github.rickygamer28.silentcrossroads.client.shading.MaterialPalettes.clear();
                             io.github.rickygamer28.silentcrossroads.client.shading.CrossroadsGearRenderer.clear();
                             io.github.rickygamer28.silentcrossroads.client.shading.ArmorShading.clear();
+                            io.github.rickygamer28.silentcrossroads.client.shading.ProjectileShading.clear();
                         }));
     }
 

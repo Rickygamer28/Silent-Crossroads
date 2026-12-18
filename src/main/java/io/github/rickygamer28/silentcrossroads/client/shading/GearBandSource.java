@@ -162,6 +162,10 @@ public final class GearBandSource implements SpriteSource {
             if (img == null) continue;
             sprites += add(output, made, id, img[0], img[1][0], handle ? 1 : GearShading.SEGMENTS, "rg/" + path[1] + "/" + path[2]);
         }
+        for (String part : List.of("body", "body_dark", "bit", "bit_tip", "rubber", "grip")) {       // this mod's drill
+            int[][] img = read(manager, SilentCrossroads.MOD_ID, "item/drill/" + part);
+            if (img != null) sprites += add(output, made, SilentCrossroads.id("item/drill/" + part), img[0], img[1][0], 1, "drill/" + part);
+        }
         int[][] shield = read(manager, "silentgear", "item/shield_base");
         if (shield != null) {
             sprites += add(output, made, ResourceLocation.fromNamespaceAndPath("silentgear", "item/shield_base"), shield[0], shield[1][0], 1, "sg/shield_base");
