@@ -1,0 +1,109 @@
+package io.github.rickygamer28.silentcrossroads.client.shading;
+
+import com.mojang.blaze3d.platform.NativeImage;
+import io.github.rickygamer28.silentcrossroads.ClientConfig;
+import io.github.rickygamer28.silentcrossroads.SilentCrossroads;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.texture.DynamicTexture;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.packs.resources.Resource;
+import net.minecraft.world.item.ItemStack;
+import net.silentchaos512.gear.api.item.GearItem;
+import net.silentchaos512.gear.gear.part.PartInstance;
+import net.silentchaos512.gear.util.GearData;
+
+import javax.annotation.Nullable;
+import java.io.InputStream;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Optional;
+import java.util.TreeSet;
+
+/**
+ * Worn Silent Gear armor with Crossroads gear shading: Silent Gear tints a grey armor texture with one colour; here a
+ * copy of it is made with each grey level mapped through the shade ramp of the armor's materials (coating first, then
+ * main part), their colours flowing corner to corner across the texture when there are several. Made the first time a
+ * look is needed, from whatever texture is loaded (a resource pack's too), and dropped on resource reload. Worn armor
+ * keeps the first frame of an animated material.
+ */
+public final class ArmorShading {
+    private ArmorShading() {}
+
+    private static final Map<String, Optional<ResourceLocation>> CACHE = new HashMap<>();
+
+    /** Whether this armor is drawn shaded (then Silent Gear's tint must be white). */
+    public static boolean applies(ItemStack stack) {
+        if (!ClientConfig.shadingOn() || !(stack.getItem() instanceof GearItem)) return false;
+        PartInstance part = GearData.getConstruction(stack).getCoatingOrMainPart();
+        return part != null && !part.getMaterials().isEmpty();
+    }
+
+    /** The shaded copy of this Silent Gear armor texture for this armor, or null to keep Silent Gear's. */
+    @Nullable
+    public static ResourceLocation get(ResourceLocation base, ItemStack stack) {
+        if (!applies(stack)) return null;
+        try {
+            PartInstance part = GearData.getConstruction(stack).getCoatingOrMainPart();
+            GearItem item = (GearItem) stack.getItem();
+            int[] bases = CrossroadsGearRenderer.sample(part, item.getGearType(), part.getType()).now();
+            String key = base + "|" + Arrays.toString(bases);
+            Optional<ResourceLocation> cached = CACHE.get(key);
+            if (cached != null) return cached.orElse(null);
+            ResourceLocation made = make(base, bases);
+            CACHE.put(key, Optional.ofNullable(made));
+            return made;
+        } catch (Throwable t) {
+            SilentCrossroads.LOGGER.debug("Silent Crossroads: couldn't shade armor texture {}: {}", base, t.toString());
+            return null;
+        }
+    }
+
+    public static void clear() {
+        var textures = Minecraft.getInstance().getTextureManager();
+        for (Optional<ResourceLocation> made : CACHE.values()) made.ifPresent(textures::release);
+        CACHE.clear();
+    }
+
+    @Nullable
+    private static ResourceLocation make(ResourceLocation base, int[] bases) {
+        Optional<Resource> resource = Minecraft.getInstance().getResourceManager().getResource(base);
+        if (resource.isEmpty()) return null;
+        NativeImage image;
+        try (InputStream in = resource.get().open()) {
+            image = NativeImage.read(in);
+        } catch (Exception e) {
+            return null;
+        }
+        int w = image.getWidth(), h = image.getHeight();
+        TreeSet<Integer> levels = new TreeSet<>();
+        for (int y = 0; y < h; y++) {
+            for (int x = 0; x < w; x++) {
+                int p = image.getPixelRGBA(x, y);
+                if ((p >>> 24) > 0) levels.add(GearShading.luminance(GearBandSource.fromAbgr(p)));
+            }
+        }
+        Integer[] lv = levels.toArray(new Integer[0]);
+        Map<Integer, Double> rank = new HashMap<>();
+        // armor textures are soft (light greys, no outline): use the middle of the ramp, not its deepest shadows
+        for (int i = 0; i < lv.length; i++) rank.put(lv[i], 0.3 + 0.6 * (lv.length > 1 ? (double) i / (lv.length - 1) : 0.6));
+        Map<Long, Integer> done = new HashMap<>();
+        for (int y = 0; y < h; y++) {
+            for (int x = 0; x < w; x++) {
+                int p = image.getPixelRGBA(x, y);
+                int a = p >>> 24;
+                if (a == 0) continue;
+                double q = rank.get(GearShading.luminance(GearBandSource.fromAbgr(p)));
+                double t = (x / (double) w + y / (double) h) / 2;
+                // the flow only needs a few steps across the texture: reuse colours per level and step
+                long k = (long) (q * 1000) << 8 | (bases.length > 1 ? (int) (t * 32) : 0);
+                int c = done.computeIfAbsent(k, kk -> GearShading.colourAt(bases, q, t, false));
+                image.setPixelRGBA(x, y, a << 24 | (c & 0xFF) << 16 | (c >> 8 & 0xFF) << 8 | (c >> 16 & 0xFF));
+            }
+        }
+        ResourceLocation id = SilentCrossroads.id("dynamic/shaded_armor/" + Integer.toHexString((base + Arrays.toString(bases)).hashCode())
+                + "/" + base.getPath().replace(".png", "").replace('/', '_'));
+        Minecraft.getInstance().getTextureManager().register(id, new DynamicTexture(image));
+        return id;
+    }
+}

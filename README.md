@@ -404,7 +404,12 @@ Silent Gear draws each part of a tool as one grey texture tinted with one flat c
 - The colours come from the item the material was made from, so iron looks like the iron ingot and an item with several colours keeps them in the order they sit on it. Animated items (Infinity) animate the tool. Crossroads alloys show their metals along the part, and a head made from several materials shows each one.
 - Swords, pickaxes, axes, shovels and hoes take vanilla's shapes, read from the game's textures (resource packs carry over). A tip colours the end of the head, a grip the lower handle, a binding the upper handle.
 
-Both are client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen): `gear_shading` and `vanilla_shapes`. Bows, crossbows, slingshots and Reverie Gear's weapons have their own renderers and keep their look for now.
+- Bows, crossbows and slingshots are shaded too, at rest and while drawn (the string and the nocked arrow keep their own colours).
+- With vanilla shapes on, the other tools' handles (hammer, katana, sickle...) are drawn stick-style, like vanilla's.
+- Example gear (creative tab, JEI) is drawn with a steel head and an oak handle instead of plain grey.
+- Worn armor is shaded from its materials too (alloys show their metals; animated materials keep their first frame).
+
+Both are client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen): `gear_shading` and `vanilla_shapes`. Shields and Reverie Gear's weapons and armor use item models of their own and keep their look for now.
 
 ### Config
 

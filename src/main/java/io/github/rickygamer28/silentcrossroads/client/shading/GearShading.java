@@ -267,6 +267,32 @@ public final class GearShading {
     }
 
     /**
+     * A handle drawn like a vanilla stick from a rod texture's outline: the shadow edge (no rod pixel to the right or
+     * below) darkest, the lit edge (none to the left or above) mid-dark, and the middle alternating light and mid
+     * brown row by row, as vanilla's handles are. Returns a grey texture with those four levels.
+     */
+    public static int[] stickStyle(int[] argb, int w) {
+        int[] out = new int[argb.length];
+        int[] grey = {0x28, 0x58, 0x98, 0xD8};
+        for (int i = 0; i < argb.length; i++) {
+            if ((argb[i] >>> 24) < 128) continue;
+            int x = i % w, y = i / w;
+            boolean dark = !opaque(argb, w, x + 1, y) || !opaque(argb, w, x, y + 1);
+            boolean lit = !opaque(argb, w, x - 1, y) || !opaque(argb, w, x, y - 1);
+            int level = dark && !lit ? 0 : lit && !dark ? 1 : (y % 2 == 0 ? 3 : 2);
+            if (dark && lit) level = y % 2 == 0 ? 2 : 3;
+            int v = grey[level];
+            out[i] = 0xFF000000 | v << 16 | v << 8 | v;
+        }
+        return out;
+    }
+
+    private static boolean opaque(int[] argb, int w, int x, int y) {
+        int h = argb.length / w;
+        return x >= 0 && y >= 0 && x < w && y < h && (argb[y * w + x] >>> 24) >= 128;
+    }
+
+    /**
      * Splits a vanilla tool into its head and its handle, using three of its versions: the handle is what the gold
      * and diamond versions have in common, the head is the rest, with its shading from the iron version (vanilla's iron
      * tools are plain greys). Returns {head, handle} as ARGB textures of the same size; null if the sizes differ.

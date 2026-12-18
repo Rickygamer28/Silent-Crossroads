@@ -25,7 +25,8 @@ import java.util.Set;
  * texture the gear renderer uses (silentgear:item/&lt;gear type&gt;/main_generic_hc and so on) is cut into bands
  * ({@link GearShading#split}), and each band becomes a white mask sprite that is tinted with its own colour when the
  * gear is drawn. Vanilla's sword, pickaxe, axe, shovel and hoe are read from the game's own textures (whatever resource
- * pack is on) and split into head and handle the same way, for the vanilla-style shapes. Nothing is shipped: the
+ * pack is on) and split into head and handle the same way, for the vanilla-style shapes; Silent Gear's rods also get a
+ * stick-style version ({@link GearShading#stickStyle}) for its other tools. A bow's pull-state textures are cut too. Nothing is shipped: the
  * sprites are made from the textures that are loaded. The bands are listed in {@link #index()} for the renderer.
  */
 public final class GearBandSource implements SpriteSource {
@@ -76,6 +77,11 @@ public final class GearBandSource implements SpriteSource {
         return index;
     }
 
+    /** The stick-style version of a Silent Gear rod texture. */
+    public static ResourceLocation stickKey(ResourceLocation rod) {
+        return SilentCrossroads.id("stick/" + rod.getNamespace() + "/" + rod.getPath());
+    }
+
     public static ResourceLocation vanillaKey(String tool, boolean head) {
         return SilentCrossroads.id("vanilla/" + tool + (head ? "/head" : "/handle"));
     }
@@ -98,11 +104,16 @@ public final class GearBandSource implements SpriteSource {
             ResourceLocation id = SpriteSource.TEXTURE_ID_CONVERTER.fileToId(e.getKey());   // silentgear:item/sword/main_generic_hc
             String[] path = id.getPath().split("/");
             if (path.length != 3) continue;                                                     // item/<gear type>/<part>
-            Integer segments = PARTS.get(path[2]);
+            String part = path[2].replaceFirst("_\\d$", "");      // a bow's pull states: main_generic_hc_1 ...
+            Integer segments = PARTS.get(part);
             if (segments == null) continue;
             int[][] img = read(e.getValue());
             if (img == null) continue;
-            sprites += add(output, made, id, img[0], img[1][0], segments, "sg/" + path[1] + "/" + path[2]);
+            int w = img[1][0];
+            sprites += add(output, made, id, img[0], w, segments, "sg/" + path[1] + "/" + path[2]);
+            if (part.startsWith("rod_generic")) {                    // the stick-style handle (with vanilla shapes on)
+                sprites += add(output, made, stickKey(id), GearShading.stickStyle(img[0], w), w, 1, "stick/" + path[1] + "/" + path[2]);
+            }
         }
         // vanilla tools, for the vanilla-style shapes
         for (String tool : VANILLA_TOOLS) {

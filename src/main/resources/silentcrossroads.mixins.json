@@ -15,7 +15,8 @@
     "FoundryControllerScreenMixin",
     "MaterialBookMixin",
     "CatalogMaterialsMixin",
-    "GearItemRendererMixin"
+    "GearItemRendererMixin",
+    "GearRangedItemRendererMixin"
   ],
   "plugin": "io.github.rickygamer28.silentcrossroads.mixinplugin.SilentCrossroadsMixinPlugin"
 }
