@@ -58,7 +58,7 @@ jobs:
             modrinth epic-knights-shields-armor-and-weapons ""
             modrinth architectury-api ""
             modrinth cloth-config ""
-            get the-twilight-forest 227639 6472889   # 4.7.3196 for 1.21.1
+            get the-twilight-forest 227639 7797302   # 4.8.3345 for 1.21.1 (as in the test pack)
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
             get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
           fi
@@ -66,7 +66,7 @@ jobs:
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
             get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
             # add-ons whose parts get Silent Crossroads casts
-            get reveriegear 1541739 10104287
+            get reveriegear 1541739 10326971   # 1.3.5
             get shuriken 1565789 9930250
           fi
           cp build/libs/silentcrossroads-*.jar server/mods/
