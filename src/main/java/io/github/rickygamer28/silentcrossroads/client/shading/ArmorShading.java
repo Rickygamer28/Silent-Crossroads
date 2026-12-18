@@ -18,12 +18,11 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Optional;
-import java.util.TreeSet;
 
 /**
  * Worn Silent Gear armor with Crossroads gear shading: Silent Gear tints a grey armor texture with one colour; here a
- * copy of it is made with each grey level mapped through the shade ramp of the armor's materials (coating first, then
- * main part), their colours flowing head to toe ({@link #regionT}) when there are several. Made the first time a look
+ * copy of it is made with each pixel's brightness (against the texture's average) mapped onto the middle of the shade
+ * ramp of the armor's materials (coating first, then main part), so its soft detail stays soft, their colours flowing head to toe ({@link #regionT}) when there are several. Made the first time a look
  * is needed, from whatever texture is loaded (a resource pack's too), and dropped on resource reload. An animated
  * material gets one texture per frame, picked as the frames come round, so worn armor animates too.
  */
@@ -88,26 +87,31 @@ public final class ArmorShading {
             return null;
         }
         int w = image.getWidth(), h = image.getHeight();
-        TreeSet<Integer> levels = new TreeSet<>();
+        // armor textures are soft: light greys whose small differences are the detail. Each pixel keeps its own
+        // brightness against the texture's average (a little darker stays a little darker), around the material's
+        // own colour, instead of being spread over the whole ramp by rank (which made the detail harsh, dark spots)
+        double sum = 0;
+        int count = 0;
         for (int y = 0; y < h; y++) {
             for (int x = 0; x < w; x++) {
                 int p = image.getPixelRGBA(x, y);
-                if ((p >>> 24) > 0) levels.add(GearShading.luminance(GearBandSource.fromAbgr(p)));
+                if ((p >>> 24) == 0) continue;
+                sum += GearShading.toLab(GearBandSource.fromAbgr(p) & 0xFFFFFF)[0];
+                count++;
             }
         }
-        Integer[] lv = levels.toArray(new Integer[0]);
-        Map<Integer, Double> rank = new HashMap<>();
-        // armor textures are soft (light greys, no outline): use the middle of the ramp, not its deepest shadows
-        for (int i = 0; i < lv.length; i++) rank.put(lv[i], 0.3 + 0.6 * (lv.length > 1 ? (double) i / (lv.length - 1) : 0.6));
+        if (count == 0) return null;
+        double mean = sum / count;
         Map<Long, Integer> done = new HashMap<>();
         for (int y = 0; y < h; y++) {
             for (int x = 0; x < w; x++) {
                 int p = image.getPixelRGBA(x, y);
                 int a = p >>> 24;
                 if (a == 0) continue;
-                double q = rank.get(GearShading.luminance(GearBandSource.fromAbgr(p)));
+                double L = GearShading.toLab(GearBandSource.fromAbgr(p) & 0xFFFFFF)[0];
+                double q = Math.max(0.35, Math.min(0.92, 0.62 + 1.5 * (L - mean)));
                 double t = regionT(x * 64.0 / w, y * 32.0 / h);
-                // the flow only needs a few steps across the texture: reuse colours per level and step
+                // the flow only needs a few steps across the body: reuse colours per shade and step
                 long k = (long) (q * 1000) << 8 | (bases.length > 1 ? (int) (t * 32) : 0);
                 int c = done.computeIfAbsent(k, kk -> GearShading.colourAt(bases, q, t, false));
                 image.setPixelRGBA(x, y, a << 24 | (c & 0xFF) << 16 | (c >> 8 & 0xFF) << 8 | (c >> 16 & 0xFF));
