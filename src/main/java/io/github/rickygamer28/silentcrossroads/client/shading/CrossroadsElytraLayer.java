@@ -44,7 +44,7 @@ public class CrossroadsElytraLayer<T extends LivingEntity, M extends EntityModel
 
     public static void register(IEventBus modBus) {
         if (silentGearDrawsElytra()) return;
-        modBus.addListener(CrossroadsElytraLayer::onAddLayers);
+        modBus.addListener((EntityRenderersEvent.AddLayers event) -> onAddLayers(event));
     }
 
     private static boolean silentGearDrawsElytra() {
