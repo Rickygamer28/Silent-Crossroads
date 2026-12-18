@@ -30,6 +30,7 @@ import net.silentchaos512.gear.api.item.GearItem;
 import net.silentchaos512.gear.api.item.GearType;
 import net.silentchaos512.gear.api.part.PartType;
 import net.silentchaos512.gear.gear.part.PartInstance;
+import net.silentchaos512.gear.item.CompoundPartItem;
 import net.silentchaos512.gear.item.gear.GearShieldItem;
 import net.silentchaos512.gear.setup.gear.PartTypes;
 import net.silentchaos512.gear.util.GearData;
@@ -42,7 +43,8 @@ import java.util.Map;
 
 /**
  * Gear shading for gear drawn by an ordinary item model instead of Silent Gear's renderers: Silent Gear's shield and
- * Reverie Gear's flat weapons and armor icons. Their models tint whole faces with one colour per part (tint 0 the rod,
+ * part items (tool heads, rods, bindings...), and Reverie Gear's flat weapons and armor icons. A part item's own tint 0
+ * is the part itself. Their models tint whole faces with one colour per part (tint 0 the rod,
  * 1 the main part or coating, 3 the tip, 4 the grip; Silent Gear's colour handler). When models are baked, each such
  * model is wrapped: every tinted face is split into one face per band of its texture ({@link GearBandSource}) that has
  * pixels under it, drawn with that band's white mask and an encoded tint ({@link #tint}), and a colour handler
@@ -74,7 +76,7 @@ public final class BandedItemModels {
             if (!ModelResourceLocation.INVENTORY_VARIANT.equals(mrl.variant())) continue;
             if (mrl.id().getNamespace().equals(SilentCrossroads.MOD_ID)) continue;     // the drill has a look of its own
             Item item = BuiltInRegistries.ITEM.get(mrl.id());
-            if (!(item instanceof GearItem) || e.getValue().isCustomRenderer()) continue;
+            if (!(item instanceof GearItem || item instanceof CompoundPartItem) || e.getValue().isCustomRenderer()) continue;
             e.setValue(new Banded(e.getValue()));
             n++;
         }
@@ -199,9 +201,11 @@ public final class BandedItemModels {
 
     private static void onItemColors(RegisterColorHandlersEvent.Item event) {
         for (Item item : BuiltInRegistries.ITEM) {
-            if (!(item instanceof GearItem gear)) continue;
             if (BuiltInRegistries.ITEM.getKey(item).getNamespace().equals(SilentCrossroads.MOD_ID)) continue;
-            ItemColor original = gear.getItemColors();
+            ItemColor original;
+            if (item instanceof GearItem gear) original = gear.getItemColors();
+            else if (item instanceof CompoundPartItem part) original = part::getColor;
+            else continue;
             event.register((stack, tintIndex) -> colour(stack, tintIndex, original), item);
         }
     }
@@ -210,6 +214,18 @@ public final class BandedItemModels {
         if ((tintIndex & FLAG) == 0) return original.getColor(stack, tintIndex);
         int setId = tintIndex >> 12 & 0x3FFFF, orig = tintIndex >> 7 & 31, band = tintIndex & 127;
         try {
+            if (ClientConfig.shadingOn() && stack.getItem() instanceof CompoundPartItem partItem && orig == 0) {
+                // a part item: its own materials (or paint)
+                GearBandSource.BandSet set = GearBandSource.byId(setId);
+                PartInstance part = PartInstance.from(stack);
+                if (set != null && part != null && band < set.bands().size()) {
+                    PartType pt = partItem.getPartType();
+                    int[] bases = CrossroadsGearRenderer.sample(part, partItem.getGearType(), pt).now();
+                    boolean soft = pt == PartTypes.ROD.get() || pt == PartTypes.GRIP.get() || pt == PartTypes.BINDING.get()
+                            || pt == PartTypes.CORD.get() || pt == PartTypes.FLETCHING.get();
+                    return 0xFF000000 | CrossroadsGearRenderer.colours(bases, null, set, soft, Integer.MAX_VALUE)[band];
+                }
+            }
             if (ClientConfig.shadingOn() && stack.getItem() instanceof GearItem gear) {
                 GearBandSource.BandSet set = GearBandSource.byId(setId);
                 PartType pt = partFor(stack, orig);

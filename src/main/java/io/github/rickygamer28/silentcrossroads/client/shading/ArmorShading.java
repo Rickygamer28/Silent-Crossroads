@@ -49,11 +49,33 @@ public final class ArmorShading {
             String key = base + "|" + Arrays.toString(bases);
             Optional<ResourceLocation> cached = CACHE.get(key);
             if (cached != null) return cached.orElse(null);
-            ResourceLocation made = make(base, bases);
+            ResourceLocation made = make(base, bases, false);
             CACHE.put(key, Optional.ofNullable(made));
             return made;
         } catch (Throwable t) {
             SilentCrossroads.LOGGER.debug("Silent Crossroads: couldn't shade armor texture {}: {}", base, t.toString());
+            return null;
+        }
+    }
+
+    /** Silent Gear's elytra texture (grey, tinted with the wings' material). */
+    public static final ResourceLocation ELYTRA = ResourceLocation.fromNamespaceAndPath("silentgear", "textures/entity/elytra.png");
+
+    /** The shaded wings for this Silent Gear elytra (colours flowing from the shoulders to the tips), or null. */
+    @Nullable
+    public static ResourceLocation elytra(ItemStack stack) {
+        if (!applies(stack)) return null;
+        try {
+            PartInstance part = GearData.getConstruction(stack).getCoatingOrMainPart();
+            GearItem item = (GearItem) stack.getItem();
+            int[] bases = CrossroadsGearRenderer.sample(part, item.getGearType(), part.getType()).now();
+            String key = "elytra|" + Arrays.toString(bases);
+            Optional<ResourceLocation> cached = CACHE.get(key);
+            if (cached != null) return cached.orElse(null);
+            ResourceLocation made = make(ELYTRA, bases, true);
+            CACHE.put(key, Optional.ofNullable(made));
+            return made;
+        } catch (Throwable t) {
             return null;
         }
     }
@@ -77,7 +99,7 @@ public final class ArmorShading {
     }
 
     @Nullable
-    private static ResourceLocation make(ResourceLocation base, int[] bases) {
+    private static ResourceLocation make(ResourceLocation base, int[] bases, boolean elytra) {
         Optional<Resource> resource = Minecraft.getInstance().getResourceManager().getResource(base);
         if (resource.isEmpty()) return null;
         NativeImage image;
@@ -110,7 +132,7 @@ public final class ArmorShading {
                 if (a == 0) continue;
                 double L = GearShading.toLab(GearBandSource.fromAbgr(p) & 0xFFFFFF)[0];
                 double q = Math.max(0.35, Math.min(0.92, 0.62 + 1.5 * (L - mean)));
-                double t = regionT(x * 64.0 / w, y * 32.0 / h);
+                double t = elytra ? Math.min(1, y * 32.0 / h / 21.0) : regionT(x * 64.0 / w, y * 32.0 / h);
                 // the flow only needs a few steps across the body: reuse colours per shade and step
                 long k = (long) (q * 1000) << 8 | (bases.length > 1 ? (int) (t * 32) : 0);
                 int c = done.computeIfAbsent(k, kk -> GearShading.colourAt(bases, q, t, false));

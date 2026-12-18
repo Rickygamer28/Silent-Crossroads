@@ -135,6 +135,11 @@ public final class GearBandSource implements SpriteSource {
             if (path.length != 3) continue;                                                     // item/<gear type>/<part>
             String part = path[2].replaceFirst("_\\d$", "");      // a bow's pull states: main_generic_hc_1 ...
             Integer segments = PARTS.get(part);
+            if (path[1].equals("part")) {                            // part items' own textures (item/part/rod ...)
+                boolean skip = part.contains("highlight") || part.contains("jar") || part.contains("shine")
+                        || part.contains("dummy") || part.equals("tip_base");
+                segments = skip ? null : 1;
+            }
             if (segments == null) continue;
             int[][] img = read(e.getValue());
             if (img == null) continue;

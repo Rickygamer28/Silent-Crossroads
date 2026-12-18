@@ -59,6 +59,8 @@ public final class CrossroadsGearRenderer {
     private static final int[] EX_HEAD = {0xD0D2D8}, EX_ROD = {0x896727}, EX_STRING = {0xEEEEEE}, EX_GEM = {0x3FD8C8};
     private static final Map<TextureAtlasSprite, List<BakedQuad>> QUADS = new HashMap<>();
     private static final Map<Key, int[]> COLOURS = new HashMap<>();
+    /** One array per paint colour (the colour cache keys on the array). */
+    private static final Map<Integer, int[]> PAINT = new java.util.concurrent.ConcurrentHashMap<>();
     private static boolean failed;
 
     private record Key(int[] bases, int[] alt, Object bands, boolean soft, int altFrom) {}
@@ -299,6 +301,13 @@ public final class CrossroadsGearRenderer {
 
     /** The colours of a part's materials, in order (one material's colours, or several materials one after another). */
     static MaterialPalettes.Sample sample(PartInstance part, GearType type, PartType pt) {
+        // a part painted in the paint mixer: shaded in its paint colour
+        var paint = net.silentchaos512.gear.block.paintmixer.PaintUtils.getPaintColor(part.getItem());
+        if (paint.isPresent()) {
+            int c = paint.getAsInt() & 0xFFFFFF;
+            int[] one = PAINT.computeIfAbsent(c, k -> new int[]{k});
+            return new MaterialPalettes.Sample(one, one, 0f);
+        }
         List<MaterialInstance> mats = part.getMaterials();
         if (mats.isEmpty()) {
             int c = part.getColor(type, 0, 0) & 0xFFFFFF;
