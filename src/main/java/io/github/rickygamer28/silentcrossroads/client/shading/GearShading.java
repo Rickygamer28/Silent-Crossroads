@@ -252,9 +252,20 @@ public final class GearShading {
      * and section along the part (x - y, handle end to far end). Pixels are indices into the texture (y * w + x).
      */
     public static List<Band> split(int[] argb, int w, int h, int segments) {
+        return split(argb, w, h, segments, false);
+    }
+
+    /**
+     * As {@link #split(int[], int, int, int)}; radial: the sections run out from the texture's centre instead of
+     * along the diagonal (a shuriken's blades point every way).
+     */
+    public static List<Band> split(int[] argb, int w, int h, int segments, boolean radial) {
+        java.util.function.IntToDoubleFunction along = radial
+                ? i -> Math.hypot((i % w) + 0.5 - w / 2.0, (i / w) + 0.5 - h / 2.0)
+                : i -> (i % w) - (i / w);
         Map<Integer, Integer> levelOf = new HashMap<>();
         List<Integer> lv = new ArrayList<>();
-        int lo = Integer.MAX_VALUE, hi = Integer.MIN_VALUE;
+        double lo = Double.MAX_VALUE, hi = -Double.MAX_VALUE;
         for (int i = 0; i < argb.length; i++) {
             if ((argb[i] >>> 24) < 128) continue;
             int lum = luminance(argb[i]);
@@ -262,7 +273,7 @@ public final class GearShading {
                 levelOf.put(lum, 0);
                 lv.add(lum);
             }
-            int a = (i % w) - (i / w);
+            double a = along.applyAsDouble(i);
             lo = Math.min(lo, a);
             hi = Math.max(hi, a);
         }
@@ -272,7 +283,7 @@ public final class GearShading {
         for (int i = 0; i < argb.length; i++) {
             if ((argb[i] >>> 24) < 128) continue;
             int level = levelOf.get(luminance(argb[i]));
-            double t = hi > lo ? (double) ((i % w) - (i / w) - lo) / (hi - lo) : 0.5;
+            double t = hi > lo ? (along.applyAsDouble(i) - lo) / (hi - lo) : 0.5;
             int seg = Math.min((int) (t * segments), segments - 1);
             groups.computeIfAbsent(((long) level << 16) | seg, k -> new ArrayList<>()).add(i);
         }

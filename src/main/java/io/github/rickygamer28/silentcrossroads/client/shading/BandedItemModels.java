@@ -44,7 +44,8 @@ import java.util.Map;
 
 /**
  * Gear shading for gear drawn by an ordinary item model instead of Silent Gear's renderers: Silent Gear's shield and
- * part items (tool heads, rods, bindings...), this mod's drill, and Reverie Gear's flat weapons and armor icons. A part item's own tint 0
+ * part items (tool heads, rods, bindings...), this mod's drill, Reverie Gear's flat weapons and armor icons, and the
+ * Shuriken add-on's shuriken (held and thrown: it's drawn from its item model) and blades. A part item's own tint 0
  * is the part itself. Their models tint whole faces with one colour per part (tint 0 the rod,
  * 1 the main part or coating, 3 the tip, 4 the grip; Silent Gear's colour handler). When models are baked, each such
  * model is wrapped: every tinted face is split into one face per band of its texture ({@link GearBandSource}) that has
@@ -78,7 +79,8 @@ public final class BandedItemModels {
             Item item = BuiltInRegistries.ITEM.get(mrl.id());
             if (mrl.id().getNamespace().equals(SilentCrossroads.MOD_ID) && !(item instanceof DrillItem)) continue;
             if (!(item instanceof GearItem || item instanceof CompoundPartItem) || e.getValue().isCustomRenderer()) continue;
-            e.setValue(new Banded(e.getValue()));
+            // the shuriken tints its four blades 0..3 (Silent Gear's tint 2 is otherwise "untinted")
+            e.setValue(new Banded(e.getValue(), mrl.id().getNamespace().equals(GearBandSource.SHURIKEN)));
             n++;
         }
         if (n > 0) SilentCrossroads.LOGGER.info("Silent Crossroads: gear shading wraps {} gear item models", n);
@@ -89,22 +91,24 @@ public final class BandedItemModels {
         private final Map<Direction, List<BakedQuad>> sides = new EnumMap<>(Direction.class);
         private List<BakedQuad> unsided;
         private final ItemOverrides overrides;
+        private final boolean allTints;
 
-        Banded(BakedModel original) {
+        Banded(BakedModel original, boolean allTints) {
             super(original);
+            this.allTints = allTints;
             ItemOverrides inner = original.getOverrides();
             this.overrides = inner == ItemOverrides.EMPTY ? inner : new ItemOverrides() {
                 @Nullable
                 @Override
                 public BakedModel resolve(BakedModel model, ItemStack stack, @Nullable ClientLevel level, @Nullable LivingEntity entity, int seed) {
                     BakedModel r = inner.resolve(originalModel, stack, level, entity, seed);
-                    return r == null || r == originalModel ? Banded.this : wrap(r);
+                    return r == null || r == originalModel ? Banded.this : wrap(r, allTints);
                 }
             };
         }
 
-        static BakedModel wrap(BakedModel m) {
-            return m instanceof Banded || m.isCustomRenderer() ? m : new Banded(m);
+        static BakedModel wrap(BakedModel m, boolean allTints) {
+            return m instanceof Banded || m.isCustomRenderer() ? m : new Banded(m, allTints);
         }
 
         @Override
@@ -126,14 +130,14 @@ public final class BandedItemModels {
         @Override
         public BakedModel applyTransform(ItemDisplayContext ctx, PoseStack pose, boolean leftHand) {
             BakedModel r = super.applyTransform(ctx, pose, leftHand);
-            return r == originalModel ? this : wrap(r);
+            return r == originalModel ? this : wrap(r, allTints);
         }
 
         @Override
         public List<BakedModel> getRenderPasses(ItemStack stack, boolean fabulous) {
             List<BakedModel> passes = super.getRenderPasses(stack, fabulous);
             List<BakedModel> out = new ArrayList<>(passes.size());
-            for (BakedModel m : passes) out.add(m == originalModel ? this : wrap(m));
+            for (BakedModel m : passes) out.add(m == originalModel ? this : wrap(m, allTints));
             return out;
         }
 
@@ -142,7 +146,7 @@ public final class BandedItemModels {
             if (cached != null) return cached;
             List<BakedQuad> out;
             try {
-                out = splitAll(quads);
+                out = splitAll(quads, allTints);
             } catch (Throwable t) {
                 SilentCrossroads.LOGGER.debug("Silent Crossroads: couldn't band a gear model: {}", t.toString());
                 out = quads;
@@ -153,13 +157,13 @@ public final class BandedItemModels {
         }
     }
 
-    private static List<BakedQuad> splitAll(List<BakedQuad> quads) {
+    private static List<BakedQuad> splitAll(List<BakedQuad> quads, boolean allTints) {
         if (GearBandSource.index().isEmpty()) return quads;
         var atlas = Minecraft.getInstance().getTextureAtlas(InventoryMenu.BLOCK_ATLAS);
         List<BakedQuad> out = new ArrayList<>(quads.size() * 2);
         for (BakedQuad q : quads) {
             int tint = q.getTintIndex();
-            GearBandSource.BandSet set = tint >= 0 && tint < 32 && tint != 2 ? GearBandSource.index().get(q.getSprite().contents().name()) : null;
+            GearBandSource.BandSet set = tint >= 0 && tint < 32 && (allTints || tint != 2) ? GearBandSource.index().get(q.getSprite().contents().name()) : null;
             if (set == null || set.bands().size() >= 128) {
                 out.add(q);
                 continue;
@@ -230,6 +234,16 @@ public final class BandedItemModels {
             }
             if (ClientConfig.modelsOn() && stack.getItem() instanceof GearItem gear) {
                 GearBandSource.BandSet set = GearBandSource.byId(setId);
+                if (BuiltInRegistries.ITEM.getKey(stack.getItem()).getNamespace().equals(GearBandSource.SHURIKEN)) {
+                    // the shuriken: blade i is the i-th main part (the add-on's own ShurikenColors)
+                    List<PartInstance> blades = GearData.getConstruction(stack).parts().getPartsOfType(PartTypes.MAIN.get());
+                    if (set != null && orig < blades.size() && band < set.bands().size()) {
+                        PartInstance blade = blades.get(orig);
+                        int[] bases = CrossroadsGearRenderer.sample(blade, gear.getGearType(), blade.getType()).now();
+                        return 0xFF000000 | CrossroadsGearRenderer.colours(bases, null, set, false, Integer.MAX_VALUE)[band];
+                    }
+                    return original.getColor(stack, orig);
+                }
                 PartType pt = partFor(stack, orig);
                 PartInstance part = pt != null ? GearData.getConstruction(stack).getPartOfType(pt) : null;
                 if (pt == PartTypes.MAIN.get()) {

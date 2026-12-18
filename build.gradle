@@ -67,6 +67,7 @@ dependencies {
     compileOnly "curse.maven:silent-gear-297039:${silentgear_file}"
     compileOnly "curse.maven:silent-lib-242998:${silentlib_file}"
     compileOnly "curse.maven:patchouli-306770:${patchouli_file}"
+    compileOnly "curse.maven:geckolib-388172:${geckolib_file}"
     compileOnly "curse.maven:productive-metalworks-1184570:${metalworks_file}"
     // JEI 19.21.0.247 for NeoForge 1.21.1: the Gear Forge alloy page (compat/jei), loaded only when JEI is installed
     compileOnly "curse.maven:jei-238222:5846880"

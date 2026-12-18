@@ -120,7 +120,7 @@ public final class ProjectileShading {
         if (resource.isEmpty()) return null;
         NativeImage image;
         try (InputStream in = resource.get().open()) {
-            image = NativeImage.read(in);
+            image = NativeImage.read(NativeImage.Format.RGBA, in);      // grey-and-alpha PNGs too
         } catch (Exception e) {
             return null;
         }

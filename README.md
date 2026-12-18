@@ -413,7 +413,9 @@ Silent Gear draws each part of a tool as one grey texture tinted with one flat c
 - Worn Silent Gear elytra are drawn (Silent Gear 4.2.6 and older don't draw them at all), shaded from the wings' material.
 - Arrows in flight and the trident's 3D model (in hand and thrown) are shaded too: in hand from its materials; arrows and thrown tridents from their parts' colours (that's all they carry).
 - This mod's drill is shaded from its parts (body, bit, tip, grip pads and cord).
-- Parts painted in Silent Gear's paint mixer are shaded in their paint colour. Reverie's 3D weapons (the Cataclysm and Nether Expansion ones) keep their models' look.
+- Parts painted in Silent Gear's paint mixer are shaded in their paint colour.
+- Reverie Gear's 3D weapons (the Cataclysm and Nether Expansion ones: Brontes, Tidal Claws, the Incinerator...) are shaded layer by layer from their parts, and its worn armor too: the GeckoLib sets (Monk, Ranger, Summoner, Traveler) and the armor drawn by the game's armor layer. On a 3D model's texture several colours follow brightness (shadows in one, highlights in the next).
+- The Silent Gear: Shuriken add-on's shuriken is shaded blade by blade (each blade's own material, colours running out from the centre), in hand and thrown, and so are its blade parts.
 
 Client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen; changes apply at once): `gear_shading` (all of it), `shading_strength` (0 flat colours, 1 normal, up to 2 stronger), `shade_items`, `shade_worn_armor`, `shade_projectiles`, `shade_models`, and `vanilla_shapes`. The guide shows each alloy's gear as the game draws it, and has a Gear Shading entry.
 

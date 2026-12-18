@@ -28,6 +28,7 @@ public final class AlloyTextures {
                 io.github.rickygamer28.silentcrossroads.client.shading.CrossroadsGearRenderer.clear();
                 io.github.rickygamer28.silentcrossroads.client.shading.ArmorShading.clear();
                 io.github.rickygamer28.silentcrossroads.client.shading.ProjectileShading.clear();
+                io.github.rickygamer28.silentcrossroads.client.shading.ReverieShading.clear();
             });
         });
         // the alloy armor textures are copies of Silent Gear's, recoloured: make them again after a resource reload
@@ -39,6 +40,7 @@ public final class AlloyTextures {
                             io.github.rickygamer28.silentcrossroads.client.shading.CrossroadsGearRenderer.clear();
                             io.github.rickygamer28.silentcrossroads.client.shading.ArmorShading.clear();
                             io.github.rickygamer28.silentcrossroads.client.shading.ProjectileShading.clear();
+                            io.github.rickygamer28.silentcrossroads.client.shading.ReverieShading.clear();
                         }));
     }
 

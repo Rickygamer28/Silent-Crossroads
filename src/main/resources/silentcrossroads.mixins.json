@@ -19,7 +19,10 @@
     "GearRangedItemRendererMixin",
     "GearArrowRendererMixin",
     "GearTridentRendererMixin",
-    "GearTridentProjectileRendererMixin"
+    "GearTridentProjectileRendererMixin",
+    "ReverieWeaponRendererMixin",
+    "ReverieGeoArmorMixin",
+    "HumanoidArmorLayerMixin"
   ],
   "plugin": "io.github.rickygamer28.silentcrossroads.mixinplugin.SilentCrossroadsMixinPlugin"
 }

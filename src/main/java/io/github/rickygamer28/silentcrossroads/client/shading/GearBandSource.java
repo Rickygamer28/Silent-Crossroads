@@ -27,7 +27,9 @@ import java.util.Set;
  * gear is drawn. Vanilla's sword, pickaxe, axe, shovel and hoe are read from the game's own textures (whatever resource
  * pack is on) and split into head and handle the same way, for the vanilla-style shapes; Silent Gear's rods also get a
  * stick-style version ({@link GearShading#stickStyle}) for its other tools. A bow's pull-state textures are cut too. Nothing is shipped: the
- * sprites are made from the textures that are loaded. The bands are listed in {@link #index()} for the renderer.
+ * sprites are made from the textures that are loaded. Item-model gear is cut too: Reverie Gear's flat weapons, this
+ * mod's drill, Silent Gear's shield, and the Shuriken add-on's blades (in sections out from the centre). The bands are
+ * listed in {@link #index()} for the renderer.
  */
 public final class GearBandSource implements SpriteSource {
     public static final GearBandSource INSTANCE = new GearBandSource();
@@ -44,6 +46,8 @@ public final class GearBandSource implements SpriteSource {
     public static final List<String> VANILLA_TOOLS = List.of("sword", "pickaxe", "axe", "shovel", "hoe");
     /** Sections along a vanilla handle: the lower one takes a grip's colours, the upper one a binding's. */
     public static final int HANDLE_SEGMENTS = 2;
+    /** The Silent Gear: Shuriken add-on's namespace. */
+    public static final String SHURIKEN = "sg_addon_shuriken";
 
     /** A band sprite: its shade (0 darkest .. 1 brightest), section and place along the part, and atlas name. */
     public record BandRef(double q, int segment, double t, ResourceLocation sprite) {}
@@ -166,6 +170,14 @@ public final class GearBandSource implements SpriteSource {
             int[][] img = read(manager, SilentCrossroads.MOD_ID, "item/drill/" + part);
             if (img != null) sprites += add(output, made, SilentCrossroads.id("item/drill/" + part), img[0], img[1][0], 1, "drill/" + part);
         }
+        for (int blade = 1; blade <= 4; blade++) {                   // the Shuriken add-on's four blades
+            String path = "item/shuriken/shuriken_blade_" + blade;
+            int[][] img = read(manager, SHURIKEN, path);
+            if (img != null) {
+                sprites += add(output, made, ResourceLocation.fromNamespaceAndPath(SHURIKEN, path), img[0], img[1][0],
+                        GearShading.SEGMENTS, "shuriken/blade_" + blade, true);
+            }
+        }
         int[][] shield = read(manager, "silentgear", "item/shield_base");
         if (shield != null) {
             sprites += add(output, made, ResourceLocation.fromNamespaceAndPath("silentgear", "item/shield_base"), shield[0], shield[1][0], 1, "sg/shield_base");
@@ -192,7 +204,12 @@ public final class GearBandSource implements SpriteSource {
 
     private static int add(Output output, Map<ResourceLocation, BandSet> made, ResourceLocation key, int[] argb, int w,
                            int segments, String name) {
-        List<GearShading.Band> bands = GearShading.split(argb, w, w, segments);
+        return add(output, made, key, argb, w, segments, name, false);
+    }
+
+    private static int add(Output output, Map<ResourceLocation, BandSet> made, ResourceLocation key, int[] argb, int w,
+                           int segments, String name, boolean radial) {
+        List<GearShading.Band> bands = GearShading.split(argb, w, w, segments, radial);
         if (bands.isEmpty()) return 0;
         List<BandRef> refs = new ArrayList<>();
         int[][] pixels = new int[bands.size()][];

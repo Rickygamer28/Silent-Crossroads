@@ -23,14 +23,14 @@ public final class ClientConfig {
             .comment("Shade tools, weapons, bows, armor icons and curios (in hand, inventory, item frames, on the ground).")
             .define("shade_items", true);
     public static final ModConfigSpec.BooleanValue SHADE_WORN = BUILDER
-            .comment("Shade armor and elytra as worn on players and armor stands.")
+            .comment("Shade armor and elytra as worn on players and armor stands (Reverie Gear's armor sets too).")
             .define("shade_worn_armor", true);
     public static final ModConfigSpec.BooleanValue SHADE_PROJECTILES = BUILDER
             .comment("Shade Silent Gear arrows in flight and the trident's 3D model (held and thrown).")
             .define("shade_projectiles", true);
     public static final ModConfigSpec.BooleanValue SHADE_MODELS = BUILDER
-            .comment("Shade gear drawn by item models: Silent Gear's shield and part items, Reverie Gear's flat weapons and",
-                    "armor icons, and the drill.")
+            .comment("Shade gear drawn by item models and add-ons' 3D models: Silent Gear's shield and part items, Reverie",
+                    "Gear's weapons (flat and 3D) and armor icons, the Shuriken add-on's shuriken, and the drill.")
             .define("shade_models", true);
     public static final ModConfigSpec.BooleanValue VANILLA_SHAPES = BUILDER
             .comment("With gear shading on, draw swords, pickaxes, axes, shovels and hoes in vanilla's shapes (read from",
