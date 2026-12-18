@@ -37,7 +37,8 @@ import java.util.concurrent.ConcurrentHashMap;
  * (ReverieGeoArmorMixin);</li>
  * <li>its other worn armor, drawn by the game's armor layer (HumanoidArmorLayerMixin).</li>
  * </ul>
- * A shaded copy of the texture is made in the part's own colours and drawn untinted. On a 3D model's texture sheet
+ * A shaded copy of the texture is made in the part's own colours and drawn untinted, each grey keeping its brightness
+ * (Reverie's sheets are dark by design) on the material's shade ramp. On a 3D model's texture sheet
  * nothing runs "along the part", so several colours follow brightness instead: shadows in one, highlights in the
  * next, the same on every face. Made the first time a look is needed, from whatever texture is loaded, and dropped
  * on resource reload or when the client settings change.
@@ -101,8 +102,8 @@ public final class ReverieShading {
         try {
             PartInstance part = part(stack, type);
             int[] bases = CrossroadsGearRenderer.sample(part, ((GearItem) stack.getItem()).getGearType(), part.getType()).now();
-            boolean soft = type == PartTypes.ROD.get() || type == PartTypes.GRIP.get() || type == PartTypes.CORD.get();
-            ResourceLocation made = sheet(texture, bases, soft, false);
+            // never "soft" here: soft shading keeps a rod near its own colour, which lit up the sheets' dark frames
+            ResourceLocation made = sheet(texture, bases, false, false);
             return made != null ? made : texture;
         } catch (Throwable t) {
             return texture;
@@ -202,17 +203,16 @@ public final class ReverieShading {
         levels.sort(Integer::compare);
         double mean = sum / count / 255.0;
         int lo = levels.get(0), hi = levels.get(levels.size() - 1);
-        double depth = Math.max(0.3, Math.min(1.0, (hi - lo) / 150.0));
         // one colour per grey level
         Map<Integer, Integer> colour = new HashMap<>();
         for (int i = 0; i < levels.size(); i++) {
             int lum = levels.get(i);
-            double rank = levels.size() > 1 ? (double) i / (levels.size() - 1) : 0.7;
             double q = armor
                     // soft armor detail: brightness against the texture's average (as worn Silent Gear armor)
                     ? Math.max(0.35, Math.min(0.92, 0.62 + 1.5 * (lum / 255.0 - mean)))
-                    // the weapons' pixel-art levels: ranked, as deep as the texture's contrast (as the trident)
-                    : GearShading.centred(rank, depth);
+                    // the weapons: their sheets are drawn dark on purpose (Reverie multiplies them by the part's colour),
+                    // so each level keeps its own brightness on the material's ramp, dark staying dark
+                    : Math.max(0.03, Math.min(0.95, 0.03 + 0.78 * lum / 255.0));
             double t = hi > lo ? (double) (lum - lo) / (hi - lo) : 0.5;
             colour.put(lum, GearShading.colourAt(bases, q, t, soft));
         }

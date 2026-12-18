@@ -79,8 +79,10 @@ public final class BandedItemModels {
             Item item = BuiltInRegistries.ITEM.get(mrl.id());
             if (mrl.id().getNamespace().equals(SilentCrossroads.MOD_ID) && !(item instanceof DrillItem)) continue;
             if (!(item instanceof GearItem || item instanceof CompoundPartItem) || e.getValue().isCustomRenderer()) continue;
-            // the shuriken tints its four blades 0..3 (Silent Gear's tint 2 is otherwise "untinted")
-            e.setValue(new Banded(e.getValue(), mrl.id().getNamespace().equals(GearBandSource.SHURIKEN)));
+            // the shuriken tints its four blades 0..3, and Reverie's items use their own tints (a spellbook's lining is 2);
+            // Silent Gear's tint 2 is otherwise "untinted"
+            String ns = mrl.id().getNamespace();
+            e.setValue(new Banded(e.getValue(), ns.equals(GearBandSource.SHURIKEN) || ns.equals(ReverieShading.REVERIE)));
             n++;
         }
         if (n > 0) SilentCrossroads.LOGGER.info("Silent Crossroads: gear shading wraps {} gear item models", n);
@@ -244,7 +246,8 @@ public final class BandedItemModels {
                     }
                     return original.getColor(stack, orig);
                 }
-                PartType pt = partFor(stack, orig);
+                PartType pt = BuiltInRegistries.ITEM.getKey(stack.getItem()).getNamespace().equals(ReverieShading.REVERIE)
+                        ? reveriePart(stack, orig, original) : partFor(stack, orig);
                 PartInstance part = pt != null ? GearData.getConstruction(stack).getPartOfType(pt) : null;
                 if (pt == PartTypes.MAIN.get()) {
                     PartInstance coating = GearData.getConstruction(stack).getPartOfType(PartTypes.COATING.get());
@@ -261,6 +264,37 @@ public final class BandedItemModels {
             // fall through to the part's own colour
         }
         return original.getColor(stack, orig);
+    }
+
+    /** Reverie Gear items' tints, learned per item: its weapons don't all use Silent Gear's order (a whip: 0 main, 1 rod). */
+    private static final Map<Item, Map<Integer, PartType>> REVERIE_TINTS = new java.util.concurrent.ConcurrentHashMap<>();
+    private static final PartType NONE = null;
+
+    /**
+     * The part a Reverie Gear item's tint stands for, found by asking its own colour handler and matching the colour
+     * against each part's (Silent Gear's blended part colour, which Reverie's handlers return). Learned once the
+     * match is unambiguous; until then a tie keeps Silent Gear's order where it fits.
+     */
+    @Nullable
+    private static PartType reveriePart(ItemStack stack, int tint, ItemColor original) {
+        Map<Integer, PartType> learned = REVERIE_TINTS.computeIfAbsent(stack.getItem(), i -> new java.util.concurrent.ConcurrentHashMap<>());
+        PartType known = learned.get(tint);
+        if (known != null) return known;
+        int colour = original.getColor(stack, tint) & 0xFFFFFF;
+        List<PartType> matches = new ArrayList<>();
+        for (PartType pt : List.of(PartTypes.MAIN.get(), PartTypes.ROD.get(), PartTypes.TIP.get(), PartTypes.GRIP.get(),
+                PartTypes.BINDING.get(), PartTypes.CORD.get(), PartTypes.FLETCHING.get())) {
+            if (pt != PartTypes.MAIN.get() && !GearData.hasPartOfType(stack, pt)) continue;
+            if ((net.silentchaos512.gear.client.util.GearColorUtils.getBlendedColorForPartInGear(stack, pt) & 0xFFFFFF) == colour) {
+                matches.add(pt);
+            }
+        }
+        if (matches.size() == 1) {
+            learned.put(tint, matches.get(0));
+            return matches.get(0);
+        }
+        PartType usual = partFor(stack, tint);
+        return matches.isEmpty() ? NONE : matches.contains(usual) ? usual : matches.get(0);
     }
 
     /** The part a tint stands for: Silent Gear's colour handler's (the shield's: 0 rod, 1 main). */
