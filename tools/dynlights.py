@@ -5,7 +5,6 @@ A piece's light is the brightest of its parts' materials and its traits. Fire (f
 under water, like LambDynamicLights' own torches; glow (glowstone, crystals, lumisene, starlight) doesn't.
 """
 import glob
-import json
 import os
 import zipfile
 

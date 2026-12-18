@@ -2,7 +2,6 @@
 import glob
 import json
 import os
-import re
 
 HERE = os.path.dirname(__file__)
 ns = {"__file__": os.path.join(HERE, "traits.py"), "__name__": "doc"}
