@@ -20,6 +20,6 @@
       "text": "A full set of armor with Primordial Ichorium plates gives:$(br2)$(l)Chaos III:$() 30% chance to give attackers a random bad effect for 4 s.$(br)$(l)Hallowed III:$() Regeneration I below half health; +15% damage to undead.$(br2)Nine ingots make a $(l)Block of Primordial Ichorium$(). With Productive Metalworks, the block melts in the Foundry and molten Primordial Ichorium casts back into it in a casting basin."
     }
   ],
-  "flag": "&mod:thaumaturge,mod:thaumaturgictinkerer",
+  "flag": "&mod:thaumaturge,silentcrossroads_tinkerer",
   "advancement": "silentcrossroads:alloys/primordial_ichorium"
 }

@@ -38,9 +38,9 @@ P = {
     "poison_sac": ("Poison Sac", 0xFF6A8E6A, ["organic", "basic"], ["evilcraft:poison_sac"], "E",
                    {"tip": ["venom", "sc:venomous"]}),
     # Thaumaturge add-ons
-    "ichor": ("Ichor", 0xFF9A4923, ["organic", "endgame"], ["thaumaturgictinkerer:ichor"], "L",
+    "ichor": ("Ichor", 0xFF9A4923, ["organic", "endgame"], ["thaumaturge_tinkerer:ichor", "thaumaturgictinkerer:ichor"], "L",
               {"coating": ["sc:ichor_flow", "renew", "bastion"], "tip": ["sc:ichor_flow", "sharp"]}),
-    "celestial_pearl": ("Celestial Pearl", 0xFF2F7494, ["gem", "endgame"], ["thaumaturgictinkerer:sky_pearl"], "L",
+    "celestial_pearl": ("Celestial Pearl", 0xFF2F7494, ["gem", "endgame"], ["thaumaturge_tinkerer:sky_pearl", "thaumaturgictinkerer:sky_pearl"], "L",
                         {"setting": ["sc:sky_walker", "sc:moonlit"], "tip": ["reach", "sc:wind_rider"]}),
     "twilight_crystal": ("Twilight Crystal", 0xFF6F5989, ["gem", "advanced"], ["thaumictwilight:twilight_crystal"], "M",
                          {"setting": ["sc:starlit", "lucky"], "tip": ["sc:lich_bane", "lustrous"]}),
@@ -253,8 +253,8 @@ def metals(m):
     """MATERIALS entries for add_metals.py, ingredient tags, and TOP ladder rows for the matters."""
     mats, tags, top = {}, {}, {}
 
-    def own(mid, item):
-        tags[f"silentcrossroads:materials/{mid}"] = [item]
+    def own(mid, *items):
+        tags[f"silentcrossroads:materials/{mid}"] = list(items)
         return f"silentcrossroads:materials/{mid}"
 
     for mid, name, color, tier, stats in MATTERS:
@@ -274,9 +274,9 @@ def metals(m):
     mats["arcanus_dark_matter"] = m("Arcanus Dark Matter", "forbidden_arcanus", 0xFF360048, "netherite", 2600, 7.0,
                                     13.0, 23, 8.5, 24, 85, [("silentgear:void_ward", 2)], cats=("gem", "endgame"),
                                     casting=False, ingredient=own("arcanus_dark_matter", "forbidden_arcanus:dark_matter"))
-    mats["ichorium"] = m("Ichorium", "thaumaturgictinkerer", 0xFFC86030, "netherite", 3400, 8.0, 16.0, 24, 11.0, 26, 90,
+    mats["ichorium"] = m("Ichorium", "thaumaturge_tinkerer", 0xFFC86030, "netherite", 3400, 8.0, 16.0, 24, 11.0, 26, 90,
                          [("silentgear:renew", 2)], cats=("metal", "endgame"), casting=False,
-                         ingredient=own("ichorium", "thaumaturgictinkerer:ichorium_ingot"))
+                         ingredient=own("ichorium", "thaumaturge_tinkerer:ichor_ingot", "thaumaturgictinkerer:ichorium_ingot"))
     mats["charged_buddysteel"] = m("Charged Buddysteel", "buddycards", 0xFF767CAA, "diamond", 1000, 3.5, 10.5, 18, 2.0,
                                    24, 60, [("silentgear:lucky", 1)], casting=False,
                                    ingredient=own("charged_buddysteel", "buddycards:charged_buddysteel_ingot"))

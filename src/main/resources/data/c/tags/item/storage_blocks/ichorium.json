@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "thaumaturge_tinkerer:ichor_block",
+      "required": false
+    },
+    {
       "id": "thaumaturgictinkerer:ichorium_block",
       "required": false
     }

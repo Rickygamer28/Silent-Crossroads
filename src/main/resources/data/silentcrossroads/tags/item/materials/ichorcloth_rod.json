@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "thaumaturge_tinkerer:ichorcloth_rod",
+      "required": false
+    },
+    {
       "id": "thaumaturgictinkerer:ichorcloth_rod",
       "required": false
     }

@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:mod_loaded",
-      "modid": "thaumaturgictinkerer"
+      "modid": "thaumaturge_tinkerer"
     }
   ],
   "type": "productivemetalworks:block_casting",
@@ -18,6 +18,6 @@
   },
   "result": {
     "count": 1,
-    "id": "thaumaturgictinkerer:ichorium_block"
+    "id": "thaumaturge_tinkerer:ichor_block"
   }
 }

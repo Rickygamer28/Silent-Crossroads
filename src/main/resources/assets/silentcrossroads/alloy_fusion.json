@@ -1662,7 +1662,7 @@
         {
           "detail": null,
           "ingot": false,
-          "texture": "thaumaturgictinkerer:item/ichorium_ingot"
+          "texture": "thaumaturge_tinkerer:items/ichor_ingot"
         }
       ],
       "rainbow_rim": []
@@ -2850,7 +2850,7 @@
         {
           "detail": null,
           "ingot": false,
-          "texture": "thaumaturgictinkerer:item/ichorium_ingot"
+          "texture": "thaumaturge_tinkerer:items/ichor_ingot"
         },
         {
           "detail": null,

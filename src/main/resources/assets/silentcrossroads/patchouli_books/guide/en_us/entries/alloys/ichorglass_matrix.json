@@ -20,6 +20,6 @@
       "text": "A full set of armor with Ichorglass Matrix plates gives:$(br2)$(l)Warborn III:$() +15% damage dealt.$(br)$(l)Hallowed III:$() Regeneration I below half health; +15% damage to undead.$(br)$(l)Chaos III:$() 30% chance to give attackers a random bad effect for 4 s.$(br2)Nine ingots make a $(l)Block of Ichorglass Matrix$(). With Productive Metalworks, the block melts in the Foundry and molten Ichorglass Matrix casts back into it in a casting basin."
     }
   ],
-  "flag": "&mod:avaritia,mod:thaumaturgictinkerer,mod:thaumaturge",
+  "flag": "&mod:avaritia,silentcrossroads_tinkerer,mod:thaumaturge",
   "advancement": "silentcrossroads:alloys/ichorglass_matrix"
 }

@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "thaumaturge_tinkerer:sky_pearl",
+      "required": false
+    },
+    {
       "id": "thaumaturgictinkerer:sky_pearl",
       "required": false
     }
