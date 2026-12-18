@@ -342,7 +342,7 @@ public final class CrossroadsGearRenderer {
     }
 
     /** Each band's colour for these colours (cached per colour set and texture). Bands from altFrom on use alt. */
-    private static int[] colours(int[] bases, int[] alt, GearBandSource.BandSet set, boolean soft, int altFrom) {
+    static int[] colours(int[] bases, int[] alt, GearBandSource.BandSet set, boolean soft, int altFrom) {
         Key key = new Key(bases, alt, set, soft, altFrom);
         int[] c = COLOURS.get(key);
         if (c != null) return c;

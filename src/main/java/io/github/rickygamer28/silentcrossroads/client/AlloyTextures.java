@@ -12,6 +12,7 @@ public final class AlloyTextures {
 
     public static void register(IEventBus modBus) {
         modBus.addListener(AlloyTextures::onSpriteSourceTypes);
+        io.github.rickygamer28.silentcrossroads.client.shading.BandedItemModels.register(modBus);
         // the alloy armor textures are copies of Silent Gear's, recoloured: make them again after a resource reload
         modBus.addListener((net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent event) ->
                 event.registerReloadListener((net.minecraft.server.packs.resources.ResourceManagerReloadListener)

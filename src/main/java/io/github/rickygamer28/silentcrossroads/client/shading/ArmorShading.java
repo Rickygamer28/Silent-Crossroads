@@ -23,9 +23,9 @@ import java.util.TreeSet;
 /**
  * Worn Silent Gear armor with Crossroads gear shading: Silent Gear tints a grey armor texture with one colour; here a
  * copy of it is made with each grey level mapped through the shade ramp of the armor's materials (coating first, then
- * main part), their colours flowing corner to corner across the texture when there are several. Made the first time a
- * look is needed, from whatever texture is loaded (a resource pack's too), and dropped on resource reload. Worn armor
- * keeps the first frame of an animated material.
+ * main part), their colours flowing head to toe ({@link #regionT}) when there are several. Made the first time a look
+ * is needed, from whatever texture is loaded (a resource pack's too), and dropped on resource reload. An animated
+ * material gets one texture per frame, picked as the frames come round, so worn armor animates too.
  */
 public final class ArmorShading {
     private ArmorShading() {}
@@ -65,6 +65,18 @@ public final class ArmorShading {
         CACHE.clear();
     }
 
+    /**
+     * Where a texel of the standard armor texture layout (64 x 32: head at the top, legs bottom left, body in the
+     * middle, arms right of it) sits on the body: 0 the top of the head, 1 the feet. Several colours then flow head to
+     * toe on whatever is worn.
+     */
+    static double regionT(double u, double v) {
+        double frac = Math.max(0, Math.min(1, (v - 20) / 12));
+        if (v < 16) return 0.05 + 0.10 * Math.max(0, Math.min(1, (v - 8) / 8));
+        if (u < 16) return 0.6 + 0.4 * frac;
+        return 0.2 + 0.4 * frac;
+    }
+
     @Nullable
     private static ResourceLocation make(ResourceLocation base, int[] bases) {
         Optional<Resource> resource = Minecraft.getInstance().getResourceManager().getResource(base);
@@ -94,7 +106,7 @@ public final class ArmorShading {
                 int a = p >>> 24;
                 if (a == 0) continue;
                 double q = rank.get(GearShading.luminance(GearBandSource.fromAbgr(p)));
-                double t = (x / (double) w + y / (double) h) / 2;
+                double t = regionT(x * 64.0 / w, y * 32.0 / h);
                 // the flow only needs a few steps across the texture: reuse colours per level and step
                 long k = (long) (q * 1000) << 8 | (bases.length > 1 ? (int) (t * 32) : 0);
                 int c = done.computeIfAbsent(k, kk -> GearShading.colourAt(bases, q, t, false));
