@@ -305,6 +305,10 @@ GEM_TAGS = {
     "ingots/unstable_ingot": ["excessive_utilities:unstable_ingot"],
     "ingots/buddysteel": ["buddycards:buddysteel_ingot"],
     "ingots/perfect_buddysteel": ["buddycards:perfect_buddysteel_ingot"],
+    # Thaumaturgic Tinkerer's Ichorium has no common tags of its own
+    "ingots/ichorium": ["thaumaturgictinkerer:ichorium_ingot"],
+    "nuggets/ichorium": ["thaumaturgictinkerer:ichorium_nugget"],
+    "storage_blocks/ichorium": ["thaumaturgictinkerer:ichorium_block"],
 }
 
 # ---------------------------------------------------------------- molten metals

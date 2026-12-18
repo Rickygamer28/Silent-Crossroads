@@ -2,11 +2,11 @@
   "replace": false,
   "values": [
     {
-      "id": "thaumaturgetinker:ichor_cloth",
+      "id": "thaumaturgictinkerer:ichor_cloth",
       "required": false
     },
     {
-      "id": "thaumaturgetinker:spell_cloth",
+      "id": "thaumaturgictinkerer:spell_cloth",
       "required": false
     }
   ]

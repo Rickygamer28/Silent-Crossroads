@@ -13,7 +13,7 @@ lang = json.load(open(os.path.join(R, "assets/silentcrossroads/lang/en_us.json")
 MOD_NAMES = {
     "ars_nouveau": "Ars Nouveau", "malum": "Malum", "forbidden_arcanus": "Forbidden Arcanus", "thaumaturge": "Thaumaturge",
     "thaumadditions": "Thaumic Additions", "voidinspire": "Void Inspire", "thaumaturgetechcompats": "Thaumaturge Tech Compats",
-    "thaumaturgetinker": "Thaumaturge Tinkers", "thaumaturgicwonders": "Thaumic Wonders", "thaumictwilight": "Thaumic Twilight",
+    "thaumaturgictinkerer": "Thaumaturgic Tinkerer", "thaumaturgicwonders": "Thaumic Wonders", "thaumictwilight": "Thaumic Twilight",
     "occultism": "Occultism", "eidolon_repraised": "Eidolon", "astralsorcery": "Astral Sorcery", "hexerei": "Hexerei",
     "evilcraft": "EvilCraft", "pastel": "Pastel", "enderio": "Ender IO", "powah": "Powah",
     "draconicevolution": "Draconic Evolution", "draconicadditions": "Draconic Additions",
@@ -41,7 +41,7 @@ ALLOY_MODS = {a.id: " + ".join(MOD_NAMES.get(m, m) for m in a.mods) for a in ALL
 SECTIONS = {
     "Crossroads alloys": set(),
     "Magic mods": {"ars_nouveau", "malum", "forbidden_arcanus", "thaumaturge", "thaumadditions", "voidinspire",
-                   "thaumaturgetechcompats", "thaumaturgetinker", "thaumaturgicwonders", "thaumictwilight", "occultism",
+                   "thaumaturgetechcompats", "thaumaturgictinkerer", "thaumaturgicwonders", "thaumictwilight", "occultism",
                    "eidolon_repraised", "astralsorcery", "hexerei", "evilcraft", "pastel", "botania", "irons_spellbooks",
                    "apotheosis"},
     "Tech mods": {"enderio", "powah", "draconicevolution", "draconicadditions", "immersiveengineering",
