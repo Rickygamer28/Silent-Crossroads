@@ -480,20 +480,44 @@ def entries():
             "you've found.$(br2)A full set of armor made from one alloy gets a $(l)set bonus$(), put together from "
             "halves its metals bring. Its armor's tooltip shows the set bonus.")),
         **alloy_entries(),
-        "gear_forge/building": ("Building the Gear Forge", "silentcrossroads:gear_forge_controller", "mod:productivemetalworks", [
+        "gear_forge/building": ("Building the Gear Forge", f"{NS}:gear_forge_controller", "mod:productivemetalworks", [
             {"type": "patchouli:text", "text":
-                "A 3x3 structure, two layers high. The bottom layer is all $(l)Gear Forge Bricks$(). The top layer is a "
-                "ring of bricks around an empty basin, with the $(l)Gear Forge Controller$() in the middle of one side, "
-                "facing out.$(br2)At least one brick of the top ring has to be a $(l)Gear Forge Link$(), touching a "
-                "Foundry Drain of a formed Foundry."},
+                "Mixes molten metals from the $(l)Foundry$() into alloys: a 3x3 basin, two blocks high, built against "
+                "the Foundry's wall.$(br2)$(l)You'll need:$()"
+                "$(li)25 Gear Forge Bricks (7 crafts)"
+                "$(li)an Anvil and a Bucket"
+                "$(li)a Foundry with a Foundry Drain"},
             {"type": "patchouli:multiblock", "name": "Gear Forge", "multiblock": {
-                "pattern": [["BBB", "B B", "BCB"], ["BBB", "B0B", "BBB"]],
+                "pattern": [["BBBW", "B_LD", "BCBW"], ["BBBW", "B0BW", "BBBW"]],
                 "mapping": {"B": f"{NS}:gear_forge_bricks", "0": f"{NS}:gear_forge_bricks",
-                            "C": f"{NS}:gear_forge_controller"}},
-             "text": "Swap any top brick for a Gear Forge Link touching a Foundry Drain."},
-            {"type": "patchouli:crafting", "recipe": f"{NS}:gear_forge_controller", "recipe2": f"{NS}:gear_forge_bricks"},
+                            "L": f"{NS}:gear_forge_link", "C": f"{NS}:gear_forge_controller[facing=south]",
+                            "D": "productivemetalworks:gray_foundry_drain[facing=west]",
+                            "W": "productivemetalworks:gray_fire_bricks"}},
+             "text": "On the right: the Foundry's wall and its drain. Press $(l)Visualize$() to see it in the world."},
+            {"type": "patchouli:text", "title": "Step by Step", "text":
+                "$(hot)$(l)1.$() Build your Foundry first, with a Foundry Drain where the Gear Forge will go."
+                "$(br2)$(hot)$(l)2.$() Lay a 3x3 floor of Gear Forge Bricks against the wall, one block below the "
+                "drain."
+                "$(br2)$(hot)$(l)3.$() On it, build a ring of 8 blocks. Leave the middle open: that's the basin."},
+            {"type": "patchouli:text", "text":
+                "$(hot)$(l)4.$() The ring block touching the drain is the $(l)Gear Forge Link$(). The rest are "
+                "bricks."
+                "$(br2)$(hot)$(l)5.$() The $(l)Controller$() takes the middle of a side, not a corner. Place it "
+                "from outside so it faces you."
+                "$(br2)$(hot)$(l)6.$() Right-click it. The line at the bottom of its screen says what's next."},
+            {"type": "patchouli:text", "title": "If It Won't Work", "text":
+                "$(l)Structure not complete:$()"
+                "$(li)all 9 floor blocks are Gear Forge Bricks (Fire Bricks don't count)"
+                "$(li)the middle of the ring is empty: no torch, block or fluid"
+                "$(li)the corners are filled"
+                "$(li)the Controller sits in the middle of a side, facing out"},
+            {"type": "patchouli:text", "text":
+                "$(l)No Foundry Drain next to a Link:$() the Link has to touch the drain itself, above, below or beside "
+                "it, and the Foundry has to be formed.$(br2)$(l)No Silent Gear metals in the Foundry:$() melt some "
+                "first. Only metals Silent Gear uses show up in the list."},
+            {"type": "patchouli:crafting", "recipe": f"{NS}:gear_forge_bricks", "recipe2": f"{NS}:gear_forge_controller"},
             {"type": "patchouli:crafting", "recipe": f"{NS}:gear_forge_link",
-             "text": "The link passes molten metal between the Foundry and the basin."}]),
+             "text": "The Link passes molten metal between the drain and the basin. A Gear Forge can have more than one."}]),
         "gear_forge/mixing": ("Mixing Alloys", "minecraft:lava_bucket", "mod:productivemetalworks", text(
             "Open the controller. The left panel lists the Foundry metals Silent Gear can use. Click $(l)+$() to "
             "pour an ingot's worth into the basin (shift: as much as fits), $(l)-$() to pour one back.",

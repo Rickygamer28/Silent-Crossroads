@@ -1,0 +1,140 @@
+package io.github.rickygamer28.silentcrossroads.client;
+
+import io.github.rickygamer28.silentcrossroads.SilentCrossroads;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.Screenshot;
+import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.screens.TitleScreen;
+import net.minecraft.client.gui.screens.worldselection.CreateWorldScreen;
+import net.minecraft.network.chat.contents.TranslatableContents;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.MinecraftServer;
+import net.neoforged.fml.ModList;
+import net.neoforged.neoforge.client.event.ClientTickEvent;
+import net.neoforged.neoforge.common.NeoForge;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * A test run for the guide's look, off unless the game starts with -Dsilentcrossroads.guideshots=true (the
+ * "Guide screenshots" workflow does): it makes a world, opens the guide at a list of pages, saves a screenshot of
+ * each to screenshots/, and quits.
+ */
+public final class GuideShots {
+    private static final ResourceLocation BOOK = ResourceLocation.fromNamespaceAndPath(SilentCrossroads.MOD_ID, "guide");
+
+    /** entry id (or "landing"), page. */
+    private static final String[][] SHOTS = {
+            {"landing", "0"},
+            {"basics/overview", "0"}, {"basics/whats_new", "0"}, {"basics/gear_shading", "0"},
+            {"materials_nature/minecraft", "0"}, {"materials_nature/minecraft", "2"},
+            {"materials_adventure/twilightforest", "0"}, {"materials_adventure/magistuarmory", "0"},
+            {"alloys/overview", "0"}, {"alloys/sherwood_steel", "0"}, {"alloys/sherwood_steel", "2"},
+            {"bonuses/overview", "0"}, {"bonuses/halves", "0"}, {"bonuses/combos", "0"}, {"bonuses/coating_sets", "0"},
+            {"foundry/heat", "0"}, {"foundry/hot", "0"}, {"foundry/wont_melt", "0"}, {"foundry/amounts", "0"},
+            {"gear_forge/building", "0"}, {"gear_forge/building", "2"}, {"gear_forge/building", "4"},
+            {"gear_forge/building", "6"}, {"gear_forge/mixing", "0"},
+            {"addons/casts", "0"}, {"drill/overview", "0"}, {"drill/crafting", "0"},
+    };
+
+    private static int step = 0;
+    private static int wait = 0;
+    private static int shot = 0;
+    private static final List<String> done = new ArrayList<>();
+
+    private GuideShots() {}
+
+    public static void register() {
+        if (Boolean.getBoolean("silentcrossroads.guideshots") && ModList.get().isLoaded("patchouli")) {
+            NeoForge.EVENT_BUS.addListener(GuideShots::onTick);
+        }
+    }
+
+    private static void onTick(ClientTickEvent.Post event) {
+        Minecraft mc = Minecraft.getInstance();
+        if (wait > 0) {
+            wait--;
+            return;
+        }
+        try {
+            switch (step) {
+                case 0 -> { // title screen: start making a world the way a player would
+                    if (mc.screen instanceof TitleScreen) {
+                        CreateWorldScreen.openFresh(mc, mc.screen);
+                        step = 1;
+                        wait = 20;
+                    }
+                }
+                case 1 -> { // press "Create New World" once the screen is ready
+                    if (mc.screen instanceof CreateWorldScreen screen) {
+                        for (var child : screen.children()) {
+                            if (child instanceof Button button && button.getMessage().getContents()
+                                    instanceof TranslatableContents t && t.getKey().equals("selectWorld.create")) {
+                                button.onPress();
+                                step = 2;
+                                wait = 20;
+                                break;
+                            }
+                        }
+                    }
+                }
+                case 2 -> { // in the world: unlock every page, then give the chunks a moment
+                    MinecraftServer server = mc.getSingleplayerServer();
+                    if (mc.player != null && mc.level != null && server != null) {
+                        run(server, "gamerule sendCommandFeedback false");
+                        run(server, "advancement grant @a everything");
+                        run(server, "time set noon");
+                        run(server, "weather clear");
+                        step = 3;
+                        wait = 200;
+                    }
+                }
+                case 3 -> { // open the next page
+                    if (shot >= SHOTS.length) {
+                        SilentCrossroads.LOGGER.info("[guide shots] done: {}", done);
+                        mc.stop();
+                        step = 99;
+                        return;
+                    }
+                    String[] s = SHOTS[shot];
+                    var api = vazkii.patchouli.api.PatchouliAPI.get();
+                    if (s[0].equals("landing")) {
+                        api.openBookGUI(BOOK);
+                    } else {
+                        api.openBookEntry(BOOK, ResourceLocation.fromNamespaceAndPath(SilentCrossroads.MOD_ID, s[0]),
+                                Integer.parseInt(s[1]));
+                    }
+                    step = 4;
+                    wait = 40;
+                }
+                case 4 -> { // move the mouse out of the way, clear toasts, then take the picture
+                    mc.getToasts().clear();
+                    org.lwjgl.glfw.GLFW.glfwSetCursorPos(mc.getWindow().getWindow(), 2, 2);
+                    step = 5;
+                    wait = 10;
+                }
+                case 5 -> {
+                    String[] s = SHOTS[shot];
+                    String name = String.format("guide_%02d_%s_p%s.png", shot, s[0].replace('/', '_'), s[1]);
+                    Screenshot.grab(mc.gameDirectory, name, mc.getMainRenderTarget(), msg -> {});
+                    done.add(name);
+                    mc.setScreen(null);
+                    shot++;
+                    step = 3;
+                    wait = 10;
+                }
+                default -> {}
+            }
+        } catch (Throwable t) {
+            SilentCrossroads.LOGGER.error("[guide shots] failed at step {} shot {}", step, shot, t);
+            shot++;
+            step = shot < SHOTS.length && step >= 3 ? 3 : 99;
+            if (step == 99) mc.stop();
+        }
+    }
+
+    private static void run(MinecraftServer server, String command) {
+        server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), command);
+    }
+}
