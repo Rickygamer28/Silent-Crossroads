@@ -86,8 +86,12 @@ public final class ReverieShading {
      * renderer asks for every part's colour first, then draws the layers, so both use this.
      */
     public static boolean shades(ItemStack stack, PartType type) {
+        return shades(stack, type, ClientConfig.modelsOn());
+    }
+
+    private static boolean shades(ItemStack stack, PartType type, boolean on) {
         try {
-            if (!ClientConfig.modelsOn() || !(stack.getItem() instanceof GearItem) || GearHelper.isBroken(stack)) return false;
+            if (!on || !(stack.getItem() instanceof GearItem) || GearHelper.isBroken(stack)) return false;
             PartInstance part = part(stack, type);
             return part != null && !part.getMaterials().isEmpty();
         } catch (Throwable t) {
@@ -97,13 +101,59 @@ public final class ReverieShading {
 
     /** The shaded copy of a Reverie 3D weapon layer for this weapon, or the layer itself. */
     public static ResourceLocation weaponLayer(ResourceLocation texture, ItemStack stack) {
+        return weaponLayer(texture, stack, ClientConfig.modelsOn());
+    }
+
+    // ------------------------------------------------------------------------------------------ thrown weapons
+
+    public static final ResourceLocation BRONTES = ResourceLocation.fromNamespaceAndPath(REVERIE, "textures/item/brontes/");
+
+    /**
+     * Whether a thrown Reverie weapon (Cataclysm's own entity, which Cataclysm draws with its own texture) is drawn
+     * with Reverie's layers instead, as in hand: in its parts' colours, shaded (BrontesRendererMixin).
+     */
+    public static boolean drawsThrown(ItemStack stack) {
+        try {
+            return ClientConfig.projectilesOn() && !stack.isEmpty() && stack.getItem() instanceof GearItem
+                    && BuiltInRegistries.ITEM.getKey(stack.getItem()).getNamespace().equals(REVERIE) && !GearHelper.isBroken(stack)
+                    && hasPart(stack, PartTypes.MAIN.get());          // the client knows what it's made of
+        } catch (Throwable t) {
+            return false;
+        }
+    }
+
+    /** A thrown weapon's layer texture: shaded (with thrown weapons' shading on), or Reverie's grey one. */
+    public static ResourceLocation thrownLayer(ResourceLocation texture, ItemStack stack) {
+        return weaponLayer(texture, stack, ClientConfig.projectilesOn());
+    }
+
+    /** The tint for a thrown weapon's layer: white when its texture is shaded, else the part's colour (as in hand). */
+    public static int thrownTint(ItemStack stack, ResourceLocation layer, ResourceLocation drawn) {
+        if (!drawn.equals(layer)) return 0xFFFFFFFF;
+        PartType type = layerPart(layer);
+        if (type == null) return 0xFFFFFFFF;
+        PartInstance part = part(stack, type);
+        return net.silentchaos512.gear.client.util.GearColorUtils.getBlendedColorForPartInGear(stack,
+                part != null ? part.getType() : type) | 0xFF000000;
+    }
+
+    /** Whether the gear has this part (a Brontes' tip layer is only drawn with a tip). */
+    public static boolean hasPart(ItemStack stack, PartType type) {
+        try {
+            return part(stack, type) != null;
+        } catch (Throwable t) {
+            return false;
+        }
+    }
+
+    private static ResourceLocation weaponLayer(ResourceLocation texture, ItemStack stack, boolean on) {
         PartType type = layerPart(texture);
-        if (type == null || !shades(stack, type)) return texture;
+        if (type == null || !shades(stack, type, on)) return texture;
         try {
             PartInstance part = part(stack, type);
             int[] bases = CrossroadsGearRenderer.sample(part, ((GearItem) stack.getItem()).getGearType(), part.getType()).now();
             // never "soft" here: soft shading keeps a rod near its own colour, which lit up the sheets' dark frames
-            ResourceLocation made = sheet(texture, bases, false, false);
+            ResourceLocation made = sheet(texture, bases, WEAPON, 0);
             return made != null ? made : texture;
         } catch (Throwable t) {
             return texture;
@@ -134,11 +184,26 @@ public final class ReverieShading {
         }
     }
 
-    /** Reverie armor drawn by the game's armor layer (the standard layout): Silent Gear armor's shading. */
+    /**
+     * Reverie armor drawn by the game's armor layer. Its own grey textures (the standard layout): Silent Gear armor's
+     * shading. Another mod's coloured texture (Malum's Soul Hunter and Malignant Stronghold): each grey keeps its
+     * brightness on the material's ramp, and the strongly coloured accents (their glowing trims) keep Reverie's tint.
+     */
     public static ResourceLocation layerArmor(ResourceLocation texture, ItemStack stack) {
         if (!armorShades(stack) || texture.getPath().endsWith("empty.png")) return texture;
-        ResourceLocation made = ArmorShading.get(texture, stack);
-        return made != null ? made : texture;
+        if (texture.getNamespace().equals(REVERIE)) {
+            ResourceLocation made = ArmorShading.get(texture, stack);
+            return made != null ? made : texture;
+        }
+        try {
+            PartInstance part = GearData.getConstruction(stack).getCoatingOrMainPart();
+            int[] bases = CrossroadsGearRenderer.sample(part, ((GearItem) stack.getItem()).getGearType(), part.getType()).now();
+            int flat = net.silentchaos512.gear.client.util.GearColorUtils.getBlendedColorForPartInGear(stack, part.getType());
+            ResourceLocation made = sheet(texture, bases, COLOURED, flat & 0xFFFFFF);
+            return made != null ? made : texture;
+        } catch (Throwable t) {
+            return texture;
+        }
     }
 
     /** A GeckoLib armor texture shaded for this armor, or the texture itself. */
@@ -147,7 +212,7 @@ public final class ReverieShading {
         try {
             PartInstance part = GearData.getConstruction(stack).getCoatingOrMainPart();
             int[] bases = CrossroadsGearRenderer.sample(part, ((GearItem) stack.getItem()).getGearType(), part.getType()).now();
-            ResourceLocation made = sheet(texture, bases, false, true);
+            ResourceLocation made = sheet(texture, bases, GEO, 0);
             return made != null ? made : texture;
         } catch (Throwable t) {
             return texture;
@@ -156,14 +221,17 @@ public final class ReverieShading {
 
     // ------------------------------------------------------------------------------------------ the textures
 
+    /** How a sheet is shaded: a 3D weapon layer, a GeckoLib armor texture, another mod's coloured armor texture. */
+    private static final int WEAPON = 0, GEO = 1, COLOURED = 2;
+
     @Nullable
-    private static ResourceLocation sheet(ResourceLocation base, int[] bases, boolean soft, boolean armor) {
-        String key = base + "|" + soft + "|" + armor + "|" + Arrays.toString(bases);
+    private static ResourceLocation sheet(ResourceLocation base, int[] bases, int mode, int flat) {
+        String key = base + "|" + mode + "|" + Integer.toHexString(flat) + "|" + Arrays.toString(bases);
         Optional<ResourceLocation> cached = CACHE.get(key);
         if (cached != null) return cached.orElse(null);
         ResourceLocation made = null;
         try {
-            made = make(base, bases, soft, armor, key);
+            made = make(base, bases, mode, flat, key);
         } catch (Throwable t) {
             SilentCrossroads.LOGGER.debug("Silent Crossroads: couldn't shade {}: {}", base, t.toString());
         }
@@ -171,8 +239,14 @@ public final class ReverieShading {
         return made;
     }
 
+    private static int chroma(int argb) {
+        int r = argb >> 16 & 0xFF, g = argb >> 8 & 0xFF, b = argb & 0xFF;
+        return Math.max(r, Math.max(g, b)) - Math.min(r, Math.min(g, b));
+    }
+
     @Nullable
-    private static ResourceLocation make(ResourceLocation base, int[] bases, boolean soft, boolean armor, String key) {
+    private static ResourceLocation make(ResourceLocation base, int[] bases, int mode, int flat, String key) {
+        boolean armor = mode == GEO;
         Optional<Resource> resource = Minecraft.getInstance().getResourceManager().getResource(base);
         if (resource.isEmpty()) return null;
         NativeImage image;
@@ -214,14 +288,22 @@ public final class ReverieShading {
                     // so each level keeps its own brightness on the material's ramp, dark staying dark
                     : Math.max(0.03, Math.min(0.95, 0.03 + 0.78 * lum / 255.0));
             double t = hi > lo ? (double) (lum - lo) / (hi - lo) : 0.5;
-            colour.put(lum, GearShading.colourAt(bases, q, t, soft));
+            colour.put(lum, GearShading.colourAt(bases, q, t, false));
         }
         for (int y = 0; y < h; y++) {
             for (int x = 0; x < w; x++) {
                 int p = image.getPixelRGBA(x, y);
                 int a = p >>> 24;
                 if (a == 0) continue;
-                int c = colour.get(GearShading.luminance(GearBandSource.fromAbgr(p)));
+                int argb = GearBandSource.fromAbgr(p);
+                int c;
+                if (mode == COLOURED && chroma(argb) > 60) {
+                    // a coloured accent: Reverie's tint, multiplied as before
+                    c = (argb >> 16 & 0xFF) * (flat >> 16 & 0xFF) / 255 << 16 | (argb >> 8 & 0xFF) * (flat >> 8 & 0xFF) / 255 << 8
+                            | (argb & 0xFF) * (flat & 0xFF) / 255;
+                } else {
+                    c = colour.get(GearShading.luminance(argb));
+                }
                 image.setPixelRGBA(x, y, a << 24 | (c & 0xFF) << 16 | (c >> 8 & 0xFF) << 8 | (c >> 16 & 0xFF));
             }
         }

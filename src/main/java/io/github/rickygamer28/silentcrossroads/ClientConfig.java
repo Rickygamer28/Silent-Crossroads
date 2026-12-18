@@ -26,7 +26,7 @@ public final class ClientConfig {
             .comment("Shade armor and elytra as worn on players and armor stands (Reverie Gear's armor sets too).")
             .define("shade_worn_armor", true);
     public static final ModConfigSpec.BooleanValue SHADE_PROJECTILES = BUILDER
-            .comment("Shade Silent Gear arrows in flight and the trident's 3D model (held and thrown).")
+            .comment("Shade Silent Gear arrows in flight, the trident's 3D model (held and thrown), and a thrown Reverie Gear Brontes.")
             .define("shade_projectiles", true);
     public static final ModConfigSpec.BooleanValue SHADE_MODELS = BUILDER
             .comment("Shade gear drawn by item models and add-ons' 3D models: Silent Gear's shield and part items, Reverie",

@@ -22,7 +22,8 @@
     "GearTridentProjectileRendererMixin",
     "ReverieWeaponRendererMixin",
     "ReverieGeoArmorMixin",
-    "HumanoidArmorLayerMixin"
+    "HumanoidArmorLayerMixin",
+    "BrontesRendererMixin"
   ],
   "plugin": "io.github.rickygamer28.silentcrossroads.mixinplugin.SilentCrossroadsMixinPlugin"
 }
