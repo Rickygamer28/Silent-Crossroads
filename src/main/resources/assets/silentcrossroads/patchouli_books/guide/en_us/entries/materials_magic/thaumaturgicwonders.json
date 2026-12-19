@@ -6,13 +6,14 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Thaumic Wonders brings 1 Silent Gear material: Disjunction Cloth.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Thaumic Wonders: Disjunction Cloth.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturgicwonders:disjunction_cloth",
+      "item": "tag:silentcrossroads:materials/disjunction_cloth",
       "title": "Disjunction Cloth",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Cure Poison I (grip); Disjunction II (lining)."
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Cure Poison I (grip); Disjunction II (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_disjunction_cloth"
     }
   ],
   "flag": "mod:thaumaturgicwonders"

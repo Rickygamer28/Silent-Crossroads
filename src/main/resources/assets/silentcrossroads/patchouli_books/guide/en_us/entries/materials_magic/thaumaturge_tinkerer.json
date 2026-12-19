@@ -1,82 +1,47 @@
 {
   "name": "Thaumaturge Tinkerer",
-  "icon": "minecraft:experience_bottle",
+  "icon": "thaumaturge_tinkerer:textures/items/sky_pearl.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 176,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Thaumaturge Tinkerer brings 5 Silent Gear materials: Celestial Pearl, Ichor, Ichor Cloth, Ichorcloth Rod and Ichorium.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Thaumaturge Tinkerer: Celestial Pearl, Ichor, Ichor Cloth, Ichorcloth Rod and Ichorium.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge_tinkerer:sky_pearl",
+      "item": "tag:silentcrossroads:materials/celestial_pearl",
       "title": "Celestial Pearl",
       "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Reach III, Wind Rider III (tip); Sky Walker III, Moonlit III (setting).",
-      "flag": "&mod:thaumaturge_tinkerer"
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_celestial_pearl"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturgictinkerer:sky_pearl",
-      "title": "Celestial Pearl",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Reach III, Wind Rider III (tip); Sky Walker III, Moonlit III (setting).",
-      "flag": "&mod:thaumaturgictinkerer"
-    },
-    {
-      "type": "patchouli:spotlight",
-      "item": "thaumaturge_tinkerer:ichor",
+      "item": "tag:silentcrossroads:materials/ichor",
       "title": "Ichor",
       "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Ichor Flow III, Renew III, Bastion III (coating); Sharp III (tip).",
-      "flag": "&mod:thaumaturge_tinkerer"
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ichor"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturgictinkerer:ichor",
-      "title": "Ichor",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Ichor Flow III, Renew III, Bastion III (coating); Sharp III (tip).",
-      "flag": "&mod:thaumaturgictinkerer"
-    },
-    {
-      "type": "patchouli:spotlight",
-      "item": "thaumaturge_tinkerer:ichor_cloth",
+      "item": "tag:silentcrossroads:materials/ichor_cloth",
       "title": "Ichor Cloth",
       "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible III, Ichor Flow III, Unbreakable I (grip); Light III (lining).",
-      "flag": "&mod:thaumaturge_tinkerer"
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ichor_cloth"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturgictinkerer:ichor_cloth",
-      "title": "Ichor Cloth",
-      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible III, Ichor Flow III, Unbreakable I (grip); Light III (lining).",
-      "flag": "&mod:thaumaturgictinkerer"
-    },
-    {
-      "type": "patchouli:spotlight",
-      "item": "thaumaturge_tinkerer:ichorcloth_rod",
+      "item": "tag:silentcrossroads:materials/ichorcloth_rod",
       "title": "Ichorcloth Rod",
       "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Light III, Ichor Flow III, Unbreakable I (handle).",
-      "flag": "&mod:thaumaturge_tinkerer"
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ichorcloth_rod"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturgictinkerer:ichorcloth_rod",
-      "title": "Ichorcloth Rod",
-      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Light III, Ichor Flow III, Unbreakable I (handle).",
-      "flag": "&mod:thaumaturgictinkerer"
-    },
-    {
-      "type": "patchouli:spotlight",
-      "item": "thaumaturge_tinkerer:ichor_ingot",
+      "item": "tag:silentcrossroads:materials/ichorium",
       "title": "Ichorium",
       "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3396 durability.$(br)$(metal)$(l)Traits:$() Ichor Flow III, Mighty III, Renew III (head).",
-      "flag": "&mod:thaumaturge_tinkerer"
-    },
-    {
-      "type": "patchouli:spotlight",
-      "item": "thaumaturgictinkerer:ichorium_ingot",
-      "title": "Ichorium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3396 durability.$(br)$(metal)$(l)Traits:$() Ichor Flow III, Mighty III, Renew III (head).",
-      "flag": "&mod:thaumaturgictinkerer"
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ichorium"
     }
   ],
   "flag": "silentcrossroads_tinkerer"

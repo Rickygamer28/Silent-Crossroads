@@ -6,79 +6,91 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Book of Dragons brings 12 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Book of Dragons, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:deadlynadder_scales",
+      "item": "tag:silentcrossroads:materials/deadly_nadder_scale",
       "title": "Deadly Nadder Scales",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Jagged II, Fiery II, Brilliant I (coating)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Jagged II, Fiery II, Brilliant I (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_deadly_nadder_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:fireproof_scalemail",
+      "item": "tag:silentcrossroads:materials/fireproof_scalemail",
       "title": "Fireproof Scalemail",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating, Lining.$(br)$(metal)$(l)Traits:$() Fireproof I, Flame Ward I, Heat-Resistant III (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating, Lining.$(br)$(metal)$(l)Traits:$() Fireproof I, Flame Ward I, Heat-Resistant III (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_fireproof_scalemail"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:gronckle_iron",
+      "item": "tag:silentcrossroads:materials/gronckle_iron",
       "title": "Gronckle Iron",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Gronckle Forged II, Sturdy II, Light II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Gronckle Forged II, Sturdy II, Light II (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_gronckle_iron"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:gronckle_scales",
+      "item": "tag:silentcrossroads:materials/gronckle_scale",
       "title": "Gronckle Scales",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy II, Heat-Resistant II, Hard II (coating)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy II, Heat-Resistant II, Hard II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_gronckle_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:hideouszippleback_scales",
+      "item": "tag:silentcrossroads:materials/hideous_zippleback_scale",
       "title": "Hideous Zippleback Scales",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Venom II, Ignite I (coating)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Venom II, Ignite I (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_hideous_zippleback_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:hobgobbler_scales",
+      "item": "tag:silentcrossroads:materials/hobgobbler_scale",
       "title": "Hobgobbler Scales",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible I (coating)."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible I (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_hobgobbler_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:monstrousnightmare_scales",
+      "item": "tag:silentcrossroads:materials/monstrous_nightmare_scale",
       "title": "Monstrous Nightmare Scales",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flame Ward I, Fiery II, Fireproof I (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flame Ward I, Fiery II, Fireproof I (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_monstrous_nightmare_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:nightfury_scales",
+      "item": "tag:silentcrossroads:materials/night_fury_scale",
       "title": "Night Fury Scales",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Kitty Vision I, Light III, Fiery II (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Kitty Vision I, Light III, Fiery II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_night_fury_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:skrill_scales",
+      "item": "tag:silentcrossroads:materials/skrill_scale",
       "title": "Skrill Scales",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Static Charge III, Accelerate III, Light III (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Static Charge III, Accelerate III, Light III (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_skrill_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:speed_stinger_scales",
+      "item": "tag:silentcrossroads:materials/speed_stinger_scale",
       "title": "Speed Stinger Scales",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Paralytic Venom II, Light II (coating)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Paralytic Venom II, Light II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_speed_stinger_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:terrible_terror_scales",
+      "item": "tag:silentcrossroads:materials/terrible_terror_scale",
       "title": "Terrible Terror Scales",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Light I, Fiery I (coating)."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Light I, Fiery I (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_terrible_terror_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "bookofdragons:whisperingdeath_scales",
+      "item": "tag:silentcrossroads:materials/whispering_death_scale",
       "title": "Whispering Death Scales",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Crushing II, Hard II, Sturdy II (coating)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Crushing II, Hard II, Sturdy II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_whispering_death_scale"
     }
   ],
   "flag": "mod:bookofdragons"

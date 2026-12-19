@@ -6,79 +6,91 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "EvilCraft brings 12 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from EvilCraft, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:corrupted_tear",
+      "item": "tag:silentcrossroads:materials/corrupted_tear",
       "title": "Corrupted Tear",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Heart III, Bastion III, Cursed I (coating); Shade III, Mighty III (setting)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Heart III, Bastion III, Cursed I (coating); Shade III, Mighty III (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_corrupted_tear"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:dark_gem",
+      "item": "tag:c:gems/dark_gem",
       "title": "Dark Gem",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Cursed II, Void Ward I, Withering I (head); Shade I, Lucid I (setting)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Cursed II, Void Ward I, Withering I (head); Shade I, Lucid I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_dark_gem"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:dark_power_gem",
+      "item": "tag:silentcrossroads:materials/dark_power_gem",
       "title": "Dark Power Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1336 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Wicked II, Mighty II (head); Shade II, Lucid II (setting)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1336 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Wicked II, Mighty II (head); Shade II, Lucid II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dark_power_gem"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:dark_spike",
+      "item": "tag:silentcrossroads:materials/dark_spike",
       "title": "Dark Spike",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Wicked II (tip)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Wicked II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dark_spike"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:dark_stick",
+      "item": "tag:silentcrossroads:materials/dark_stick",
       "title": "Dark Stick",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Cursed II, Flexible I, Vengeance Bane I (handle)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Cursed II, Flexible I, Vengeance Bane I (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dark_stick"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:golden_string",
+      "item": "tag:silentcrossroads:materials/golden_string",
       "title": "Golden String",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Brilliant I, Flexible I, Lucky I (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Brilliant I, Flexible I, Lucky I (binding).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_golden_string"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:hardened_blood_shard",
+      "item": "tag:silentcrossroads:materials/hardened_blood_shard",
       "title": "Hardened Blood Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Blood Thirst II, Serrated II (tip); Ward Shell II, Mighty II (setting)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Blood Thirst II, Serrated II (tip); Ward Shell II, Mighty II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_hardened_blood_shard"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:poison_sac",
+      "item": "tag:silentcrossroads:materials/poison_sac",
       "title": "Poison Sac",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I, Venomous I (tip)."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I, Venomous I (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_poison_sac"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:spikey_claws",
+      "item": "tag:silentcrossroads:materials/spikey_claws",
       "title": "Spikey Claws",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Sharp II (tip)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Sharp II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_spikey_claws"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:vengeance_essence",
+      "item": "tag:silentcrossroads:materials/vengeance_essence",
       "title": "Vengeance Essence",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Vengeance Bane II, Wicked II (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Vengeance Bane II, Wicked II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_vengeance_essence"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:werewolf_bone",
+      "item": "tag:silentcrossroads:materials/werewolf_bone",
       "title": "Werewolf Bone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Lunar Fury II, Flexible II, Jagged I (handle)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Lunar Fury II, Flexible II, Jagged I (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_werewolf_bone"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "evilcraft:werewolf_fur",
+      "item": "tag:silentcrossroads:materials/werewolf_fur",
       "title": "Werewolf Fur",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Jagged II, Flexible II, Lunar Fury II (grip); Moonwalker II, Beastmaster II (lining)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Jagged II, Flexible II, Lunar Fury II (grip); Moonwalker II, Beastmaster II (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_werewolf_fur"
     }
   ],
   "flag": "mod:evilcraft"

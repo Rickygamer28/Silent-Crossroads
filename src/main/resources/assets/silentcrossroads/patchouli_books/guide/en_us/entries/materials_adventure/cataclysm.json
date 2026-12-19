@@ -6,121 +6,140 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "L_Ender's Cataclysm brings 19 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from L_Ender's Cataclysm, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:amethyst_crab_shell",
+      "item": "tag:silentcrossroads:materials/amethyst_crab_shell",
       "title": "Amethyst Crab Shell",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Refractive I, Bastion II, Aquatic II (coating)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Refractive I, Bastion II, Aquatic II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_amethyst_crab_shell"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:ancient_metal_ingot",
+      "item": "tag:c:ingots/ancient_metal",
       "title": "Ancient Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard II, Bastion II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard II, Bastion II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_ancient_metal"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:black_steel_ingot",
+      "item": "tag:c:ingots/black_steel",
       "title": "Black Steel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_black_steel"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:blazing_bone",
+      "item": "tag:silentcrossroads:materials/blazing_bone",
       "title": "Blazing Bone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Fireproof I, Heat-Resistant III, Flexible III (handle)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Fireproof I, Heat-Resistant III, Flexible III (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_blazing_bone"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:chitin_claw",
+      "item": "tag:silentcrossroads:materials/chitin_claw",
       "title": "Chitin Claw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Sharp II (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Sharp II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_chitin_claw"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:crystallized_coral_fragments",
+      "item": "tag:silentcrossroads:materials/crystallized_coral",
       "title": "Crystallized Coral",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic II, Sturdy II, Lustrous II (coating)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic II, Sturdy II, Lustrous II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_crystallized_coral"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:cursium_ingot",
+      "item": "tag:c:ingots/cursium",
       "title": "Cursium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_cursium"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:dying_ember",
+      "item": "tag:silentcrossroads:materials/dying_ember",
       "title": "Dying Ember",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Magma Heart III (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Magma Heart III (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dying_ember"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:enderite_ingot",
+      "item": "tag:c:ingots/enderite",
       "title": "Enderite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Accelerate III, Reach III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Accelerate III, Reach III (head).",
+      "flag": "silentcrossroads_tag_c_ingots_enderite"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:essence_of_the_storm",
+      "item": "tag:silentcrossroads:materials/essence_of_the_storm",
       "title": "Essence of the Storm",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Stormcaller III, Insulated III, Light III (coating)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Stormcaller III, Insulated III, Light III (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_essence_of_the_storm"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:ignitium_ingot",
+      "item": "tag:c:ingots/ignitium",
       "title": "Ignitium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Flame Ward I (coating)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Flame Ward I (coating).",
+      "flag": "silentcrossroads_tag_c_ingots_ignitium"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:koboleton_bone",
+      "item": "tag:silentcrossroads:materials/koboleton_bone",
       "title": "Koboleton Bone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Holy I, Grave Bane II (handle)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Holy I, Grave Bane II (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_koboleton_bone"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:lacrima",
+      "item": "tag:silentcrossroads:materials/lacrima",
       "title": "Lacrima",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Tidal II, Swift Swim II (setting)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Tidal II, Swift Swim II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_lacrima"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:lava_power_cell",
+      "item": "tag:silentcrossroads:materials/lava_power_cell",
       "title": "Lava Power Cell",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Overclocked III, Fiery Forge III (setting)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Overclocked III, Fiery Forge III (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_lava_power_cell"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:lionfish_spike",
+      "item": "tag:silentcrossroads:materials/lionfish_spike",
       "title": "Lionfish Spike",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I, Aquatic I (tip)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I, Aquatic I (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_lionfish_spike"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:monstrous_horn",
+      "item": "tag:silentcrossroads:materials/monsterous_horn",
       "title": "Monstrous Horn",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Hard III, Knockback III, Bastion III (coating)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Hard III, Knockback III, Bastion III (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_monsterous_horn"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:void_core",
+      "item": "tag:silentcrossroads:materials/void_core",
       "title": "Void Core",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Rift I, Void Ward I, Void Heart III (coating); Shade III, Steadfast I (setting)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Rift I, Void Ward I, Void Heart III (coating); Shade III, Steadfast I (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_void_core"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:void_jaw",
+      "item": "tag:silentcrossroads:materials/void_jaw",
       "title": "Void Jaw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Void Edge II, Jagged II, Void Ward I (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Void Edge II, Jagged II, Void Ward I (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_void_jaw"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "cataclysm:witherite_ingot",
+      "item": "tag:c:ingots/witherite",
       "title": "Witherite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Heavy I, Withering III, Bastion III (coating)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Heavy I, Withering III, Bastion III (coating).",
+      "flag": "silentcrossroads_tag_c_ingots_witherite"
     }
   ],
   "flag": "mod:cataclysm"

@@ -254,12 +254,19 @@ def paged(title, lines, per_page=None, intro=None):
     return [page]
 
 
+GUIDE_TAGS = set()
+
+
+def tag_flag(tag):
+    """The config flag compat/PatchouliFlags.java sets when an item tag has items."""
+    return "silentcrossroads_tag_" + tag.replace(":", "_").replace("/", "_")
+
+
 # ---------------------------------------------------------------- Materials by Mod
 
 def material_entries():
     sys.path.insert(0, os.path.dirname(__file__))
     from mod_names import MOD_NAMES, SECTIONS
-    from mod_aliases import ALIASES
     index = json.load(open(os.path.join(os.path.dirname(__file__), "material_index.json")))
     by_mod = {}
     for mid, info in index.items():
@@ -272,25 +279,19 @@ def material_entries():
         cat = MATERIAL_SECTIONS[section_of.get(mod, "Creatures, nature and vanilla")][0]
         mod_name = MOD_NAMES.get(mod, mod)
         names = [name_of(m) for m in mids]
-        intro = (f"{mod_name} brings {len(mids)} Silent Gear material{'s' if len(mids) > 1 else ''}"
+        intro = (f"Silent Gear materials from {mod_name}"
                  + (f": {listed(names)}." if len(mids) <= 5 else ", one per page.")
                  + "$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent "
                    "Gear's own book has every stat.")
         pages = [{"type": "patchouli:text", "text": intro}]
         icon = next((index[m]["item"] for m in mids if safe_icon(index[m]["item"], "") != ""), index[mids[0]]["item"])
         for mid in mids:
-            page = {"type": "patchouli:spotlight", "item": index[mid]["item"], "title": name_of(mid),
-                    "text": material_card(mid)}
-            if mod in ALIASES:
-                # one page for each of the two mods, with that mod's item (tools/mod_aliases.py)
-                other, _flag, paths = ALIASES[mod]
-                ns, path = page["item"].split(":", 1)
-                pages.append({**page, "flag": f"&mod:{mod}"})
-                if ns == mod and path in paths:
-                    pages.append({**page, "item": f"{other}:{paths[path]}", "flag": f"&mod:{other}"})
-                icon = "minecraft:experience_bottle"
-            else:
-                pages.append(page)
+            # the material's own tag, not one item: an item missing from the game would stop the whole book
+            # loading, and the page only shows when the tag has items (compat/PatchouliFlags.java)
+            tag = material_json(mid)["crafting"]["ingredient"]["tag"]
+            GUIDE_TAGS.add(tag)
+            pages.append({"type": "patchouli:spotlight", "item": f"tag:{tag}", "title": name_of(mid),
+                          "text": material_card(mid), "flag": tag_flag(tag)})
         flag = None if mod == "minecraft" else f"mod:{mod}"
         out[f"{cat}/{mod}"] = (mod_name, icon, flag, pages)
     return out
@@ -663,12 +664,12 @@ def book():
     if os.path.isdir(out):
         shutil.rmtree(out)
     write(f"data/{NS}/patchouli_books/guide/book.json", {
-        "name": "Silent Crossroads Guide",
-        "subtitle": "A smith's ledger",
-        "landing_text": "Forge notes for $(l)Silent Gear$(): the materials your pack brings, Crossroads alloys and their set "
-                        "bonuses, the Foundry, the Gear Forge, add-on gear and the drill.$(br2)Only what your pack has "
-                        f"shows up. New here? Start with $(l:{NS}:basics/overview)Silent Crossroads$(/l).",
-        "version": 2, "use_resource_pack": True, "show_progress": True, "i18n": False,
+        # short enough for the nameplate; Patchouli shows "Nth Edition" instead of the subtitle when version > 0
+        "name": "Crossroads Guide",
+        "subtitle": "Silent Crossroads",
+        "landing_text": "Forge notes for $(l)Silent Gear$(): your pack's materials, Crossroads alloys, set bonuses, "
+                        f"the Foundry and more.$(br2)New here? Start with $(l:{NS}:basics/overview)Getting Started$(/l).",
+        "version": 0, "use_resource_pack": True, "show_progress": True, "i18n": False,
         # the look: tools/guide_theme.py draws the textures
         "model": f"{NS}:guide_book",
         "book_texture": f"{NS}:textures/gui/guide_book.png",
@@ -695,6 +696,8 @@ def book():
         if lock:
             entry["advancement"] = lock[0]
         write(f"assets/{NS}/patchouli_books/guide/en_us/entries/{path}.json", entry)
+    # the item tags whose pages show only when they have items (compat/PatchouliFlags.java reads this)
+    write(f"assets/{NS}/guide_tags.json", sorted(GUIDE_TAGS))
     # the gear preview page: a row of real gear made from one material, drawn by the game (client/GuideGearPreview)
     write(f"assets/{NS}/patchouli_books/guide/en_us/templates/gear_preview.json", {"components": [
         {"type": "patchouli:custom", "class": f"io.github.rickygamer28.{NS}.client.GuideGearPreview",

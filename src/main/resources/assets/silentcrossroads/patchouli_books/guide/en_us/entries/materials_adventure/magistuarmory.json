@@ -6,13 +6,14 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Epic Knights brings 1 Silent Gear material: Steel Chainmail.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Epic Knights: Steel Chainmail.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "magistuarmory:steel_chainmail",
+      "item": "tag:silentcrossroads:materials/steel_chainmail",
       "title": "Steel Chainmail",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Chainmail II (lining)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Chainmail II (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_steel_chainmail"
     }
   ],
   "flag": "mod:magistuarmory"

@@ -525,7 +525,7 @@ A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything 
 
 ### Guide and advancements
 
-With **Patchouli** installed, craft a book with an iron ingot to get the **Silent Crossroads Guide** (it's also in the creative tab). It covers:
+With **Patchouli** installed, craft a book with an iron ingot to get the **Crossroads Guide** (it's also in the creative tab). It covers:
 
 - **Getting Started:** what the mod adds, what's new, gear shading, energy traits and settings.
 - **Materials by Mod:** every material, grouped into magic, tech, adventure, ore and creature mods, one entry per mod and one page per material: the item, the parts it makes, its head stats and its main traits.

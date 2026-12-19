@@ -6,97 +6,112 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Botania brings 15 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Botania, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:dragonstone",
+      "item": "tag:c:gems/dragonstone",
       "title": "Dragonstone",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2000 durability.$(br)$(metal)$(l)Traits:$() Mana Mend III, Brilliant I, Refractive I (head)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2000 durability.$(br)$(metal)$(l)Traits:$() Mana Mend III, Brilliant I, Refractive I (head).",
+      "flag": "silentcrossroads_tag_c_gems_dragonstone"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:dreamwood_twig",
+      "item": "tag:silentcrossroads:materials/dreamwood_twig",
       "title": "Dreamwood Twig",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Mana Mend II, Flexible II, Light II (handle)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Mana Mend II, Flexible II, Light II (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dreamwood_twig"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:elementium_ingot",
+      "item": "tag:c:ingots/elementium",
       "title": "Elementium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Pixie's Grace II, Light II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Pixie's Grace II, Light II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_elementium"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:life_essence",
+      "item": "tag:silentcrossroads:materials/gaia_spirit",
       "title": "Gaia Spirit",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Gaia's Bane III, Mighty III (tip); Ward Shell III (setting)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Gaia's Bane III, Mighty III (tip); Ward Shell III (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_gaia_spirit"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:gaia_ingot",
+      "item": "tag:c:ingots/gaia",
       "title": "Gaia Spirit Ingot",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Second Wind I, Mana Mend III, Gaia's Bane III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Second Wind I, Mana Mend III, Gaia's Bane III (head).",
+      "flag": "silentcrossroads_tag_c_ingots_gaia"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:livingwood_twig",
+      "item": "tag:silentcrossroads:materials/livingwood_twig",
       "title": "Livingwood Twig",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Organic I, Flexible I, Mana Mend I (handle)."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Organic I, Flexible I, Mana Mend I (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_livingwood_twig"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:mana_diamond",
+      "item": "tag:c:gems/mana_diamond",
       "title": "Mana Diamond",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1664 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Lustrous II, Brilliant I (head); Ward Shell II, Lucky II (setting)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1664 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Lustrous II, Brilliant I (head); Ward Shell II, Lucky II (setting).",
+      "flag": "silentcrossroads_tag_c_gems_mana_diamond"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:mana_pearl",
+      "item": "tag:silentcrossroads:materials/mana_pearl",
       "title": "Mana Pearl",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Mana Mend II, Lustrous II (tip); Lucky II, Ambrosial II (setting)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Mana Mend II, Lustrous II (tip); Lucky II, Ambrosial II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_mana_pearl"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:mana_string",
+      "item": "tag:silentcrossroads:materials/mana_string",
       "title": "Mana String",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Mana Mend I, Flexible I (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Mana Mend I, Flexible I (binding).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_mana_string"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:manasteel_ingot",
+      "item": "tag:c:ingots/manasteel",
       "title": "Manasteel",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 300 durability.$(br)$(metal)$(l)Traits:$() Mana Mend I, Malleable I, Lustrous I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 300 durability.$(br)$(metal)$(l)Traits:$() Mana Mend I, Malleable I, Lustrous I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_manasteel"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:manaweave_cloth",
+      "item": "tag:silentcrossroads:materials/manaweave_cloth",
       "title": "Manaweave Cloth",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Mana Mend II, Flexible II (grip); Chant Ward II (lining)."
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Mana Mend II, Flexible II (grip); Chant Ward II (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_manaweave_cloth"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:pixie_dust",
+      "item": "tag:silentcrossroads:materials/pixie_dust",
       "title": "Pixie Dust",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Pixie's Grace II, Lucky II (coating); Moonlit II (setting)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Pixie's Grace II, Lucky II (coating); Moonlit II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_pixie_dust"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:red_string",
+      "item": "tag:silentcrossroads:materials/red_string",
       "title": "Red String",
-      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Reach II (binding)."
+      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Reach II (binding).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_red_string"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:spell_cloth",
+      "item": "tag:silentcrossroads:materials/spell_cloth",
       "title": "Spellbinding Cloth",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Enchanted Weave II (binding); Chant Ward II (lining)."
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Enchanted Weave II (binding); Chant Ward II (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_spell_cloth"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "botania:terrasteel_ingot",
+      "item": "tag:c:ingots/terrasteel",
       "title": "Terrasteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3227 durability.$(br)$(metal)$(l)Traits:$() Mana Mend III, Renew III, Mighty III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3227 durability.$(br)$(metal)$(l)Traits:$() Mana Mend III, Renew III, Mighty III (head).",
+      "flag": "silentcrossroads_tag_c_ingots_terrasteel"
     }
   ],
   "flag": "mod:botania"

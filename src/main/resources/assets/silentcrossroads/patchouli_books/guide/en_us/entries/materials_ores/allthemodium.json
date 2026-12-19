@@ -6,49 +6,56 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Allthemodium brings 7 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Allthemodium, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "allthemodium:allthemodium_ingot",
+      "item": "tag:c:ingots/allthemodium",
       "title": "Allthemodium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Brilliant I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Brilliant I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_allthemodium"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "allthemodium:piglich_heart",
+      "item": "tag:silentcrossroads:materials/piglich_heart",
       "title": "Piglich Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Piglich's Greed III, Worldbreaker III, Mighty IV (coating); Harbinger's Bane III (setting)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Piglich's Greed III, Worldbreaker III, Mighty IV (coating); Harbinger's Bane III (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_piglich_heart"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "allthemodium:unobtainium_ingot",
+      "item": "tag:c:ingots/unobtainium",
       "title": "Unobtainium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_unobtainium"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "allthemodium:unobtainium_allthemodium_alloy_ingot",
+      "item": "tag:c:ingots/unobtainium_allthemodium_alloy",
       "title": "Unobtainium-Allthemodium Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_unobtainium_allthemodium_alloy"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "allthemodium:unobtainium_vibranium_alloy_ingot",
+      "item": "tag:c:ingots/unobtainium_vibranium_alloy",
       "title": "Unobtainium-Vibranium Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_unobtainium_vibranium_alloy"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "allthemodium:vibranium_ingot",
+      "item": "tag:c:ingots/vibranium",
       "title": "Vibranium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_vibranium"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "allthemodium:vibranium_allthemodium_alloy_ingot",
+      "item": "tag:c:ingots/vibranium_allthemodium_alloy",
       "title": "Vibranium-Allthemodium Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_vibranium_allthemodium_alloy"
     }
   ],
   "flag": "mod:allthemodium"

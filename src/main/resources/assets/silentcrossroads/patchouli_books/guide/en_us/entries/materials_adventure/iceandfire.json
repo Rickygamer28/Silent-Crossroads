@@ -6,181 +6,210 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Ice and Fire brings 29 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Ice and Fire, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:amphithere_feather",
+      "item": "tag:silentcrossroads:materials/amphithere_feather",
       "title": "Amphithere Feather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Wind Rider I (fletching)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Wind Rider I (fletching).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_amphithere_feather"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:cockatrice_eye",
+      "item": "tag:silentcrossroads:materials/cockatrice_eye",
       "title": "Cockatrice Eye",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Petrify II, Jagged II (tip); Kitty Vision I, Steadfast I (setting)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Petrify II, Jagged II (tip); Kitty Vision I, Steadfast I (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_cockatrice_eye"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:cyclops_eye",
+      "item": "tag:silentcrossroads:materials/cyclops_eye",
       "title": "Cyclops Eye",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Dread III, Sharp III (tip); Farsight III, Lucid III (setting)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Dread III, Sharp III (tip); Farsight III, Lucid III (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_cyclops_eye"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:deathworm_chitin_yellow",
+      "item": "tag:silentcrossroads:materials/deathworm_chitin",
       "title": "Deathworm Chitin",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy II, Heat-Resistant II, Burrower II (coating)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy II, Heat-Resistant II, Burrower II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_deathworm_chitin"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:dragonbone",
+      "item": "tag:silentcrossroads:materials/dragonbone",
       "title": "Dragon Bone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible III, Sturdy III, Hard III (handle)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible III, Sturdy III, Hard III (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dragonbone"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:dragon_horn",
+      "item": "tag:silentcrossroads:materials/dragon_horn",
       "title": "Dragon Horn",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp III, Jagged III, Armor Breaker III (tip)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp III, Jagged III, Armor Breaker III (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dragon_horn"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:dread_shard",
+      "item": "tag:silentcrossroads:materials/dread_shard",
       "title": "Dread Shard",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Dread III, Cursed I, Jagged III (tip)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Dread III, Cursed I, Jagged III (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dread_shard"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:fire_dragon_heart",
+      "item": "tag:silentcrossroads:materials/fire_dragon_heart",
       "title": "Fire Dragon Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Magma Heart III, Fiery II (coating)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Magma Heart III, Fiery II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_fire_dragon_heart"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:dragonscales_red",
+      "item": "tag:iceandfire:scales/dragon/fire",
       "title": "Fire Dragon Scales",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flame Ward I, Heat-Resistant III, Bastion III (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flame Ward I, Heat-Resistant III, Bastion III (coating).",
+      "flag": "silentcrossroads_tag_iceandfire_scales_dragon_fire"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:dragonsteel_fire_ingot",
+      "item": "tag:c:ingots/dragonsteel_fire",
       "title": "Fire Dragonsteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Fire III, Dragonfire Plate I, Fiery II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Fire III, Dragonfire Plate I, Fiery II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_dragonsteel_fire"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:ghost_ingot",
+      "item": "tag:c:ingots/ghost",
       "title": "Ghost Ingot",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Light III, Void Ward I, Moonwalker III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Light III, Void Ward I, Moonwalker III (head).",
+      "flag": "silentcrossroads_tag_c_ingots_ghost"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:hippogryph_talon",
+      "item": "tag:silentcrossroads:materials/hippogryph_talon",
       "title": "Hippogryph Talon",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Jagged II, Ambush II (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Jagged II, Ambush II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_hippogryph_talon"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:hydra_fang",
+      "item": "tag:silentcrossroads:materials/hydra_fang",
       "title": "Hydra Fang",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom III, Jagged III, Sharp III (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom III, Jagged III, Sharp III (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_hydra_fang"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:hydra_heart",
+      "item": "tag:silentcrossroads:materials/hydra_heart",
       "title": "Hydra Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Disjunction III, Bastion III (coating)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Disjunction III, Bastion III (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_hydra_heart"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:ice_dragon_heart",
+      "item": "tag:silentcrossroads:materials/ice_dragon_heart",
       "title": "Ice Dragon Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Frostproof III, Chilled IV (coating); Steadfast I (setting)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Frostproof III, Chilled IV (coating); Steadfast I (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ice_dragon_heart"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:dragonscales_blue",
+      "item": "tag:iceandfire:scales/dragon/ice",
       "title": "Ice Dragon Scales",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Snow Walker I, Bastion III, Chilled III (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Snow Walker I, Bastion III, Chilled III (coating).",
+      "flag": "silentcrossroads_tag_iceandfire_scales_dragon_ice"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:dragonsteel_ice_ingot",
+      "item": "tag:c:ingots/dragonsteel_ice",
       "title": "Ice Dragonsteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Ice III, Frost Plate I, Chilled IV (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Ice III, Frost Plate I, Chilled IV (head).",
+      "flag": "silentcrossroads_tag_c_ingots_dragonsteel_ice"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:lightning_dragon_heart",
+      "item": "tag:silentcrossroads:materials/lightning_dragon_heart",
       "title": "Lightning Dragon Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Stormcaller III, Insulated III (coating); Frenzy III (setting)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Stormcaller III, Insulated III (coating); Frenzy III (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_lightning_dragon_heart"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:dragonscales_electric",
+      "item": "tag:iceandfire:scales/dragon/lightning",
       "title": "Lightning Dragon Scales",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion III, Light III, Static Shock III (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion III, Light III, Static Shock III (coating).",
+      "flag": "silentcrossroads_tag_iceandfire_scales_dragon_lightning"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:dragonsteel_lightning_ingot",
+      "item": "tag:c:ingots/dragonsteel_lightning",
       "title": "Lightning Dragonsteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Lightning III, Storm Plate I, Accelerate IV (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Lightning III, Storm Plate I, Accelerate IV (head).",
+      "flag": "silentcrossroads_tag_c_ingots_dragonsteel_lightning"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:pixie_wings",
+      "item": "tag:silentcrossroads:materials/pixie_wings",
       "title": "Pixie Wings",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_pixie_wings"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:sea_serpent_fang",
+      "item": "tag:silentcrossroads:materials/sea_serpent_fang",
       "title": "Sea Serpent Fang",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Serpent Skin II, Aquatic II, Jagged II (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Serpent Skin II, Aquatic II, Jagged II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_sea_serpent_fang"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:sea_serpent_scales_blue",
+      "item": "tag:silentcrossroads:materials/sea_serpent_scale",
       "title": "Sea Serpent Scale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Swift Swim II, Aquatic II, Turtle I (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Swift Swim II, Aquatic II, Turtle I (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_sea_serpent_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:shiny_scales",
+      "item": "tag:silentcrossroads:materials/shiny_scale",
       "title": "Shiny Scale",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Mirrored I, Aquatic II, Brilliant I (coating)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Mirrored I, Aquatic II, Brilliant I (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_shiny_scale"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:siren_tear",
+      "item": "tag:silentcrossroads:materials/siren_tear",
       "title": "Siren Tear",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Siren Ward II, Tidal II, Swift Swim II (setting)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Siren Ward II, Tidal II, Swift Swim II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_siren_tear"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:stymphalian_bird_feather",
+      "item": "tag:silentcrossroads:materials/stymphalian_feather",
       "title": "Stymphalian Feather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Flock Strike I (fletching)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Flock Strike I (fletching).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_stymphalian_feather"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:troll_leather_forest",
+      "item": "tag:silentcrossroads:materials/troll_leather",
       "title": "Troll Leather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Hard II (grip); Sturdy II, Bastion II, Troll Hide II (lining)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Hard II (grip); Sturdy II, Bastion II, Troll Hide II (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_troll_leather"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:troll_tusk",
+      "item": "tag:silentcrossroads:materials/troll_tusk",
       "title": "Troll Tusk",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Heavy Blow II, Sharp II (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Heavy Blow II, Sharp II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_troll_tusk"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "iceandfire:witherbone",
+      "item": "tag:silentcrossroads:materials/witherbone",
       "title": "Witherbone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Withering II, Cure Wither I, Flexible II (handle)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Withering II, Cure Wither I, Flexible II (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_witherbone"
     }
   ],
   "flag": "mod:iceandfire"

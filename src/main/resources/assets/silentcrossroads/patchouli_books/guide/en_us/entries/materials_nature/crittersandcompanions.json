@@ -6,25 +6,28 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Critters and Companions brings 3 Silent Gear materials: Dragonfly Wing, Pearl and Silk.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Critters and Companions: Dragonfly Wing, Pearl and Silk.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "crittersandcompanions:dragonfly_wing",
+      "item": "tag:silentcrossroads:materials/dragonfly_wing",
       "title": "Dragonfly Wing",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dragonfly_wing"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "crittersandcompanions:pearl",
+      "item": "tag:silentcrossroads:materials/critter_pearl",
       "title": "Pearl",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Tidal II, Swift Swim II (setting)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Tidal II, Swift Swim II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_critter_pearl"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "crittersandcompanions:silk",
+      "item": "tag:silentcrossroads:materials/silk",
       "title": "Silk",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Silken I (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Silken I (binding).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_silk"
     }
   ],
   "flag": "mod:crittersandcompanions"

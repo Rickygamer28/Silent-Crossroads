@@ -450,28 +450,28 @@ def filler_texture():
 
 
 def item_texture():
-    """The guide in your hand: a steel-bound ledger with a copper crossroads on the cover."""
+    """The guide in your hand: a steel-bound book with page edges, copper corners and a small copper seal."""
     rows = ["                ",
-            "   oooooooooo   ",
-            "  oSssssssssSo  ",
-            "  oSsCsssssCSoP ",
-            "  oSssCsssCsSoP ",
-            "  oSsssCsCssSoP ",
-            "  oSssssmsssSoP ",
-            "  oSsssCsCssSoP ",
-            "  oSssCsssCsSoP ",
-            "  oSsCsssssCSoP ",
-            "  oSssssssssSoP ",
-            "  oSRRRRRRRRSoP ",
-            "  oooooooooooPP ",
-            "   PPPPPPPPPPP  ",
-            "                ",
+            "  oooooooooo    ",
+            " oHSsssssssCo   ",
+            " oHSsssssssSoP  ",
+            " oHSsssssssSoPP ",
+            " oHSssscsssSoPP ",
+            " oHSsscMcssSoPP ",
+            " oHSscMmMcsSoPP ",
+            " oHSsscMcssSoPP ",
+            " oHSssscsssSoPP ",
+            " oHSsssssssSoPP ",
+            " oHSsssssssSoPP ",
+            " oHCSSSSSSSCoPP ",
+            "  ooooooooooPPp ",
+            "    PPPPPPPPPp  ",
             "                "]
-    pal = {"o": STEEL[0], "S": STEEL[2], "s": STEEL[4], "C": COPPER[4], "m": COPPER[6], "R": COPPER[2],
-           "P": (226, 214, 190)}
+    pal = {"o": STEEL[0], "H": STEEL[2], "S": STEEL[3], "s": STEEL[4], "C": COPPER[4], "c": COPPER[2],
+           "M": COPPER[4], "m": COPPER[6], "P": (232, 222, 198), "p": (176, 160, 130)}
     cv = Canvas(16, 16)
     cv.sprite(0, 0, rows, pal)
-    for y in range(3, 11):
+    for y in range(3, 12):  # a highlight down the cover
         cv.put(4, y, STEEL[5])
     return cv.im
 

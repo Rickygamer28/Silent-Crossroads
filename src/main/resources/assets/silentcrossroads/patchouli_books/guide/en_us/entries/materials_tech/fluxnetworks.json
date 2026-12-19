@@ -6,13 +6,14 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Flux Networks brings 1 Silent Gear material: Flux Dust.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Flux Networks: Flux Dust.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "fluxnetworks:flux_dust",
+      "item": "tag:silentcrossroads:materials/flux_dust",
       "title": "Flux Dust",
-      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Accelerate II, Static Charge II (tip)."
+      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Accelerate II, Static Charge II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_flux_dust"
     }
   ],
   "flag": "mod:fluxnetworks"

@@ -6,31 +6,35 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Apotheosis brings 4 Silent Gear materials: Gem Dust, Godforged Pearl, Luminous Crystal and Timeworn Fabric.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Apotheosis: Gem Dust, Godforged Pearl, Luminous Crystal and Timeworn Fabric.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "apotheosis:gem_dust",
+      "item": "tag:silentcrossroads:materials/gem_dust",
       "title": "Gem Dust",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Keen Edge II, Lucky II (setting)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Keen Edge II, Lucky II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_gem_dust"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "apotheosis:godforged_pearl",
+      "item": "tag:silentcrossroads:materials/godforged_pearl",
       "title": "Godforged Pearl",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Keen Edge IV, Armor Shredder IV, Vampiric IV (tip); Mighty IV (setting)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Keen Edge IV, Armor Shredder IV, Vampiric IV (tip); Mighty IV (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_godforged_pearl"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "apotheosis:luminous_crystal_shard",
+      "item": "tag:c:gems/luminous_crystal",
       "title": "Luminous Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Lucky II, Experience Mend II (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Lucky II, Experience Mend II (head).",
+      "flag": "silentcrossroads_tag_c_gems_luminous_crystal"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "apotheosis:timeworn_fabric",
+      "item": "tag:silentcrossroads:materials/timeworn_fabric",
       "title": "Timeworn Fabric",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Keen Edge II, Flexible II, Lucky Strike II (grip); Evasive II (lining)."
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Keen Edge II, Flexible II, Lucky Strike II (grip); Evasive II (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_timeworn_fabric"
     }
   ],
   "flag": "mod:apotheosis"

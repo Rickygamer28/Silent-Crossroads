@@ -1,8 +1,8 @@
 {
-  "name": "Silent Crossroads Guide",
-  "subtitle": "A smith's ledger",
-  "landing_text": "Forge notes for $(l)Silent Gear$(): the materials your pack brings, Crossroads alloys and their set bonuses, the Foundry, the Gear Forge, add-on gear and the drill.$(br2)Only what your pack has shows up. New here? Start with $(l:silentcrossroads:basics/overview)Silent Crossroads$(/l).",
-  "version": 2,
+  "name": "Crossroads Guide",
+  "subtitle": "Silent Crossroads",
+  "landing_text": "Forge notes for $(l)Silent Gear$(): your pack's materials, Crossroads alloys, set bonuses, the Foundry and more.$(br2)New here? Start with $(l:silentcrossroads:basics/overview)Getting Started$(/l).",
+  "version": 0,
   "use_resource_pack": true,
   "show_progress": true,
   "i18n": false,

@@ -6,37 +6,42 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Mowzie's Mobs brings 5 Silent Gear materials: Bluff Rod, Elokosa Paw, Ice Crystal, Luminous Jelly and Naga Fang.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Mowzie's Mobs: Bluff Rod, Elokosa Paw, Ice Crystal, Luminous Jelly and Naga Fang.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "mowziesmobs:bluff_rod",
+      "item": "tag:silentcrossroads:materials/bluff_rod",
       "title": "Bluff Rod",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Sturdy II (handle)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Sturdy II (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_bluff_rod"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "mowziesmobs:elokosa_paw",
+      "item": "tag:silentcrossroads:materials/elokosa_paw",
       "title": "Elokosa Paw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Elokosa Hunt II, Jagged II, Lunar Fury II (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Elokosa Hunt II, Jagged II, Lunar Fury II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_elokosa_paw"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "mowziesmobs:ice_crystal",
+      "item": "tag:silentcrossroads:materials/ice_crystal",
       "title": "Ice Crystal",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Frostmaw's Wrath III, Deep Freeze III, Chilled III (tip)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Frostmaw's Wrath III, Deep Freeze III, Chilled III (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ice_crystal"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "mowziesmobs:glowing_jelly",
+      "item": "tag:silentcrossroads:materials/luminous_jelly",
       "title": "Luminous Jelly",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Bioluminescent II, Flexible II, Fluorescent II (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Bioluminescent II, Flexible II, Fluorescent II (binding).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_luminous_jelly"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "mowziesmobs:naga_fang",
+      "item": "tag:silentcrossroads:materials/naga_fang",
       "title": "Naga Fang",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Venom I, Naga Venom II (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Venom I, Naga Venom II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_naga_fang"
     }
   ],
   "flag": "mod:mowziesmobs"

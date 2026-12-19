@@ -6,91 +6,105 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Thaumaturge brings 14 Silent Gear materials, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Thaumaturge, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:crystal_aer",
+      "item": "tag:silentcrossroads:materials/aer_vis_crystal",
       "title": "Aer Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aer II, Moonwalker II (coating)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aer II, Moonwalker II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_aer_vis_crystal"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:amber",
+      "item": "tag:c:gems/amber",
       "title": "Amber",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Stone tier, 180 durability.$(br)$(metal)$(l)Traits:$() Organic I, Light I, Ordo Seal I (head); Lucky I (setting)."
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Stone tier, 180 durability.$(br)$(metal)$(l)Traits:$() Organic I, Light I, Ordo Seal I (head); Lucky I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_amber"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:crystal_aqua",
+      "item": "tag:silentcrossroads:materials/aqua_vis_crystal",
       "title": "Aqua Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aqua II, Swift Swim II (coating)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aqua II, Swift Swim II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_aqua_vis_crystal"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:crystal_ignis",
+      "item": "tag:silentcrossroads:materials/ignis_vis_crystal",
       "title": "Ignis Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Ignis II, Flame Ward I (coating)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Ignis II, Flame Ward I (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ignis_vis_crystal"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:crystal_ordo",
+      "item": "tag:silentcrossroads:materials/ordo_vis_crystal",
       "title": "Ordo Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Ordo II, Bastion II (coating)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Ordo II, Bastion II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ordo_vis_crystal"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:crystal_perditio",
+      "item": "tag:silentcrossroads:materials/perditio_vis_crystal",
       "title": "Perditio Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Perditio II, Withering II (coating)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Perditio II, Withering II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_perditio_vis_crystal"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:primordial_pearl",
+      "item": "tag:c:gems/primordial_pearl",
       "title": "Primordial Pearl",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Lucky IV (head)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Lucky IV (head).",
+      "flag": "silentcrossroads_tag_c_gems_primordial_pearl"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:quicksilver",
+      "item": "tag:c:gems/quicksilver",
       "title": "Quicksilver",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Light I, Lustrous I (head); Swiftness I, Reach I (setting)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Light I, Lustrous I (head); Swiftness I, Reach I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_quicksilver"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:taint_fibre",
+      "item": "tag:silentcrossroads:materials/taint_fibre",
       "title": "Taint Fibre",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Cursed II, Flexible I, Tainted I (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Cursed II, Flexible I, Tainted I (binding).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_taint_fibre"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:crystal_terra",
+      "item": "tag:silentcrossroads:materials/terra_vis_crystal",
       "title": "Terra Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Terra II, Sturdy II (coating)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Terra II, Sturdy II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_terra_vis_crystal"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:fabric",
+      "item": "tag:silentcrossroads:materials/thaumic_fabric",
       "title": "Thaumic Fabric",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Light I, Vis Weave I (lining)."
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Light I, Vis Weave I (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_thaumic_fabric"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:ingot_thaumium",
+      "item": "tag:c:ingots/thaumium",
       "title": "Thaumium",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 500 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Renew I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 500 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Renew I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_thaumium"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:crystal_vitium",
+      "item": "tag:silentcrossroads:materials/vitium_vis_crystal",
       "title": "Vitium Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Vitium II, Cursed I (coating)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Vitium II, Cursed I (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_vitium_vis_crystal"
     },
     {
       "type": "patchouli:spotlight",
-      "item": "thaumaturge:ingot_void",
+      "item": "tag:c:ingots/void_metal",
       "title": "Void Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I, Jagged III (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I, Jagged III (head).",
+      "flag": "silentcrossroads_tag_c_ingots_void_metal"
     }
   ],
   "flag": "mod:thaumaturge"

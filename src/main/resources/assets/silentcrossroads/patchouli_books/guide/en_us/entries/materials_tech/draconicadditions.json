@@ -6,13 +6,14 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Draconic Additions brings 1 Silent Gear material: Chaos Heart.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Draconic Additions: Chaos Heart.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
-      "item": "draconicadditions:chaos_heart",
+      "item": "tag:c:gems/chaos_heart",
       "title": "Chaos Heart",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Energy Core III, Mighty IV, Void Ward I (head)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Energy Core III, Mighty IV, Void Ward I (head).",
+      "flag": "silentcrossroads_tag_c_gems_chaos_heart"
     }
   ],
   "flag": "mod:draconicadditions"
