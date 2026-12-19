@@ -85,6 +85,19 @@ public final class GuideShots {
                     }
                 }
                 case 2 -> { // in the world: unlock every page, then give the chunks a moment
+                    if (mc.screen instanceof net.minecraft.client.gui.screens.ConfirmScreen confirm) {
+                        // "experimental settings" and similar questions while the world is made: say yes
+                        for (var child : confirm.children()) {
+                            if (child instanceof Button button) {
+                                SilentCrossroads.LOGGER.info("[guide shots] answering '{}' with '{}'",
+                                        confirm.getTitle().getString(), button.getMessage().getString());
+                                button.onPress();
+                                break;
+                            }
+                        }
+                        wait = 40;
+                        return;
+                    }
                     MinecraftServer server = mc.getSingleplayerServer();
                     if (mc.player != null && mc.level != null && server != null) {
                         run(server, "gamerule sendCommandFeedback false");
