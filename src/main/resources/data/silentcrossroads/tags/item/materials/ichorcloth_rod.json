@@ -2,7 +2,11 @@
   "replace": false,
   "values": [
     {
-      "id": "thaumaturgetinker:ichorcloth_rod",
+      "id": "thaumaturge_tinkerer:ichorcloth_rod",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:ichorcloth_rod",
       "required": false
     }
   ]

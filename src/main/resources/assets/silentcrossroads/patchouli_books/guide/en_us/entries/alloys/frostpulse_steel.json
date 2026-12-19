@@ -1,18 +1,23 @@
 {
   "name": "Frostpulse Steel",
-  "icon": "silentcrossroads:frostpulse_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/frostpulse_steel.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 39,
+  "sortnum": 41,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:frostpulse_steel_ingot",
-      "text": "Made from Froststeel and Pulsating Crystal, with Packed Ice in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 604 durability, 3 attack, 10.5 mining speed, 18 armor."
+      "text": "Made from Froststeel and Pulsating Crystal, plus Packed Ice in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 604 durability, 3 attack, 10.5 speed, 18 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:frostpulse_steel",
+      "text": "Frostpulse Steel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)1000$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Frostpulse Steel plates gives:$(br2)$(l)Frost I:$() Attackers get Slowness I for 3 s.$(br)$(l)Charged I:$() Speed I.$(br2)Nine ingots make a $(l)Block of Frostpulse Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Frostpulse Steel casts back into it in a casting basin."
+      "text": "A full set of Frostpulse Steel armor gives:$(br2)$(l)Frost I:$() Attackers get Slowness I for 3 s.$(br)$(l)Charged I:$() Speed I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:undergarden,mod:enderio",

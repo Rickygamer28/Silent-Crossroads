@@ -1,10 +1,28 @@
 {
-  "name": "Silent Crossroads Guide",
-  "landing_text": "Silent Gear materials for the mods in your pack, Crossroads alloys, the Gear Forge and casts for add-on gear. Everything here only shows up when the mods it needs are installed.",
-  "version": 1,
+  "name": "Crossroads Guide",
+  "subtitle": "Silent Crossroads",
+  "landing_text": "Forge notes for $(l)Silent Gear$(): your pack's materials, Crossroads alloys, set bonuses, the Foundry and more.$(br2)New here? Start with $(l:silentcrossroads:basics/overview)Getting Started$(/l).",
+  "version": 0,
   "use_resource_pack": true,
-  "show_progress": false,
+  "show_progress": true,
   "i18n": false,
-  "model": "patchouli:book_brown",
+  "model": "silentcrossroads:guide_book",
+  "book_texture": "silentcrossroads:textures/gui/guide_book.png",
+  "filler_texture": "silentcrossroads:textures/gui/guide_filler.png",
+  "crafting_texture": "silentcrossroads:textures/gui/guide_crafting.png",
+  "text_color": "2E2923",
+  "header_color": "7A3412",
+  "nameplate_color": "FFD9A0",
+  "link_color": "1F6A80",
+  "link_hover_color": "D0601E",
+  "progress_bar_color": "E0802E",
+  "progress_bar_background": "3A4352",
+  "open_sound": "minecraft:block.smithing_table.use",
+  "flip_sound": "minecraft:item.book.page_turn",
+  "macros": {
+    "$(hot)": "$(#C0501A)",
+    "$(cool)": "$(#2A6F8A)",
+    "$(metal)": "$(#5A6475)"
+  },
   "creative_tab": "silentcrossroads:main"
 }

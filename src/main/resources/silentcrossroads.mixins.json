@@ -15,7 +15,15 @@
     "FoundryControllerScreenMixin",
     "MaterialBookMixin",
     "CatalogMaterialsMixin",
-    "GearItemRendererMixin"
+    "GearItemRendererMixin",
+    "GearRangedItemRendererMixin",
+    "GearArrowRendererMixin",
+    "GearTridentRendererMixin",
+    "GearTridentProjectileRendererMixin",
+    "ReverieWeaponRendererMixin",
+    "ReverieGeoArmorMixin",
+    "HumanoidArmorLayerMixin",
+    "BrontesRendererMixin"
   ],
   "plugin": "io.github.rickygamer28.silentcrossroads.mixinplugin.SilentCrossroadsMixinPlugin"
 }

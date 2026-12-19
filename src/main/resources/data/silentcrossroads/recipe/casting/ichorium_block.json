@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge_tinkerer"
+    }
+  ],
+  "type": "productivemetalworks:block_casting",
+  "cast": [],
+  "consume_cast": false,
+  "fluid": {
+    "amount": 810,
+    "tag": "c:molten_ichorium"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge_tinkerer:ichor_block"
+  }
+}

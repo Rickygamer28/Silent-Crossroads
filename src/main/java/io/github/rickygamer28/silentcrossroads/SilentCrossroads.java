@@ -22,6 +22,7 @@ public class SilentCrossroads {
         if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
             container.registerConfig(net.neoforged.fml.config.ModConfig.Type.CLIENT, ClientConfig.SPEC);
             ConfigScreen.register(container);
+            io.github.rickygamer28.silentcrossroads.client.GuideShots.register();
         }
         modBus.addListener(CompatPacks::onAddPackFinders);
         io.github.rickygamer28.silentcrossroads.trait.SilentCrossroadsTraits.register(modBus);
@@ -55,6 +56,19 @@ public class SilentCrossroads {
             LOGGER.info("Productive Metalworks found, enabling the Gear Forge");
             MetalworksCompat.init(modBus);
         }
+        // the guide's flags for materials two mods share under different mod ids (tools/mod_aliases.py)
+        if (ModList.get().isLoaded("patchouli")) {
+            modBus.addListener((net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent e) ->
+                    e.enqueueWork(io.github.rickygamer28.silentcrossroads.compat.PatchouliFlags::set));
+        }
+    }
+
+    /** Whether a mod is loaded; "a|b" (tools/mod_aliases.py): whether any of them is. */
+    public static boolean loaded(String mods) {
+        for (String mod : mods.split("\\|")) {
+            if (ModList.get().isLoaded(mod)) return true;
+        }
+        return false;
     }
 
     public static ResourceLocation id(String path) {

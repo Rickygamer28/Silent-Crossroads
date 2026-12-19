@@ -1,18 +1,23 @@
 {
   "name": "Shadow Utherium",
-  "icon": "silentcrossroads:shadow_utherium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/shadow_utherium.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 53,
+  "sortnum": 55,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:shadow_utherium_ingot",
-      "text": "Made from Utherium and Shadow Gem, with Wither Rose in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1343 durability, 4 attack, 11 mining speed, 21 armor."
+      "text": "Made from Utherium and Shadow Gem, plus Wither Rose in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 1343 durability, 4 attack, 11 speed, 21 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:shadow_utherium",
+      "text": "Shadow Utherium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)1200$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Shadow Utherium plates gives:$(br2)$(l)Nightstalker III:$() +24% damage at night.$(br2)Nine ingots make a $(l)Block of Shadow Utherium$(). With Productive Metalworks, the block melts in the Foundry and molten Shadow Utherium casts back into it in a casting basin."
+      "text": "A full set of Shadow Utherium armor gives:$(br2)$(l)Nightstalker III:$() +24% damage at night.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:undergarden,mod:eidolon_repraised",

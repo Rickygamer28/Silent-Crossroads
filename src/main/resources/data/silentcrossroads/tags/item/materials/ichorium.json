@@ -2,7 +2,11 @@
   "replace": false,
   "values": [
     {
-      "id": "thaumaturgetinker:ichorium",
+      "id": "thaumaturge_tinkerer:ichor_ingot",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:ichorium_ingot",
       "required": false
     }
   ]

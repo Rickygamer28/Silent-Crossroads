@@ -36,6 +36,18 @@ repositories {
             includeGroupByRegex 'dev\\.lambdaurora.*'
         }
     }
+    // EMI's API (compat/emi)
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = 'TerraformersMC'
+                url = 'https://maven.terraformersmc.com/releases/'
+            }
+        }
+        filter {
+            includeGroup 'dev.emi'
+        }
+    }
     // the Yumi libraries LambDynamicLights' API uses (dev.yumi.commons) are on Maven Central
     mavenCentral()
 }
@@ -46,6 +58,11 @@ neoForge {
     runs {
         client {
             client()
+            // gradle runClient -Pguideshots: screenshots of the guide, then quits (.github/workflows/guide-shots.yml)
+            if (project.hasProperty('guideshots')) {
+                systemProperty 'silentcrossroads.guideshots', 'true'
+                programArguments.addAll('--width', '1280', '--height', '800')
+            }
         }
         server {
             server()
@@ -66,9 +83,15 @@ dependencies {
     // run/mods (or switch to implementation) to test in a dev client.
     compileOnly "curse.maven:silent-gear-297039:${silentgear_file}"
     compileOnly "curse.maven:silent-lib-242998:${silentlib_file}"
+    compileOnly "curse.maven:patchouli-306770:${patchouli_file}"
+    compileOnly "curse.maven:geckolib-388172:${geckolib_file}"
+    compileOnly "curse.maven:cataclysm-551586:${cataclysm_file}"
+    compileOnly "curse.maven:lionfish-api-1001614:${lionfish_file}"
     compileOnly "curse.maven:productive-metalworks-1184570:${metalworks_file}"
     // JEI 19.21.0.247 for NeoForge 1.21.1: the Gear Forge alloy page (compat/jei), loaded only when JEI is installed
     compileOnly "curse.maven:jei-238222:5846880"
+    // EMI 1.1.18 for NeoForge 1.21.1 (API only): the same Gear Forge alloy page for EMI (compat/emi)
+    compileOnly "dev.emi:emi-neoforge:${emi_version}:api"
     // LambDynamicLights 4.8 API (mojmap): glowing Silent Gear gear (compat/dynlights), only loaded by LambDynamicLights
     compileOnly("dev.lambdaurora.lambdynamiclights:lambdynamiclights-api:${lambdynlights_version}") {
         attributes {

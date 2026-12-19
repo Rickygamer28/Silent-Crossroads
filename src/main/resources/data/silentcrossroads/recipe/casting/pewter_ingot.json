@@ -5,6 +5,10 @@
       "modid": "productivemetalworks"
     },
     {
+      "type": "neoforge:mod_loaded",
+      "modid": "eidolon_repraised"
+    },
+    {
       "type": "neoforge:not",
       "value": {
         "type": "neoforge:tag_empty",

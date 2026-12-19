@@ -75,6 +75,10 @@ public final class BonusCheck {
         for (BonusData.Combo combo : BonusData.COMBOS) {
             if (!traits.contains(combo.traitA())) problems.add("combo " + combo.id() + ": no trait " + combo.traitA());
             if (!traits.contains(combo.traitB())) problems.add("combo " + combo.id() + ": no trait " + combo.traitB());
+            // its discovery advancement (a toast the first time the combo is on)
+            if (server.getAdvancements().get(SilentCrossroads.id("combos/" + combo.id())) == null) {
+                problems.add("combo " + combo.id() + ": no advancement combos/" + combo.id());
+            }
         }
 
         ResourceLocation materialId = SilentCrossroads.id(ALLOY);

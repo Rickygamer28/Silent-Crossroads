@@ -25,8 +25,11 @@ import java.util.Set;
  * texture the gear renderer uses (silentgear:item/&lt;gear type&gt;/main_generic_hc and so on) is cut into bands
  * ({@link GearShading#split}), and each band becomes a white mask sprite that is tinted with its own colour when the
  * gear is drawn. Vanilla's sword, pickaxe, axe, shovel and hoe are read from the game's own textures (whatever resource
- * pack is on) and split into head and handle the same way, for the vanilla-style shapes. Nothing is shipped: the
- * sprites are made from the textures that are loaded. The bands are listed in {@link #index()} for the renderer.
+ * pack is on) and split into head and handle the same way, for the vanilla-style shapes; Silent Gear's rods also get a
+ * stick-style version ({@link GearShading#stickStyle}) for its other tools. A bow's pull-state textures are cut too. Nothing is shipped: the
+ * sprites are made from the textures that are loaded. Broken gear's textures (item/&lt;gear type&gt;/broken/...) are cut too. Item-model gear is cut too: Reverie Gear's flat weapons, this
+ * mod's drill, Silent Gear's shield, and the Shuriken add-on's blades (in sections out from the centre). The bands are
+ * listed in {@link #index()} for the renderer.
  */
 public final class GearBandSource implements SpriteSource {
     public static final GearBandSource INSTANCE = new GearBandSource();
@@ -38,35 +41,65 @@ public final class GearBandSource implements SpriteSource {
             Map.entry("rod_generic_hc", 1), Map.entry("rod_generic_lc", 1),
             Map.entry("tip_sharp", 1), Map.entry("tip_smooth", 1), Map.entry("grip_wool", 1),
             Map.entry("binding_generic", 1), Map.entry("fletching_generic", 1), Map.entry("adornment_generic", 1),
-            Map.entry("bowstring_string", 1));
+            Map.entry("bowstring_string", 1),
+            // the sword's guard (Silent Gear's shapes), splotchy heads, the spear's iron tip, the fishing rod's
+            // bobber and the turtle helmet's shell: grey layers like the rest
+            Map.entry("guard_generic_hc", 1), Map.entry("guard_generic_lc", 1),
+            Map.entry("main_splotches", GearShading.SEGMENTS), Map.entry("tip_iron", 1),
+            Map.entry("bobber_hc", 1), Map.entry("bobber_lc", 1), Map.entry("turtle", 1));
     /** Vanilla tools drawn with vanilla's shapes, and the Silent Gear gear type each stands for. */
     public static final List<String> VANILLA_TOOLS = List.of("sword", "pickaxe", "axe", "shovel", "hoe");
     /** Sections along a vanilla handle: the lower one takes a grip's colours, the upper one a binding's. */
     public static final int HANDLE_SEGMENTS = 2;
+    /** The Silent Gear: Shuriken add-on's namespace. */
+    public static final String SHURIKEN = "sg_addon_shuriken";
 
     /** A band sprite: its shade (0 darkest .. 1 brightest), section and place along the part, and atlas name. */
     public record BandRef(double q, int segment, double t, ResourceLocation sprite) {}
 
     /** All the bands of one texture (compared by identity: the renderer caches colours per band set). */
     public static final class BandSet {
-        private final int segments;
+        private final int id, segments, width;
         private final List<BandRef> bands;
+        private final int[][] pixels;
 
-        BandSet(int segments, List<BandRef> bands) {
+        BandSet(int id, int segments, int width, List<BandRef> bands, int[][] pixels) {
+            this.id = id;
             this.segments = segments;
+            this.width = width;
             this.bands = bands;
+            this.pixels = pixels;
+        }
+
+        /** A small number for this texture, unique until the next resource reload (banded item models encode it). */
+        public int id() {
+            return id;
         }
 
         public int segments() {
             return segments;
         }
 
+        public int width() {
+            return width;
+        }
+
         public List<BandRef> bands() {
             return bands;
+        }
+
+        /** Whether band i has a pixel inside the texture rectangle [x0, x1) x [y0, y1). */
+        public boolean bandIn(int i, int x0, int y0, int x1, int y1) {
+            for (int p : pixels[i]) {
+                int x = p % width, y = p / width;
+                if (x >= x0 && x < x1 && y >= y0 && y < y1) return true;
+            }
+            return false;
         }
     }
 
     private static volatile Map<ResourceLocation, BandSet> index = Map.of();
+    private static volatile List<BandSet> byId = List.of();
 
     /**
      * Bands by the texture they were cut from: Silent Gear's textures by their own sprite name
@@ -74,6 +107,17 @@ public final class GearBandSource implements SpriteSource {
      */
     public static Map<ResourceLocation, BandSet> index() {
         return index;
+    }
+
+    /** The band set with this {@link BandSet#id()}, or null. */
+    public static BandSet byId(int id) {
+        List<BandSet> l = byId;
+        return id >= 0 && id < l.size() ? l.get(id) : null;
+    }
+
+    /** The stick-style version of a Silent Gear rod texture. */
+    public static ResourceLocation stickKey(ResourceLocation rod) {
+        return SilentCrossroads.id("stick/" + rod.getNamespace() + "/" + rod.getPath());
     }
 
     public static ResourceLocation vanillaKey(String tool, boolean head) {
@@ -89,7 +133,7 @@ public final class GearBandSource implements SpriteSource {
 
     @Override
     public void run(ResourceManager manager, Output output) {
-        Map<ResourceLocation, BandSet> made = new HashMap<>();
+        Map<ResourceLocation, BandSet> made = new java.util.LinkedHashMap<>();
         int sprites = 0;
         // Silent Gear's part textures
         Map<ResourceLocation, Resource> found = manager.listResources("textures/item",
@@ -97,12 +141,54 @@ public final class GearBandSource implements SpriteSource {
         for (Map.Entry<ResourceLocation, Resource> e : found.entrySet()) {
             ResourceLocation id = SpriteSource.TEXTURE_ID_CONVERTER.fileToId(e.getKey());   // silentgear:item/sword/main_generic_hc
             String[] path = id.getPath().split("/");
-            if (path.length != 3) continue;                                                     // item/<gear type>/<part>
-            Integer segments = PARTS.get(path[2]);
+            // item/<gear type>/<part>, or item/<gear type>/broken/<part> for broken gear
+            boolean broken = path.length == 4 && path[2].equals("broken");
+            if (broken) path = new String[]{path[0], path[1], path[3]};
+            if (path.length != 3) continue;
+            String part = path[2].replaceFirst("_\\d$", "");      // a bow's pull states: main_generic_hc_1 ...
+            Integer segments = PARTS.get(part);
+            if (path[1].equals("part")) {                            // part items' own textures (item/part/rod ...)
+                boolean skip = part.contains("highlight") || part.contains("jar") || part.contains("shine")
+                        || part.contains("dummy") || part.equals("tip_base");
+                segments = skip ? null : 1;
+            }
             if (segments == null) continue;
             int[][] img = read(e.getValue());
             if (img == null) continue;
-            sprites += add(output, made, id, img[0], img[1][0], segments, "sg/" + path[1] + "/" + path[2]);
+            int w = img[1][0];
+            sprites += add(output, made, id, img[0], w, segments, "sg/" + path[1] + "/" + (broken ? "broken_" : "") + path[2]);
+            if (part.startsWith("rod_generic") && !broken) {                    // the stick-style handle (with vanilla shapes on)
+                sprites += add(output, made, stickKey(id), GearShading.stickStyle(img[0], w), w, 1, "stick/" + path[1] + "/" + path[2]);
+            }
+        }
+        // item-model gear (banded by BandedItemModels): Reverie Gear's weapons and armor icons, Silent Gear's shield
+        Map<ResourceLocation, Resource> reverie = manager.listResources("textures/item",
+                loc -> loc.getNamespace().equals("reveriegear") && loc.getPath().endsWith(".png"));
+        for (Map.Entry<ResourceLocation, Resource> e : reverie.entrySet()) {
+            ResourceLocation id = SpriteSource.TEXTURE_ID_CONVERTER.fileToId(e.getKey());
+            String[] path = id.getPath().split("/");
+            if (path.length != 3 || path[2].startsWith("_") || path[2].startsWith("glow")) continue;
+            String name = path[2].replace("_gui", "");
+            boolean handle = name.startsWith("rod") || name.startsWith("grip") || name.startsWith("string") || name.startsWith("cord");
+            int[][] img = read(e.getValue());
+            if (img == null) continue;
+            sprites += add(output, made, id, img[0], img[1][0], handle ? 1 : GearShading.SEGMENTS, "rg/" + path[1] + "/" + path[2]);
+        }
+        for (String part : List.of("body", "body_dark", "bit", "bit_tip", "rubber", "grip")) {       // this mod's drill
+            int[][] img = read(manager, SilentCrossroads.MOD_ID, "item/drill/" + part);
+            if (img != null) sprites += add(output, made, SilentCrossroads.id("item/drill/" + part), img[0], img[1][0], 1, "drill/" + part);
+        }
+        for (int blade = 1; blade <= 4; blade++) {                   // the Shuriken add-on's four blades
+            String path = "item/shuriken/shuriken_blade_" + blade;
+            int[][] img = read(manager, SHURIKEN, path);
+            if (img != null) {
+                sprites += add(output, made, ResourceLocation.fromNamespaceAndPath(SHURIKEN, path), img[0], img[1][0],
+                        GearShading.SEGMENTS, "shuriken/blade_" + blade, true);
+            }
+        }
+        int[][] shield = read(manager, "silentgear", "item/shield_base");
+        if (shield != null) {
+            sprites += add(output, made, ResourceLocation.fromNamespaceAndPath("silentgear", "item/shield_base"), shield[0], shield[1][0], 1, "sg/shield_base");
         }
         // vanilla tools, for the vanilla-style shapes
         for (String tool : VANILLA_TOOLS) {
@@ -118,25 +204,36 @@ public final class GearBandSource implements SpriteSource {
             sprites += add(output, made, vanillaKey(tool, false), parts[1], w, HANDLE_SEGMENTS, "vanilla/" + tool + "/handle");
         }
         index = Map.copyOf(made);
+        List<BandSet> ids = new ArrayList<>(made.values());
+        ids.sort((a, b) -> Integer.compare(a.id(), b.id()));
+        byId = List.copyOf(ids);
         SilentCrossroads.LOGGER.info("Silent Crossroads: gear shading cut {} textures into {} band sprites", made.size(), sprites);
     }
 
     private static int add(Output output, Map<ResourceLocation, BandSet> made, ResourceLocation key, int[] argb, int w,
                            int segments, String name) {
-        List<GearShading.Band> bands = GearShading.split(argb, w, w, segments);
+        return add(output, made, key, argb, w, segments, name, false);
+    }
+
+    private static int add(Output output, Map<ResourceLocation, BandSet> made, ResourceLocation key, int[] argb, int w,
+                           int segments, String name, boolean radial) {
+        List<GearShading.Band> bands = GearShading.split(argb, w, w, segments, radial);
         if (bands.isEmpty()) return 0;
         List<BandRef> refs = new ArrayList<>();
-        for (GearShading.Band band : bands) {
+        int[][] pixels = new int[bands.size()][];
+        for (int i = 0; i < bands.size(); i++) {
+            GearShading.Band band = bands.get(i);
             ResourceLocation sprite = SilentCrossroads.id("gearband/" + name + "/" + band.level() + "_" + band.segment());
-            int[] pixels = band.pixels();
+            int[] px = band.pixels();
+            pixels[i] = px;
             output.add(sprite, loader -> {
                 NativeImage image = new NativeImage(w, w, true);      // zeroed: transparent
-                for (int p : pixels) image.setPixelRGBA(p % w, p / w, 0xFFFFFFFF);
+                for (int p : px) image.setPixelRGBA(p % w, p / w, 0xFFFFFFFF);
                 return new SpriteContents(sprite, new FrameSize(w, w), image, ResourceMetadata.EMPTY);
             });
             refs.add(new BandRef(band.q(), band.segment(), band.t(segments), sprite));
         }
-        made.put(key, new BandSet(segments, List.copyOf(refs)));
+        made.put(key, new BandSet(made.size(), segments, w, List.copyOf(refs), pixels));
         return refs.size();
     }
 

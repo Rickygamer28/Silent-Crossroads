@@ -1,0 +1,24 @@
+{
+  "name": "When Something Won't Melt",
+  "icon": "minecraft:barrier",
+  "category": "silentcrossroads:foundry",
+  "sortnum": 193,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Check, in order:$(li)$(l)Heat:$() is the Foundry hot enough? See Hot Metals.$(li)$(l)Fuel at once:$() the Foundry only starts on an item when it can pay the whole item's fuel in one go."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With powered coils an ingot needs 2,700 FE stored, a block 24,300 FE (high-powered: 3,600 and 32,400). A capacitor holds 40,000. If ingots keep melting while power trickles in, a block can wait forever: let the capacitors fill. With lava, a block needs 162 mB of lava in the fuel tank."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Room:$() the tank needs space for everything the item makes (810 mB for a block).$(li)$(l)Its mods:$() an alloy and its block only exist with all of the alloy's mods installed.$(br2)Stuck? Craft the block back into nine ingots: those always fit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Other mods' or a pack's recipes can't melt Silent Crossroads' metals colder than their own temperature, so a hotter Foundry is the only way."
+    }
+  ]
+}

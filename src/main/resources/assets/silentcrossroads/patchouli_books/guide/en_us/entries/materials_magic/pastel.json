@@ -1,0 +1,111 @@
+{
+  "name": "Pastel",
+  "icon": "pastel:textures/item/bismuth_crystal.png",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 164,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Pastel, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/bismuth_crystal",
+      "title": "Bismuth Crystal",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Crushing II (head); Lucky II, Gilded II (setting).",
+      "flag": "silentcrossroads_tag_c_gems_bismuth_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:gems/citrine_shard",
+      "title": "Citrine Shard",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Citrine Luck I (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_gems_citrine_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/dragon_talon",
+      "title": "Dragon Talon",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Dragonfire III, Sharp III, Jagged III (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dragon_talon"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ender_dragonbone",
+      "title": "Dragonbone",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible III, Fireproof I, Sturdy III (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ender_dragonbone"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/mermaids_gem",
+      "title": "Mermaid's Gem",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Mermaid's Grace II, Aquatic II, Death Roll II (tip); Tidal II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_mermaids_gem"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:gems/moonstone_shard",
+      "title": "Moonstone Shard",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I, Lustrous I, Moonlit I (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_gems_moonstone_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:gems/onyx_shard",
+      "title": "Onyx Shard",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Hard I, Bastion I, Onyx Guard I (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_gems_onyx_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:gems/paltaeria",
+      "title": "Paltaeria",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Flutter II, Light II, Moonwalker II (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_gems_paltaeria"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/resonance_shard",
+      "title": "Resonance Shard",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Overcharge III, Sharp III (tip); Echo Sense III, Farsight III (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_resonance_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/shimmerstone_gem",
+      "title": "Shimmerstone",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous II, Brilliant I (tip); Gilded II, Lucky II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_shimmerstone_gem"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/star_fragment",
+      "title": "Star Fragment",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Starborn III, Lucky III (tip); Weightless III (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_star_fragment"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/storm_stone",
+      "title": "Storm Stone",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Stormborn II, Static Shock II (tip); Frenzy II, Reach II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_storm_stone"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:gems/stratine",
+      "title": "Stratine",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Hard II, Bastion II (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_gems_stratine"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:gems/topaz_shard",
+      "title": "Topaz Shard",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Kitty Vision I, Topaz Glow I (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_gems_topaz_shard"
+    }
+  ],
+  "flag": "mod:pastel"
+}

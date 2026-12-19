@@ -253,6 +253,41 @@ public final class GearCommand {
         return Optional.empty();
     }
 
+    /**
+     * Gear for showing a material (the guide's gear preview): its main part from that material, a rod of wood where it
+     * needs one, and the first allowed material (by id) for any other part it needs, so the same material always
+     * looks the same. Empty if the material can't make that gear.
+     */
+    public static ItemStack preview(GearType type, Material head) {
+        GearItem item = GearType.getItem(type);
+        if (item == null) return ItemStack.EMPTY;
+        ItemStack stack = new ItemStack(item);
+        PartList parts = PartList.of();
+        Material wood = SgRegistries.MATERIAL.get(ResourceLocation.fromNamespaceAndPath("silentgear", "wood"));
+        List<Material> byId = new ArrayList<>(usable());
+        byId.sort((a, b) -> String.valueOf(SgRegistries.MATERIAL.getKey(a)).compareTo(String.valueOf(SgRegistries.MATERIAL.getKey(b))));
+        for (PartType pt : item.getRequiredParts()) {
+            Material m = pt == PartTypes.MAIN.get() ? head : null;
+            if (m == null && pt == PartTypes.ROD.get() && wood != null && instance(wood).isCraftingAllowed(pt, type)) m = wood;
+            if (m == null) {
+                for (Material c : byId) {
+                    if (instance(c).isCraftingAllowed(pt, type)) {
+                        m = c;
+                        break;
+                    }
+                }
+            }
+            if (m == null) return ItemStack.EMPTY;
+            MaterialInstance mi = instance(m);
+            if (pt == PartTypes.MAIN.get() && !mi.isCraftingAllowed(pt, type)) return ItemStack.EMPTY;
+            Optional<PartInstance> part = make(type, pt, List.of(mi));
+            if (part.isEmpty()) return ItemStack.EMPTY;
+            parts.add(part.get());
+        }
+        GearData.writeConstructionParts(stack, parts);
+        return stack;
+    }
+
     /** For the server self-test: makes one of every gear type with random materials; returns the ones that failed. */
     public static List<String> selfTest(RandomSource random) {
         List<String> failed = new ArrayList<>();

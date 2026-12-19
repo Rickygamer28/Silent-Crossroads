@@ -184,7 +184,7 @@ All new materials use the same balance as the rest: the two metals are ranked on
 Ninety-eight alloy ingots made from two, three or four mods' metals, which only exist when all of their mods are installed.
 
 - **Without Productive Metalworks:** crafting table, 2 of each metal and a catalyst make one ingot per metal (2, 3 or 4).
-- **With Productive Metalworks:** the crafting recipe is off and the **Gear Forge** makes them. Melt its metals in the Foundry, pull equal amounts of each into the Gear Forge basin (in any order) and press Mix; the Foundry gets half as much molten alloy as went in, which casts into alloy ingots on an ingot cast (and the ingots melt back). Every input metal melts, including Fluix, Bedrockium, Terrasteel, Manasteel, Gravitite, Mithril, Pyrium, Dawnstone and Fluxite (Allthemodium and Vibranium melt into Allthemodium's own fluids). With JEI installed, a "Gear Forge: Crossroads Alloys" page shows every recipe.
+- **With Productive Metalworks:** the crafting recipe is off and the **Gear Forge** makes them. Melt its metals in the Foundry, pull equal amounts of each into the Gear Forge basin (in any order) and press Mix; the Foundry gets half as much molten alloy as went in, which casts into alloy ingots on an ingot cast (and the ingots melt back). Every input metal melts, including Fluix, Bedrockium, Terrasteel, Manasteel, Gravitite, Mithril, Pyrium, Dawnstone and Fluxite (Allthemodium and Vibranium melt into Allthemodium's own fluids). With JEI or EMI installed, a "Gear Forge: Crossroads Alloys" page shows every recipe, and every alloy ingot has an info page saying how it is made.
 
 The six alloys listed with a stage (early, mid, endgame) and no further mark come from the most widely used mods (Create, Applied Energistics 2, Botania, the Aether, Twilight Forest, Iron's Spells, Allthemodium, Mystical Agriculture, Draconic Evolution), so most packs can make them. The thirty marked early, mid or late after them each pair two metals no other alloy uses, from two mods no other alloy pairs; alloys made only of gems or crystals take the shape of an iron ingot.
 
@@ -293,7 +293,7 @@ Each alloy sits at its strongest metal's tier and stage. Every stat is the best 
 
 The two endgame alloys follow the same rule but aren't held under the top Allthemodium alloy: Neutronic Draconium (10260 durability, 81 attack, 81 mining speed) sits just over Neutronium, and Eternium (10799, 108, 108) tops Infinity as the strongest material in the mod.
 
-**Allthemodium's alloys:** Allthemodium has no recipe for its three alloy ingots (only blocks and back), so the Gear Forge makes them: equal amounts of molten Vibranium and Allthemodium, Unobtainium and Allthemodium, or Unobtainium and Vibranium mix into the molten alloy, which casts into Allthemodium's own alloy ingot (or block). JEI shows these on the Gear Forge page too.
+**Allthemodium's alloys:** Allthemodium has no recipe for its three alloy ingots (only blocks and back), so the Gear Forge makes them: equal amounts of molten Vibranium and Allthemodium, Unobtainium and Allthemodium, or Unobtainium and Vibranium mix into the molten alloy, which casts into Allthemodium's own alloy ingot (or block). JEI and EMI show these on the Gear Forge page too.
 
 Each ingot is built in game from its metals' own textures, so it matches their style: when the game loads its textures, Silent Crossroads takes the shape and shading of the alloy's first ingot-shaped metal, recolors it so the color flows along the bar through every one of its metals (each shade taken from that metal's own colors), and lays the other metals' signature extras on top as they are on their own ingots: the Ice Dragonsteel crystal on the right end, the glowing outline of Fiery metal, Red Matter or Vibrant Alloy round the whole ingot, Lightning Dragonsteel's horns, Enderite's veins, Malignant Pewter's glow, Starmetal's stars, Ignitium's flames. The other mods' textures are only read on your computer while the game loads; nothing of theirs is copied into this mod. If a resource pack changes a metal, the alloy follows it. If a metal's texture can't be found, the alloy uses the texture the mod ships (drawn by `tools/alloy_art.py`). To see them without starting the game: `python3 -I tools/fusion_preview.py preview.png <mods folder>`.
 
@@ -336,6 +336,8 @@ Set bonuses aren't traits: they never take one of the alloy's trait slots (`set_
 ### Trait combos
 
 Two particular traits on one piece of gear unlock a **combo**: an extra effect no material carries. The traits can come from any of the gear's parts (head, rod, tip, coating, grip, binding...), so combos reward mixing materials. Weapon combos work while the gear is in your main hand; armor combos work for every piece that has them, a quarter of the full effect per piece (potion effects need two pieces). Combos aren't traits, so they don't count toward any trait budget. The gear's tooltip shows its combos (`trait_combos` in the config turns them off).
+
+The first time a combo is on, you get a toast and it appears in the **Trait Combos** advancement tab, which fills in as you find them (each one is hidden until then).
 
 | Combo | Traits | Where | Effect |
 |---|---|---|---|
@@ -404,7 +406,22 @@ Silent Gear draws each part of a tool as one grey texture tinted with one flat c
 - The colours come from the item the material was made from, so iron looks like the iron ingot and an item with several colours keeps them in the order they sit on it. Animated items (Infinity) animate the tool. Crossroads alloys show their metals along the part, and a head made from several materials shows each one.
 - Swords, pickaxes, axes, shovels and hoes take vanilla's shapes, read from the game's textures (resource packs carry over). A tip colours the end of the head, a grip the lower handle, a binding the upper handle.
 
-Both are client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen): `gear_shading` and `vanilla_shapes`. Bows, crossbows, slingshots and Reverie Gear's weapons have their own renderers and keep their look for now.
+- Bows, crossbows and slingshots are shaded too, at rest and while drawn (the string and the nocked arrow keep their own colours).
+- With vanilla shapes on, the other tools' handles (hammer, katana, sickle...) are drawn stick-style, like vanilla's.
+- Example gear (creative tab, JEI) is drawn with a steel head and an oak handle instead of plain grey.
+- Worn armor is shaded from its materials too: several colours (alloys' metals) flow from the helmet down to the boots, and animated materials animate.
+
+- Gear drawn by an ordinary item model gets it too: Silent Gear's shield and part items (tool heads, rods, bindings and the rest), and Reverie Gear's flat weapons and armor icons (each tinted face is drawn band by band).
+- Worn Silent Gear elytra are drawn (Silent Gear 4.2.6 and older don't draw them at all), shaded from the wings' material.
+- Arrows in flight and the trident's 3D model (in hand and thrown) are shaded too: in hand from its materials; arrows and thrown tridents from their parts' colours (that's all they carry).
+- This mod's drill is shaded from its parts (body, bit, tip, grip pads and cord).
+- Parts painted in Silent Gear's paint mixer are shaded in their paint colour.
+- Everywhere the game draws an item: in hand, in the inventory, dropped on the ground and in item frames. That covers every Silent Gear gear type (knives, daggers, katanas, rings, bracelets, necklaces...), broken gear (which keeps Silent Gear's cracked shapes even with vanilla shapes on, so it still looks broken), the sword's guard and splotchy heads with Silent Gear's shapes, the spear's iron tip, the fishing rod's bobber and the turtle helmet's shell.
+- Reverie Gear's 3D weapons (the Cataclysm and Nether Expansion ones: Brontes, Tidal Claws, the Incinerator...) are shaded layer by layer from their parts; their dark sheets stay dark (each grey keeps its brightness on the material's ramp). A thrown Brontes, which Cataclysm draws with its own texture, is drawn as in hand (with thrown-weapon shading on).
+- Reverie's worn armor is shaded too: the GeckoLib sets (Monk, Ranger, Summoner, Traveler), its plain armor and mage robe, and the Soul Hunter and Malignant Stronghold sets (Malum's textures: their glowing trims keep Reverie's tint). Reverie's flat weapons and armor icons are shaded part by part, each layer matched to the part Reverie colours it with.
+- The Silent Gear: Shuriken add-on's shuriken is shaded blade by blade (each blade's own material, colours running out from the centre), in hand and thrown, and so are its blade parts.
+
+Client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen; changes apply at once): `gear_shading` (all of it), `shading_strength` (0 flat colours, 1 normal, up to 2 stronger), `shade_items`, `shade_worn_armor`, `shade_projectiles`, `shade_models`, and `vanilla_shapes`. The guide shows each alloy's gear as the game draws it, and has a Gear Shading entry.
 
 ### Config
 
@@ -511,7 +528,16 @@ A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything 
 
 ### Guide and advancements
 
-With **Patchouli** installed, craft a book with an iron ingot to get the **Silent Crossroads Guide** (it's also in the creative tab). It covers the materials, energy traits, settings, the Crossroads alloys, building and using the Gear Forge, melting and repairing gear, the drill (parts, batteries, modules and readout), and the add-on casts and weapons; pages for mods you don't have stay hidden. Each Crossroads alloy has its own page, locked until you've held all of its metals. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill, and a Crossroads Alloys tab fills in as you discover alloys.
+With **Patchouli** installed, craft a book with an iron ingot to get the **Crossroads Guide** (it's also in the creative tab). It covers:
+
+- **Getting Started:** what the mod adds, what's new, gear shading, energy traits and settings.
+- **Materials by Mod:** every material, grouped into magic, tech, adventure, ore and creature mods, one entry per mod and one page per material: the item, the parts it makes, its head stats and its main traits.
+- **Crossroads Alloys:** one page per alloy with its recipe, stats, gear preview, melting temperature and set bonus.
+- **Set Bonuses:** how alloy sets, coating sets and trait combos work, every bonus half by level and the metals that bring it, every combo and every coating set.
+- **The Foundry** (with Productive Metalworks): fuels and coils with their temperatures and costs, the metals that need more than 1500, what to check when something won't melt (heat, paying for the whole item at once, tank room), and amounts and casts.
+- **The Gear Forge**, **Add-on Gear** and **The Drill** (parts, batteries, modules and readout).
+
+Pages for mods you don't have stay hidden. Text pages are split automatically so nothing runs off the page. The book has its own look, drawn by `tools/guide_theme.py`: a smith's ledger with blued steel covers, copper rivets and corner plates, a molten seam down the spine, warm grey pages with a faint crossroads seal, copper slots and arrows on recipe pages, copper hover states, its own book item, and a smithing-table sound when it opens. Each Crossroads alloy has its own page, locked until you've held all of its metals. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill, and a Crossroads Alloys tab fills in as you discover alloys.
 
 Planned ideas for later versions are in [ROADMAP.md](ROADMAP.md).
 

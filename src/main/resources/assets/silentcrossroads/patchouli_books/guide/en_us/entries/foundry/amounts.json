@@ -1,0 +1,20 @@
+{
+  "name": "Amounts and Casts",
+  "icon": "productivemetalworks:textures/item/ingot_cast.png",
+  "category": "silentcrossroads:foundry",
+  "sortnum": 194,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "How much metal comes out:$(li)Nugget: 10 mB$(li)Ingot: 90 mB$(li)Block: 810 mB$(li)Gem: 100 mB$(li)Gem block: 900 mB$(li)Raw ore: 2 ingots' worth"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pour it back out with the $(l)Foundry Tap$() onto a $(l)casting table$() with a cast (ingot, nugget or gem) or into a $(l)casting basin$() for a block. Casts are kept.$(br2)Silent Gear Metalworks' part casts make Silent Gear parts straight from molten metal, molten alloys included."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Silent Crossroads' alloys melt into their own molten alloy. You can also mix one in the $(l:silentcrossroads:gear_forge/mixing)Gear Forge$(/l) from its metals."
+    }
+  ]
+}

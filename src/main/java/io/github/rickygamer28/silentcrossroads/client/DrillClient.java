@@ -88,7 +88,7 @@ public final class DrillClient {
      * 1 the back two thirds of the bit (the coating, or the head), 3 the front third (the tip upgrade, or the head).
      */
     private static void onItemColors(net.neoforged.neoforge.client.event.RegisterColorHandlersEvent.Item event) {
-        event.register((stack, tint) -> 0xFF000000 | switch (tint) {
+        net.minecraft.client.color.item.ItemColor flat = (stack, tint) -> 0xFF000000 | switch (tint) {
             case 0 -> GearColorUtils.getBlendedColorForPartInGear(stack, PartTypes.ROD.get());
             case 1 -> GearColorUtils.getBlendedColorForPartInGear(stack,
                     GearData.hasPartOfType(stack, PartTypes.COATING.get()) ? PartTypes.COATING.get() : PartTypes.MAIN.get());
@@ -100,7 +100,10 @@ public final class DrillClient {
             case 5 -> GearData.hasPartOfType(stack, PartTypes.BINDING.get())
                     ? GearColorUtils.getBlendedColorForPartInGear(stack, PartTypes.BINDING.get()) : 0xFFFFFF;
             default -> 0xFFFFFF;
-        }, DrillSetup.DRILL.gearItem());
+        };
+        // with gear shading the drill's parts are shaded band by band (BandedItemModels); flat colours otherwise
+        event.register((stack, tint) -> io.github.rickygamer28.silentcrossroads.client.shading.BandedItemModels.colour(stack, tint, flat),
+                DrillSetup.DRILL.gearItem());
     }
 
     private static void onClientSetup(FMLClientSetupEvent event) {

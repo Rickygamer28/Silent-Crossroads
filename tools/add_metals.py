@@ -305,6 +305,10 @@ GEM_TAGS = {
     "ingots/unstable_ingot": ["excessive_utilities:unstable_ingot"],
     "ingots/buddysteel": ["buddycards:buddysteel_ingot"],
     "ingots/perfect_buddysteel": ["buddycards:perfect_buddysteel_ingot"],
+    # Ichorium: Thaumaturge Tinkerer's (which tags its ingot and nugget) and Thaumaturgic Tinkerer's (no tags)
+    "ingots/ichorium": ["thaumaturge_tinkerer:ichor_ingot", "thaumaturgictinkerer:ichorium_ingot"],
+    "nuggets/ichorium": ["thaumaturge_tinkerer:ichor_nugget", "thaumaturgictinkerer:ichorium_nugget"],
+    "storage_blocks/ichorium": ["thaumaturge_tinkerer:ichor_block", "thaumaturgictinkerer:ichorium_block"],
 }
 
 # ---------------------------------------------------------------- molten metals
@@ -704,7 +708,11 @@ def main():
             item = first_item(form)
             if not item:
                 raise SystemExit(f"no cast result for {fid} {form}")
-            recipe = {"neoforge:conditions": loaded(PMW, mod) + [not_empty(forms[form][1:])], "type": f"{PMW}:{kind}",
+            # the result is one mod's item: that mod has to be there too, not just someone's tag
+            item_mod = item.split(":")[0]
+            item_mod = None if item_mod in ("minecraft", NS, "silentgear", mod) else item_mod
+            recipe = {"neoforge:conditions": loaded(PMW, mod, item_mod) + [not_empty(forms[form][1:])],
+                      "type": f"{PMW}:{kind}",
                       "cast": {"item": cast} if cast else [], "consume_cast": False,
                       "fluid": {"amount": amount, "tag": fluid_tag}, "result": {"count": 1, "id": item}}
             name = "gem" if form == "ingot" and is_gem else form

@@ -1017,7 +1017,7 @@
     ],
     "mods": [
       "thaumaturge",
-      "thaumaturgetinker"
+      "thaumaturge_tinkerer|thaumaturgictinkerer"
     ],
     "output": "silentcrossroads:molten_primordial_ichorium",
     "tint": "D55269"
@@ -1724,7 +1724,7 @@
     ],
     "mods": [
       "avaritia",
-      "thaumaturgetinker",
+      "thaumaturge_tinkerer|thaumaturgictinkerer",
       "thaumaturge"
     ],
     "output": "silentcrossroads:molten_ichorglass_matrix",

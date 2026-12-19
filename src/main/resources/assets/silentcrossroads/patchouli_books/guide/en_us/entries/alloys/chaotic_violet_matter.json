@@ -1,18 +1,27 @@
 {
   "name": "Chaotic Violet Matter",
-  "icon": "silentcrossroads:chaotic_violet_matter_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/chaotic_violet_matter.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 66,
+  "sortnum": 68,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:chaotic_violet_matter_ingot",
-      "text": "Made from Chaos Heart and Violet Matter, with End Crystal in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 25 attack, 50 mining speed, 40 armor."
+      "text": "Made from Chaos Heart and Violet Matter, plus End Crystal in the crafting grid, or mixed in the Gear Forge.$(br2)Endgame tier: 9001 durability, 25 attack, 50 speed, 40 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:chaotic_violet_matter",
+      "text": "Chaotic Violet Matter gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)1500$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Chaotic Violet Matter plates gives:$(br2)$(l)Chaos IV:$() 40% chance to give attackers a random bad effect for 4 s.$(br)$(l)Dense Matter IV:$() Reflects 40% of the damage you take back at the attacker.$(br2)Nine ingots make a $(l)Block of Chaotic Violet Matter$(). With Productive Metalworks, the block melts in the Foundry and molten Chaotic Violet Matter casts back into it in a casting basin."
+      "text": "A full set of Chaotic Violet Matter armor gives:$(br2)$(l)Chaos IV:$() 40% chance to give attackers a random bad effect for 4 s.$(br)$(l)Dense Matter IV:$() Reflects 40% of the damage you take back at the attacker."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:draconicadditions,mod:projectexpansion",

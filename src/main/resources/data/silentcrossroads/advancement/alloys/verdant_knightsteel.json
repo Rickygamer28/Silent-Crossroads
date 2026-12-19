@@ -26,7 +26,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#c:ingots/prudentium"
+            "items": "#silentcrossroads:materials/prudentium"
           }
         ]
       }

@@ -9,10 +9,13 @@ python3 alloys.py
 python3 casts.py
 python3 drill.py
 python3 art/drill_art.py      # the drill's 3D models (every upgrade look and spin frame), icons and blueprint
-python3 guide.py
 python3 traits.py
 python3 bonuses.py      # alloy set bonuses and trait combos (BonusData.java, tooltip text)
 python3 foundry_all.py
 python3 dynlights.py    # LambDynamicLights light levels (DynamicLightData.java)
 python3 extras.py       # second ingredients (MA gemstones, attuned crystals)
 python3 balance.py --report > /tmp/balance_report.txt
+python3 tag_names.py     # names for every tag we ship (recipe viewers show them)
+python3 guide.py         # after everything it describes: traits, stats, melting temperatures, bonuses
+python3 guide_theme.py
+python3 mod_aliases.py   # last: data for one mod works with the other mod that ships the same materials

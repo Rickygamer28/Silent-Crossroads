@@ -1,0 +1,251 @@
+{
+  "name": "Alex's Mobs",
+  "icon": "alexsmobs:textures/item/bear_fur.png",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 117,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Alex's Mobs, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/bear_fur",
+      "title": "Bear Fur",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Rustic I, Bastion I, Soft II (head); Organic I, Beastmaster I (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_bear_fur"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/bison_fur",
+      "title": "Bison Fur",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Rustic I, Snow Walker I, Bastion I (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_bison_fur"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/bison_fur_strand",
+      "title": "Bison Fur Strand",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Stampede II (grip); Frostproof II (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_bison_fur_strand"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/blood_sac",
+      "title": "Blood Sac",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion II, Renew II, Bloodletting II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_blood_sac"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/centipede_leg",
+      "title": "Centipede",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Lining.$(br)$(metal)$(l)Head:$() Diamond tier, 0 durability.$(br)$(metal)$(l)Traits:$() Flexible II, Organic II, Venom I (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_centipede_leg"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/cockroach_wing",
+      "title": "Cockroach Wing",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Light I, Flutter I (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_cockroach_wing"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/crocodile",
+      "title": "Crocodile",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Turtle I, Flexible I, Aquatic I (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_crocodile"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/dropbear_claw",
+      "title": "Dropbear Claw",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Ambush II (head); Sharp II, Jagged II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dropbear_claw"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/elastic_tendon",
+      "title": "Elastic Tendon",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Swiftness II, Elastic II (binding).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_elastic_tendon"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/emu_feather",
+      "title": "Emu Feather",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Dodge I (fletching).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_emu_feather"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/farseer_arm",
+      "title": "Farseer Arm",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Reach II, Kitty Vision I (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_farseer_arm"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/froststalker_horn",
+      "title": "Froststalker Horn",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Frost Gore II (head); Chilled II, Sharp II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_froststalker_horn"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/gazelle_horn",
+      "title": "Gazelle Horn",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Bounding I (head); Swiftness I, Light I (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_gazelle_horn"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/hemolymph_sac",
+      "title": "Hemolymph Sac",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion II, Cure Poison I, Antivenom II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_hemolymph_sac"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/kangaroo_hide",
+      "title": "Kangaroo Hide",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Light I, Bounding I (lining).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_kangaroo_hide"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/komodo_spit",
+      "title": "Komodo Spit",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Venom II, Organic II, Septic Bite II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_komodo_spit"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/lost_tentacle",
+      "title": "Lost Tentacle",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Reach II, Grasp II (binding); Aquatic II (bowstring).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_lost_tentacle"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/mimicream",
+      "title": "Mimicream",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Synergistic III, Mimic III (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_mimicream"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/moose_antler",
+      "title": "Moose Antler",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Crude II, Organic I, Knockback I (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_moose_antler"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/racoon_tail",
+      "title": "Racoon Tail",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Swift Sneak I, Lucky I, Bandit I (binding).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_racoon_tail"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/roadrunner_feather",
+      "title": "Roadrunner Feather",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Fleet Footed I (fletching).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_roadrunner_feather"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rocky_shell",
+      "title": "Rocky Shell",
+      "text": "Stone, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Traits:$() Crushing I, Crude II, Bastion I (head); Chipping I (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rocky_shell"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/serpent_tooth",
+      "title": "Serpent Tooth",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Magma Bite II (head); Sharp II, Fiery II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_serpent_tooth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/serrated_shark_tooth",
+      "title": "Serrated Shark Tooth",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Serrated II (head); Sharp II, Jagged II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_serrated_shark_tooth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/fish_bones",
+      "title": "Skelewag Bone",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Chipping I, Aquatic I, Angler I (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_fish_bones"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/soul_heart",
+      "title": "Soul Heart",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Bloodletting II, Soul Leech II (tip); Ward Shell II (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_soul_heart"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/spiked_scute",
+      "title": "Spiked Scute",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Turtle I, Bastion II, Thorny II (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_spiked_scute"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/spiked_turtle_shell",
+      "title": "Spiked Turtle Shell",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Spiked II, Shell Up II, Bastion II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_spiked_turtle_shell"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/straddlite",
+      "title": "Straddlite",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Organic II, Crackler I, Heat-Resistant II (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_straddlite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/tarantula_hawk_wing",
+      "title": "Tarantula Hawk Wing",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Flexible II, Light II, Venom II (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_tarantula_hawk_wing"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/void_worm",
+      "title": "Void Worm",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle, Coating.$(br)$(metal)$(l)Traits:$() Void Ward I, Adamant III, Spell Damage II (coating); Hard III (handle).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_void_worm"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/void_worm_eye",
+      "title": "Void Worm Eye",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Void Ripper III, Void Edge III (tip); Farsight III, Shade III (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_void_worm_eye"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/whale_tooth",
+      "title": "Whale Tooth",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Aquatic II, Echolocation II (head); Chipping II (tip).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_whale_tooth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/whole_tarantula_hawk_wing",
+      "title": "Whole Tarantula Hawk Wing",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Fletching.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_whole_tarantula_hawk_wing"
+    }
+  ],
+  "flag": "mod:alexsmobs"
+}

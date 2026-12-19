@@ -1,18 +1,23 @@
 {
   "name": "Draconic Vibranium",
-  "icon": "silentcrossroads:draconic_vibranium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/draconic_vibranium.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 37,
+  "sortnum": 39,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:draconic_vibranium_ingot",
-      "text": "Made from Vibranium and Awakened Draconium, with Dragon Breath in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 26 attack, 26 mining speed, 40 armor."
+      "text": "Made from Vibranium and Awakened Draconium, plus Dragon Breath in the crafting grid, or mixed in the Gear Forge.$(br2)Endgame tier: 9001 durability, 26 attack, 26 speed, 40 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:draconic_vibranium",
+      "text": "Draconic Vibranium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)3000$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Draconic Vibranium plates gives:$(br2)$(l)Warborn IV:$() +20% damage dealt.$(br)$(l)Dragonhide IV:$() 60% less fire and explosion damage.$(br2)Nine ingots make a $(l)Block of Draconic Vibranium$(). With Productive Metalworks, the block melts in the Foundry and molten Draconic Vibranium casts back into it in a casting basin."
+      "text": "A full set of Draconic Vibranium armor gives:$(br2)$(l)Warborn IV:$() +20% damage dealt.$(br)$(l)Dragonhide IV:$() 60% less fire and explosion damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:allthemodium,mod:draconicevolution",

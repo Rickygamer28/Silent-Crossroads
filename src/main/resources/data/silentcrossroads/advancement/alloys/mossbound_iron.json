@@ -36,7 +36,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#c:ingots/prosperity"
+            "items": "#silentcrossroads:materials/prosperity"
           }
         ]
       }

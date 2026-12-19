@@ -1,0 +1,20 @@
+{
+  "name": "Hexerei",
+  "icon": "hexerei:textures/item/selenite_shard.png",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 147,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Hexerei: Selenite.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/selenite",
+      "title": "Selenite",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 263 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I, Holy I, Lustrous I (head).",
+      "flag": "silentcrossroads_tag_c_gems_selenite"
+    }
+  ],
+  "flag": "mod:hexerei"
+}

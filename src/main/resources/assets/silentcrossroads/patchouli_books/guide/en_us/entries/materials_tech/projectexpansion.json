@@ -1,0 +1,111 @@
+{
+  "name": "ProjectExpansion",
+  "icon": "projectexpansion:textures/item/matter/blue.png",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 167,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from ProjectExpansion, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/blue_matter",
+      "title": "Blue Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_blue_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/cyan_matter",
+      "title": "Cyan Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_cyan_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/fading_matter",
+      "title": "Fading Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_fading_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/final_star_shard",
+      "title": "Final Star Shard",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Mighty IV, Renew IV, EMC Condensing III (coating); Lucky IV (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_final_star_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/green_matter",
+      "title": "Green Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_green_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ianthium",
+      "title": "Ianthium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Accelerate II, Imperial II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_ianthium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/lime_matter",
+      "title": "Lime Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_lime_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/magenta_matter",
+      "title": "Magenta Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_magenta_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/orange_matter",
+      "title": "Orange Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_orange_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/pink_matter",
+      "title": "Pink Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_pink_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/purple_matter",
+      "title": "Purple Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_purple_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/violet_matter",
+      "title": "Violet Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_violet_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/white_matter",
+      "title": "White Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_white_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/yellow_matter",
+      "title": "Yellow Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_yellow_matter"
+    }
+  ],
+  "flag": "mod:projectexpansion"
+}

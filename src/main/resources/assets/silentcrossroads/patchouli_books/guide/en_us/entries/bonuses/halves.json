@@ -1,0 +1,195 @@
+{
+  "name": "Bonus Halves",
+  "icon": "minecraft:gold_ingot",
+  "category": "silentcrossroads:bonuses",
+  "sortnum": 196,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every half by level, and the metals that bring it. A set's halves add up: an alloy of fire and ice metals gets both Ember and Frost."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ember",
+      "text": "$(li)I: Attackers burn for 3 s$(li)II: Attackers burn for 4 s$(li)III: Attackers burn for 5 s$(li)IV: Attackers burn for 6 s$(li)V: Attackers burn for 7 s"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)From:$() Blazegold, Blazing Crystal, Dawnstone, Fiery, Fire Dragonsteel, Ignitium, Nether Gobber and Nichrome and more."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Frost",
+      "text": "$(li)I: Attackers get Slowness I for 3 s$(li)II: Attackers get Slowness II for 3 s$(li)III: Attackers get Slowness III for 3 s$(li)IV: Attackers get Slowness III for 3 s$(li)V: Attackers get Slowness III for 3 s$(br2)$(l)From:$() Froststeel and Ice Dragonsteel."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Soulguard",
+      "text": "$(li)I: Once every 30 s, a hit on you is cut by 50%$(li)II: Once every 30 s, a hit on you is cut by 60%$(li)III: Once every 30 s, a hit on you is cut by 70%$(li)IV: Once every 30 s, a hit on you is cut by 80%"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)V: Once every 30 s, a hit on you is cut by 90%$(br2)$(l)From:$() Soul Stained Steel, Soularium and Spirit Attuned Gem."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Void",
+      "text": "$(li)I: Attackers get Wither I for 3 s$(li)II: Attackers get Wither I for 3 s$(li)III: Attackers get Wither II for 3 s$(li)IV: Attackers get Wither II for 3 s$(li)V: Attackers get Wither II for 3 s"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)From:$() Arcanus Dark Matter, Charged Void Metal and Void Metal."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Hallowed",
+      "text": "$(li)I: Regeneration I below half health; +5% damage to undead$(li)II: Regeneration I below half health; +10% damage to undead$(li)III: Regeneration I below half health; +15% damage to undead"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)IV: Regeneration II below half health; +20% damage to undead$(li)V: Regeneration II below half health; +25% damage to undead$(br2)$(l)From:$() Arcane Silver, Elementium, Hallowed Gold and Ichorium."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Storm",
+      "text": "$(li)I: 5% chance to strike attackers with lightning (8 s cooldown)$(li)II: 10% chance to strike attackers with lightning (8 s cooldown)$(li)III: 15% chance to strike attackers with lightning (8 s cooldown)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)IV: 20% chance to strike attackers with lightning (8 s cooldown)$(li)V: 25% chance to strike attackers with lightning (8 s cooldown)$(br2)$(l)From:$() Charged Certus Quartz, Lightning Dragonsteel and Nitro Crystal."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Charged",
+      "text": "$(li)I: Speed I$(li)II: Speed I$(li)III: Speed II$(li)IV: Speed II$(li)V: Speed II$(br2)$(l)From:$() Empowered Restonia Crystal, Energite, Energized Steel, Fluxite, Pulsating Crystal, Spirited Crystal and Vibrant Alloy."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Arcane",
+      "text": "$(li)I: 10% less magic damage$(li)II: 20% less magic damage$(li)III: 30% less magic damage$(li)IV: 40% less magic damage$(li)V: 50% less magic damage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)From:$() Arcane Crystal, Arcane Gold, Arcane Ingot, Mana Diamond, Mithminite, Mithril, Mithrillium and Salis Metal and more."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Verdant",
+      "text": "$(li)I: Each piece repairs 1 durability every 7 s$(li)II: Each piece repairs 1 durability every 6 s$(li)III: Each piece repairs 1 durability every 5 s$(li)IV: Each piece repairs 1 durability every 4 s"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)V: Each piece repairs 1 durability every 3 s$(br2)$(l)From:$() Gaia Spirit Ingot, Manasteel, Prudentium, Steeleaf and Terrasteel."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Skyborne",
+      "text": "$(li)I: 25% less fall damage$(li)II: 50% less fall damage$(li)III: 75% less fall damage$(li)IV: 100% less fall damage$(li)V: 100% less fall damage$(br2)$(l)From:$() Celestigem, Gravitite and Zanite."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Starlit",
+      "text": "$(li)I: Night Vision$(li)II: Night Vision and Luck I$(li)III: Night Vision and Luck II$(li)IV: Night Vision and Luck III$(li)V: Night Vision and Luck IV"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)From:$() Celestial Crystal, Dream Metal, Infinity, Moonstone Shard, Rock Crystal and Starmetal."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chrono",
+      "text": "$(li)I: 4% chance to dodge a hit$(li)II: 8% chance to dodge a hit$(li)III: 12% chance to dodge a hit$(li)IV: 16% chance to dodge a hit$(li)V: 20% chance to dodge a hit"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)From:$() Amber, Ancient Metal, Artronic Gold, Forgotten Metal, Prescient Crystal, Time Crystal, Zeiton and Zeiton Steel."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fortune",
+      "text": "$(li)I: Luck I$(li)II: Luck II$(li)III: Luck III$(li)IV: Luck IV$(li)V: Luck V$(br2)$(l)From:$() Cthonic Gold, Deorum, Empowered Emeradic Crystal, Perfect Buddysteel and Prosperity."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Dragonhide",
+      "text": "$(li)I: 15% less fire and explosion damage$(li)II: 30% less fire and explosion damage$(li)III: 45% less fire and explosion damage$(li)IV: 60% less fire and explosion damage$(li)V: 75% less fire and explosion damage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)From:$() Awakened Draconium, Draconium and Red Geode."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bulwark",
+      "text": "$(li)I: 3% less damage from everything$(li)II: 6% less damage from everything$(li)III: 9% less damage from everything$(li)IV: 12% less damage from everything$(li)V: 15% less damage from everything"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)From:$() Allthemodium, Andesite Alloy, Bedrockium, Dark Steel, Duratium, Dwarven Mithril, Ferricore and Knightmetal and more."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chaos",
+      "text": "$(li)I: 10% chance to give attackers a random bad effect for 4 s$(li)II: 20% chance to give attackers a random bad effect for 4 s$(li)III: 30% chance to give attackers a random bad effect for 4 s"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)IV: 40% chance to give attackers a random bad effect for 4 s$(li)V: 50% chance to give attackers a random bad effect for 4 s$(br2)$(l)From:$() Chaos Heart, Cinnabar, Primordial Pearl and Randomium."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Dense Matter",
+      "text": "$(li)I: Reflects 10% of the damage you take back at the attacker$(li)II: Reflects 20% of the damage you take back at the attacker$(li)III: Reflects 30% of the damage you take back at the attacker$(li)IV: Reflects 40% of the damage you take back at the attacker"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)V: Reflects 50% of the damage you take back at the attacker$(br2)$(l)From:$() Dark Matter, Dwarf Star Alloy, Ianthium, Neutronium, Red Matter, Unobtainium and Violet Matter."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bloodthirst",
+      "text": "$(li)I: Your melee hits heal you for 3% of their damage$(li)II: Your melee hits heal you for 6% of their damage$(li)III: Your melee hits heal you for 9% of their damage$(li)IV: Your melee hits heal you for 12% of their damage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)V: Your melee hits heal you for 15% of their damage$(br2)$(l)From:$() Cursium, Demon Metal and Malignant Pewter."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ender",
+      "text": "$(li)I: 15% chance for projectiles to pass through you$(li)II: 30% chance for projectiles to pass through you$(li)III: 45% chance for projectiles to pass through you$(li)IV: 60% chance for projectiles to pass through you"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)V: 60% chance for projectiles to pass through you$(br2)$(l)From:$() End Gobber, End Steel, Enderite, Iesnium and Purple Geode."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Nightstalker",
+      "text": "$(li)I: +8% damage at night$(li)II: +16% damage at night$(li)III: +24% damage at night$(li)IV: +32% damage at night$(li)V: +40% damage at night"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)From:$() Black Quartz, Dark Gem, Eclipse Alloy, Ghost Ingot, Shadow Gem and Utherium."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Overclock",
+      "text": "$(li)I: Haste I$(li)II: Haste I$(li)III: Haste II$(li)IV: Haste II$(li)V: Haste II$(br2)$(l)From:$() Certus Quartz, Chrome, Fluix, Iridium, Quartz Enriched Copper and Quartz Enriched Iron."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bounce",
+      "text": "$(li)I: Jump Boost I; 15% less fall damage$(li)II: Jump Boost I; 30% less fall damage$(li)III: Jump Boost II; 45% less fall damage$(li)IV: Jump Boost II; 60% less fall damage$(li)V: Jump Boost II; 75% less fall damage$(br2)$(l)From:$() Pink Slime."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Warborn",
+      "text": "$(li)I: +5% damage dealt$(li)II: +10% damage dealt$(li)III: +15% damage dealt$(li)IV: +20% damage dealt$(li)V: +25% damage dealt"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)From:$() Awakened Supremium, Crystal Matrix, Imperium, Insanium, Supremium, Unobtainium-Vibranium Alloy and Vibranium."
+    }
+  ]
+}

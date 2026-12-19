@@ -1,18 +1,23 @@
 {
   "name": "Frostforged Steel",
-  "icon": "silentcrossroads:frostforged_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/frostforged_steel.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 9,
+  "sortnum": 11,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:frostforged_steel_ingot",
-      "text": "Made from Ice Dragonsteel and Knightmetal, with Blue Ice in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8400 durability, 22 attack, 19 mining speed, 38 armor."
+      "text": "Made from Ice Dragonsteel and Knightmetal, plus Blue Ice in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 8400 durability, 22 attack, 19 speed, 38 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:frostforged_steel",
+      "text": "Frostforged Steel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)2000$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Frostforged Steel plates gives:$(br2)$(l)Frost III:$() Attackers get Slowness III for 3 s.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a $(l)Block of Frostforged Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Frostforged Steel casts back into it in a casting basin."
+      "text": "A full set of Frostforged Steel armor gives:$(br2)$(l)Frost III:$() Attackers get Slowness III for 3 s.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:iceandfire,mod:twilightforest",

@@ -9,8 +9,17 @@
       "modid": "thaumaturge"
     },
     {
-      "type": "neoforge:mod_loaded",
-      "modid": "thaumaturgetinker"
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge_tinkerer"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturgictinkerer"
+        }
+      ]
     }
   ],
   "type": "productivemetalworks:item_melting",

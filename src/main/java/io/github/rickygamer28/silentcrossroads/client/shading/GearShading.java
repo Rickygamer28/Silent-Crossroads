@@ -107,8 +107,16 @@ public final class GearShading {
         return fromLab(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f);
     }
 
+    /** How strong the shading is (the shading_strength option): 0 flat, 1 normal, 2 deeper. */
+    private static volatile double strength = 1.0;
+
+    public static void setStrength(double s) {
+        strength = Math.max(0, Math.min(2, s));
+    }
+
     /** The colour of a pixel at shade q and place t (0 = handle end, 1 = far end) on a part with these colours. */
     public static int colourAt(int[] bases, double q, double t, boolean soft) {
+        q = Math.max(0, Math.min(1, 0.62 + (q - 0.62) * strength));
         if (bases.length == 1) return shade(bases[0], q, soft);
         double s = Math.max(0, Math.min(1, t)) * (bases.length - 1);
         int i = Math.min((int) s, bases.length - 2);
@@ -213,11 +221,24 @@ public final class GearShading {
 
     // ------------------------------------------------------------------------------------------ bands
 
+    /**
+     * A shade from a level's rank, only as deep as the texture's contrast: full depth gives the rank itself, less
+     * depth keeps the shades closer to the material's own colour (which sits at 0.62 on the ramp).
+     */
+    public static double centred(double rank, double depth) {
+        return 0.62 + (rank - 0.62) * depth;
+    }
+
     /** One band of a part texture: its shade level (0..levels-1), its section along the part, and its pixels. */
-    public record Band(int level, int levels, int segment, int[] pixels) {
-        /** The band's shade, 0 = darkest level, 1 = brightest. */
+    public record Band(int level, int levels, int segment, int[] pixels, double depth) {
+        /**
+         * The band's shade, 0 = darkest .. 1 = brightest: its level's rank, with the shading only as deep as the
+         * texture's own contrast (a nearly flat texture, such as a binding's light greys, gets gentle shading around
+         * the material's own colour).
+         */
         public double q() {
-            return levels > 1 ? (double) level / (levels - 1) : 0.7;
+            double rank = levels > 1 ? (double) level / (levels - 1) : 0.7;
+            return centred(rank, depth);
         }
 
         /** The middle of the band's section along the part, 0..1. */
@@ -231,9 +252,20 @@ public final class GearShading {
      * and section along the part (x - y, handle end to far end). Pixels are indices into the texture (y * w + x).
      */
     public static List<Band> split(int[] argb, int w, int h, int segments) {
+        return split(argb, w, h, segments, false);
+    }
+
+    /**
+     * As {@link #split(int[], int, int, int)}; radial: the sections run out from the texture's centre instead of
+     * along the diagonal (a shuriken's blades point every way).
+     */
+    public static List<Band> split(int[] argb, int w, int h, int segments, boolean radial) {
+        java.util.function.IntToDoubleFunction along = radial
+                ? i -> Math.hypot((i % w) + 0.5 - w / 2.0, (i / w) + 0.5 - h / 2.0)
+                : i -> (i % w) - (i / w);
         Map<Integer, Integer> levelOf = new HashMap<>();
         List<Integer> lv = new ArrayList<>();
-        int lo = Integer.MAX_VALUE, hi = Integer.MIN_VALUE;
+        double lo = Double.MAX_VALUE, hi = -Double.MAX_VALUE;
         for (int i = 0; i < argb.length; i++) {
             if ((argb[i] >>> 24) < 128) continue;
             int lum = luminance(argb[i]);
@@ -241,7 +273,7 @@ public final class GearShading {
                 levelOf.put(lum, 0);
                 lv.add(lum);
             }
-            int a = (i % w) - (i / w);
+            double a = along.applyAsDouble(i);
             lo = Math.min(lo, a);
             hi = Math.max(hi, a);
         }
@@ -251,12 +283,15 @@ public final class GearShading {
         for (int i = 0; i < argb.length; i++) {
             if ((argb[i] >>> 24) < 128) continue;
             int level = levelOf.get(luminance(argb[i]));
-            double t = hi > lo ? (double) ((i % w) - (i / w) - lo) / (hi - lo) : 0.5;
+            double t = hi > lo ? (along.applyAsDouble(i) - lo) / (hi - lo) : 0.5;
             int seg = Math.min((int) (t * segments), segments - 1);
             groups.computeIfAbsent(((long) level << 16) | seg, k -> new ArrayList<>()).add(i);
         }
+        // how much contrast the texture has: full depth from 150 levels of brightness between its darkest and lightest
+        double depth = lv.isEmpty() ? 1 : Math.max(0.3, Math.min(1.0, (lv.get(lv.size() - 1) - lv.get(0)) / 150.0));
         List<Band> out = new ArrayList<>();
-        groups.forEach((key, px) -> out.add(new Band((int) (key >> 16), lv.size(), (int) (key & 0xFFFF), px.stream().mapToInt(Integer::intValue).toArray())));
+        groups.forEach((key, px) -> out.add(new Band((int) (key >> 16), lv.size(), (int) (key & 0xFFFF),
+                px.stream().mapToInt(Integer::intValue).toArray(), depth)));
         out.sort((x, y) -> x.level != y.level ? Integer.compare(x.level, y.level) : Integer.compare(x.segment, y.segment));
         return out;
     }
@@ -264,6 +299,32 @@ public final class GearShading {
     /** Perceived brightness of an ARGB pixel, 0..255 (levels of a grey texture keep their order). */
     public static int luminance(int argb) {
         return (int) Math.round(toLab(argb & 0xFFFFFF)[0] * 255);
+    }
+
+    /**
+     * A handle drawn like a vanilla stick from a rod texture's outline: the shadow edge (no rod pixel to the right or
+     * below) darkest, the lit edge (none to the left or above) mid-dark, and the middle alternating light and mid
+     * brown row by row, as vanilla's handles are. Returns a grey texture with those four levels.
+     */
+    public static int[] stickStyle(int[] argb, int w) {
+        int[] out = new int[argb.length];
+        int[] grey = {0x28, 0x58, 0x98, 0xD8};
+        for (int i = 0; i < argb.length; i++) {
+            if ((argb[i] >>> 24) < 128) continue;
+            int x = i % w, y = i / w;
+            boolean dark = !opaque(argb, w, x + 1, y) || !opaque(argb, w, x, y + 1);
+            boolean lit = !opaque(argb, w, x - 1, y) || !opaque(argb, w, x, y - 1);
+            int level = dark && !lit ? 0 : lit && !dark ? 1 : (y % 2 == 0 ? 3 : 2);
+            if (dark && lit) level = y % 2 == 0 ? 2 : 3;
+            int v = grey[level];
+            out[i] = 0xFF000000 | v << 16 | v << 8 | v;
+        }
+        return out;
+    }
+
+    private static boolean opaque(int[] argb, int w, int x, int y) {
+        int h = argb.length / w;
+        return x >= 0 && y >= 0 && x < w && y < h && (argb[y * w + x] >>> 24) >= 128;
     }
 
     /**

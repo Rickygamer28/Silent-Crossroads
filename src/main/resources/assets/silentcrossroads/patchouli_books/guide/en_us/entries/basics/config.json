@@ -2,7 +2,7 @@
   "name": "Settings and Checks",
   "icon": "minecraft:comparator",
   "category": "silentcrossroads:basics",
-  "sortnum": 2,
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
@@ -11,6 +11,14 @@
     {
       "type": "patchouli:text",
       "text": "$(l)/silentcrossroads check_casting$() (operators) asks Productive Metalworks' casting table, for every Crossroads alloy and every add-on cast, whether casting works, and lists anything that doesn't."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)/silentcrossroads gear <type>$() (operators) gives Silent Gear gear with random materials it can be made from: $(l)random$() or $(l)armor_set$() for the type, then $(l)material <id>$() for the head, or $(l)mixed$() for a head of three materials with a tip, grip and binding, then a count and players."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each player's own $(l)config/silentcrossroads-client.toml$() sets gear shading: on or off, its strength, and on or off for held items, worn armor, arrows and the trident, and item models; and vanilla shapes."
     }
   ]
 }

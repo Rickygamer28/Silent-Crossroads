@@ -194,7 +194,7 @@ TEXTURES = {
     "forgotten_metal": "undergarden:item/forgotten_ingot",
     "gaia": "botania:item/gaia_ingot",
     "primordial_pearl": "thaumaturge:item/primordial_pearl",
-    "ichorium": "thaumaturgetinker:items/ichorium",
+    "ichorium": "thaumaturge_tinkerer:items/ichor_ingot",
     "dwarf_star_alloy": "timevortex:item/dwarf_star_alloy_ingot",
     "duratium": "oritech:item/duratium_ingot",
     "nitro_crystal": "powah:item/crystal_nitro",

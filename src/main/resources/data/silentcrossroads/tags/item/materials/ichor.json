@@ -2,7 +2,11 @@
   "replace": false,
   "values": [
     {
-      "id": "thaumaturgetinker:ichor",
+      "id": "thaumaturge_tinkerer:ichor",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:ichor",
       "required": false
     }
   ]

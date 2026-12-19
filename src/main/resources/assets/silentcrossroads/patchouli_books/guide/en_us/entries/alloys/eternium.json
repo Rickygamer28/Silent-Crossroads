@@ -1,18 +1,23 @@
 {
   "name": "Eternium",
-  "icon": "silentcrossroads:eternium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/eternium.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 102,
+  "sortnum": 104,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:eternium_ingot",
-      "text": "Made from Infinity, Unobtainium-Vibranium Alloy and Awakened Supremium, with Heavy Core in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 10799 durability, 108 attack, 108 mining speed, 59 armor."
+      "text": "Made from Infinity, Unobtainium-Vibranium Alloy and Awakened Supremium, plus Heavy Core in the crafting grid, or mixed in the Gear Forge.$(br2)Endgame tier: 10799 durability, 108 attack, 108 speed, 59 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:eternium",
+      "text": "Eternium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)3000$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Eternium plates gives:$(br2)$(l)Starlit IV:$() Night Vision and Luck III.$(br)$(l)Warborn V:$() +25% damage dealt.$(br2)Nine ingots make a $(l)Block of Eternium$(). With Productive Metalworks, the block melts in the Foundry and molten Eternium casts back into it in a casting basin."
+      "text": "A full set of Eternium armor gives:$(br2)$(l)Starlit IV:$() Night Vision and Luck III.$(br)$(l)Warborn V:$() +25% damage dealt.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:avaritia,mod:allthemodium,mod:mysticalagriculture",

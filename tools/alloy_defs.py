@@ -137,7 +137,7 @@ ALLOYS = [
     Alloy("vortex_steel", "Vortex Steel", ('zeiton_steel', 'ianthium'), ('timevortex', 'projectexpansion'), "minecraft:chorus_fruit", ('586C7A', '783BA4')),
     # --- late
     Alloy("elder_gaiasteel", "Elder Gaiasteel", ('forgotten_metal', 'gaia'), ('undergarden', 'botania'), "minecraft:totem_of_undying", ('28AB8A', '0F0F0F')),
-    Alloy("primordial_ichorium", "Primordial Ichorium", ('primordial_pearl', 'ichorium'), ('thaumaturge', 'thaumaturgetinker'), "minecraft:ghast_tear", ('F08A5C', 'E06D1B')),
+    Alloy("primordial_ichorium", "Primordial Ichorium", ('primordial_pearl', 'ichorium'), ('thaumaturge', 'thaumaturge_tinkerer'), "minecraft:ghast_tear", ('F08A5C', 'E06D1B')),
     Alloy("collapsar_steel", "Collapsar Steel", ('dwarf_star_alloy', 'duratium'), ('timevortex', 'oritech'), "minecraft:netherite_scrap", ('504A7A', '412D5C')),
     Alloy("nitroflame_dragonsteel", "Nitroflame Dragonsteel", ('nitro_crystal', 'dragonsteel_fire'), ('powah', 'iceandfire'), "minecraft:tnt", ('970000', 'E04029')),
     Alloy("umbral_mithminite", "Umbral Mithminite", ('arcanus_dark_matter', 'mithminite'), ('forbidden_arcanus', 'thaumadditions'), "minecraft:sculk_catalyst", ('360048', '5F0033')),
@@ -175,7 +175,7 @@ ALLOYS = [
     Alloy("umbral_eclipse", "Umbral Eclipse", ('eclipse_alloy', 'ghost_ingot', 'charged_void_metal', 'purple_geode'), ('justdirethings', 'iceandfire', 'voidinspire', 'wyrmroost'), "minecraft:ender_eye", ('6D9195', '68E1B7', '432469', 'E01BED')),
     Alloy("event_horizon_alloy", "Event Horizon Alloy", ('duratium', 'bedrockium', 'dwarf_star_alloy', 'neutronium'), ('oritech', 'excessive_utilities', 'timevortex', 'avaritia'), "minecraft:heavy_core", ('412D5C', 'B5B5B5', '504A7A', 'AEB2CD')),
     Alloy("wyrmflame_draconium", "Wyrmflame Draconium", ('draconium', 'pyrium', 'fiery_ingot'), ('draconicevolution', 'irons_spellbooks', 'twilightforest'), "minecraft:dragon_breath", ('4C0E80', 'D6AF39', 'FBAD24')),
-    Alloy("ichorglass_matrix", "Ichorglass Matrix", ('crystal_matrix', 'ichorium', 'primordial_pearl'), ('avaritia', 'thaumaturgetinker', 'thaumaturge'), "minecraft:end_crystal", ('4FC1A4', 'E06D1B', 'F08A5C')),
+    Alloy("ichorglass_matrix", "Ichorglass Matrix", ('crystal_matrix', 'ichorium', 'primordial_pearl'), ('avaritia', 'thaumaturge_tinkerer', 'thaumaturge'), "minecraft:end_crystal", ('4FC1A4', 'E06D1B', 'F08A5C')),
     Alloy("bountiful_insanite", "Bountiful Insanite", ('insanium', 'perfect_buddysteel', 'empowered_emeradic_crystal'), ('mysticalagradditions', 'buddycards', 'actuallyadditions'), "minecraft:enchanted_golden_apple", ('960CF2', 'FB8462', '47CF43')),
     Alloy("doomforged_matter", "Doomforged Matter", ('cursium', 'forgotten_metal', 'dark_matter'), ('cataclysm', 'undergarden', 'projecte'), "minecraft:wither_skeleton_skull", ('39D2B2', '28AB8A', '3A173E')),
     Alloy("starborn_vibranium", "Starborn Vibranium", ('vibranium', 'gobber_end', 'starmetal'), ('allthemodium', 'gobber2', 'astralsorcery'), "minecraft:nether_star", ('26DE88', '33D29C', '3299FF')),

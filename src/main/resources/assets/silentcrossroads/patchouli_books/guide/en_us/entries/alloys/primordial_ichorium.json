@@ -1,20 +1,29 @@
 {
   "name": "Primordial Ichorium",
-  "icon": "silentcrossroads:primordial_ichorium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/primordial_ichorium.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 59,
+  "sortnum": 61,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:primordial_ichorium_ingot",
-      "text": "Made from Primordial Pearl and Ichorium, with Ghast Tear in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3566 durability, 8 attack, 18.5 mining speed, 25 armor."
+      "text": "Made from Primordial Pearl and Ichorium, plus Ghast Tear in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 3566 durability, 8 attack, 18.5 speed, 25 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:primordial_ichorium",
+      "text": "Primordial Ichorium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)1500$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Primordial Ichorium plates gives:$(br2)$(l)Chaos III:$() 30% chance to give attackers a random bad effect for 4 s.$(br)$(l)Hallowed III:$() Regeneration I below half health; +15% damage to undead.$(br2)Nine ingots make a $(l)Block of Primordial Ichorium$(). With Productive Metalworks, the block melts in the Foundry and molten Primordial Ichorium casts back into it in a casting basin."
+      "text": "A full set of Primordial Ichorium armor gives:$(br2)$(l)Chaos III:$() 30% chance to give attackers a random bad effect for 4 s.$(br)$(l)Hallowed III:$() Regeneration I below half health; +15% damage to undead."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:thaumaturge,mod:thaumaturgetinker",
+  "flag": "&mod:thaumaturge,silentcrossroads_tinkerer",
   "advancement": "silentcrossroads:alloys/primordial_ichorium"
 }

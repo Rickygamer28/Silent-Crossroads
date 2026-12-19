@@ -1,0 +1,41 @@
+{
+  "name": "All the Ores",
+  "icon": "alltheores:textures/item/cinnabar.png",
+  "category": "silentcrossroads:materials_ores",
+  "sortnum": 118,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from All the Ores: Cinnabar, Fluorite, Iridium and Netherite Rod.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/cinnabar",
+      "title": "Cinnabar",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 263 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Venom I, Lustrous I (head); Cure Poison I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_cinnabar"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/fluorite",
+      "title": "Fluorite",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Fluorescent I (head); Lucid I, Lucky I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_fluorite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/iridium",
+      "title": "Iridium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Radiation Shield II, Hard II, Lustrous II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_iridium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:rods/netherite",
+      "title": "Netherite Rod",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Sturdy III, Heat-Resistant III, Fireproof Core III (handle).",
+      "flag": "silentcrossroads_tag_c_rods_netherite"
+    }
+  ],
+  "flag": "mod:alltheores"
+}

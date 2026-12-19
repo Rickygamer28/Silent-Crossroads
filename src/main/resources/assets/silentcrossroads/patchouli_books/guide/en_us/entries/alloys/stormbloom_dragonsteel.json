@@ -1,18 +1,27 @@
 {
   "name": "Stormbloom Dragonsteel",
-  "icon": "silentcrossroads:stormbloom_dragonsteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/stormbloom_dragonsteel.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 88,
+  "sortnum": 90,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:stormbloom_dragonsteel_ingot",
-      "text": "Made from Lightning Dragonsteel, Terrasteel and Nitro Crystal, with Lightning Rod in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8640 durability, 22.5 attack, 19.5 mining speed, 39 armor."
+      "text": "Made from Lightning Dragonsteel, Terrasteel and Nitro Crystal, plus Lightning Rod in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 8640 durability, 22.5 attack, 19.5 speed, 39 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:stormbloom_dragonsteel",
+      "text": "Stormbloom Dragonsteel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)2000$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Stormbloom Dragonsteel plates gives:$(br2)$(l)Storm IV:$() 20% chance to strike attackers with lightning (8 s cooldown).$(br)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br2)Nine ingots make a $(l)Block of Stormbloom Dragonsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Stormbloom Dragonsteel casts back into it in a casting basin."
+      "text": "A full set of Stormbloom Dragonsteel armor gives:$(br2)$(l)Storm IV:$() 20% chance to strike attackers with lightning (8 s cooldown).$(br)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:iceandfire,mod:botania,mod:powah",

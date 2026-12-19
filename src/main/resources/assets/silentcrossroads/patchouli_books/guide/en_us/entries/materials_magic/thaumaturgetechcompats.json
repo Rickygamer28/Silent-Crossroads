@@ -1,0 +1,41 @@
+{
+  "name": "Thaumaturge Tech Compats",
+  "icon": "thaumaturgetechcompats:textures/item/crimson_ingot.png",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 175,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Thaumaturge Tech Compats: Crimson Metal, Fibric, Rifting Metal and Salis Metal.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/crimson",
+      "title": "Crimson Metal",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Blood Price II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_crimson"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/fibric",
+      "title": "Fibric",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 630 durability.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Bending II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_fibric"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/rifting",
+      "title": "Rifting Metal",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach II, Light II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_rifting"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/salis",
+      "title": "Salis Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 565 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Lustrous I, Flexible I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_salis"
+    }
+  ],
+  "flag": "mod:thaumaturgetechcompats"
+}

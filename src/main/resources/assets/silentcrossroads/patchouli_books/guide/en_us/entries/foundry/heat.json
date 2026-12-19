@@ -1,0 +1,25 @@
+{
+  "name": "Heat and Fuel",
+  "icon": "minecraft:lava_bucket",
+  "category": "silentcrossroads:foundry",
+  "sortnum": 191,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Heat and Fuel",
+      "text": "Every metal melts at a $(l)temperature$(): the Foundry's heat has to reach it. The heat comes from what fuels it:$(li)Lava: $(hot)1500$()$(li)Soul lava (Allthemodium): $(hot)3000$()$(li)Powered heating coil: $(hot)1500$()$(li)High-powered heating coil: $(hot)3000$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Melting costs fuel for every mB that comes out:$(li)Lava: 0.2 mB of lava for each mB melted$(li)Soul lava (Allthemodium): 0.1 mB for each mB melted$(li)Powered heating coil: 30 FE for each mB melted$(li)High-powered heating coil: 40 FE for each mB melted"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "So a block costs nine times what an ingot does."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Silent Crossroads' metals and gems melt at their stage's temperature:$(li)Early game: $(hot)800$()$(li)Mid game: $(hot)1000$()$(li)Late game: $(hot)1200$()$(li)Endgame: $(hot)1500$()$(br2)A few hotter ones need soul lava or high-powered coils: see $(l:silentcrossroads:foundry/hot)Hot Metals$(/l). An alloy melts at its hottest metal's temperature."
+    }
+  ]
+}

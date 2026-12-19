@@ -15,6 +15,10 @@
     {
       "type": "patchouli:text",
       "text": "Materials follow a stage ladder: early, mid, late and endgame. Traits on a material grow a level with each stage, and the material's stats sit on the same ladder as Silent Gear's own metals."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)In this book:$()$(li)$(l:silentcrossroads:basics/gear_shading)Gear Shading$(/l): how your gear looks$(li)Materials by Mod: every material, mod by mod$(li)Crossroads Alloys: one page per alloy$(li)$(l:silentcrossroads:bonuses/overview)Set Bonuses$(/l): sets, coatings and combos$(li)The Foundry and the Gear Forge (with Productive Metalworks)$(li)Add-on Gear and the Drill"
     }
   ]
 }

@@ -1,0 +1,7 @@
+{
+  "name": "Magic mods",
+  "description": "Spirits, vis, mana, souls and spellbooks.",
+  "icon": "minecraft:enchanted_book",
+  "sortnum": 0,
+  "parent": "silentcrossroads:materials"
+}
