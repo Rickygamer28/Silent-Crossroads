@@ -12,91 +12,91 @@
       "type": "patchouli:spotlight",
       "item": "botania:dragonstone",
       "title": "Dragonstone",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2000 durability.$(br)$(metal)$(l)Traits:$() Lustrous III (head)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2000 durability.$(br)$(metal)$(l)Traits:$() Mana Mend III, Brilliant I, Refractive I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:dreamwood_twig",
       "title": "Dreamwood Twig",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Mana Mend II, Flexible II, Light II (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:elementium_ingot",
       "title": "Elementium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Light I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Pixie's Grace II, Light II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:life_essence",
       "title": "Gaia Spirit",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Gaia's Bane III, Mighty III (tip); Ward Shell III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:gaia_ingot",
       "title": "Gaia Spirit Ingot",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Mighty III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Second Wind I, Mana Mend III, Gaia's Bane III (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:livingwood_twig",
       "title": "Livingwood Twig",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Organic I, Flexible I, Mana Mend I (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:mana_diamond",
       "title": "Mana Diamond",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1664 durability.$(br)$(metal)$(l)Traits:$() Lustrous II (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1664 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Lustrous II, Brilliant I (head); Ward Shell II, Lucky II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:mana_pearl",
       "title": "Mana Pearl",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Mana Mend II, Lustrous II (tip); Lucky II, Ambrosial II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:mana_string",
       "title": "Mana String",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Mana Mend I, Flexible I (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:manasteel_ingot",
       "title": "Manasteel",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 300 durability.$(br)$(metal)$(l)Traits:$() Malleable I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 300 durability.$(br)$(metal)$(l)Traits:$() Mana Mend I, Malleable I, Lustrous I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:manaweave_cloth",
       "title": "Manaweave Cloth",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining."
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Mana Mend II, Flexible II (grip); Chant Ward II (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:pixie_dust",
       "title": "Pixie Dust",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Pixie's Grace II, Lucky II (coating); Moonlit II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:red_string",
       "title": "Red String",
-      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Reach II (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:spell_cloth",
       "title": "Spellbinding Cloth",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Lining."
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Enchanted Weave II (binding); Chant Ward II (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "botania:terrasteel_ingot",
       "title": "Terrasteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3227 durability.$(br)$(metal)$(l)Traits:$() Renew II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3227 durability.$(br)$(metal)$(l)Traits:$() Mana Mend III, Renew III, Mighty III (head)."
     }
   ],
   "flag": "mod:botania"

@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "minecraft:creaking_heart",
       "title": "Creaking Heart",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Heartwood II, Sturdy II (tip); Bastion II (setting)."
     }
   ],
   "flag": "mod:vanillabackport"

@@ -18,13 +18,13 @@
       "type": "patchouli:spotlight",
       "item": "starcatcher:elderscale",
       "title": "Elderscale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic I, Sturdy I (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic II, Sturdy II, Turtle I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "starcatcher:lava_crab_claw",
       "title": "Lava Crab Claw",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery I (tip)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant II, Searing II (tip)."
     }
   ],
   "flag": "mod:starcatcher"

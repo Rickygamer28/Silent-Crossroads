@@ -12,43 +12,43 @@
       "type": "patchouli:spotlight",
       "item": "excessive_utilities:bedrockium_ingot",
       "title": "Bedrockium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Adamant II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Adamant III, Bastion III (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "excessive_utilities:demon_ingot",
       "title": "Demon Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Cursed I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Cursed I, Heat-Resistant II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "excessive_utilities:enchanted_ingot",
       "title": "Enchanted Metal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 420 durability.$(br)$(metal)$(l)Traits:$() Brilliant II (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 420 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Experience Mend I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "excessive_utilities:evil_infused_iron_ingot",
       "title": "Evil Infused Iron",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Cursed II, Mighty I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Mighty II, Withering II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "excessive_utilities:moon_stone",
       "title": "Moon Stone",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lunar Fury II (tip); Lunar II, Moonlit II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "excessive_utilities:sun_crystal",
       "title": "Sun Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Solar Flare II, Fiery II (tip); Starlight Lens II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "excessive_utilities:unstable_ingot",
       "title": "Unstable Ingot",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Brittle I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Accelerate II, Brittle I (head)."
     }
   ],
   "flag": "mod:excessive_utilities"

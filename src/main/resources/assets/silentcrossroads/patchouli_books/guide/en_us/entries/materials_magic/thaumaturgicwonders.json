@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "thaumaturgicwonders:disjunction_cloth",
       "title": "Disjunction Cloth",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Cure Poison I, Flexible II (grip)."
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Cure Poison I (grip); Disjunction II (lining)."
     }
   ],
   "flag": "mod:thaumaturgicwonders"

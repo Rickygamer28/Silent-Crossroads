@@ -12,37 +12,37 @@
       "type": "patchouli:spotlight",
       "item": "hybrid_aquatic:black_pearl",
       "title": "Black Pearl",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Shade II, Swift Swim II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "hybrid_aquatic:coconut_crab_claw",
       "title": "Crab Claw",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing I, Aquatic I (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "hybrid_aquatic:cuttlebone",
       "title": "Cuttlebone",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Light I, Aquatic I (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "hybrid_aquatic:karkinos_claw",
       "title": "Karkinos Claw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing I (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Crushing Claw II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "hybrid_aquatic:sea_urchin_spine",
       "title": "Sea Urchin Spine",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Venom II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "hybrid_aquatic:shark_tooth",
       "title": "Shark Tooth",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Aquatic I, Frenzy I (tip)."
     }
   ],
   "flag": "mod:hybrid_aquatic"

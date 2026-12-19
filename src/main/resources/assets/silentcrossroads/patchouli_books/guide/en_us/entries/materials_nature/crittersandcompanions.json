@@ -18,13 +18,13 @@
       "type": "patchouli:spotlight",
       "item": "crittersandcompanions:pearl",
       "title": "Pearl",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Tidal II, Swift Swim II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "crittersandcompanions:silk",
       "title": "Silk",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Light I (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Silken I (binding)."
     }
   ],
   "flag": "mod:crittersandcompanions"

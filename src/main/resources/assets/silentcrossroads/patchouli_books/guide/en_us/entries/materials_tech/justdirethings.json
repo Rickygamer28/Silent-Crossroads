@@ -12,31 +12,31 @@
       "type": "patchouli:spotlight",
       "item": "justdirethings:blazegold_ingot",
       "title": "Blazegold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 682 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Flame Ward I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 682 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Flame Ward I, Heat-Resistant I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "justdirethings:celestigem",
       "title": "Celestigem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Light I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Light II, Moonwalker II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "justdirethings:eclipsealloy_ingot",
       "title": "Eclipse Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3594 durability.$(br)$(metal)$(l)Traits:$() Renew II, Accelerate II, Void Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3594 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Kitty Vision I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "justdirethings:ferricore_ingot",
       "title": "Ferricore",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 500 durability.$(br)$(metal)$(l)Traits:$() Magnetic I, Malleable II (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 500 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Sturdy I, Magnetic I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "justdirethings:time_crystal",
       "title": "Time Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 565 durability.$(br)$(metal)$(l)Traits:$() Accelerate III (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 565 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Time Warp I (head); Frenzy I, Swiftness I (setting)."
     }
   ],
   "flag": "mod:justdirethings"

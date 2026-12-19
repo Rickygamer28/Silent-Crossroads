@@ -12,19 +12,19 @@
       "type": "patchouli:spotlight",
       "item": "mysticalagradditions:dragon_scale",
       "title": "Dragon Scale",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Ender Scale III, Bastion III, Dragonhide III (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagradditions:insanium_ingot",
       "title": "Insanium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Organic III, Fortunate III, Accelerate I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "mysticalagradditions:withering_soul",
       "title": "Withering Soul",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Serrated III, Wicked III (tip); Harbinger's Bane III (setting)."
     }
   ],
   "flag": "mod:mysticalagradditions"

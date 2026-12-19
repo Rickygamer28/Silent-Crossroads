@@ -12,109 +12,109 @@
       "type": "patchouli:spotlight",
       "item": "malum:aerial_spirit",
       "title": "Aerial Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aerial Spirit II, Moonwalker II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:aqueous_spirit",
       "title": "Aqueous Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aqueous Spirit II, Swift Swim II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:arcane_spirit",
       "title": "Arcane Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Arcane Spirit II, Lucky II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:blazing_quartz",
       "title": "Blazing Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Lustrous I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Lustrous I, Heat-Resistant I (head); Fiery Forge I, Mighty I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:raw_brilliance",
       "title": "Brilliance",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I, Experience Mend I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:cthonic_gold",
       "title": "Cthonic Gold",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Gold Digger I, Holy I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Gold Digger II, Malleable II, Ancient II (head); Gilded II, Lucky II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:earthen_spirit",
       "title": "Earthen Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Earthen Spirit II, Bastion II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:eldritch_spirit",
       "title": "Eldritch Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Eldritch Spirit II, Mighty II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:esoteric_spool",
       "title": "Esoteric Spool",
-      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Soul Weave II (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:hallowed_gold_ingot",
       "title": "Hallowed Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 257 durability.$(br)$(metal)$(l)Traits:$() Holy II, Brilliant I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 257 durability.$(br)$(metal)$(l)Traits:$() Holy II, Brilliant I, Gold Digger I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:infernal_spirit",
       "title": "Infernal Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Infernal Spirit II, Flame Ward I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:malignant_pewter_ingot",
       "title": "Malignant Pewter",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Sturdy I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Sturdy II, Cursed I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:refined_soulstone",
       "title": "Refined Soulstone",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 420 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Weakening I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 420 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Weakening I, Holy I (head); Bastion I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:sacred_spirit",
       "title": "Sacred Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Sacred Spirit II, Holy II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:soul_stained_steel_ingot",
       "title": "Soul Stained Steel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1250 durability.$(br)$(metal)$(l)Traits:$() Weakening I, Cursed I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1250 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Cursed I, Holy II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:soulwoven_silk",
       "title": "Soulwoven Silk",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Holy I, Flexible III (binding)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Holy II, Flexible II, Soul Weave II (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:umbral_spirit",
       "title": "Umbral Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Umbral Spirit II, Kitty Vision I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "malum:wicked_spirit",
       "title": "Wicked Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Wicked Spirit II, Weakening II (coating)."
     }
   ],
   "flag": "mod:malum"

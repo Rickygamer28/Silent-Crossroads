@@ -12,73 +12,73 @@
       "type": "patchouli:spotlight",
       "item": "aquaculture:algae",
       "title": "Algae",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Organic I, Aquatic I (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:diamond_hook",
       "title": "Diamond Hook",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Lustrous II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:driftwood",
       "title": "Driftwood",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Aquatic I (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:glowstone_hook",
       "title": "Glowstone Hook",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Refractive I (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:gold_hook",
       "title": "Gold Hook",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Brilliant I (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:heavy_hook",
       "title": "Heavy Hook",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Heavy I (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:iron_hook",
       "title": "Iron Hook",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:neptunium_ingot",
       "title": "Neptunium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1664 durability.$(br)$(metal)$(l)Traits:$() Aquatic I, Swift Swim I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1664 durability.$(br)$(metal)$(l)Traits:$() Aquatic II, Swift Swim II, Tidal II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:nether_star_hook",
       "title": "Nether Star Hook",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged III, Mighty III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:obsidian_hook",
       "title": "Obsidian Hook",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Sturdy II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:quartz_hook",
       "title": "Quartz Hook",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Sharp I (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "aquaculture:redstone_hook",
       "title": "Redstone Hook",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Accelerate I (tip)."
     }
   ],
   "flag": "mod:aquaculture"

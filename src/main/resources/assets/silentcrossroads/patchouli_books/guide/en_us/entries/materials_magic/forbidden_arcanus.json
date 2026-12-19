@@ -12,55 +12,55 @@
       "type": "patchouli:spotlight",
       "item": "forbidden_arcanus:arcane_crystal",
       "title": "Arcane Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 611 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lustrous I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 611 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lustrous I, Lucky I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "forbidden_arcanus:dragon_scale",
       "title": "Arcane Dragon Scale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fireproof I, Brilliant I (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fireproof I, Flame Ward I, Heat-Resistant II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "forbidden_arcanus:dark_matter",
       "title": "Arcanus Dark Matter",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(metal)$(l)Traits:$() Void Ward II (head)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Void Edge III, Hard III (head); Shade III, Aureal Focus III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "forbidden_arcanus:corrupted_arcane_crystal",
       "title": "Corrupted Arcane Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Brilliant I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Brilliant I, Jagged II (head); Shade II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "forbidden_arcanus:deorum_ingot",
       "title": "Deorum",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lucky II (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lucky I, Brilliant I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "forbidden_arcanus:edelwood_stick",
       "title": "Edelwood",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible II (handle)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible I, Organic I (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "forbidden_arcanus:enchanted_soul",
       "title": "Enchanted Soul",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Soul Leech II, Aureal Gilding II (tip); Aureal Focus II, Lucky II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "forbidden_arcanus:obsidiansteel_ingot",
       "title": "Obsidiansteel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1664 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Flame Ward I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1664 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Flame Ward I, Heat-Resistant II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "forbidden_arcanus:xpetrified_orb",
       "title": "Xpetrified Orb",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Experience Mend II, Bastion II (coating); Lucky II, Gilded II (setting)."
     }
   ],
   "flag": "mod:forbidden_arcanus"

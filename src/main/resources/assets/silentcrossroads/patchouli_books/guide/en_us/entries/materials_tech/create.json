@@ -12,13 +12,13 @@
       "type": "patchouli:spotlight",
       "item": "create:andesite_alloy",
       "title": "Andesite Alloy",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 180 durability.$(br)$(metal)$(l)Traits:$() Crude II, Magnetic I (head); Malleable I (tip)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 180 durability.$(br)$(metal)$(l)Traits:$() Wrench I, Malleable I, Crude II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "create:polished_rose_quartz",
       "title": "Rose Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II (coating); Lucky II, Gilded II (setting)."
     }
   ],
   "flag": "mod:create"

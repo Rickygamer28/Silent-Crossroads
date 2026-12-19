@@ -12,61 +12,61 @@
       "type": "patchouli:spotlight",
       "item": "voidinspire:arcane_silver_ingot",
       "title": "Arcane Silver",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 552 durability.$(br)$(metal)$(l)Traits:$() Holy II, Lustrous I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 552 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lustrous I, Malleable I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:charged_void_metal",
       "title": "Charged Void Metal",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(metal)$(l)Traits:$() Renew II, Accelerate II, Void Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Accelerate III (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:crimson_alloy_ingot",
       "title": "Crimson Alloy",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Sharp II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:crimson_eye",
       "title": "Crimson Eye",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Crimson Rite III, Serrated III (tip); Farsight III, Mighty III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:dream_crystal",
       "title": "Dream Crystal",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous III, Void Edge III (tip); Lucid III, Moonlit III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:dream_ingot",
       "title": "Dream Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I, Lustrous II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Moonwalker II, Lustrous II, Kitty Vision I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:enchanted_thaumic_fabric",
       "title": "Enchanted Fabric",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible II (grip); Void Ward I (lining)."
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Lucky II, Enchanted Weave II (grip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:enchanted_string",
       "title": "Enchanted String",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible II (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Lucky I, Enchanted Weave I (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:void_core",
       "title": "Inspired Void Core",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Ward I, Void Heart III, Hard III (coating); Shade III, Steadfast I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "voidinspire:silverleaf_ingot",
       "title": "Silverleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Light I, Holy I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Light I, Holy I, Organic I (head)."
     }
   ],
   "flag": "mod:voidinspire"

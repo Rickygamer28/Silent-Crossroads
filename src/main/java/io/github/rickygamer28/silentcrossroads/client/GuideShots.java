@@ -104,6 +104,7 @@ public final class GuideShots {
                         run(server, "advancement grant @a everything");
                         run(server, "time set noon");
                         run(server, "weather clear");
+                        checkAssets(mc);
                         step = 3;
                         wait = 200;
                     }
@@ -151,6 +152,39 @@ public final class GuideShots {
             step = shot < SHOTS.length && step >= 3 ? 3 : 99;
             if (step == 99) mc.stop();
         }
+    }
+
+    /** Logs every item or block of ours without a name or a model, and Patchouli book problems. */
+    private static void checkAssets(Minecraft mc) {
+        var models = mc.getModelManager();
+        var missing = models.getMissingModel();
+        int items = 0, blocks = 0;
+        for (var entry : net.minecraft.core.registries.BuiltInRegistries.ITEM.entrySet()) {
+            ResourceLocation id = entry.getKey().location();
+            if (!id.getNamespace().equals(SilentCrossroads.MOD_ID)) continue;
+            items++;
+            var item = entry.getValue();
+            if (!net.minecraft.client.resources.language.I18n.exists(item.getDescriptionId())) {
+                SilentCrossroads.LOGGER.warn("[guide shots] item without a name: {}", id);
+            }
+            var model = mc.getItemRenderer().getModel(new net.minecraft.world.item.ItemStack(item), null, null, 0);
+            if (model == missing) {
+                SilentCrossroads.LOGGER.warn("[guide shots] item without a model: {}", id);
+            }
+        }
+        for (var entry : net.minecraft.core.registries.BuiltInRegistries.BLOCK.entrySet()) {
+            ResourceLocation id = entry.getKey().location();
+            if (!id.getNamespace().equals(SilentCrossroads.MOD_ID)) continue;
+            blocks++;
+            for (var state : entry.getValue().getStateDefinition().getPossibleStates()) {
+                if (mc.getBlockRenderer().getBlockModel(state) == missing
+                        && state.getRenderShape() == net.minecraft.world.level.block.RenderShape.MODEL) {
+                    SilentCrossroads.LOGGER.warn("[guide shots] block state without a model: {}", state);
+                    break;
+                }
+            }
+        }
+        SilentCrossroads.LOGGER.info("[guide shots] checked {} items and {} blocks", items, blocks);
     }
 
     private static void run(MinecraftServer server, String command) {

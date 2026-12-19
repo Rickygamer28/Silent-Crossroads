@@ -12,13 +12,13 @@
       "type": "patchouli:spotlight",
       "item": "projecte:dark_matter",
       "title": "Dark Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7500 durability.$(br)$(metal)$(l)Traits:$() Mighty II, Hard II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7500 durability.$(br)$(metal)$(l)Traits:$() Hard IV, Mighty IV, Malleable IV (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "projecte:red_matter",
       "title": "Red Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Mighty III, Accelerate II, Hard II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Red Matter Plate I, Mighty IV, Hard IV (head)."
     }
   ],
   "flag": "mod:projecte"

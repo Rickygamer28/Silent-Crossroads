@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "knightquest:lizzy_scale",
       "title": "Lizzy Scale",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flexible I (coating)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flexible I, Bastion I, Scaled I (coating)."
     }
   ],
   "flag": "mod:knightquest"

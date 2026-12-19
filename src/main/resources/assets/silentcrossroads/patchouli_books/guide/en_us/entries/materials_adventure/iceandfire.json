@@ -12,121 +12,121 @@
       "type": "patchouli:spotlight",
       "item": "iceandfire:amphithere_feather",
       "title": "Amphithere Feather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Wind Rider I (fletching)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:cockatrice_eye",
       "title": "Cockatrice Eye",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Petrify II, Jagged II (tip); Kitty Vision I, Steadfast I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:cyclops_eye",
       "title": "Cyclops Eye",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Dread III, Sharp III (tip); Farsight III, Lucid III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:deathworm_chitin_yellow",
       "title": "Deathworm Chitin",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy II, Heat-Resistant II, Burrower II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:dragonbone",
       "title": "Dragon Bone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible III, Sturdy III, Hard III (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:dragon_horn",
       "title": "Dragon Horn",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp III, Jagged III, Armor Breaker III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:dread_shard",
       "title": "Dread Shard",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Dread III, Cursed I, Jagged III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:fire_dragon_heart",
       "title": "Fire Dragon Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Magma Heart III, Fiery II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:dragonscales_red",
       "title": "Fire Dragon Scales",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flame Ward I, Heat-Resistant III, Bastion III (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:dragonsteel_fire_ingot",
       "title": "Fire Dragonsteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Flame Ward I, Malleable III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Fire III, Dragonfire Plate I, Fiery II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:ghost_ingot",
       "title": "Ghost Ingot",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Light II, Void Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Light III, Void Ward I, Moonwalker III (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:hippogryph_talon",
       "title": "Hippogryph Talon",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Jagged II, Ambush II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:hydra_fang",
       "title": "Hydra Fang",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom III, Jagged III, Sharp III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:hydra_heart",
       "title": "Hydra Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Disjunction III, Bastion III (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:ice_dragon_heart",
       "title": "Ice Dragon Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Frostproof III, Chilled IV (coating); Steadfast I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:dragonscales_blue",
       "title": "Ice Dragon Scales",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Snow Walker I, Bastion III, Chilled III (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:dragonsteel_ice_ingot",
       "title": "Ice Dragonsteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Chilled III, Snow Walker I, Malleable III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Ice III, Frost Plate I, Chilled IV (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:lightning_dragon_heart",
       "title": "Lightning Dragon Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Stormcaller III, Insulated III (coating); Frenzy III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:dragonscales_electric",
       "title": "Lightning Dragon Scales",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion III, Light III, Static Shock III (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:dragonsteel_lightning_ingot",
       "title": "Lightning Dragonsteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Light II, Malleable III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Lightning III, Storm Plate I, Accelerate IV (head)."
     },
     {
       "type": "patchouli:spotlight",
@@ -138,49 +138,49 @@
       "type": "patchouli:spotlight",
       "item": "iceandfire:sea_serpent_fang",
       "title": "Sea Serpent Fang",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Serpent Skin II, Aquatic II, Jagged II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:sea_serpent_scales_blue",
       "title": "Sea Serpent Scale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic II, Swift Swim I (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Swift Swim II, Aquatic II, Turtle I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:shiny_scales",
       "title": "Shiny Scale",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Lustrous I (coating)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Mirrored I, Aquatic II, Brilliant I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:siren_tear",
       "title": "Siren Tear",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Siren Ward II, Tidal II, Swift Swim II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:stymphalian_bird_feather",
       "title": "Stymphalian Feather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Flock Strike I (fletching)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:troll_leather_forest",
       "title": "Troll Leather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible III, Hard I (grip); Sturdy I (lining)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Hard II (grip); Sturdy II, Bastion II, Troll Hide II (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:troll_tusk",
       "title": "Troll Tusk",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Heavy Blow II, Sharp II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "iceandfire:witherbone",
       "title": "Witherbone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Withering II, Cure Wither I, Flexible II (handle)."
     }
   ],
   "flag": "mod:iceandfire"

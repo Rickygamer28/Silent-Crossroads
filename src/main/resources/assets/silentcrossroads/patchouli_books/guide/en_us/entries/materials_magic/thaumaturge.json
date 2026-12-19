@@ -12,85 +12,85 @@
       "type": "patchouli:spotlight",
       "item": "thaumaturge:crystal_aer",
       "title": "Aer Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aer II, Moonwalker II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:amber",
       "title": "Amber",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Stone tier, 180 durability.$(br)$(metal)$(l)Traits:$() Light I, Organic I (head)."
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Stone tier, 180 durability.$(br)$(metal)$(l)Traits:$() Organic I, Light I, Ordo Seal I (head); Lucky I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:crystal_aqua",
       "title": "Aqua Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aqua II, Swift Swim II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:crystal_ignis",
       "title": "Ignis Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Ignis II, Flame Ward I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:crystal_ordo",
       "title": "Ordo Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Ordo II, Bastion II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:crystal_perditio",
       "title": "Perditio Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Perditio II, Withering II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:primordial_pearl",
       "title": "Primordial Pearl",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(metal)$(l)Traits:$() Renew III, Stellar II (head)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Lucky IV (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:quicksilver",
       "title": "Quicksilver",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Light I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Light I, Lustrous I (head); Swiftness I, Reach I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:taint_fibre",
       "title": "Taint Fibre",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Cursed I, Flexible II (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Cursed II, Flexible I, Tainted I (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:crystal_terra",
       "title": "Terra Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Terra II, Sturdy II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:fabric",
       "title": "Thaumic Fabric",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II (grip)."
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Light I, Vis Weave I (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:ingot_thaumium",
       "title": "Thaumium",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 500 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 500 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Renew I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:crystal_vitium",
       "title": "Vitium Vis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Vitium II, Cursed I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturge:ingot_void",
       "title": "Void Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Renew II, Cursed I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I, Jagged III (head)."
     }
   ],
   "flag": "mod:thaumaturge"

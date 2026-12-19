@@ -12,85 +12,85 @@
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:arcane_essence",
       "title": "Arcane Essence",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mana Well I, Arcane Focus I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:arcane_ingot",
       "title": "Arcane Ingot",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Lustrous II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Arcane Focus II, Mana Well II, Lustrous II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:cinder_essence",
       "title": "Cinder Essence",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery Forge III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:divine_soulshard",
       "title": "Divine Soulshard",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Divinity III, Cure Wither I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:energized_core",
       "title": "Energized Core",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Stormcasting III, Swiftness III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:frozen_bone",
       "title": "Frozen Bone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Cryomancy II, Chilled II, Flexible II (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:hogskin",
       "title": "Hogskin",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Mana Well I (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:icy_fang",
       "title": "Icy Fang",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Cryomancy II, Chilled II, Froststeel Chill II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:magic_cloth",
       "title": "Magic Cloth",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining."
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Arcane Focus II, Flexible II (grip); Mana Well II (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:mithril_ingot",
       "title": "Mithril",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Light II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Swift Casting II, Mana Well II, Light II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:mithril_weave",
       "title": "Mithril Weave",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Swift Casting III, Flexible III (binding); Arcane Focus III (bowstring)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:permafrost_shard",
       "title": "Permafrost Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Cryomancy II, Snow Walker I, Frostproof II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:dead_king_phylactery_shard",
       "title": "Phylactery Shard",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Blood Pact III, Evoker III, Cursed I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "irons_spellbooks:pyrium_ingot",
       "title": "Pyrium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2182 durability.$(br)$(metal)$(l)Traits:$() Fiery I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2182 durability.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery II, Flame Ward I (head)."
     }
   ],
   "flag": "mod:irons_spellbooks"

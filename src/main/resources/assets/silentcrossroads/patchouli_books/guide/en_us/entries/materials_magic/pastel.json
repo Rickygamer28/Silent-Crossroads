@@ -12,85 +12,85 @@
       "type": "patchouli:spotlight",
       "item": "pastel:bismuth_crystal",
       "title": "Bismuth Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Crushing II (head); Lucky II, Gilded II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:citrine_shard",
       "title": "Citrine Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Brilliant I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Citrine Luck I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:dragon_talon",
       "title": "Dragon Talon",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Dragonfire III, Sharp III, Jagged III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:dragonbone",
       "title": "Dragonbone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible III, Fireproof I (handle)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible III, Fireproof I, Sturdy III (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:mermaids_gem",
       "title": "Mermaid's Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Mermaid's Grace II, Aquatic II, Death Roll II (tip); Tidal II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:moonstone_shard",
       "title": "Moonstone Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I, Lustrous I, Moonlit I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:onyx_shard",
       "title": "Onyx Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Hard I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Hard I, Bastion I, Onyx Guard I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:paltaeria_gem",
       "title": "Paltaeria",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Flutter I, Light II (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Flutter II, Light II, Moonwalker II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:resonance_shard",
       "title": "Resonance Shard",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Overcharge III, Sharp III (tip); Echo Sense III, Farsight III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:shimmerstone_gem",
       "title": "Shimmerstone",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous II, Brilliant I (tip); Gilded II, Lucky II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:star_fragment",
       "title": "Star Fragment",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Starborn III, Lucky III (tip); Weightless III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:storm_stone",
       "title": "Storm Stone",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Stormborn II, Static Shock II (tip); Frenzy II, Reach II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:stratine_gem",
       "title": "Stratine",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Fiery I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Hard II, Bastion II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "pastel:topaz_shard",
       "title": "Topaz Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Lustrous I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Kitty Vision I, Topaz Glow I (head)."
     }
   ],
   "flag": "mod:pastel"

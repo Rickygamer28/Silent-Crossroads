@@ -12,73 +12,73 @@
       "type": "patchouli:spotlight",
       "item": "evilcraft:corrupted_tear",
       "title": "Corrupted Tear",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Heart III, Bastion III, Cursed I (coating); Shade III, Mighty III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:dark_gem",
       "title": "Dark Gem",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Cursed II, Void Ward I, Withering I (head); Shade I, Lucid I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:dark_power_gem",
       "title": "Dark Power Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1336 durability.$(br)$(metal)$(l)Traits:$() Void Ward I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1336 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Wicked II, Mighty II (head); Shade II, Lucid II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:dark_spike",
       "title": "Dark Spike",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Wicked II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:dark_stick",
       "title": "Dark Stick",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Cursed I, Flexible I (handle)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Cursed II, Flexible I, Vengeance Bane I (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:golden_string",
       "title": "Golden String",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Brilliant I, Flexible II (binding)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Brilliant I, Flexible I, Lucky I (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:hardened_blood_shard",
       "title": "Hardened Blood Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Blood Thirst II, Serrated II (tip); Ward Shell II, Mighty II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:poison_sac",
       "title": "Poison Sac",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I, Venomous I (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:spikey_claws",
       "title": "Spikey Claws",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Sharp II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:vengeance_essence",
       "title": "Vengeance Essence",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Vengeance Bane II, Wicked II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:werewolf_bone",
       "title": "Werewolf Bone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Lunar Fury II, Flexible II, Jagged I (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "evilcraft:werewolf_fur",
       "title": "Werewolf Fur",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Jagged I, Flexible II (grip); Snow Walker I (lining)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Jagged II, Flexible II, Lunar Fury II (grip); Moonwalker II, Beastmaster II (lining)."
     }
   ],
   "flag": "mod:evilcraft"

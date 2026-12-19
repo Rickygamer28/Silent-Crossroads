@@ -12,121 +12,121 @@
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:bloody_gadfly_eye",
       "title": "Bloody Gadfly Eye",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Kitty Vision I, Mighty II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:bone_handle",
       "title": "Bone Handle",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Sturdy I (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:bone_heart",
       "title": "Bone Heart",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cure Wither I, Bastion II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:dark_metal_ingot",
       "title": "Dark Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(metal)$(l)Traits:$() Hard I, Sturdy I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Weakening II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:armor_plate_from_dark_metal",
       "title": "Dark Metal Armor Plate",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Hard II, Dread II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:dark_rod",
       "title": "Dark Rod",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Dark Edge II, Sturdy II (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:diamond_termite_shard",
       "title": "Diamond Termite Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Lustrous II, Chipping II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:ethereal_spirit",
       "title": "Ethereal Spirit",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Moonwalker II, Shade II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:fangofthe_hound_leader",
       "title": "Fang of the Hound Leader",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp III, Frenzy III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:fused_bone",
       "title": "Fused Bone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Hard II, Flexible II (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:sea_terror_eye",
       "title": "Glutton Fish Eye",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim II, Kitty Vision I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:krampus_horn",
       "title": "Krampus Horn",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing III, Chilled III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:lifestealer_bone",
       "title": "Lifestealer Bone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Vampiric III, Flexible III (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:monster_skin",
       "title": "Monster Skin",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Frenzy II (grip); Bastion II (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:nightmare_claw",
       "title": "Nightmare Claw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged III, Grievous Wounds III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:phantom_powder",
       "title": "Phantom Powder",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Light II, Moonwalker II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:seedof_chaos",
       "title": "Seed of Chaos",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty III, Cursed I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:smoldering_infernal_ember",
       "title": "Smoldering Infernal Ember",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Searing III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:spider_mandible",
       "title": "Spider Mandible",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom II, Venomous II (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "born_in_chaos_v1:spiny_shell",
       "title": "Spiny Shell",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Spiked II, Sturdy II (coating)."
     }
   ],
   "flag": "mod:born_in_chaos_v1"

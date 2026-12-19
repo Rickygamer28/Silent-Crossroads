@@ -12,37 +12,37 @@
       "type": "patchouli:spotlight",
       "item": "embers:ashen_fabric",
       "title": "Ashen Fabric",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining."
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Heat-Resistant II, Flexible II (grip); Ashen Ward II (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "embers:dawnstone_ingot",
       "title": "Dawnstone",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Emberforged II, Heat-Resistant II, Flame Ward I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "embers:mithril_ingot",
       "title": "Dwarven Mithril",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Hard II (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Ashen Ward II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "embers:ember_crystal",
       "title": "Ember Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Emberforged II, Fiery II (tip); Fiery Forge II, Searing II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "embers:ember_shard",
       "title": "Ember Shard",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip."
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Emberforged I, Fiery I (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "embers:inflictor_gem",
       "title": "Inflictor Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Inflictor III, Bastion III (coating); Ward Shell III (setting)."
     }
   ],
   "flag": "mod:embers"

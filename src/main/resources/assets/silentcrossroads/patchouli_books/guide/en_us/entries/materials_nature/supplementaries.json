@@ -12,19 +12,19 @@
       "type": "patchouli:spotlight",
       "item": "supplementaries:ash",
       "title": "Ash",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Lining."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Heat-Resistant I, Flame Ward I (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "supplementaries:flax",
       "title": "Flax Fibre",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "supplementaries:lumisene_bottle",
       "title": "Lumisene",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fiery II, Lustrous II (coating)."
     }
   ],
   "flag": "mod:supplementaries"

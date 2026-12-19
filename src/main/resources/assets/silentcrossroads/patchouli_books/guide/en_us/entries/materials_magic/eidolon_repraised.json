@@ -12,49 +12,49 @@
       "type": "patchouli:spotlight",
       "item": "eidolon_repraised:arcane_gold_ingot",
       "title": "Arcane Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Holy I, Brilliant I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Holy I, Brilliant I, Gold Digger I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "eidolon_repraised:lesser_soul_gem",
       "title": "Lesser Soul Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II, Cure Wither I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "eidolon_repraised:pewter_ingot",
       "title": "Pewter",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Holy I, Malleable II (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Holy I, Malleable I, Chant Ward I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "eidolon_repraised:pewter_inlay",
       "title": "Pewter Inlay",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Coating."
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Holy I, Chant Ward I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "eidolon_repraised:shadow_gem",
       "title": "Shadow Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Kitty Vision I (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "eidolon_repraised:soul_shard",
       "title": "Soul Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Weakening I (head)."
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Weakening I, Cursed II (head); Mighty I (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "eidolon_repraised:tattered_cloth",
       "title": "Tattered Cloth",
-      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining."
+      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Chant Ward I (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "eidolon_repraised:wicked_weave",
       "title": "Wicked Weave",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining."
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Cursed I (grip); Chant Ward II, Void Ward I (lining)."
     }
   ],
   "flag": "mod:eidolon_repraised"

@@ -36,7 +36,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#c:ingots/awakened_supremium"
+            "items": "#silentcrossroads:materials/awakened_supremium"
           }
         ]
       }

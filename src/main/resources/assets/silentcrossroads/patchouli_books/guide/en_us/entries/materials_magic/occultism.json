@@ -18,13 +18,13 @@
       "type": "patchouli:spotlight",
       "item": "occultism:iesnium_ingot",
       "title": "Iesnium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Void Ward I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Void Ward I, Lustrous II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "occultism:spirit_attuned_gem",
       "title": "Spirit Attuned Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Lucky I (head)."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Lucky II, Holy II (head)."
     }
   ],
   "flag": "mod:occultism"

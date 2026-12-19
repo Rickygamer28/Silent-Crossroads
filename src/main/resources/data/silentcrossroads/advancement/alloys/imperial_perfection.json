@@ -16,7 +16,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#c:ingots/imperium"
+            "items": "#silentcrossroads:materials/imperium"
           }
         ]
       }

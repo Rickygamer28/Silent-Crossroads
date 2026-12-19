@@ -12,43 +12,43 @@
       "type": "patchouli:spotlight",
       "item": "avaritia:blaze_cube",
       "title": "Blaze Cube",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II (tip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Searing III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "avaritia:crystal_matrix_ingot",
       "title": "Crystal Matrix",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8888 durability.$(br)$(metal)$(l)Traits:$() Lustrous III, Refractive I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8888 durability.$(br)$(metal)$(l)Traits:$() Lustrous IV, Refractive I, Hard IV (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "avaritia:diamond_lattice",
       "title": "Diamond Lattice",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Lustrous I (coating)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Lustrous III, Hard III, Bastion III (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "avaritia:endest_pearl",
       "title": "Endest Pearl",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Reach I (tip); Void Ward I (setting)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Endest Warp III, Reach III, Warp Strike III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "avaritia:infinity_ingot",
       "title": "Infinity",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9999 durability.$(br)$(metal)$(l)Traits:$() Mighty III, Renew II (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9999 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Infinity Edge III, Mighty IV (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "avaritia:infinity_catalyst",
       "title": "Infinity Catalyst",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Mighty I (coating)."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Mighty IV, Renew IV, Bastion IV (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "avaritia:neutron_ingot",
       "title": "Neutronium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9500 durability.$(br)$(metal)$(l)Traits:$() Heavy II, Crushing III (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9500 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Crushing IV, Sturdy IV (head)."
     }
   ],
   "flag": "mod:avaritia"

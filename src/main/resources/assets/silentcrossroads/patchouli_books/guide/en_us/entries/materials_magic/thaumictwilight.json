@@ -12,19 +12,19 @@
       "type": "patchouli:spotlight",
       "item": "thaumictwilight:twilight_heart",
       "title": "Crepusculum Shard",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating."
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Hydra Bane III, Snow Queen Bane III, Bastion III (coating); Lich Bane III, Ghast Bane III (tip)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumictwilight:great_naga_scale",
       "title": "Great Naga Scale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy II (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Lich Bane II, Sturdy II, Bastion II (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumictwilight:twilight_crystal",
       "title": "Twilight Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting."
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lich Bane II, Lustrous II (tip); Starlit II, Lucky II (setting)."
     }
   ],
   "flag": "mod:thaumictwilight"

@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "fluxnetworks:flux_dust",
       "title": "Flux Dust",
-      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Accelerate I (tip)."
+      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Accelerate II, Static Charge II (tip)."
     }
   ],
   "flag": "mod:fluxnetworks"

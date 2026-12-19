@@ -12,43 +12,43 @@
       "type": "patchouli:spotlight",
       "item": "thaumadditions:adaminite_ingot",
       "title": "Adaminite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2850 durability.$(br)$(metal)$(l)Traits:$() Renew III, Mighty I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2850 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Hard IV, Adamant IV (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumadditions:adaminite_fabric",
       "title": "Adaminite Fabric",
-      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Renew I, Flexible III (grip)."
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible IV, Renew IV, Primal Weave III (grip); Adamant III (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumadditions:mithminite_ingot",
       "title": "Mithminite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Renew III, Stellar II, Void Ward I (head)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Mighty III (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumadditions:mithminite_fabric",
       "title": "Mithminite Fabric",
-      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Renew II, Flexible III (grip)."
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible IV, Renew III, Primal Weave III (grip); Stellar III (lining)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumadditions:mithminite_handle",
       "title": "Mithminite Handle",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Renew I, Stellar I (handle)."
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Stellar IV, Renew III, Primal Weave III (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumadditions:mithrillium_ingot",
       "title": "Mithrillium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Renew II, Light I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Lustrous II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumadditions:zeith_fur",
       "title": "Zeith Fur",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Snow Walker I, Flexible III (grip)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Snow Walker I (grip); Bastion II, Frostproof II (lining)."
     }
   ],
   "flag": "mod:thaumadditions"

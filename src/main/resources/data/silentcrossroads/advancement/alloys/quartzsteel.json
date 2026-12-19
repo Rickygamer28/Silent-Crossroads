@@ -26,7 +26,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#c:gems/certus_quartz"
+            "items": "#silentcrossroads:materials/certus_quartz"
           }
         ]
       }

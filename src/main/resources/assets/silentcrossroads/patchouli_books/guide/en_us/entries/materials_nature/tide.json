@@ -12,43 +12,43 @@
       "type": "patchouli:spotlight",
       "item": "tide:copper_line",
       "title": "Copper Line",
-      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Malleable I (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "tide:diamond_line",
       "title": "Diamond Line",
-      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Lustrous II (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "tide:fish_bone",
       "title": "Fish Bone",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Aquatic I (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "tide:fishing_line",
       "title": "Fishing Line",
-      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "tide:golden_line",
       "title": "Golden Line",
-      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Brilliant I (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "tide:iron_line",
       "title": "Iron Line",
-      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring."
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Sturdy I (binding)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "tide:soulscale",
       "title": "Soulscale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Holy I, Light I (coating)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Holy II, Light II, Undead Ward II (coating)."
     }
   ],
   "flag": "mod:tide"

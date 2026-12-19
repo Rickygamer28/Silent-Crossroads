@@ -12,55 +12,55 @@
       "type": "patchouli:spotlight",
       "item": "minecraft:chain",
       "title": "Chainmail",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Head, Binding.$(br)$(metal)$(l)Traits:$() Light I, Crude II (head); Hard I (binding)."
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Head, Binding.$(br)$(metal)$(l)Traits:$() Crude II, Sturdy I, Heavy II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "minecraft:dried_kelp",
       "title": "Dried Kelp",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Soft V (grip); Crude I, Swift Swim III (lining)."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Soft II, Swift Swim I (head); Light I (fletching)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "minecraft:echo_shard",
       "title": "Echo Shard",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Malleable IV, Flexible I, Ancient II (handle)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Ancient II, Flexible II, Kitty Vision I (handle)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "minecraft:ender_pearl",
       "title": "Ender Pearl",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Setting.$(br)$(metal)$(l)Traits:$() Brittle V, Moonwalker I (head); Mana Regen I, Mana Boost I (setting)."
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Setting.$(br)$(metal)$(l)Traits:$() Brittle I, Moonwalker II, Void Ward I (head); Mana Regen II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "minecraft:heart_of_the_sea",
       "title": "Heart of the Sea",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim V, Bastion II, Mana Regen II (setting)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim III, Mana Regen III, Conduit III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "minecraft:magma_cream",
       "title": "Magma Cream",
-      "text": "Slime, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bounce I, Ignite I (coating)."
+      "text": "Slime, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bounce I, Ignite I, Heat-Resistant I (coating)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "minecraft:nautilus_shell",
       "title": "Nautilus Shell",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Setting.$(br)$(metal)$(l)Traits:$() Chipping III, Aquatic V, Ancient II (head); Heavy I, Mana Regen I, Spell Damage II (setting)."
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Setting.$(br)$(metal)$(l)Traits:$() Aquatic II, Chipping II, Turtle I (head); Swift Swim II (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "minecraft:nether_star",
       "title": "Nether Star",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Chipping II, Cursed II, Swiftness II (tip); Mighty II, Mana Regen I, Spell Damage II (setting)."
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Withering III, Mighty II (tip); Spell Damage III, Cure Wither I, Starborn III (setting)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "minecraft:rotten_flesh",
       "title": "Rotten Flesh",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Soft I (lining)."
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Yummy I, Hungering I (head); Soft II (grip)."
     },
     {
       "type": "patchouli:spotlight",

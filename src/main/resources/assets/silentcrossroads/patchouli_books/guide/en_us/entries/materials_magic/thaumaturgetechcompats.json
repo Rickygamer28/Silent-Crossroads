@@ -12,25 +12,25 @@
       "type": "patchouli:spotlight",
       "item": "thaumaturgetechcompats:crimson_ingot",
       "title": "Crimson Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Jagged I, Cursed I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Blood Price II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturgetechcompats:fibric_ingot",
       "title": "Fibric",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 630 durability.$(br)$(metal)$(l)Traits:$() Flexible II, Bending I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 630 durability.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Bending II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturgetechcompats:rifting_ingot",
       "title": "Rifting Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach I (head)."
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach II, Light II (head)."
     },
     {
       "type": "patchouli:spotlight",
       "item": "thaumaturgetechcompats:salis_ingot",
       "title": "Salis Metal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 565 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Lustrous I (head)."
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 565 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Lustrous I, Flexible I (head)."
     }
   ],
   "flag": "mod:thaumaturgetechcompats"
