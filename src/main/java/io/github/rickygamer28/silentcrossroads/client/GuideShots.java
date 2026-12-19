@@ -154,6 +154,7 @@ public final class GuideShots {
     }
 
     private static void run(MinecraftServer server, String command) {
-        server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), command);
+        // on the server's own thread: running it from the render thread races the server's tick
+        server.execute(() -> server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), command));
     }
 }
