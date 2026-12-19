@@ -183,7 +183,8 @@ public final class CrossroadsGearRenderer {
         String typeName = GearHelper.gearTypeName(type);
         String suffix = pull >= 0 ? "_" + pull : "";
         boolean vanillaShapes = ClientConfig.vanillaShapes();
-        String vanilla = vanillaShapes && !sg.ranged() ? vanillaTool(type) : null;
+        // broken gear keeps Silent Gear's broken shapes (cracked head), shaded, so it still looks broken
+        String vanilla = vanillaShapes && !sg.ranged() && !GearHelper.isBroken(stack) ? vanillaTool(type) : null;
 
         List<Op> ops = new ArrayList<>();
         // example gear (creative tab, JEI) has no parts: draw the missing ones in example colours, as Silent Gear does
