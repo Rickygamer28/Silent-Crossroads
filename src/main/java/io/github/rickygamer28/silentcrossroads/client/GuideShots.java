@@ -41,6 +41,7 @@ public final class GuideShots {
     private static int step = 0;
     private static int wait = 0;
     private static int shot = 0;
+    private static int ticks = 0;
     private static final List<String> done = new ArrayList<>();
 
     private GuideShots() {}
@@ -53,6 +54,10 @@ public final class GuideShots {
 
     private static void onTick(ClientTickEvent.Post event) {
         Minecraft mc = Minecraft.getInstance();
+        if (++ticks % 200 == 0) {
+            SilentCrossroads.LOGGER.info("[guide shots] step {} shot {} screen {}", step, shot,
+                    mc.screen == null ? "none" : mc.screen.getClass().getName());
+        }
         if (wait > 0) {
             wait--;
             return;
@@ -117,7 +122,8 @@ public final class GuideShots {
                 case 5 -> {
                     String[] s = SHOTS[shot];
                     String name = String.format("guide_%02d_%s_p%s.png", shot, s[0].replace('/', '_'), s[1]);
-                    Screenshot.grab(mc.gameDirectory, name, mc.getMainRenderTarget(), msg -> {});
+                    Screenshot.grab(mc.gameDirectory, name, mc.getMainRenderTarget(),
+                            msg -> SilentCrossroads.LOGGER.info("[guide shots] {}", msg.getString()));
                     done.add(name);
                     mc.setScreen(null);
                     shot++;

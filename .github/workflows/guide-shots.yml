@@ -64,10 +64,12 @@ jobs:
         env:
           LIBGL_ALWAYS_SOFTWARE: '1'
         run: |
-          timeout 2100 xvfb-run -a -s "-screen 0 1280x800x24" gradle runClient -Pguideshots --stacktrace > client.log 2>&1 || true
-          tail -40 client.log
+          timeout 1500 xvfb-run -a -s "-screen 0 1280x800x24" gradle runClient -Pguideshots --stacktrace > client.log 2>&1 || true
           ls -la run/screenshots || true
-          grep -E "guide shots|Patchouli|patchouli" run/logs/latest.log | grep -iE "error|warn|fail|done|exception" | head -60 || true
+          echo "----- guide shots"; grep -E "guide shots" run/logs/latest.log | tail -60 || true
+          echo "----- errors"; grep -E "/ERROR|/FATAL|Exception" run/logs/latest.log | grep -v DataMapLoader | head -60 || true
+          echo "----- end of the log"; tail -40 run/logs/latest.log || true
+          echo "----- end of gradle"; tail -15 client.log
 
       - name: Upload screenshots and logs
         if: always()
