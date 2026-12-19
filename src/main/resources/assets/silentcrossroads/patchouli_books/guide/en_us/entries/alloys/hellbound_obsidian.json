@@ -1,6 +1,6 @@
 {
   "name": "Hellbound Obsidian",
-  "icon": "silentcrossroads:hellbound_obsidian_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/hellbound_obsidian.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 51,
   "pages": [

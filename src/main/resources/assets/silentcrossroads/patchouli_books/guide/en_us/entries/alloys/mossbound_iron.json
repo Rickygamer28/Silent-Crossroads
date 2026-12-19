@@ -1,6 +1,6 @@
 {
   "name": "Mossbound Iron",
-  "icon": "silentcrossroads:mossbound_iron_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/mossbound_iron.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 74,
   "pages": [

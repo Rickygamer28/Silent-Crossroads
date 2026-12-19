@@ -1,6 +1,6 @@
 {
   "name": "Overcharged Allthemodium",
-  "icon": "silentcrossroads:overcharged_allthemodium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/overcharged_allthemodium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 23,
   "pages": [

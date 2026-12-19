@@ -1,6 +1,6 @@
 {
   "name": "Cinderforged Steel",
-  "icon": "silentcrossroads:cinderforged_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/cinderforged_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 32,
   "pages": [

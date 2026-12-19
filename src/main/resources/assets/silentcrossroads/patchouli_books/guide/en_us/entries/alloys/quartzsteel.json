@@ -1,6 +1,6 @@
 {
   "name": "Quartzsteel",
-  "icon": "silentcrossroads:quartzsteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/quartzsteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 34,
   "pages": [

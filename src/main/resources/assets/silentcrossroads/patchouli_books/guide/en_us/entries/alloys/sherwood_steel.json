@@ -1,6 +1,6 @@
 {
   "name": "Sherwood Steel",
-  "icon": "silentcrossroads:sherwood_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/sherwood_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 101,
   "pages": [

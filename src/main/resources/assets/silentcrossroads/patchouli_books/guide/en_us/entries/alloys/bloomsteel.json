@@ -1,6 +1,6 @@
 {
   "name": "Bloomsteel",
-  "icon": "silentcrossroads:bloomsteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/bloomsteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 30,
   "pages": [

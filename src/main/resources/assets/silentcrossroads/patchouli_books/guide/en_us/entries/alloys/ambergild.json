@@ -1,6 +1,6 @@
 {
   "name": "Ambergild",
-  "icon": "silentcrossroads:ambergild_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/ambergild.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 44,
   "pages": [

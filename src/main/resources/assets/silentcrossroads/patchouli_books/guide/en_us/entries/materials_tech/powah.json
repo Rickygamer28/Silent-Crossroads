@@ -1,6 +1,6 @@
 {
   "name": "Powah",
-  "icon": "powah:aerial_pearl",
+  "icon": "powah:textures/item/aerial_pearl.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 165,
   "pages": [

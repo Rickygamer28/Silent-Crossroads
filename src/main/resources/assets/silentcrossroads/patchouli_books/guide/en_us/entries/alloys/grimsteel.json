@@ -1,6 +1,6 @@
 {
   "name": "Grimsteel",
-  "icon": "silentcrossroads:grimsteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/grimsteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 76,
   "pages": [

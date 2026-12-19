@@ -1,6 +1,6 @@
 {
   "name": "Avaritia",
-  "icon": "avaritia:blaze_cube",
+  "icon": "avaritia:textures/item/resource/crystal/crystal_matrix_ingot.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 127,
   "pages": [

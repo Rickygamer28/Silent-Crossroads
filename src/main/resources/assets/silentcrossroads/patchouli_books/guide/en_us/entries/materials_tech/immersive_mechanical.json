@@ -1,6 +1,6 @@
 {
   "name": "Immersive Mechanical",
-  "icon": "immersive_mechanical:ingot_chrome",
+  "icon": "immersive_mechanical:textures/item/ingot_chrome.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 151,
   "pages": [

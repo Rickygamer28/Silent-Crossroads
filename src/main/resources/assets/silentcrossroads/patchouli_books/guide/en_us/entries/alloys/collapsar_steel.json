@@ -1,6 +1,6 @@
 {
   "name": "Collapsar Steel",
-  "icon": "silentcrossroads:collapsar_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/collapsar_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 62,
   "pages": [

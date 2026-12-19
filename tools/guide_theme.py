@@ -476,6 +476,31 @@ def item_texture():
     return cv.im
 
 
+def gear_forge_icon():
+    """The Gear Forge's index icon: a steel basin with molten metal in it."""
+    rows = ["                ",
+            "                ",
+            "                ",
+            "  o          o  ",
+            "  oS        So  ",
+            "  oSooooooooSo  ",
+            "  oSmMMMMMMmSo  ",
+            "  oShMMMMMMhSo  ",
+            "  oSsmmmmmmsSo  ",
+            "  oSssssssssSo  ",
+            "  oSSSSSSSSSSo  ",
+            "  ooRoooooRooo  ",
+            "  oSsssssssSSo  ",
+            "  oSSSSSSSSSSo  ",
+            "  oooooooooooo  ",
+            "                "]
+    pal = {"o": STEEL[0], "S": STEEL[3], "s": STEEL[4], "m": COPPER[3], "M": COPPER[5], "h": COPPER[6],
+           "R": COPPER[2]}
+    cv = Canvas(16, 16)
+    cv.sprite(0, 0, rows, pal)
+    return cv.im
+
+
 def main():
     os.makedirs(os.path.join(TEX, "gui"), exist_ok=True)
     os.makedirs(os.path.join(TEX, "item"), exist_ok=True)
@@ -483,6 +508,7 @@ def main():
     crafting_texture().save(os.path.join(TEX, "gui", "guide_crafting.png"))
     filler_texture().save(os.path.join(TEX, "gui", "guide_filler.png"))
     item_texture().save(os.path.join(TEX, "item", "guide_book.png"))
+    gear_forge_icon().save(os.path.join(TEX, "gui", "guide_icon_gear_forge.png"))
     models = os.path.join(TEX, "..", "models", "item")
     os.makedirs(models, exist_ok=True)
     with open(os.path.join(models, "guide_book.json"), "w") as f:

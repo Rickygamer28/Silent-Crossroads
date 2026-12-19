@@ -1,6 +1,6 @@
 {
   "name": "Eclipsed Starmetal",
-  "icon": "silentcrossroads:eclipsed_starmetal_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/eclipsed_starmetal.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 17,
   "pages": [

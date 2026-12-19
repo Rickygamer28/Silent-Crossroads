@@ -1,6 +1,6 @@
 {
   "name": "Glacial Gaiasteel",
-  "icon": "silentcrossroads:glacial_gaiasteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/glacial_gaiasteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 91,
   "pages": [

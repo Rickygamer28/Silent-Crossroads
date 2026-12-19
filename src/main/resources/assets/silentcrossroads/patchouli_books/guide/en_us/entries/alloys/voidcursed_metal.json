@@ -1,6 +1,6 @@
 {
   "name": "Voidcursed Metal",
-  "icon": "silentcrossroads:voidcursed_metal_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/voidcursed_metal.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 12,
   "pages": [

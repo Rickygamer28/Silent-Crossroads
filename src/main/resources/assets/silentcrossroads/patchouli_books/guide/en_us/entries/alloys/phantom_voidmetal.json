@@ -1,6 +1,6 @@
 {
   "name": "Phantom Voidmetal",
-  "icon": "silentcrossroads:phantom_voidmetal_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/phantom_voidmetal.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 33,
   "pages": [

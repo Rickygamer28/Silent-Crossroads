@@ -1,6 +1,6 @@
 {
   "name": "Building the Gear Forge",
-  "icon": "silentcrossroads:gear_forge_controller",
+  "icon": "silentcrossroads:textures/gui/guide_icon_gear_forge.png",
   "category": "silentcrossroads:gear_forge",
   "sortnum": 105,
   "pages": [

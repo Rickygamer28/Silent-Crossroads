@@ -1,6 +1,6 @@
 {
   "name": "Prescient Emerald",
-  "icon": "silentcrossroads:prescient_emerald_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/prescient_emerald.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 67,
   "pages": [

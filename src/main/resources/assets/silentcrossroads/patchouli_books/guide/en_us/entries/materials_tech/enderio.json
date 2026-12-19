@@ -1,6 +1,6 @@
 {
   "name": "Ender IO",
-  "icon": "enderio:conductive_alloy_ingot",
+  "icon": "enderio:textures/item/conductive_alloy_ingot.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 140,
   "pages": [

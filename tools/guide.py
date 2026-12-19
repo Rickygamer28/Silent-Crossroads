@@ -277,7 +277,7 @@ def material_entries():
                  + "$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent "
                    "Gear's own book has every stat.")
         pages = [{"type": "patchouli:text", "text": intro}]
-        icon = index[mids[0]]["item"]
+        icon = next((index[m]["item"] for m in mids if safe_icon(index[m]["item"], "") != ""), index[mids[0]]["item"])
         for mid in mids:
             page = {"type": "patchouli:spotlight", "item": index[mid]["item"], "title": name_of(mid),
                     "text": material_card(mid)}
@@ -629,6 +629,35 @@ def fit_pages(pages):
     return out
 
 
+# ---------------------------------------------------------------- icons that are always safe to load
+# Patchouli reads every entry's and category's icon when the book loads, hidden ones too, and logs a warning for each
+# item that isn't in the game. So an icon from another mod (or one of our items that only exists with other mods)
+# is given as a texture instead: tools/guide_icons.json maps those items to their textures (from the mods' jars).
+ICON_TEXTURES = None
+VANILLA_MISSING = {"minecraft:creaking_heart"}  # 1.21.4 items a backport mod adds under the minecraft namespace
+
+
+def safe_icon(icon, fallback="minecraft:book"):
+    global ICON_TEXTURES
+    if ICON_TEXTURES is None:
+        ICON_TEXTURES = json.load(open(os.path.join(os.path.dirname(__file__), "guide_icons.json")))
+    if icon.endswith(".png"):
+        return icon
+    ns, path = icon.split(":", 1)
+    if icon in VANILLA_MISSING:
+        return fallback
+    if ns in ("minecraft", "silentgear"):
+        return icon
+    if ns == NS:
+        alloy = path[:-len("_ingot")] if path.endswith("_ingot") else None
+        if alloy and any(a.id == alloy for a in ALLOYS):
+            return f"{NS}:textures/item/alloy/{alloy}.png"
+        if path.startswith("gear_forge"):
+            return f"{NS}:textures/gui/guide_icon_gear_forge.png"
+        return icon
+    return ICON_TEXTURES.get(icon) or fallback
+
+
 def book():
     out = os.path.join(ROOT, f"assets/{NS}/patchouli_books")
     if os.path.isdir(out):
@@ -651,14 +680,16 @@ def book():
         "open_sound": "minecraft:block.smithing_table.use", "flip_sound": "minecraft:item.book.page_turn",
         "macros": {"$(hot)": "$(#C0501A)", "$(cool)": "$(#2A6F8A)", "$(metal)": "$(#5A6475)"}, "creative_tab": f"{NS}:main"})
     for cid, (name, desc, icon, sort, flag, parent) in CATEGORIES.items():
-        cat = {"name": name, "description": desc, "icon": icon, "sortnum": sort}
+        cat = {"name": name, "description": desc, "icon": safe_icon(icon), "sortnum": sort}
         if flag:
             cat["flag"] = flag
         if parent:
             cat["parent"] = f"{NS}:{parent}"
         write(f"assets/{NS}/patchouli_books/guide/en_us/categories/{cid}.json", cat)
     for i, (path, (name, icon, flag, pages, *lock)) in enumerate(entries().items()):
-        entry = {"name": name, "icon": icon, "category": f"{NS}:{path.split('/')[0]}", "sortnum": i, "pages": fit_pages(pages)}
+        cat_icon = CATEGORIES.get(path.split("/")[0], (None, None, "minecraft:book"))[2]
+        entry = {"name": name, "icon": safe_icon(icon, safe_icon(cat_icon)), "category": f"{NS}:{path.split('/')[0]}",
+                 "sortnum": i, "pages": fit_pages(pages)}
         if flag:
             entry["flag"] = flag
         if lock:

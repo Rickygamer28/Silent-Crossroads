@@ -1,6 +1,6 @@
 {
   "name": "Gearwright Alloy",
-  "icon": "silentcrossroads:gearwright_alloy_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/gearwright_alloy.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 70,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Umbral Mithminite",
-  "icon": "silentcrossroads:umbral_mithminite_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/umbral_mithminite.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 64,
   "pages": [

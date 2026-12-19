@@ -1,6 +1,6 @@
 {
   "name": "Verdant Knightsteel",
-  "icon": "silentcrossroads:verdant_knightsteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/verdant_knightsteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 84,
   "pages": [

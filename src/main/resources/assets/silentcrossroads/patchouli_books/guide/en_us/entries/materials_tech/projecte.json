@@ -1,6 +1,6 @@
 {
   "name": "ProjectE",
-  "icon": "projecte:dark_matter",
+  "icon": "projecte:textures/item/matter/dark.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 166,
   "pages": [

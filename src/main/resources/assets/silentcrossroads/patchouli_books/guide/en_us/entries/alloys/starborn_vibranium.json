@@ -1,6 +1,6 @@
 {
   "name": "Starborn Vibranium",
-  "icon": "silentcrossroads:starborn_vibranium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/starborn_vibranium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 98,
   "pages": [

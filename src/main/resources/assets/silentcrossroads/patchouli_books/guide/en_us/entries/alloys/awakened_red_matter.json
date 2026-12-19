@@ -1,6 +1,6 @@
 {
   "name": "Awakened Red Matter",
-  "icon": "silentcrossroads:awakened_red_matter_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/awakened_red_matter.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 14,
   "pages": [

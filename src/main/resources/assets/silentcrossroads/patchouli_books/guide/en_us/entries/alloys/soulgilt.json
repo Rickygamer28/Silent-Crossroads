@@ -1,6 +1,6 @@
 {
   "name": "Soulgilt",
-  "icon": "silentcrossroads:soulgilt_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/soulgilt.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 52,
   "pages": [

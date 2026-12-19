@@ -1,6 +1,6 @@
 {
   "name": "Thaumic Wonders",
-  "icon": "thaumaturgicwonders:disjunction_cloth",
+  "icon": "thaumaturgicwonders:textures/item/disjunction_cloth.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 179,
   "pages": [

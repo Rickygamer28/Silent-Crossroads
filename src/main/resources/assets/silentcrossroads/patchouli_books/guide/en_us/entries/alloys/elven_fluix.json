@@ -1,6 +1,6 @@
 {
   "name": "Elven Fluix",
-  "icon": "silentcrossroads:elven_fluix_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/elven_fluix.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 36,
   "pages": [

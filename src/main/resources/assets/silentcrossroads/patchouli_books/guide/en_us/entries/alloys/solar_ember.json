@@ -1,6 +1,6 @@
 {
   "name": "Solar Ember",
-  "icon": "silentcrossroads:solar_ember_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/solar_ember.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 72,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Runic Starsteel",
-  "icon": "silentcrossroads:runic_starsteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/runic_starsteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 80,
   "pages": [

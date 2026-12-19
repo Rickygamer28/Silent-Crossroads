@@ -1,6 +1,6 @@
 {
   "name": "Buddycards",
-  "icon": "buddycards:buddysteel_ingot",
+  "icon": "buddycards:textures/item/buddysteel_ingot.png",
   "category": "silentcrossroads:materials_nature",
   "sortnum": 131,
   "pages": [

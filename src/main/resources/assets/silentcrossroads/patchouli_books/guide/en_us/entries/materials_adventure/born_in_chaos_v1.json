@@ -1,6 +1,6 @@
 {
   "name": "Born in Chaos",
-  "icon": "born_in_chaos_v1:bloody_gadfly_eye",
+  "icon": "born_in_chaos_v1:textures/item/bloodygadflyeye.png",
   "category": "silentcrossroads:materials_adventure",
   "sortnum": 129,
   "pages": [

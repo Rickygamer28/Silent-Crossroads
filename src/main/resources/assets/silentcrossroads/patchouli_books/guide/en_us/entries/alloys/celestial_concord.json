@@ -1,6 +1,6 @@
 {
   "name": "Celestial Concord",
-  "icon": "silentcrossroads:celestial_concord_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/celestial_concord.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 53,
   "pages": [

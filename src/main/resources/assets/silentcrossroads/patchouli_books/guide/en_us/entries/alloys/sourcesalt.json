@@ -1,6 +1,6 @@
 {
   "name": "Sourcesalt",
-  "icon": "silentcrossroads:sourcesalt_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/sourcesalt.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 46,
   "pages": [

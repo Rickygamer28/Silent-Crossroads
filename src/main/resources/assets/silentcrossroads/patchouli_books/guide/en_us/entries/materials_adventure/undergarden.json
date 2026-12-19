@@ -1,6 +1,6 @@
 {
   "name": "The Undergarden",
-  "icon": "undergarden:brute_tusk",
+  "icon": "undergarden:textures/item/brute_tusk.png",
   "category": "silentcrossroads:materials_adventure",
   "sortnum": 182,
   "pages": [

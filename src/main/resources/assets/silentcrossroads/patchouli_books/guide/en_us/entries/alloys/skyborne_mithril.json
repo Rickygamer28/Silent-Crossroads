@@ -1,6 +1,6 @@
 {
   "name": "Skyborne Mithril",
-  "icon": "silentcrossroads:skyborne_mithril_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/skyborne_mithril.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 20,
   "pages": [

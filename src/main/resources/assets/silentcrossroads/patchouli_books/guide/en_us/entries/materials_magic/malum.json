@@ -1,6 +1,6 @@
 {
   "name": "Malum",
-  "icon": "malum:aerial_spirit",
+  "icon": "malum:textures/item/spirit_shard.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 157,
   "pages": [

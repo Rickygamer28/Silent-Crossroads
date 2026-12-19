@@ -1,6 +1,6 @@
 {
   "name": "Prismatic Chaos",
-  "icon": "silentcrossroads:prismatic_chaos_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/prismatic_chaos.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 87,
   "pages": [

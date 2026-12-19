@@ -1,6 +1,6 @@
 {
   "name": "Thaumic Twilight",
-  "icon": "thaumictwilight:twilight_heart",
+  "icon": "thaumictwilight:textures/item/twilight_heart.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 178,
   "pages": [

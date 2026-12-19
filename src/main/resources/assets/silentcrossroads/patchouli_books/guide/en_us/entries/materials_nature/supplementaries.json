@@ -1,6 +1,6 @@
 {
   "name": "Supplementaries",
-  "icon": "supplementaries:ash",
+  "icon": "supplementaries:textures/item/ash.png",
   "category": "silentcrossroads:materials_nature",
   "sortnum": 173,
   "pages": [

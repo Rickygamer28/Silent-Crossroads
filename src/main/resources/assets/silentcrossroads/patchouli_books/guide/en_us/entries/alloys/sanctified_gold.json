@@ -1,6 +1,6 @@
 {
   "name": "Sanctified Gold",
-  "icon": "silentcrossroads:sanctified_gold_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/sanctified_gold.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 10,
   "pages": [

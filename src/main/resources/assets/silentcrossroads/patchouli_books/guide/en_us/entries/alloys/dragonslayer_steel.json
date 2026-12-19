@@ -1,6 +1,6 @@
 {
   "name": "Dragonslayer Steel",
-  "icon": "silentcrossroads:dragonslayer_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/dragonslayer_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 102,
   "pages": [

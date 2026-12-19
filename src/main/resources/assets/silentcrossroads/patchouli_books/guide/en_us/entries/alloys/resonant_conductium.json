@@ -1,6 +1,6 @@
 {
   "name": "Resonant Conductium",
-  "icon": "silentcrossroads:resonant_conductium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/resonant_conductium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 27,
   "pages": [

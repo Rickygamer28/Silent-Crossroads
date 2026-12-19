@@ -1,6 +1,6 @@
 {
   "name": "Crimson Wyrmstone",
-  "icon": "silentcrossroads:crimson_wyrmstone_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/crimson_wyrmstone.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 50,
   "pages": [

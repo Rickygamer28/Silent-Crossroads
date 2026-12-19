@@ -1,6 +1,6 @@
 {
   "name": "Skyborn Manasteel",
-  "icon": "silentcrossroads:skyborn_manasteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/skyborn_manasteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 35,
   "pages": [

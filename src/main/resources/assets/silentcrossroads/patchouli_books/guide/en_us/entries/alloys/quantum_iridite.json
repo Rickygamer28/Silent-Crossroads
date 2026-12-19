@@ -1,6 +1,6 @@
 {
   "name": "Quantum Iridite",
-  "icon": "silentcrossroads:quantum_iridite_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/quantum_iridite.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 82,
   "pages": [

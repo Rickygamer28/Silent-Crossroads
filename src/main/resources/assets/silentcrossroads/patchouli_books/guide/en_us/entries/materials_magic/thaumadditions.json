@@ -1,6 +1,6 @@
 {
   "name": "Thaumic Additions",
-  "icon": "thaumadditions:adaminite_ingot",
+  "icon": "thaumadditions:textures/item/adaminite_fabric.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 177,
   "pages": [

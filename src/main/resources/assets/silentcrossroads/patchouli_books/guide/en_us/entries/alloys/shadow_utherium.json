@@ -1,6 +1,6 @@
 {
   "name": "Shadow Utherium",
-  "icon": "silentcrossroads:shadow_utherium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/shadow_utherium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 55,
   "pages": [

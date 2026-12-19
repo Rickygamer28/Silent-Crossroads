@@ -1,6 +1,6 @@
 {
   "name": "Wyrmheart Gobber",
-  "icon": "silentcrossroads:wyrmheart_gobber_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/wyrmheart_gobber.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 66,
   "pages": [

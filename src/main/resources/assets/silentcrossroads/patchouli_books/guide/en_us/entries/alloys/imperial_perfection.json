@@ -1,6 +1,6 @@
 {
   "name": "Imperial Perfection",
-  "icon": "silentcrossroads:imperial_perfection_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/imperial_perfection.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 65,
   "pages": [

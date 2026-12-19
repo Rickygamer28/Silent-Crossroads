@@ -1,6 +1,6 @@
 {
   "name": "Ironclad Composite",
-  "icon": "silentcrossroads:ironclad_composite_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/ironclad_composite.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 24,
   "pages": [

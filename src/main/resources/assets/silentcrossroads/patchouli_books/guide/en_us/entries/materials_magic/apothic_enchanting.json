@@ -1,6 +1,6 @@
 {
   "name": "Apothic Enchanting",
-  "icon": "apothic_enchanting:warden_tendril",
+  "icon": "apothic_enchanting:textures/items/warden_tendril.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 122,
   "pages": [

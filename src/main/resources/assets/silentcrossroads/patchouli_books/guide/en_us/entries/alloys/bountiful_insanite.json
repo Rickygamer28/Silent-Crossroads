@@ -1,6 +1,6 @@
 {
   "name": "Bountiful Insanite",
-  "icon": "silentcrossroads:bountiful_insanite_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/bountiful_insanite.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 96,
   "pages": [

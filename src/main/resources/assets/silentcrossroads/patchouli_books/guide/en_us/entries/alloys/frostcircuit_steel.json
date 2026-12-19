@@ -1,6 +1,6 @@
 {
   "name": "Frostcircuit Steel",
-  "icon": "silentcrossroads:frostcircuit_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/frostcircuit_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 73,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Dreamstar Zeiton",
-  "icon": "silentcrossroads:dreamstar_zeiton_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/dreamstar_zeiton.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 26,
   "pages": [

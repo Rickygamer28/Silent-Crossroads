@@ -1,6 +1,6 @@
 {
   "name": "Manaforged Draconium",
-  "icon": "silentcrossroads:manaforged_draconium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/manaforged_draconium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 22,
   "pages": [

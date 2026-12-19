@@ -1,6 +1,6 @@
 {
   "name": "Spirit Steel",
-  "icon": "silentcrossroads:spirit_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/spirit_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 7,
   "pages": [

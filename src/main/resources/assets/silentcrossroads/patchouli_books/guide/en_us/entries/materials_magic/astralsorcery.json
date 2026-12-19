@@ -1,6 +1,6 @@
 {
   "name": "Astral Sorcery",
-  "icon": "astralsorcery:celestial_crystal",
+  "icon": "astralsorcery:textures/item/celestial_crystal.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 126,
   "pages": [

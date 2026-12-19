@@ -1,6 +1,6 @@
 {
   "name": "Chaos Slimesteel",
-  "icon": "silentcrossroads:chaos_slimesteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/chaos_slimesteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 56,
   "pages": [

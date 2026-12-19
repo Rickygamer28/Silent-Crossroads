@@ -1,6 +1,6 @@
 {
   "name": "Sunforged Pyrium",
-  "icon": "silentcrossroads:sunforged_pyrium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/sunforged_pyrium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 21,
   "pages": [

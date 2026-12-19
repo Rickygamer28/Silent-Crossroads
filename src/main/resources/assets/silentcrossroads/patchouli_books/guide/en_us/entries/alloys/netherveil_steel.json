@@ -1,6 +1,6 @@
 {
   "name": "Netherveil Steel",
-  "icon": "silentcrossroads:netherveil_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/netherveil_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 81,
   "pages": [

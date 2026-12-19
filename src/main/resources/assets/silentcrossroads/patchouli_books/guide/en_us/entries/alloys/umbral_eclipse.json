@@ -1,6 +1,6 @@
 {
   "name": "Umbral Eclipse",
-  "icon": "silentcrossroads:umbral_eclipse_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/umbral_eclipse.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 92,
   "pages": [

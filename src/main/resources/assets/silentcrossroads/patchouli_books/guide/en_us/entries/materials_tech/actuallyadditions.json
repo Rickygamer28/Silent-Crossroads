@@ -1,6 +1,6 @@
 {
   "name": "Actually Additions",
-  "icon": "actuallyadditions:black_quartz",
+  "icon": "actuallyadditions:textures/item/black_quartz.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 116,
   "pages": [

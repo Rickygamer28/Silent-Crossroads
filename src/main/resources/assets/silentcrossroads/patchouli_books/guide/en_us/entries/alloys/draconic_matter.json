@@ -1,6 +1,6 @@
 {
   "name": "Draconic Matter",
-  "icon": "silentcrossroads:draconic_matter_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/draconic_matter.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 13,
   "pages": [

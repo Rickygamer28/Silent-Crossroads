@@ -1,6 +1,6 @@
 {
   "name": "Mystical Agriculture",
-  "icon": "mysticalagriculture:awakened_supremium_ingot",
+  "icon": "mysticalagriculture:textures/item/awakened_supremium_ingot.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 161,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "All the Ores",
-  "icon": "alltheores:cinnabar",
+  "icon": "alltheores:textures/item/cinnabar.png",
   "category": "silentcrossroads:materials_ores",
   "sortnum": 118,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Tide",
-  "icon": "tide:copper_line",
+  "icon": "tide:textures/item/copper_line.png",
   "category": "silentcrossroads:materials_nature",
   "sortnum": 183,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Endbound Alloy",
-  "icon": "silentcrossroads:endbound_alloy_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/endbound_alloy.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 28,
   "pages": [

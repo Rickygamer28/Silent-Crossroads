@@ -1,6 +1,6 @@
 {
   "name": "Neutronic Draconium",
-  "icon": "silentcrossroads:neutronic_draconium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/neutronic_draconium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 103,
   "pages": [

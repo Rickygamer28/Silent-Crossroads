@@ -1,6 +1,6 @@
 {
   "name": "Runeforged Mithril",
-  "icon": "silentcrossroads:runeforged_mithril_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/runeforged_mithril.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 54,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Flux Networks",
-  "icon": "fluxnetworks:flux_dust",
+  "icon": "fluxnetworks:textures/item/flux_dust.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 144,
   "pages": [

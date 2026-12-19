@@ -1,6 +1,6 @@
 {
   "name": "Chaotic Violet Matter",
-  "icon": "silentcrossroads:chaotic_violet_matter_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/chaotic_violet_matter.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 68,
   "pages": [

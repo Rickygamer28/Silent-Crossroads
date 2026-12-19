@@ -1,6 +1,6 @@
 {
   "name": "Frostpulse Steel",
-  "icon": "silentcrossroads:frostpulse_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/frostpulse_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 41,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Allthemodium",
-  "icon": "allthemodium:allthemodium_ingot",
+  "icon": "allthemodium:textures/item/allthemodium_ingot.png",
   "category": "silentcrossroads:materials_ores",
   "sortnum": 119,
   "pages": [

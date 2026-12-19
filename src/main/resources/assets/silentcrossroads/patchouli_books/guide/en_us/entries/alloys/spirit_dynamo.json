@@ -1,6 +1,6 @@
 {
   "name": "Spirit Dynamo",
-  "icon": "silentcrossroads:spirit_dynamo_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/spirit_dynamo.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 58,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Wyrmflame Draconium",
-  "icon": "silentcrossroads:wyrmflame_draconium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/wyrmflame_draconium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 94,
   "pages": [

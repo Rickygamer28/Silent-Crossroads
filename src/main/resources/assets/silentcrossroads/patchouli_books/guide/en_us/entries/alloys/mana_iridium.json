@@ -1,6 +1,6 @@
 {
   "name": "Mana Iridium",
-  "icon": "silentcrossroads:mana_iridium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/mana_iridium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 57,
   "pages": [

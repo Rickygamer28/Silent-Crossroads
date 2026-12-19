@@ -1,6 +1,6 @@
 {
   "name": "Primordial Ichorium",
-  "icon": "silentcrossroads:primordial_ichorium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/primordial_ichorium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 61,
   "pages": [

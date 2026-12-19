@@ -1,6 +1,6 @@
 {
   "name": "Alex's Mobs",
-  "icon": "alexsmobs:bear_fur",
+  "icon": "alexsmobs:textures/item/bear_fur.png",
   "category": "silentcrossroads:materials_nature",
   "sortnum": 117,
   "pages": [

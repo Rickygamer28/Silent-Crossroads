@@ -1,6 +1,6 @@
 {
   "name": "Mystical Agradditions",
-  "icon": "mysticalagradditions:dragon_scale",
+  "icon": "mysticalagradditions:textures/item/dragon_scale.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 160,
   "pages": [

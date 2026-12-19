@@ -1,6 +1,6 @@
 {
   "name": "Chrono Gold",
-  "icon": "silentcrossroads:chrono_gold_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/chrono_gold.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 42,
   "pages": [

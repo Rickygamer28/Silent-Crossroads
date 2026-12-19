@@ -1,6 +1,6 @@
 {
   "name": "Elder Gaiasteel",
-  "icon": "silentcrossroads:elder_gaiasteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/elder_gaiasteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 60,
   "pages": [

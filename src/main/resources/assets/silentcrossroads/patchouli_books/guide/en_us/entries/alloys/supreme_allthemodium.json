@@ -1,6 +1,6 @@
 {
   "name": "Supreme Allthemodium",
-  "icon": "silentcrossroads:supreme_allthemodium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/supreme_allthemodium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 38,
   "pages": [

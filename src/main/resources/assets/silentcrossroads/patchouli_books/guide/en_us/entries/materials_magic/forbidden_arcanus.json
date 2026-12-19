@@ -1,6 +1,6 @@
 {
   "name": "Forbidden Arcanus",
-  "icon": "forbidden_arcanus:arcane_crystal",
+  "icon": "forbidden_arcanus:textures/item/arcane_crystal.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 145,
   "pages": [

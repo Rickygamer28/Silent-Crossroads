@@ -1,6 +1,6 @@
 {
   "name": "Refined Storage",
-  "icon": "refinedstorage:quartz_enriched_copper",
+  "icon": "refinedstorage:textures/item/quartz_enriched_copper.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 170,
   "pages": [

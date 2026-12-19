@@ -1,6 +1,6 @@
 {
   "name": "Fortune Crystal",
-  "icon": "silentcrossroads:fortune_crystal_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/fortune_crystal.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 47,
   "pages": [

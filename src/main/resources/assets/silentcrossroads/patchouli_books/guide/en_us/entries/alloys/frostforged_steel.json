@@ -1,6 +1,6 @@
 {
   "name": "Frostforged Steel",
-  "icon": "silentcrossroads:frostforged_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/frostforged_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 11,
   "pages": [

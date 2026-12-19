@@ -1,6 +1,6 @@
 {
   "name": "Stormbloom Dragonsteel",
-  "icon": "silentcrossroads:stormbloom_dragonsteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/stormbloom_dragonsteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 90,
   "pages": [

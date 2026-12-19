@@ -1,6 +1,6 @@
 {
   "name": "EvilCraft",
-  "icon": "evilcraft:corrupted_tear",
+  "icon": "evilcraft:textures/item/dark_gem.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 142,
   "pages": [

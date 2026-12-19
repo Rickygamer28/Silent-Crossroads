@@ -1,6 +1,6 @@
 {
   "name": "Deeper and Darker",
-  "icon": "deeperdarker:heart_of_the_deep",
+  "icon": "deeperdarker:textures/item/heart_of_the_deep.png",
   "category": "silentcrossroads:materials_adventure",
   "sortnum": 135,
   "pages": [

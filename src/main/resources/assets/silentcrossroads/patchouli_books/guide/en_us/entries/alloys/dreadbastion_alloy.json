@@ -1,6 +1,6 @@
 {
   "name": "Dreadbastion Alloy",
-  "icon": "silentcrossroads:dreadbastion_alloy_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/dreadbastion_alloy.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 86,
   "pages": [

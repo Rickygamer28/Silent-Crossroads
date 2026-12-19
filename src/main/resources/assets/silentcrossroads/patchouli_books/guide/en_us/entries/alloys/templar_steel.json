@@ -1,6 +1,6 @@
 {
   "name": "Templar Steel",
-  "icon": "silentcrossroads:templar_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/templar_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 100,
   "pages": [

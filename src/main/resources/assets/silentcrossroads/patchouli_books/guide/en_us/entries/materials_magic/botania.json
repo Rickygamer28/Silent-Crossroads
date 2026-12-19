@@ -1,6 +1,6 @@
 {
   "name": "Botania",
-  "icon": "botania:dragonstone",
+  "icon": "botania:textures/item/dragonstone.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 130,
   "pages": [

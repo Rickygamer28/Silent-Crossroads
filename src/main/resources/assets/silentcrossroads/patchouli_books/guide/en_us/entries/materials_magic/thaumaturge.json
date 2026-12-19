@@ -1,6 +1,6 @@
 {
   "name": "Thaumaturge",
-  "icon": "thaumaturge:crystal_aer",
+  "icon": "thaumaturge:textures/item/crystal_planter.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 174,
   "pages": [

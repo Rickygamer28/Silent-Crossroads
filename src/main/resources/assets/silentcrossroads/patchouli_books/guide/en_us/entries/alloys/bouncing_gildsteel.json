@@ -1,6 +1,6 @@
 {
   "name": "Bouncing Gildsteel",
-  "icon": "silentcrossroads:bouncing_gildsteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/bouncing_gildsteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 89,
   "pages": [

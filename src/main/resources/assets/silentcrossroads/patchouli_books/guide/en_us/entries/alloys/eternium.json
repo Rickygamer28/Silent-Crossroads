@@ -1,6 +1,6 @@
 {
   "name": "Eternium",
-  "icon": "silentcrossroads:eternium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/eternium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 104,
   "pages": [

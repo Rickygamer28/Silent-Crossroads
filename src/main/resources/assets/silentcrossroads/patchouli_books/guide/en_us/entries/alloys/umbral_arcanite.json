@@ -1,6 +1,6 @@
 {
   "name": "Umbral Arcanite",
-  "icon": "silentcrossroads:umbral_arcanite_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/umbral_arcanite.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 49,
   "pages": [

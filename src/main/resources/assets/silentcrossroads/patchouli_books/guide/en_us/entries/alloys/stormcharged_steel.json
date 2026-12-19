@@ -1,6 +1,6 @@
 {
   "name": "Stormcharged Steel",
-  "icon": "silentcrossroads:stormcharged_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/stormcharged_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 16,
   "pages": [

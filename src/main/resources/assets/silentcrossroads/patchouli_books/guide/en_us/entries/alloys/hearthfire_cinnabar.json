@@ -1,6 +1,6 @@
 {
   "name": "Hearthfire Cinnabar",
-  "icon": "silentcrossroads:hearthfire_cinnabar_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/hearthfire_cinnabar.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 40,
   "pages": [

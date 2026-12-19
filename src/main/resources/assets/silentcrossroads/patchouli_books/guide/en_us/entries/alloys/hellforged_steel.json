@@ -1,6 +1,6 @@
 {
   "name": "Hellforged Steel",
-  "icon": "silentcrossroads:hellforged_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/hellforged_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 15,
   "pages": [

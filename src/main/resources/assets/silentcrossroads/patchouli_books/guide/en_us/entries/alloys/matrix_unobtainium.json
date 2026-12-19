@@ -1,6 +1,6 @@
 {
   "name": "Matrix Unobtainium",
-  "icon": "silentcrossroads:matrix_unobtainium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/matrix_unobtainium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 69,
   "pages": [

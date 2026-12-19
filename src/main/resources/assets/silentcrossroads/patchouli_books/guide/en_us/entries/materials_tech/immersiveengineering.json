@@ -1,6 +1,6 @@
 {
   "name": "Immersive Engineering",
-  "icon": "immersiveengineering:ingot_constantan",
+  "icon": "immersiveengineering:textures/item/metal_ingot_constantan.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 150,
   "pages": [

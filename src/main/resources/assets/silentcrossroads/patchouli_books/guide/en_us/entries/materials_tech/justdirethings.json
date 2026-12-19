@@ -1,6 +1,6 @@
 {
   "name": "Just Dire Things",
-  "icon": "justdirethings:blazegold_ingot",
+  "icon": "justdirethings:textures/item/blazegold_ingot.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 154,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Vortex Steel",
-  "icon": "silentcrossroads:vortex_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/vortex_steel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 59,
   "pages": [

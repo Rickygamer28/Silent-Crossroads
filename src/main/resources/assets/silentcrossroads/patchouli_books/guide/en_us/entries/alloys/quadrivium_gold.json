@@ -1,6 +1,6 @@
 {
   "name": "Quadrivium Gold",
-  "icon": "silentcrossroads:quadrivium_gold_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/quadrivium_gold.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 77,
   "pages": [

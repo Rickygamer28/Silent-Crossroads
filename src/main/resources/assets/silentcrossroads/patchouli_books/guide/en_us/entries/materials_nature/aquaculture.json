@@ -1,6 +1,6 @@
 {
   "name": "Aquaculture 2",
-  "icon": "aquaculture:algae",
+  "icon": "aquaculture:textures/item/algae.png",
   "category": "silentcrossroads:materials_nature",
   "sortnum": 124,
   "pages": [

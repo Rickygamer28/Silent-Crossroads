@@ -1,6 +1,6 @@
 {
   "name": "Embers",
-  "icon": "embers:ashen_fabric",
+  "icon": "embers:textures/item/ashen_fabric.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 139,
   "pages": [

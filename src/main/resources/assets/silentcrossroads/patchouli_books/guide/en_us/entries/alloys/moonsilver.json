@@ -1,6 +1,6 @@
 {
   "name": "Moonsilver",
-  "icon": "silentcrossroads:moonsilver_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/moonsilver.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 43,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Void Inspire",
-  "icon": "voidinspire:arcane_silver_ingot",
+  "icon": "voidinspire:textures/item/arcane_silver_ingot.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 189,
   "pages": [

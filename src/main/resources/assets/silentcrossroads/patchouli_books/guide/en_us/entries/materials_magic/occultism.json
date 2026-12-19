@@ -1,6 +1,6 @@
 {
   "name": "Occultism",
-  "icon": "occultism:awakened_feather",
+  "icon": "occultism:textures/item/spirit_attuned_gem.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 162,
   "pages": [

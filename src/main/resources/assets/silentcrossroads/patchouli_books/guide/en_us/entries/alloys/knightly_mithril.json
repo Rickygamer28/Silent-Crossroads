@@ -1,6 +1,6 @@
 {
   "name": "Knightly Mithril",
-  "icon": "silentcrossroads:knightly_mithril_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/knightly_mithril.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 37,
   "pages": [

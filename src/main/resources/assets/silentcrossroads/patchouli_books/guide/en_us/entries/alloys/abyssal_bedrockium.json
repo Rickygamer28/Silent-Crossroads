@@ -1,6 +1,6 @@
 {
   "name": "Abyssal Bedrockium",
-  "icon": "silentcrossroads:abyssal_bedrockium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/abyssal_bedrockium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 18,
   "pages": [

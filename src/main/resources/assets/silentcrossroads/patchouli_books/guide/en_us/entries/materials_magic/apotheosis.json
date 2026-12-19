@@ -1,6 +1,6 @@
 {
   "name": "Apotheosis",
-  "icon": "apotheosis:gem_dust",
+  "icon": "apotheosis:textures/items/luminous_crystal_shard.png",
   "category": "silentcrossroads:materials_magic",
   "sortnum": 121,
   "pages": [

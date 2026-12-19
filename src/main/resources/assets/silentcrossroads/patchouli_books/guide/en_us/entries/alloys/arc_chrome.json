@@ -1,6 +1,6 @@
 {
   "name": "Arc Chrome",
-  "icon": "silentcrossroads:arc_chrome_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/arc_chrome.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 48,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Starlit Fluix",
-  "icon": "silentcrossroads:starlit_fluix_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/starlit_fluix.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 9,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Zephyr Celestium",
-  "icon": "silentcrossroads:zephyr_celestium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/zephyr_celestium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 85,
   "pages": [

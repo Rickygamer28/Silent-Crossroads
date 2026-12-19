@@ -1,6 +1,6 @@
 {
   "name": "Event Horizon Alloy",
-  "icon": "silentcrossroads:event_horizon_alloy_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/event_horizon_alloy.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 93,
   "pages": [

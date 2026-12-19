@@ -1,6 +1,6 @@
 {
   "name": "Skyglass",
-  "icon": "silentcrossroads:skyglass_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/skyglass.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 75,
   "pages": [

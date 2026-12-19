@@ -1,6 +1,6 @@
 {
   "name": "Sovereign Alloy",
-  "icon": "silentcrossroads:sovereign_alloy_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/sovereign_alloy.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 29,
   "pages": [

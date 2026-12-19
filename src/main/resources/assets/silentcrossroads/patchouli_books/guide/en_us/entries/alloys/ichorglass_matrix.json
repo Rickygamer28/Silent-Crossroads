@@ -1,6 +1,6 @@
 {
   "name": "Ichorglass Matrix",
-  "icon": "silentcrossroads:ichorglass_matrix_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/ichorglass_matrix.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 95,
   "pages": [

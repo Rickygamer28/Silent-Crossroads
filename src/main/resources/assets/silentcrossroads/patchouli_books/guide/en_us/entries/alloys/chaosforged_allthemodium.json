@@ -1,6 +1,6 @@
 {
   "name": "Chaosforged Allthemodium",
-  "icon": "silentcrossroads:chaosforged_allthemodium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/chaosforged_allthemodium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 99,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Draconic Evolution",
-  "icon": "draconicevolution:awakened_draconium_ingot",
+  "icon": "draconicevolution:textures/item/components/awakened_draconium_ingot.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 137,
   "pages": [

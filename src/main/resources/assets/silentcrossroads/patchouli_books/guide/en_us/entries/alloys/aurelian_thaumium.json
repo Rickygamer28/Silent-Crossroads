@@ -1,6 +1,6 @@
 {
   "name": "Aurelian Thaumium",
-  "icon": "silentcrossroads:aurelian_thaumium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/aurelian_thaumium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 31,
   "pages": [

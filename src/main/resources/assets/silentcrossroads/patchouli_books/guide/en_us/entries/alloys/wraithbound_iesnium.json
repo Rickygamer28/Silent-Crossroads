@@ -1,6 +1,6 @@
 {
   "name": "Wraithbound Iesnium",
-  "icon": "silentcrossroads:wraithbound_iesnium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/wraithbound_iesnium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 25,
   "pages": [

@@ -1,6 +1,6 @@
 {
   "name": "Oritech",
-  "icon": "oritech:adamant_ingot",
+  "icon": "oritech:textures/item/adamant_ingot.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 163,
   "pages": [

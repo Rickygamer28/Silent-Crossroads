@@ -1,6 +1,6 @@
 {
   "name": "Mowzie's Mobs",
-  "icon": "mowziesmobs:bluff_rod",
+  "icon": "mowziesmobs:textures/item/bluff_rod.png",
   "category": "silentcrossroads:materials_adventure",
   "sortnum": 159,
   "pages": [

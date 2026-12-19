@@ -1,6 +1,6 @@
 {
   "name": "Arcane Conduit",
-  "icon": "silentcrossroads:arcane_conduit_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/arcane_conduit.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 8,
   "pages": [

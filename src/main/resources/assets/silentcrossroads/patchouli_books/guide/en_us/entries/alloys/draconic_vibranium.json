@@ -1,6 +1,6 @@
 {
   "name": "Draconic Vibranium",
-  "icon": "silentcrossroads:draconic_vibranium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/draconic_vibranium.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 39,
   "pages": [

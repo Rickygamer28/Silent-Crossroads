@@ -1,6 +1,6 @@
 {
   "name": "Sanctum Silver",
-  "icon": "silentcrossroads:sanctum_silver_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/sanctum_silver.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 71,
   "pages": [

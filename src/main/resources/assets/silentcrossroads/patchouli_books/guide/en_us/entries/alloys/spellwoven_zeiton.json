@@ -1,6 +1,6 @@
 {
   "name": "Spellwoven Zeiton",
-  "icon": "silentcrossroads:spellwoven_zeiton_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/spellwoven_zeiton.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 88,
   "pages": [

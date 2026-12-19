@@ -1,6 +1,6 @@
 {
   "name": "Solar Flux Reborn",
-  "icon": "solarflux:photovoltaic_cell_1",
+  "icon": "solarflux:textures/item/photovoltaic_cell_1.png",
   "category": "silentcrossroads:materials_tech",
   "sortnum": 171,
   "pages": [

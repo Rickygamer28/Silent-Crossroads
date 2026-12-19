@@ -1,6 +1,6 @@
 {
   "name": "Infernal Dawnsteel",
-  "icon": "silentcrossroads:infernal_dawnsteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/infernal_dawnsteel.png",
   "category": "silentcrossroads:alloys",
   "sortnum": 83,
   "pages": [
