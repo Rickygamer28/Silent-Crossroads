@@ -69,7 +69,8 @@ jobs:
           echo "----- guide shots"; grep -E "guide shots" run/logs/latest.log | tail -60 || true
           echo "----- errors"; grep -E "/ERROR|/FATAL|Exception" run/logs/latest.log | grep -v DataMapLoader | head -60 || true
           echo "----- end of the log"; tail -40 run/logs/latest.log || true
-          echo "----- end of gradle"; tail -15 client.log
+          echo "----- crash"; for f in run/crash-reports/*.txt; do [ -f "$f" ] && sed -n '1,/-- System Details/p' "$f" | head -90; done
+          echo "----- end of gradle"; tail -5 client.log
 
       - name: Upload screenshots and logs
         if: always()
