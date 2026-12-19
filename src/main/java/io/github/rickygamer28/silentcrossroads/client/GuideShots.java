@@ -31,7 +31,7 @@ public final class GuideShots {
             {"materials_nature/minecraft", "0"}, {"materials_nature/minecraft", "2"},
             {"materials_adventure/twilightforest", "0"}, {"materials_adventure/magistuarmory", "0"},
             {"alloys/overview", "0"}, {"alloys/sherwood_steel", "0"}, {"alloys/sherwood_steel", "2"},
-            {"bonuses/overview", "0"}, {"bonuses/halves", "0"}, {"bonuses/combos", "0"}, {"bonuses/coating_sets", "0"},
+            {"bonuses/overview", "0"}, {"bonuses/halves", "0"}, {"bonuses/combos", "0"},
             {"foundry/heat", "0"}, {"foundry/hot", "0"}, {"foundry/wont_melt", "0"}, {"foundry/amounts", "0"},
             {"gear_forge/building", "0"}, {"gear_forge/building", "2"}, {"gear_forge/building", "4"},
             {"gear_forge/building", "6"}, {"gear_forge/mixing", "0"},
