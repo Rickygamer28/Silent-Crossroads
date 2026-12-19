@@ -36,6 +36,18 @@ repositories {
             includeGroupByRegex 'dev\\.lambdaurora.*'
         }
     }
+    // EMI's API (compat/emi)
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = 'TerraformersMC'
+                url = 'https://maven.terraformersmc.com/releases/'
+            }
+        }
+        filter {
+            includeGroup 'dev.emi'
+        }
+    }
     // the Yumi libraries LambDynamicLights' API uses (dev.yumi.commons) are on Maven Central
     mavenCentral()
 }
@@ -78,6 +90,8 @@ dependencies {
     compileOnly "curse.maven:productive-metalworks-1184570:${metalworks_file}"
     // JEI 19.21.0.247 for NeoForge 1.21.1: the Gear Forge alloy page (compat/jei), loaded only when JEI is installed
     compileOnly "curse.maven:jei-238222:5846880"
+    // EMI 1.1.18 for NeoForge 1.21.1 (API only): the same Gear Forge alloy page for EMI (compat/emi)
+    compileOnly "dev.emi:emi-neoforge:${emi_version}:api"
     // LambDynamicLights 4.8 API (mojmap): glowing Silent Gear gear (compat/dynlights), only loaded by LambDynamicLights
     compileOnly("dev.lambdaurora.lambdynamiclights:lambdynamiclights-api:${lambdynlights_version}") {
         attributes {

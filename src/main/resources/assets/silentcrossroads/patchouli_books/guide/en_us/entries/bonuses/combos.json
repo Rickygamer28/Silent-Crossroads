@@ -6,28 +6,28 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Two traits on the same piece, from any of its parts. Held: tools and weapons in your main hand. Worn: each armor piece that has both.$(br)$(li)$(l)Thermal Shock$() (Fiery + Chilled, held): +25% damage to burning targets, and hits slow them.",
+      "text": "Two traits on the same piece, from any of its parts. Held: tools and weapons in your main hand. Worn: each armor piece that has both. The first time one is on, you'll get a toast and it joins the Trait Combos advancement tab.$(br)",
       "title": "Trait Combos"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Holy Fire$() (Holy + Fiery, held): +20% damage to undead.$(li)$(l)Shatter$() (Crushing + Jagged, held): Hits weaken the target.$(li)$(l)Lucky Edge$() (Lucky + Sharp, held): 10% chance for a hit to deal double damage.$(li)$(l)Rot$() (Withering + Cursed, held): Hits give Wither II."
+      "text": "$(li)$(l)Thermal Shock$() (Fiery + Chilled, held): +25% damage to burning targets, and hits slow them.$(li)$(l)Holy Fire$() (Holy + Fiery, held): +20% damage to undead.$(li)$(l)Shatter$() (Crushing + Jagged, held): Hits weaken the target.$(li)$(l)Lucky Edge$() (Lucky + Sharp, held): 10% chance for a hit to deal double damage."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Overdrive$() (Accelerate + Light, held): Haste while held.$(li)$(l)Starfall$() (Stellar + Moonwalker, held): +20% damage at night.$(li)$(l)Viper$() (Venom + Jagged, held): Hits give Poison II.$(li)$(l)Bloodlust$() (Mighty + Jagged, held): Hits heal you for 5% of their damage."
+      "text": "$(li)$(l)Rot$() (Withering + Cursed, held): Hits give Wither II.$(li)$(l)Overdrive$() (Accelerate + Light, held): Haste while held.$(li)$(l)Starfall$() (Stellar + Moonwalker, held): +20% damage at night.$(li)$(l)Viper$() (Venom + Jagged, held): Hits give Poison II."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Heavy Blow$() (Mighty + Crushing, held): +15% damage to targets at full health.$(li)$(l)Molten Shell$() (Fiery + Flame Ward, worn): Attackers burn (4 s with four pieces).$(li)$(l)Hoarfrost$() (Chilled + Snow Walker, worn): Attackers are slowed.$(li)$(l)Fortress$() (Adamant + Bastion, worn): Up to 12% less damage from everything."
+      "text": "$(li)$(l)Bloodlust$() (Mighty + Jagged, held): Hits heal you for 5% of their damage.$(li)$(l)Heavy Blow$() (Mighty + Crushing, held): +15% damage to targets at full health.$(li)$(l)Molten Shell$() (Fiery + Flame Ward, worn): Attackers burn (4 s with four pieces).$(li)$(l)Hoarfrost$() (Chilled + Snow Walker, worn): Attackers are slowed."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Living Metal$() (Renew + Organic, worn): Repairs 1 durability every 4 s.$(li)$(l)Starsight$() (Stellar + Kitty Vision, worn): Night Vision (with two or more pieces).$(li)$(l)Sanctuary$() (Holy + Brilliant, worn): Regeneration below half health (with two or more pieces)."
+      "text": "$(li)$(l)Fortress$() (Adamant + Bastion, worn): Up to 12% less damage from everything.$(li)$(l)Living Metal$() (Renew + Organic, worn): Repairs 1 durability every 4 s.$(li)$(l)Starsight$() (Stellar + Kitty Vision, worn): Night Vision (with two or more pieces)."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Prism Ward$() (Refractive + Lustrous, worn): Reflects up to 20% of the damage you take.$(li)$(l)Null Field$() (Void Ward + Refractive, worn): Up to 30% less magic damage."
+      "text": "$(li)$(l)Sanctuary$() (Holy + Brilliant, worn): Regeneration below half health (with two or more pieces).$(li)$(l)Prism Ward$() (Refractive + Lustrous, worn): Reflects up to 20% of the damage you take.$(li)$(l)Null Field$() (Void Ward + Refractive, worn): Up to 30% less magic damage."
     }
   ]
 }

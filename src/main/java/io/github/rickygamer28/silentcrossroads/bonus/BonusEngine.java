@@ -53,7 +53,11 @@ public final class BonusEngine {
     private static final Map<String, Optional<Holder<MobEffect>>> EFFECTS = new HashMap<>();
 
     /** A bonus that is on: scale is 1 for a full set or a held combo, a quarter per piece for an armor combo. */
-    private record Active(Bonus bonus, float scale, List<ItemStack> gear) {}
+    private record Active(Bonus bonus, float scale, List<ItemStack> gear, String combo) {
+        Active(Bonus bonus, float scale, List<ItemStack> gear) {
+            this(bonus, scale, gear, null);
+        }
+    }
 
     private BonusEngine() {}
 
@@ -111,7 +115,7 @@ public final class BonusEngine {
             for (BonusData.Combo combo : BonusData.COMBOS) {
                 if (!combo.worn()) {
                     if (heldTraits.contains(combo.traitA()) && heldTraits.contains(combo.traitB())) {
-                        for (Bonus b : combo.bonuses()) out.add(new Active(b, 1f, List.of(held)));
+                        for (Bonus b : combo.bonuses()) out.add(new Active(b, 1f, List.of(held), combo.id()));
                     }
                     continue;
                 }
@@ -122,11 +126,22 @@ public final class BonusEngine {
                     }
                 }
                 if (!pieces.isEmpty()) {
-                    for (Bonus b : combo.bonuses()) out.add(new Active(b, pieces.size() / 4f, pieces));
+                    for (Bonus b : combo.bonuses()) out.add(new Active(b, pieces.size() / 4f, pieces, combo.id()));
                 }
             }
         }
         return out;
+    }
+
+    /**
+     * The first time a combo is on, its advancement (silentcrossroads:combos/&lt;id&gt;, hidden until then) is awarded:
+     * a toast, and the Trait Combos tab fills in.
+     */
+    private static void foundCombo(net.minecraft.server.level.ServerPlayer player, String id) {
+        var holder = player.server.getAdvancements().get(io.github.rickygamer28.silentcrossroads.SilentCrossroads.id("combos/" + id));
+        if (holder == null) return;
+        var advancements = player.getAdvancements();
+        if (!advancements.getOrStartProgress(holder).isDone()) advancements.award(holder, "found");
     }
 
     /** How many bonus effects are on for this entity (the server self-test, BonusCheck). */
@@ -305,6 +320,11 @@ public final class BonusEngine {
         if (player.level().isClientSide || player.tickCount % 20 != 0) return;
         List<Active> active = active(player);
         if (active.isEmpty()) return;
+        if (player instanceof net.minecraft.server.level.ServerPlayer sp) {
+            for (Active a : active) {
+                if (a.combo() != null) foundCombo(sp, a.combo());
+            }
+        }
         long second = player.tickCount / 20;
         double repairSpeed = Config.get(Config.REPAIR_SPEED);
         for (Active a : active) {

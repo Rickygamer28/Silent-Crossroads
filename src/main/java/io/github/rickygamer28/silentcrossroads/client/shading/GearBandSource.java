@@ -27,7 +27,7 @@ import java.util.Set;
  * gear is drawn. Vanilla's sword, pickaxe, axe, shovel and hoe are read from the game's own textures (whatever resource
  * pack is on) and split into head and handle the same way, for the vanilla-style shapes; Silent Gear's rods also get a
  * stick-style version ({@link GearShading#stickStyle}) for its other tools. A bow's pull-state textures are cut too. Nothing is shipped: the
- * sprites are made from the textures that are loaded. Item-model gear is cut too: Reverie Gear's flat weapons, this
+ * sprites are made from the textures that are loaded. Broken gear's textures (item/&lt;gear type&gt;/broken/...) are cut too. Item-model gear is cut too: Reverie Gear's flat weapons, this
  * mod's drill, Silent Gear's shield, and the Shuriken add-on's blades (in sections out from the centre). The bands are
  * listed in {@link #index()} for the renderer.
  */
@@ -41,7 +41,12 @@ public final class GearBandSource implements SpriteSource {
             Map.entry("rod_generic_hc", 1), Map.entry("rod_generic_lc", 1),
             Map.entry("tip_sharp", 1), Map.entry("tip_smooth", 1), Map.entry("grip_wool", 1),
             Map.entry("binding_generic", 1), Map.entry("fletching_generic", 1), Map.entry("adornment_generic", 1),
-            Map.entry("bowstring_string", 1));
+            Map.entry("bowstring_string", 1),
+            // the sword's guard (Silent Gear's shapes), splotchy heads, the spear's iron tip, the fishing rod's
+            // bobber and the turtle helmet's shell: grey layers like the rest
+            Map.entry("guard_generic_hc", 1), Map.entry("guard_generic_lc", 1),
+            Map.entry("main_splotches", GearShading.SEGMENTS), Map.entry("tip_iron", 1),
+            Map.entry("bobber_hc", 1), Map.entry("bobber_lc", 1), Map.entry("turtle", 1));
     /** Vanilla tools drawn with vanilla's shapes, and the Silent Gear gear type each stands for. */
     public static final List<String> VANILLA_TOOLS = List.of("sword", "pickaxe", "axe", "shovel", "hoe");
     /** Sections along a vanilla handle: the lower one takes a grip's colours, the upper one a binding's. */
@@ -136,7 +141,10 @@ public final class GearBandSource implements SpriteSource {
         for (Map.Entry<ResourceLocation, Resource> e : found.entrySet()) {
             ResourceLocation id = SpriteSource.TEXTURE_ID_CONVERTER.fileToId(e.getKey());   // silentgear:item/sword/main_generic_hc
             String[] path = id.getPath().split("/");
-            if (path.length != 3) continue;                                                     // item/<gear type>/<part>
+            // item/<gear type>/<part>, or item/<gear type>/broken/<part> for broken gear
+            boolean broken = path.length == 4 && path[2].equals("broken");
+            if (broken) path = new String[]{path[0], path[1], path[3]};
+            if (path.length != 3) continue;
             String part = path[2].replaceFirst("_\\d$", "");      // a bow's pull states: main_generic_hc_1 ...
             Integer segments = PARTS.get(part);
             if (path[1].equals("part")) {                            // part items' own textures (item/part/rod ...)
@@ -148,8 +156,8 @@ public final class GearBandSource implements SpriteSource {
             int[][] img = read(e.getValue());
             if (img == null) continue;
             int w = img[1][0];
-            sprites += add(output, made, id, img[0], w, segments, "sg/" + path[1] + "/" + path[2]);
-            if (part.startsWith("rod_generic")) {                    // the stick-style handle (with vanilla shapes on)
+            sprites += add(output, made, id, img[0], w, segments, "sg/" + path[1] + "/" + (broken ? "broken_" : "") + path[2]);
+            if (part.startsWith("rod_generic") && !broken) {                    // the stick-style handle (with vanilla shapes on)
                 sprites += add(output, made, stickKey(id), GearShading.stickStyle(img[0], w), w, 1, "stick/" + path[1] + "/" + path[2]);
             }
         }

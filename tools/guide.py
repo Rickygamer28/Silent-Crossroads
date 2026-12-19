@@ -391,7 +391,8 @@ def bonus_entries():
         "bonuses/combos": ("Trait Combos", "minecraft:blaze_powder", None, paged(
             "Trait Combos", combo_lines, 3,
             "Two traits on the same piece, from any of its parts. Held: tools and weapons in your main hand. Worn: "
-            "each armor piece that has both.")),
+            "each armor piece that has both. The first time one is on, you'll get a toast and it joins the Trait "
+            "Combos advancement tab.")),
         "bonuses/coating_sets": ("Coating Sets", "minecraft:amethyst_shard", "|mod:malum,mod:thaumaturge", paged(
             "Coating Sets", coat_lines, 4,
             "All four armor pieces coated with the same Malum spirit or Thaumaturge primal crystal, whatever the "
@@ -766,10 +767,25 @@ def advancements():
                     hidden=True, all_of=True, announce=False)
 
 
+def combo_advancements():
+    """Trait Combos tab: each combo is found the first time it's on (BonusEngine awards it), hidden until then, with
+    a toast; the tab fills in as you find them."""
+    import bonuses
+    advancement("combos/root", None, "minecraft:blaze_powder", "Trait Combos",
+                "Put two matching traits on one piece of gear to find a combo", {"tick": {"trigger": "minecraft:tick"}})
+    for cid, name, a, b, worn, _eff, desc in bonuses.COMBOS:
+        advancement(f"combos/{cid}", "combos/root", "minecraft:iron_chestplate" if worn else "minecraft:iron_sword",
+                    f"Combo found: {name}",
+                    f"{trait_name(a)} + {trait_name(b)}, {'worn' if worn else 'held'}: {desc}",
+                    {"found": {"trigger": "minecraft:impossible"}}, frame="goal", hidden=True, announce=False)
+    return len(bonuses.COMBOS)
+
+
 def main():
     book()
     advancements()
-    print(len(entries()), f"guide entries, {5 + 1 + len(ALLOYS)} advancements")
+    combos = combo_advancements()
+    print(len(entries()), f"guide entries, {5 + 1 + len(ALLOYS) + 1 + combos} advancements")
 
 
 if __name__ == "__main__":
