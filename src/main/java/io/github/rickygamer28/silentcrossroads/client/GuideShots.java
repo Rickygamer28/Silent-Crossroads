@@ -26,7 +26,7 @@ public final class GuideShots {
 
     /** entry id (or "landing"), page. */
     private static final String[][] SHOTS = {
-            {"landing", "0"},
+            {"inventory", "0"}, {"landing", "0"},
             {"basics/overview", "0"}, {"basics/whats_new", "0"}, {"basics/gear_shading", "0"},
             {"materials_nature/minecraft", "0"}, {"materials_nature/minecraft", "2"},
             {"materials_adventure/twilightforest", "0"}, {"materials_adventure/magistuarmory", "0"},
@@ -101,6 +101,10 @@ public final class GuideShots {
                     MinecraftServer server = mc.getSingleplayerServer();
                     if (mc.player != null && mc.level != null && server != null) {
                         run(server, "gamerule sendCommandFeedback false");
+                        server.execute(() -> testCombo(server));
+                        // gear of every kind in the inventory, for the shading test shot
+                        for (String type : GEAR) run(server, "silentcrossroads gear silentgear:" + type + " mixed 1 @a");
+                        server.execute(() -> breakFirstSword(server));
                         run(server, "advancement grant @a everything");
                         run(server, "time set noon");
                         run(server, "weather clear");
@@ -118,7 +122,9 @@ public final class GuideShots {
                     }
                     String[] s = SHOTS[shot];
                     var api = vazkii.patchouli.api.PatchouliAPI.get();
-                    if (s[0].equals("landing")) {
+                    if (s[0].equals("inventory")) {
+                        mc.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(mc.player));
+                    } else if (s[0].equals("landing")) {
                         api.openBookGUI(BOOK);
                     } else {
                         api.openBookEntry(BOOK, ResourceLocation.fromNamespaceAndPath(SilentCrossroads.MOD_ID, s[0]),
@@ -185,6 +191,41 @@ public final class GuideShots {
             }
         }
         SilentCrossroads.LOGGER.info("[guide shots] checked {} items and {} blocks", items, blocks);
+    }
+
+    /** Silent Gear gear types given for the inventory shot (every kind the gear shading draws). */
+    private static final String[] GEAR = {"sword", "pickaxe", "axe", "shovel", "hoe", "knife", "dagger", "katana",
+            "spear", "hammer", "sickle", "fishing_rod", "bow", "crossbow", "slingshot", "shield", "ring", "bracelet",
+            "necklace", "helmet", "chestplate", "leggings", "boots", "elytra", "arrow", "trident", "mace", "paxel"};
+
+    /** A combo's discovery advancement is awarded once and is done afterwards (BonusEngine.foundCombo). */
+    private static void testCombo(MinecraftServer server) {
+        var player = server.getPlayerList().getPlayers().isEmpty() ? null : server.getPlayerList().getPlayers().get(0);
+        var holder = server.getAdvancements().get(SilentCrossroads.id("combos/thermal_shock"));
+        if (player == null || holder == null) {
+            SilentCrossroads.LOGGER.error("[guide shots] combo test: no player or no combos/thermal_shock advancement");
+            return;
+        }
+        boolean before = player.getAdvancements().getOrStartProgress(holder).isDone();
+        io.github.rickygamer28.silentcrossroads.bonus.BonusEngine.foundCombo(player, "thermal_shock");
+        boolean after = player.getAdvancements().getOrStartProgress(holder).isDone();
+        if (before || !after) SilentCrossroads.LOGGER.error("[guide shots] combo test failed: before {} after {}", before, after);
+        else SilentCrossroads.LOGGER.info("[guide shots] combo test passed: Thermal Shock found");
+    }
+
+    /** The first sword in the inventory, worn down until it breaks: broken gear has its own textures. */
+    private static void breakFirstSword(MinecraftServer server) {
+        if (server.getPlayerList().getPlayers().isEmpty()) return;
+        var inv = server.getPlayerList().getPlayers().get(0).getInventory();
+        for (int i = 0; i < inv.getContainerSize(); i++) {
+            var stack = inv.getItem(i);
+            if (stack.getItem() instanceof net.silentchaos512.gear.api.item.GearItem g
+                    && g.getGearType().matches(net.silentchaos512.gear.setup.gear.GearTypes.SWORD.get())) {
+                stack.setDamageValue(stack.getMaxDamage());
+                SilentCrossroads.LOGGER.info("[guide shots] broke a sword for the inventory shot");
+                return;
+            }
+        }
     }
 
     private static void run(MinecraftServer server, String command) {

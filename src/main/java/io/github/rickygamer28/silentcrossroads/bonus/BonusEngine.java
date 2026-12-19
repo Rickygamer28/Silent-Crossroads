@@ -137,7 +137,7 @@ public final class BonusEngine {
      * The first time a combo is on, its advancement (silentcrossroads:combos/&lt;id&gt;, hidden until then) is awarded:
      * a toast, and the Trait Combos tab fills in.
      */
-    private static void foundCombo(net.minecraft.server.level.ServerPlayer player, String id) {
+    public static void foundCombo(net.minecraft.server.level.ServerPlayer player, String id) {
         var holder = player.server.getAdvancements().get(io.github.rickygamer28.silentcrossroads.SilentCrossroads.id("combos/" + id));
         if (holder == null) return;
         var advancements = player.getAdvancements();
