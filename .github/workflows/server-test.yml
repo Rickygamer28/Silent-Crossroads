@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        setup: [silentgear-only, with-metalworks, with-ars-nouveau, with-epic-knights]
+        setup: [silentgear-only, with-metalworks, with-ars-nouveau, with-epic-knights, with-tech]
     steps:
       - uses: actions/checkout@v5
 
@@ -61,6 +61,17 @@ jobs:
             get the-twilight-forest 227639 7797302   # 4.8.3345 for 1.21.1 (as in the test pack)
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
             get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
+          fi
+          if [ "${{ matrix.setup }}" = "with-tech" ]; then
+            # the most used tech mods: Kinetic Brass (Create + Mekanism), Certus Electrum (AE2 + Immersive
+            # Engineering), Luminous Fluix (Mekanism + AE2) and Quartzsteel (Create + AE2) register, melt and cast
+            get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
+            get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
+            modrinth create "6.0"
+            modrinth mekanism "10.7"
+            modrinth ae2 "19.2"
+            modrinth guideme ""
+            modrinth immersiveengineering ""
           fi
           if [ "${{ matrix.setup }}" = "with-metalworks" ]; then
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
@@ -133,8 +144,18 @@ jobs:
               if "[epic knights check]" in l:
                   print(l[:300])
           ek_ok = "${{ matrix.setup }}" != "with-epic-knights" or any("[epic knights check] passed" in l for l in log)
+          # with the tech mods, the four alloys they make must register and cast (CastingCheck)
+          tech_ok = True
+          if "${{ matrix.setup }}" == "with-tech":
+              reg = [l for l in log if "alloys have all their mods installed" in l]
+              cast = [l for l in log if "[casting check]" in l and "cast correctly" in l]
+              print(reg[-1][:200] if reg else "no alloy registration line")
+              print(cast[-1][:200] if cast else "no casting line")
+              m = re.search(r"(\d+) of (\d+) Crossroads alloys cast correctly", cast[-1]) if cast else None
+              tech_ok = bool(m) and int(m.group(1)) == int(m.group(2)) >= 4
+              print(f"Tech alloys cast: {tech_ok}")
           print(f"Epic Knights check passed: {ek_ok}")
-          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok or not progress_ok:
+          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok or not progress_ok or not tech_ok:
               sys.exit(1)
           EOF
 
