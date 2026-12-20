@@ -190,6 +190,15 @@
     {
       "type": "patchouli:text",
       "text": "$(l)From:$() Awakened Supremium, Crystal Matrix, Imperium, Insanium, Supremium, Unobtainium-Vibranium Alloy and Vibranium."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Promethean",
+      "text": "$(li)I: 20% less fire damage; +4% damage dealt$(li)II: 40% less fire damage; +8% damage dealt$(li)III: 60% less fire damage; +12% damage dealt$(li)IV: 80% less fire damage; +16% damage dealt"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)V: 100% less fire damage; +20% damage dealt"
     }
   ]
 }

@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/allthemodium",
       "title": "Allthemodium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Brilliant I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Brilliant I (head).$(br)$(metal)$(l)Full set:$() Bulwark II.",
       "flag": "silentcrossroads_tag_c_ingots_allthemodium"
     },
     {
@@ -26,35 +26,35 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/unobtainium",
       "title": "Unobtainium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_c_ingots_unobtainium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/unobtainium_allthemodium_alloy",
       "title": "Unobtainium-Allthemodium Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).$(br)$(metal)$(l)Full set:$() Bulwark IV.",
       "flag": "silentcrossroads_tag_c_ingots_unobtainium_allthemodium_alloy"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/unobtainium_vibranium_alloy",
       "title": "Unobtainium-Vibranium Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).$(br)$(metal)$(l)Full set:$() Warborn IV.",
       "flag": "silentcrossroads_tag_c_ingots_unobtainium_vibranium_alloy"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/vibranium",
       "title": "Vibranium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).$(br)$(metal)$(l)Full set:$() Warborn III.",
       "flag": "silentcrossroads_tag_c_ingots_vibranium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/vibranium_allthemodium_alloy",
       "title": "Vibranium-Allthemodium Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).$(br)$(metal)$(l)Full set:$() Bulwark III.",
       "flag": "silentcrossroads_tag_c_ingots_vibranium_allthemodium_alloy"
     }
   ],

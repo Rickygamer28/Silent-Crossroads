@@ -164,6 +164,11 @@ def _warborn(L):
     return [B("DAMAGE", value=v)], f"+{pct(v)} damage dealt"
 
 
+def _promethean(L):
+    v, d = min(1.0, 0.2 * L), 0.04 * L
+    return [B("REDUCE", value=v, filter="fire"), B("DAMAGE", value=d)], f"{pct(v)} less fire damage; +{pct(d)} damage dealt"
+
+
 HALVES = {
     "ember": ("Ember", _ember), "frost": ("Frost", _frost), "soul": ("Soulguard", _soul), "void": ("Void", _void),
     "holy": ("Hallowed", _holy), "storm": ("Storm", _storm), "energy": ("Charged", _energy),
@@ -172,7 +177,7 @@ HALVES = {
     "dragon": ("Dragonhide", _dragon), "bulwark": ("Bulwark", _bulwark), "chaos": ("Chaos", _chaos),
     "matter": ("Dense Matter", _matter), "blood": ("Bloodthirst", _blood), "ender": ("Ender", _ender),
     "shadow": ("Nightstalker", _shadow), "tech": ("Overclock", _tech), "bounce": ("Bounce", _bounce),
-    "warborn": ("Warborn", _warborn),
+    "warborn": ("Warborn", _warborn), "promethean": ("Promethean", _promethean),
 }
 
 # every metal that goes into a Crossroads alloy, and the half it brings
@@ -239,6 +244,53 @@ METAL_HALF = {
     "imperium": "warborn", "unobtainium_vibranium_alloy": "warborn", "awakened_supremium": "warborn",
 }
 
+# Metal sets. A full armor set whose plates are one hard-to-get mod metal or gem (difficulty 3 or more in
+# tools/metal_difficulty.py) gives that material's half on its own, at a level from its difficulty:
+#   3 -> II, 3.5 to 4 -> III, 4.5 to 5 -> IV   (an alloy has two or more halves, so alloys stay the better sets)
+# Materials that already carry a set trait of their own (set_draconic, set_red_matter...) are left out.
+METAL_SET_MIN = 3.0
+SET_THEME = {
+    **METAL_HALF,
+    "yellow_matter": "matter", "white_matter": "matter", "purple_matter": "matter", "pink_matter": "matter",
+    "orange_matter": "matter", "magenta_matter": "matter", "lime_matter": "matter", "green_matter": "matter",
+    "fading_matter": "matter", "cyan_matter": "matter", "blue_matter": "matter",
+    "prometheum": "promethean", "adaminite": "bulwark", "true_perfect_buddysteel": "fortune",
+    "unobtainium_allthemodium_alloy": "bulwark", "vibranium_allthemodium_alloy": "bulwark",
+    "evil_infused_iron": "shadow", "rifting": "ender", "fibric": "chaos", "crimson_alloy": "blood",
+    "crimson_metal": "blood", "rogdorium": "bulwark", "gronckle_iron": "dragon", "black_steel": "frost",
+    # gems
+    "carminite": "ember", "dragonstone": "dragon", "paltaeria": "sky", "resonating_gem": "star",
+    "vibrant_crystal": "energy", "ender_crystal": "ender", "empowered_diamatine_crystal": "bulwark",
+    "weather_crystal": "storm",
+}
+
+
+def metal_level(d):
+    return max(1, min(4, int(d + 0.5) - 1))
+
+
+def metal_sets():
+    """(material id, difficulty, half, level) for every hard metal or gem that gets a set of its own."""
+    import metal_difficulty as md
+    out = []
+    for mid in list(md.METALS) + list(md.GEMS):
+        d = md.difficulty(mid)
+        path = os.path.join(MATS, f"{mid}.json")
+        if d is None or d < METAL_SET_MIN or not os.path.exists(path):
+            continue
+        main = json.load(open(path))["properties"].get("silentgear:main", {})
+        if not main.get("armor"):
+            continue  # no armor made of it
+        traits = [t["trait"] for t in main.get("traits", [])]
+        if any(t.split(":")[-1].startswith("set_") for t in traits):
+            continue
+        half = SET_THEME.get(mid)
+        if half is None:
+            raise SystemExit(f"bonuses.py: {mid} (difficulty {d}) has no theme in SET_THEME")
+        out.append((mid, d, half, metal_level(d)))
+    return out
+
+
 # ---------------------------------------------------------------- trait combos
 # (id, name, trait a, trait b, worn, effects, description). Trait ids without a namespace are Silent Gear's.
 COMBOS = [
@@ -282,6 +334,30 @@ COMBOS = [
      "Reflects up to 20% of the damage you take"),
     ("null_field", "Null Field", "void_ward", "refractive", True, [B("REDUCE", value=0.3, filter="magic")],
      "Up to 30% less magic damage"),
+    # for the late metals and gems (the traits they share)
+    ("juggernaut", "Juggernaut", "hard", "mighty", False, [B("CRIT", value=0.5, chance=0.15)],
+     "15% chance for a hit to deal +50% damage"),
+    ("soul_reaper", "Soul Reaper", "cursed", "renew", False, [B("LIFESTEAL", value=0.06)],
+     "Hits heal you for 6% of their damage"),
+    ("wildfire", "Wildfire", "fiery", "accelerate", False,
+     [B("DAMAGE", value=0.15, filter="burning"), B("POTION", effect="minecraft:haste", amp=0)],
+     "+15% damage to burning targets; Haste while held"),
+    ("void_edge", "Void Edge", "jagged", "void_ward", False,
+     [B("TARGET_EFFECT", chance=1, seconds=4, effect="minecraft:weakness", amp=1)], "Hits give Weakness II"),
+    ("hexblade", "Hexblade", "cursed", "sharp", False, [B("DAMAGE", value=0.2, filter="full_health")],
+     "+20% damage to targets at full health"),
+    ("titan", "Titan", "hard", "sturdy", True, [B("REDUCE", value=0.1), B("REDUCE", value=0.3, filter="explosion")],
+     "Up to 10% less damage, and up to 30% less from explosions"),
+    ("phoenix", "Phoenix", "renew", "flame_ward", True, [B("REDUCE", value=0.5, filter="fire")],
+     "Up to 50% less fire damage"),
+    ("undying", "Undying", "renew", "mighty", True, [B("SOAK", value=0.6, seconds=40)],
+     "Once every 40 s, a hit on you is cut by up to 60%"),
+    ("event_horizon", "Event Horizon", "void_ward", "renew", True, [B("DODGE", chance=0.25, filter="projectile")],
+     "Up to 25% chance for projectiles to pass through you"),
+    ("bedrock", "Bedrock", "heavy", "bastion", True, [B("REDUCE", value=0.12)],
+     "Up to 12% less damage from everything"),
+    ("swiftstep", "Swiftstep", "light", "flexible", True, [B("POTION", effect="minecraft:speed", amp=0)],
+     "Speed (with two or more pieces)"),
 ]
 
 # ---------------------------------------------------------------- building
@@ -372,6 +448,9 @@ def main():
         halves, effects = set_for(a)
         used_levels |= set(halves)
         sets.append((a.id, halves, effects))
+    msets = metal_sets()
+    for mid, d, h, lvl in msets:
+        sets.append((mid, [(h, lvl)], HALVES[h][1](lvl)[0]))
     for h, (name, fn) in HALVES.items():
         lang[f"set.{NS}.half.{h}"] = name
         for lvl in range(1, 6):
@@ -420,7 +499,10 @@ public final class BonusData {{
     /** Two traits on one piece of gear that unlock a combo. worn: armor (a quarter per piece); otherwise main hand. */
     public record Combo(String id, ResourceLocation traitA, ResourceLocation traitB, boolean worn, List<Bonus> bonuses) {{}}
 
-    /** By alloy id (the Crossroads alloy's Silent Gear material, silentcrossroads:<id>). */
+    /**
+     * By material id (silentcrossroads:&lt;id&gt;): every Crossroads alloy, and the hard-to-get mod metals and gems that
+     * have a set of their own (one half).
+     */
     public static final Map<String, SetBonus> SETS = Map.ofEntries(
 {set_rows});
 
@@ -433,6 +515,9 @@ public final class BonusData {{
 }}
 """)
     halves_used = sorted({h for _, hs, _ in sets for h, _ in hs})
+    json.dump([dict(id=mid, difficulty=d, half=h, level=lvl) for mid, d, h, lvl in msets],
+              open(os.path.join(HERE, "metal_sets.json"), "w"), indent=1)
+    print(f"{len(msets)} metal and gem sets")
     print(f"{len(sets)} set bonuses from {len(halves_used)} halves, {len(COMBOS)} combos, {len(COAT_SETS)} coating sets")
 
 

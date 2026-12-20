@@ -70,7 +70,7 @@ public final class BonusEngine {
             List<ItemStack> pieces = new ArrayList<>(4);
             for (EquipmentSlot slot : ARMOR) {
                 ItemStack stack = entity.getItemBySlot(slot);
-                String a = AlloyGear.mainAlloy(stack);
+                String a = AlloyGear.setMaterial(stack);
                 if (a == null || (alloy != null && !alloy.equals(a))) {
                     alloy = null;
                     break;
@@ -147,6 +147,11 @@ public final class BonusEngine {
     /** How many bonus effects are on for this entity (the server self-test, BonusCheck). */
     static int activeCount(LivingEntity entity) {
         return active(entity).size();
+    }
+
+    /** How many set and coating bonus effects are on (trait combos left out), for the server self-test. */
+    static int activeSetCount(LivingEntity entity) {
+        return (int) active(entity).stream().filter(a -> a.combo() == null).count();
     }
 
     private static Set<ResourceLocation> traitIds(ItemStack stack) {
@@ -360,14 +365,14 @@ public final class BonusEngine {
         if (stack.isEmpty() || !GearHelper.isGear(stack)) return;
         List<Component> tip = event.getToolTip();
         if (Config.get(Config.SET_BONUSES) && stack.getItem() instanceof GearArmorItem) {
-            String alloy = AlloyGear.mainAlloy(stack);
+            String alloy = AlloyGear.setMaterial(stack);
             BonusData.SetBonus set = alloy == null ? null : BonusData.SETS.get(alloy);
             if (set != null) {
                 int worn = 0;
                 Player player = event.getEntity();
                 if (player != null) {
                     for (EquipmentSlot slot : ARMOR) {
-                        if (alloy.equals(AlloyGear.mainAlloy(player.getItemBySlot(slot)))) worn++;
+                        if (alloy.equals(AlloyGear.setMaterial(player.getItemBySlot(slot)))) worn++;
                     }
                 }
                 tip.add(Component.translatable("set.silentcrossroads.title",
@@ -400,8 +405,10 @@ public final class BonusEngine {
         }
         if (Config.get(Config.TRAIT_COMBOS)) {
             Set<ResourceLocation> ids = traitIds(stack);
+            boolean armor = stack.getItem() instanceof GearArmorItem;
             for (BonusData.Combo combo : BonusData.COMBOS) {
                 if (!ids.contains(combo.traitA()) || !ids.contains(combo.traitB())) continue;
+                if (combo.worn() != armor) continue;  // held combos on held gear, worn ones on armor
                 tip.add(Component.translatable("combo.silentcrossroads.line",
                         Component.translatable("combo.silentcrossroads." + combo.id())).withStyle(ChatFormatting.AQUA));
                 tip.add(Component.literal("  ").append(Component.translatable("combo.silentcrossroads.desc",

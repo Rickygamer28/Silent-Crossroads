@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/chaos_heart",
       "title": "Chaos Heart",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Energy Core III, Mighty IV, Void Ward I (head).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Energy Core III, Mighty IV, Void Ward I (head).$(br)$(metal)$(l)Full set:$() Chaos IV.",
       "flag": "silentcrossroads_tag_c_gems_chaos_heart"
     }
   ],

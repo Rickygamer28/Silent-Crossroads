@@ -232,7 +232,15 @@ def material_card(mid):
             shown.append(f"{', '.join(names)} ({PARTS[part].lower()})")
     if shown:
         lines.append("$(metal)$(l)Traits:$() " + "; ".join(shown) + ".")
+    ms = METAL_SETS.get(mid)
+    if ms:
+        import bonuses
+        lines.append(f"$(metal)$(l)Full set:$() {bonuses.HALVES[ms['half']][0]} {bonuses.ROMAN[ms['level']]}.")
     return "$(br)".join(lines)
+
+
+METAL_SETS = {x["id"]: x for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "metal_sets.json")))} \
+    if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "metal_sets.json")) else {}
 
 
 def melting_temperatures():
@@ -374,10 +382,13 @@ def bonus_entries():
     combo_lines = [f"$(l){name}$() ({trait_name(a)} + {trait_name(b)}, {'worn' if worn else 'held'}): {desc}."
                    for _cid, name, a, b, worn, _eff, desc in bonuses.COMBOS]
     coat_lines = [f"$(l){name_of(m)}:$() {desc}." for m, (_eff, desc) in bonuses.COAT_SETS.items()]
+    metal_lines = [f"$(l){name_of(x['id'])}:$() {bonuses.HALVES[x['half']][0]} {bonuses.ROMAN[x['level']]}"
+                   for x in sorted(METAL_SETS.values(), key=lambda x: (-x["difficulty"], name_of(x["id"])))]
     return {
         "bonuses/overview": ("How Set Bonuses Work", "minecraft:netherite_chestplate", None, text(
-            "Three kinds of bonus come from putting the right gear together:$(li)$(l)Alloy sets:$() a full set of armor "
-            "whose plates are all one Crossroads alloy.$(li)$(l)Coating sets:$() four armor pieces coated with the same "
+            "Four kinds of bonus come from putting the right gear together:$(li)$(l)Alloy sets:$() a full set of armor "
+            "whose plates are all one Crossroads alloy.$(li)$(l)Metal sets:$() a full set of one hard-to-get mod "
+            "metal or gem.$(li)$(l)Coating sets:$() four armor pieces coated with the same "
             "spirit or primal crystal.$(li)$(l)Trait combos:$() two traits on one piece of gear.",
             "$(l)Alloy sets:$() each metal in the alloy brings a $(l)half$() of the set bonus (Ember, Frost, Arcane and "
             "so on). Two metals that bring the same half make it a level stronger, and a higher-tier alloy starts "
@@ -388,6 +399,11 @@ def bonus_entries():
                            [{"type": "patchouli:text", "text":
                              "Every half by level, and the metals that bring it. A set's halves add up: an alloy of "
                              "fire and ice metals gets both Ember and Frost."}] + halves),
+        "bonuses/metal_sets": ("Metal Sets", "minecraft:netherite_ingot", None, paged(
+            "Metal Sets", metal_lines, 6,
+            "A full set of armor whose plates are all one of these metals or gems gives that half on its own, "
+            "stronger the harder the material is to get. Alloys bring two or more halves, so they stay the better "
+            "sets. Only materials whose mod is installed can be made.")),
         "bonuses/combos": ("Trait Combos", "minecraft:blaze_powder", None, paged(
             "Trait Combos", combo_lines, 3,
             "Two traits on the same piece, from any of its parts. Held: tools and weapons in your main hand. Worn: "
@@ -425,6 +441,10 @@ def entries():
             "$(l)Add-ons:$() ReverieGear's 3D weapons and armor sets and the Shuriken add-on are shaded too, and a thrown "
             "Brontes keeps its materials.$(br2)$(l)More mods:$() Thaumaturge Tinkerer and Thaumaturgic Tinkerer both work "
             "for Ichorium, Ichor and the rest.",
+            "$(l)Balance:$() mod metals and gems are as strong as they are hard to get: where they come from, how rare "
+            "the ore is, how tough the boss is and how many steps the recipe takes. Stats only went up.$(br2)"
+            f"$(l)Metal sets:$() a full set of one hard metal or gem gives a set bonus. See $(l:{NS}:bonuses/metal_sets)"
+            "Metal Sets$(/l). There are 11 new trait combos too.",
             "$(l)This book:$() Materials by Mod, Set Bonuses and The Foundry are new sections, and alloy pages show "
             "their gear and melting temperature.")),
         "basics/energy": ("Energy Traits", "minecraft:redstone", None, text(

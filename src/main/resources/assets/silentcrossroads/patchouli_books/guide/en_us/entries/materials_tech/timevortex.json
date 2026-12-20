@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/artron_crystal",
       "title": "Artron Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 565 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Chronal I (head); Artron Spark I, Swiftness I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 682 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Chronal I (head); Artron Spark I, Swiftness I (setting).",
       "flag": "silentcrossroads_tag_c_gems_artron_crystal"
     },
     {
@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dwarf_star_alloy",
       "title": "Dwarf Star Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Radiation Shield III, Hard III, Heavy I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Radiation Shield III, Hard III, Heavy I (head).$(br)$(metal)$(l)Full set:$() Dense Matter III.",
       "flag": "silentcrossroads_tag_c_ingots_dwarf_star_alloy"
     },
     {

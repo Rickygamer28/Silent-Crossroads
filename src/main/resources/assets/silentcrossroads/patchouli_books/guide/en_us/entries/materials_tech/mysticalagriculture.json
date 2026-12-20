@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/awakened_supremium",
       "title": "Awakened Supremium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).$(br)$(metal)$(l)Full set:$() Warborn III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_awakened_supremium"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/supremium",
       "title": "Supremium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).$(br)$(metal)$(l)Full set:$() Warborn II.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_supremium"
     },
     {

@@ -33,14 +33,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/blazing_quartz",
       "title": "Blazing Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Lustrous I, Heat-Resistant I (head); Fiery Forge I, Mighty I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Lustrous I, Heat-Resistant I (head); Fiery Forge I, Mighty I (setting).",
       "flag": "silentcrossroads_tag_c_gems_blazing_quartz"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/raw_brilliance",
       "title": "Brilliance",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I, Experience Mend I (head).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 643 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I, Experience Mend I (head).",
       "flag": "silentcrossroads_tag_c_gems_raw_brilliance"
     },
     {
@@ -89,14 +89,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/malignant_pewter",
       "title": "Malignant Pewter",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3630 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Sturdy II, Cursed I (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3630 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Sturdy II, Cursed I (head).$(br)$(metal)$(l)Full set:$() Bloodthirst III.",
       "flag": "silentcrossroads_tag_c_ingots_malignant_pewter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/refined_soulstone",
       "title": "Refined Soulstone",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 420 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Weakening I, Holy I (head); Bastion I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 497 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Weakening I, Holy I (head); Bastion I (setting).",
       "flag": "silentcrossroads_tag_c_gems_refined_soulstone"
     },
     {

@@ -2,7 +2,7 @@
   "name": "Trait Combos",
   "icon": "minecraft:blaze_powder",
   "category": "silentcrossroads:bonuses",
-  "sortnum": 197,
+  "sortnum": 198,
   "pages": [
     {
       "type": "patchouli:text",
@@ -28,6 +28,22 @@
     {
       "type": "patchouli:text",
       "text": "$(li)$(l)Sanctuary$() (Holy + Brilliant, worn): Regeneration below half health (with two or more pieces).$(li)$(l)Prism Ward$() (Refractive + Lustrous, worn): Reflects up to 20% of the damage you take.$(li)$(l)Null Field$() (Void Ward + Refractive, worn): Up to 30% less magic damage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Juggernaut$() (Hard + Mighty, held): 15% chance for a hit to deal +50% damage.$(li)$(l)Soul Reaper$() (Cursed + Renew, held): Hits heal you for 6% of their damage.$(li)$(l)Wildfire$() (Fiery + Accelerate, held): +15% damage to burning targets; Haste while held."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Void Edge$() (Jagged + Void Ward, held): Hits give Weakness II.$(li)$(l)Hexblade$() (Cursed + Sharp, held): +20% damage to targets at full health.$(li)$(l)Titan$() (Hard + Sturdy, worn): Up to 10% less damage, and up to 30% less from explosions."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Phoenix$() (Renew + Flame Ward, worn): Up to 50% less fire damage.$(li)$(l)Undying$() (Renew + Mighty, worn): Once every 40 s, a hit on you is cut by up to 60%.$(li)$(l)Event Horizon$() (Void Ward + Renew, worn): Up to 25% chance for projectiles to pass through you."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Bedrock$() (Heavy + Bastion, worn): Up to 12% less damage from everything.$(li)$(l)Swiftstep$() (Light + Flexible, worn): Speed (with two or more pieces)."
     }
   ]
 }

@@ -40,14 +40,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/shadow_gem",
       "title": "Shadow Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Kitty Vision I (head).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2182 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Kitty Vision I (head).$(br)$(metal)$(l)Full set:$() Nightstalker II.",
       "flag": "silentcrossroads_tag_c_gems_shadow_gem"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/soul_shard",
       "title": "Soul Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Weakening I, Cursed II (head); Mighty I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Weakening I, Cursed II (head); Mighty I (setting).",
       "flag": "silentcrossroads_tag_c_gems_soul_shard"
     },
     {

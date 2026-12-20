@@ -1325,6 +1325,9 @@ def main():
         "tooltip.silentcrossroads.bond": "Bond: %s / %s (+%s%%)",
         "jei.silentcrossroads.gear_forge_alloys": "Gear Forge: Crossroads Alloys",
         "jei.silentcrossroads.gear_forge_alloys.tip": "Pour both metals into the Gear Forge basin in equal amounts and Mix; cast the molten alloy on an ingot cast",
+        "jei.silentcrossroads.set_info": "A full set of Silent Gear armor with %s plates gives a set bonus:",
+        "jei.silentcrossroads.set_info.more": "See Set Bonuses in the Crossroads Guide.",
+        "jei.silentcrossroads.gear_forge_info": "The Gear Forge mixes molten metals from the Foundry into Crossroads alloys: equal amounts of each metal in its basin, then Mix. The Crossroads Guide shows how to build it, block by block.",
         "message.silentcrossroads.gear_forge.crossroads_ratio": "%s needs equal amounts of each of its metals",
         # stand-ins for other add-ons' materials of items Silent Crossroads already covers (resources/compat/)
         "material.silentcrossroads.switched_off": "Switched off (Silent Crossroads covers this item)",

@@ -13,12 +13,20 @@ on:
       - 'src/main/resources/data/silentcrossroads/patchouli_books/**'
       - 'src/main/resources/assets/silentcrossroads/textures/gui/**'
       - 'src/main/java/io/github/rickygamer28/silentcrossroads/client/Guide*.java'
+      - 'src/main/java/io/github/rickygamer28/silentcrossroads/compat/jei/**'
+      - 'src/main/java/io/github/rickygamer28/silentcrossroads/compat/emi/**'
+      - 'src/main/java/io/github/rickygamer28/silentcrossroads/compat/RecipeViewerInfo.java'
       - '.github/workflows/guide-shots.yml'
 
 jobs:
   shots:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        # the same run once with each recipe viewer, so both the EMI and the JEI pages (compat/emi, compat/jei) load
+        viewer: [emi, jei]
     steps:
       - uses: actions/checkout@v5
 
@@ -54,7 +62,7 @@ jobs:
           modrinth epic-knights-shields-armor-and-weapons ""
           modrinth architectury-api ""
           modrinth cloth-config ""
-          modrinth emi ""   # EMI's Gear Forge page (compat/emi)
+          modrinth ${{ matrix.viewer }} ""   # the recipe viewer's Gear Forge and set bonus pages
           ls -la run/mods
 
       - name: Game options
@@ -70,7 +78,7 @@ jobs:
           echo "----- guide shots"; grep -E "guide shots" run/logs/latest.log | tail -60 || true
           echo "----- warnings about this mod"; grep -E "/WARN|/ERROR" run/logs/latest.log | grep -iE "silentcrossroads|patchouli" | grep -v "refmap" > ours.txt || true
           echo "$(wc -l < ours.txt) lines"; head -120 ours.txt
-          echo "----- EMI and gear shading"; grep -E "shown in EMI|gear shading|\[EMI\].*([Ee]rror|[Ee]xception|[Ff]ail)|combo test|broke a sword" run/logs/latest.log | head -20 || true
+          echo "----- recipe viewer and gear shading"; grep -E "shown in (EMI|JEI)|gear shading|\[EMI\].*([Ee]rror|[Ee]xception|[Ff]ail)|mezz.jei.*(ERROR|Exception)|silentcrossroads.*jei|combo test|broke a sword" run/logs/latest.log | head -20 || true
           echo "----- errors"; grep -E "/ERROR|/FATAL|Exception" run/logs/latest.log | grep -v DataMapLoader | head -60 || true
           echo "----- end of the log"; tail -40 run/logs/latest.log || true
           echo "----- crash"; for f in run/crash-reports/*.txt; do [ -f "$f" ] && sed -n '1,/-- System Details/p' "$f" | head -90; done
@@ -80,7 +88,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: guide-screenshots
+          name: guide-screenshots-${{ matrix.viewer }}
           path: |
             run/screenshots/
             run/logs/latest.log

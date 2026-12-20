@@ -100,6 +100,8 @@ A check of every supported mod for items that make sense as materials added thes
 
 Up to the netherite tier, their stats sit on one ladder built around Silent Gear's own metals (`LADDER` in `tools/add_metals.py`): iron tier 250 to 650 durability, diamond tier 900 to 1800, netherite tier 2000 to 3700 (tyrian steel is 3652). A material whose mod has gear of its own takes that gear's numbers, read from the mod's jar (`tools/native_gear.py`), converted to Silent Gear's scale for its tier: vanilla iron and diamond gear match Silent Gear's own, and vanilla netherite gear sits in the middle of Silent Gear's netherite tier. They stay within 5% of their tier, and their armor follows their place in it. Materials without gear of their own keep their order in their tier, and one crafted from another is never weaker than it. Buddysteel, Inferium and Prudentium are diamond tier and Tertium, Perfect Buddysteel, Gobber and Ghost Ingot netherite tier, as strong as their own gear (2026-12 balance review; Void Metal keeps its stats, since Thaumaturge's void tools repair themselves). `tools/balance_review.py` writes the review report.
 
+**Effort and reward (2026-12):** on top of that, every mod metal and gem used as a head is as strong as it is hard to get. `tools/metal_difficulty.py` scores each one from 1 to 5 from where it comes from (ore, mob, chest, boss, fishing, farming or a recipe), how rare the ore is and in which dimension, how tough the boss is, how many steps the recipe takes and any progression lock, read from the mods' jars and checked by hand (entries marked "estimate" had no clear source). That score picks a target among all metals: difficulty 1 aims at the 10th percentile, 5 at the 90th, a little lower for materials with strong traits and a little higher for weak ones, and each stat keeps the material's own profile (what it was best at stays its best). Stats below the target are raised; nothing is lowered. Gems are measured against the metals, so a difficulty 3 gem sits where a difficulty 3 metal does. `tools/balance.py` does it from the stats before balancing (`tools/metal_baseline.json`), so running it again changes nothing.
+
 Endgame materials (`ENDGAME` in `tools/add_metals.py`) are as strong as their own mod's gear, with the numbers read from each mod's tool tiers. Mining speed is never below 18, the top of the netherite tier.
 
 | Material | Durability | Attack | Mining speed | From their own gear |
@@ -332,6 +334,11 @@ Set bonuses aren't traits: they never take one of the alloy's trait slots (`set_
 | Overclock | Certus Quartz, Chrome, Fluix, Iridium, Quartz Enriched Copper, Quartz Enriched Iron | Haste I | Haste II |
 | Bounce | Pink Slime | Jump Boost I; 15% less fall damage | Jump Boost II; 75% less fall damage |
 | Warborn | Awakened Supremium, Crystal Matrix, Imperium, Insanium, Supremium, Unobtainium-Vibranium Alloy, Vibranium | +5% damage dealt | +25% damage dealt |
+| Promethean | Prometheum (metal set only) | 20% less fire damage; +4% damage dealt | 100% less fire damage; +20% damage dealt |
+
+### Metal sets
+
+A full set of armor whose plates are all one hard-to-get mod metal or gem (difficulty 3 or more) gives that material's half on its own, at a level from its difficulty: II at 3, III at 3.5 to 4, IV at 4.5 to 5. An alloy brings two or more halves, so alloys stay the better sets. Cursium gives Bloodthirst IV, Prometheum Promethean IV, Mithminite Arcane IV, the ProjectE and ProjectExpansion matters Dense Matter IV; 81 materials in all, listed in the guide's **Metal Sets** page and on each material's guide card. Materials that already carry a set trait of their own (Awakened Draconium, Red Matter, the Dragonsteels, Knightmetal, End Gobber) are left out. The armor tooltip shows it like an alloy set, and with JEI or EMI every material with a set bonus has an info page saying what it gives.
 
 ### Trait combos
 
@@ -359,6 +366,17 @@ The first time a combo is on, you get a toast and it appears in the **Trait Comb
 | Sanctuary | Holy + Brilliant | armor | Regeneration below half health (with two or more pieces) |
 | Prism Ward | Refractive + Lustrous | armor | Reflects up to 20% of the damage you take |
 | Null Field | Void Ward + Refractive | armor | Up to 30% less magic damage |
+| Juggernaut | Hard + Mighty | weapon or tool | 15% chance for a hit to deal +50% damage |
+| Soul Reaper | Cursed + Renew | weapon or tool | Hits heal you for 6% of their damage |
+| Wildfire | Fiery + Accelerate | weapon or tool | +15% damage to burning targets; Haste while held |
+| Void Edge | Jagged + Void Ward | weapon or tool | Hits give Weakness II |
+| Hexblade | Cursed + Sharp | weapon or tool | +20% damage to targets at full health |
+| Titan | Hard + Sturdy | armor | Up to 10% less damage, and up to 30% less from explosions |
+| Phoenix | Renew + Flame Ward | armor | Up to 50% less fire damage |
+| Undying | Renew + Mighty | armor | Once every 40 s, a hit on you is cut by up to 60% |
+| Event Horizon | Void Ward + Renew | armor | Up to 25% chance for projectiles to pass through you |
+| Bedrock | Heavy + Bastion | armor | Up to 12% less damage from everything |
+| Swiftstep | Light + Flexible | armor | Speed (with two or more pieces) |
 
 ### Alloy blocks, armor and discovery
 

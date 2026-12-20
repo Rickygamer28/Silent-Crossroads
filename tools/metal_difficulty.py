@@ -193,9 +193,88 @@ METALS = {
 }
 
 
+# Gems and crystals used as head materials, the same way (balance.py lifts them against the metals, so a
+# difficulty 3 gem sits where a difficulty 3 metal does).
+GEMS = {
+    "amber": ("ore", ("overworld", "common"), 1, 0.0, "Thaumaturge ore; also in treasure chests"),
+    "arcane_crystal": ("ore", ("overworld", "uncommon"), 1, 0.0, "deep Forbidden Arcanus ore"),
+    "arcanus_dark_matter": ("crafted", 3.5, 2, 0.5, "estimate: Forbidden Arcanus endgame, at the Hephaestus Forge"),
+    "artron_crystal": ("ore", ("overworld", "uncommon"), 1, 0.0, "estimate: artron crystal clusters"),
+    "bismuth_crystal": ("crafted", 2.0, 2, 0.5, "estimate: grown from bismuth clusters; also in Undergrowth Manor chests"),
+    "black_quartz": ("ore", ("overworld", "common"), 1, 0.0, "common Actually Additions ore"),
+    "blazing_crystal": ("crafted", 1.75, 1, 0.5, "blaze rods in the Powah energizing orb"),
+    "blazing_quartz": ("ore", ("nether", "uncommon"), 1, 0.0, "Malum Nether ore"),
+    "blue_geode": ("ore", ("overworld", "rare"), 1, 0.0, "rare deep Wyrmroost ore"),
+    "carminite": ("crafted", 3.0, 1, 0.0, "borer essence and a ghast tear from the Dark Tower; also dropped by the Ur-Ghast"),
+    "celestial_crystal": ("crafted", 2.0, 3, 0.75, "rock crystal grown in liquid starlight, then attuned"),
+    "celestigem": ("crafted", 2.0, 3, 0.0, "tier 3 goo spreading onto diamond blocks"),
+    "certus_quartz": ("ore", ("overworld", "uncommon"), 1, 0.0, "clusters in meteorites, then grown on budding quartz"),
+    "chaos_heart": ("boss", ("end", 4, "Chaos Guardian"), 1, 0.0, "dropped by the Chaos Guardian"),
+    "charged_certus_quartz": ("crafted", 1.5, 2, 0.5, "certus quartz in the charger"),
+    "cinnabar": ("ore", ("overworld", "common"), 1, 0.0, "common All The Ores ore"),
+    "citrine_shard": ("ore", ("overworld", "common"), 1, 0.5, "Pastel ore, hidden until the Pastel progression shows it"),
+    "corrupted_arcane_crystal": ("crafted", 1.5, 2, 0.75, "estimate: arcane crystal corrupted in a Forbidden Arcanus ritual"),
+    "cthonic_gold": ("ore", ("overworld", "rare"), 1, 0.0, "very rare deep Malum ore"),
+    "dark_gem": ("ore", ("overworld", "common"), 1, 0.0, "common EvilCraft ore"),
+    "dark_power_gem": ("crafted", 1.0, 2, 0.5, "dark gem infused with blood"),
+    "diamatine_crystal": ("crafted", 2.0, 1, 0.5, "diamond in the atomic reconstructor"),
+    "dragonstone": ("crafted", 2.0, 3, 0.5, "mana diamond traded through the elven portal"),
+    "emeradic_crystal": ("crafted", 1.5, 1, 0.5, "emerald in the atomic reconstructor"),
+    "empowered_diamatine_crystal": ("crafted", 2.5, 2, 0.75, "diamatine crystal on the empowerer"),
+    "empowered_emeradic_crystal": ("crafted", 2.0, 2, 0.75, "emeradic crystal on the empowerer"),
+    "empowered_enori_crystal": ("crafted", 1.5, 2, 0.75, "enori crystal on the empowerer"),
+    "empowered_palis_crystal": ("crafted", 1.5, 2, 0.75, "palis crystal on the empowerer"),
+    "empowered_restonia_crystal": ("crafted", 1.5, 2, 0.75, "restonia crystal on the empowerer"),
+    "empowered_void_crystal": ("crafted", 1.5, 2, 0.75, "void crystal on the empowerer"),
+    "ender_crystal": ("crafted", 2.5, 2, 0.5, "estimate: EnderIO vibrant crystal and ender pearls"),
+    "enori_crystal": ("crafted", 1.0, 1, 0.5, "iron in the atomic reconstructor"),
+    "enticing_crystal": ("crafted", 2.0, 2, 0.5, "emerald soul-bound with a villager"),
+    "fluix": ("crafted", 2.25, 1, 0.0, "charged certus, redstone and quartz in water"),
+    "fluorite": ("ore", ("overworld", "uncommon"), 1, 0.0, "Mekanism ore"),
+    "fluxite": ("crafted", 2.0, 1, 0.5, "charged amethyst, or from platinum ore processing"),
+    "luminous_crystal": ("mob", "overworld", 2, 0.0, "salvaged from rare affix gear"),
+    "mana_diamond": ("crafted", 2.0, 1, 0.5, "diamond in a mana pool"),
+    "moonstone_shard": ("ore", ("overworld", "uncommon"), 1, 1.0, "Pastel ore, hidden until late in the Pastel progression"),
+    "myalite_crystal": ("ore", ("end", "common"), 1, 0.0, "crystals in the End highlands"),
+    "niotic_crystal": ("crafted", 2.0, 1, 0.5, "diamond in the Powah energizing orb"),
+    "nitro_crystal": ("crafted", 3.75, 2, 0.25, "a nether star, redstone and blazing crystal blocks, energized"),
+    "onyx_shard": ("ore", ("overworld", "uncommon"), 1, 1.0, "Pastel ore, hidden until the fusion shrine stage"),
+    "palis_crystal": ("crafted", 1.0, 1, 0.5, "lapis in the atomic reconstructor"),
+    "paltaeria": ("ore", ("end", "uncommon"), 1, 0.5, "Pastel ore"),
+    "prescient_crystal": ("crafted", 3.0, 2, 0.5, "vibrant crystal soul-bound with a shulker"),
+    "primordial_pearl": ("chest", "overworld", 1, 1.5, "rare from Thaumaturge loot crates and urns"),
+    "pulsating_crystal": ("crafted", 1.5, 2, 0.5, "estimate: diamond and pulsating alloy"),
+    "purple_geode": ("ore", ("end", "common"), 1, 0.0, "common Wyrmroost ore in the End"),
+    "quicksilver": ("crafted", 1.0, 1, 0.5, "from cinnabar (Thaumaturge)"),
+    "randomium": ("ore", ("overworld", "rare"), 1, 0.5, "estimate: rare ore that teleports away when mined"),
+    "raw_brilliance": ("ore", ("overworld", "uncommon"), 1, 0.0, "Malum ore"),
+    "red_geode": ("ore", ("nether", "common"), 1, 0.0, "Wyrmroost Nether ore"),
+    "refined_soulstone": ("ore", ("overworld", "common"), 1, 0.0, "Malum ore"),
+    "regalium": ("ore", ("mod", "uncommon"), 1, 0.0, "deep Undergarden ore"),
+    "resonating_gem": ("crafted", 2.0, 2, 0.75, "aquamarine infused with liquid starlight"),
+    "restonia_crystal": ("crafted", 1.0, 1, 0.5, "redstone in the atomic reconstructor"),
+    "rock_crystal": ("ore", ("overworld", "rare"), 2, 0.5, "rare deep ore, attuned at the altar"),
+    "selenite": ("ore", ("overworld", "common"), 1, 0.0, "selenite clusters (Hexerei)"),
+    "shadow_gem": ("crafted", 2.5, 2, 0.5, "crucible: coal, ghast tear, death essence and soul shards"),
+    "soul_shard": ("chest", "overworld", 1, 0.0, "Eidolon catacomb and lab chests"),
+    "source_gem": ("crafted", 1.0, 1, 0.5, "amethyst or lapis in the imbuement chamber"),
+    "spirit_attuned_gem": ("crafted", 2.0, 1, 0.5, "diamond in spirit fire"),
+    "spirited_crystal": ("crafted", 2.0, 2, 0.75, "emerald in the Powah energizing orb (tier 4)"),
+    "stratine": ("ore", ("nether", "common"), 1, 0.5, "Pastel Nether ore"),
+    "time_crystal": ("crafted", 2.5, 2, 0.5, "estimate: grown from budding time crystal"),
+    "topaz_shard": ("ore", ("overworld", "common"), 1, 0.5, "Pastel ore"),
+    "uraninite": ("ore", ("overworld", "uncommon"), 1, 0.0, "deep Powah ore"),
+    "utherium": ("ore", ("mod", "uncommon"), 2, 0.5, "utheric clusters in the Undergarden, infused"),
+    "vibrant_crystal": ("crafted", 2.25, 2, 0.5, "estimate: emerald and vibrant alloy"),
+    "void_crystal": ("crafted", 1.0, 1, 0.5, "coal in the atomic reconstructor"),
+    "weather_crystal": ("crafted", 3.25, 2, 0.0, "ender, pulsating and vibrant crystals"),
+    "zanite": ("ore", ("mod", "common"), 1, 0.0, "common Aether ore"),
+}
+
+
 def difficulty(mid):
-    """1..5, or None for a metal not listed."""
-    entry = METALS.get(mid)
+    """1..5, or None for a material not listed."""
+    entry = METALS.get(mid) or GEMS.get(mid)
     if entry is None:
         return None
     source, detail, depth, gate, _note = entry

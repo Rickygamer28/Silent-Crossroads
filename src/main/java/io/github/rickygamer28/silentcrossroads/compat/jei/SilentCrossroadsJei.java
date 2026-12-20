@@ -51,7 +51,17 @@ public class SilentCrossroadsJei implements IModPlugin {
                         net.minecraft.network.chat.Component.translatable("jei.silentcrossroads.alloy." + recipe.id()));
             }
         }
+        // set bonuses: on every alloy ingot and every hard metal or gem with a set of its own
+        int sets = 0;
+        for (var page : io.github.rickygamer28.silentcrossroads.compat.RecipeViewerInfo.setBonusPages()) {
+            registration.addItemStackInfo(page.items(), page.lines().toArray(net.minecraft.network.chat.Component[]::new));
+            sets++;
+        }
+        SilentCrossroads.LOGGER.info("Silent Crossroads: {} set bonus pages shown in JEI", sets);
         if (!enabled()) return;
+        for (var page : io.github.rickygamer28.silentcrossroads.compat.RecipeViewerInfo.gearForgePages()) {
+            registration.addItemStackInfo(page.items(), page.lines().toArray(net.minecraft.network.chat.Component[]::new));
+        }
         List<AlloyItems.Recipe> recipes = AlloyItems.recipes().stream().filter(AlloyItems.Recipe::available).toList();
         SilentCrossroads.LOGGER.info("Silent Crossroads: {} Gear Forge alloy recipes shown in JEI", recipes.size());
         registration.addRecipes(GearForgeAlloyCategory.TYPE, recipes);

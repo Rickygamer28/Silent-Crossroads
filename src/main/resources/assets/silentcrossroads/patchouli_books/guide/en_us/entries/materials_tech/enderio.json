@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/end_steel",
       "title": "End Steel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Void Ward I, Bastion III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Void Ward I, Bastion III (head).$(br)$(metal)$(l)Full set:$() Ender II.",
       "flag": "silentcrossroads_tag_c_ingots_end_steel"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/ender_crystal",
       "title": "Ender Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach II, Magnetic II (head).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2182 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach II, Magnetic II (head).$(br)$(metal)$(l)Full set:$() Ender II.",
       "flag": "silentcrossroads_tag_c_gems_ender_crystal"
     },
     {
@@ -47,14 +47,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/enticing_crystal",
       "title": "Enticing Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I, Enticing I (head).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I, Enticing I (head).",
       "flag": "silentcrossroads_tag_c_gems_enticing_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/prescient_crystal",
       "title": "Prescient Crystal",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2000 durability.$(br)$(metal)$(l)Traits:$() Accelerate III, Lucky III, Reach III (head).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Accelerate III, Lucky III, Reach III (head).$(br)$(metal)$(l)Full set:$() Chrono III.",
       "flag": "silentcrossroads_tag_c_gems_prescient_crystal"
     },
     {
@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/pulsating_crystal",
       "title": "Pulsating Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Void Ward I, Pulse I (head); Moonlit I, Bounding I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Void Ward I, Pulse I (head); Moonlit I, Bounding I (setting).",
       "flag": "silentcrossroads_tag_c_gems_pulsating_crystal"
     },
     {
@@ -82,21 +82,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/vibrant_alloy",
       "title": "Vibrant Alloy",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Light II, Lustrous II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Light II, Lustrous II (head).$(br)$(metal)$(l)Full set:$() Charged II.",
       "flag": "silentcrossroads_tag_c_ingots_vibrant_alloy"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/vibrant_crystal",
       "title": "Vibrant Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Lustrous II, Ancient II (head); Stampede II, Swiftness II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Lustrous II, Ancient II (head); Stampede II, Swiftness II (setting).$(br)$(metal)$(l)Full set:$() Charged II.",
       "flag": "silentcrossroads_tag_c_gems_vibrant_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/weather_crystal",
       "title": "Weather Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Aquatic II, Flutter II, Accelerate II (head); Aer Cap II, Tidal II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2419 durability.$(br)$(metal)$(l)Traits:$() Aquatic II, Flutter II, Accelerate II (head); Aer Cap II, Tidal II (setting).$(br)$(metal)$(l)Full set:$() Storm III.",
       "flag": "silentcrossroads_tag_c_gems_weather_crystal"
     }
   ],

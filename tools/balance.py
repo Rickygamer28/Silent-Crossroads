@@ -77,13 +77,13 @@ def rank(values, v):
     return (below + 0.5 * equal) / len(values)
 
 
-def head_metals():
+def head_metals(category="metal"):
     out = {}
     for f in sorted(glob.glob(os.path.join(MATS, "*.json"))):
         mat = json.load(open(f))
         cats = mat.get("crafting", {}).get("categories", [])
         main = mat.get("properties", {}).get("silentgear:main", {})
-        if "metal" in cats and isinstance(main.get("durability"), (int, float)) and main["durability"] > 0:
+        if category in cats and (category == "metal" or "metal" not in cats) and isinstance(main.get("durability"), (int, float)) and main["durability"] > 0:
             out[os.path.basename(f)[:-5]] = (f, mat)
     return out
 
@@ -93,24 +93,27 @@ def difficulty_targets(rebaseline=False):
     sys.path.insert(0, HERE)
     import metal_difficulty as md
     metals = head_metals()
+    gems = {k: v for k, v in head_metals("gem").items() if k in md.GEMS}
+    every = {**metals, **gems}
     base = {} if rebaseline or not os.path.exists(BASELINE) else json.load(open(BASELINE))
-    for mid in md.METALS:
-        if mid in metals and mid not in base:
-            main = metals[mid][1]["properties"]["silentgear:main"]
+    for mid in list(md.METALS) + list(md.GEMS):
+        if mid in every and mid not in base:
+            main = every[mid][1]["properties"]["silentgear:main"]
             base[mid] = {k: v for k, v in main.items() if isinstance(v, (int, float)) and (k in FLOOR_STATS or k.startswith("armor/"))}
     with open(BASELINE, "w") as out:
         json.dump(base, out, indent=1, sort_keys=True)
         out.write("\n")
 
     def before(mid, stat):
-        main = metals[mid][1]["properties"]["silentgear:main"]
+        main = every[mid][1]["properties"]["silentgear:main"]
         return base.get(mid, {}).get(stat, main.get(stat, 0)) if mid in base else main.get(stat, 0)
     population = {s: [before(mid, s) for mid in metals if isinstance(before(mid, s), (int, float))] for s in FLOOR_STATS}
-    values = {mid: md.trait_value(m["properties"]["silentgear:main"].get("traits", [])) for mid, (_, m) in metals.items()
-              if mid in md.METALS}
-    median_traits = quantile(list(values.values()), 0.5)
+    values = {mid: md.trait_value(m["properties"]["silentgear:main"].get("traits", [])) for mid, (_, m) in every.items()
+              if mid in md.METALS or mid in md.GEMS}
+    # gems are measured against the metals: the same population and the same middle trait value
+    median_traits = quantile([v for k, v in values.items() if k in md.METALS], 0.5)
     changed = []
-    for mid, (f, mat) in metals.items():
+    for mid, (f, mat) in every.items():
         d = md.difficulty(mid)
         if d is None:
             continue  # alloys: their stats come from their metals

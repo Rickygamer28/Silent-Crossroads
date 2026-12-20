@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/arcanus_dark_matter",
       "title": "Arcanus Dark Matter",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Void Edge III, Hard III (head); Shade III, Aureal Focus III (setting).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Void Edge III, Hard III (head); Shade III, Aureal Focus III (setting).$(br)$(metal)$(l)Full set:$() Void III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_arcanus_dark_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/corrupted_arcane_crystal",
       "title": "Corrupted Arcane Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Brilliant I, Jagged II (head); Shade II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Brilliant I, Jagged II (head); Shade II (setting).",
       "flag": "silentcrossroads_tag_c_gems_corrupted_arcane_crystal"
     },
     {

@@ -155,6 +155,39 @@ public final class BonusCheck {
                         BonusData.COAT_SETS.get(COAT).size());
             }
         }
+        // a metal set: four pieces of one hard mod metal (the first one whose mod is installed) turn on its half
+        java.util.Set<String> alloyIds = new java.util.HashSet<>();
+        for (AlloyData.Entry alloy : AlloyData.ALLOYS) alloyIds.add(alloy.id());
+        String metal = BonusData.SETS.keySet().stream().sorted()
+                .filter(id -> !alloyIds.contains(id) && SgRegistries.MATERIAL.get(SilentCrossroads.id(id)) != null)
+                .findFirst().orElse(null);
+        if (metal == null) {
+            SilentCrossroads.LOGGER.info("[bonus check] no metal with a set of its own is installed, skipped");
+        } else {
+            MaterialInstance metalMaterial = MaterialInstance.of(DataResource.material(SilentCrossroads.id(metal)));
+            boolean made = true;
+            for (int i = 0; i < 4; i++) {
+                PartInstance plates = PartInstance.from(sets.get(i).mainPart().create(metalMaterial, 1));
+                if (plates == null) {
+                    made = false;
+                    break;
+                }
+                ItemStack piece = sets.get(i).gearItem().construct(List.of(plates));
+                if (!metal.equals(AlloyGear.setMaterial(piece))) {
+                    problems.add(sets.get(i).name() + " made of " + metal + " isn't recognised for its set");
+                }
+                zombie.setItemSlot(slots[i], piece);
+            }
+            if (made) {
+                int metalExpected = BonusData.SETS.get(metal).bonuses().size();
+                int metalOn = BonusEngine.activeSetCount(zombie);
+                if (metalOn != metalExpected) {
+                    problems.add("a full set of " + metal + " turns on " + metalOn + " bonuses, not " + metalExpected);
+                } else {
+                    SilentCrossroads.LOGGER.info("[bonus check] a full set of {} turns on its {} bonuses", metal, metalOn);
+                }
+            }
+        }
         zombie.discard();
     }
 }

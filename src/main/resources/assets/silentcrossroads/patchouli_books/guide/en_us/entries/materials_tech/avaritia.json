@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crystal_matrix",
       "title": "Crystal Matrix",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8888 durability.$(br)$(metal)$(l)Traits:$() Lustrous IV, Refractive I, Hard IV (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8888 durability.$(br)$(metal)$(l)Traits:$() Lustrous IV, Refractive I, Hard IV (head).$(br)$(metal)$(l)Full set:$() Warborn IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_crystal_matrix"
     },
     {
@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/infinity",
       "title": "Infinity",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9999 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Infinity Edge III, Mighty IV (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9999 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Infinity Edge III, Mighty IV (head).$(br)$(metal)$(l)Full set:$() Starlit IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_infinity"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/neutronium",
       "title": "Neutronium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9500 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Crushing IV, Sturdy IV (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9500 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Crushing IV, Sturdy IV (head).$(br)$(metal)$(l)Full set:$() Dense Matter III.",
       "flag": "silentcrossroads_tag_c_ingots_neutronium"
     }
   ],

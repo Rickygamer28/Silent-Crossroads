@@ -44,7 +44,16 @@ public class SilentCrossroadsEmi implements EmiPlugin {
                     List.of(Component.translatable("jei.silentcrossroads.alloy." + recipe.id())),
                     SilentCrossroads.id("/info/alloy/" + recipe.id())));
         }
+        int sets = 0;
+        for (var page : io.github.rickygamer28.silentcrossroads.compat.RecipeViewerInfo.setBonusPages()) {
+            registry.addRecipe(info(page));
+            sets++;
+        }
+        SilentCrossroads.LOGGER.info("Silent Crossroads: {} set bonus pages shown in EMI", sets);
         if (!ModList.get().isLoaded("productivemetalworks")) return;
+        for (var page : io.github.rickygamer28.silentcrossroads.compat.RecipeViewerInfo.gearForgePages()) {
+            registry.addRecipe(info(page));
+        }
         var controller = BuiltInRegistries.ITEM.get(CONTROLLER);
         EmiStack icon = EmiStack.of(new ItemStack(controller == Items.AIR ? Items.BLAST_FURNACE : controller));
         EmiRecipeCategory category = new EmiRecipeCategory(SilentCrossroads.id("gear_forge_alloys"), icon) {
@@ -62,6 +71,11 @@ public class SilentCrossroadsEmi implements EmiPlugin {
             shown++;
         }
         SilentCrossroads.LOGGER.info("Silent Crossroads: {} Gear Forge alloy recipes shown in EMI", shown);
+    }
+
+    private static EmiInfoRecipe info(io.github.rickygamer28.silentcrossroads.compat.RecipeViewerInfo.Page page) {
+        List<EmiIngredient> stacks = page.items().stream().map(s -> (EmiIngredient) EmiStack.of(s)).toList();
+        return new EmiInfoRecipe(stacks, page.lines(), SilentCrossroads.id("/info/" + page.id()));
     }
 
     /** Two to four molten metals, two ingots' worth each, mixed into molten alloy that casts into alloy ingots. */

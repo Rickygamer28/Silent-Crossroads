@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/carminite",
       "title": "Carminite",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Coating, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 350 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Fiery II, Refractive I (head); Mighty II, Ward Shell II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Coating, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Fiery II, Refractive I (head); Mighty II, Ward Shell II (setting).$(br)$(metal)$(l)Full set:$() Ember II.",
       "flag": "silentcrossroads_tag_c_gems_carminite"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/fiery",
       "title": "Fiery",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Fiery tier, 3758 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Flame Ward I, Heat-Resistant III (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Fiery tier, 3758 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Flame Ward I, Heat-Resistant III (head).$(br)$(metal)$(l)Full set:$() Ember III.",
       "flag": "silentcrossroads_tag_c_ingots_fiery"
     },
     {
@@ -117,7 +117,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/steeleaf",
       "title": "Steeleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Malleable II (head); Light II (fletching).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Malleable II (head); Light II (fletching).$(br)$(metal)$(l)Full set:$() Verdant II.",
       "flag": "silentcrossroads_tag_c_ingots_steeleaf"
     },
     {

@@ -6,7 +6,11 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Three kinds of bonus come from putting the right gear together:$(li)$(l)Alloy sets:$() a full set of armor whose plates are all one Crossroads alloy.$(li)$(l)Coating sets:$() four armor pieces coated with the same spirit or primal crystal.$(li)$(l)Trait combos:$() two traits on one piece of gear."
+      "text": "Four kinds of bonus come from putting the right gear together:$(li)$(l)Alloy sets:$() a full set of armor whose plates are all one Crossroads alloy.$(li)$(l)Metal sets:$() a full set of one hard-to-get mod metal or gem."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Coating sets:$() four armor pieces coated with the same spirit or primal crystal.$(li)$(l)Trait combos:$() two traits on one piece of gear."
     },
     {
       "type": "patchouli:text",

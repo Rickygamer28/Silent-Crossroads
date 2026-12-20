@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/certus_quartz",
       "title": "Certus Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 250 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Brittle II, Imperial I (head); Grasp I, Lucky I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 682 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Brittle II, Imperial I (head); Grasp I, Lucky I (setting).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_certus_quartz"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/charged_certus_quartz",
       "title": "Charged Certus Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 289 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Accelerate I (head); Grasp I, Frenzy I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Accelerate I (head); Grasp I, Frenzy I (setting).",
       "flag": "silentcrossroads_tag_c_gems_charged_certus_quartz"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/fluix",
       "title": "Fluix",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Accelerate II (head); Grasp II, Magnetic II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1661 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Accelerate II (head); Grasp II, Magnetic II (setting).",
       "flag": "silentcrossroads_tag_c_gems_fluix"
     },
     {
