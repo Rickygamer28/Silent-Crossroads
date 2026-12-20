@@ -127,7 +127,18 @@ public final class GearCommand {
                     shared = randomFor(pick.get(0), PartTypes.MAIN.get(), random, List.of()).orElse(null);
                 }
                 for (GearType t : pick) {
-                    ItemStack stack = generate(t, mode, shared, random);
+                    ItemStack stack = ItemStack.EMPTY;
+                    // a random mix can hit a combination Silent Gear or a trait can't build: try other materials
+                    for (int attempt = 0; attempt < 4 && stack.isEmpty(); attempt++) {
+                        try {
+                            stack = generate(t, mode, shared, random);
+                        } catch (RuntimeException e) {
+                            io.github.rickygamer28.silentcrossroads.SilentCrossroads.LOGGER.warn(
+                                    "Silent Crossroads: gear command couldn't build {} (attempt {})", shortName(t), attempt + 1, e);
+                            stack = ItemStack.EMPTY;
+                            if (shared != null) break;  // the same head would fail again
+                        }
+                    }
                     if (stack.isEmpty()) {
                         failed.add(shortName(t) + (shared != null ? " from " + SgRegistries.MATERIAL.getKey(shared) : ""));
                         continue;
@@ -215,7 +226,9 @@ public final class GearCommand {
         for (Material m : SgRegistries.MATERIAL.getValues(false)) {
             if (!m.isSimple() || m.isInCategory(MaterialCategories.INTANGIBLE)) continue;
             if (m.getIngredient().isEmpty() || m.getIngredient().getItems().length == 0) continue;
-            if (m.getIngredient().getItems()[0].isEmpty()) continue;
+            ItemStack first = m.getIngredient().getItems()[0];
+            // an empty tag (the material's mod isn't installed) shows as a barrier
+            if (first.isEmpty() || first.is(net.minecraft.world.item.Items.BARRIER)) continue;
             out.add(m);
         }
         return out;

@@ -81,7 +81,8 @@ jobs:
           echo "----- warnings about this mod"; grep -E "/WARN|/ERROR" run/logs/latest.log | grep -iE "silentcrossroads|patchouli" | grep -v "refmap" > ours.txt || true
           echo "$(wc -l < ours.txt) lines"; head -120 ours.txt
           echo "----- recipe viewer and gear shading"; grep -E "shown in (EMI|JEI)|gear shading|\[EMI\].*([Ee]rror|[Ee]xception|[Ff]ail)|mezz.jei.*(ERROR|Exception)|silentcrossroads.*jei|combo test|broke a sword" run/logs/latest.log | head -20 || true
-          echo "----- errors"; grep -E "/ERROR|/FATAL|Exception" run/logs/latest.log | grep -v DataMapLoader | head -60 || true
+          echo "----- errors"; grep -E "/ERROR|/FATAL|Exception" run/logs/latest.log | grep -vE "DataMapLoader|BlockStateModelLoader" | head -60 || true
+          echo "----- our stack traces"; grep -A 25 -E "threw an exception|silentcrossroads/\]: .*couldn't" run/logs/latest.log | head -120 || true
           echo "----- end of the log"; tail -40 run/logs/latest.log || true
           echo "----- crash"; for f in run/crash-reports/*.txt; do [ -f "$f" ] && sed -n '1,/-- System Details/p' "$f" | head -90; done
           echo "----- end of gradle"; tail -5 client.log
