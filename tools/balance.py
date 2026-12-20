@@ -61,6 +61,12 @@ STAGES = ("basic", "intermediate", "advanced", "endgame")
 FLOOR_STATS = ("durability", "armor_durability", "attack_damage", "magic_damage", "harvest_speed", "armor",
                "armor_toughness", "magic_armor", "ranged_damage")
 ARMOR_STATS = ("armor_durability", "armor", "armor_toughness", "magic_armor")
+# Materials whose stats were copied from their own mod's very strong gear (Allthemodium, Mystical Agriculture, Gobber)
+# or were high from the start: where a stat is above its target they meet in the middle, half way between their own
+# number and the target, instead of keeping it. They are the only materials balancing lowers (balance_check.py).
+MIDDLE = {"allthemodium", "vibranium", "vibranium_allthemodium_alloy", "gobber", "gobber_nether", "gobber_end",
+          "inferium", "prudentium", "tertium", "imperium", "supremium", "awakened_supremium", "ianthium",
+          "arcanus_dark_matter", "purple_geode"}
 BASELINE = os.path.join(HERE, "metal_baseline.json")
 
 
@@ -171,7 +177,10 @@ def difficulty_targets(rebaseline=False):
         for s, r in ranks.items():
             old = before(mid, s)
             target = smooth_quantile(population[s], pct + 0.5 * (r - mean_rank))
-            new = max(old, tidy(s, target))
+            if mid in MIDDLE and old > target:
+                new = tidy(s, max(target, (old + target) / 2))
+            else:
+                new = max(old, tidy(s, target))
             if main.get(s) != new:
                 main[s] = float(new)
                 dirty = True

@@ -308,7 +308,9 @@ def restat():
         if pieces and main.get("armor") and new_main.get("armor"):
             total = sum(main[k] for k in pieces) or 1
             scaled = {k: main[k] * new_main["armor"] / total for k in pieces}
-            split = {k: max(main[k], float(int(v))) for k, v in scaled.items()}
+            rising = new_main["armor"] >= total
+            # when the total rises no piece loses armor; when it falls (an alloy of a MIDDLE metal) they all scale down
+            split = {k: (max(main[k], float(int(v))) if rising else float(int(v))) for k, v in scaled.items()}
             left = int(round(new_main["armor"] - sum(split.values())))
             for k in sorted(pieces, key=lambda k: -(scaled[k] % 1))[:max(0, left)]:
                 split[k] += 1

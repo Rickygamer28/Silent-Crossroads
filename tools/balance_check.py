@@ -2,7 +2,8 @@
 failure, so a bad balance never ships unnoticed. Run on its own:  python3 tools/balance_check.py [--verbose]
 
 Hard failures (the build stops):
-  - a stat on any part of any material below the last CurseForge release (RELEASE, the stats before balancing)
+  - a stat on any part of any material below the last CurseForge release (RELEASE, the stats before balancing),
+    except the heads of balance.MIDDLE and of the alloys made from them
   - a Crossroads alloy below one of its own metals in a balanced stat, tip, coating or rod
   - armor pieces that don't add up to the material's armor value (balanced materials)
   - a crafted material scored easier than a listed ingredient (metal_difficulty.FROM), or weaker than it in a
@@ -62,7 +63,9 @@ def main():
             mats[mid] = json.load(open(f))
         except ValueError as e:
             fail.append(f"{mid}: not valid JSON ({e})")
-    # 1. nothing below the release
+    # 1. nothing below the release, except the heads of balance.MIDDLE (they meet their target half way) and of the
+    #    alloys made from them
+    lowered = set(balance.MIDDLE) | {a.id for a in ALLOYS if set(a.parents) & set(balance.MIDDLE)}
     for mid, mat in mats.items():
         if mid not in scored and mid not in alloy_ids:
             continue
@@ -70,6 +73,8 @@ def main():
         if not old:
             continue
         for part, props in mat["properties"].items():
+            if mid in lowered and part == "silentgear:main":
+                continue
             for stat, v in props.items():
                 new, was = num(v), num(old["properties"].get(part, {}).get(stat))
                 if new is None or was is None or stat in SKIP:
@@ -139,7 +144,7 @@ def main():
     for mid in scored:
         d = md.difficulty(mid)
         main = (mats.get(mid) or {}).get("properties", {}).get("silentgear:main", {})
-        if mid in md.CLOTH or not isinstance(main.get("durability"), (int, float)):
+        if mid in md.CLOTH or mid in balance.MIDDLE or not isinstance(main.get("durability"), (int, float)):
             continue
         ranks = [balance.rank(pop[s], main[s]) for s in ("durability", "attack_damage", "armor")
                  if isinstance(main.get(s), (int, float))]

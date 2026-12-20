@@ -1,13 +1,13 @@
 [
  {
   "id": "allthemodium",
-  "difficulty": 3.0,
+  "difficulty": 3.5,
   "half": "bulwark",
-  "level": 2
+  "level": 3
  },
  {
   "id": "vibranium",
-  "difficulty": 3.5,
+  "difficulty": 4.0,
   "half": "warborn",
   "level": 3
  },
@@ -31,7 +31,7 @@
  },
  {
   "id": "vibranium_allthemodium_alloy",
-  "difficulty": 3.75,
+  "difficulty": 4.0,
   "half": "bulwark",
   "level": 3
  },
@@ -144,22 +144,28 @@
   "level": 3
  },
  {
-  "id": "supremium",
+  "id": "imperium",
   "difficulty": 3.0,
   "half": "warborn",
   "level": 2
  },
  {
-  "id": "awakened_supremium",
+  "id": "supremium",
   "difficulty": 3.5,
   "half": "warborn",
   "level": 3
  },
  {
-  "id": "insanium",
+  "id": "awakened_supremium",
   "difficulty": 4.0,
   "half": "warborn",
   "level": 3
+ },
+ {
+  "id": "insanium",
+  "difficulty": 4.5,
+  "half": "warborn",
+  "level": 4
  },
  {
   "id": "iesnium",
@@ -352,6 +358,12 @@
   "difficulty": 3.0,
   "half": "blood",
   "level": 2
+ },
+ {
+  "id": "dream_metal",
+  "difficulty": 3.75,
+  "half": "star",
+  "level": 3
  },
  {
   "id": "charged_void_metal",

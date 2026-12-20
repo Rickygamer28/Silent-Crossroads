@@ -27,9 +27,9 @@ METALS = {
     # Aether
     "gravitite": ("ore", ("mod", "uncommon"), 2, 0.0, "Aether ore, enchanted before smelting"),
     # Allthemodium
-    "allthemodium": ("ore", ("mod", "rare"), 1, 0.0, "deep ore in the Mining dimension and the deep dark"),
-    "vibranium": ("ore", ("nether", "rare"), 1, 1.0, "Nether ore, needs Allthemodium tools"),
-    "unobtainium": ("ore", ("end", "rare"), 1, 1.5, "End ore, needs Vibranium tools"),
+    "allthemodium": ('ore', ('mod', 'rare'), 1, 0.5, 'deep ore in the Mining dimension and the deep dark, needs a netherite pickaxe'),
+    "vibranium": ('ore', ('nether', 'rare'), 1, 0.5, 'Nether ore, needs Allthemodium tools'),
+    "unobtainium": ('ore', ('end', 'rare'), 1, 0.5, 'End ore, needs Vibranium tools'),
     "unobtainium_allthemodium_alloy": ('crafted', 3.75, 1, 0.0, 'molten unobtainium and allthemodium cast with a Piglich heart'),
     "unobtainium_vibranium_alloy": ('crafted', 3.75, 1, 0.0, 'molten unobtainium and vibranium cast with a Piglich heart'),
     "vibranium_allthemodium_alloy": ('crafted', 3.75, 1, 0.0, 'molten vibranium and allthemodium cast with a Piglich heart'),
@@ -122,12 +122,12 @@ METALS = {
     "malignant_pewter": ('crafted', 2.5, 1, 1.0, 'netherite scrap, null slate and malignant lead'),
     # Mystical Agriculture / Agradditions
     "inferium": ("farmed", 1.0, 1, 0.0, "essence farming, tier 1"),
-    "prudentium": ("farmed", 1.5, 1, 0.0, "essence farming, tier 2"),
-    "tertium": ("farmed", 2.0, 1, 0.0, "essence farming, tier 3"),
-    "imperium": ("farmed", 2.5, 1, 0.0, "essence farming, tier 4"),
-    "supremium": ("farmed", 3.0, 1, 0.0, "essence farming, tier 5"),
+    "prudentium": ('farmed', 1.75, 1, 0.0, 'essence farming, tier 2 (four inferium essence make one)'),
+    "tertium": ('farmed', 2.5, 1, 0.0, 'essence farming, tier 3'),
+    "imperium": ('farmed', 3.0, 1, 0.0, 'essence farming, tier 4'),
+    "supremium": ('farmed', 3.5, 1, 0.0, 'essence farming, tier 5'),
     "awakened_supremium": ('farmed', 3.0, 1, 0.5, 'supremium awakened at the altar'),
-    "insanium": ('farmed', 4.0, 1, 0.0, 'essence farming, tier 6'),
+    "insanium": ('farmed', 4.0, 1, 0.5, 'essence farming, tier 6 (Agradditions)'),
     "soulium": ("farmed", 1.5, 1, 0.0, "soul dust from mobs"),
     "prosperity": ("ore", ("overworld", "common"), 1, 0.0, "prosperity ore"),
     # Occultism
@@ -189,7 +189,7 @@ METALS = {
     "silverleaf": ('crafted', 1.5, 1, 0.75, 'thaumium infused with brass, rare earth and shimmerleaf'),
     "arcane_silver": ('crafted', 2.0, 1, 0.5, 'silverleaf infused with brass, thaumium and quicksilver'),
     "crimson_alloy": ('crafted', 2.5, 1, 0.5, 'a crimson shard (Crimson Cult) infused with rare earth and gold and cinnabar clusters'),
-    "dream_metal": ('crafted', 2.0, 1, 0.5, 'estimate: dream crystal and silverleaf plates; the dream shards come from late Void Inspire research'),
+    "dream_metal": ('crafted', 3.0, 2, 0.5, 'dream crystal (three dream shards, one per solved Dream Workshop puzzle; needs Warp research and 30 personal warp) and silverleaf plates'),
     "charged_void_metal": ('crafted', 4.0, 1, 0.25, 'void metal infused with a primordial pearl and an Eldritch Guardian void shard'),
 }
 
@@ -214,7 +214,7 @@ GEMS = {
     "charged_certus_quartz": ('crafted', 1.5, 1, 0.5, 'certus quartz in the charger'),
     "cinnabar": ("ore", ("overworld", "common"), 1, 0.0, "common All The Ores ore"),
     "citrine_shard": ("ore", ("overworld", "common"), 1, 0.5, "Pastel ore, hidden until the Pastel progression shows it"),
-    "corrupted_arcane_crystal": ("crafted", 1.5, 2, 0.75, "estimate: from a corrupted arcane crystal obelisk (Forbidden Arcanus)"),
+    "corrupted_arcane_crystal": ('crafted', 1.5, 2, 0.75, 'no way to get it in Forbidden Arcanus 2.6.2 (nothing makes a corrupted obelisk): kept as a corrupted arcane crystal'),
     "cthonic_gold": ("ore", ("overworld", "rare"), 1, 0.0, "very rare deep Malum ore"),
     "dark_gem": ("ore", ("overworld", "common"), 1, 0.0, "common EvilCraft ore"),
     "dark_power_gem": ('crafted', 1.0, 1, 0.5, 'dark gem infused with blood'),
@@ -314,6 +314,9 @@ FROM = {
     "weather_crystal": ["ender_crystal", "pulsating_crystal", "vibrant_crystal"],
     "nitro_crystal": ["blazing_crystal"], "dark_power_gem": ["dark_gem"], "quicksilver": ["cinnabar"],
     "nichrome": ["chrome"], "inferium": ["prosperity"],
+    # gated by the tier before (its tools, or its essence)
+    "vibranium": ["allthemodium"], "unobtainium": ["vibranium"], "prudentium": ["inferium"],
+    "tertium": ["prudentium"], "imperium": ["tertium"], "supremium": ["imperium"], "insanium": ["supremium"],
 }
 
 
@@ -331,9 +334,11 @@ def difficulty(mid, _seen=None):
         base = BOSS[detail[1]]
     elif source == "fishing":
         base = 2.5
-    else:  # crafted, farmed, machine: its hardest ingredient, listed ones at their own difficulty
-        seen = (_seen or set()) | {mid}
-        base = max([detail] + [difficulty(f, seen) or 0 for f in FROM.get(mid, []) if f not in seen])
+    else:  # crafted, farmed, machine: its hardest ingredient
+        base = detail
+    # never easier than a listed material it is made from or gated by
+    seen = (_seen or set()) | {mid}
+    base = max([base] + [difficulty(f, seen) or 0 for f in FROM.get(mid, []) if f not in seen])
     return max(1.0, min(5.0, base + min(1.0, 0.25 * max(0, depth - 1)) + gate))
 
 

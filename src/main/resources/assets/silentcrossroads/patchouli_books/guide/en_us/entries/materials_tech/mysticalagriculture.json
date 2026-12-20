@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/awakened_supremium",
       "title": "Awakened Supremium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).$(br)$(metal)$(l)Full set:$() Warborn III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5893 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).$(br)$(metal)$(l)Full set:$() Warborn III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_awakened_supremium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/imperium",
       "title": "Imperium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2853 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).$(br)$(metal)$(l)Full set:$() Warborn II.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_imperium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/inferium",
       "title": "Inferium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Fortunate II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1228 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Fortunate II (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_inferium"
     },
     {
@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/prudentium",
       "title": "Prudentium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Fortunate II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1386 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Fortunate II (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_prudentium"
     },
     {
@@ -54,14 +54,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/supremium",
       "title": "Supremium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).$(br)$(metal)$(l)Full set:$() Warborn II.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5672 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).$(br)$(metal)$(l)Full set:$() Warborn III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_supremium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/tertium",
       "title": "Tertium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2720 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tertium"
     }
   ],
