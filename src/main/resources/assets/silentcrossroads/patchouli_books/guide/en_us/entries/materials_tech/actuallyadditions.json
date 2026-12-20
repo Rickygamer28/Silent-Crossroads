@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/black_quartz",
       "title": "Black Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 528 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Jagged I, Cursed II (head); Shade I, Kitty Vision I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 529 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Jagged I, Cursed II (head); Shade I, Kitty Vision I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_black_quartz"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/diamatine_crystal",
       "title": "Diamatine Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1544 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Imperial II (head); Ward Shell II, Bastion II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1551 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Imperial II (head); Ward Shell II, Bastion II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_diamatine_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/emeradic_crystal",
       "title": "Emeradic Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Imperial II, Fortunate II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1043 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Imperial II, Fortunate II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_emeradic_crystal"
     },
     {
@@ -68,35 +68,35 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/empowered_void_crystal",
       "title": "Empowered Void Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1503 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Void Ward I (head); Shade II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Void Crystal.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1509 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Void Ward I (head); Shade II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Void Crystal.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_void_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/enori_crystal",
       "title": "Enori Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 837 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Bastion I, Enori I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 841 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Bastion I, Enori I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_enori_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/palis_crystal",
       "title": "Palis Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 743 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Aquatic I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 747 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Aquatic I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_palis_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/restonia_crystal",
       "title": "Restonia Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 714 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Fiery I, Restonia I (head); Frenzy I, Mighty I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 717 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Fiery I, Restonia I (head); Frenzy I, Mighty I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_restonia_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/void_crystal",
       "title": "Void Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 806 durability.$(br)$(metal)$(l)Traits:$() Cursed II, Jagged I, Void Ward I (head); Shade I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 812 durability.$(br)$(metal)$(l)Traits:$() Cursed II, Jagged I, Void Ward I (head); Shade I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_void_crystal"
     }
   ],

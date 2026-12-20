@@ -16,6 +16,8 @@ Silent Crossroads adds Silent Gear materials for items from other mods. Each one
 | Mowzie's Mobs | Naga Fang, Ice Crystal (tip), Luminous Jelly (binding), Elokosa Paw (tip), Bluff Rod (handle) |
 | Book of Dragons | Scales of all ten dragons (coatings: Terrible Terror and Hobgobbler early; Gronckle, Deadly Nadder, Speed Stinger, Whispering Death and Hideous Zippleback mid; Monstrous Nightmare, Skrill and Night Fury late) and Fireproof Scalemail (lining and coating) |
 | Supplementaries | Flax (binding and bow string) |
+| Farmer's Delight and add-ons | Canvas (lining and binding), Straw (binding and bow string); Bat Wing fletching (Miner's Delight); Hoglin Hide as Hogskin (My Nether's Delight); Deer Antler tip, Phantom Bone and Witchcraft Bone rods (Twilight Delight) |
+| Spawn | Snail Shell and Big Snail Shell (coatings) |
 
 ### 0.18: everything else the supported mods had
 
@@ -28,7 +30,7 @@ A check of every supported mod for items that make sense as materials added thes
 | Botania | Mana Pearl, Red String, Spellbinding Cloth |
 | Forbidden Arcanus | Arcanus Dark Matter (gem), Enchanted Soul, Xpetrified Orb |
 | EvilCraft | Dark Power Gem, Hardened Blood Shard, Corrupted Tear, Vengeance Essence, Poison Sac |
-| Thaumaturge Tinkers / Thaumic Twilight | Ichorium (metal), Ichor, Celestial Pearl; Twilight Crystal, Crepusculum Shard |
+| Thaumaturge Tinkers / Thaumic Twilight | Ichorium (metal), Ichor, Celestial Pearl, Smokey Quartz; Twilight Crystal, Crepusculum Shard. All three Tinkerer mods work (Thaumaturge Tinkerer, Thaumaturgic Tinkerer and Thaumaturge Tinkers) |
 | Void Inspire | Dream Crystal, Inspired Void Core, Crimson Eye |
 | Occultism | Awakened Feather (fletching) |
 | Pastel | Dragon Talon, Mermaid's Gem, Shimmerstone, Storm Stone, Star Fragment, Resonance Shard |
@@ -95,7 +97,7 @@ A check of every supported mod for items that make sense as materials added thes
 | Botania (Revived) | Manasteel, Elementium, Terrasteel, Gaia Spirit Ingot, Mana Diamond, Dragonstone |
 | Embers / Iron's Spells | Dawnstone, Dwarven Mithril; Arcane Ingot, Mithril, Pyrium |
 | Oritech / Industrial Foregoing | Energite, Fluxite, Adamant, Duratium, Prometheum; Pink Slime |
-| Book of Dragons / Randomium | Gronckle Iron; Randomium (gem, with Chaos Strike) |
+| Book of Dragons, Dragons of Berk / Randomium | Gronckle Iron (either mod's); Belzium (Dragons of Berk's End ore); Randomium (gem, with Chaos Strike) |
 | Avaritia (Re:Avaritia) | Crystal Matrix, Neutronium and Infinity (as strong as Avaritia's own tools: Infinity has +100 attack and 100 mining speed, Unbreakable); Blaze Cube, Endest Pearl and Diamond Lattice (tips), Infinity Catalyst (coating) |
 
 Up to the netherite tier, their stats sit on one ladder built around Silent Gear's own metals (`LADDER` in `tools/add_metals.py`): iron tier 250 to 650 durability, diamond tier 900 to 1800, netherite tier 2000 to 3700 (tyrian steel is 3652). A material whose mod has gear of its own takes that gear's numbers, read from the mod's jar (`tools/native_gear.py`), converted to Silent Gear's scale for its tier: vanilla iron and diamond gear match Silent Gear's own, and vanilla netherite gear sits in the middle of Silent Gear's netherite tier. They stay within 5% of their tier, and their armor follows their place in it. Materials without gear of their own keep their order in their tier, and one crafted from another is never weaker than it. Buddysteel, Inferium and Prudentium are diamond tier and Tertium, Perfect Buddysteel, Gobber and Ghost Ingot netherite tier, as strong as their own gear (2026-12 balance review; Void Metal keeps its stats, since Thaumaturge's void tools repair themselves). `tools/balance_review.py` writes the review report.
@@ -131,7 +133,7 @@ AE2 Certus, Charged Certus and Fluix, the six Ender IO crystals, Malum Cthonic G
 
 ### Handles, bindings, grips, fletchings, coatings and tips
 
-314 part-only materials from mod items (`tools/parts.py`): metal, wood and bone rods, strings, silks, ropes and vines, leathers, furs and magic fabrics, feathers, scales, shells and boss drops as coatings, teeth, claws and spikes as tips, and boss eyes, tears and cores as jewelry settings.
+323 part-only materials from mod items (`tools/parts.py`): metal, wood and bone rods, strings, silks, ropes and vines, leathers, furs and magic fabrics, feathers, scales, shells and boss drops as coatings, teeth, claws and spikes as tips, and boss eyes, tears and cores as jewelry settings.
 
 Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handles, its dragon scales (one coating per element: the fire, ice and lightning colours each protect armor against their own element and dragon's breath), Hydra and Sea Serpent Fangs, Dread Shards, Deathworm Chitin, Siren Tears and Cockatrice Eyes; Cataclysm's Essence of the Storm, Void Core, Lava Power Cell, Chitin Claw, Void Jaw, Blazing Bone, Dying Ember, Lacrima and Amethyst Crab Shell; and Twilight Forest's Fiery Blood, Fiery Tears, Exanimate Essence, Borer Essence and Knightmetal Shards.
 
@@ -338,7 +340,7 @@ Set bonuses aren't traits: they never take one of the alloy's trait slots (`set_
 
 ### Metal sets
 
-A full set of armor whose plates are all one hard-to-get mod metal or gem (difficulty 3 or more) gives that material's half on its own, at a level from its difficulty: II at 3, III at 3.5 to 4, IV at 4.5 to 5. An alloy brings two or more halves, so alloys stay the better sets. Cursium gives Bloodthirst IV, Prometheum Promethean IV, Mithminite Arcane IV, the ProjectE and ProjectExpansion matters Dense Matter IV; 77 materials in all, listed in the guide's **Metal Sets** page and on each material's guide card. Materials that already carry a set trait of their own (Awakened Draconium, Red Matter, the Dragonsteels, Knightmetal, End Gobber) are left out. The armor tooltip shows it like an alloy set, and with JEI or EMI every material with a set bonus has an info page saying what it gives.
+A full set of armor whose plates are all one hard-to-get mod metal or gem (difficulty 3 or more) gives that material's half on its own, at a level from its difficulty: II at 3, III at 3.5 to 4, IV at 4.5 to 5. An alloy brings two or more halves, so alloys stay the better sets. Cursium gives Bloodthirst IV, Prometheum Promethean IV, Mithminite Arcane IV, the ProjectE and ProjectExpansion matters Dense Matter IV; 78 materials in all, listed in the guide's **Metal Sets** page and on each material's guide card. Materials that already carry a set trait of their own (Awakened Draconium, Red Matter, the Dragonsteels, Knightmetal, End Gobber) are left out. The armor tooltip shows it like an alloy set, and with JEI or EMI every material with a set bonus has an info page saying what it gives.
 
 ### Trait combos
 

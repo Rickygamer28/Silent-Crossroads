@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 8.5
+        "value": 8.3
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -87,9 +87,9 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2407.0,
+      "durability": 2392.0,
       "enchantment_value": 26.0,
-      "harvest_speed": 14.5,
+      "harvest_speed": 14.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",

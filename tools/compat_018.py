@@ -38,9 +38,9 @@ P = {
     "poison_sac": ("Poison Sac", 0xFF6A8E6A, ["organic", "basic"], ["evilcraft:poison_sac"], "E",
                    {"tip": ["venom", "sc:venomous"]}),
     # Thaumaturge add-ons
-    "ichor": ("Ichor", 0xFF9A4923, ["organic", "endgame"], ["thaumaturge_tinkerer:ichor", "thaumaturgictinkerer:ichor"], "L",
+    "ichor": ("Ichor", 0xFF9A4923, ["organic", "endgame"], ["thaumaturge_tinkerer:ichor", "thaumaturgictinkerer:ichor", "thaumaturgetinker:ichor"], "L",
               {"coating": ["sc:ichor_flow", "renew", "bastion"], "tip": ["sc:ichor_flow", "sharp"]}),
-    "celestial_pearl": ("Celestial Pearl", 0xFF2F7494, ["gem", "endgame"], ["thaumaturge_tinkerer:sky_pearl", "thaumaturgictinkerer:sky_pearl"], "L",
+    "celestial_pearl": ("Celestial Pearl", 0xFF2F7494, ["gem", "endgame"], ["thaumaturge_tinkerer:sky_pearl", "thaumaturgictinkerer:sky_pearl", "thaumaturgetinker:sky_pearl"], "L",
                         {"setting": ["sc:sky_walker", "sc:moonlit"], "tip": ["reach", "sc:wind_rider"]}),
     "twilight_crystal": ("Twilight Crystal", 0xFF6F5989, ["gem", "advanced"], ["thaumictwilight:twilight_crystal"], "M",
                          {"setting": ["sc:starlit", "lucky"], "tip": ["sc:lich_bane", "lustrous"]}),
@@ -276,7 +276,8 @@ def metals(m):
                                     casting=False, ingredient=own("arcanus_dark_matter", "forbidden_arcanus:dark_matter"))
     mats["ichorium"] = m("Ichorium", "thaumaturge_tinkerer", 0xFFC86030, "netherite", 3400, 8.0, 16.0, 24, 11.0, 26, 90,
                          [("silentgear:renew", 2)], cats=("metal", "endgame"), casting=False,
-                         ingredient=own("ichorium", "thaumaturge_tinkerer:ichor_ingot", "thaumaturgictinkerer:ichorium_ingot"))
+                         ingredient=own("ichorium", "thaumaturge_tinkerer:ichor_ingot", "thaumaturgictinkerer:ichorium_ingot",
+                                             "thaumaturgetinker:ichorium"))
     mats["charged_buddysteel"] = m("Charged Buddysteel", "buddycards", 0xFF767CAA, "diamond", 1000, 3.5, 10.5, 18, 2.0,
                                    24, 60, [("silentgear:lucky", 1)], casting=False,
                                    ingredient=own("charged_buddysteel", "buddycards:charged_buddysteel_ingot"))

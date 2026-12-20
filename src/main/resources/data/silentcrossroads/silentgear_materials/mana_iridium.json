@@ -38,7 +38,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1969.0,
+      "durability": 1966.0,
       "enchantment_value": 24.0,
       "harvest_speed": 12.0,
       "harvest_tier": {
@@ -50,7 +50,7 @@
       "magic_damage": 2.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 2.7,
+      "ranged_damage": 3.0,
       "rarity": 70.0,
       "traits": [
         {

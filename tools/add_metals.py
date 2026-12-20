@@ -297,7 +297,7 @@ GEM_TAGS = {
     "silentcrossroads:materials/arcane_ingot": ["irons_spellbooks:arcane_ingot"],
     # Iron's Spells' own metals only, since their traits come from Iron's Spells
     "silentcrossroads:materials/mithril": ["irons_spellbooks:mithril_ingot"],
-    "silentcrossroads:materials/gronckle_iron": ["bookofdragons:gronckle_iron"],
+    "silentcrossroads:materials/gronckle_iron": ["bookofdragons:gronckle_iron", "dragonsofberk:gronckle_iron"],
     "silentcrossroads:materials/crystal_matrix": ["avaritia:crystal_matrix_ingot"],
     "silentcrossroads:materials/infinity": ["avaritia:infinity_ingot"],
     "silentcrossroads:materials/randomium": ["randomium:randomium"],
@@ -306,8 +306,8 @@ GEM_TAGS = {
     "ingots/buddysteel": ["buddycards:buddysteel_ingot"],
     "ingots/perfect_buddysteel": ["buddycards:perfect_buddysteel_ingot"],
     # Ichorium: Thaumaturge Tinkerer's (which tags its ingot and nugget) and Thaumaturgic Tinkerer's (no tags)
-    "ingots/ichorium": ["thaumaturge_tinkerer:ichor_ingot", "thaumaturgictinkerer:ichorium_ingot"],
-    "nuggets/ichorium": ["thaumaturge_tinkerer:ichor_nugget", "thaumaturgictinkerer:ichorium_nugget"],
+    "ingots/ichorium": ["thaumaturge_tinkerer:ichor_ingot", "thaumaturgictinkerer:ichorium_ingot", "thaumaturgetinker:ichorium"],
+    "nuggets/ichorium": ["thaumaturge_tinkerer:ichor_nugget", "thaumaturgictinkerer:ichorium_nugget", "thaumaturgetinker:ichor_nugget"],
     "storage_blocks/ichorium": ["thaumaturge_tinkerer:ichor_block", "thaumaturgictinkerer:ichorium_block"],
 }
 

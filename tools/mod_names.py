@@ -3,7 +3,7 @@
 MOD_NAMES = {
     "ars_nouveau": "Ars Nouveau", "malum": "Malum", "forbidden_arcanus": "Forbidden Arcanus", "thaumaturge": "Thaumaturge",
     "thaumadditions": "Thaumic Additions", "voidinspire": "Void Inspire", "thaumaturgetechcompats": "Thaumaturge Tech Compats",
-    "thaumaturge_tinkerer": "Thaumaturge Tinkerer", "thaumaturgictinkerer": "Thaumaturgic Tinkerer", "thaumaturgicwonders": "Thaumic Wonders", "thaumictwilight": "Thaumic Twilight",
+    "thaumaturge_tinkerer": "Thaumaturge Tinkerer", "thaumaturgictinkerer": "Thaumaturgic Tinkerer", "thaumaturgetinker": "Thaumaturge Tinkers", "dragonsofberk": "Dragons of Berk", "farmersdelight": "Farmer's Delight", "minersdelight": "Miner's Delight", "mynethersdelight": "My Nether's Delight", "twilightdelight": "Twilight Delight", "spawn": "Spawn", "thaumaturgicwonders": "Thaumic Wonders", "thaumictwilight": "Thaumic Twilight",
     "occultism": "Occultism", "eidolon_repraised": "Eidolon", "astralsorcery": "Astral Sorcery", "hexerei": "Hexerei",
     "evilcraft": "EvilCraft", "pastel": "Pastel", "enderio": "Ender IO", "powah": "Powah",
     "draconicevolution": "Draconic Evolution", "draconicadditions": "Draconic Additions",
@@ -29,7 +29,7 @@ MOD_NAMES = {
 SECTIONS = {
     "Crossroads alloys": set(),
     "Magic mods": {"ars_nouveau", "malum", "forbidden_arcanus", "thaumaturge", "thaumadditions", "voidinspire",
-                   "thaumaturgetechcompats", "thaumaturge_tinkerer", "thaumaturgictinkerer", "thaumaturgicwonders", "thaumictwilight", "occultism",
+                   "thaumaturgetechcompats", "thaumaturge_tinkerer", "thaumaturgictinkerer", "thaumaturgetinker", "thaumaturgicwonders", "thaumictwilight", "occultism",
                    "eidolon_repraised", "astralsorcery", "hexerei", "evilcraft", "pastel", "botania", "irons_spellbooks",
                    "apotheosis", "apothic_enchanting"},
     "Tech mods": {"enderio", "powah", "draconicevolution", "draconicadditions", "immersiveengineering",
@@ -39,8 +39,10 @@ SECTIONS = {
                   "mysticalagradditions", "mekanism", "avaritia"},
     "Adventure and boss mods": {"iceandfire", "cataclysm", "twilightforest", "mowziesmobs", "wyrmroost", "antarchy",
                                 "knightquest", "aether", "undergarden", "deeperdarker", "the_bumblezone",
-                                "bookofdragons", "born_in_chaos_v1", "magistuarmory"},
+                                "bookofdragons", "dragonsofberk", "born_in_chaos_v1", "magistuarmory"},
     "Ore mods": {"allthemodium", "alltheores", "gobber2", "randomium"},
     "Creatures, nature and vanilla": {"alexsmobs", "quark", "crittersandcompanions", "companions", "upgrade_aquatic",
-                                      "hybrid_aquatic", "starcatcher", "tide", "supplementaries", "aquaculture", "vanillabackport", "buddycards", "minecraft", "c", "silentcrossroads"},
+                                      "hybrid_aquatic", "starcatcher", "tide", "supplementaries", "aquaculture", "vanillabackport", "buddycards", "spawn",
+                                      "farmersdelight", "minersdelight", "mynethersdelight", "twilightdelight",
+                                      "minecraft", "c", "silentcrossroads"},
 }

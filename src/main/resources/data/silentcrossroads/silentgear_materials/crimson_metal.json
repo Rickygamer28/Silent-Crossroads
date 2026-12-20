@@ -28,13 +28,13 @@
       "armor/chestplate": 11.9,
       "armor/helmet": 6.8,
       "armor/leggings": 10.2,
-      "armor_durability": 144.0,
+      "armor_durability": 143.0,
       "armor_toughness": 18.5,
       "attack_damage": 23.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 7695.0,
+      "durability": 7664.0,
       "enchantment_value": 20.0,
       "harvest_speed": 18.5,
       "harvest_tier": {
@@ -46,7 +46,7 @@
       "magic_damage": 11.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 8.6,
+      "ranged_damage": 8.5,
       "rarity": 60.0,
       "traits": [
         {
@@ -87,11 +87,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 3.1
+        "value": 3.0
       },
       "durability": {
         "operation": "ADD",
-        "value": 847.0
+        "value": 843.0
       },
       "harvest_speed": {
         "operation": "ADD",

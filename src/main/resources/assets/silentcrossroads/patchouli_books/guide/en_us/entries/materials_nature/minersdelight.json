@@ -1,0 +1,20 @@
+{
+  "name": "Miner's Delight",
+  "icon": "minecraft:turtle_scute",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 161,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Miner's Delight: Bat Wing.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/bat_wing",
+      "title": "Bat Wing",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_bat_wing"
+    }
+  ],
+  "flag": "mod:minersdelight"
+}

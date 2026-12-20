@@ -315,6 +315,25 @@
    "rarity": 21.0
   }
  },
+ "belzium": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.5,
+   "durability": 300.0,
+   "harvest_speed": 1.9,
+   "rarity": 18.0
+  }
+ },
  "bismuth_crystal": {
   "silentgear:rod": {
    "durability": 0.2

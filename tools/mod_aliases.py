@@ -2,12 +2,13 @@
 
 Run last by generate_all.sh, over what the other generators wrote. For each alias:
 - a recipe or advancement that needs the main mod (a neoforge:mod_loaded condition) and names none of its items
-  directly (only tags) needs either mod instead (neoforge:or);
-- one that names the main mod's items (a casting result, say) is kept, and a twin is written for the other mod,
-  with its item ids, that only loads when the main mod isn't installed (so there are never two);
+  directly (only tags) needs any of the mods instead (neoforge:or);
+- one that names the main mod's items (a casting result, say) is kept, and a twin is written for each other mod,
+  with its item ids, that only loads when neither the main mod nor an earlier other mod is installed (so there are
+  never two);
 - guide book flags use a config flag that Silent Crossroads sets when either mod is loaded (Patchouli flags can't
   nest an OR in an AND);
-- alloys.json and AlloyData.java list the mods as "main|other" (any of them, AlloyItems).
+- alloys.json and AlloyData.java list the mods as "main|other|..." (any of them, AlloyItems).
 Item tags need nothing: their entries are optional and list both mods' items.
 """
 import glob
@@ -18,12 +19,15 @@ import re
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "main")
 RES = os.path.join(ROOT, "resources")
 
-# main mod id: (other mod id, the guide's config flag, {main item path: other item path})
+# main mod id: (the guide's config flag, [(other mod id, {main item path: other item path}), ...])
+_TINKERER = {"ichor": "ichor", "ichor_cloth": "ichor_cloth", "spellbinding_cloth": "spell_cloth",
+             "ichorcloth_rod": "ichorcloth_rod", "sky_pearl": "sky_pearl"}
 ALIASES = {
-    "thaumaturge_tinkerer": ("thaumaturgictinkerer", "silentcrossroads_tinkerer", {
-        "ichor": "ichor", "ichor_cloth": "ichor_cloth", "spellbinding_cloth": "spell_cloth",
-        "ichorcloth_rod": "ichorcloth_rod", "sky_pearl": "sky_pearl",
-        "ichor_ingot": "ichorium_ingot", "ichor_nugget": "ichorium_nugget", "ichor_block": "ichorium_block"}),
+    "thaumaturge_tinkerer": ("silentcrossroads_tinkerer", [
+        ("thaumaturgictinkerer", {**_TINKERER, "ichor_ingot": "ichorium_ingot", "ichor_nugget": "ichorium_nugget",
+                                  "ichor_block": "ichorium_block"}),
+        ("thaumaturgetinker", {**_TINKERER, "ichor_ingot": "ichorium", "ichor_nugget": "ichor_nugget"}),
+    ]),
 }
 TWIN_SUFFIX = "__alt_"
 
@@ -70,31 +74,35 @@ def run():
         if not isinstance(d, dict):
             continue
         changed = False
-        for main, (other, _flag, items) in ALIASES.items():
+        for main, (_flag, others) in ALIASES.items():
             cond = d.get("neoforge:conditions")
             if not needs(cond, main):
                 continue
             named = [s for s in strings(d) if s.startswith(main + ":")]
             if not named:
-                d["neoforge:conditions"] = [{"type": "neoforge:or", "values": [loaded(main), loaded(other)]}
+                d["neoforge:conditions"] = [{"type": "neoforge:or", "values": [loaded(main)] + [loaded(o) for o, _ in others]}
                                             if c == loaded(main) else c for c in cond]
                 changed = True
                 widened += 1
                 continue
-            if any(s.split(":", 1)[1] not in items for s in named):
-                continue                              # an item the other mod doesn't have: main mod only
+            before = [main]  # each twin loads only when no mod before it in the list is installed, so never two
+            for other, items in others:
+                if any(s.split(":", 1)[1] not in items for s in named):
+                    before.append(other)
+                    continue                          # an item this mod doesn't have: not for it
 
-            def swap(o):
-                return {k: (f"{other}:{items[v.split(':', 1)[1]]}" if isinstance(v, str) and v.startswith(main + ":")
-                            else v) for k, v in o.items()}
-            twin = walk({k: v for k, v in d.items() if k != "neoforge:conditions"}, swap)
-            twin = {"neoforge:conditions": [loaded(other) if c == loaded(main) else c for c in cond]
-                    + [{"type": "neoforge:not", "value": loaded(main)}], **twin}
-            base, ext = os.path.splitext(f)
-            with open(f"{base}{TWIN_SUFFIX}{other}{ext}", "w") as out:
-                json.dump(twin, out, indent=2)
-                out.write("\n")
-            twins += 1
+                def swap(o, other=other, items=items):
+                    return {k: (f"{other}:{items[v.split(':', 1)[1]]}" if isinstance(v, str) and v.startswith(main + ":")
+                                else v) for k, v in o.items()}
+                twin = walk({k: v for k, v in d.items() if k != "neoforge:conditions"}, swap)
+                twin = {"neoforge:conditions": [loaded(other) if c == loaded(main) else c for c in cond]
+                        + [{"type": "neoforge:not", "value": loaded(m)} for m in before], **twin}
+                base, ext = os.path.splitext(f)
+                with open(f"{base}{TWIN_SUFFIX}{other}{ext}", "w") as out:
+                    json.dump(twin, out, indent=2)
+                    out.write("\n")
+                twins += 1
+                before.append(other)
         if changed:
             with open(f, "w") as out:
                 json.dump(d, out, indent=2)
@@ -104,7 +112,7 @@ def run():
     for f in glob.glob(os.path.join(RES, "assets", "*", "patchouli_books", "**", "*.json"), recursive=True):
         s = open(f).read()
         t = s
-        for main, (_other, flag, _items) in ALIASES.items():
+        for main, (flag, _others) in ALIASES.items():
             # "&mod:..." (an AND of one) marks a page that is only for that mod, so it stays
             t = re.sub(rf'(?<!&)mod:{main}(?=[,"])', flag, t)
         if t != s:
@@ -116,8 +124,8 @@ def run():
         if not os.path.exists(f):
             continue
         s = open(f).read()
-        for main, (other, _flag, _items) in ALIASES.items():
-            s = s.replace(f'"{main}"', f'"{main}|{other}"')
+        for main, (_flag, others) in ALIASES.items():
+            s = s.replace(f'"{main}"', '"' + "|".join([main] + [o for o, _ in others]) + '"')
         open(f, "w").write(s)
     print(f"mod aliases: {widened} recipes widened to either mod, {twins} twins for the other mod, {flags} guide files")
 

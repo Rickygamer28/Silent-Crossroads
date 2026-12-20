@@ -4,6 +4,10 @@
     {
       "id": "irons_spellbooks:hogskin",
       "required": false
+    },
+    {
+      "id": "mynethersdelight:hoglin_hide",
+      "required": false
     }
   ]
 }

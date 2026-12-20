@@ -8,6 +8,10 @@
     {
       "id": "thaumaturgictinkerer:ichorcloth_rod",
       "required": false
+    },
+    {
+      "id": "thaumaturgetinker:ichorcloth_rod",
+      "required": false
     }
   ]
 }

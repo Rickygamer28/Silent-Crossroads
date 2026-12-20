@@ -2,7 +2,7 @@
   "name": "Iron's Spells",
   "icon": "irons_spellbooks:textures/item/arcane_essence.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 153,
+  "sortnum": 155,
   "pages": [
     {
       "type": "patchouli:text",
@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/arcane_ingot",
       "title": "Arcane Ingot",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1792 durability.$(br)$(metal)$(l)Traits:$() Arcane Focus II, Mana Well II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Dead King).$(br)$(metal)$(l)Full set:$() Arcane II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1796 durability.$(br)$(metal)$(l)Traits:$() Arcane Focus II, Mana Well II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Dead King).$(br)$(metal)$(l)Full set:$() Arcane II.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_arcane_ingot"
     },
     {
@@ -103,7 +103,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/pyrium",
       "title": "Pyrium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2555 durability.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery II, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): found in chests in the Nether.$(br)$(metal)$(l)Full set:$() Ember III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2543 durability.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery II, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): found in chests in the Nether.$(br)$(metal)$(l)Full set:$() Ember III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_pyrium"
     }
   ],

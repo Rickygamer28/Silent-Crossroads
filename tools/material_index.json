@@ -179,6 +179,10 @@
   "item": "antarchy:basilisk_fang",
   "mod": "antarchy"
  },
+ "bat_wing": {
+  "item": "minersdelight:bat_wing",
+  "mod": "minersdelight"
+ },
  "bear_fur": {
   "item": "alexsmobs:bear_fur",
   "mod": "alexsmobs"
@@ -190,6 +194,14 @@
  "bee_stinger": {
   "item": "the_bumblezone:bee_stinger",
   "mod": "the_bumblezone"
+ },
+ "belzium": {
+  "item": "dragonsofberk:belzium",
+  "mod": "dragonsofberk"
+ },
+ "big_snail_shell": {
+  "item": "spawn:big_snail_shell",
+  "mod": "spawn"
  },
  "bismuth_crystal": {
   "item": "pastel:bismuth_crystal",
@@ -290,6 +302,10 @@
  "buddysteel": {
   "item": "buddycards:buddysteel_ingot",
   "mod": "buddycards"
+ },
+ "canvas": {
+  "item": "farmersdelight:canvas",
+  "mod": "farmersdelight"
  },
  "carbon_fibre": {
   "item": "oritech:carbon_fibre_strands",
@@ -522,6 +538,10 @@
  "deathworm_chitin": {
   "item": "iceandfire:deathworm_chitin_yellow",
   "mod": "iceandfire"
+ },
+ "deer_antler": {
+  "item": "twilightdelight:antler",
+  "mod": "twilightdelight"
  },
  "demon_metal": {
   "item": "excessive_utilities:demon_ingot",
@@ -1539,6 +1559,10 @@
   "item": "eidolon_repraised:pewter_inlay",
   "mod": "eidolon_repraised"
  },
+ "phantom_bone": {
+  "item": "twilightdelight:phantom_bone",
+  "mod": "twilightdelight"
+ },
  "phantom_powder": {
   "item": "born_in_chaos_v1:phantom_powder",
   "mod": "born_in_chaos_v1"
@@ -1827,6 +1851,14 @@
   "item": "bookofdragons:skrill_scales",
   "mod": "bookofdragons"
  },
+ "smokey_quartz": {
+  "item": "thaumaturgetinker:dark_quartz",
+  "mod": "thaumaturge_tinkerer"
+ },
+ "snail_shell": {
+  "item": "spawn:snail_shell",
+  "mod": "spawn"
+ },
  "soul_bead": {
   "item": "quark:soul_bead",
   "mod": "quark"
@@ -1930,6 +1962,10 @@
  "stratine": {
   "item": "pastel:stratine_gem",
   "mod": "pastel"
+ },
+ "straw": {
+  "item": "farmersdelight:straw",
+  "mod": "farmersdelight"
  },
  "stymphalian_feather": {
   "item": "iceandfire:stymphalian_bird_feather",
@@ -2194,6 +2230,10 @@
  "wilden_wing": {
   "item": "ars_nouveau:wilden_wing",
   "mod": "ars_nouveau"
+ },
+ "witchcraft_bone": {
+  "item": "twilightdelight:witchcraft_bone",
+  "mod": "twilightdelight"
  },
  "witherbone": {
   "item": "iceandfire:witherbone",

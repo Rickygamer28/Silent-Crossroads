@@ -34,11 +34,11 @@
       "armor/leggings": 4.2,
       "armor_durability": 19.0,
       "armor_toughness": 1.0,
-      "attack_damage": 2.5,
+      "attack_damage": 3.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 517.0,
+      "durability": 518.0,
       "enchantment_value": 12.0,
       "harvest_speed": 8.0,
       "harvest_tier": {

@@ -2,7 +2,7 @@
   "name": "Vanilla Backport",
   "icon": "minecraft:turtle_scute",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 188,
+  "sortnum": 193,
   "pages": [
     {
       "type": "patchouli:text",

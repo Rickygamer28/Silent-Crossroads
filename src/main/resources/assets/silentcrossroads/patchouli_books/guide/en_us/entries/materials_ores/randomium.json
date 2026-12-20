@@ -2,7 +2,7 @@
   "name": "Randomium",
   "icon": "randomium:textures/item/randomium.png",
   "category": "silentcrossroads:materials_ores",
-  "sortnum": 169,
+  "sortnum": 172,
   "pages": [
     {
       "type": "patchouli:text",
@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/randomium",
       "title": "Randomium",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1228 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Chaos Strike II, Fortunate II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1236 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Chaos Strike II, Fortunate II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_randomium"
     }
   ],

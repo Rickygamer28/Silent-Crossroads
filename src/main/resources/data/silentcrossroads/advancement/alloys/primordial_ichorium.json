@@ -56,6 +56,10 @@
         {
           "type": "neoforge:mod_loaded",
           "modid": "thaumaturgictinkerer"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturgetinker"
         }
       ]
     }

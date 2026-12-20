@@ -2,7 +2,7 @@
   "name": "Quark",
   "icon": "quark:textures/block/bonded_leather.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 168,
+  "sortnum": 171,
   "pages": [
     {
       "type": "patchouli:text",
@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/myalite_crystal",
       "title": "Myalite Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1282 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Reach I (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in the End.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1291 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Reach I (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in the End.",
       "flag": "silentcrossroads_tag_c_gems_myalite_crystal"
     },
     {

@@ -37,7 +37,7 @@
       "attack_speed/axe": -0.1,
       "charging_value": 1.2,
       "draw_speed": 0.2,
-      "durability": 2098.0,
+      "durability": 2093.0,
       "enchantment_value": 17.0,
       "harvest_speed": 13.0,
       "harvest_tier": {
@@ -47,7 +47,7 @@
       },
       "magic_armor": 10.0,
       "magic_damage": 4.5,
-      "ranged_damage": 2.7,
+      "ranged_damage": 3.0,
       "rarity": 45.0,
       "traits": [
         {

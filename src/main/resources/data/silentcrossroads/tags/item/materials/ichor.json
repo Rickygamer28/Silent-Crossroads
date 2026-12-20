@@ -8,6 +8,10 @@
     {
       "id": "thaumaturgictinkerer:ichor",
       "required": false
+    },
+    {
+      "id": "thaumaturgetinker:ichor",
+      "required": false
     }
   ]
 }

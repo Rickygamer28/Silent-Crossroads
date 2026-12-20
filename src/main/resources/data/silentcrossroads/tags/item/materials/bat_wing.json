@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minersdelight:bat_wing",
+      "required": false
+    }
+  ]
+}

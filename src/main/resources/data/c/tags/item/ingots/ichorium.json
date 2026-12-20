@@ -8,6 +8,10 @@
     {
       "id": "thaumaturgictinkerer:ichorium_ingot",
       "required": false
+    },
+    {
+      "id": "thaumaturgetinker:ichorium",
+      "required": false
     }
   ]
 }

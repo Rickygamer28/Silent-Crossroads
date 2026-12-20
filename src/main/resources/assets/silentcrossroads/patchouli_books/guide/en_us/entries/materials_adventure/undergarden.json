@@ -2,7 +2,7 @@
   "name": "The Undergarden",
   "icon": "undergarden:textures/item/brute_tusk.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 182,
+  "sortnum": 186,
   "pages": [
     {
       "type": "patchouli:text",
@@ -19,21 +19,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/cloggrum",
       "title": "Cloggrum",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1316 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Heavy II, Malleable I (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in a mod's own dimension.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1326 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Heavy II, Malleable I (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_c_ingots_cloggrum"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/forgotten_metal",
       "title": "Forgotten Metal",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2645 durability.$(br)$(metal)$(l)Traits:$() Forgotten Wrath III, Utheric III, Hard III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Forgotten Guardian).$(br)$(metal)$(l)Full set:$() Chrono III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2639 durability.$(br)$(metal)$(l)Traits:$() Forgotten Wrath III, Utheric III, Hard III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Forgotten Guardian).$(br)$(metal)$(l)Full set:$() Chrono III.",
       "flag": "silentcrossroads_tag_c_ingots_forgotten_metal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/froststeel",
       "title": "Froststeel",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1727 durability.$(br)$(metal)$(l)Traits:$() Froststeel Chill I, Chilled I, Snow Walker I (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in a mod's own dimension.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1732 durability.$(br)$(metal)$(l)Traits:$() Froststeel Chill I, Chilled I, Snow Walker I (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_c_ingots_froststeel"
     },
     {
@@ -47,14 +47,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/regalium",
       "title": "Regalium",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1795 durability.$(br)$(metal)$(l)Traits:$() Regal Luster I, Brilliant I, Gold Digger I (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in a mod's own dimension.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1799 durability.$(br)$(metal)$(l)Traits:$() Regal Luster I, Brilliant I, Gold Digger I (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_c_gems_regalium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/rogdorium",
       "title": "Rogdorium",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 2088 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Hard I (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): rare ore in a mod's own dimension.$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 2081 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Hard I (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): rare ore in a mod's own dimension.$(br)$(metal)$(l)Full set:$() Bulwark II.",
       "flag": "silentcrossroads_tag_c_ingots_rogdorium"
     },
     {
@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/utherium",
       "title": "Utherium",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2323 durability.$(br)$(metal)$(l)Traits:$() Utheric II, Sharp II, Lustrous II (head); Steadfast I, Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): uncommon ore in a mod's own dimension.$(br)$(metal)$(l)Full set:$() Nightstalker II.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2310 durability.$(br)$(metal)$(l)Traits:$() Utheric II, Sharp II, Lustrous II (head); Steadfast I, Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): uncommon ore in a mod's own dimension.$(br)$(metal)$(l)Full set:$() Nightstalker II.",
       "flag": "silentcrossroads_tag_c_gems_utherium"
     }
   ],

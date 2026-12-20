@@ -30,11 +30,11 @@
       "armor/leggings": 7.0,
       "armor_durability": 119.0,
       "armor_toughness": 16.5,
-      "attack_damage": 17.0,
+      "attack_damage": 16.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 6153.0,
+      "durability": 6123.0,
       "enchantment_value": 14.0,
       "harvest_speed": 24.5,
       "harvest_tier": {
@@ -107,11 +107,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.6
+        "value": 2.5
       },
       "durability": {
         "operation": "ADD",
-        "value": 710.0
+        "value": 706.0
       },
       "harvest_speed": {
         "operation": "ADD",

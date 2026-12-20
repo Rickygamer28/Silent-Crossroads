@@ -239,6 +239,8 @@ public final class BonusData {
                     List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:night_vision", 0, ""), new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:luck", 2, "")))),
             Map.entry("gronckle_iron", new SetBonus(List.of(new Half("dragon", 2)),
                     List.of(new Bonus(Bonus.Kind.REDUCE, 0.3f, 0.0f, 0, "", 0, "fire"), new Bonus(Bonus.Kind.REDUCE, 0.3f, 0.0f, 0, "", 0, "explosion")))),
+            Map.entry("belzium", new SetBonus(List.of(new Half("dragon", 2)),
+                    List.of(new Bonus(Bonus.Kind.REDUCE, 0.3f, 0.0f, 0, "", 0, "fire"), new Bonus(Bonus.Kind.REDUCE, 0.3f, 0.0f, 0, "", 0, "explosion")))),
             Map.entry("terrasteel", new SetBonus(List.of(new Half("verdant", 3)),
                     List.of(new Bonus(Bonus.Kind.REPAIR, 1.0f, 0.0f, 5, "", 0, "")))),
             Map.entry("gaia", new SetBonus(List.of(new Half("verdant", 4)),

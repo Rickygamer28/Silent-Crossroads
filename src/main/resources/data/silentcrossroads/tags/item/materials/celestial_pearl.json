@@ -8,6 +8,10 @@
     {
       "id": "thaumaturgictinkerer:sky_pearl",
       "required": false
+    },
+    {
+      "id": "thaumaturgetinker:sky_pearl",
+      "required": false
     }
   ]
 }

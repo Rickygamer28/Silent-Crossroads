@@ -60,6 +60,12 @@
   "level": 2
  },
  {
+  "id": "belzium",
+  "difficulty": 3.25,
+  "half": "dragon",
+  "level": 2
+ },
+ {
   "id": "terrasteel",
   "difficulty": 3.5,
   "half": "verdant",

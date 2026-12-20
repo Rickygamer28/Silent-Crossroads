@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2002.0,
+      "durability": 1997.0,
       "enchantment_value": 14.0,
       "harvest_speed": 13.5,
       "harvest_tier": {
@@ -42,7 +42,7 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 10.0,
+      "magic_armor": 9.5,
       "magic_damage": 3.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,

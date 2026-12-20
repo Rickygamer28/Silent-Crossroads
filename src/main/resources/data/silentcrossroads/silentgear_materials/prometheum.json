@@ -76,20 +76,20 @@
       ]
     },
     "silentgear:main": {
-      "armor": 38.5,
-      "armor/boots": 6.4,
-      "armor/chestplate": 14.4,
-      "armor/helmet": 6.4,
-      "armor/leggings": 11.2,
+      "armor": 38.0,
+      "armor/boots": 6.3,
+      "armor/chestplate": 14.2,
+      "armor/helmet": 6.3,
+      "armor/leggings": 11.1,
       "armor_durability": 159.0,
       "armor_toughness": 25.5,
-      "attack_damage": 28.5,
+      "attack_damage": 28.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 8948.0,
+      "durability": 8945.0,
       "enchantment_value": 20.0,
-      "harvest_speed": 31.5,
+      "harvest_speed": 31.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",
@@ -144,7 +144,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 1148.0
+        "value": 1146.0
       },
       "harvest_speed": {
         "operation": "ADD",

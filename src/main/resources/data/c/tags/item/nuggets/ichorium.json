@@ -8,6 +8,10 @@
     {
       "id": "thaumaturgictinkerer:ichorium_nugget",
       "required": false
+    },
+    {
+      "id": "thaumaturgetinker:ichor_nugget",
+      "required": false
     }
   ]
 }

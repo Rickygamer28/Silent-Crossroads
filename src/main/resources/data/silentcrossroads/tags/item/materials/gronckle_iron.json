@@ -4,6 +4,10 @@
     {
       "id": "bookofdragons:gronckle_iron",
       "required": false
+    },
+    {
+      "id": "dragonsofberk:gronckle_iron",
+      "required": false
     }
   ]
 }

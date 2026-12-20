@@ -28,13 +28,13 @@
       "armor/chestplate": 13.0,
       "armor/helmet": 6.0,
       "armor/leggings": 7.0,
-      "armor_durability": 115.0,
+      "armor_durability": 114.0,
       "armor_toughness": 16.0,
       "attack_damage": 11.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 6199.0,
+      "durability": 6166.0,
       "enchantment_value": 16.0,
       "harvest_speed": 19.0,
       "harvest_tier": {
@@ -46,7 +46,7 @@
       "magic_damage": 8.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 8.2,
+      "ranged_damage": 8.1,
       "rarity": 45.0,
       "traits": [
         {
@@ -106,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 611.0
+        "value": 608.0
       },
       "harvest_speed": {
         "operation": "ADD",

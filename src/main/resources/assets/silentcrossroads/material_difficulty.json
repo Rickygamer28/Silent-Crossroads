@@ -364,6 +364,12 @@
   "dim": "overworld",
   "src": "boss"
  },
+ "bat_wing": {
+  "band": 2,
+  "d": 2.0,
+  "dim": "overworld",
+  "src": "mob"
+ },
  "bear_fur": {
   "band": 2,
   "d": 2.0,
@@ -380,6 +386,21 @@
   "d": 2.25,
   "dim": "overworld",
   "src": "mob"
+ },
+ "belzium": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "end",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
+ "big_snail_shell": {
+  "band": 2,
+  "d": 2.0,
+  "from": [
+   "material.silentcrossroads.snail_shell"
+  ],
+  "src": "crafted"
  },
  "bismuth_crystal": {
   "band": 3,
@@ -581,6 +602,14 @@
    "material.silentcrossroads.certus_quartz"
   ],
   "src": "alloy"
+ },
+ "canvas": {
+  "band": 1,
+  "d": 1.0,
+  "from": [
+   "material.silentcrossroads.straw"
+  ],
+  "src": "crafted"
  },
  "carbon_fibre": {
   "band": 2,
@@ -1052,6 +1081,12 @@
   "d": 2.25,
   "danger": true,
   "dim": "overworld",
+  "src": "mob"
+ },
+ "deer_antler": {
+  "band": 3,
+  "d": 3.0,
+  "dim": "mod",
   "src": "mob"
  },
  "demon_metal": {
@@ -3126,6 +3161,13 @@
   ],
   "src": "crafted"
  },
+ "phantom_bone": {
+  "band": 3,
+  "boss": "Knight Phantom",
+  "d": 3.75,
+  "dim": "mod",
+  "src": "boss"
+ },
  "phantom_powder": {
   "band": 2,
   "d": 2.0,
@@ -3793,6 +3835,17 @@
   ],
   "src": "alloy"
  },
+ "smokey_quartz": {
+  "band": 2,
+  "d": 2.0,
+  "src": "crafted"
+ },
+ "snail_shell": {
+  "band": 2,
+  "d": 2.0,
+  "dim": "overworld",
+  "src": "mob"
+ },
  "solar_ember": {
   "band": 2,
   "d": 2.625,
@@ -4064,6 +4117,11 @@
   "dim": "nether",
   "rarity": "common",
   "src": "ore"
+ },
+ "straw": {
+  "band": 1,
+  "d": 1.0,
+  "src": "farmed"
  },
  "stymphalian_feather": {
   "band": 2,
@@ -4602,6 +4660,13 @@
   "d": 2.0,
   "dim": "overworld",
   "src": "mob"
+ },
+ "witchcraft_bone": {
+  "band": 3,
+  "boss": "Twilight Lich",
+  "d": 3.0,
+  "dim": "mod",
+  "src": "boss"
  },
  "witherbone": {
   "band": 2,

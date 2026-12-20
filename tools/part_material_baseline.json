@@ -419,6 +419,7 @@
    ]
   }
  },
+ "bat_wing": {},
  "bear_fur": {
   "silentgear:grip": {
    "harvest_speed": [
@@ -495,6 +496,22 @@
    ],
    "durability": [
     40.0,
+    "ADD"
+   ]
+  }
+ },
+ "big_snail_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
     "ADD"
    ]
   }
@@ -666,6 +683,14 @@
    "durability": [
     120.0,
     "ADD"
+   ]
+  }
+ },
+ "canvas": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
    ]
   }
  },
@@ -1226,6 +1251,18 @@
    ],
    "rarity": [
     12.0,
+    "ADD"
+   ]
+  }
+ },
+ "deer_antler": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
     "ADD"
    ]
   }
@@ -3930,6 +3967,22 @@
    ]
   }
  },
+ "phantom_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
  "phantom_powder": {
   "silentgear:coating": {
    "armor_durability": [
@@ -4636,6 +4689,34 @@
    ]
   }
  },
+ "smokey_quartz": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "snail_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ]
+  }
+ },
  "soul_bead": {},
  "soul_crystal": {
   "silentgear:tip": {
@@ -4900,6 +4981,20 @@
    "ranged_damage": [
     0.15,
     "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "straw": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
    ]
   }
  },
@@ -5558,6 +5653,22 @@
   }
  },
  "wilden_wing": {},
+ "witchcraft_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
  "witherbone": {
   "silentgear:rod": {
    "attack_damage": [

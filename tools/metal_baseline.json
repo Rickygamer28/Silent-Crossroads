@@ -339,6 +339,21 @@
   "magic_damage": 4.8,
   "ranged_damage": 3.9
  },
+ "belzium": {
+  "armor": 22.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 8.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 43.0,
+  "armor_toughness": 8.0,
+  "attack_damage": 6.0,
+  "durability": 2000.0,
+  "harvest_speed": 13.0,
+  "magic_armor": 9.0,
+  "magic_damage": 3.6,
+  "ranged_damage": 3.3
+ },
  "bismuth_crystal": {
   "armor": 19.0,
   "armor/boots": 4.0,

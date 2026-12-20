@@ -2,7 +2,7 @@
   "name": "Thaumic Additions",
   "icon": "thaumadditions:textures/item/adaminite_fabric.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 177,
+  "sortnum": 181,
   "pages": [
     {
       "type": "patchouli:text",
@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/adaminite",
       "title": "Adaminite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3548 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Hard IV, Adamant IV (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Mithrillium and Primordial Pearl.$(br)$(metal)$(l)Full set:$() Bulwark IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3537 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Hard IV, Adamant IV (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Mithrillium and Primordial Pearl.$(br)$(metal)$(l)Full set:$() Bulwark IV.",
       "flag": "silentcrossroads_tag_c_ingots_adaminite"
     },
     {
@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/mithminite",
       "title": "Mithminite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 6627 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Mighty III (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Adaminite, Mithrillium and Quicksilver.$(br)$(metal)$(l)Full set:$() Arcane IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 6599 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Mighty III (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Adaminite, Mithrillium and Quicksilver.$(br)$(metal)$(l)Full set:$() Arcane IV.",
       "flag": "silentcrossroads_tag_c_ingots_mithminite"
     },
     {
@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/mithrillium",
       "title": "Mithrillium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1724 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Thaumium, Quicksilver and Amber.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1728 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Thaumium, Quicksilver and Amber.",
       "flag": "silentcrossroads_tag_c_ingots_mithrillium"
     },
     {

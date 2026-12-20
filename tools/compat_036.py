@@ -1,7 +1,9 @@
-"""0.36: Born in Chaos and Aquaculture 2, plus more of Quark, Supplementaries and Vanilla Backport.
+"""0.36: Born in Chaos and Aquaculture 2, plus more of Quark, Supplementaries and Vanilla Backport. 0.37: the
+LOKOpack audit (Farmer's Delight, Miner's, My Nether's and Twilight Delight, Spawn, Thaumaturge Tinkers, Dragons of
+Berk's Belzium) and Antarchy 2.6's Antzilla.
 
-Part materials use the same stat steps as compat_018.py / compat_035.py (by stage). The two new metals (Dark Metal and
-Neptunium) are in group5.py and go through add_metals.py's tier ladder like every other metal. Item ids and colors
+Part materials use the same stat steps as compat_018.py / compat_035.py (by stage). The new metals (Dark Metal,
+Neptunium and Belzium) are in group5.py and go through add_metals.py's tier ladder like every other metal. Item ids and colors
 come from the mods' jars.
 """
 
@@ -92,6 +94,24 @@ P = {
               {"binding": ["organic", "sturdy"], "cord": []}),
     "resin_brick": ("Resin Brick", 0xFFDB5A0B, ["organic", "basic"], ["#c:bricks/resin"], "E",
                     {"coating": ["hard", "sturdy"]}),
+    # ---- LOKOpack audit (0.37): Farmer's Delight and its add-ons, Spawn, Thaumaturge Tinkers
+    "canvas": ("Canvas", 0xFFA67F50, ["cloth", "basic"], ["farmersdelight:canvas"], "E",
+               {"lining": ["flexible"], "binding": ["flexible"]}),
+    "straw": ("Straw", 0xFFB8903F, ["fiber", "basic"], ["farmersdelight:straw"], "E",
+              {"binding": ["flexible"], "cord": []}),
+    "bat_wing": ("Bat Wing", 0xFF372B19, ["organic", "basic"], ["minersdelight:bat_wing"], "E", {"fletching": []}),
+    "deer_antler": ("Deer Antler", 0xFF988D7D, ["organic", "intermediate"], ["twilightdelight:antler"], "E",
+                    {"tip": ["sturdy", "sharp"]}),
+    "phantom_bone": ("Phantom Bone", 0xFF584438, ["organic", "advanced"], ["twilightdelight:phantom_bone"], "L",
+                     {"rod": ["sc:shade", "flexible"]}),
+    "witchcraft_bone": ("Witchcraft Bone", 0xFF806550, ["organic", "advanced"], ["twilightdelight:witchcraft_bone"], "M",
+                        {"rod": ["sc:chant_ward", "sc:lich_bane"]}),
+    "snail_shell": ("Snail Shell", 0xFF583C2D, ["organic", "basic"], ["spawn:snail_shell"], "E",
+                    {"coating": ["sc:shell_up", "hard"]}),
+    "big_snail_shell": ("Big Snail Shell", 0xFF6E4C38, ["organic", "intermediate"], ["spawn:big_snail_shell"], "M",
+                        {"coating": ["sc:shell_up", "bastion"]}),
+    "smokey_quartz": ("Smokey Quartz", 0xFF322F40, ["gem", "intermediate"], ["thaumaturgetinker:dark_quartz"], "M",
+                      {"tip": ["lustrous", "sc:shade"], "setting": ["sc:shade", "lustrous"]}),
     # ---- Antarchy 2.6: Antzilla, the boss summoned in Cavaryn
     "antzilla_scale": ("Antzilla Scale", 0xFF4F7A3A, ["organic", "endgame"], ["antarchy:antzilla_scale"], "X",
                        {"coating": ["sc:radiation_shield", "sc:scaled", "bastion"]}),
@@ -104,12 +124,14 @@ P = {
 }
 
 # items that join materials added before (Aquaculture's own fish bones and fishing line)
-EXTRA_ITEMS = {"fish_bone": ["aquaculture:fish_bones"], "fishing_line": ["aquaculture:fishing_line"]}
+EXTRA_ITEMS = {"fish_bone": ["aquaculture:fish_bones"], "fishing_line": ["aquaculture:fishing_line"],
+               "hogskin": ["mynethersdelight:hoglin_hide"]}  # My Nether's Delight: the same hide, cut from hoglins
 
 # main materials added in group5.py, and their traits
 MAIN_SETS = [
     ("dark_metal", {"main": ["hard", "sturdy", "sc:weakening", "jagged"]}),
     ("neptunium", {"main": ["aquatic", "swift_swim", "sc:tidal", "lustrous"]}),
+    ("belzium", {"main": ["hard", "sturdy", "sc:dragonhide", "fireproof"]}),
 ]
 
 # Silent Gear gear shown upright on Supplementaries pedestals and statues, the Silent Gear arrow in its quiver,

@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/cinnabar",
       "title": "Cinnabar",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 555 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Venom I, Lustrous I (head); Cure Poison I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 556 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Venom I, Lustrous I (head); Cure Poison I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_cinnabar"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/fluorite",
       "title": "Fluorite",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 772 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Fluorescent I (head); Lucid I, Lucky I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 777 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Fluorescent I (head); Lucid I, Lucky I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_fluorite"
     },
     {

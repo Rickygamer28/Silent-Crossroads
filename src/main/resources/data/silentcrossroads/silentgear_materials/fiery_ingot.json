@@ -35,7 +35,7 @@
       "attack_speed/axe": 0.0,
       "charging_value": 1.1,
       "draw_speed": 0.15,
-      "durability": 3868.0,
+      "durability": 3835.0,
       "enchantment_value": 16.0,
       "harvest_speed": 17.5,
       "harvest_tier": {
@@ -44,7 +44,7 @@
         "name": "fiery"
       },
       "magic_armor": 12.5,
-      "magic_damage": 6.0,
+      "magic_damage": 5.5,
       "ranged_damage": 2.8,
       "rarity": 60.0,
       "traits": [

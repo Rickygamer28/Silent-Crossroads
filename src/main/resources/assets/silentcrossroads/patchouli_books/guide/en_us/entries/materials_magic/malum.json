@@ -2,7 +2,7 @@
   "name": "Malum",
   "icon": "malum:textures/item/spirit_shard.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 157,
+  "sortnum": 159,
   "pages": [
     {
       "type": "patchouli:text",
@@ -33,14 +33,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/blazing_quartz",
       "title": "Blazing Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1142 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Lustrous I, Heat-Resistant I (head); Fiery Forge I, Mighty I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1151 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Lustrous I, Heat-Resistant I (head); Fiery Forge I, Mighty I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
       "flag": "silentcrossroads_tag_c_gems_blazing_quartz"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/raw_brilliance",
       "title": "Brilliance",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 693 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I, Experience Mend I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 697 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I, Experience Mend I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_raw_brilliance"
     },
     {
@@ -75,7 +75,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/hallowed_gold",
       "title": "Hallowed Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 751 durability.$(br)$(metal)$(l)Traits:$() Holy II, Brilliant I, Gold Digger I (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 755 durability.$(br)$(metal)$(l)Traits:$() Holy II, Brilliant I, Gold Digger I (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_hallowed_gold"
     },
     {
@@ -89,14 +89,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/malignant_pewter",
       "title": "Malignant Pewter",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3040 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Sturdy II, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Bloodthirst III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3009 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Sturdy II, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Bloodthirst III.",
       "flag": "silentcrossroads_tag_c_ingots_malignant_pewter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/refined_soulstone",
       "title": "Refined Soulstone",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 489 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Weakening I, Holy I (head); Bastion I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 491 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Weakening I, Holy I (head); Bastion I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_refined_soulstone"
     },
     {
@@ -110,7 +110,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/soul_stained_steel",
       "title": "Soul Stained Steel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1670 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Cursed I, Holy II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Refined Soulstone.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1675 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Cursed I, Holy II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Refined Soulstone.",
       "flag": "silentcrossroads_tag_c_ingots_soul_stained_steel"
     },
     {

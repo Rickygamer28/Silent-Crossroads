@@ -2,7 +2,7 @@
   "name": "Time Vortex",
   "icon": "timevortex:textures/item/artron_crystal.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 184,
+  "sortnum": 188,
   "pages": [
     {
       "type": "patchouli:text",
@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/artron_crystal",
       "title": "Artron Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1362 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Chronal I (head); Artron Spark I, Swiftness I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1371 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Chronal I (head); Artron Spark I, Swiftness I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_artron_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/artronic_gold",
       "title": "Artronic Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 718 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Brilliant I, Gold Digger I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 722 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Brilliant I, Gold Digger I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_artronic_gold"
     },
     {

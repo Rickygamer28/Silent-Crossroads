@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "spawn:big_snail_shell",
+      "required": false
+    }
+  ]
+}

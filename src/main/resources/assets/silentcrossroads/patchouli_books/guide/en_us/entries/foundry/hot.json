@@ -2,7 +2,7 @@
   "name": "Hot Metals",
   "icon": "productivemetalworks:textures/block/high_powered_heating_coil_side_off.png",
   "category": "silentcrossroads:foundry",
-  "sortnum": 192,
+  "sortnum": 197,
   "pages": [
     {
       "type": "patchouli:text",

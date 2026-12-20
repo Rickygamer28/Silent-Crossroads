@@ -49,6 +49,7 @@ METALS = {
     "gronckle_iron": ("mob", "overworld", 1, 1.0, "made by tamed Gronckle dragons; also in roost chests"),
     # Born in Chaos
     "dark_metal": ("mob", "overworld", 2, 0.0, "pieces dropped by Born in Chaos mobs"),
+    "belzium": ("ore", ("end", "uncommon"), 1, 0.0, "a small ore in end stone (Dragons of Berk)"),
     # Botania
     "manasteel": ("crafted", 1.0, 1, 0.5, "iron in a mana pool"),
     "elementium": ('crafted', 1.5, 1, 0.5, 'manasteel traded through the elven portal'),
@@ -344,6 +345,7 @@ DANGER = {
 # Place in its own mod (6): each mod's progression, earliest first. A material in a later step is at least a quarter
 # point harder than the hardest material in the step before it.
 MOD_ORDER = {
+    "dragonsofberk": [["gronckle_iron"], ["belzium"]],
     "twilightforest": [["ironwood_ingot", "steeleaf_ingot"], ["naga_scale"], ["fiery_ingot"], ["knightly_ingot"],
                        ["carminite"], ["alpha_yeti_fur"]],
     "undergarden": [["cloggrum"], ["froststeel"], ["utherium", "regalium"], ["forgotten_metal"]],
@@ -373,6 +375,15 @@ for _steps in MOD_ORDER.values():
 # few armor-only hides among them, scored the same way. Their parts are balanced against every material with that
 # part (balance.py part_targets).
 PARTS = {
+    "bat_wing": ('mob', 'overworld', 1, 0.0, 'cut from bats with a knife (Miner\'s Delight)'),
+    "big_snail_shell": ('crafted', 1.0, 1, 0.0, 'made from snail shells (Spawn)'),
+    "canvas": ('crafted', 1.0, 1, 0.0, 'woven from straw (Farmer\'s Delight)'),
+    "deer_antler": ('mob', 'mod', 1, 0.0, 'cut from Twilight Forest deer with a knife (Twilight Delight)'),
+    "phantom_bone": ('boss', ('mod', 2, 'Knight Phantom'), 1, 0.0, 'from the Knight Phantoms (Twilight Delight)'),
+    "smokey_quartz": ('crafted', 1.5, 1, 0.5, 'quartz and coal, after research (Thaumaturge Tinkers)'),
+    "snail_shell": ('mob', 'overworld', 1, 0.0, 'left by Spawn\'s snails'),
+    "straw": ('farmed', 1.0, 1, 0.0, 'cut from grass and crops with a knife (Farmer\'s Delight)'),
+    "witchcraft_bone": ('boss', ('mod', 1, 'Twilight Lich'), 1, 0.0, 'from the Twilight Lich (Twilight Delight)'),
     "antzilla_pincer": ('boss', ('mod', 3, 'Antzilla'), 1, 0.0, 'dropped by Antzilla, summoned in Cavaryn with uranium blocks and a Fission Heart (Antarchy)'),
     "antzilla_scale": ('boss', ('mod', 3, 'Antzilla'), 1, 0.0, 'dropped by Antzilla, summoned in Cavaryn with uranium blocks and a Fission Heart (Antarchy)'),
     "fission_heart": ('boss', ('mod', 3, 'Antzilla'), 1, 0.25, 'a 1 in 4 drop from Antzilla, and what summons it again (Antarchy)'),
@@ -733,6 +744,8 @@ PARTS = {
     "zeith_fur": ('crafted', 2.25, 1, 0.5, 'white wool, amber and lapis on the infusion altar, after research (Thaumic Additions)'),
 }
 FROM.update({
+    "big_snail_shell": ['snail_shell'],
+    "canvas": ['straw'],
     "crystallized_blood": ['rotten_flesh'],
     "photovoltaic_cell": ['basic_photovoltaic_cell'],
     "elite_photovoltaic_cell": ['photovoltaic_cell'],

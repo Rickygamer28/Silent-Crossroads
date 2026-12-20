@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/allthemodium",
       "title": "Allthemodium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 5932 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Brilliant I (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): rare ore in a mod's own dimension (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Bulwark III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 5922 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Brilliant I (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): rare ore in a mod's own dimension (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Bulwark III.",
       "flag": "silentcrossroads_tag_c_ingots_allthemodium"
     },
     {
@@ -47,14 +47,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/vibranium",
       "title": "Vibranium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 6222 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): rare ore in the Nether, after Allthemodium.$(br)$(metal)$(l)Full set:$() Warborn III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 6215 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): rare ore in the Nether, after Allthemodium.$(br)$(metal)$(l)Full set:$() Warborn III.",
       "flag": "silentcrossroads_tag_c_ingots_vibranium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/vibranium_allthemodium_alloy",
       "title": "Vibranium-Allthemodium Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 6222 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Vibranium and Allthemodium.$(br)$(metal)$(l)Full set:$() Bulwark III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 6215 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Vibranium and Allthemodium.$(br)$(metal)$(l)Full set:$() Bulwark III.",
       "flag": "silentcrossroads_tag_c_ingots_vibranium_allthemodium_alloy"
     }
   ],
