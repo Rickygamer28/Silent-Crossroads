@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/chrome",
       "title": "Chrome",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 643 durability.$(br)$(metal)$(l)Traits:$() Hard I, Lustrous I, Sturdy I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 855 durability.$(br)$(metal)$(l)Traits:$() Hard I, Lustrous I, Sturdy I (head).",
       "flag": "silentcrossroads_tag_c_ingots_chrome"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/nichrome",
       "title": "Nichrome",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 650 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant I, Flame Ward I, Malleable I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 898 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant I, Flame Ward I, Malleable I (head).",
       "flag": "silentcrossroads_tag_c_ingots_nichrome"
     }
   ],

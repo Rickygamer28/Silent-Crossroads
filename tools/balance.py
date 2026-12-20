@@ -47,68 +47,102 @@ def limit_parts():
 
 
 # ---------------------------------------------------------------- effort and reward
-# A metal's stage (early, mid, late, endgame) says how hard it is to get. Some late and endgame metals had head stats far under
-# the others at their stage: boss drops and late-progression metals at a third of their stage's durability. Each head
-# stat below its floor is lifted to it; stats above it stay, so a metal keeps what it's good at. The floor is a
-# quantile of that stat among all metals of the stage: the 35th percentile, or the median for boss and progression
-# metals (HARD_MODS) at the late and endgame stages. Traits, tiers and the rest are untouched. Lifted values sit at
-# the floor, which doesn't move the floor, so running this again changes nothing.
+# How strong a mod metal's head should be follows how hard it is to get (tools/metal_difficulty.py: source, ore
+# rarity, boss tier, recipe depth), how much its traits already give, and what it's good at:
+#   target percentile = 0.10 + 0.20 x (difficulty - 1)        (1: 10th percentile of all metals ... 5: 90th)
+#                       - 0.01 x (trait value - median), within +-0.08   (strong traits need less from stats)
+#   per stat: + half the gap between that stat's percentile and the metal's average one (keeps its profile:
+#             its best stats stay above its weakest)
+# Each head stat below its target value (that percentile among all metals, alloys included) is raised to it; no stat
+# is lowered. Everything is worked out from the stats before balancing (tools/metal_baseline.json), so running this
+# again gives the same result. After changing a material's own stats, run with --rebaseline.
 STAGES = ("basic", "intermediate", "advanced", "endgame")
 FLOOR_STATS = ("durability", "armor_durability", "attack_damage", "magic_damage", "harvest_speed", "armor",
                "armor_toughness", "magic_armor", "ranged_damage")
-FLOOR, HARD_FLOOR = 0.35, 0.5
-HARD_MODS = {"cataclysm", "draconicevolution", "botania", "irons_spellbooks", "undergarden", "voidinspire",
-             "twilightforest", "aether", "deeperdarker", "alexscaves", "timevortex", "bosses_of_mass_destruction",
-             "mowziesmobs", "iceandfire", "born_in_chaos_v1", "malum", "forbidden_arcanus", "allthemodium",
-             "bookofdragons", "eidolon_repraised", "occultism", "embers", "enderio", "mekanism", "evilcraft"}
+BASELINE = os.path.join(HERE, "metal_baseline.json")
 
 
 def quantile(values, q):
-    """The value at that rank (no interpolation: lifting lower values up to it leaves it where it is)."""
+    """The value at that rank (no interpolation)."""
     values = sorted(values)
-    return values[int((len(values) - 1) * q)] if values else 0.0
+    return values[int((len(values) - 1) * max(0.0, min(1.0, q)))] if values else 0.0
 
 
-def stage_floors():
-    index = json.load(open(os.path.join(HERE, "material_index.json")))
-    metals = []
+def rank(values, v):
+    """Where v sits among values, 0..1."""
+    if not values:
+        return 0.5
+    below = sum(1 for x in values if x < v)
+    equal = sum(1 for x in values if x == v)
+    return (below + 0.5 * equal) / len(values)
+
+
+def head_metals():
+    out = {}
     for f in sorted(glob.glob(os.path.join(MATS, "*.json"))):
         mat = json.load(open(f))
         cats = mat.get("crafting", {}).get("categories", [])
         main = mat.get("properties", {}).get("silentgear:main", {})
-        stage = next((c for c in STAGES if c in cats), None)
-        if "metal" in cats and stage and isinstance(main.get("durability"), (int, float)) and main["durability"] > 0:
-            metals.append((f, mat, stage))
+        if "metal" in cats and isinstance(main.get("durability"), (int, float)) and main["durability"] > 0:
+            out[os.path.basename(f)[:-5]] = (f, mat)
+    return out
+
+
+def difficulty_targets(rebaseline=False):
+    import sys
+    sys.path.insert(0, HERE)
+    import metal_difficulty as md
+    metals = head_metals()
+    base = {} if rebaseline or not os.path.exists(BASELINE) else json.load(open(BASELINE))
+    for mid in md.METALS:
+        if mid in metals and mid not in base:
+            main = metals[mid][1]["properties"]["silentgear:main"]
+            base[mid] = {k: v for k, v in main.items() if isinstance(v, (int, float)) and (k in FLOOR_STATS or k.startswith("armor/"))}
+    with open(BASELINE, "w") as out:
+        json.dump(base, out, indent=1, sort_keys=True)
+        out.write("\n")
+
+    def before(mid, stat):
+        main = metals[mid][1]["properties"]["silentgear:main"]
+        return base.get(mid, {}).get(stat, main.get(stat, 0)) if mid in base else main.get(stat, 0)
+    population = {s: [before(mid, s) for mid in metals if isinstance(before(mid, s), (int, float))] for s in FLOOR_STATS}
+    values = {mid: md.trait_value(m["properties"]["silentgear:main"].get("traits", [])) for mid, (_, m) in metals.items()
+              if mid in md.METALS}
+    median_traits = quantile(list(values.values()), 0.5)
     changed = []
-    for stage in ("advanced", "endgame"):  # the stages where getting a metal takes real effort
-        group = [(f, m) for f, m, st in metals if st == stage]
-        stats = {s: [m["properties"]["silentgear:main"].get(s, 0) for _, m in group] for s in FLOOR_STATS}
-        for f, mat in group:
-            mid = os.path.basename(f)[:-5]
-            if mid not in index:
-                continue  # alloys: their stats come from their metals
-            hard = stage in ("advanced", "endgame") and index[mid]["mod"] in HARD_MODS
-            q = HARD_FLOOR if hard else FLOOR
-            main = mat["properties"]["silentgear:main"]
-            lifted = []
-            for s in FLOOR_STATS:
-                old = main.get(s)
-                if not isinstance(old, (int, float)):
-                    continue
-                floor = quantile(stats[s], q)
-                if old < floor:
-                    main[s] = float(floor)
-                    lifted.append((s, old, floor))
-                    if s == "armor":  # the per-slot armor values follow the total
-                        for slot in ("helmet", "chestplate", "leggings", "boots"):
-                            key = f"armor/{slot}"
-                            if isinstance(main.get(key), (int, float)) and old:
-                                main[key] = round(main[key] * floor / old, 1)
-            if lifted:
-                with open(f, "w") as out:
-                    json.dump(mat, out, indent=2, sort_keys=True)
-                    out.write("\n")
-                changed.append((mid, stage, index[mid]["mod"], hard, lifted))
+    for mid, (f, mat) in metals.items():
+        d = md.difficulty(mid)
+        if d is None:
+            continue  # alloys: their stats come from their metals
+        main = mat["properties"]["silentgear:main"]
+        pct = 0.10 + 0.20 * (d - 1) - max(-0.08, min(0.08, 0.01 * (values[mid] - median_traits)))
+        ranks = {s: rank(population[s], before(mid, s)) for s in FLOOR_STATS if isinstance(before(mid, s), (int, float))}
+        mean_rank = sum(ranks.values()) / len(ranks) if ranks else 0.5
+        lifted, dirty = [], False
+        for s, r in ranks.items():
+            old = before(mid, s)
+            target = quantile(population[s], pct + 0.5 * (r - mean_rank))
+            new = round(max(old, target), 1) if s != "durability" and s != "armor_durability" else round(max(old, target))
+            if main.get(s) != new:
+                main[s] = float(new)
+                dirty = True
+            if new > old:
+                lifted.append((s, old, new))
+        # per-slot armor follows the total
+        if "armor" in ranks and before(mid, "armor"):
+            for slot in ("helmet", "chestplate", "leggings", "boots"):
+                key = f"armor/{slot}"
+                if key in base.get(mid, {}):
+                    v = round(base[mid][key] * main["armor"] / before(mid, "armor"), 1)
+                    if main.get(key) != v:
+                        main[key] = v
+                        dirty = True
+        if dirty:
+            with open(f, "w") as out:
+                json.dump(mat, out, indent=2, sort_keys=True)
+                out.write("\n")
+        if lifted:
+            changed.append((mid, round(d, 2), round(values[mid], 1), round(pct, 2), lifted))
     return changed
 
 
@@ -117,18 +151,8 @@ if __name__ == "__main__":
     for row in limit_parts():
         if "--report" in sys.argv:
             print("limited %s %s %s: %s -> %s" % row)
-    # repeat until nothing moves (lifting hard metals to the median can raise the 35th percentile once more), so
-    # running the tool again changes nothing
-    total = {}
-    while True:
-        rows = stage_floors()
-        if not rows:
-            break
-        for mid, stage, mod, hard, lifted in rows:
-            entry = total.setdefault(mid, (stage, mod, hard, {}))
-            for stat, old, new in lifted:
-                entry[3][stat] = (entry[3].get(stat, (old, new))[0], new)
+    rows = difficulty_targets(rebaseline="--rebaseline" in sys.argv)
     if "--report" in sys.argv:
-        for mid, (stage, mod, hard, stats) in sorted(total.items(), key=lambda x: (STAGES.index(x[1][0]), x[0])):
-            print("lifted %s (%s, %s%s): %s" % (mid, stage, mod, ", hard" if hard else "",
-                                                ", ".join("%s %g -> %g" % (k, a, b) for k, (a, b) in stats.items())))
+        for mid, d, tv, pct, lifted in sorted(rows, key=lambda r: -r[1]):
+            print("raised %s (difficulty %s, traits %s, target %d%%): %s" % (
+                mid, d, tv, round(pct * 100), ", ".join("%s %g -> %g" % x for x in lifted)))

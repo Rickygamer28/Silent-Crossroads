@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/adaminite",
       "title": "Adaminite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7500 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Hard IV, Adamant IV (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3594 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Hard IV, Adamant IV (head).",
       "flag": "silentcrossroads_tag_c_ingots_adaminite"
     },
     {
@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/mithminite",
       "title": "Mithminite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7500 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Mighty III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8100 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Mighty III (head).",
       "flag": "silentcrossroads_tag_c_ingots_mithminite"
     },
     {
@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/mithrillium",
       "title": "Mithrillium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Lustrous II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2486 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Lustrous II (head).",
       "flag": "silentcrossroads_tag_c_ingots_mithrillium"
     },
     {

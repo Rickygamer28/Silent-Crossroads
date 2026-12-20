@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ichorium",
       "title": "Ichorium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7500 durability.$(br)$(metal)$(l)Traits:$() Ichor Flow III, Mighty III, Renew III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Ichor Flow III, Mighty III, Renew III (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ichorium"
     }
   ],

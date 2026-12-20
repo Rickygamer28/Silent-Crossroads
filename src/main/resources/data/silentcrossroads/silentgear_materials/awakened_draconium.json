@@ -110,8 +110,8 @@
         "level_hint": "5",
         "name": "allthemodium"
       },
-      "magic_armor": 13.0,
-      "magic_damage": 9.6,
+      "magic_armor": 14.0,
+      "magic_damage": 10.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 6.3,

@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/energized_steel",
       "title": "Energized Steel",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 611 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Sturdy I, Jagged I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 682 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Sturdy I, Jagged I (head).",
       "flag": "silentcrossroads_tag_c_ingots_energized_steel"
     },
     {

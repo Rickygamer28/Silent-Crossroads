@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/arcane_gold",
       "title": "Arcane Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 348 durability.$(br)$(metal)$(l)Traits:$() Holy I, Brilliant I, Gold Digger I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Holy I, Brilliant I, Gold Digger I (head).",
       "flag": "silentcrossroads_tag_c_ingots_arcane_gold"
     },
     {
@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/pewter",
       "title": "Pewter",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Holy I, Malleable I, Chant Ward I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 525 durability.$(br)$(metal)$(l)Traits:$() Holy I, Malleable I, Chant Ward I (head).",
       "flag": "silentcrossroads_tag_c_ingots_pewter"
     },
     {

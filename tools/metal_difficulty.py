@@ -1,0 +1,239 @@
+"""How hard each mod metal is to get, from four things, and how much its traits are worth. balance.py uses both.
+
+1. Source: where it comes from (ore, mob drop, structure chest, boss drop, fishing, farming, or crafted).
+2. Ore rarity: for ores, how common they are and in which dimension.
+3. Boss tier: for boss drops, how tough the boss is (1 mini-boss, 2 boss, 3 late boss, 4 final boss).
+4. Recipe depth: how many crafting or processing steps it takes from the raw source to the ingot.
+
+Read from the mods' jars (recipes, loot tables, ore generation: /home/claude/scripts/metal_analyze.py) and checked by
+hand; entries marked "estimate" had no clear source in the data and follow the metal's stage. A "gate" adds for a
+progression lock the four don't show (a magic system to set up first, tools of the tier before, a ritual).
+
+  difficulty = source base + 0.25 per step past the first (at most +1) + gate, clamped to 1..5
+  source base: ore common 1, uncommon 1.5, rare 2, plus 0.5 in the Nether and 1 in the End or another dimension;
+               mob 2, chest 2.5 (plus the dimension), fishing 2.5; boss tier 1 3, 2 3.75, 3 4.5, 4 5;
+               crafted, farmed or machine-made: the difficulty of its hardest ingredient
+"""
+
+DIM = {"overworld": 0.0, "nether": 0.5, "end": 1.0, "mod": 1.0}
+ORE = {"common": 1.0, "uncommon": 1.5, "rare": 2.0}
+BOSS = {1: 3.0, 2: 3.75, 3: 4.5, 4: 5.0}
+
+# id: (source, details, depth, gate, note)
+#   ore: (dimension, rarity)   mob / chest: dimension   boss: (dimension, tier, boss)
+#   crafted / farmed / machine: hardest ingredient's difficulty   fishing: None
+METALS = {
+    # Aether
+    "gravitite": ("ore", ("mod", "uncommon"), 2, 0.0, "Aether ore, enchanted before smelting"),
+    # Allthemodium
+    "allthemodium": ("ore", ("mod", "rare"), 1, 0.0, "deep ore in the Mining dimension and the deep dark"),
+    "vibranium": ("ore", ("nether", "rare"), 1, 1.0, "Nether ore, needs Allthemodium tools"),
+    "unobtainium": ("ore", ("end", "rare"), 1, 1.5, "End ore, needs Vibranium tools"),
+    "unobtainium_allthemodium_alloy": ("crafted", 4.5, 2, 0.0, "two ATM metals and a Piglich heart"),
+    "unobtainium_vibranium_alloy": ("crafted", 4.5, 2, 0.0, "two ATM metals and a Piglich heart"),
+    "vibranium_allthemodium_alloy": ("crafted", 3.5, 2, 0.0, "two ATM metals and a Piglich heart"),
+    # All The Ores
+    "iridium": ("ore", ("overworld", "rare"), 1, 0.0, "rare deep ore"),
+    # Aquaculture
+    "neptunium": ("fishing", None, 1, 0.0, "rare fishing loot (Neptune's Bounty)"),
+    # Astral Sorcery
+    "starmetal": ("crafted", 1.0, 2, 0.5, "iron changed by starlight"),
+    # Avaritia
+    "crystal_matrix": ("crafted", 4.5, 2, 0.0, "nether stars and diamond lattice on the extreme table"),
+    "neutronium": ("machine", 4.0, 2, 0.0, "neutron collector, very slow"),
+    "infinity": ("crafted", 5.0, 3, 0.0, "infinity catalyst, crystal matrix and neutronium"),
+    # Book of Dragons
+    "gronckle_iron": ("mob", "overworld", 1, 1.0, "made by tamed Gronckle dragons; also in roost chests"),
+    # Born in Chaos
+    "dark_metal": ("mob", "overworld", 2, 0.0, "pieces dropped by Born in Chaos mobs"),
+    # Botania
+    "manasteel": ("crafted", 1.0, 1, 0.5, "iron in a mana pool"),
+    "elementium": ("crafted", 1.5, 2, 0.5, "manasteel traded through the elven portal"),
+    "terrasteel": ("crafted", 2.0, 3, 1.0, "manasteel, mana pearl and mana diamond on the Terrestrial Agglomeration Plate"),
+    "gaia": ("boss", ("overworld", 3, "Gaia Guardian"), 1, 0.0, "terrasteel and Gaia Guardian life essence"),
+    # Buddycards
+    "buddysteel": ("crafted", 1.5, 1, 0.5, "iron, lapis and cards, charged"),
+    "charged_buddysteel": ("crafted", 2.0, 2, 0.5, "buddysteel charged with luminis and zylex"),
+    "perfect_buddysteel": ("crafted", 2.5, 3, 0.5, "with crimson luminis and void zylex"),
+    "true_perfect_buddysteel": ("crafted", 2.75, 4, 0.5, "the last buddysteel charge"),
+    # Cataclysm
+    "ancient_metal": ("boss", ("overworld", 1, "Kobolediator, Wadjet"), 1, 0.0, "dropped in the Cursed Pyramid and Sunken City"),
+    "black_steel": ("boss", ("overworld", 1, "Aptrgangr"), 1, 0.0, "dropped by Aptrgangr; also in Frosted Prison chests"),
+    "cursium": ("boss", ("overworld", 3, "Maledictus"), 1, 0.0, "dropped by Maledictus"),
+    "enderite": ("boss", ("end", 2, "Ender Guardian"), 1, 0.0, "estimate: from the Ender Guardian's Ruined Citadel"),
+    # Companions
+    "relic_gold": ("chest", "overworld", 1, 0.0, "estimate: no clear source in the data"),
+    # Create
+    "andesite_alloy": ("crafted", 1.0, 1, 0.0, "andesite and iron or zinc nuggets"),
+    # Draconic Evolution
+    "draconium": ("ore", ("end", "uncommon"), 1, 0.0, "End ore (rare in the Overworld)"),
+    "awakened_draconium": ("boss", ("end", 3, "Ender Dragon"), 2, 0.5, "draconium fused with a dragon heart"),
+    # Eidolon
+    "arcane_gold": ("crafted", 2.0, 1, 0.5, "gold, redstone and soul shards in the crucible"),
+    "pewter": ("crafted", 1.0, 1, 0.0, "lead and iron alloy"),
+    # Embers
+    "dawnstone": ("crafted", 1.0, 2, 0.5, "molten copper and gold in the mixer"),
+    "dwarven_mithril": ("crafted", 1.5, 2, 1.0, "Embers alchemy"),
+    # Ender IO
+    "conductive_alloy": ("crafted", 1.0, 1, 0.5, "copper and iron in the alloy smelter"),
+    "dark_steel": ("crafted", 1.5, 2, 0.5, "steel and obsidian"),
+    "end_steel": ("crafted", 2.25, 3, 0.5, "end stone, dark steel and obsidian"),
+    "energetic_alloy": ("crafted", 1.5, 2, 0.5, "electrum and conductive alloy"),
+    "pulsating_alloy": ("crafted", 1.5, 1, 0.5, "iron and ender pearls"),
+    "soularium": ("crafted", 1.5, 1, 0.5, "gold and soul sand"),
+    "vibrant_alloy": ("crafted", 2.25, 3, 0.5, "energetic alloy and ender pearls"),
+    # Excessive Utilities
+    "bedrockium": ("crafted", 2.0, 4, 0.0, "diamond blocks and many layers of compressed cobblestone"),
+    "demon_metal": ("crafted", 1.5, 1, 0.0, "gold changed in the Nether"),
+    "enchanted_metal": ("crafted", 1.0, 1, 0.5, "gold and lapis in the enchanter"),
+    "evil_infused_iron": ("boss", ("nether", 2, "Wither (nether star)"), 1, 0.0, "iron and a nether star in the enchanter; withers are easy to farm later on"),
+    "unstable_ingot": ("crafted", 2.0, 2, 0.5, "diamond, iron and an activated division sigil"),
+    # Forbidden Arcanus
+    "deorum": ("crafted", 2.0, 2, 0.5, "gold, arcane crystal dust and mundabitur dust"),
+    "obsidiansteel": ("crafted", 2.0, 2, 0.5, "obsidian, iron and an artisan relic in the clibano"),
+    # Gobber
+    "gobber": ("ore", ("overworld", "uncommon"), 1, 0.0, "gobber ore"),
+    "gobber_nether": ("crafted", 2.5, 2, 0.0, "nether gobber and netherite scrap"),
+    "gobber_end": ("crafted", 3.0, 3, 0.0, "end gobber, nether gobber ingot and chorus"),
+    # Ice and Fire
+    "dragonsteel_fire": ("boss", ("overworld", 3, "fire dragon"), 2, 0.0, "iron and dragon blood in the dragon forge"),
+    "dragonsteel_ice": ("boss", ("overworld", 3, "ice dragon"), 2, 0.0, "iron and dragon blood in the dragon forge"),
+    "dragonsteel_lightning": ("boss", ("overworld", 3, "lightning dragon"), 2, 0.0, "iron and dragon blood in the dragon forge"),
+    "ghost_ingot": ("mob", "overworld", 1, 1.0, "dropped by ghosts in graveyards"),
+    # Immersive Mechanical / Immersive Engineering
+    "chrome": ("ore", ("overworld", "uncommon"), 1, 0.0, "estimate"),
+    "nichrome": ("crafted", 1.5, 1, 0.0, "chrome and nickel"),
+    "constantan": ("crafted", 1.0, 1, 0.0, "copper and nickel"),
+    "hop_graphite": ("crafted", 1.0, 3, 0.5, "coke pressed into high-order graphite"),
+    # Industrial Foregoing
+    "pink_slime": ("machine", 2.0, 2, 1.0, "pink slime from a mob farm, in the dissolution chamber"),
+    # Iron's Spellbooks
+    "arcane_ingot": ("boss", ("overworld", 1, "Dead King"), 1, 0.0, "Dead King's vault"),
+    "mithril": ("ore", ("overworld", "uncommon"), 1, 0.25, "deep ore"),
+    "pyrium": ("chest", "nether", 1, 0.5, "Nether citadel vault"),
+    # Just Dire Things
+    "ferricore": ("crafted", 1.0, 2, 0.0, "iron blocks and goo"),
+    "blazegold": ("crafted", 1.5, 2, 0.0, "gold blocks and tier 2 goo"),
+    "eclipse_alloy": ("crafted", 3.0, 3, 0.5, "netherite blocks and tier 4 goo"),
+    # Malum
+    "hallowed_gold": ("crafted", 1.5, 1, 0.5, "gold and spirits in spirit infusion"),
+    "soul_stained_steel": ("crafted", 2.0, 2, 0.5, "iron, refined soulstone and spirits"),
+    "malignant_pewter": ("crafted", 2.5, 2, 1.0, "netherite scrap, null slate and malignant lead"),
+    # Mystical Agriculture / Agradditions
+    "inferium": ("farmed", 1.0, 1, 0.0, "essence farming, tier 1"),
+    "prudentium": ("farmed", 1.5, 1, 0.0, "essence farming, tier 2"),
+    "tertium": ("farmed", 2.0, 1, 0.0, "essence farming, tier 3"),
+    "imperium": ("farmed", 2.5, 1, 0.0, "essence farming, tier 4"),
+    "supremium": ("farmed", 3.0, 1, 0.0, "essence farming, tier 5"),
+    "awakened_supremium": ("farmed", 3.5, 2, 0.5, "supremium awakened at the altar"),
+    "insanium": ("farmed", 4.0, 2, 0.0, "essence farming, tier 6"),
+    "soulium": ("farmed", 1.5, 1, 0.0, "soul dust from mobs"),
+    "prosperity": ("ore", ("overworld", "common"), 1, 0.0, "prosperity ore"),
+    # Occultism
+    "iesnium": ("ore", ("nether", "rare"), 1, 0.5, "hidden Nether ore, needs otherworld sight"),
+    # Oritech
+    "adamant": ("crafted", 2.0, 1, 0.5, "nickel and diamond in the foundry"),
+    "energite": ("crafted", 2.0, 2, 0.5, "nickel and fluxite"),
+    "duratium": ("crafted", 3.0, 2, 0.5, "platinum and netherite"),
+    "prometheum": ("crafted", 4.0, 4, 1.0, "the atomic forge: overcharged crystals and a heisenberg compensator"),
+    # Powah
+    "energized_steel": ("crafted", 1.0, 1, 0.5, "iron and gold in the energizing orb"),
+    # ProjectE / ProjectExpansion
+    "dark_matter": ("crafted", 3.0, 3, 0.5, "aeternalis fuel and diamond blocks"),
+    "red_matter": ("crafted", 4.0, 4, 0.5, "aeternalis fuel and dark matter"),
+    "magenta_matter": ("crafted", 4.5, 5, 0.5, "the ProjectExpansion matter ladder"),
+    "pink_matter": ("crafted", 4.5, 6, 0.5, "the ProjectExpansion matter ladder"),
+    "purple_matter": ("crafted", 4.75, 7, 0.5, "the ProjectExpansion matter ladder"),
+    "violet_matter": ("crafted", 4.75, 8, 0.5, "the ProjectExpansion matter ladder"),
+    "blue_matter": ("crafted", 4.75, 9, 0.5, "the ProjectExpansion matter ladder"),
+    "cyan_matter": ("crafted", 5.0, 9, 0.5, "the ProjectExpansion matter ladder"),
+    "green_matter": ("crafted", 5.0, 9, 0.5, "the ProjectExpansion matter ladder"),
+    "lime_matter": ("crafted", 5.0, 9, 0.5, "the ProjectExpansion matter ladder"),
+    "yellow_matter": ("crafted", 5.0, 9, 0.5, "the ProjectExpansion matter ladder"),
+    "orange_matter": ("crafted", 5.0, 9, 0.5, "the ProjectExpansion matter ladder"),
+    "white_matter": ("crafted", 5.0, 9, 0.5, "the ProjectExpansion matter ladder"),
+    "fading_matter": ("crafted", 5.0, 9, 0.5, "the ProjectExpansion matter ladder"),
+    "ianthium": ("ore", ("overworld", "common"), 1, 0.0, "common ore"),
+    # Refined Storage
+    "quartz_enriched_copper": ("crafted", 1.0, 1, 0.0, "copper and quartz"),
+    "quartz_enriched_iron": ("crafted", 1.0, 1, 0.0, "iron and quartz"),
+    # Thaumaturge and add-ons
+    "thaumium": ("crafted", 1.0, 1, 0.5, "iron and aspects in the crucible"),
+    "void_metal": ("crafted", 3.0, 2, 1.0, "void seeds and eldritch aspects"),
+    "mithrillium": ("crafted", 2.5, 2, 0.75, "estimate: Thaumic Additions infusion"),
+    "adaminite": ("crafted", 3.5, 3, 0.5, "estimate: Thaumic Additions infusion"),
+    "mithminite": ("crafted", 4.0, 4, 0.5, "estimate: mithrillium and adaminite"),
+    "ichorium": ("crafted", 3.5, 3, 0.5, "estimate: ichor (Thaumaturge Tinkerer)"),
+    "crimson_metal": ("chest", "overworld", 1, 0.5, "estimate: Crimson Cult loot"),
+    "fibric": ("crafted", 2.5, 2, 0.5, "infusion with void metal and taint fibre"),
+    "rifting": ("crafted", 2.5, 2, 0.5, "crucible with void metal"),
+    "salis": ("crafted", 1.5, 1, 0.5, "estimate: salis mundus"),
+    # Time Vortex
+    "artronic_gold": ("crafted", 1.0, 1, 0.5, "gold, redstone and glowstone in the mixer"),
+    "zeiton": ("ore", ("overworld", "rare"), 1, 0.0, "rare ore"),
+    "zeiton_steel": ("crafted", 2.0, 2, 0.0, "zeiton, iron and coal"),
+    "dwarf_star_alloy": ("ore", ("mod", "rare"), 1, 0.5, "estimate: rare ore"),
+    # Twilight Forest
+    "ironwood_ingot": ("crafted", 2.0, 1, 0.0, "liveroot, raw iron and gold"),
+    "steeleaf_ingot": ("mob", "mod", 1, 0.0, "steeleaf from Twilight Forest leaves and mobs"),
+    "knightly_ingot": ("boss", ("mod", 1, "Knight Phantoms"), 2, 0.0, "armor shards from the Knight Phantoms' stronghold"),
+    "fiery_ingot": ("boss", ("mod", 2, "Hydra"), 1, 0.0, "fiery blood from the Hydra and iron"),
+    "wrought_iron": ("crafted", 2.0, 1, 0.0, "estimate"),
+    # Undergarden
+    "cloggrum": ("ore", ("mod", "common"), 1, 0.0, "common Undergarden ore"),
+    "froststeel": ("ore", ("mod", "uncommon"), 1, 0.0, "Undergarden ore in shiverstone"),
+    "rogdorium": ("ore", ("mod", "rare"), 1, 0.0, "rare Undergarden ore"),
+    "forgotten_metal": ("boss", ("mod", 2, "Forgotten Guardian"), 1, 0.0, "nuggets from the Forgotten Guardian in the catacombs"),
+    # Void Inspire (no clear sources in the data: from the stage)
+    "silverleaf": ("ore", ("overworld", "uncommon"), 1, 0.0, "estimate"),
+    "arcane_silver": ("ore", ("overworld", "uncommon"), 1, 0.25, "estimate"),
+    "crimson_alloy": ("crafted", 2.5, 2, 0.5, "estimate"),
+    "dream_metal": ("crafted", 2.5, 2, 0.5, "estimate"),
+    "charged_void_metal": ("crafted", 3.5, 2, 0.5, "estimate"),
+}
+
+
+def difficulty(mid):
+    """1..5, or None for a metal not listed."""
+    entry = METALS.get(mid)
+    if entry is None:
+        return None
+    source, detail, depth, gate, _note = entry
+    if source == "ore":
+        base = ORE[detail[1]] + DIM[detail[0]]
+    elif source in ("mob", "chest"):
+        base = (2.0 if source == "mob" else 2.5) + DIM[detail]
+    elif source == "boss":
+        base = BOSS[detail[1]]
+    elif source == "fishing":
+        base = 2.5
+    else:  # crafted, farmed, machine: its hardest ingredient
+        base = detail
+    return max(1.0, min(5.0, base + min(1.0, 0.25 * max(0, depth - 1)) + gate))
+
+
+# ---------------------------------------------------------------- trait value
+# What one level of a head trait is worth, roughly in "a stat a bit better" units. Silent Gear's traits by what they
+# do; every trait not listed (most of this mod's own special traits) counts 1.5 a level. Bad traits count against.
+TRAIT_VALUE = {
+    "unbreakable": 3.0, "soulbound": 1.5, "matter_mastery": 1.5, "fortunate": 1.5, "renew": 1.5,
+    "magnetic": 1.0, "lucky": 1.0, "gold_digger": 1.0, "crushing": 1.0, "void_ward": 1.0, "bastion": 1.0,
+    "second_wind": 1.0, "adamant": 1.0, "jagged": 1.0, "mighty": 1.0, "hard": 1.0, "sturdy": 1.0, "accelerate": 1.0,
+    "holy": 1.0, "fiery": 1.0, "ancient": 1.0, "chilled": 1.0, "overreach": 1.0, "mana_mend": 1.0, "magmatic": 1.0,
+    "withering": 1.0, "reach": 1.0, "bountiful_harvest": 1.0, "steadfast": 1.0, "experience_mend": 1.0,
+    "emc_condensing": 1.0, "weakening": 1.0, "lucky_strike": 1.0,
+    "malleable": 0.5, "lustrous": 0.5, "light": 0.5, "brilliant": 0.5, "organic": 0.5, "flexible": 0.5,
+    "replant": 0.5, "essence_harvest": 0.5, "refractive": 0.5, "moonwalker": 0.5, "bonded": 0.5, "knockback": 0.5,
+    "silver_bane": 0.5, "conductive": 0.5, "kitty_vision": 0.5, "swift_swim": 0.5, "flame_ward": 0.5,
+    "heat_resistant": 0.5, "snow_walker": 0.3, "polished": 0.5,
+    "cursed": -1.0, "heavy": -1.0, "brittle": -1.0, "crude": -0.5,
+}
+
+
+def trait_value(traits):
+    """traits: the head's [{"trait": id, "level": n}] -> total value."""
+    total = 0.0
+    for t in traits:
+        path = t["trait"].split(":")[-1]
+        total += TRAIT_VALUE.get(path, 1.5) * t.get("level", 1)
+    return total

@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/blazegold",
       "title": "Blazegold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 682 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Flame Ward I, Heat-Resistant I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1100 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Flame Ward I, Heat-Resistant I (head).",
       "flag": "silentcrossroads_tag_c_ingots_blazegold"
     },
     {
@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/eclipsealloy",
       "title": "Eclipse Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7500 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Kitty Vision I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3594 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Kitty Vision I (head).",
       "flag": "silentcrossroads_tag_c_ingots_eclipsealloy"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ferricore",
       "title": "Ferricore",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 500 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Sturdy I, Magnetic I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 622 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Sturdy I, Magnetic I (head).",
       "flag": "silentcrossroads_tag_c_ingots_ferricore"
     },
     {

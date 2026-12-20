@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/adamant",
       "title": "Adamant",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7500 durability.$(br)$(metal)$(l)Traits:$() Energite Cell III, Adamant III, Hard III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2850 durability.$(br)$(metal)$(l)Traits:$() Energite Cell III, Adamant III, Hard III (head).",
       "flag": "silentcrossroads_tag_c_ingots_adamant"
     },
     {
@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/duratium",
       "title": "Duratium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7500 durability.$(br)$(metal)$(l)Traits:$() Second Wind I, Sturdy III, Bastion III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3457 durability.$(br)$(metal)$(l)Traits:$() Second Wind I, Sturdy III, Bastion III (head).",
       "flag": "silentcrossroads_tag_c_ingots_duratium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/energite",
       "title": "Energite",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1661 durability.$(br)$(metal)$(l)Traits:$() Energite Cell II, Accelerate II, Lustrous II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1800 durability.$(br)$(metal)$(l)Traits:$() Energite Cell II, Accelerate II, Lustrous II (head).",
       "flag": "silentcrossroads_tag_c_ingots_energite"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/prometheum",
       "title": "Prometheum",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7500 durability.$(br)$(metal)$(l)Traits:$() Overclocked III, Accelerate III, Fiery II (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Overclocked III, Accelerate III, Fiery II (head).",
       "flag": "silentcrossroads_tag_c_ingots_prometheum"
     }
   ],
