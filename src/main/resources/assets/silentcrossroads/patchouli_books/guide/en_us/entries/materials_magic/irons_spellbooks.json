@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/arcane_ingot",
       "title": "Arcane Ingot",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 927 durability.$(br)$(metal)$(l)Traits:$() Arcane Focus II, Mana Well II, Lustrous II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1661 durability.$(br)$(metal)$(l)Traits:$() Arcane Focus II, Mana Well II, Lustrous II (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_arcane_ingot"
     },
     {
@@ -103,7 +103,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/pyrium",
       "title": "Pyrium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2182 durability.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery II, Flame Ward I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery II, Flame Ward I (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_pyrium"
     }
   ],

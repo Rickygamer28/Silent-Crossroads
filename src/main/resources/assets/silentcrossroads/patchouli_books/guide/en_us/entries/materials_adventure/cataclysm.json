@@ -19,14 +19,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ancient_metal",
       "title": "Ancient Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard II, Bastion II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1661 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard II, Bastion II (head).",
       "flag": "silentcrossroads_tag_c_ingots_ancient_metal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/black_steel",
       "title": "Black Steel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1661 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).",
       "flag": "silentcrossroads_tag_c_ingots_black_steel"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/cursium",
       "title": "Cursium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).",
       "flag": "silentcrossroads_tag_c_ingots_cursium"
     },
     {
@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/enderite",
       "title": "Enderite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Accelerate III, Reach III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Accelerate III, Reach III (head).",
       "flag": "silentcrossroads_tag_c_ingots_enderite"
     },
     {

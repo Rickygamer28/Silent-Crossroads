@@ -104,7 +104,7 @@
       "draw_speed": 0.0,
       "durability": 8000.0,
       "enchantment_value": 20.0,
-      "harvest_speed": 18.0,
+      "harvest_speed": 19.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",

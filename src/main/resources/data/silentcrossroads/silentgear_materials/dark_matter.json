@@ -94,17 +94,17 @@
       "draw_speed": 0.0,
       "durability": 7500.0,
       "enchantment_value": 15.0,
-      "harvest_speed": 18.0,
+      "harvest_speed": 19.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",
         "name": "netherite"
       },
-      "magic_armor": 10.0,
-      "magic_damage": 5.4,
+      "magic_armor": 13.0,
+      "magic_damage": 7.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 4.2,
+      "ranged_damage": 4.5,
       "rarity": 90.0,
       "traits": [
         {

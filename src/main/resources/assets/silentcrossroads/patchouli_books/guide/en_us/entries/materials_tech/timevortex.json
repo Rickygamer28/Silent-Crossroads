@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dwarf_star_alloy",
       "title": "Dwarf Star Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Radiation Shield III, Hard III, Heavy I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Radiation Shield III, Hard III, Heavy I (head).",
       "flag": "silentcrossroads_tag_c_ingots_dwarf_star_alloy"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/zeiton",
       "title": "Zeiton",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Lustrous II, Temporal II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1661 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Lustrous II, Temporal II (head).",
       "flag": "silentcrossroads_tag_c_ingots_zeiton"
     },
     {
