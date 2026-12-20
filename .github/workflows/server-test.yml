@@ -79,7 +79,8 @@ jobs:
             # Engineering), Certus Electrum, Luminous Fluix, and Radiant Nitro if Powah is on Modrinth
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
             get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
-            python3 .github/scripts/modrinth.py server/mods botania ars-nouveau@5.14.0 irons-spells-n-spellbooks \
+            get botania-revived 1725641 10398469   # Botania Revived 3.0.8 (as in the test pack; Botania is not on Modrinth for 1.21.1)
+            python3 .github/scripts/modrinth.py server/mods patchouli ars-nouveau@5.14.0 irons-spells-n-spellbooks \
               ae2@19.2 mekanism@10.7 immersiveengineering ?powah
           fi
           if [ "${{ matrix.setup }}" = "with-adventure" ]; then
@@ -90,7 +91,8 @@ jobs:
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
             get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
             get the-twilight-forest 227639 7797302   # 4.8.3345 for 1.21.1 (as in the test pack)
-            python3 .github/scripts/modrinth.py server/mods aether irons-spells-n-spellbooks botania mekanism@10.7
+            get botania-revived 1725641 10398469   # Botania Revived 3.0.8
+            python3 .github/scripts/modrinth.py server/mods patchouli aether irons-spells-n-spellbooks mekanism@10.7
           fi
           if [ "${{ matrix.setup }}" = "with-metalworks" ]; then
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
