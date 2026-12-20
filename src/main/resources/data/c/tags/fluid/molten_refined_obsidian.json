@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "productivemetalworks:molten_refined_obsidian",
+      "required": false
+    }
+  ]
+}

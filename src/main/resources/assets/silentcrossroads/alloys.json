@@ -1872,6 +1872,192 @@
     "tint": "968683"
   },
   {
+    "catalyst": "minecraft:redstone",
+    "colors": [
+      "F2D458",
+      "92A6B8"
+    ],
+    "id": "kinetic_brass",
+    "inputs": [
+      "c:molten_brass",
+      "c:molten_osmium"
+    ],
+    "mods": [
+      "create",
+      "mekanism"
+    ],
+    "output": "silentcrossroads:molten_kinetic_brass",
+    "tint": "C9AD82"
+  },
+  {
+    "catalyst": "minecraft:lapis_lazuli",
+    "colors": [
+      "4A8AE8",
+      "33EBCB"
+    ],
+    "id": "arcanists_steel",
+    "inputs": [
+      "c:molten_manasteel",
+      "c:molten_source_gem"
+    ],
+    "mods": [
+      "botania",
+      "ars_nouveau"
+    ],
+    "output": "silentcrossroads:molten_arcanists_steel",
+    "tint": "7F87EC"
+  },
+  {
+    "catalyst": "minecraft:quartz",
+    "colors": [
+      "C8E8F8",
+      "D6E037"
+    ],
+    "id": "certus_electrum",
+    "inputs": [
+      "c:molten_certus_quartz",
+      "c:molten_electrum"
+    ],
+    "mods": [
+      "ae2",
+      "immersiveengineering"
+    ],
+    "output": "silentcrossroads:molten_certus_electrum",
+    "tint": "95988E"
+  },
+  {
+    "catalyst": "minecraft:moss_block",
+    "colors": [
+      "5B674C",
+      "8A5AD8"
+    ],
+    "id": "sylvan_zanite",
+    "inputs": [
+      "c:molten_ironwood",
+      "c:molten_zanite"
+    ],
+    "mods": [
+      "twilightforest",
+      "aether"
+    ],
+    "output": "silentcrossroads:molten_sylvan_zanite",
+    "tint": "885EB3"
+  },
+  {
+    "catalyst": "minecraft:glowstone_dust",
+    "colors": [
+      "FDE054",
+      "9A5AE0"
+    ],
+    "id": "luminous_fluix",
+    "inputs": [
+      "c:molten_refined_glowstone",
+      "c:molten_fluix"
+    ],
+    "mods": [
+      "mekanism",
+      "ae2"
+    ],
+    "output": "silentcrossroads:molten_luminous_fluix",
+    "tint": "A99D83"
+  },
+  {
+    "catalyst": "minecraft:phantom_membrane",
+    "colors": [
+      "197C18",
+      "D05AC8"
+    ],
+    "id": "skyleaf_steel",
+    "inputs": [
+      "c:molten_steeleaf",
+      "c:molten_gravitite"
+    ],
+    "mods": [
+      "twilightforest",
+      "aether"
+    ],
+    "output": "silentcrossroads:molten_skyleaf_steel",
+    "tint": "9F6789"
+  },
+  {
+    "catalyst": "minecraft:amethyst_shard",
+    "colors": [
+      "5A8AD8",
+      "E87AC8"
+    ],
+    "id": "runic_elementium",
+    "inputs": [
+      "c:molten_arcane_ingot",
+      "c:molten_elementium"
+    ],
+    "mods": [
+      "irons_spellbooks",
+      "botania"
+    ],
+    "output": "silentcrossroads:molten_runic_elementium",
+    "tint": "DC88D6"
+  },
+  {
+    "catalyst": "minecraft:emerald_block",
+    "colors": [
+      "5AD85A",
+      "665482",
+      "8E8E8E"
+    ],
+    "id": "terran_bulwark",
+    "inputs": [
+      "c:molten_terrasteel",
+      "c:molten_refined_obsidian",
+      "c:molten_steel"
+    ],
+    "mods": [
+      "botania",
+      "mekanism",
+      "immersiveengineering"
+    ],
+    "output": "silentcrossroads:molten_terran_bulwark",
+    "tint": "689A86"
+  },
+  {
+    "catalyst": "minecraft:heavy_core",
+    "colors": [
+      "CCD4C5",
+      "665482"
+    ],
+    "id": "bastion_knightmetal",
+    "inputs": [
+      "c:molten_knightmetal",
+      "c:molten_refined_obsidian"
+    ],
+    "mods": [
+      "twilightforest",
+      "mekanism"
+    ],
+    "output": "silentcrossroads:molten_bastion_knightmetal",
+    "tint": "8E8BAE"
+  },
+  {
+    "catalyst": "minecraft:nether_star",
+    "colors": [
+      "E85050",
+      "FDE054",
+      "D6E037"
+    ],
+    "id": "radiant_nitro",
+    "inputs": [
+      "c:molten_nitro_crystal",
+      "c:molten_refined_glowstone",
+      "c:molten_electrum"
+    ],
+    "mods": [
+      "powah",
+      "mekanism",
+      "immersiveengineering"
+    ],
+    "output": "silentcrossroads:molten_radiant_nitro",
+    "tint": "D0874D"
+  },
+  {
     "catalyst": "minecraft:nether_star",
     "colors": [
       "4A4A52",

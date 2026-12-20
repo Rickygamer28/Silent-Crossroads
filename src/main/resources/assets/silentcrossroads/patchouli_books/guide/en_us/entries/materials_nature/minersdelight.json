@@ -2,7 +2,7 @@
   "name": "Miner's Delight",
   "icon": "minecraft:turtle_scute",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 161,
+  "sortnum": 171,
   "pages": [
     {
       "type": "patchouli:text",

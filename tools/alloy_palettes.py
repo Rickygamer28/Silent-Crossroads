@@ -6,6 +6,13 @@ glowing outline, starmetal's stars, ...), which the alloy shows where it sits on
 """
 
 PARENTS = {
+    # Silent Gear's own metals in 0.37 alloys (ramps from Create's, Mekanism's, IE's and Twilight Forest's ingots)
+    "brass": (['602F24', '76462D', '995A3D', 'D3A155', 'FFEB94', 'FFF9C7'], "FBCC68", None),
+    "osmium": (['54566D', '607973', '959CAE', 'ABBACA', 'CCDFE8', 'FFFFFF'], "9AACD4", None),
+    "electrum": (['5B492B', '785C30', '7D5F31', 'A17939', 'FCB94B', 'FFD051'], "FFB94B", None),
+    "refined_obsidian": (['2F2735', '45364D', '58467B', '7C65AE', '927ABC', 'C09FBF'], "8D73BE", None),
+    "refined_glowstone": (['6C5840', 'AF7849', 'F5CD51', 'FFE698', 'FFF4C6', 'FFFFFF'], "FFD24D", None),
+    "ironwood_ingot": (['352B24', '3F352A', '5E574B', '83764A', '9A9466', 'B4B08A'], "8A8E3B", None),
     # Epic Knights' steel ingot (Silent Gear's Steel material)
     "steel": (["292929", "434343", "595959", "707070", "A9A9A9", "EAEAEA"], "8E8E8E", None),
     "blazing_crystal": (['751B0D', '972821', 'BA3724', 'CC451D', 'F8BF0E', 'EBE722'], "F49600", None),
@@ -150,6 +157,10 @@ DETAIL_COLORS = {
 
 # Where each parent's item texture is (read from the installed mod at load time; nothing is copied into this mod).
 TEXTURES = {
+    "brass": "create:item/brass_ingot", "osmium": "mekanism:item/ingot_osmium",
+    "electrum": "immersiveengineering:item/metal_ingot_electrum",
+    "refined_obsidian": "mekanism:item/ingot_refined_obsidian", "refined_glowstone": "mekanism:item/ingot_refined_glowstone",
+    "ironwood_ingot": "twilightforest:item/ironwood_ingot",
     "steel": "magistuarmory:item/steel_ingot",
     "blazing_crystal": "powah:item/crystal_blazing",
     "cinnabar": "alltheores:item/cinnabar",

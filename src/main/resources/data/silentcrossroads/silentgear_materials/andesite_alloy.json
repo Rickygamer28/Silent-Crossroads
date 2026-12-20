@@ -29,13 +29,13 @@
       "armor/helmet": 1.8,
       "armor/leggings": 5.5,
       "armor_durability": 19.0,
-      "armor_toughness": 1.5,
+      "armor_toughness": 1.0,
       "attack_damage": 3.0,
       "attack_speed": 0.0,
       "attack_speed/axe": -0.1,
       "charging_value": 0.7,
       "draw_speed": 0.1,
-      "durability": 532.0,
+      "durability": 519.0,
       "enchantment_value": 10.0,
       "harvest_speed": 8.0,
       "harvest_tier": {
@@ -116,11 +116,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 61.0
+        "value": 60.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.2
+        "value": 1.1
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

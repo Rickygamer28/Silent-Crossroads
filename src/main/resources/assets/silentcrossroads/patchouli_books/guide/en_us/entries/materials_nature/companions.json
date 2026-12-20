@@ -2,7 +2,7 @@
   "name": "Companions",
   "icon": "companions:textures/item/antlion_fur.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 132,
+  "sortnum": 142,
   "pages": [
     {
       "type": "patchouli:text",
@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/relic_gold",
       "title": "Relic Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 3370 durability.$(br)$(metal)$(l)Traits:$() Gold Digger I, Brilliant I, Ancient I (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Sacred Pontiff).$(br)$(metal)$(l)Full set:$() Hallowed III.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 3287 durability.$(br)$(metal)$(l)Traits:$() Gold Digger I, Brilliant I, Ancient I (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Sacred Pontiff).$(br)$(metal)$(l)Full set:$() Hallowed III.",
       "flag": "silentcrossroads_tag_c_ingots_relic_gold"
     }
   ],

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:kinetic_brass_ingot",
+      "required": false
+    }
+  ]
+}

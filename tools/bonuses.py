@@ -182,6 +182,9 @@ HALVES = {
 
 # every metal that goes into a Crossroads alloy, and the half it brings
 METAL_HALF = {
+    # Silent Gear's own metals in 0.37 alloys
+    "brass": "tech", "osmium": "bulwark", "electrum": "energy", "refined_obsidian": "bulwark",
+    "refined_glowstone": "star", "ironwood_ingot": "verdant",
     # fire
     "fiery_ingot": "ember", "dawnstone": "ember", "pyrium": "ember", "blazegold": "ember", "blazing_crystal": "ember",
     "ignitium": "ember", "nichrome": "ember", "dragonsteel_fire": "ember", "gobber_nether": "ember",

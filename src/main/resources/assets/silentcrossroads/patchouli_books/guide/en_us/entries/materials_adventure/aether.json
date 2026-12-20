@@ -2,7 +2,7 @@
   "name": "The Aether",
   "icon": "aether:textures/block/construction/aerogel.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 184,
+  "sortnum": 194,
   "pages": [
     {
       "type": "patchouli:text",
@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/gravitite",
       "title": "Gravitite",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1856 durability.$(br)$(metal)$(l)Traits:$() Gravitite Pulse II, Skyborn II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in a mod's own dimension.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1838 durability.$(br)$(metal)$(l)Traits:$() Gravitite Pulse II, Skyborn II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_c_ingots_gravitite"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/zanite",
       "title": "Zanite",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1319 durability.$(br)$(metal)$(l)Traits:$() Zanite Edge I, Lustrous I, Light I (head); Swiftness I, Lucky I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in a mod's own dimension.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1261 durability.$(br)$(metal)$(l)Traits:$() Zanite Edge I, Lustrous I, Light I (head); Swiftness I, Lucky I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_c_gems_zanite"
     }
   ],

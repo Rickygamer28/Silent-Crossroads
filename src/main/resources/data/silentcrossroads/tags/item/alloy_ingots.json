@@ -386,6 +386,46 @@
       "required": false
     },
     {
+      "id": "silentcrossroads:kinetic_brass_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:arcanists_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:certus_electrum_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sylvan_zanite_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:luminous_fluix_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:skyleaf_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:runic_elementium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:terran_bulwark_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bastion_knightmetal_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:radiant_nitro_ingot",
+      "required": false
+    },
+    {
       "id": "silentcrossroads:neutronic_draconium_ingot",
       "required": false
     },

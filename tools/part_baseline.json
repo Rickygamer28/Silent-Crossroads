@@ -187,6 +187,17 @@
    "rarity": 11.0
   }
  },
+ "arcanists_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 45.0,
+   "harvest_speed": 0.9,
+   "rarity": 11.0
+  }
+ },
  "arcanus_dark_matter": {
   "silentgear:coating": {
    "armor_durability": 0.3,
@@ -294,6 +305,12 @@
    "durability": 1350.0,
    "harvest_speed": 4.5,
    "rarity": 24.0
+  }
+ },
+ "bastion_knightmetal": {
+  "silentgear:rod": {
+   "attack_damage": 0.26,
+   "durability": 0.2
   }
  },
  "bedrockium": {
@@ -532,6 +549,17 @@
    "durability": 234.0,
    "harvest_speed": 1.5,
    "rarity": 19.0
+  }
+ },
+ "certus_electrum": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 38.0,
+   "harvest_speed": 0.9,
+   "rarity": 8.0
   }
  },
  "certus_quartz": {
@@ -2194,6 +2222,12 @@
    "repair_efficiency": 0.15
   }
  },
+ "kinetic_brass": {
+  "silentgear:rod": {
+   "durability": 0.05,
+   "harvest_speed": 0.05
+  }
+ },
  "knightly_ingot": {
   "silentgear:rod": {
    "attack_damage": 0.26,
@@ -2234,6 +2268,17 @@
    "durability": 139.0,
    "harvest_speed": 1.6,
    "rarity": 15.0
+  }
+ },
+ "luminous_fluix": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 128.0,
+   "harvest_speed": 1.1,
+   "rarity": 14.0
   }
  },
  "magenta_matter": {
@@ -2989,6 +3034,25 @@
    "rarity": 12.0
   }
  },
+ "radiant_nitro": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.5,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.6,
+   "durability": 379.0,
+   "harvest_speed": 2.6,
+   "rarity": 21.0
+  }
+ },
  "randomium": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3151,6 +3215,17 @@
    "rarity": 16.0
   }
  },
+ "runic_elementium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 139.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
+  }
+ },
  "runic_starsteel": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3295,6 +3370,7 @@
    "rarity": 11.0
   }
  },
+ "skyleaf_steel": {},
  "solar_ember": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3607,6 +3683,13 @@
    "rarity": 21.0
   }
  },
+ "sylvan_zanite": {
+  "silentgear:rod": {
+   "attack_damage": 0.05,
+   "durability": 0.1,
+   "repair_efficiency": 0.15
+  }
+ },
  "templar_steel": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3616,6 +3699,25 @@
    "durability": 39.0,
    "harvest_speed": 1.7,
    "rarity": 15.0
+  }
+ },
+ "terran_bulwark": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 5.5,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.8,
+   "durability": 484.0,
+   "harvest_speed": 2.3,
+   "rarity": 21.0
   }
  },
  "terrasteel": {

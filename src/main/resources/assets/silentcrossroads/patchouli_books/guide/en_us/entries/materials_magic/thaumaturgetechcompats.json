@@ -2,7 +2,7 @@
   "name": "Thaumaturge Tech Compats",
   "icon": "thaumaturgetechcompats:textures/item/crimson_ingot.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 179,
+  "sortnum": 189,
   "pages": [
     {
       "type": "patchouli:text",
@@ -12,28 +12,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/crimson",
       "title": "Crimson Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 7664 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Blood Price II (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Void Metal (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Bloodthirst IV.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 7486 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Blood Price II (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Void Metal (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Bloodthirst IV.",
       "flag": "silentcrossroads_tag_c_ingots_crimson"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/fibric",
       "title": "Fibric",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 6548 durability.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Bending II (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Void Metal.$(br)$(metal)$(l)Full set:$() Chaos III.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 6309 durability.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Bending II (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Void Metal.$(br)$(metal)$(l)Full set:$() Chaos III.",
       "flag": "silentcrossroads_tag_c_ingots_fibric"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/rifting",
       "title": "Rifting Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 5682 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Void Metal.$(br)$(metal)$(l)Full set:$() Ender III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 5432 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Void Metal.$(br)$(metal)$(l)Full set:$() Ender III.",
       "flag": "silentcrossroads_tag_c_ingots_rifting"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/salis",
       "title": "Salis Metal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 5123 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Lustrous I, Flexible I (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made from Void Metal.$(br)$(metal)$(l)Full set:$() Arcane III.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 4901 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Lustrous I, Flexible I (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made from Void Metal.$(br)$(metal)$(l)Full set:$() Arcane III.",
       "flag": "silentcrossroads_tag_c_ingots_salis"
     }
   ],

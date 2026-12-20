@@ -1,0 +1,71 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "casting",
+      "intermediate",
+      "metal"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/bastion_knightmetal"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF9994A3",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.bastion_knightmetal"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:main": {
+      "armor": 36.0,
+      "armor/boots": 6.0,
+      "armor/chestplate": 13.0,
+      "armor/helmet": 6.0,
+      "armor/leggings": 11.0,
+      "armor_durability": 115.0,
+      "armor_toughness": 22.0,
+      "attack_damage": 19.5,
+      "attack_speed": 0.2,
+      "attack_speed/axe": -0.1,
+      "charging_value": 1.0,
+      "draw_speed": 0.0,
+      "durability": 6240.0,
+      "enchantment_value": 40.0,
+      "harvest_speed": 23.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "twilightforest:incorrect_for_knightmetal_tool",
+        "level_hint": "3",
+        "name": "knightmetal"
+      },
+      "magic_armor": 13.5,
+      "magic_damage": 8.0,
+      "ranged_damage": 6.6,
+      "rarity": 75.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:armor_breaker"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "attack_damage": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.26
+      },
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.29
+      },
+      "rarity": 50.0
+    }
+  },
+  "type": "silentgear:simple"
+}

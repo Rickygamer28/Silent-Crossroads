@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:skyleaf_steel_block",
+      "required": false
+    }
+  ]
+}

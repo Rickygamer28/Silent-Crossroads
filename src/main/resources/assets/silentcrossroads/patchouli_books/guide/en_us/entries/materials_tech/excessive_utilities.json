@@ -2,7 +2,7 @@
   "name": "Excessive Utilities",
   "icon": "excessive_utilities:textures/item/bedrockium_ingot.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 144,
+  "sortnum": 154,
   "pages": [
     {
       "type": "patchouli:text",
@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/enchanted_metal",
       "title": "Enchanted Metal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 752 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Experience Mend I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 725 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Experience Mend I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_enchanted_metal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/evil_infused_iron",
       "title": "Evil Infused Iron",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3611 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Mighty II, Withering II (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither (nether star)).$(br)$(metal)$(l)Full set:$() Nightstalker III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3520 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Mighty II, Withering II (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither (nether star)).$(br)$(metal)$(l)Full set:$() Nightstalker III.",
       "flag": "silentcrossroads_tag_c_ingots_evil_infused_iron"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/unstable_ingot",
       "title": "Unstable Ingot",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1506 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Accelerate II, Brittle I (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1475 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Accelerate II, Brittle I (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_unstable_ingot"
     }
   ],

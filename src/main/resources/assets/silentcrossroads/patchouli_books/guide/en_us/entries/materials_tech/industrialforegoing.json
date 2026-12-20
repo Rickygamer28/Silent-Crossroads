@@ -2,7 +2,7 @@
   "name": "Industrial Foregoing",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 154,
+  "sortnum": 164,
   "pages": [
     {
       "type": "patchouli:text",
@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/pink_slime",
       "title": "Pink Slime",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2313 durability.$(br)$(metal)$(l)Traits:$() Slime Bounce II, Flexible II, Bounce I (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made in a machine.$(br)$(metal)$(l)Full set:$() Bounce II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2268 durability.$(br)$(metal)$(l)Traits:$() Slime Bounce II, Flexible II, Bounce I (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made in a machine.$(br)$(metal)$(l)Full set:$() Bounce II.",
       "flag": "silentcrossroads_tag_c_ingots_pink_slime"
     }
   ],

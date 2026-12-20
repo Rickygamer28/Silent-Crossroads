@@ -2,7 +2,7 @@
   "name": "Dragons of Berk",
   "icon": "minecraft:wither_skeleton_skull",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 138,
+  "sortnum": 148,
   "pages": [
     {
       "type": "patchouli:text",
@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/belzium",
       "title": "Belzium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2024 durability.$(br)$(metal)$(l)Traits:$() Hard III, Sturdy III, Dragonhide III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Dragonhide II.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2000 durability.$(br)$(metal)$(l)Traits:$() Hard III, Sturdy III, Dragonhide III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Dragonhide II.",
       "flag": "silentcrossroads_tag_c_ingots_belzium"
     }
   ],

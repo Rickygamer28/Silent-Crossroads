@@ -1,0 +1,25 @@
+{
+  "name": "Arcanist's Steel",
+  "icon": "silentcrossroads:textures/item/alloy/arcanists_steel.png",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 104,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:arcanists_steel_ingot",
+      "text": "Made from Manasteel and Source Gem, plus Lapis Lazuli in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 826 durability, 3 attack, 10.5 speed, 19 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:arcanists_steel",
+      "text": "Arcanist's Steel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 1.75 of 5 (early game).$(br2)Melts at $(hot)$(l)1000$() in the Foundry."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of Arcanist's Steel armor gives:$(br2)$(l)Verdant I:$() Each piece repairs 1 durability every 7 s.$(br)$(l)Arcane I:$() 10% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
+    }
+  ],
+  "flag": "&mod:botania,mod:ars_nouveau",
+  "advancement": "silentcrossroads:alloys/arcanists_steel"
+}

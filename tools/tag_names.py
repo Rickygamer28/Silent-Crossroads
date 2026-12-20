@@ -1,5 +1,7 @@
 """Names for every item and fluid tag this mod ships, so recipe viewers can show them: EMI logs an error for each tag
-without one (tag.item.<namespace>.<path with dots>). Adds missing keys to the English lang file, never overwrites.
+without one (tag.item.<namespace>.<path with dots>). Adds missing keys to the English lang file, and refreshes a
+name it wrote as a placeholder (from the tag path) once the material it names has a real name; names written by
+hand are never overwritten. Writes the file sorted, like every other generator, so one run is always enough.
 
   python3 tools/tag_names.py
 """
@@ -50,8 +52,6 @@ def main():
             if not ours:
                 continue
             key = f"tag.{kind}.{ns}.{path.replace('/', '.')}"
-            if key in lang:
-                continue
             parts = path.split("/")
             if kind == "fluid":
                 name = "Molten " + thing(path[len("molten_"):]) if path.startswith("molten_") else title(parts[-1])
@@ -63,12 +63,17 @@ def main():
                 name = FORMS["/".join(parts[:-1])].format(thing(parts[-1]))
             else:
                 name = " ".join(title(p) for p in parts)
+            if key in lang:
+                # keep it unless it is the placeholder this tool would write without the material's name
+                placeholder = name.replace(thing(parts[-1]), title(parts[-1]))
+                if lang[key] == name or lang[key] != placeholder:
+                    continue
             lang[key] = name
             added += 1
     with open(LANG, "w", encoding="utf-8") as out:
-        json.dump(lang, out, indent=2, ensure_ascii=False)
+        json.dump(lang, out, indent=2, sort_keys=True)
         out.write("\n")
-    print(f"tag names: {added} added")
+    print(f"tag names: {added} added or refreshed")
 
 
 if __name__ == "__main__":

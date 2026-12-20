@@ -2,7 +2,7 @@
   "name": "Trait Combos",
   "icon": "minecraft:blaze_powder",
   "category": "silentcrossroads:bonuses",
-  "sortnum": 203,
+  "sortnum": 213,
   "pages": [
     {
       "type": "patchouli:text",

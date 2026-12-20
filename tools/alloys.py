@@ -291,6 +291,9 @@ public final class AlloyData {{
     print(len(ALLOYS), "alloys")
 
 
+PROFILE_LEAN = 0.05
+
+
 def difficulty_stats(alloy, parents, cur, ctx, formula):
     """Head stats from the alloy's difficulty, the way balance.py sets a metal's: the percentile its difficulty picks
     among all metals (a little lower for strong traits), each stat keeping the alloy's own profile. Then at least its
@@ -313,7 +316,10 @@ def difficulty_stats(alloy, parents, cur, ctx, formula):
     for st in stats:
         values = [v for v in (num(m.get(st)) for m in mains) if v is not None]
         best = max(values) if values else 0.0
-        target = balance.tidy(st, balance.smooth_quantile(ctx["population"][st], pct + 0.5 * (ranks[st] - mean_rank)))
+        # its own profile moves a stat at most 5 points from its difficulty's percentile: a metal far off our scale (Silent
+        # Gear's own Refined Obsidian) would otherwise push its strong stats to the very top
+        lean = max(-PROFILE_LEAN, min(PROFILE_LEAN, 0.5 * (ranks[st] - mean_rank)))
+        target = balance.tidy(st, balance.smooth_quantile(ctx["population"][st], pct + lean))
         floor = balance.tidy(st, best * (1 + (bonus - 1) / 2))  # half its step, where the cap holds it
         new = max(target, before.get(st, 0.0) if keep_before else 0.0)
         cap = num(ctx["top"].get(st))

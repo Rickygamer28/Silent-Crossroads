@@ -2,7 +2,7 @@
   "name": "When Something Won't Melt",
   "icon": "minecraft:barrier",
   "category": "silentcrossroads:foundry",
-  "sortnum": 198,
+  "sortnum": 208,
   "pages": [
     {
       "type": "patchouli:text",

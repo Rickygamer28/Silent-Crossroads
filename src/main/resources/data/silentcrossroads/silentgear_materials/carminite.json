@@ -60,13 +60,13 @@
     },
     "silentgear:main": {
       "armor": 25.0,
-      "armor_durability": 67.0,
+      "armor_durability": 65.0,
       "armor_toughness": 12.5,
       "attack_damage": 9.0,
       "attack_speed": 0.0,
       "charging_value": 1.0,
       "draw_speed": -0.1,
-      "durability": 3893.0,
+      "durability": 3636.0,
       "enchantment_value": 16.0,
       "harvest_speed": 18.5,
       "harvest_tier": {
@@ -75,7 +75,7 @@
         "name": "iron"
       },
       "magic_armor": 19.0,
-      "magic_damage": 25.0,
+      "magic_damage": 25.5,
       "projectile_accuracy": 0.9,
       "projectile_speed": 1.1,
       "ranged_damage": 4.0,

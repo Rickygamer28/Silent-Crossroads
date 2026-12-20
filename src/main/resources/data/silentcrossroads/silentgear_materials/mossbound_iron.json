@@ -23,30 +23,30 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 32.0,
-      "armor/boots": 6.0,
+      "armor": 31.5,
+      "armor/boots": 5.0,
       "armor/chestplate": 13.0,
       "armor/helmet": 6.0,
       "armor/leggings": 7.0,
-      "armor_durability": 109.0,
+      "armor_durability": 104.0,
       "armor_toughness": 16.0,
-      "attack_damage": 11.5,
+      "attack_damage": 11.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 5592.0,
+      "durability": 5311.0,
       "enchantment_value": 28.0,
-      "harvest_speed": 21.5,
+      "harvest_speed": 21.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
       "magic_armor": 15.0,
-      "magic_damage": 8.5,
+      "magic_damage": 8.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 8.4,
+      "ranged_damage": 6.6,
       "rarity": 55.0,
       "traits": [
         {
@@ -106,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 605.0
+        "value": 589.0
       },
       "harvest_speed": {
         "operation": "ADD",

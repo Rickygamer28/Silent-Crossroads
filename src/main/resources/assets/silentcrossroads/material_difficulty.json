@@ -261,6 +261,15 @@
   "dim": "overworld",
   "src": "mob"
  },
+ "arcanists_steel": {
+  "band": 1,
+  "d": 1.75,
+  "parents": [
+   "material.silentcrossroads.manasteel",
+   "material.silentcrossroads.source_gem"
+  ],
+  "src": "alloy"
+ },
  "arcanus_dark_matter": {
   "band": 2,
   "d": 2.0,
@@ -363,6 +372,15 @@
   "d": 3.0,
   "dim": "overworld",
   "src": "boss"
+ },
+ "bastion_knightmetal": {
+  "band": 4,
+  "d": 4.25,
+  "parents": [
+   "material.silentcrossroads.knightly_ingot",
+   "material.silentgear.refined_obsidian"
+  ],
+  "src": "alloy"
  },
  "bat_wing": {
   "band": 2,
@@ -667,6 +685,15 @@
   "danger": true,
   "dim": "overworld",
   "src": "mob"
+ },
+ "certus_electrum": {
+  "band": 1,
+  "d": 1.75,
+  "parents": [
+   "material.silentcrossroads.certus_quartz",
+   "material.silentgear.electrum"
+  ],
+  "src": "alloy"
  },
  "certus_quartz": {
   "band": 1,
@@ -2612,6 +2639,15 @@
   "dim": "overworld",
   "src": "boss"
  },
+ "kinetic_brass": {
+  "band": 1,
+  "d": 1.75,
+  "parents": [
+   "material.silentgear.brass",
+   "material.silentgear.osmium"
+  ],
+  "src": "alloy"
+ },
  "knightly_ingot": {
   "band": 4,
   "boss": "Knight Phantoms",
@@ -2760,6 +2796,15 @@
   "d": 2.25,
   "dim": "overworld",
   "src": "mob"
+ },
+ "luminous_fluix": {
+  "band": 2,
+  "d": 2.5,
+  "parents": [
+   "material.silentgear.refined_glowstone",
+   "material.silentcrossroads.fluix"
+  ],
+  "src": "alloy"
  },
  "luminous_jelly": {
   "band": 2,
@@ -3541,6 +3586,16 @@
   "dim": "overworld",
   "src": "mob"
  },
+ "radiant_nitro": {
+  "band": 4,
+  "d": 4.375,
+  "parents": [
+   "material.silentcrossroads.nitro_crystal",
+   "material.silentgear.refined_glowstone",
+   "material.silentgear.electrum"
+  ],
+  "src": "alloy"
+ },
  "randomium": {
   "band": 2,
   "d": 2.0,
@@ -3750,6 +3805,15 @@
   "parents": [
    "material.silentcrossroads.dwarven_mithril",
    "material.silentcrossroads.arcane_ingot"
+  ],
+  "src": "alloy"
+ },
+ "runic_elementium": {
+  "band": 3,
+  "d": 3.25,
+  "parents": [
+   "material.silentcrossroads.arcane_ingot",
+   "material.silentcrossroads.elementium"
   ],
   "src": "alloy"
  },
@@ -3972,6 +4036,15 @@
    "material.silentcrossroads.rock_crystal",
    "material.silentcrossroads.moonstone_shard",
    "material.silentcrossroads.zanite"
+  ],
+  "src": "alloy"
+ },
+ "skyleaf_steel": {
+  "band": 3,
+  "d": 3.25,
+  "parents": [
+   "material.silentcrossroads.steeleaf_ingot",
+   "material.silentcrossroads.gravitite"
   ],
   "src": "alloy"
  },
@@ -4307,6 +4380,15 @@
   ],
   "src": "farmed"
  },
+ "sylvan_zanite": {
+  "band": 2,
+  "d": 2.25,
+  "parents": [
+   "material.silentcrossroads.ironwood_ingot",
+   "material.silentcrossroads.zanite"
+  ],
+  "src": "alloy"
+ },
  "taint_fibre": {
   "band": 2,
   "d": 2.0,
@@ -4363,6 +4445,16 @@
   "dim": "overworld",
   "rarity": "common",
   "src": "ore"
+ },
+ "terran_bulwark": {
+  "band": 4,
+  "d": 3.875,
+  "parents": [
+   "material.silentcrossroads.terrasteel",
+   "material.silentgear.refined_obsidian",
+   "material.silentgear.steel"
+  ],
+  "src": "alloy"
  },
  "terrasteel": {
   "band": 3,

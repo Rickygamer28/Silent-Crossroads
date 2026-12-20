@@ -2,7 +2,7 @@
   "name": "Thaumaturge",
   "icon": "thaumaturge:textures/item/crystal_planter.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 178,
+  "sortnum": 188,
   "pages": [
     {
       "type": "patchouli:text",
@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/amber",
       "title": "Amber",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Stone tier, 549 durability.$(br)$(metal)$(l)Traits:$() Organic I, Light I, Ordo Seal I (head); Lucky I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Stone tier, 536 durability.$(br)$(metal)$(l)Traits:$() Organic I, Light I, Ordo Seal I (head); Lucky I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_amber"
     },
     {
@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/quicksilver",
       "title": "Quicksilver",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 729 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Light I, Lustrous I (head); Swiftness I, Reach I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cinnabar.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 701 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Light I, Lustrous I (head); Swiftness I, Reach I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cinnabar.",
       "flag": "silentcrossroads_tag_c_gems_quicksilver"
     },
     {
@@ -89,7 +89,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/thaumium",
       "title": "Thaumium",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 820 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Renew I (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 786 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Renew I (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_thaumium"
     },
     {
@@ -103,7 +103,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/void_metal",
       "title": "Void Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2829 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I, Jagged III (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): crafted.$(br)$(metal)$(l)Full set:$() Void III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2752 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I, Jagged III (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): crafted.$(br)$(metal)$(l)Full set:$() Void III.",
       "flag": "silentcrossroads_tag_c_ingots_void_metal"
     }
   ],

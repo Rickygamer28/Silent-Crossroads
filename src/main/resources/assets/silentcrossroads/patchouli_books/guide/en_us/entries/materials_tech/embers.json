@@ -2,7 +2,7 @@
   "name": "Embers",
   "icon": "embers:textures/item/ashen_fabric.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 140,
+  "sortnum": 150,
   "pages": [
     {
       "type": "patchouli:text",
@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dwarven_mithril",
       "title": "Dwarven Mithril",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1648 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Ashen Ward II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1619 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Ashen Ward II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_dwarven_mithril"
     },
     {

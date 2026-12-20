@@ -16,6 +16,12 @@ has parents (two metal ingots per alloy ingot), in the crafting grid or the Gear
 # generator to read its stats, name and ingredient (it isn't shipped: the game uses the other mod's own material).
 EXTERNAL = {
     "steel": "external/silentgear_steel.json",   # Silent Gear's Steel (c:ingots/steel: Epic Knights' steel, and others')
+    # Silent Gear's own common metals, for alloys with the most used tech mods (0.37)
+    "brass": "external/silentgear_brass.json",                  # Create
+    "osmium": "external/silentgear_osmium.json",                # Mekanism
+    "electrum": "external/silentgear_electrum.json",            # Immersive Engineering and others
+    "refined_obsidian": "external/silentgear_refined_obsidian.json",    # Mekanism
+    "refined_glowstone": "external/silentgear_refined_glowstone.json",  # Mekanism
 }
 
 
@@ -188,6 +194,30 @@ ALLOYS = [
           "minecraft:oak_sapling", ("52873A", "8E8E8E")),
     Alloy("dragonslayer_steel", "Dragonslayer Steel", ("dragonsteel_fire", "steel"), ("iceandfire", "magistuarmory"),
           "minecraft:blaze_powder", ("E04029", "8E8E8E")),
+    # 0.37: the most used mods (Create, Mekanism, Immersive Engineering, AE2, Botania, Ars Nouveau, Twilight Forest,
+    # the Aether, Iron's Spellbooks, Powah). Early game
+    Alloy("kinetic_brass", "Kinetic Brass", ("brass", "osmium"), ("create", "mekanism"),
+          "minecraft:redstone", ("F2D458", "92A6B8")),
+    Alloy("arcanists_steel", "Arcanist's Steel", ("manasteel", "source_gem"), ("botania", "ars_nouveau"),
+          "minecraft:lapis_lazuli", ("4A8AE8", "33EBCB")),
+    Alloy("certus_electrum", "Certus Electrum", ("certus_quartz", "electrum"), ("ae2", "immersiveengineering"),
+          "minecraft:quartz", ("C8E8F8", "D6E037")),
+    Alloy("sylvan_zanite", "Sylvan Zanite", ("ironwood_ingot", "zanite"), ("twilightforest", "aether"),
+          "minecraft:moss_block", ("5B674C", "8A5AD8")),
+    # mid game
+    Alloy("luminous_fluix", "Luminous Fluix", ("refined_glowstone", "fluix"), ("mekanism", "ae2"),
+          "minecraft:glowstone_dust", ("FDE054", "9A5AE0")),
+    Alloy("skyleaf_steel", "Skyleaf Steel", ("steeleaf_ingot", "gravitite"), ("twilightforest", "aether"),
+          "minecraft:phantom_membrane", ("197C18", "D05AC8")),
+    Alloy("runic_elementium", "Runic Elementium", ("arcane_ingot", "elementium"), ("irons_spellbooks", "botania"),
+          "minecraft:amethyst_shard", ("5A8AD8", "E87AC8")),
+    # late game (Silent Gear's own Refined Obsidian is far above the curve, so it only goes into late alloys)
+    Alloy("terran_bulwark", "Terran Bulwark", ("terrasteel", "refined_obsidian", "steel"),
+          ("botania", "mekanism", "immersiveengineering"), "minecraft:emerald_block", ("5AD85A", "665482", "8E8E8E")),
+    Alloy("bastion_knightmetal", "Bastion Knightmetal", ("knightly_ingot", "refined_obsidian"),
+          ("twilightforest", "mekanism"), "minecraft:heavy_core", ("CCD4C5", "665482")),
+    Alloy("radiant_nitro", "Radiant Nitro", ("nitro_crystal", "refined_glowstone", "electrum"),
+          ("powah", "mekanism", "immersiveengineering"), "minecraft:nether_star", ("E85050", "FDE054", "D6E037")),
     # endgame: past the usual cap (ENDGAME below)
     Alloy("neutronic_draconium", "Neutronic Draconium", ("neutronium", "awakened_draconium", "red_matter"),
           ("avaritia", "draconicevolution", "projecte"), "minecraft:nether_star", ("4A4A52", "F07A1E", "C01818")),
@@ -258,6 +288,11 @@ EXTERNAL_MOLTEN = {
     "c:ingots/unobtainium": ("allthemodium", "allthemodium:molten_unobtainium", 3000),
     "c:ingots/iridium": ("productivemetalworks", "productivemetalworks:molten_iridium", 1000),
     "c:ingots/steel": ("productivemetalworks", "productivemetalworks:molten_steel", 1000),
+    "c:ingots/brass": ("productivemetalworks", "productivemetalworks:molten_brass", 1000),
+    "c:ingots/osmium": ("productivemetalworks", "productivemetalworks:molten_osmium", 1000),
+    "c:ingots/electrum": ("productivemetalworks", "productivemetalworks:molten_electrum", 1000),
+    "c:ingots/refined_obsidian": ("productivemetalworks", "productivemetalworks:molten_refined_obsidian", 1000),
+    "c:ingots/refined_glowstone": ("productivemetalworks", "productivemetalworks:molten_refined_glowstone", 1000),
 }
 
 BY_ID = {a.id: a for a in ALLOYS}

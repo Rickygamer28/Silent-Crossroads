@@ -205,6 +205,16 @@ final class MoltenMetalsData {
             new Spec("templar_steel", 0xFFF2D27A, 10, 1000),
             new Spec("sherwood_steel", 0xFF52873A, 10, 1000),
             new Spec("dragonslayer_steel", 0xFFE04029, 10, 2000),
+            new Spec("kinetic_brass", 0xFFF2D458, 10, 1000),
+            new Spec("arcanists_steel", 0xFF4A8AE8, 10, 1000),
+            new Spec("certus_electrum", 0xFFC8E8F8, 10, 1000),
+            new Spec("sylvan_zanite", 0xFF5B674C, 10, 900),
+            new Spec("luminous_fluix", 0xFFFDE054, 10, 1200),
+            new Spec("skyleaf_steel", 0xFF197C18, 10, 1000),
+            new Spec("runic_elementium", 0xFF5A8AD8, 10, 1200),
+            new Spec("terran_bulwark", 0xFF5AD85A, 10, 1300),
+            new Spec("bastion_knightmetal", 0xFFCCD4C5, 10, 1100),
+            new Spec("radiant_nitro", 0xFFE85050, 10, 1500),
             new Spec("neutronic_draconium", 0xFF4A4A52, 10, 3000),
             new Spec("eternium", 0xFFF0F0F0, 10, 3000)
     );

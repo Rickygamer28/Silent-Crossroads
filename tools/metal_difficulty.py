@@ -966,7 +966,14 @@ def trait_value(traits):
 # difficulty like any other metal's (alloys.py --restat).
 ALLOY_STEP = 0.25
 ALLOY_EXTRA_METAL = 0.125
-EXTERNAL_METALS = {"steel": 1.5}  # Silent Gear's Steel: iron in a blast furnace, or another mod's steel
+EXTERNAL_METALS = {  # Silent Gear's own metals that alloys use (alloy_defs.EXTERNAL)
+    "steel": 1.5,              # iron in a blast furnace, or another mod's steel
+    "brass": 1.25,             # Create: copper and zinc
+    "osmium": 1.5,             # Mekanism ore
+    "electrum": 1.5,           # gold and silver
+    "refined_obsidian": 2.75,  # Mekanism: obsidian dust and a diamond in the infuser, then the compressor
+    "refined_glowstone": 2.25, # Mekanism: glowstone in the compressor
+}
 CATALYST = {  # vanilla catalysts (a scored material's own difficulty is used where there is one)
     "minecraft:beacon": 3.75, "minecraft:dragon_breath": 3.0, "minecraft:end_crystal": 2.75,
     "minecraft:heavy_core": 3.0, "minecraft:enchanted_golden_apple": 3.0, "minecraft:totem_of_undying": 2.5,

@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/steeleaf"
+    },
+    {
+      "tag": "c:ingots/steeleaf"
+    },
+    {
+      "tag": "c:ingots/gravitite"
+    },
+    {
+      "tag": "c:ingots/gravitite"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "twilightforest",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "aether",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:skyleaf_steel_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

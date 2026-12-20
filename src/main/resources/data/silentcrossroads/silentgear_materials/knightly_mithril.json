@@ -28,14 +28,14 @@
       "armor/chestplate": 11.0,
       "armor/helmet": 4.0,
       "armor/leggings": 8.0,
-      "armor_durability": 69.0,
-      "armor_toughness": 13.5,
+      "armor_durability": 67.0,
+      "armor_toughness": 13.0,
       "attack_damage": 9.5,
       "attack_speed": 0.2,
       "attack_speed/axe": -0.1,
       "charging_value": 1.0,
       "draw_speed": 0.0,
-      "durability": 4081.0,
+      "durability": 3882.0,
       "enchantment_value": 22.0,
       "harvest_speed": 17.0,
       "harvest_tier": {
@@ -43,8 +43,8 @@
         "level_hint": "3",
         "name": "knightmetal"
       },
-      "magic_armor": 15.5,
-      "magic_damage": 9.5,
+      "magic_armor": 15.0,
+      "magic_damage": 8.5,
       "ranged_damage": 4.1,
       "rarity": 75.0,
       "traits": [

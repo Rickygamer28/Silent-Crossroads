@@ -2,7 +2,7 @@
   "name": "Bonus Halves",
   "icon": "minecraft:gold_ingot",
   "category": "silentcrossroads:bonuses",
-  "sortnum": 201,
+  "sortnum": 211,
   "pages": [
     {
       "type": "patchouli:text",
@@ -61,7 +61,11 @@
     {
       "type": "patchouli:text",
       "title": "Charged",
-      "text": "$(li)I: Speed I$(li)II: Speed I$(li)III: Speed II$(li)IV: Speed II$(li)V: Speed II$(br2)$(l)From:$() Empowered Restonia Crystal, Energite, Energized Steel, Fluxite, Pulsating Crystal, Spirited Crystal and Vibrant Alloy."
+      "text": "$(li)I: Speed I$(li)II: Speed I$(li)III: Speed II$(li)IV: Speed II$(li)V: Speed II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)From:$() Electrum, Empowered Restonia Crystal, Energite, Energized Steel, Fluxite, Pulsating Crystal, Spirited Crystal and Vibrant Alloy."
     },
     {
       "type": "patchouli:text",
@@ -79,7 +83,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)V: Each piece repairs 1 durability every 3 s$(br2)$(l)From:$() Gaia Spirit Ingot, Manasteel, Prudentium, Steeleaf and Terrasteel."
+      "text": "$(li)V: Each piece repairs 1 durability every 3 s$(br2)$(l)From:$() Gaia Spirit Ingot, Ironwood, Manasteel, Prudentium, Steeleaf and Terrasteel."
     },
     {
       "type": "patchouli:text",
@@ -93,7 +97,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)From:$() Celestial Crystal, Dream Metal, Infinity, Moonstone Shard, Rock Crystal and Starmetal."
+      "text": "$(l)From:$() Celestial Crystal, Dream Metal, Infinity, Moonstone Shard, Refined Glowstone, Rock Crystal and Starmetal."
     },
     {
       "type": "patchouli:text",
@@ -175,7 +179,7 @@
     {
       "type": "patchouli:text",
       "title": "Overclock",
-      "text": "$(li)I: Haste I$(li)II: Haste I$(li)III: Haste II$(li)IV: Haste II$(li)V: Haste II$(br2)$(l)From:$() Certus Quartz, Chrome, Fluix, Iridium, Quartz Enriched Copper and Quartz Enriched Iron."
+      "text": "$(li)I: Haste I$(li)II: Haste I$(li)III: Haste II$(li)IV: Haste II$(li)V: Haste II$(br2)$(l)From:$() Brass, Certus Quartz, Chrome, Fluix, Iridium, Quartz Enriched Copper and Quartz Enriched Iron."
     },
     {
       "type": "patchouli:text",

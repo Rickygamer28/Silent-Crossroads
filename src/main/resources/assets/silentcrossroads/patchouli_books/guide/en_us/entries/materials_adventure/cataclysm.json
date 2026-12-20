@@ -2,7 +2,7 @@
   "name": "L_Ender's Cataclysm",
   "icon": "cataclysm:textures/item/amethyst_crab_shell.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 158,
+  "sortnum": 168,
   "pages": [
     {
       "type": "patchouli:text",
@@ -19,14 +19,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ancient_metal",
       "title": "Ancient Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1787 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard II, Bastion II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1771 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard II, Bastion II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_c_ingots_ancient_metal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/black_steel",
       "title": "Black Steel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1882 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1859 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_c_ingots_black_steel"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/cursium",
       "title": "Cursium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 6950 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Maledictus).$(br)$(metal)$(l)Full set:$() Bloodthirst IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 6744 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Maledictus).$(br)$(metal)$(l)Full set:$() Bloodthirst IV.",
       "flag": "silentcrossroads_tag_c_ingots_cursium"
     },
     {

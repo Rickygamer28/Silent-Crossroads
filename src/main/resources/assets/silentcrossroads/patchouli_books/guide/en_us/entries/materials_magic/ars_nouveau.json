@@ -2,7 +2,7 @@
   "name": "Ars Nouveau",
   "icon": "ars_nouveau:textures/item/abjuration_essence.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 125,
+  "sortnum": 135,
   "pages": [
     {
       "type": "patchouli:text",
@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/source",
       "title": "Source Gem",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 640 durability.$(br)$(metal)$(l)Traits:$() Spellbound I, Brittle II, Mana Regen I (head); Holy I, Spell Damage I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 623 durability.$(br)$(metal)$(l)Traits:$() Spellbound I, Brittle II, Mana Regen I (head); Holy I, Spell Damage I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_source"
     },
     {

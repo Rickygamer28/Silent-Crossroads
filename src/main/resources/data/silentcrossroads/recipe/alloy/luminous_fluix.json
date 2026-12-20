@@ -1,0 +1,42 @@
+{
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/refined_glowstone"
+    },
+    {
+      "tag": "c:ingots/refined_glowstone"
+    },
+    {
+      "tag": "c:gems/fluix"
+    },
+    {
+      "tag": "c:gems/fluix"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "mekanism",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ae2",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "productivemetalworks",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "silentcrossroads:luminous_fluix_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

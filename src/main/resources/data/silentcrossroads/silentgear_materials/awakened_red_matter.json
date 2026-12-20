@@ -101,7 +101,7 @@
         "name": "allthemodium"
       },
       "magic_armor": 15.0,
-      "magic_damage": 10.5,
+      "magic_damage": 10.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 6.5,

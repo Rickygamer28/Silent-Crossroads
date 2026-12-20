@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:certus_electrum_ingot",
+      "required": false
+    }
+  ]
+}

@@ -15,6 +15,10 @@
   "difficulty": 2.0,
   "target": 0.315
  },
+ "arcanists_steel": {
+  "difficulty": 1.75,
+  "target": 0.325
+ },
  "aurelian_thaumium": {
   "difficulty": 3.125,
   "target": 0.46
@@ -22,6 +26,10 @@
  "awakened_red_matter": {
   "difficulty": 5.0,
   "target": 0.82
+ },
+ "bastion_knightmetal": {
+  "difficulty": 4.25,
+  "target": 0.81
  },
  "bloomsteel": {
   "difficulty": 3.375,
@@ -42,6 +50,10 @@
  "celestial_concord": {
   "difficulty": 3.75,
   "target": 0.645
+ },
+ "certus_electrum": {
+  "difficulty": 1.75,
+  "target": 0.325
  },
  "chaos_slimesteel": {
   "difficulty": 3.5,
@@ -179,9 +191,17 @@
   "difficulty": 4.375,
   "target": 0.785
  },
+ "kinetic_brass": {
+  "difficulty": 1.75,
+  "target": 0.33
+ },
  "knightly_mithril": {
   "difficulty": 4.25,
   "target": 0.72
+ },
+ "luminous_fluix": {
+  "difficulty": 2.5,
+  "target": 0.475
  },
  "mana_iridium": {
   "difficulty": 2.75,
@@ -251,6 +271,10 @@
   "difficulty": 1.75,
   "target": 0.28
  },
+ "radiant_nitro": {
+  "difficulty": 4.375,
+  "target": 0.82
+ },
  "resonant_conductium": {
   "difficulty": 3.0,
   "target": 0.45
@@ -258,6 +282,10 @@
  "runeforged_mithril": {
   "difficulty": 3.25,
   "target": 0.49
+ },
+ "runic_elementium": {
+  "difficulty": 3.25,
+  "target": 0.63
  },
  "runic_starsteel": {
   "difficulty": 2.875,
@@ -294,6 +322,10 @@
  "skyglass": {
   "difficulty": 3.125,
   "target": 0.54
+ },
+ "skyleaf_steel": {
+  "difficulty": 3.25,
+  "target": 0.61
  },
  "solar_ember": {
   "difficulty": 2.625,
@@ -347,9 +379,17 @@
   "difficulty": 4.0,
   "target": 0.62
  },
+ "sylvan_zanite": {
+  "difficulty": 2.25,
+  "target": 0.41
+ },
  "templar_steel": {
   "difficulty": 2.25,
   "target": 0.38
+ },
+ "terran_bulwark": {
+  "difficulty": 3.875,
+  "target": 0.755
  },
  "umbral_arcanite": {
   "difficulty": 1.75,

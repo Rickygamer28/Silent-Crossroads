@@ -2,7 +2,7 @@
   "name": "Mixing Alloys",
   "icon": "minecraft:lava_bucket",
   "category": "silentcrossroads:gear_forge",
-  "sortnum": 106,
+  "sortnum": 116,
   "pages": [
     {
       "type": "patchouli:text",

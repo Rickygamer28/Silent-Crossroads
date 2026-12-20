@@ -219,6 +219,21 @@
   "magic_damage": 6.0,
   "ranged_damage": 2.4
  },
+ "arcanists_steel": {
+  "armor": 15.0,
+  "armor/boots": 2.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 16.0,
+  "armor_toughness": 0.0,
+  "attack_damage": 2.0,
+  "durability": 315.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 10.0,
+  "magic_damage": 3.0,
+  "ranged_damage": 2.1
+ },
  "arcanus_dark_matter": {
   "armor": 23.0,
   "armor/boots": 5.0,
@@ -323,6 +338,21 @@
   "magic_armor": 15.0,
   "magic_damage": 15.0,
   "ranged_damage": 9.0
+ },
+ "bastion_knightmetal": {
+  "armor": 32.0,
+  "armor/boots": 5.0,
+  "armor/chestplate": 12.0,
+  "armor/helmet": 5.0,
+  "armor/leggings": 10.0,
+  "armor_durability": 52.0,
+  "armor_toughness": 17.0,
+  "attack_damage": 10.5,
+  "durability": 2625.0,
+  "harvest_speed": 21.0,
+  "magic_armor": 6.0,
+  "magic_damage": 4.0,
+  "ranged_damage": 4.0
  },
  "bedrockium": {
   "armor": 24.0,
@@ -604,6 +634,21 @@
   "magic_armor": 8.0,
   "magic_damage": 2.4,
   "ranged_damage": 2.7
+ },
+ "certus_electrum": {
+  "armor": 16.0,
+  "armor/boots": 2.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 2.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 15.0,
+  "armor_toughness": 0.0,
+  "attack_damage": 2.0,
+  "durability": 262.0,
+  "harvest_speed": 14.5,
+  "magic_armor": 12.0,
+  "magic_damage": 5.0,
+  "ranged_damage": 2.1
  },
  "certus_quartz": {
   "armor": 13.0,
@@ -2375,6 +2420,21 @@
   "magic_damage": 3.0,
   "ranged_damage": 0.5
  },
+ "kinetic_brass": {
+  "armor": 18.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 32.0,
+  "armor_toughness": 1.0,
+  "attack_damage": 4.0,
+  "durability": 525.0,
+  "harvest_speed": 10.5,
+  "magic_armor": 6.0,
+  "magic_damage": 2.0,
+  "ranged_damage": 2.0
+ },
  "knightly_ingot": {
   "armor": 20.0,
   "armor/boots": 3,
@@ -2434,6 +2494,21 @@
   "magic_armor": 7.0,
   "magic_damage": 1.8,
   "ranged_damage": 2.4
+ },
+ "luminous_fluix": {
+  "armor": 20.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 25.0,
+  "armor_toughness": 4.0,
+  "attack_damage": 5.0,
+  "durability": 898.0,
+  "harvest_speed": 14.5,
+  "magic_armor": 8.0,
+  "magic_damage": 3.0,
+  "ranged_damage": 3.0
  },
  "magenta_matter": {
   "armor": 31.0,
@@ -3236,6 +3311,21 @@
   "magic_damage": 1.2,
   "ranged_damage": 2.1
  },
+ "radiant_nitro": {
+  "armor": 25.0,
+  "armor/boots": 5.0,
+  "armor/chestplate": 9.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 7.0,
+  "armor_durability": 56.0,
+  "armor_toughness": 9.5,
+  "attack_damage": 7.0,
+  "durability": 2730.0,
+  "harvest_speed": 19.0,
+  "magic_armor": 10.0,
+  "magic_damage": 4.0,
+  "ranged_damage": 4.0
+ },
  "randomium": {
   "armor": 18.0,
   "armor/boots": 4.0,
@@ -3446,6 +3536,21 @@
   "magic_damage": 5.0,
   "ranged_damage": 2.5
  },
+ "runic_elementium": {
+  "armor": 19.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 26.0,
+  "armor_toughness": 4.5,
+  "attack_damage": 3.0,
+  "durability": 972.0,
+  "harvest_speed": 9.0,
+  "magic_armor": 13.0,
+  "magic_damage": 5.0,
+  "ranged_damage": 2.5
+ },
  "runic_starsteel": {
   "armor": 23.0,
   "armor/boots": 3.0,
@@ -3649,6 +3754,17 @@
   "durability": 511.0,
   "harvest_speed": 11.0,
   "magic_armor": 6.0,
+  "magic_damage": 2.0,
+  "ranged_damage": 2.5
+ },
+ "skyleaf_steel": {
+  "armor": 22.0,
+  "armor_durability": 38.0,
+  "armor_toughness": 7.5,
+  "attack_damage": 3.0,
+  "durability": 1639.0,
+  "harvest_speed": 9.5,
+  "magic_armor": 8.0,
   "magic_damage": 2.0,
   "ranged_damage": 2.5
  },
@@ -4008,6 +4124,21 @@
   "magic_damage": 12.0,
   "ranged_damage": 7.5
  },
+ "sylvan_zanite": {
+  "armor": 17.0,
+  "armor/boots": 2.0,
+  "armor/chestplate": 8.0,
+  "armor/helmet": 2.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 21.0,
+  "armor_toughness": 1.0,
+  "attack_damage": 2.5,
+  "durability": 420.0,
+  "harvest_speed": 7.0,
+  "magic_armor": 6.0,
+  "magic_damage": 3.0,
+  "ranged_damage": 2.1
+ },
  "templar_steel": {
   "armor": 20.0,
   "armor/boots": 3.0,
@@ -4022,6 +4153,21 @@
   "magic_armor": 13.0,
   "magic_damage": 4.0,
   "ranged_damage": 2.0
+ },
+ "terran_bulwark": {
+  "armor": 31.0,
+  "armor/boots": 5.0,
+  "armor/chestplate": 12.0,
+  "armor/helmet": 5.0,
+  "armor/leggings": 9.0,
+  "armor_durability": 69.0,
+  "armor_toughness": 16.5,
+  "attack_damage": 10.5,
+  "durability": 3485.0,
+  "harvest_speed": 21.0,
+  "magic_armor": 11.0,
+  "magic_damage": 4.5,
+  "ranged_damage": 4.5
  },
  "terrasteel": {
   "armor": 24.0,

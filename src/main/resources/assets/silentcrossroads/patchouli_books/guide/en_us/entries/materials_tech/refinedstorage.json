@@ -2,7 +2,7 @@
   "name": "Refined Storage",
   "icon": "refinedstorage:textures/item/quartz_enriched_copper.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 173,
+  "sortnum": 183,
   "pages": [
     {
       "type": "patchouli:text",
@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/quartz_enriched_copper",
       "title": "Quartz Enriched Copper",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Stone tier, 565 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Stone tier, 551 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_quartz_enriched_copper"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/quartz_enriched_iron",
       "title": "Quartz Enriched Iron",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 570 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Sturdy I, RS Link I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 562 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Sturdy I, RS Link I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_quartz_enriched_iron"
     }
   ],
