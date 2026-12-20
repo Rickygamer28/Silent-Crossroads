@@ -19,14 +19,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ancient_metal",
       "title": "Ancient Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1648 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard II, Bastion II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1783 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard II, Bastion II (head).",
       "flag": "silentcrossroads_tag_c_ingots_ancient_metal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/black_steel",
       "title": "Black Steel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1762 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1883 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).",
       "flag": "silentcrossroads_tag_c_ingots_black_steel"
     },
     {

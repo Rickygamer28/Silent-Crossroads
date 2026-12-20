@@ -61,12 +61,39 @@ STAGES = ("basic", "intermediate", "advanced", "endgame")
 FLOOR_STATS = ("durability", "armor_durability", "attack_damage", "magic_damage", "harvest_speed", "armor",
                "armor_toughness", "magic_armor", "ranged_damage")
 ARMOR_STATS = ("armor_durability", "armor", "armor_toughness", "magic_armor")
-# Materials whose stats were copied from their own mod's very strong gear (Allthemodium, Mystical Agriculture, Gobber)
-# or were high from the start: where a stat is above its target they meet in the middle, half way between their own
-# number and the target, instead of keeping it. They are the only materials balancing lowers (balance_check.py).
-MIDDLE = {"allthemodium", "vibranium", "vibranium_allthemodium_alloy", "gobber", "gobber_nether", "gobber_end",
-          "inferium", "prudentium", "tertium", "imperium", "supremium", "awakened_supremium", "ianthium",
-          "arcanus_dark_matter", "purple_geode"}
+# Own-gear strength (measured): a material whose stats before balancing sit well above what its difficulty asks for
+# (its durability, attack and armor average more than MIDDLE_MARGIN above its target percentile, or
+# MIDDLE_MARGIN_OWN_GEAR for a material that copies its own mod's gear) took them from its
+# own mod's very strong gear (Allthemodium, Mystical Agriculture, Gobber) or had them from the start. Where a stat is
+# above its target it meets it half way instead of keeping it. These are the only materials balancing lowers
+# (balance_check.py allows it for them and the alloys made from them). New materials sort themselves out.
+# Materials that copy their own mod's gear (native_gear.NATIVE, add_metals.ENDGAME) are a known cause, so their line
+# is lower than the line for any other material.
+MIDDLE_MARGIN = 0.25
+MIDDLE_MARGIN_OWN_GEAR = 0.14
+MIDDLE = set()  # filled by middle_set() each run
+
+
+def own_gear():
+    import native_gear
+    import add_metals
+    return set(native_gear.NATIVE) | set(add_metals.ENDGAME)
+
+
+def middle_set(md, base, population):
+    """The materials that meet their target half way (see MIDDLE_MARGIN)."""
+    own = own_gear()
+    out = set()
+    for mid, stats in base.items():
+        d = md.difficulty(mid)
+        if d is None or mid in md.CLOTH or mid not in {**md.METALS, **md.GEMS}:
+            continue
+        ranks = [rank(population[s], stats[s]) for s in ("durability", "attack_damage", "armor")
+                 if isinstance(stats.get(s), (int, float)) and s in population]
+        margin = MIDDLE_MARGIN_OWN_GEAR if mid in own else MIDDLE_MARGIN
+        if ranks and sum(ranks) / len(ranks) > 0.10 + 0.20 * (d - 1) + margin:
+            out.add(mid)
+    return out
 BASELINE = os.path.join(HERE, "metal_baseline.json")
 
 
@@ -156,6 +183,9 @@ def difficulty_targets(rebaseline=False):
               if mid in md.METALS or mid in md.GEMS or mid in md.CLOTH}
     # gems are measured against the metals: the same population and the same middle trait value
     median_traits = quantile([v for k, v in values.items() if k in md.METALS], 0.5)
+    MIDDLE.clear()
+    MIDDLE.update(middle_set(md, base, population))
+
     def level(m, seen=()):
         return 1 + max([level(x, seen + (m,)) for x in md.FROM.get(m, []) if x not in seen and x in every] or [0])
 

@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/red_geode",
       "title": "Red Geode",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant II, Magma Heart II (head); Mighty II, Ravager II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1501 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant II, Magma Heart II (head); Mighty II, Ravager II (setting).",
       "flag": "silentcrossroads_tag_c_gems_red_geode"
     }
   ],

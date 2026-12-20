@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/draconium",
       "title": "Draconium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2486 durability.$(br)$(metal)$(l)Traits:$() Magnetic III, Hard III, Sturdy III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 1938 durability.$(br)$(metal)$(l)Traits:$() Magnetic III, Hard III, Sturdy III (head).",
       "flag": "silentcrossroads_tag_c_ingots_draconium"
     },
     {

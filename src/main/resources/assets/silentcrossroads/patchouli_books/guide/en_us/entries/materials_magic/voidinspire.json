@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/arcane_silver",
       "title": "Arcane Silver",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1722 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lustrous I, Malleable I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1827 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lustrous I, Malleable I (head).$(br)$(metal)$(l)Full set:$() Hallowed II.",
       "flag": "silentcrossroads_tag_c_ingots_arcane_silver"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/charged_void_metal",
       "title": "Charged Void Metal",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3531 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Accelerate III (head).$(br)$(metal)$(l)Full set:$() Void III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 4748 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Accelerate III (head).$(br)$(metal)$(l)Full set:$() Void IV.",
       "flag": "silentcrossroads_tag_c_ingots_charged_void_metal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/crimson_alloy",
       "title": "Crimson Alloy",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1821 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Sharp II (head).$(br)$(metal)$(l)Full set:$() Bloodthirst II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2043 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Sharp II (head).$(br)$(metal)$(l)Full set:$() Bloodthirst II.",
       "flag": "silentcrossroads_tag_c_ingots_crimson_alloy"
     },
     {
@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dream",
       "title": "Dream Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3552 durability.$(br)$(metal)$(l)Traits:$() Moonwalker II, Lustrous II, Kitty Vision I (head).$(br)$(metal)$(l)Full set:$() Starlit III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 6448 durability.$(br)$(metal)$(l)Traits:$() Moonwalker II, Lustrous II, Kitty Vision I (head).$(br)$(metal)$(l)Full set:$() Starlit III.",
       "flag": "silentcrossroads_tag_c_ingots_dream"
     },
     {
@@ -75,7 +75,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/silverleaf",
       "title": "Silverleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1536 durability.$(br)$(metal)$(l)Traits:$() Light I, Holy I, Organic I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1715 durability.$(br)$(metal)$(l)Traits:$() Light I, Holy I, Organic I (head).",
       "flag": "silentcrossroads_tag_c_ingots_silverleaf"
     }
   ],

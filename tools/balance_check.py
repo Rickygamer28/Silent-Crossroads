@@ -65,6 +65,10 @@ def main():
             fail.append(f"{mid}: not valid JSON ({e})")
     # 1. nothing below the release, except the heads of balance.MIDDLE (they meet their target half way) and of the
     #    alloys made from them
+    metals = balance.head_metals()
+    base = json.load(open(balance.BASELINE))
+    pop = {s: [base[k].get(s, 0.0) for k in metals if k in base] for s in HEAD_STATS}
+    balance.MIDDLE.update(balance.middle_set(md, base, pop))
     lowered = set(balance.MIDDLE) | {a.id for a in ALLOYS if set(a.parents) & set(balance.MIDDLE)}
     for mid, mat in mats.items():
         if mid not in scored and mid not in alloy_ids:
@@ -137,10 +141,7 @@ def main():
                     iv = num(mats[ing]["properties"].get(part, {}).get(st))
                     if mv is not None and iv is not None and mv < iv - 1e-9:
                         fail.append(f"{mid} {part} {st}: {mv:g} is below its ingredient {ing}'s {iv:g}")
-    # 7. much stronger than its difficulty asks for (kept from before balancing, since nothing is lowered)
-    metals = balance.head_metals()
-    base = json.load(open(balance.BASELINE))
-    pop = {s: [base[k].get(s, 0.0) for k in metals if k in base] for s in HEAD_STATS}
+    # 7. much stronger than its difficulty asks for (the measured MIDDLE rule should leave none)
     for mid in scored:
         d = md.difficulty(mid)
         main = (mats.get(mid) or {}).get("properties", {}).get("silentgear:main", {})
@@ -152,6 +153,7 @@ def main():
         if ranks and sum(ranks) / len(ranks) > target + 0.25:
             warn.append(f"{mid}: difficulty {d} asks for about the {round(target * 100)}th percentile, but its stats "
                         f"sit near the {round(sum(ranks) / len(ranks) * 100)}th (kept from before balancing)")
+    print(f"meet their target half way (own-gear strength): {', '.join(sorted(balance.MIDDLE))}")
     print(f"balance check: {len(scored)} scored materials, {len(alloy_ids)} alloys, {len(sets)} metal sets: "
           f"{len(fail)} failures, {len(warn)} warnings")
     for x in fail:

@@ -11,6 +11,8 @@ progression lock the four don't show (a magic system to set up first, tools of t
 
   difficulty = source base + 0.25 per step past the first (at most +1) + gate, clamped to 1..5
   (a crafted material's base is its hardest ingredient's difficulty, and its steps count from that ingredient)
+  + TIME (built-in waiting) + DANGER (a dangerous place), and at least a quarter point past what comes before it in
+  its own mod (MOD_ORDER)
   source base: ore common 1, uncommon 1.5, rare 2, plus 0.5 in the Nether and 1 in the End or another dimension;
                mob 2, chest 2.5 (plus the dimension), fishing 2.5; boss tier 1 3, 2 3.75, 3 4.5, 4 5;
                crafted, farmed or machine-made: the difficulty of its hardest ingredient
@@ -320,6 +322,53 @@ FROM = {
 }
 
 
+# Built-in waiting (3): time a material makes you wait on top of its steps.
+TIME = {
+    "neutronium": (0.5, "the neutron collector makes one pile every few minutes"),
+    "dream_metal": (0.5, "one dream shard a night, three a crystal"),
+    "celestigem": (0.25, "goo spreads slowly"), "eclipse_alloy": (0.25, "goo spreads slowly"),
+    "time_crystal": (0.25, "budding time crystal grows slowly"),
+    "bismuth_crystal": (0.25, "bismuth clusters grow slowly"),
+    "celestial_crystal": (0.25, "grows slowly in liquid starlight"),
+}
+
+# Danger (5): where getting it is dangerous beyond what its source already counts.
+DANGER = {
+    "black_steel": (0.25, "the Frosted Prison"), "ancient_metal": (0.25, "the Cursed Pyramid"),
+    "soul_shard": (0.25, "Eidolon catacombs (wraiths, necromancers)"),
+    "carminite": (0.25, "the Dark Tower"), "wrought_iron": (0.25, "Twilight Forest strongholds"),
+    "ghost_ingot": (0.25, "haunted graveyards"), "allthemodium": (0.25, "the deep dark"),
+    "crimson_metal": (0.25, "Crimson Cult knights"), "charged_void_metal": (0.25, "the Eldritch Guardian"),
+}
+
+# Place in its own mod (6): each mod's progression, earliest first. A material in a later step is at least a quarter
+# point harder than the hardest material in the step before it.
+MOD_ORDER = {
+    "twilightforest": [["ironwood_ingot", "steeleaf_ingot"], ["naga_scale"], ["fiery_ingot"], ["knightly_ingot"],
+                       ["carminite"], ["alpha_yeti_fur"]],
+    "undergarden": [["cloggrum"], ["froststeel"], ["utherium", "regalium"], ["forgotten_metal"]],
+    "aether": [["zanite"], ["gravitite"]],
+    "botania": [["manasteel"], ["elementium"], ["terrasteel"], ["gaia"]],
+    "powah": [["energized_steel"], ["blazing_crystal"], ["niotic_crystal"], ["spirited_crystal"], ["nitro_crystal"]],
+    "malum": [["hallowed_gold"], ["soul_stained_steel"], ["malignant_pewter"]],
+    "justdirethings": [["ferricore"], ["blazegold"], ["celestigem"], ["time_crystal", "eclipse_alloy"]],
+    "pastel": [["topaz_shard", "citrine_shard"], ["onyx_shard"], ["moonstone_shard"], ["bismuth_crystal"]],
+    "oritech": [["adamant", "fluxite"], ["energite"], ["duratium"], ["prometheum"]],
+    "timevortex": [["artron_crystal", "zeiton"], ["zeiton_steel"], ["dwarf_star_alloy"]],
+    "cataclysm": [["ancient_metal", "black_steel"], ["enderite"], ["cursium"]],
+    "irons_spellbooks": [["mithril"], ["arcane_ingot"], ["pyrium"]],
+    "voidinspire": [["silverleaf"], ["arcane_silver"], ["crimson_alloy", "dream_metal"], ["charged_void_metal"]],
+    "thaumaturge": [["amber", "quicksilver"], ["thaumium"], ["void_metal"]],
+    "eidolon": [["pewter"], ["arcane_gold"], ["shadow_gem"]],
+    "astralsorcery": [["starmetal"], ["rock_crystal"], ["celestial_crystal"]],
+}
+AFTER = {}
+for _steps in MOD_ORDER.values():
+    for _i in range(1, len(_steps)):
+        for _m in _steps[_i]:
+            AFTER.setdefault(_m, []).extend(_steps[_i - 1])
+
+
 def difficulty(mid, _seen=None):
     """1..5, or None for a material not listed."""
     entry = METALS.get(mid) or GEMS.get(mid) or CLOTH.get(mid)
@@ -339,7 +388,10 @@ def difficulty(mid, _seen=None):
     # never easier than a listed material it is made from or gated by
     seen = (_seen or set()) | {mid}
     base = max([base] + [difficulty(f, seen) or 0 for f in FROM.get(mid, []) if f not in seen])
-    return max(1.0, min(5.0, base + min(1.0, 0.25 * max(0, depth - 1)) + gate))
+    total = base + min(1.0, 0.25 * max(0, depth - 1)) + gate + TIME.get(mid, (0,))[0] + DANGER.get(mid, (0,))[0]
+    # and a quarter point past what comes before it in its own mod
+    total = max([total] + [(difficulty(e, seen) or 0) + 0.25 for e in AFTER.get(mid, []) if e not in seen])
+    return max(1.0, min(5.0, total))
 
 
 # ---------------------------------------------------------------- trait value

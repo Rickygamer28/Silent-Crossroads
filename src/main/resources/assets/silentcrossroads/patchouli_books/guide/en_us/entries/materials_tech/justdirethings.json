@@ -19,14 +19,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/celestigem",
       "title": "Celestigem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1682 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Light II, Moonwalker II (head).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1801 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Light II, Moonwalker II (head).",
       "flag": "silentcrossroads_tag_c_gems_celestigem"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/eclipsealloy",
       "title": "Eclipse Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3594 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Kitty Vision I (head).$(br)$(metal)$(l)Full set:$() Nightstalker III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 4189 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Kitty Vision I (head).$(br)$(metal)$(l)Full set:$() Nightstalker III.",
       "flag": "silentcrossroads_tag_c_ingots_eclipsealloy"
     },
     {
@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/time_crystal",
       "title": "Time Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 3326 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Time Warp I (head); Frenzy I, Swiftness I (setting).$(br)$(metal)$(l)Full set:$() Chrono III.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 4161 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Time Warp I (head); Frenzy I, Swiftness I (setting).$(br)$(metal)$(l)Full set:$() Chrono III.",
       "flag": "silentcrossroads_tag_c_gems_time_crystal"
     }
   ],

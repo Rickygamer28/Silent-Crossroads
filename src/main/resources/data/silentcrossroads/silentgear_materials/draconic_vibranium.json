@@ -92,7 +92,7 @@
       "armor/leggings": 11.0,
       "armor_durability": 164.0,
       "armor_toughness": 20.5,
-      "attack_damage": 17.0,
+      "attack_damage": 17.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
@@ -108,7 +108,7 @@
       "magic_damage": 11.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 6.5,
+      "ranged_damage": 7.0,
       "rarity": 105.0,
       "traits": [
         {

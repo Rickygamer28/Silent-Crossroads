@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/bismuth_crystal",
       "title": "Bismuth Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2054 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Crushing II (head); Lucky II, Gilded II (setting).$(br)$(metal)$(l)Full set:$() Chaos II.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2466 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Crushing II (head); Lucky II, Gilded II (setting).$(br)$(metal)$(l)Full set:$() Chaos II.",
       "flag": "silentcrossroads_tag_c_gems_bismuth_crystal"
     },
     {
@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/moonstone_shard",
       "title": "Moonstone Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1742 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I, Lustrous I, Moonlit I (head).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1851 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I, Lustrous I, Moonlit I (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_moonstone_shard"
     },
     {

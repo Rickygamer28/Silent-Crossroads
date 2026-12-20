@@ -1,37 +1,37 @@
 [
  {
   "id": "allthemodium",
-  "difficulty": 3.5,
+  "difficulty": 3.75,
   "half": "bulwark",
   "level": 3
  },
  {
   "id": "vibranium",
-  "difficulty": 4.0,
+  "difficulty": 4.25,
   "half": "warborn",
   "level": 3
  },
  {
   "id": "unobtainium",
-  "difficulty": 4.5,
+  "difficulty": 4.75,
   "half": "matter",
   "level": 4
  },
  {
   "id": "unobtainium_allthemodium_alloy",
-  "difficulty": 4.5,
+  "difficulty": 4.75,
   "half": "bulwark",
   "level": 4
  },
  {
   "id": "unobtainium_vibranium_alloy",
-  "difficulty": 4.5,
+  "difficulty": 4.75,
   "half": "warborn",
   "level": 4
  },
  {
   "id": "vibranium_allthemodium_alloy",
-  "difficulty": 4.0,
+  "difficulty": 4.25,
   "half": "bulwark",
   "level": 3
  },
@@ -43,9 +43,9 @@
  },
  {
   "id": "neutronium",
-  "difficulty": 4.25,
+  "difficulty": 4.75,
   "half": "matter",
-  "level": 3
+  "level": 4
  },
  {
   "id": "infinity",
@@ -102,6 +102,12 @@
   "level": 3
  },
  {
+  "id": "arcane_gold",
+  "difficulty": 3.0,
+  "half": "arcane",
+  "level": 2
+ },
+ {
   "id": "evil_infused_iron",
   "difficulty": 3.75,
   "half": "shadow",
@@ -109,7 +115,7 @@
  },
  {
   "id": "ghost_ingot",
-  "difficulty": 3.0,
+  "difficulty": 3.25,
   "half": "shadow",
   "level": 2
  },
@@ -133,7 +139,7 @@
  },
  {
   "id": "eclipse_alloy",
-  "difficulty": 4.0,
+  "difficulty": 4.25,
   "half": "shadow",
   "level": 3
  },
@@ -295,9 +301,9 @@
  },
  {
   "id": "crimson_metal",
-  "difficulty": 4.25,
+  "difficulty": 4.5,
   "half": "blood",
-  "level": 3
+  "level": 4
  },
  {
   "id": "fibric",
@@ -337,7 +343,7 @@
  },
  {
   "id": "wrought_iron",
-  "difficulty": 3.75,
+  "difficulty": 4.0,
   "half": "bulwark",
   "level": 3
  },
@@ -354,40 +360,46 @@
   "level": 3
  },
  {
-  "id": "crimson_alloy",
+  "id": "arcane_silver",
   "difficulty": 3.0,
+  "half": "holy",
+  "level": 2
+ },
+ {
+  "id": "crimson_alloy",
+  "difficulty": 3.25,
   "half": "blood",
   "level": 2
  },
  {
   "id": "dream_metal",
-  "difficulty": 3.75,
+  "difficulty": 4.25,
   "half": "star",
   "level": 3
  },
  {
   "id": "charged_void_metal",
-  "difficulty": 4.25,
+  "difficulty": 4.5,
   "half": "void",
-  "level": 3
+  "level": 4
  },
  {
   "id": "bismuth_crystal",
-  "difficulty": 3.0,
+  "difficulty": 3.25,
   "half": "chaos",
   "level": 2
  },
  {
   "id": "carminite",
-  "difficulty": 3.0,
+  "difficulty": 4.25,
   "half": "ember",
-  "level": 2
+  "level": 3
  },
  {
   "id": "celestial_crystal",
-  "difficulty": 3.25,
+  "difficulty": 3.5,
   "half": "star",
-  "level": 2
+  "level": 3
  },
  {
   "id": "chaos_heart",
@@ -433,13 +445,13 @@
  },
  {
   "id": "shadow_gem",
-  "difficulty": 3.0,
+  "difficulty": 3.25,
   "half": "shadow",
   "level": 2
  },
  {
   "id": "time_crystal",
-  "difficulty": 3.5,
+  "difficulty": 3.75,
   "half": "time",
   "level": 3
  },

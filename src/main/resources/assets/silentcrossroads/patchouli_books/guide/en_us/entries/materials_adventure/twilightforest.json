@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/carminite",
       "title": "Carminite",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Coating, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1748 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Fiery II, Refractive I (head); Mighty II, Ward Shell II (setting).$(br)$(metal)$(l)Full set:$() Ember II.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Coating, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 3929 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Fiery II, Refractive I (head); Mighty II, Ward Shell II (setting).$(br)$(metal)$(l)Full set:$() Ember III.",
       "flag": "silentcrossroads_tag_c_gems_carminite"
     },
     {
@@ -82,7 +82,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/knightmetal",
       "title": "Knightmetal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Knightmetal tier, 1859 durability.$(br)$(metal)$(l)Traits:$() Knight's Bulwark I, Adamant II, Sturdy II (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Knightmetal tier, 3923 durability.$(br)$(metal)$(l)Traits:$() Knight's Bulwark I, Adamant II, Sturdy II (head).",
       "flag": "silentcrossroads_tag_c_ingots_knightmetal"
     },
     {
@@ -138,7 +138,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/wrought_iron",
       "title": "Wrought Iron",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 4004 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Heavy II, Sturdy I (head).$(br)$(metal)$(l)Full set:$() Bulwark III.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 5410 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Heavy II, Sturdy I (head).$(br)$(metal)$(l)Full set:$() Bulwark III.",
       "flag": "silentcrossroads_tag_c_ingots_wrought_iron"
     }
   ],

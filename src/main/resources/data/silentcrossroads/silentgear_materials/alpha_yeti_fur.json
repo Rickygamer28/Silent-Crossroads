@@ -77,17 +77,17 @@
       ]
     },
     "silentgear:main": {
-      "armor": 23.5,
-      "armor/boots": 3.5,
-      "armor/chestplate": 8.2,
-      "armor/helmet": 4.7,
-      "armor/leggings": 7.0,
-      "armor_durability": 43.0,
-      "armor_toughness": 11.5,
+      "armor": 27.0,
+      "armor/boots": 4.0,
+      "armor/chestplate": 9.4,
+      "armor/helmet": 5.4,
+      "armor/leggings": 8.1,
+      "armor_durability": 66.0,
+      "armor_toughness": 19.5,
       "charging_value": 1.0,
       "durability": 640.0,
       "enchantment_value": 16.0,
-      "magic_armor": 9.5,
+      "magic_armor": 11.0,
       "rarity": 80.0,
       "traits": [
         {
