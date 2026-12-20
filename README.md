@@ -338,7 +338,7 @@ Set bonuses aren't traits: they never take one of the alloy's trait slots (`set_
 
 ### Metal sets
 
-A full set of armor whose plates are all one hard-to-get mod metal or gem (difficulty 3 or more) gives that material's half on its own, at a level from its difficulty: II at 3, III at 3.5 to 4, IV at 4.5 to 5. An alloy brings two or more halves, so alloys stay the better sets. Cursium gives Bloodthirst IV, Prometheum Promethean IV, Mithminite Arcane IV, the ProjectE and ProjectExpansion matters Dense Matter IV; 81 materials in all, listed in the guide's **Metal Sets** page and on each material's guide card. Materials that already carry a set trait of their own (Awakened Draconium, Red Matter, the Dragonsteels, Knightmetal, End Gobber) are left out. The armor tooltip shows it like an alloy set, and with JEI or EMI every material with a set bonus has an info page saying what it gives.
+A full set of armor whose plates are all one hard-to-get mod metal or gem (difficulty 3 or more) gives that material's half on its own, at a level from its difficulty: II at 3, III at 3.5 to 4, IV at 4.5 to 5. An alloy brings two or more halves, so alloys stay the better sets. Cursium gives Bloodthirst IV, Prometheum Promethean IV, Mithminite Arcane IV, the ProjectE and ProjectExpansion matters Dense Matter IV; 85 materials in all, listed in the guide's **Metal Sets** page and on each material's guide card. Materials that already carry a set trait of their own (Awakened Draconium, Red Matter, the Dragonsteels, Knightmetal, End Gobber) are left out. The armor tooltip shows it like an alloy set, and with JEI or EMI every material with a set bonus has an info page saying what it gives.
 
 ### Trait combos
 

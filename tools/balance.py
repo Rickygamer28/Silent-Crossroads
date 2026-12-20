@@ -111,7 +111,8 @@ def difficulty_targets(rebaseline=False):
 
     def before(mid, stat):
         main = every[mid][1]["properties"]["silentgear:main"]
-        return base.get(mid, {}).get(stat, main.get(stat, 0)) if mid in base else main.get(stat, 0)
+        # a stat the material didn't have before balancing counts as 0 (balancing or the alloy restat may add it)
+        return base[mid].get(stat, 0.0) if mid in base else main.get(stat, 0)
     population = {s: [before(mid, s) for mid in metals if isinstance(before(mid, s), (int, float))] for s in FLOOR_STATS}
     values = {mid: md.trait_value(m["properties"]["silentgear:main"].get("traits", [])) for mid, (_, m) in every.items()
               if mid in md.METALS or mid in md.GEMS or mid in md.CLOTH}
@@ -138,11 +139,14 @@ def difficulty_targets(rebaseline=False):
             if new > old:
                 lifted.append((s, old, new))
         # per-slot armor follows the total
-        if "armor" in ranks and before(mid, "armor"):
-            for slot in ("helmet", "chestplate", "leggings", "boots"):
+        # (scaled from the pieces' own total, so they add up to the armor value even where they didn't before)
+        pieces = {s: base.get(mid, {}).get(f"armor/{s}") for s in ("helmet", "chestplate", "leggings", "boots")}
+        pieces_total = sum(v for v in pieces.values() if v) or 0
+        if "armor" in ranks and pieces_total:
+            for slot, was in pieces.items():
                 key = f"armor/{slot}"
-                if key in base.get(mid, {}):
-                    v = round(base[mid][key] * main["armor"] / before(mid, "armor"), 1)
+                if was is not None:
+                    v = round(was * main["armor"] / pieces_total, 1)
                     if main.get(key) != v:
                         main[key] = v
                         dirty = True

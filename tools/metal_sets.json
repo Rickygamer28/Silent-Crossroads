@@ -73,13 +73,13 @@
  },
  {
   "id": "perfect_buddysteel",
-  "difficulty": 3.5,
+  "difficulty": 3.25,
   "half": "fortune",
-  "level": 3
+  "level": 2
  },
  {
   "id": "true_perfect_buddysteel",
-  "difficulty": 4.0,
+  "difficulty": 3.75,
   "half": "fortune",
   "level": 3
  },
@@ -189,6 +189,12 @@
   "id": "iesnium",
   "difficulty": 3.0,
   "half": "ender",
+  "level": 2
+ },
+ {
+  "id": "energite",
+  "difficulty": 3.0,
+  "half": "energy",
   "level": 2
  },
  {
@@ -313,15 +319,15 @@
  },
  {
   "id": "fibric",
-  "difficulty": 3.25,
+  "difficulty": 4.5,
   "half": "chaos",
-  "level": 2
+  "level": 4
  },
  {
   "id": "rifting",
-  "difficulty": 3.25,
+  "difficulty": 4.5,
   "half": "ender",
-  "level": 2
+  "level": 4
  },
  {
   "id": "salis",

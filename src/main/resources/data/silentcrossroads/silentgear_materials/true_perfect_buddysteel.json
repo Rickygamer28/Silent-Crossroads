@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 10.0
+        "value": 8.0
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -157,7 +157,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.28
+        "value": 0.27
       },
       "traits": [
         {

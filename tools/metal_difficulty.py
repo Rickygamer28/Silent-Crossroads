@@ -49,13 +49,13 @@ METALS = {
     # Botania
     "manasteel": ("crafted", 1.0, 1, 0.5, "iron in a mana pool"),
     "elementium": ("crafted", 1.5, 2, 0.5, "manasteel traded through the elven portal"),
-    "terrasteel": ("crafted", 2.0, 3, 1.0, "manasteel, mana pearl and mana diamond on the Terrestrial Agglomeration Plate"),
+    "terrasteel": ("crafted", 2.5, 1, 1.0, "manasteel, mana pearl and mana diamond on the Terrestrial Agglomeration Plate"),
     "gaia": ("boss", ("overworld", 3, "Gaia Guardian"), 1, 0.0, "terrasteel and Gaia Guardian life essence"),
     # Buddycards
     "buddysteel": ("crafted", 1.5, 1, 0.5, "iron, lapis and cards, charged"),
     "charged_buddysteel": ("crafted", 2.0, 2, 0.5, "buddysteel charged with luminis and zylex"),
-    "perfect_buddysteel": ("crafted", 2.5, 3, 0.5, "with crimson luminis and void zylex"),
-    "true_perfect_buddysteel": ("crafted", 2.75, 4, 0.5, "the last buddysteel charge"),
+    "perfect_buddysteel": ("crafted", 2.75, 1, 0.5, "charged buddysteel charged again with crimson luminis and void zylex"),
+    "true_perfect_buddysteel": ("crafted", 3.25, 1, 0.5, "perfect buddysteel given the last buddysteel charge"),
     # Cataclysm
     "ancient_metal": ("boss", ("overworld", 1, "Kobolediator, Wadjet"), 1, 0.0, "dropped in the Cursed Pyramid and Sunken City"),
     "black_steel": ("boss", ("overworld", 1, "Aptrgangr"), 1, 0.0, "dropped by Aptrgangr; also in Frosted Prison chests"),
@@ -133,7 +133,7 @@ METALS = {
     "iesnium": ("ore", ("nether", "rare"), 1, 0.5, "hidden Nether ore, needs otherworld sight"),
     # Oritech
     "adamant": ("crafted", 2.0, 1, 0.5, "nickel and diamond in the foundry"),
-    "energite": ("crafted", 2.0, 2, 0.5, "nickel and fluxite"),
+    "energite": ("crafted", 2.5, 1, 0.5, "nickel and fluxite"),
     "duratium": ("crafted", 3.0, 2, 0.5, "platinum and netherite"),
     "prometheum": ("crafted", 4.0, 4, 1.0, "the atomic forge: overcharged crystals and a heisenberg compensator"),
     # Powah
@@ -165,8 +165,8 @@ METALS = {
     "mithminite": ("crafted", 5.0, 4, 0.5, "adaminite infused with mithrillium and quicksilver"),
     "ichorium": ("crafted", 3.75, 3, 0.5, "thaumium, diamond and ichor (a nether star infusion makes 8)"),
     "crimson_metal": ("crafted", 4.25, 2, 0.25, "void metal infused with two crimson blades from cultist leaders"),
-    "fibric": ("crafted", 2.5, 2, 0.5, "infusion with void metal and taint fibre"),
-    "rifting": ("crafted", 2.5, 2, 0.5, "crucible with void metal"),
+    "fibric": ("crafted", 4.25, 1, 0.25, "infusion with void metal and taint fibre"),
+    "rifting": ("crafted", 4.25, 1, 0.25, "crucible with void metal"),
     "salis": ("crafted", 4.25, 1, 0.0, "void metal infused with salis mundus"),
     # Time Vortex
     "artronic_gold": ("crafted", 1.0, 1, 0.5, "gold, redstone and glowstone in the mixer"),
@@ -206,7 +206,7 @@ GEMS = {
     "blazing_quartz": ("ore", ("nether", "uncommon"), 1, 0.0, "Malum Nether ore"),
     "blue_geode": ("ore", ("overworld", "rare"), 1, 0.0, "rare deep Wyrmroost ore"),
     "carminite": ("crafted", 3.0, 1, 0.0, "borer essence and a ghast tear from the Dark Tower; also dropped by the Ur-Ghast"),
-    "celestial_crystal": ("crafted", 2.0, 3, 0.75, "rock crystal grown in liquid starlight, then attuned"),
+    "celestial_crystal": ("crafted", 2.75, 1, 0.5, "rock crystal grown in liquid starlight, then attuned"),
     "celestigem": ("crafted", 2.0, 3, 0.0, "tier 3 goo spreading onto diamond blocks"),
     "certus_quartz": ("ore", ("overworld", "uncommon"), 1, 0.0, "clusters in meteorites, then grown on budding quartz"),
     "chaos_heart": ("boss", ("end", 4, "Chaos Guardian"), 1, 0.0, "dropped by the Chaos Guardian"),
@@ -218,7 +218,7 @@ GEMS = {
     "dark_gem": ("ore", ("overworld", "common"), 1, 0.0, "common EvilCraft ore"),
     "dark_power_gem": ("crafted", 1.0, 2, 0.5, "dark gem infused with blood"),
     "diamatine_crystal": ("crafted", 2.0, 1, 0.5, "diamond in the atomic reconstructor"),
-    "dragonstone": ("crafted", 2.0, 3, 0.5, "mana diamond traded through the elven portal"),
+    "dragonstone": ("crafted", 2.5, 1, 0.5, "mana diamond traded through the elven portal"),
     "emeradic_crystal": ("crafted", 1.5, 1, 0.5, "emerald in the atomic reconstructor"),
     "empowered_diamatine_crystal": ("crafted", 2.5, 2, 0.75, "diamatine crystal on the empowerer"),
     "empowered_emeradic_crystal": ("crafted", 2.0, 2, 0.75, "emeradic crystal on the empowerer"),

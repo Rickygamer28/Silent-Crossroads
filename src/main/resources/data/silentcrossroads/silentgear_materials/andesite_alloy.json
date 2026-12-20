@@ -24,10 +24,10 @@
   "properties": {
     "silentgear:main": {
       "armor": 16.0,
-      "armor/boots": 1.6,
-      "armor/chestplate": 6.4,
-      "armor/helmet": 1.6,
-      "armor/leggings": 4.8,
+      "armor/boots": 1.8,
+      "armor/chestplate": 7.1,
+      "armor/helmet": 1.8,
+      "armor/leggings": 5.3,
       "armor_durability": 19.0,
       "armor_toughness": 1.5,
       "attack_damage": 3.0,

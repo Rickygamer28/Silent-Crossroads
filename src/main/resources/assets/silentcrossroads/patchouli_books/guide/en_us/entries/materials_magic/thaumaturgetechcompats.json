@@ -19,14 +19,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/fibric",
       "title": "Fibric",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 2419 durability.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Bending II (head).$(br)$(metal)$(l)Full set:$() Chaos II.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Bending II (head).$(br)$(metal)$(l)Full set:$() Chaos IV.",
       "flag": "silentcrossroads_tag_c_ingots_fibric"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/rifting",
       "title": "Rifting Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2000 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach II, Light II (head).$(br)$(metal)$(l)Full set:$() Ender II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 8640 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach II, Light II (head).$(br)$(metal)$(l)Full set:$() Ender IV.",
       "flag": "silentcrossroads_tag_c_ingots_rifting"
     },
     {
