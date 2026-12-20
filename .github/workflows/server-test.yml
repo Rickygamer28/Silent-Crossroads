@@ -196,7 +196,11 @@ jobs:
               tech_ok = bool(m) and int(m.group(1)) == int(m.group(2)) >= need
               print(f"Alloys cast (at least {need}): {tech_ok}")
           print(f"Epic Knights check passed: {ek_ok}")
-          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok or not progress_ok or not tech_ok:
+          # any problem the casting check lists (CastingCheck) fails the run
+          cast_problems = [l for l in log if "[casting check]" in l and "casting problems:" in l]
+          casting_ok = not cast_problems
+          print(f"Casting check without problems: {casting_ok}")
+          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok or not progress_ok or not tech_ok or not casting_ok:
               sys.exit(1)
           EOF
 

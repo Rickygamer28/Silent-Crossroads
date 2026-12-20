@@ -92,14 +92,24 @@ public final class CastingCheck {
         }
         out.accept(alloysOk + " of " + AlloyItems.recipes().size() + " Crossroads alloys cast correctly");
 
-        // our add-on part casts: molten iron into each, and each cast can be made
-        Fluid iron = firstFluid("c:molten_iron");
+        // our add-on part casts: molten iron into each, and each cast can be made. Big packs tag several molten irons;
+        // Productive Metalworks' own is the one its foundry makes, so that one must work. The rest are only reported.
+        List<Fluid> irons = sourceFluids("c:molten_iron");
+        Fluid iron = irons.stream().filter(f -> BuiltInRegistries.FLUID.getKey(f).getNamespace().equals("productivemetalworks"))
+                .findFirst().orElse(irons.isEmpty() ? null : irons.get(0));
         int filled = 0, makeable = 0;
         List<RecipeHolder<ItemCastingRecipe>> castRecipes = level.getRecipeManager().getAllRecipesFor(MetalworksRegistrator.ITEM_CASTING_TYPE.get());
         for (var cast : CastItems.casts()) {
             Item item = cast.get();
             if (iron != null && !castResult(level, new ItemStack(item), iron).isEmpty()) filled++;
-            else problems.add(BuiltInRegistries.ITEM.getKey(item).getPath() + ": molten iron makes nothing in it");
+            else problems.add(BuiltInRegistries.ITEM.getKey(item).getPath() + ": molten iron ("
+                    + (iron == null ? "none tagged" : BuiltInRegistries.FLUID.getKey(iron)) + ") makes nothing in it");
+            for (Fluid other : irons) {
+                if (other == iron) continue;
+                boolean ok = !castResult(level, new ItemStack(item), other).isEmpty();
+                out.accept(BuiltInRegistries.ITEM.getKey(item).getPath() + " with " + BuiltInRegistries.FLUID.getKey(other)
+                        + ": " + (ok ? "fills" : "makes nothing (Silent Gear Metalworks doesn't map it to iron)"));
+            }
             if (castRecipes.stream().anyMatch(r -> r.value().result.is(item))) makeable++;
             else problems.add(BuiltInRegistries.ITEM.getKey(item).getPath() + ": no recipe makes this cast");
         }
@@ -191,6 +201,15 @@ public final class CastingCheck {
         } catch (Exception | LinkageError e) {
             problems.add("gear melting check failed: " + e);
         }
+    }
+
+    /** Every source fluid in a fluid tag, in tag order. */
+    private static List<Fluid> sourceFluids(String tag) {
+        List<Fluid> out = new ArrayList<>();
+        for (var h : BuiltInRegistries.FLUID.getTagOrEmpty(TagKey.create(net.minecraft.core.registries.Registries.FLUID, ResourceLocation.parse(tag)))) {
+            if (h.value().isSource(h.value().defaultFluidState())) out.add(h.value());
+        }
+        return out;
     }
 
     private static Fluid firstFluid(String tag) {
