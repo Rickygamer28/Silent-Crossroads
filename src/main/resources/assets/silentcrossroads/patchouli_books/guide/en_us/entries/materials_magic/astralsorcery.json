@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/celestial_crystal",
       "title": "Celestial Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2100 durability.$(br)$(metal)$(l)Traits:$() Stellar II, Lustrous II, Refractive I (head); Starlit II, Starlight Lens II (setting).$(br)$(metal)$(l)Full set:$() Starlit II.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2321 durability.$(br)$(metal)$(l)Traits:$() Stellar II, Lustrous II, Refractive I (head); Starlit II, Starlight Lens II (setting).$(br)$(metal)$(l)Full set:$() Starlit II.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_celestial_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/resonating_gem",
       "title": "Resonating Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Stellar II, Refractive I, Lustrous II (head); Starlit II, Farsight II (setting).$(br)$(metal)$(l)Full set:$() Starlit II.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1763 durability.$(br)$(metal)$(l)Traits:$() Stellar II, Refractive I, Lustrous II (head); Starlit II, Farsight II (setting).",
       "flag": "silentcrossroads_tag_c_gems_resonating_gem"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/rock_crystal",
       "title": "Rock Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1804 durability.$(br)$(metal)$(l)Traits:$() Stellar I, Refractive I, Lustrous I (head); Starlit I, Farsight I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1794 durability.$(br)$(metal)$(l)Traits:$() Stellar I, Refractive I, Lustrous I (head); Starlit I, Farsight I (setting).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_rock_crystal"
     },
     {

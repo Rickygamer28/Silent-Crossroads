@@ -19,13 +19,13 @@
  },
  {
   "id": "unobtainium_allthemodium_alloy",
-  "difficulty": 4.75,
+  "difficulty": 4.5,
   "half": "bulwark",
   "level": 4
  },
  {
   "id": "unobtainium_vibranium_alloy",
-  "difficulty": 4.75,
+  "difficulty": 4.5,
   "half": "warborn",
   "level": 4
  },
@@ -37,7 +37,7 @@
  },
  {
   "id": "crystal_matrix",
-  "difficulty": 4.75,
+  "difficulty": 4.5,
   "half": "warborn",
   "level": 4
  },
@@ -73,27 +73,15 @@
  },
  {
   "id": "perfect_buddysteel",
-  "difficulty": 3.25,
+  "difficulty": 3.0,
   "half": "fortune",
   "level": 2
  },
  {
   "id": "true_perfect_buddysteel",
-  "difficulty": 3.75,
+  "difficulty": 3.5,
   "half": "fortune",
   "level": 3
- },
- {
-  "id": "ancient_metal",
-  "difficulty": 3.0,
-  "half": "time",
-  "level": 2
- },
- {
-  "id": "black_steel",
-  "difficulty": 3.0,
-  "half": "frost",
-  "level": 2
  },
  {
   "id": "cursium",
@@ -112,18 +100,6 @@
   "difficulty": 3.75,
   "half": "holy",
   "level": 3
- },
- {
-  "id": "end_steel",
-  "difficulty": 3.25,
-  "half": "ender",
-  "level": 2
- },
- {
-  "id": "vibrant_alloy",
-  "difficulty": 3.25,
-  "half": "energy",
-  "level": 2
  },
  {
   "id": "evil_infused_iron",
@@ -163,7 +139,7 @@
  },
  {
   "id": "malignant_pewter",
-  "difficulty": 3.75,
+  "difficulty": 3.5,
   "half": "blood",
   "level": 3
  },
@@ -175,13 +151,13 @@
  },
  {
   "id": "awakened_supremium",
-  "difficulty": 4.25,
+  "difficulty": 3.5,
   "half": "warborn",
   "level": 3
  },
  {
   "id": "insanium",
-  "difficulty": 4.25,
+  "difficulty": 4.0,
   "half": "warborn",
   "level": 3
  },
@@ -199,9 +175,9 @@
  },
  {
   "id": "duratium",
-  "difficulty": 3.75,
+  "difficulty": 3.25,
   "half": "bulwark",
-  "level": 3
+  "level": 2
  },
  {
   "id": "prometheum",
@@ -211,13 +187,13 @@
  },
  {
   "id": "dark_matter",
-  "difficulty": 4.0,
+  "difficulty": 3.5,
   "half": "matter",
   "level": 3
  },
  {
   "id": "magenta_matter",
-  "difficulty": 5.0,
+  "difficulty": 4.5,
   "half": "matter",
   "level": 4
  },
@@ -289,13 +265,13 @@
  },
  {
   "id": "void_metal",
-  "difficulty": 4.25,
+  "difficulty": 4.0,
   "half": "void",
   "level": 3
  },
  {
   "id": "adaminite",
-  "difficulty": 5.0,
+  "difficulty": 4.5,
   "half": "bulwark",
   "level": 4
  },
@@ -307,39 +283,39 @@
  },
  {
   "id": "ichorium",
-  "difficulty": 4.75,
+  "difficulty": 4.5,
   "half": "holy",
   "level": 4
  },
  {
   "id": "crimson_metal",
-  "difficulty": 4.75,
+  "difficulty": 4.25,
   "half": "blood",
-  "level": 4
+  "level": 3
  },
  {
   "id": "fibric",
-  "difficulty": 4.5,
+  "difficulty": 4.25,
   "half": "chaos",
-  "level": 4
+  "level": 3
  },
  {
   "id": "rifting",
-  "difficulty": 4.5,
+  "difficulty": 4.25,
   "half": "ender",
-  "level": 4
+  "level": 3
  },
  {
   "id": "salis",
-  "difficulty": 4.25,
+  "difficulty": 4.0,
   "half": "arcane",
   "level": 3
  },
  {
   "id": "dwarf_star_alloy",
-  "difficulty": 3.5,
+  "difficulty": 3.25,
   "half": "matter",
-  "level": 3
+  "level": 2
  },
  {
   "id": "steeleaf_ingot",
@@ -372,32 +348,20 @@
   "level": 3
  },
  {
-  "id": "arcane_silver",
-  "difficulty": 3.25,
-  "half": "holy",
-  "level": 2
- },
- {
   "id": "crimson_alloy",
-  "difficulty": 3.25,
+  "difficulty": 3.0,
   "half": "blood",
   "level": 2
  },
  {
-  "id": "dream_metal",
-  "difficulty": 3.25,
-  "half": "star",
-  "level": 2
- },
- {
   "id": "charged_void_metal",
-  "difficulty": 4.75,
+  "difficulty": 4.25,
   "half": "void",
-  "level": 4
+  "level": 3
  },
  {
   "id": "bismuth_crystal",
-  "difficulty": 3.25,
+  "difficulty": 3.0,
   "half": "chaos",
   "level": 2
  },
@@ -427,25 +391,13 @@
  },
  {
   "id": "empowered_diamatine_crystal",
-  "difficulty": 3.5,
+  "difficulty": 3.25,
   "half": "bulwark",
-  "level": 3
- },
- {
-  "id": "empowered_emeradic_crystal",
-  "difficulty": 3.0,
-  "half": "fortune",
   "level": 2
  },
  {
-  "id": "ender_crystal",
-  "difficulty": 3.75,
-  "half": "ender",
-  "level": 3
- },
- {
   "id": "nitro_crystal",
-  "difficulty": 4.25,
+  "difficulty": 4.0,
   "half": "storm",
   "level": 3
  },
@@ -457,7 +409,7 @@
  },
  {
   "id": "prescient_crystal",
-  "difficulty": 4.0,
+  "difficulty": 3.5,
   "half": "time",
   "level": 3
  },
@@ -468,26 +420,14 @@
   "level": 3
  },
  {
-  "id": "resonating_gem",
-  "difficulty": 3.0,
-  "half": "star",
-  "level": 2
- },
- {
   "id": "shadow_gem",
-  "difficulty": 3.25,
+  "difficulty": 3.0,
   "half": "shadow",
   "level": 2
  },
  {
-  "id": "spirited_crystal",
-  "difficulty": 3.0,
-  "half": "energy",
-  "level": 2
- },
- {
   "id": "time_crystal",
-  "difficulty": 3.75,
+  "difficulty": 3.5,
   "half": "time",
   "level": 3
  },
@@ -496,17 +436,5 @@
   "difficulty": 3.25,
   "half": "shadow",
   "level": 2
- },
- {
-  "id": "vibrant_crystal",
-  "difficulty": 3.25,
-  "half": "energy",
-  "level": 2
- },
- {
-  "id": "weather_crystal",
-  "difficulty": 4.0,
-  "half": "storm",
-  "level": 3
  }
 ]

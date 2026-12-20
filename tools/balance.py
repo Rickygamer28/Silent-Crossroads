@@ -53,7 +53,8 @@ def limit_parts():
 #                       - 0.01 x (trait value - median), within +-0.08   (strong traits need less from stats)
 #   per stat: + half the gap between that stat's percentile and the metal's average one (keeps its profile:
 #             its best stats stay above its weakest)
-# Each head stat below its target value (that percentile among all metals, alloys included) is raised to it; no stat
+# Each head stat below its target value (that percentile among all metals, alloys included, read off a smoothed
+# curve: smooth_quantile) is raised to it; no stat
 # is lowered. Everything is worked out from the stats before balancing (tools/metal_baseline.json), so running this
 # again gives the same result. After changing a material's own stats, run with --rebaseline.
 STAGES = ("basic", "intermediate", "advanced", "endgame")
@@ -67,6 +68,37 @@ def quantile(values, q):
     """The value at that rank (no interpolation)."""
     values = sorted(values)
     return values[int((len(values) - 1) * max(0.0, min(1.0, q)))] if values else 0.0
+
+
+def smooth_quantile(values, q):
+    """The value at that rank on a smoothed curve through all the values: a moving average (over 15% of them) of their
+    logarithms, interpolated between ranks. The raw list jumps where many endgame materials share one value (3,885
+    durability at the 75th percentile, 8,100 at the 80th), so a quarter point of difficulty could double a stat; on
+    the curve stats climb steadily, and the very top still reaches the strongest materials."""
+    import math
+    values = sorted(values)
+    n = len(values)
+    if not n:
+        return 0.0
+    logs = [math.log1p(max(0.0, v)) for v in values]
+    w = max(3, int(n * 0.15)) // 2
+    smooth = [sum(logs[max(0, i - w):i + w + 1]) / len(logs[max(0, i - w):i + w + 1]) for i in range(n)]
+    for i in range(1, n):
+        smooth[i] = max(smooth[i], smooth[i - 1])
+    x = (n - 1) * max(0.0, min(1.0, q))
+    i = int(x)
+    j = min(i + 1, n - 1)
+    return math.expm1(smooth[i] + (smooth[j] - smooth[i]) * (x - i))
+
+
+def tidy(stat, v):
+    """Rounded the way the materials are written: whole durability, armor and magic armor in halves, ranged damage
+    in tenths, everything else in halves."""
+    if stat in ("durability", "armor_durability"):
+        return float(round(v))
+    if stat == "ranged_damage":
+        return round(v, 1)
+    return round(v * 2) / 2
 
 
 def rank(values, v):
@@ -118,8 +150,15 @@ def difficulty_targets(rebaseline=False):
               if mid in md.METALS or mid in md.GEMS or mid in md.CLOTH}
     # gems are measured against the metals: the same population and the same middle trait value
     median_traits = quantile([v for k, v in values.items() if k in md.METALS], 0.5)
+    def level(m, seen=()):
+        return 1 + max([level(x, seen + (m,)) for x in md.FROM.get(m, []) if x not in seen and x in every] or [0])
+
+    def category(m):
+        cats = every[m][1].get("crafting", {}).get("categories", [])
+        return "metal" if "metal" in cats else "gem" if "gem" in cats else "cloth"
     changed = []
-    for mid, (f, mat) in every.items():
+    # ingredients first, so an upgrade can be held at least level with what it's made from
+    for mid, (f, mat) in sorted(every.items(), key=lambda kv: (level(kv[0]), kv[0])):
         d = md.difficulty(mid)
         if d is None:
             continue  # alloys: their stats come from their metals
@@ -131,13 +170,26 @@ def difficulty_targets(rebaseline=False):
         lifted, dirty = [], False
         for s, r in ranks.items():
             old = before(mid, s)
-            target = quantile(population[s], pct + 0.5 * (r - mean_rank))
-            new = round(max(old, target), 1) if s != "durability" and s != "armor_durability" else round(max(old, target))
+            target = smooth_quantile(population[s], pct + 0.5 * (r - mean_rank))
+            new = max(old, tidy(s, target))
             if main.get(s) != new:
                 main[s] = float(new)
                 dirty = True
             if new > old:
                 lifted.append((s, old, new))
+        # an upgrade is never weaker than a listed ingredient of the same kind (metal from metal, gem from gem) that
+        # isn't harder to get: each of its stats is at least that ingredient's
+        for ing in md.FROM.get(mid, []):
+            if ing not in every or category(ing) != category(mid) or (md.difficulty(ing) or 0) > d:
+                continue
+            ing_main = every[ing][1]["properties"]["silentgear:main"]
+            for s in ranks:
+                floor = ing_main.get(s)
+                if isinstance(floor, (int, float)) and floor > main.get(s, 0):
+                    old = before(mid, s)
+                    main[s] = float(floor)
+                    dirty = True
+                    lifted = [x for x in lifted if x[0] != s] + ([(s, old, floor)] if floor > old else [])
         # per-slot armor follows the total
         # (scaled from the pieces' own total, so they add up to the armor value even where they didn't before)
         pieces = {s: base.get(mid, {}).get(f"armor/{s}") for s in ("helmet", "chestplate", "leggings", "boots")}
@@ -156,6 +208,45 @@ def difficulty_targets(rebaseline=False):
                 out.write("\n")
         if lifted:
             changed.append((mid, round(d, 2), round(values[mid], 1), round(pct, 2), lifted))
+    # a crafted material is never weaker than a listed ingredient (metal_difficulty.FROM): its traits can pull its
+    # targets a little below the ingredient's, so it takes the ingredient's value where that is higher
+    done, order = set(), []
+
+    def visit(mid):
+        if mid in done:
+            return
+        done.add(mid)
+        for ing in md.FROM.get(mid, []):
+            visit(ing)
+        order.append(mid)
+    for mid in md.FROM:
+        visit(mid)
+    for mid in order:
+        if mid not in every or not md.FROM.get(mid):
+            continue
+        f, mat = every[mid]
+        main = mat["properties"]["silentgear:main"]
+        lifted = []
+        for ing in md.FROM[mid]:
+            if ing not in every:
+                continue
+            imain = every[ing][1]["properties"]["silentgear:main"]
+            for st in (ARMOR_STATS if mid in md.CLOTH else FLOOR_STATS):
+                iv, v = imain.get(st), main.get(st)
+                if isinstance(iv, (int, float)) and isinstance(v, (int, float)) and iv > v:
+                    main[st] = float(iv)
+                    lifted.append((st, v, iv))
+        if lifted:
+            pieces = {sl: main.get(f"armor/{sl}") for sl in ("helmet", "chestplate", "leggings", "boots")}
+            total = sum(v for v in pieces.values() if isinstance(v, (int, float)))
+            if total and abs(total - main.get("armor", 0)) > 0.05:
+                for sl, v in pieces.items():
+                    if isinstance(v, (int, float)):
+                        main[f"armor/{sl}"] = round(v * main["armor"] / total, 1)
+            with open(f, "w") as out:
+                json.dump(mat, out, indent=2, sort_keys=True)
+                out.write("\n")
+            changed.append((mid, round(md.difficulty(mid), 2), 0.0, 0.0, [(st + " (from " + "/".join(md.FROM[mid]) + ")", a, b) for st, a, b in lifted]))
     return changed
 
 
@@ -209,7 +300,7 @@ def part_targets(rebaseline=False):
                 old = base.get(mid, {}).get(part, {}).get(st)
                 if old is None or st not in props:
                     continue
-                target = quantile(population[(part, st)], pct)
+                target = smooth_quantile(population[(part, st)], pct)
                 new = round(max(old, target)) if st == "durability" else round(max(old, target), 1)
                 if props[st]["value"] != float(new):
                     props[st]["value"] = float(new)
@@ -231,6 +322,40 @@ def part_targets(rebaseline=False):
                 out.write("\n")
         if lifted:
             changed.append((mid, round(d, 2), lifted))
+    # and, like heads, a crafted material's tip, coating and rod are never below a listed ingredient's
+    done, order = set(), []
+
+    def visit(mid):
+        if mid in done:
+            return
+        done.add(mid)
+        for ing in md.FROM.get(mid, []):
+            visit(ing)
+        order.append(mid)
+    for mid in md.FROM:
+        visit(mid)
+    for mid in order:
+        if mid not in mats or not md.FROM.get(mid):
+            continue
+        f, mat = mats[mid]
+        lifted = []
+        for ing in md.FROM[mid]:
+            if ing not in mats:
+                continue
+            for part in list(PART_STATS) + ["silentgear:rod"]:
+                stats = PART_STATS.get(part, ("durability",))
+                mine, theirs = mat["properties"].get(part, {}), mats[ing][1]["properties"].get(part, {})
+                for st in stats:
+                    a, b = mine.get(st), theirs.get(st)
+                    if isinstance(a, dict) and isinstance(b, dict) and a.get("operation") == b.get("operation") \
+                            and isinstance(b.get("value"), (int, float)) and b["value"] > a.get("value", 0):
+                        lifted.append((part.split(":")[1] + " " + st, a["value"], b["value"]))
+                        a["value"] = float(b["value"])
+        if lifted:
+            with open(f, "w") as out:
+                json.dump(mat, out, indent=2, sort_keys=True)
+                out.write("\n")
+            changed.append((mid, round(md.difficulty(mid), 2), lifted))
     return changed
 
 

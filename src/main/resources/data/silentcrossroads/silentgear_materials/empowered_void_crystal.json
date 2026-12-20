@@ -23,18 +23,18 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 21.0,
+      "armor": 20.5,
       "armor/boots": 3.1,
-      "armor/chestplate": 7.3,
-      "armor/helmet": 4.2,
-      "armor/leggings": 6.3,
-      "armor_durability": 38.0,
+      "armor/chestplate": 7.2,
+      "armor/helmet": 4.1,
+      "armor/leggings": 6.2,
+      "armor_durability": 35.0,
       "armor_toughness": 8.0,
-      "attack_damage": 4.0,
+      "attack_damage": 3.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1709.0,
+      "durability": 1503.0,
       "enchantment_value": 22.0,
       "harvest_speed": 12.0,
       "harvest_tier": {
@@ -42,11 +42,11 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 9.0,
-      "magic_damage": 2.7,
+      "magic_armor": 8.5,
+      "magic_damage": 2.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 2.7,
+      "ranged_damage": 2.6,
       "rarity": 60.0,
       "traits": [
         {
@@ -74,7 +74,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.22
+        "value": 0.21
       },
       "traits": [
         {

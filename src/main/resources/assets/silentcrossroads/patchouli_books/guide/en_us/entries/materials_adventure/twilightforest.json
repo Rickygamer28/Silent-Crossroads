@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/carminite",
       "title": "Carminite",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Coating, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Fiery II, Refractive I (head); Mighty II, Ward Shell II (setting).$(br)$(metal)$(l)Full set:$() Ember II.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Coating, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1748 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Fiery II, Refractive I (head); Mighty II, Ward Shell II (setting).$(br)$(metal)$(l)Full set:$() Ember II.",
       "flag": "silentcrossroads_tag_c_gems_carminite"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/fiery",
       "title": "Fiery",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Fiery tier, 3758 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Flame Ward I, Heat-Resistant III (head).$(br)$(metal)$(l)Full set:$() Ember III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Fiery tier, 3868 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Flame Ward I, Heat-Resistant III (head).$(br)$(metal)$(l)Full set:$() Ember III.",
       "flag": "silentcrossroads_tag_c_ingots_fiery"
     },
     {
@@ -75,14 +75,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ironwood",
       "title": "Ironwood",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Ironwood tier, 898 durability.$(br)$(metal)$(l)Traits:$() Organic II, Malleable II, Renew II (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Ironwood tier, 899 durability.$(br)$(metal)$(l)Traits:$() Organic II, Malleable II, Renew II (head).",
       "flag": "silentcrossroads_tag_c_ingots_ironwood"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/knightmetal",
       "title": "Knightmetal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Knightmetal tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Knight's Bulwark I, Adamant II, Sturdy II (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Knightmetal tier, 1859 durability.$(br)$(metal)$(l)Traits:$() Knight's Bulwark I, Adamant II, Sturdy II (head).",
       "flag": "silentcrossroads_tag_c_ingots_knightmetal"
     },
     {
@@ -117,7 +117,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/steeleaf",
       "title": "Steeleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Malleable II (head); Light II (fletching).$(br)$(metal)$(l)Full set:$() Verdant II.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 1998 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Malleable II (head); Light II (fletching).$(br)$(metal)$(l)Full set:$() Verdant II.",
       "flag": "silentcrossroads_tag_c_ingots_steeleaf"
     },
     {
@@ -138,7 +138,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/wrought_iron",
       "title": "Wrought Iron",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 3774 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Heavy II, Sturdy I (head).$(br)$(metal)$(l)Full set:$() Bulwark III.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 4004 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Heavy II, Sturdy I (head).$(br)$(metal)$(l)Full set:$() Bulwark III.",
       "flag": "silentcrossroads_tag_c_ingots_wrought_iron"
     }
   ],

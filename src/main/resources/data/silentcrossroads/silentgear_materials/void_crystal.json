@@ -28,13 +28,13 @@
       "armor/chestplate": 6.8,
       "armor/helmet": 3.4,
       "armor/leggings": 4.5,
-      "armor_durability": 21.0,
-      "armor_toughness": 4.0,
+      "armor_durability": 23.0,
+      "armor_toughness": 3.0,
       "attack_damage": 3.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 682.0,
+      "durability": 806.0,
       "enchantment_value": 14.0,
       "harvest_speed": 8.5,
       "harvest_tier": {
@@ -42,8 +42,8 @@
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 7.0,
-      "magic_damage": 2.4,
+      "magic_armor": 7.5,
+      "magic_damage": 2.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 2.5,
@@ -105,7 +105,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 86.0
+        "value": 93.0
       },
       "harvest_speed": {
         "operation": "ADD",

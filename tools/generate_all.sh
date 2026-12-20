@@ -20,3 +20,4 @@ python3 tag_names.py     # names for every tag we ship (recipe viewers show them
 python3 guide.py         # after everything it describes: traits, stats, melting temperatures, bonuses
 python3 guide_theme.py
 python3 mod_aliases.py   # last: data for one mod works with the other mod that ships the same materials
+python3 balance_check.py    # every balanced material checked; stops the build on a hard failure

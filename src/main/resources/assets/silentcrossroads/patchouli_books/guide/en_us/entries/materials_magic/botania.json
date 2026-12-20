@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/elementium",
       "title": "Elementium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Pixie's Grace II, Light II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1232 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Pixie's Grace II, Light II (head).",
       "flag": "silentcrossroads_tag_c_ingots_elementium"
     },
     {
@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/gaia",
       "title": "Gaia Spirit Ingot",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Second Wind I, Mana Mend III, Gaia's Bane III (head).$(br)$(metal)$(l)Full set:$() Verdant IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 4581 durability.$(br)$(metal)$(l)Traits:$() Second Wind I, Mana Mend III, Gaia's Bane III (head).$(br)$(metal)$(l)Full set:$() Verdant IV.",
       "flag": "silentcrossroads_tag_c_ingots_gaia"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/mana_diamond",
       "title": "Mana Diamond",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Lustrous II, Brilliant I (head); Ward Shell II, Lucky II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1921 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Lustrous II, Brilliant I (head); Ward Shell II, Lucky II (setting).",
       "flag": "silentcrossroads_tag_c_gems_mana_diamond"
     },
     {
@@ -75,7 +75,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/manasteel",
       "title": "Manasteel",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 855 durability.$(br)$(metal)$(l)Traits:$() Mana Mend I, Malleable I, Lustrous I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 821 durability.$(br)$(metal)$(l)Traits:$() Mana Mend I, Malleable I, Lustrous I (head).",
       "flag": "silentcrossroads_tag_c_ingots_manasteel"
     },
     {

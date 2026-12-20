@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/arcane_gold",
       "title": "Arcane Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Holy I, Brilliant I, Gold Digger I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1723 durability.$(br)$(metal)$(l)Traits:$() Holy I, Brilliant I, Gold Digger I (head).",
       "flag": "silentcrossroads_tag_c_ingots_arcane_gold"
     },
     {
@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/pewter",
       "title": "Pewter",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 525 durability.$(br)$(metal)$(l)Traits:$() Holy I, Malleable I, Chant Ward I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 522 durability.$(br)$(metal)$(l)Traits:$() Holy I, Malleable I, Chant Ward I (head).",
       "flag": "silentcrossroads_tag_c_ingots_pewter"
     },
     {
@@ -40,14 +40,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/shadow_gem",
       "title": "Shadow Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2182 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Kitty Vision I (head).$(br)$(metal)$(l)Full set:$() Nightstalker II.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1984 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Kitty Vision I (head).$(br)$(metal)$(l)Full set:$() Nightstalker II.",
       "flag": "silentcrossroads_tag_c_gems_shadow_gem"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/soul_shard",
       "title": "Soul Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Weakening I, Cursed II (head); Mighty I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1723 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Weakening I, Cursed II (head); Mighty I (setting).",
       "flag": "silentcrossroads_tag_c_gems_soul_shard"
     },
     {

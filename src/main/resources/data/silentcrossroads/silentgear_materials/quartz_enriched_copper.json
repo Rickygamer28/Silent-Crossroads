@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 575.0,
+      "durability": 564.0,
       "enchantment_value": 16.0,
       "harvest_speed": 8.5,
       "harvest_tier": {
@@ -42,8 +42,8 @@
         "level_hint": "1",
         "name": "stone"
       },
-      "magic_armor": 7.0,
-      "magic_damage": 1.8,
+      "magic_armor": 6.5,
+      "magic_damage": 2.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 2.4,
@@ -82,11 +82,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.8
+        "value": 0.7
       },
       "durability": {
         "operation": "ADD",
-        "value": 63.0
+        "value": 64.0
       },
       "harvest_speed": {
         "operation": "ADD",

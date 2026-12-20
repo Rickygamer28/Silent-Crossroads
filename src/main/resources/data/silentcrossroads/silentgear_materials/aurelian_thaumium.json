@@ -29,7 +29,7 @@
       "armor/helmet": 4.0,
       "armor/leggings": 7.0,
       "armor_durability": 42.0,
-      "armor_toughness": 8.5,
+      "armor_toughness": 7.5,
       "attack_damage": 4.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
@@ -89,7 +89,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.23
+        "value": 0.22
       },
       "traits": [
         {

@@ -23,27 +23,27 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 21.0,
-      "armor/boots": 4.7,
-      "armor/chestplate": 7.0,
-      "armor/helmet": 3.5,
-      "armor/leggings": 5.8,
-      "armor_durability": 36.0,
-      "armor_toughness": 6.5,
+      "armor": 19.5,
+      "armor/boots": 4.3,
+      "armor/chestplate": 6.5,
+      "armor/helmet": 3.2,
+      "armor/leggings": 5.4,
+      "armor_durability": 30.0,
+      "armor_toughness": 5.5,
       "attack_damage": 3.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1561.0,
+      "durability": 1232.0,
       "enchantment_value": 20.0,
-      "harvest_speed": 10.5,
+      "harvest_speed": 9.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
         "level_hint": "3",
         "name": "diamond"
       },
       "magic_armor": 8.0,
-      "magic_damage": 2.4,
+      "magic_damage": 2.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 2.5,
@@ -74,7 +74,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.21
+        "value": 0.2
       },
       "traits": [
         {
@@ -91,11 +91,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 139.0
+        "value": 128.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.5
+        "value": 1.3
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",

@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 12.2
+        "value": 11.6
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -86,14 +86,14 @@
       ]
     },
     "silentgear:main": {
-      "armor": 33.0,
-      "armor/boots": 5.3,
-      "armor/chestplate": 11.7,
-      "armor/helmet": 6.4,
-      "armor/leggings": 9.6,
+      "armor": 31.0,
+      "armor/boots": 5.0,
+      "armor/chestplate": 11.0,
+      "armor/helmet": 6.0,
+      "armor/leggings": 9.0,
       "armor_durability": 160.0,
-      "armor_toughness": 20.0,
-      "attack_damage": 16.5,
+      "armor_toughness": 17.5,
+      "attack_damage": 13.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
@@ -105,11 +105,11 @@
         "level_hint": "5",
         "name": "allthemodium"
       },
-      "magic_armor": 13.0,
-      "magic_damage": 9.9,
+      "magic_armor": 12.0,
+      "magic_damage": 8.1,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 6.3,
+      "ranged_damage": 5.5,
       "rarity": 100.0,
       "traits": [
         {
@@ -147,7 +147,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.32
+        "value": 0.3
       },
       "traits": [
         {

@@ -42,14 +42,14 @@
     },
     "silentgear:main": {
       "armor": 23.0,
-      "armor_durability": 36.0,
+      "armor_durability": 35.0,
       "armor_toughness": 8.5,
       "attack_damage": 4.5,
       "attack_speed": 0.2,
       "attack_speed/axe": -0.1,
       "charging_value": 1.2,
       "draw_speed": 0.2,
-      "durability": 1890.0,
+      "durability": 1998.0,
       "enchantment_value": 17.0,
       "harvest_speed": 12.5,
       "harvest_tier": {
@@ -57,9 +57,9 @@
         "level_hint": "3",
         "name": "steeleaf"
       },
-      "magic_armor": 10.0,
+      "magic_armor": 9.5,
       "magic_damage": 4.5,
-      "ranged_damage": 2.7,
+      "ranged_damage": 2.6,
       "rarity": 40.0,
       "traits": [
         {

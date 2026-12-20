@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/neptunium",
       "title": "Neptunium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1709 durability.$(br)$(metal)$(l)Traits:$() Aquatic II, Swift Swim II, Tidal II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1679 durability.$(br)$(metal)$(l)Traits:$() Aquatic II, Swift Swim II, Tidal II (head).",
       "flag": "silentcrossroads_tag_c_ingots_neptunium"
     },
     {

@@ -23,9 +23,9 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 23.0,
+      "armor": 22.0,
       "armor/boots": 4.0,
-      "armor/chestplate": 9.0,
+      "armor/chestplate": 8.0,
       "armor/helmet": 4.0,
       "armor/leggings": 6.0,
       "armor_durability": 41.0,
@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1761.0,
+      "durability": 1770.0,
       "enchantment_value": 20.0,
       "harvest_speed": 12.0,
       "harvest_tier": {
@@ -96,7 +96,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 180.0
+        "value": 184.0
       },
       "harvest_speed": {
         "operation": "ADD",

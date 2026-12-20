@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/andesite_alloy",
       "title": "Andesite Alloy",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 540 durability.$(br)$(metal)$(l)Traits:$() Wrench I, Malleable I, Crude II (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 531 durability.$(br)$(metal)$(l)Traits:$() Wrench I, Malleable I, Crude II (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_andesite_alloy"
     },
     {

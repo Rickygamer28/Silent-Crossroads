@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/prosperity",
       "title": "Prosperity",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 473 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Fortunate I, Gold Digger I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 455 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Fortunate I, Gold Digger I (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_prosperity"
     },
     {
@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/soulium",
       "title": "Soulium",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 650 durability.$(br)$(metal)$(l)Traits:$() Holy I, Organic I, Ancient I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 704 durability.$(br)$(metal)$(l)Traits:$() Holy I, Organic I, Ancient I (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_soulium"
     },
     {

@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 12.2
+        "value": 11.6
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -81,30 +81,30 @@
       ]
     },
     "silentgear:main": {
-      "armor": 30.0,
-      "armor/boots": 5.0,
-      "armor/chestplate": 11.2,
-      "armor/helmet": 5.0,
-      "armor/leggings": 8.8,
-      "armor_durability": 143.0,
-      "armor_toughness": 12.5,
-      "attack_damage": 13.5,
+      "armor": 25.0,
+      "armor/boots": 4.2,
+      "armor/chestplate": 9.4,
+      "armor/helmet": 4.2,
+      "armor/leggings": 7.3,
+      "armor_durability": 70.0,
+      "armor_toughness": 11.0,
+      "attack_damage": 8.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 8000.0,
+      "durability": 3548.0,
       "enchantment_value": 26.0,
-      "harvest_speed": 19.0,
+      "harvest_speed": 16.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",
         "name": "netherite"
       },
-      "magic_armor": 20.0,
-      "magic_damage": 13.5,
+      "magic_armor": 24.0,
+      "magic_damage": 12.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 5.5,
+      "ranged_damage": 4.1,
       "rarity": 85.0,
       "traits": [
         {
@@ -137,7 +137,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.32
+        "value": 0.3
       },
       "traits": [
         {
@@ -150,15 +150,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.2
+        "value": 1.9
       },
       "durability": {
         "operation": "ADD",
-        "value": 583.0
+        "value": 446.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.7
+        "value": 2.3
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",

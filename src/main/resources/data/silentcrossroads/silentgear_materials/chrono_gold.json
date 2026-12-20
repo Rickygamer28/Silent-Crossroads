@@ -23,27 +23,27 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 25.0,
-      "armor/boots": 5.0,
+      "armor": 24.0,
+      "armor/boots": 4.0,
       "armor/chestplate": 9.0,
       "armor/helmet": 5.0,
       "armor/leggings": 6.0,
-      "armor_durability": 78.0,
-      "armor_toughness": 12.5,
-      "attack_damage": 8.0,
+      "armor_durability": 67.0,
+      "armor_toughness": 12.0,
+      "attack_damage": 6.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 3982.0,
+      "durability": 3409.0,
       "enchantment_value": 28.0,
-      "harvest_speed": 25.5,
+      "harvest_speed": 21.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 13.0,
-      "magic_damage": 6.5,
+      "magic_armor": 12.0,
+      "magic_damage": 6.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 4.0,
@@ -79,7 +79,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.27
+        "value": 0.26
       },
       "traits": [
         {
@@ -92,15 +92,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.6
+        "value": 1.4
       },
       "durability": {
         "operation": "ADD",
-        "value": 395.0
+        "value": 333.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.2
+        "value": 2.0
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

@@ -30,14 +30,14 @@
     },
     "silentgear:main": {
       "armor": 24.0,
-      "armor_durability": 38.0,
+      "armor_durability": 37.0,
       "armor_toughness": 9.0,
       "attack_damage": 4.5,
       "attack_speed": 0.2,
       "attack_speed/axe": -0.1,
       "charging_value": 1.2,
       "draw_speed": 0.2,
-      "durability": 1984.0,
+      "durability": 2098.0,
       "enchantment_value": 17.0,
       "harvest_speed": 13.0,
       "harvest_tier": {
@@ -47,7 +47,7 @@
       },
       "magic_armor": 10.0,
       "magic_damage": 4.5,
-      "ranged_damage": 3.0,
+      "ranged_damage": 2.6,
       "rarity": 45.0,
       "traits": [
         {

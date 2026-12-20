@@ -12,28 +12,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/crimson",
       "title": "Crimson Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Blood Price II (head).$(br)$(metal)$(l)Full set:$() Bloodthirst IV.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 5842 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Blood Price II (head).$(br)$(metal)$(l)Full set:$() Bloodthirst III.",
       "flag": "silentcrossroads_tag_c_ingots_crimson"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/fibric",
       "title": "Fibric",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Bending II (head).$(br)$(metal)$(l)Full set:$() Chaos IV.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 6582 durability.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Bending II (head).$(br)$(metal)$(l)Full set:$() Chaos III.",
       "flag": "silentcrossroads_tag_c_ingots_fibric"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/rifting",
       "title": "Rifting Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 8640 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach II, Light II (head).$(br)$(metal)$(l)Full set:$() Ender IV.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 5716 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Reach II, Light II (head).$(br)$(metal)$(l)Full set:$() Ender III.",
       "flag": "silentcrossroads_tag_c_ingots_rifting"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/salis",
       "title": "Salis Metal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 8400 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Lustrous I, Flexible I (head).$(br)$(metal)$(l)Full set:$() Arcane III.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 5156 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Lustrous I, Flexible I (head).$(br)$(metal)$(l)Full set:$() Arcane III.",
       "flag": "silentcrossroads_tag_c_ingots_salis"
     }
   ],

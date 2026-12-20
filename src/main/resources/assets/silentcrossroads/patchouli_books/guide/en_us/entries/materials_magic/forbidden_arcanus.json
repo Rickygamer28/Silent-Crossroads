@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/arcane_crystal",
       "title": "Arcane Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 611 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lustrous I, Lucky I (head).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 640 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lustrous I, Lucky I (head).",
       "flag": "silentcrossroads_tag_c_gems_arcane_crystal"
     },
     {
@@ -33,14 +33,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/corrupted_arcane_crystal",
       "title": "Corrupted Arcane Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1561 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Brilliant I, Jagged II (head); Shade II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1497 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Brilliant I, Jagged II (head); Shade II (setting).",
       "flag": "silentcrossroads_tag_c_gems_corrupted_arcane_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/deorum",
       "title": "Deorum",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1709 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lucky I, Brilliant I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1518 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lucky I, Brilliant I (head).",
       "flag": "silentcrossroads_tag_c_ingots_deorum"
     },
     {
@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/obsidiansteel",
       "title": "Obsidiansteel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1804 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Flame Ward I, Heat-Resistant II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1678 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Flame Ward I, Heat-Resistant II (head).",
       "flag": "silentcrossroads_tag_c_ingots_obsidiansteel"
     },
     {

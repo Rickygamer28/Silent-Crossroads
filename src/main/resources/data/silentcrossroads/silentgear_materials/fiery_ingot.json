@@ -24,18 +24,18 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 24.0,
-      "armor/boots": 4.4,
-      "armor/chestplate": 8.7,
-      "armor/helmet": 4.4,
-      "armor/leggings": 6.5,
-      "armor_durability": 45.0,
-      "armor_toughness": 11.5,
-      "attack_damage": 9.0,
+      "armor": 24.5,
+      "armor/boots": 4.5,
+      "armor/chestplate": 8.9,
+      "armor/helmet": 4.5,
+      "armor/leggings": 6.7,
+      "armor_durability": 48.0,
+      "armor_toughness": 11.0,
+      "attack_damage": 8.5,
       "attack_speed/axe": 0.0,
       "charging_value": 1.1,
       "draw_speed": 0.15,
-      "durability": 3758.0,
+      "durability": 3868.0,
       "enchantment_value": 16.0,
       "harvest_speed": 17.5,
       "harvest_tier": {
@@ -43,9 +43,9 @@
         "level_hint": "4",
         "name": "fiery"
       },
-      "magic_armor": 13.0,
-      "magic_damage": 5.5,
-      "ranged_damage": 2.7,
+      "magic_armor": 12.5,
+      "magic_damage": 6.0,
+      "ranged_damage": 2.8,
       "rarity": 60.0,
       "traits": [
         {

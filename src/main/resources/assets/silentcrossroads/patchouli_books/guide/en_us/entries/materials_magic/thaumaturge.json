@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/amber",
       "title": "Amber",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Stone tier, 565 durability.$(br)$(metal)$(l)Traits:$() Organic I, Light I, Ordo Seal I (head); Lucky I (setting).",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Stone tier, 547 durability.$(br)$(metal)$(l)Traits:$() Organic I, Light I, Ordo Seal I (head); Lucky I (setting).",
       "flag": "silentcrossroads_tag_c_gems_amber"
     },
     {
@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/quicksilver",
       "title": "Quicksilver",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 660 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Light I, Lustrous I (head); Swiftness I, Reach I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 725 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Light I, Lustrous I (head); Swiftness I, Reach I (setting).",
       "flag": "silentcrossroads_tag_c_gems_quicksilver"
     },
     {
@@ -89,7 +89,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/thaumium",
       "title": "Thaumium",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 622 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Renew I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 650 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Renew I (head).",
       "flag": "silentcrossroads_tag_c_ingots_thaumium"
     },
     {
@@ -103,7 +103,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/void_metal",
       "title": "Void Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I, Jagged III (head).$(br)$(metal)$(l)Full set:$() Void III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2849 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I, Jagged III (head).$(br)$(metal)$(l)Full set:$() Void III.",
       "flag": "silentcrossroads_tag_c_ingots_void_metal"
     }
   ],
