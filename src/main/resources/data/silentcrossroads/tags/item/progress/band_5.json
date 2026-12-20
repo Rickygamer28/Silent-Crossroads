@@ -1,0 +1,97 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:gems/chaos_heart",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/draconium_awakened",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/mithminite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/prometheum",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/adaminite_fabric",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/blue_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/chaos_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/cyan_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/fading_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/final_star_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/gelum_gem",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/green_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/infinity",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/infinity_catalyst",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/lime_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/mithminite_fabric",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/mithminite_handle",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/orange_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/pink_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/purple_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/violet_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/white_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/yellow_matter",
+      "required": false
+    }
+  ]
+}

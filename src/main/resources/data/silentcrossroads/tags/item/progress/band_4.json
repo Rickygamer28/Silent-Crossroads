@@ -1,0 +1,233 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:gems/carminite",
+      "required": false
+    },
+    {
+      "id": "#c:gems/nitro_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/primordial_pearl",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/adaminite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/charged_void_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/crimson",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/cursium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dragonsteel_fire",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dragonsteel_ice",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dragonsteel_lightning",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dream",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/eclipsealloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/fibric",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/gaia",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/knightmetal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/neutronium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/red_matter",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/rifting",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/salis",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/unobtainium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/unobtainium_allthemodium_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/unobtainium_vibranium_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/vibranium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/vibranium_allthemodium_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/void_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/wrought_iron",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/agradditions_dragon_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/alpha_yeti_fur",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/antimatter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/antzilla_pincer",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/antzilla_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/arcane_dragon_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/awakened_supremium",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/celestial_pearl",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/chaos_fragment",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/crepusculum_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/crystal_matrix",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dragon_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dragonskin",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dream_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ender_dragon_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/endest_pearl",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/essence_of_the_storm",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/fire_dragon_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/fission_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/gaia_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ice_dragon_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ichor",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ichor_cloth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ichorcloth_rod",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ichorium",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ignis_gem",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/insanium",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/inspired_void_core",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/lightning_dragon_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/magenta_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/overcharged_crystal",
+      "required": false
+    }
+  ]
+}

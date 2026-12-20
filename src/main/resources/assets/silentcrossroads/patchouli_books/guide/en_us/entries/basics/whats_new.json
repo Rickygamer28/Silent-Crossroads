@@ -22,6 +22,10 @@
     },
     {
       "type": "patchouli:text",
+      "text": "$(l)New alloys:$() ten from Create, Mekanism, Immersive Engineering, AE2, Botania, Ars Nouveau, Twilight Forest, the Aether, Iron's Spells and Powah, from Kinetic Brass to Radiant Nitro.$(br2)$(l)Advancements:$() a Progression line, from your first material to the very top."
+    },
+    {
+      "type": "patchouli:text",
       "text": "$(l)This book:$() Materials by Mod, Set Bonuses and The Foundry are new sections, and alloy pages show their gear and melting temperature."
     }
   ]

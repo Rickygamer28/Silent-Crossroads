@@ -1,0 +1,161 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:frostforged_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:voidcursed_metal_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:hellforged_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:stormcharged_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:eclipsed_starmetal_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:elvenguard_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:overcharged_allthemodium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:ironclad_composite_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:wraithbound_iesnium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:dreamstar_zeiton_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:endbound_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:phantom_voidmetal_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:knightly_mithril_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:supreme_allthemodium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:chrono_gold_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sourcesalt_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:shadow_utherium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:elder_gaiasteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:primordial_ichorium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:nitroflame_dragonsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:mossbound_iron_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:quadrivium_gold_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:pulse_quartz_copper_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bulwark_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:netherveil_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:verdant_knightsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:dreadbastion_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:prismatic_chaos_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:stormbloom_dragonsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:glacial_gaiasteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:wyrmflame_draconium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:ichorglass_matrix_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bountiful_insanite_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:doomforged_matter_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:starborn_vibranium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:dragonslayer_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:terran_bulwark_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bastion_knightmetal_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:radiant_nitro_ingot",
+      "required": false
+    }
+  ]
+}

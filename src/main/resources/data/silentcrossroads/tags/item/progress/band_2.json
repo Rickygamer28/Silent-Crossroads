@@ -1,0 +1,1065 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:gems/artron_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/blazing_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/blazing_quartz",
+      "required": false
+    },
+    {
+      "id": "#c:gems/blue_geode",
+      "required": false
+    },
+    {
+      "id": "#c:gems/celestigem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/charged_certus_quartz",
+      "required": false
+    },
+    {
+      "id": "#c:gems/corrupted_arcane_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/cthonic_gold",
+      "required": false
+    },
+    {
+      "id": "#c:gems/diamatine_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/emeradic_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/ender_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/enticing_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/fluix",
+      "required": false
+    },
+    {
+      "id": "#c:gems/fluxite",
+      "required": false
+    },
+    {
+      "id": "#c:gems/luminous_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/mana_diamond",
+      "required": false
+    },
+    {
+      "id": "#c:gems/myalite_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/niotic_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/pulsating_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/purple_geode",
+      "required": false
+    },
+    {
+      "id": "#c:gems/regalium",
+      "required": false
+    },
+    {
+      "id": "#c:gems/resonating_gem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/soul_shard",
+      "required": false
+    },
+    {
+      "id": "#c:gems/spirit_attuned_gem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/spirited_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/vibrant_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/weather_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/zanite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/adamant",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ancient_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/bedrockium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/black_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/buddysteel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/cloggrum",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dark_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dark_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/deorum",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/draconium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dwarven_mithril",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/elementium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/end_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/energetic_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/froststeel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/gobber",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/gobber_end",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/gobber_nether",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/gravitite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/hallowed_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/hop_graphite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/iridium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ironwood",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/mithrillium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/neptunium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/obsidiansteel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/pulsating_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/silverleaf",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/soul_stained_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/soularium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/unstable_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/vibrant_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/zeiton",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/zeiton_steel",
+      "required": false
+    },
+    {
+      "id": "#c:rods/netherite",
+      "required": false
+    },
+    {
+      "id": "#c:rods/prismarine",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:gems/moonstone_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:gems/onyx_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:gems/stratine",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/aerial_pearl",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/aerogel",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/air_essence",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ambrosium",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/amethyst_crab_shell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/amphithere_feather",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/antlion_fur",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/arcane_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/arcanus_dark_matter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ashen_fabric",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/atomic_alloy",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/awakened_feather",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/bat_wing",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/bear_fur",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/bee_stinger",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/big_snail_shell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/bison_fur",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/bison_fur_strand",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/black_pearl",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/blazing_bone",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/blood_sac",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/bluff_rod",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/bone_handle",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/bone_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/carbon_fibre",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/centipede_leg",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/charged_buddysteel",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/chitin_claw",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/chitin_spike",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/cockatrice_eye",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/cockroach_wing",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/conjuration_essence",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/crab_claw",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/crab_leg",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/crab_shell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/creaking_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/critter_pearl",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/crocodile",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/crystallized_coral",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/cuttlebone",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dark_metal_plate",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dark_rod",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/deadly_nadder_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/deathworm_chitin",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/diamond_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/diamond_hook",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/diamond_lattice",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/diamond_line",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dragonfly_wing",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/drake_backplate",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dread_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dreamwood_twig",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dropbear_claw",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dying_ember",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/earthen_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/echo_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/elastic_tendon",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/eldritch_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/elite_photovoltaic_cell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/elokosa_paw",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/empowered_emeradic_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/empowered_enori_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/empowered_palis_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/empowered_restonia_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/empowered_void_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/emu_feather",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/enchanted_fabric",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/enchanted_soul",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/enchanted_string",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ender_pearl",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/energized_core",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/esoteric_spool",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ethereal_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/farseer_arm",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/fireproof_scalemail",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/fish_bones",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/fluix_pearl",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/froststalker_horn",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/frozen_bone",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/fused_bone",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/gadfly_eye",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/gazelle_horn",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/glistering_honey_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/glutton_fish_eye",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/gronckle_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/guster_eye",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/heart_of_the_sea",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/hideous_zippleback_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/hippogryph_talon",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/hobgobbler_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/hogskin",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/honey_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/hound_leader_fang",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/icy_fang",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/imbued_bones",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/infernal_ember",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/infernal_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/inflictor_gem",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/kangaroo_hide",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/koboleton_bone",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/komodo_spit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/lacrima",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/large_nautilus_shell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/lava_crab_claw",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/lesser_soul_gem",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/lionfish_spike",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/lizzy_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/lost_tentacle",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/luminous_jelly",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/magma_cream",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/mana_pearl",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/mimicream",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/mithril_weave",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/monster_skin",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/monstrous_nightmare_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/moon_stone",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/moose_antler",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/naga_fang",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/nautilus_shell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/night_fury_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/nightmare_claw",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/nyxite_spike",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/permafrost_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/phantom_powder",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/photovoltaic_cell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/pixie_dust",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/pixie_wings",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/plastic",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/poison_sac",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/racoon_tail",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/randomium",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ravager_hide",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/raven_feather",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/red_string",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/reinforced_alloy",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/resin",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/resonarium",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/roadrunner_feather",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rock_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rocky_shell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/sacred_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/sculk_jaw",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/sea_serpent_fang",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/sea_serpent_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/sea_urchin_spine",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/seed_of_chaos",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/serpent_tooth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/serrated_shark_tooth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/shark_tooth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/shed_snake_skin",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/shimmerstone_gem",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/shiny_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/silk",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/siren_tear",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/skrill_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/smokey_quartz",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/snail_shell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/soul_bead",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/soul_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/soulscale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/speed_stinger_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/spell_cloth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/spider_mandible",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/spiked_scute",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/spiked_turtle_shell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/spiny_shell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/star_fragment",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/storm_stone",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/straddlite",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/stymphalian_feather",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/sun_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/taint_fibre",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/tarantula_hawk_wing",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/tattered_cloth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/teleportation_core",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/termite_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/terrible_terror_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/tertium",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/thrasher_tooth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/timeworn_fabric",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/troll_leather",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/troll_tusk",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/twilight_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/twistytwig",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/vengeance_essence",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/vitium_vis_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/werewolf_bone",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/werewolf_fur",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/whale_tooth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/whispering_death_scale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/wicked_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/wilden_horn",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/wilden_wing",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/witherbone",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/withered_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/wraith_heart",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/zeith_fur",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/zombie_heart",
+      "required": false
+    }
+  ]
+}

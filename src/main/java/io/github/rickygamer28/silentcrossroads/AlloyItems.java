@@ -66,6 +66,22 @@ public final class AlloyItems {
         return RECIPES;
     }
 
+    /**
+     * The built-in alloys plus the Gear Forge alloys datapacks add (recipe type silentcrossroads:gear_forge_alloy,
+     * GearForgeAlloyRecipe). Pass the level's recipe manager: the server's, or the client's for recipe viewers.
+     */
+    public static List<Recipe> recipes(@javax.annotation.Nullable net.minecraft.world.item.crafting.RecipeManager manager) {
+        if (manager == null) return RECIPES;
+        List<Recipe> out = new ArrayList<>(RECIPES);
+        for (var holder : manager.getAllRecipesFor(GearForgeAlloyRecipe.TYPE.get())) {
+            GearForgeAlloyRecipe r = holder.value();
+            // an id that works in resource paths: datapack/<namespace>/<path>
+            String id = "datapack/" + holder.id().getNamespace() + "/" + holder.id().getPath();
+            out.add(new Recipe(id, r.inputs(), r.output(), r.ingot()));
+        }
+        return out;
+    }
+
     private AlloyItems() {}
 
     public static void register(IEventBus modBus) {

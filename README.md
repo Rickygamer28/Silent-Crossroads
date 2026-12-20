@@ -583,3 +583,24 @@ GitHub Actions builds the jar on every push. Open the **Actions** tab, pick the 
 Locally, with Gradle 8.14 and Java 21: `gradle build`. The jar ends up in `build/libs/`.
 
 The generated data (materials, traits, alloys, recipes, guide) comes from the scripts in `tools/`: `sh tools/generate_all.sh` rebuilds all of it. It needs a tag index of a modpack's jars (`python3 -I tools/build_jarindex.py "<pack>/mods" /home/claude/scripts/jarindex1.json silentcrossroads`) and dragoni7's Silent-Compat (branch `1.20.1`) at `/home/claude/ref/dragoni-compat`.
+
+## Progression advancements
+
+A Progression line in the Silent Crossroads advancement tab: a material from each difficulty band (First Steps, Getting Somewhere, Hard-Won, Endgame Material, The Very Top: any material whose score falls in that band, from the band item tags `silentcrossroads:progress/band_1` to `band_5`), a Crossroads alloy of each stage (Common Ground, Crossroads Smith, Master Alloyer, Beyond the Crossroads) and all four (Every Road), and a full set of armor plated with one hard metal or gem (Plated in Glory) or one alloy (Alloyed Head to Toe), awarded the first time its set bonus would apply. `tools/guide.py` writes them with the other advancements.
+
+## Gear Forge alloys from datapacks
+
+A datapack can add Gear Forge alloys with recipes of the type `silentcrossroads:gear_forge_alloy`: two to four molten metals (fluid tags), mixed in equal amounts, become half as much of the output fluid, which casts into the ingot. The ingot and molten output are any mod's own (a datapack can't add new items, so the alloy item comes from another mod or from KubeJS); give it a Silent Gear material the usual way, with a `silentgear_materials` file. The recipes sync to clients, so JEI and EMI show them in the Gear Forge category.
+
+```json
+{
+  "type": "silentcrossroads:gear_forge_alloy",
+  "inputs": ["c:molten_copper", "c:molten_zinc"],
+  "output": "productivemetalworks:molten_brass",
+  "ingot": "create:brass_ingot"
+}
+```
+
+## Tests
+
+`tools/balance_check.py` checks every material after each build, and `tools/check_stable.sh` runs the whole build twice and fails if the second run changes anything. The CI server test starts a real server with Silent Gear (and Productive Metalworks, Ars Nouveau or Epic Knights in turn) and runs the in-game checks: set bonuses switch on with four pieces and off with three and really cut damage (BonusCheck), recipes and casting work (CraftingCheck, CastingCheck), the drill (DrillCheck), and the progress check (ProgressCheck): the difficulty data matches the materials that loaded, every progression advancement loads, full metal and alloy sets are told apart, and a datapack Gear Forge alloy (the test run ships one) loads and reaches the Gear Forge. A failed check fails the run.

@@ -461,6 +461,9 @@ def entries():
             "the Gobbers) that meet it half way.$(br2)"
             f"$(l)Metal sets:$() a full set of one hard metal or gem gives a set bonus. See $(l:{NS}:bonuses/metal_sets)"
             "Metal Sets$(/l). There are 11 new trait combos too.",
+            "$(l)New alloys:$() ten from Create, Mekanism, Immersive Engineering, AE2, Botania, Ars Nouveau, Twilight "
+            "Forest, the Aether, Iron's Spells and Powah, from Kinetic Brass to Radiant Nitro.$(br2)"
+            "$(l)Advancements:$() a Progression line, from your first material to the very top.",
             "$(l)This book:$() Materials by Mod, Set Bonuses and The Foundry are new sections, and alloy pages show "
             "their gear and melting temperature.")),
         "basics/energy": ("Energy Traits", "minecraft:redstone", None, text(
@@ -803,6 +806,63 @@ def advancements():
                     hidden=True, all_of=True, announce=False)
 
 
+def progress_advancements():
+    """Progression: a material from each difficulty band (the balance scores, difficulty_info.py), a Crossroads alloy
+    of each stage, every stage of alloy, and a full set of armor with a set bonus (awarded by bonus/BonusEngine.java).
+    The band and stage item tags list each material's own ingredient, every entry optional."""
+    import difficulty_info
+    from alloy_defs import material_file
+    bands = {b: [] for b in range(1, 6)}
+    for mid in sorted(set(difficulty_info.md.METALS) | set(difficulty_info.md.GEMS) | set(difficulty_info.md.CLOTH)
+                      | set(difficulty_info.md.PARTS)):
+        path = os.path.join(ROOT, f"data/{NS}/silentgear_materials/{mid}.json")
+        if not os.path.exists(path):
+            continue
+        ing = json.load(open(path))["crafting"]["ingredient"]
+        bands[difficulty_info.band(difficulty_info.md.difficulty(mid))].append("#" + ing["tag"] if "tag" in ing else ing["item"])
+    for b, items in bands.items():
+        write(f"data/{NS}/tags/item/progress/band_{b}.json",
+              {"replace": False, "values": [{"id": i, "required": False} for i in sorted(set(items))]})
+    names = [("band_1", "First Steps", "minecraft:copper_ingot", "an early-game"),
+             ("band_2", "Getting Somewhere", "minecraft:iron_ingot", "a mid-game"),
+             ("band_3", "Hard-Won", "minecraft:diamond", "a late-game"),
+             ("band_4", "Endgame Material", "minecraft:netherite_ingot", "an endgame"),
+             ("band_5", "The Very Top", "minecraft:nether_star", "one of the very hardest")]
+    parent = "root"
+    for i, (aid, title, icon, what) in enumerate(names):
+        advancement(f"progress/{aid}", parent, icon, title,
+                    f"Get {what} Silent Gear material",
+                    {"material": has(f"#{NS}:progress/{aid}")}, frame="challenge" if i == 4 else "goal" if i == 3 else "task")
+        parent = f"progress/{aid}"
+    # alloys by stage, from their scores: early (up to 2.75), mid (3 to 3.75), late (4 to 4.75), endgame (5)
+    stages = {"early": [], "mid": [], "late": [], "endgame": []}
+    for a in ALLOYS:
+        d = difficulty_info.info(a.id)["d"]
+        stages["early" if d <= 2.75 else "mid" if d <= 3.75 else "late" if d < 5 else "endgame"].append(a.id)
+    parent = "first_alloy"
+    titles = {"early": ("Common Ground", "minecraft:copper_ingot"), "mid": ("Crossroads Smith", "minecraft:gold_ingot"),
+              "late": ("Master Alloyer", "minecraft:diamond"), "endgame": ("Beyond the Crossroads", "minecraft:nether_star")}
+    for stage, ids in stages.items():
+        write(f"data/{NS}/tags/item/progress/alloy_{stage}.json",
+              {"replace": False, "values": [{"id": f"{NS}:{i}_ingot", "required": False} for i in ids]})
+        title, icon = titles[stage]
+        advancement(f"progress/alloy_{stage}", parent, icon, title,
+                    {"early": "Get an early-game", "mid": "Get a mid-game", "late": "Get a late-game",
+                     "endgame": "Get an endgame"}[stage] + " Crossroads alloy ingot",
+                    {"alloy": has(f"#{NS}:progress/alloy_{stage}")}, frame="goal" if stage == "endgame" else "task")
+        parent = f"progress/alloy_{stage}"
+    advancement("progress/every_road", "progress/alloy_endgame", "minecraft:compass", "Every Road",
+                "Get a Crossroads alloy of every stage: early, mid, late and endgame",
+                {s: has(f"#{NS}:progress/alloy_{s}") for s in stages}, frame="challenge", all_of=True)
+    # full sets: awarded by the bonus engine the first time one is on (impossible criteria here)
+    advancement("progress/full_metal_set", "progress/band_3", "minecraft:iron_chestplate", "Plated in Glory",
+                "Wear a full set of armor plated with one hard metal or gem that has a set bonus",
+                {"worn": {"trigger": "minecraft:impossible"}}, frame="goal")
+    advancement("progress/full_alloy_set", "first_alloy", "minecraft:golden_chestplate", "Alloyed Head to Toe",
+                "Wear a full set of armor plated with one Crossroads alloy, for its set bonus",
+                {"worn": {"trigger": "minecraft:impossible"}}, frame="goal")
+
+
 def combo_advancements():
     """Trait Combos tab: each combo is found the first time it's on (BonusEngine awards it), hidden until then, with
     a toast; the tab fills in as you find them."""
@@ -820,8 +880,9 @@ def combo_advancements():
 def main():
     book()
     advancements()
+    progress_advancements()
     combos = combo_advancements()
-    print(len(entries()), f"guide entries, {5 + 1 + len(ALLOYS) + 1 + combos} advancements")
+    print(len(entries()), f"guide entries, {5 + 1 + len(ALLOYS) + 1 + 12 + combos} advancements")
 
 
 if __name__ == "__main__":

@@ -144,6 +144,42 @@ public final class BonusEngine {
         if (!advancements.getOrStartProgress(holder).isDone()) advancements.award(holder, "found");
     }
 
+    private static final java.util.Set<String> ALLOY_IDS = io.github.rickygamer28.silentcrossroads.AlloyData.ALLOYS.stream()
+            .map(io.github.rickygamer28.silentcrossroads.AlloyData.Entry::id).collect(java.util.stream.Collectors.toSet());
+
+    /**
+     * The material of a full set of armor (all four plates the same) that has a set bonus, or null. Set bonuses
+     * switched off in the config still count: the advancement is about the armor.
+     */
+    public static String fullSet(LivingEntity entity) {
+        String set = null;
+        for (EquipmentSlot slot : ARMOR) {
+            String a = AlloyGear.setMaterial(entity.getItemBySlot(slot));
+            if (a == null || (set != null && !set.equals(a))) return null;
+            set = a;
+        }
+        return set != null && BonusData.SETS.containsKey(set) ? set : null;
+    }
+
+    /** Progression advancements (tools/guide.py, progress_advancements): a full alloy set, a full metal or gem set. */
+    public static void awardFullSet(net.minecraft.server.level.ServerPlayer player) {
+        String set = fullSet(player);
+        if (set == null) return;
+        award(player, fullSetAdvancement(set), "worn");
+    }
+
+    /** Which full-set advancement a set's material earns: an alloy's, or a hard metal's or gem's. */
+    public static String fullSetAdvancement(String set) {
+        return ALLOY_IDS.contains(set) ? "progress/full_alloy_set" : "progress/full_metal_set";
+    }
+
+    static void award(net.minecraft.server.level.ServerPlayer player, String path, String criterion) {
+        var holder = player.server.getAdvancements().get(io.github.rickygamer28.silentcrossroads.SilentCrossroads.id(path));
+        if (holder == null) return;
+        var advancements = player.getAdvancements();
+        if (!advancements.getOrStartProgress(holder).isDone()) advancements.award(holder, criterion);
+    }
+
     /** How many bonus effects are on for this entity (the server self-test, BonusCheck). */
     static int activeCount(LivingEntity entity) {
         return active(entity).size();
@@ -323,6 +359,7 @@ public final class BonusEngine {
     public static void onPlayerTick(PlayerTickEvent.Post event) {
         Player player = event.getEntity();
         if (player.level().isClientSide || player.tickCount % 20 != 0) return;
+        if (player instanceof net.minecraft.server.level.ServerPlayer sp) awardFullSet(sp);
         List<Active> active = active(player);
         if (active.isEmpty()) return;
         if (player instanceof net.minecraft.server.level.ServerPlayer sp) {

@@ -71,7 +71,9 @@ public class SilentCrossroadsEmi implements EmiPlugin {
         registry.addCategory(category);
         registry.addWorkstation(category, icon);
         int shown = 0;
-        for (AlloyItems.Recipe recipe : AlloyItems.recipes()) {
+        // built-in alloys and the ones datapacks add (silentcrossroads:gear_forge_alloy recipes, synced to the client)
+        for (AlloyItems.Recipe recipe : AlloyItems.recipes(net.minecraft.client.Minecraft.getInstance().level == null ? null
+                : net.minecraft.client.Minecraft.getInstance().level.getRecipeManager())) {
             if (!recipe.available()) continue;
             registry.addRecipe(new AlloyRecipe(category, recipe));
             shown++;

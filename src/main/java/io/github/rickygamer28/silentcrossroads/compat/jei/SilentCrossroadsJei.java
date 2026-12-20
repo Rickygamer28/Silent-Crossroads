@@ -68,7 +68,10 @@ public class SilentCrossroadsJei implements IModPlugin {
         for (var page : io.github.rickygamer28.silentcrossroads.compat.RecipeViewerInfo.gearForgePages()) {
             registration.addItemStackInfo(page.items(), page.lines().toArray(net.minecraft.network.chat.Component[]::new));
         }
-        List<AlloyItems.Recipe> recipes = AlloyItems.recipes().stream().filter(AlloyItems.Recipe::available).toList();
+        // built-in alloys and the ones datapacks add (silentcrossroads:gear_forge_alloy recipes, synced to the client)
+        List<AlloyItems.Recipe> recipes = AlloyItems.recipes(net.minecraft.client.Minecraft.getInstance().level == null ? null
+                : net.minecraft.client.Minecraft.getInstance().level.getRecipeManager()).stream()
+                .filter(AlloyItems.Recipe::available).toList();
         SilentCrossroads.LOGGER.info("Silent Crossroads: {} Gear Forge alloy recipes shown in JEI", recipes.size());
         registration.addRecipes(GearForgeAlloyCategory.TYPE, recipes);
     }
