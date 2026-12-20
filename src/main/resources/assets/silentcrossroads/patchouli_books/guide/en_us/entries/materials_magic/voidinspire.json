@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/arcane_silver",
       "title": "Arcane Silver",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 682 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lustrous I, Malleable I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lustrous I, Malleable I (head).$(br)$(metal)$(l)Full set:$() Hallowed II.",
       "flag": "silentcrossroads_tag_c_ingots_arcane_silver"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/charged_void_metal",
       "title": "Charged Void Metal",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3594 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Accelerate III (head).$(br)$(metal)$(l)Full set:$() Void III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Accelerate III (head).$(br)$(metal)$(l)Full set:$() Void IV.",
       "flag": "silentcrossroads_tag_c_ingots_charged_void_metal"
     },
     {
@@ -75,7 +75,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/silverleaf",
       "title": "Silverleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 682 durability.$(br)$(metal)$(l)Traits:$() Light I, Holy I, Organic I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1717 durability.$(br)$(metal)$(l)Traits:$() Light I, Holy I, Organic I (head).",
       "flag": "silentcrossroads_tag_c_ingots_silverleaf"
     }
   ],

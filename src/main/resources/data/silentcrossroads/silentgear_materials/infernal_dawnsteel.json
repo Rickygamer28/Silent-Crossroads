@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1890.0,
+      "durability": 1966.0,
       "enchantment_value": 22.0,
       "harvest_speed": 9.5,
       "harvest_tier": {
@@ -102,15 +102,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.8
+        "value": 1.1
       },
       "durability": {
         "operation": "ADD",
-        "value": 128.0
+        "value": 284.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.1
+        "value": 1.3
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -119,7 +119,7 @@
       },
       "rarity": {
         "operation": "ADD",
-        "value": 14.0
+        "value": 16.0
       },
       "traits": [
         {

@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 4.5
+        "value": 9.8
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -98,11 +98,11 @@
       "armor/leggings": 7.0,
       "armor_durability": 55.0,
       "armor_toughness": 12.5,
-      "attack_damage": 9.0,
+      "attack_damage": 9.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 3885.0,
+      "durability": 3908.0,
       "enchantment_value": 20.0,
       "harvest_speed": 19.0,
       "harvest_tier": {
@@ -157,7 +157,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.27
       },
       "traits": [
         {

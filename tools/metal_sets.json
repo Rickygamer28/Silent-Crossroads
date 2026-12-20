@@ -108,6 +108,12 @@
   "level": 3
  },
  {
+  "id": "relic_gold",
+  "difficulty": 3.75,
+  "half": "holy",
+  "level": 3
+ },
+ {
   "id": "end_steel",
   "difficulty": 3.25,
   "half": "ender",
@@ -282,14 +288,8 @@
   "level": 3
  },
  {
-  "id": "mithrillium",
-  "difficulty": 3.5,
-  "half": "arcane",
-  "level": 3
- },
- {
   "id": "adaminite",
-  "difficulty": 4.5,
+  "difficulty": 5.0,
   "half": "bulwark",
   "level": 4
  },
@@ -301,15 +301,15 @@
  },
  {
   "id": "ichorium",
-  "difficulty": 4.5,
+  "difficulty": 4.75,
   "half": "holy",
   "level": 4
  },
  {
   "id": "crimson_metal",
-  "difficulty": 3.0,
+  "difficulty": 4.75,
   "half": "blood",
-  "level": 2
+  "level": 4
  },
  {
   "id": "fibric",
@@ -322,6 +322,12 @@
   "difficulty": 3.25,
   "half": "ender",
   "level": 2
+ },
+ {
+  "id": "salis",
+  "difficulty": 4.25,
+  "half": "arcane",
+  "level": 3
  },
  {
   "id": "dwarf_star_alloy",
@@ -342,6 +348,12 @@
   "level": 3
  },
  {
+  "id": "wrought_iron",
+  "difficulty": 3.75,
+  "half": "bulwark",
+  "level": 3
+ },
+ {
   "id": "rogdorium",
   "difficulty": 3.0,
   "half": "bulwark",
@@ -352,6 +364,12 @@
   "difficulty": 3.75,
   "half": "time",
   "level": 3
+ },
+ {
+  "id": "arcane_silver",
+  "difficulty": 3.25,
+  "half": "holy",
+  "level": 2
  },
  {
   "id": "crimson_alloy",
@@ -367,15 +385,15 @@
  },
  {
   "id": "charged_void_metal",
-  "difficulty": 4.25,
+  "difficulty": 4.75,
   "half": "void",
-  "level": 3
+  "level": 4
  },
  {
-  "id": "arcanus_dark_matter",
-  "difficulty": 4.25,
-  "half": "void",
-  "level": 3
+  "id": "bismuth_crystal",
+  "difficulty": 3.25,
+  "half": "chaos",
+  "level": 2
  },
  {
   "id": "carminite",
@@ -415,9 +433,9 @@
  },
  {
   "id": "ender_crystal",
-  "difficulty": 3.25,
+  "difficulty": 3.75,
   "half": "ender",
-  "level": 2
+  "level": 3
  },
  {
   "id": "nitro_crystal",
@@ -433,7 +451,7 @@
  },
  {
   "id": "prescient_crystal",
-  "difficulty": 3.75,
+  "difficulty": 4.0,
   "half": "time",
   "level": 3
  },
@@ -463,9 +481,9 @@
  },
  {
   "id": "time_crystal",
-  "difficulty": 3.25,
+  "difficulty": 3.75,
   "half": "time",
-  "level": 2
+  "level": 3
  },
  {
   "id": "utherium",
@@ -475,13 +493,13 @@
  },
  {
   "id": "vibrant_crystal",
-  "difficulty": 3.0,
+  "difficulty": 3.25,
   "half": "energy",
   "level": 2
  },
  {
   "id": "weather_crystal",
-  "difficulty": 3.5,
+  "difficulty": 4.0,
   "half": "storm",
   "level": 3
  }

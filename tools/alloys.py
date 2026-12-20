@@ -76,13 +76,15 @@ def alloy_material(alloy):
         if num(main.get(key)) is None or not values:
             continue
         best = max(values) * bonus
+        # an alloy always beats its best metal by at least half its usual step, even where a cap would hold it
+        floor = max(values) * (1 + (bonus - 1) / 2)
         if key in caps:
-            best = min(best, max(max(values), caps[key] * BAND_SLACK))
+            best = min(best, max(floor, caps[key] * BAND_SLACK))
         cap = num(top.get(key))
         if cap and alloy.id not in ENDGAME:
-            # held just under the top Allthemodium alloy, but never below its own strongest metal: an alloy of an
-            # endgame metal (neutronium, crystal matrix, chaos heart, insanium) stays at least as good as that metal
-            best = min(best, max(cap * 0.97, max(values)))
+            # held just under the top Allthemodium alloy, except that an alloy of a metal past that (neutronium,
+            # crystal matrix, cursium, mithminite...) still beats that metal by half a step
+            best = min(best, max(cap * 0.97, floor))
         rounded = float(round(best)) if key in ("durability", "armor", "armor_durability", "magic_armor") \
             else round(best * 2) / 2
         main[key] = max(rounded, float(max(values)))  # rounding never takes it below its best metal
@@ -312,8 +314,20 @@ def restat():
                 split[k] += 1
             new_main.update(split)
         diff = {k: (main.get(k), new_main[k]) for k in keys if k in new_main and main.get(k) != new_main[k]}
+        main.update({k: v[1] for k, v in diff.items()})
+        # tips, coatings and rods: at least the best of its metals' (balance.py raises those too)
+        for part in ("silentgear:tip", "silentgear:coating", "silentgear:rod"):
+            props = cur["properties"].get(part, {})
+            for stat, mod in props.items():
+                if not isinstance(mod, dict) or not isinstance(mod.get("value"), (int, float)):
+                    continue
+                best = [p["properties"].get(part, {}).get(stat, {}) for p in _parents]
+                best = [b["value"] for b in best if isinstance(b, dict) and b.get("operation") == mod.get("operation")
+                        and isinstance(b.get("value"), (int, float))]
+                if best and max(best) > mod["value"]:
+                    diff[part.split(":")[1] + " " + stat] = (mod["value"], max(best))
+                    mod["value"] = float(max(best))
         if diff:
-            main.update({k: v[1] for k, v in diff.items()})
             with open(path, "w") as f:
                 json.dump(cur, f, indent=2, sort_keys=True)
                 f.write("\n")

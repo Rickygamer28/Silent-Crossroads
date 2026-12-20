@@ -59,6 +59,17 @@
   "magic_damage": 7.2,
   "ranged_damage": 5.1
  },
+ "alpha_yeti_fur": {
+  "armor": 20.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 20.0,
+  "armor_toughness": 8.0,
+  "durability": 640.0,
+  "magic_armor": 6.0
+ },
  "amber": {
   "armor": 10.0,
   "armor/boots": 1.0,
@@ -2603,6 +2614,13 @@
   "magic_armor": 6.0,
   "magic_damage": 1.2,
   "ranged_damage": 2.1
+ },
+ "naga_scale": {
+  "armor": 18.0,
+  "armor_durability": 21.0,
+  "armor_toughness": 2.0,
+  "durability": 440.0,
+  "magic_armor": 6.0
  },
  "neptunium": {
   "armor": 21.0,

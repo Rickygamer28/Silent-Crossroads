@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/bismuth_crystal",
       "title": "Bismuth Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1855 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Crushing II (head); Lucky II, Gilded II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2486 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Crushing II (head); Lucky II, Gilded II (setting).$(br)$(metal)$(l)Full set:$() Chaos II.",
       "flag": "silentcrossroads_tag_c_gems_bismuth_crystal"
     },
     {

@@ -80,7 +80,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": -0.1
+        "value": 0.2
       },
       "enchantment_value": [
         {
@@ -116,11 +116,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 30.0
+        "value": 63.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 1.1
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

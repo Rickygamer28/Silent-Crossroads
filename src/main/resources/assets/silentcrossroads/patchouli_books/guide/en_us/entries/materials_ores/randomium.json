@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/randomium",
       "title": "Randomium",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1709 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Chaos Strike II, Fortunate II (head).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1250 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Chaos Strike II, Fortunate II (head).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_randomium"
     }
   ],

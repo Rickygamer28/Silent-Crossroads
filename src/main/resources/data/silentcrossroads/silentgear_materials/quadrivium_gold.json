@@ -23,30 +23,30 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 22.0,
-      "armor/boots": 4.0,
-      "armor/chestplate": 7.0,
-      "armor/helmet": 5.0,
-      "armor/leggings": 6.0,
-      "armor_durability": 43.0,
-      "armor_toughness": 8.0,
-      "attack_damage": 4.5,
+      "armor": 30.0,
+      "armor/boots": 5.0,
+      "armor/chestplate": 10.0,
+      "armor/helmet": 7.0,
+      "armor/leggings": 8.0,
+      "armor_durability": 155.0,
+      "armor_toughness": 21.0,
+      "attack_damage": 22.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1709.0,
+      "durability": 8820.0,
       "enchantment_value": 30.0,
-      "harvest_speed": 13.0,
+      "harvest_speed": 20.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 13.0,
-      "magic_damage": 6.5,
+      "magic_armor": 15.0,
+      "magic_damage": 10.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.5,
+      "ranged_damage": 7.0,
       "rarity": 80.0,
       "traits": [
         {
@@ -94,7 +94,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.29
       },
       "traits": [
         {
@@ -107,15 +107,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.5
+        "value": 2.2
       },
       "durability": {
         "operation": "ADD",
-        "value": 52.0
+        "value": 583.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.7
+        "value": 2.7
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -124,7 +124,7 @@
       },
       "rarity": {
         "operation": "ADD",
-        "value": 14.0
+        "value": 16.0
       },
       "traits": [
         {

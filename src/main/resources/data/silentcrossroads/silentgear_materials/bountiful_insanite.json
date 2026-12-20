@@ -96,13 +96,13 @@
       "armor/chestplate": 14.0,
       "armor/helmet": 8.0,
       "armor/leggings": 10.0,
-      "armor_durability": 160.0,
+      "armor_durability": 166.0,
       "armor_toughness": 25.5,
       "attack_damage": 24.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 9001.0,
+      "durability": 9361.0,
       "enchantment_value": 28.0,
       "harvest_speed": 29.5,
       "harvest_tier": {
@@ -157,7 +157,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.29
       },
       "traits": [
         {

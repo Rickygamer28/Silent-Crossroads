@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 682.0,
+      "durability": 699.0,
       "enchantment_value": 26.0,
       "harvest_speed": 12.5,
       "harvest_tier": {
@@ -79,7 +79,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.25
       },
       "traits": [
         {
@@ -92,11 +92,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.5
+        "value": 0.8
       },
       "durability": {
         "operation": "ADD",
-        "value": 39.0
+        "value": 128.0
       },
       "harvest_speed": {
         "operation": "ADD",

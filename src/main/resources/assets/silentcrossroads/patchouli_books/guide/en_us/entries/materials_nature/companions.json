@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/relic_gold",
       "title": "Relic Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1661 durability.$(br)$(metal)$(l)Traits:$() Gold Digger I, Brilliant I, Ancient I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 3566 durability.$(br)$(metal)$(l)Traits:$() Gold Digger I, Brilliant I, Ancient I (head).$(br)$(metal)$(l)Full set:$() Hallowed III.",
       "flag": "silentcrossroads_tag_c_ingots_relic_gold"
     }
   ],

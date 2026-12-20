@@ -11,47 +11,51 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Blue Matter:$() Dense Matter IV$(li)$(l)Chaos Heart:$() Chaos IV$(li)$(l)Cyan Matter:$() Dense Matter IV$(li)$(l)Fading Matter:$() Dense Matter IV$(li)$(l)Green Matter:$() Dense Matter IV$(li)$(l)Infinity:$() Starlit IV$(li)$(l)Lime Matter:$() Dense Matter IV$(li)$(l)Magenta Matter:$() Dense Matter IV"
+      "text": "$(li)$(l)Adaminite:$() Bulwark IV$(li)$(l)Blue Matter:$() Dense Matter IV$(li)$(l)Chaos Heart:$() Chaos IV$(li)$(l)Cyan Matter:$() Dense Matter IV$(li)$(l)Fading Matter:$() Dense Matter IV$(li)$(l)Green Matter:$() Dense Matter IV$(li)$(l)Infinity:$() Starlit IV$(li)$(l)Lime Matter:$() Dense Matter IV"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Mithminite:$() Arcane IV$(li)$(l)Orange Matter:$() Dense Matter IV$(li)$(l)Pink Matter:$() Dense Matter IV$(li)$(l)Prometheum:$() Promethean IV$(li)$(l)Purple Matter:$() Dense Matter IV$(li)$(l)Violet Matter:$() Dense Matter IV$(li)$(l)White Matter:$() Dense Matter IV$(li)$(l)Yellow Matter:$() Dense Matter IV"
+      "text": "$(li)$(l)Magenta Matter:$() Dense Matter IV$(li)$(l)Mithminite:$() Arcane IV$(li)$(l)Orange Matter:$() Dense Matter IV$(li)$(l)Pink Matter:$() Dense Matter IV$(li)$(l)Prometheum:$() Promethean IV$(li)$(l)Purple Matter:$() Dense Matter IV$(li)$(l)Violet Matter:$() Dense Matter IV$(li)$(l)White Matter:$() Dense Matter IV"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Crystal Matrix:$() Warborn IV$(li)$(l)Unobtainium-Allthemodium Alloy:$() Bulwark IV$(li)$(l)Unobtainium-Vibranium Alloy:$() Warborn IV$(li)$(l)Adaminite:$() Bulwark IV$(li)$(l)Cursium:$() Bloodthirst IV$(li)$(l)Gaia Spirit Ingot:$() Verdant IV"
+      "text": "$(li)$(l)Yellow Matter:$() Dense Matter IV$(li)$(l)Charged Void Metal:$() Void IV$(li)$(l)Crimson Metal:$() Bloodthirst IV$(li)$(l)Crystal Matrix:$() Warborn IV$(li)$(l)Ichorium:$() Hallowed IV$(li)$(l)Unobtainium-Allthemodium Alloy:$() Bulwark IV"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Ichorium:$() Hallowed IV$(li)$(l)Unobtainium:$() Dense Matter IV$(li)$(l)Arcanus Dark Matter:$() Void III$(li)$(l)Awakened Supremium:$() Warborn III$(li)$(l)Charged Void Metal:$() Void III$(li)$(l)Insanium:$() Warborn III$(li)$(l)Neutronium:$() Dense Matter III"
+      "text": "$(li)$(l)Unobtainium-Vibranium Alloy:$() Warborn IV$(li)$(l)Cursium:$() Bloodthirst IV$(li)$(l)Gaia Spirit Ingot:$() Verdant IV$(li)$(l)Unobtainium:$() Dense Matter IV$(li)$(l)Awakened Supremium:$() Warborn III$(li)$(l)Insanium:$() Warborn III$(li)$(l)Neutronium:$() Dense Matter III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Nitro Crystal:$() Storm III$(li)$(l)Void Metal:$() Void III$(li)$(l)Dark Matter:$() Dense Matter III$(li)$(l)Eclipse Alloy:$() Nightstalker III$(li)$(l)Primordial Pearl:$() Chaos III$(li)$(l)True Perfect Buddysteel:$() Fortune III$(li)$(l)Duratium:$() Bulwark III$(li)$(l)Enderite:$() Ender III"
+      "text": "$(li)$(l)Nitro Crystal:$() Storm III$(li)$(l)Salis Metal:$() Arcane III$(li)$(l)Void Metal:$() Void III$(li)$(l)Dark Matter:$() Dense Matter III$(li)$(l)Eclipse Alloy:$() Nightstalker III$(li)$(l)Prescient Crystal:$() Chrono III$(li)$(l)Primordial Pearl:$() Chaos III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Evil Infused Iron:$() Nightstalker III$(li)$(l)Fiery:$() Ember III$(li)$(l)Forgotten Metal:$() Chrono III$(li)$(l)Malignant Pewter:$() Bloodthirst III$(li)$(l)Prescient Crystal:$() Chrono III$(li)$(l)Vibranium-Allthemodium Alloy:$() Bulwark III$(li)$(l)Dwarf Star Alloy:$() Dense Matter III"
+      "text": "$(li)$(l)True Perfect Buddysteel:$() Fortune III$(li)$(l)Weather Crystal:$() Storm III$(li)$(l)Duratium:$() Bulwark III$(li)$(l)Ender Crystal:$() Ender III$(li)$(l)Enderite:$() Ender III$(li)$(l)Evil Infused Iron:$() Nightstalker III$(li)$(l)Fiery:$() Ember III$(li)$(l)Forgotten Metal:$() Chrono III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Empowered Diamatine Crystal:$() Bulwark III$(li)$(l)Mithrillium:$() Arcane III$(li)$(l)Perfect Buddysteel:$() Fortune III$(li)$(l)Pyrium:$() Ember III$(li)$(l)Terrasteel:$() Verdant III$(li)$(l)Vibranium:$() Warborn III$(li)$(l)Weather Crystal:$() Storm III"
+      "text": "$(li)$(l)Malignant Pewter:$() Bloodthirst III$(li)$(l)Relic Gold:$() Hallowed III$(li)$(l)Time Crystal:$() Chrono III$(li)$(l)Vibranium-Allthemodium Alloy:$() Bulwark III$(li)$(l)Wrought Iron:$() Bulwark III$(li)$(l)Dwarf Star Alloy:$() Dense Matter III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Celestial Crystal:$() Starlit II$(li)$(l)Crimson Alloy:$() Bloodthirst II$(li)$(l)Dream Metal:$() Starlit II$(li)$(l)End Steel:$() Ender II$(li)$(l)Ender Crystal:$() Ender II$(li)$(l)Fibric:$() Chaos II$(li)$(l)Pink Slime:$() Bounce II$(li)$(l)Rifting Metal:$() Ender II$(li)$(l)Shadow Gem:$() Nightstalker II"
+      "text": "$(li)$(l)Empowered Diamatine Crystal:$() Bulwark III$(li)$(l)Perfect Buddysteel:$() Fortune III$(li)$(l)Pyrium:$() Ember III$(li)$(l)Terrasteel:$() Verdant III$(li)$(l)Vibranium:$() Warborn III$(li)$(l)Arcane Silver:$() Hallowed II$(li)$(l)Bismuth Crystal:$() Chaos II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Time Crystal:$() Chrono II$(li)$(l)Utherium:$() Nightstalker II$(li)$(l)Vibrant Alloy:$() Charged II$(li)$(l)Allthemodium:$() Bulwark II$(li)$(l)Ancient Metal:$() Chrono II$(li)$(l)Arcane Ingot:$() Arcane II$(li)$(l)Black Steel:$() Frost II$(li)$(l)Carminite:$() Ember II"
+      "text": "$(li)$(l)Celestial Crystal:$() Starlit II$(li)$(l)Crimson Alloy:$() Bloodthirst II$(li)$(l)Dream Metal:$() Starlit II$(li)$(l)End Steel:$() Ender II$(li)$(l)Fibric:$() Chaos II$(li)$(l)Pink Slime:$() Bounce II$(li)$(l)Rifting Metal:$() Ender II$(li)$(l)Shadow Gem:$() Nightstalker II$(li)$(l)Utherium:$() Nightstalker II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Crimson Metal:$() Bloodthirst II$(li)$(l)Dragonstone:$() Dragonhide II$(li)$(l)Empowered Emeradic Crystal:$() Fortune II$(li)$(l)Ghost Ingot:$() Nightstalker II$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II$(li)$(l)Paltaeria:$() Skyborne II"
+      "text": "$(li)$(l)Vibrant Alloy:$() Charged II$(li)$(l)Vibrant Crystal:$() Charged II$(li)$(l)Allthemodium:$() Bulwark II$(li)$(l)Ancient Metal:$() Chrono II$(li)$(l)Arcane Ingot:$() Arcane II$(li)$(l)Black Steel:$() Frost II$(li)$(l)Carminite:$() Ember II$(li)$(l)Dragonstone:$() Dragonhide II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Resonating Gem:$() Starlit II$(li)$(l)Rogdorium:$() Bulwark II$(li)$(l)Spirited Crystal:$() Charged II$(li)$(l)Steeleaf:$() Verdant II$(li)$(l)Supremium:$() Warborn II$(li)$(l)Vibrant Crystal:$() Charged II"
+      "text": "$(li)$(l)Empowered Emeradic Crystal:$() Fortune II$(li)$(l)Ghost Ingot:$() Nightstalker II$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II$(li)$(l)Paltaeria:$() Skyborne II$(li)$(l)Resonating Gem:$() Starlit II$(li)$(l)Rogdorium:$() Bulwark II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Spirited Crystal:$() Charged II$(li)$(l)Steeleaf:$() Verdant II$(li)$(l)Supremium:$() Warborn II"
     }
   ]
 }

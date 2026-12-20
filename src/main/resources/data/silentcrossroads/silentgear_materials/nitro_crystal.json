@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 4.2
+        "value": 11.2
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -127,7 +127,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.29
       },
       "traits": [
         {
@@ -149,11 +149,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.6
+        "value": 1.8
       },
       "durability": {
         "operation": "ADD",
-        "value": 373.0
+        "value": 446.0
       },
       "harvest_speed": {
         "operation": "ADD",

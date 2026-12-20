@@ -87,7 +87,7 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.6
+        "value": 0.8
       },
       "durability": {
         "operation": "ADD",
@@ -95,7 +95,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.1
+        "value": 1.2
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

@@ -60,9 +60,9 @@ METALS = {
     "ancient_metal": ("boss", ("overworld", 1, "Kobolediator, Wadjet"), 1, 0.0, "dropped in the Cursed Pyramid and Sunken City"),
     "black_steel": ("boss", ("overworld", 1, "Aptrgangr"), 1, 0.0, "dropped by Aptrgangr; also in Frosted Prison chests"),
     "cursium": ("boss", ("overworld", 3, "Maledictus"), 1, 0.0, "dropped by Maledictus"),
-    "enderite": ("boss", ("end", 2, "Ender Guardian"), 1, 0.0, "estimate: from the Ender Guardian's Ruined Citadel"),
+    "enderite": ("boss", ("end", 2, "Ender Guardian"), 1, 0.0, "no way to get it in Cataclysm 3.33 (no recipe, drop or chest): kept as an End boss metal"),
     # Companions
-    "relic_gold": ("chest", "overworld", 1, 0.0, "estimate: no clear source in the data"),
+    "relic_gold": ("boss", ("overworld", 2, "Sacred Pontiff"), 1, 0.0, "dropped by the Sacred Pontiff boss"),
     # Create
     "andesite_alloy": ("crafted", 1.0, 1, 0.0, "andesite and iron or zinc nuggets"),
     # Draconic Evolution
@@ -101,7 +101,7 @@ METALS = {
     "dragonsteel_lightning": ("boss", ("overworld", 3, "lightning dragon"), 2, 0.0, "iron and dragon blood in the dragon forge"),
     "ghost_ingot": ("mob", "overworld", 1, 1.0, "dropped by ghosts in graveyards"),
     # Immersive Mechanical / Immersive Engineering
-    "chrome": ("ore", ("overworld", "uncommon"), 1, 0.0, "estimate"),
+    "chrome": ("ore", ("overworld", "common"), 1, 0.5, "common ore, smelted in the arc furnace"),
     "nichrome": ("crafted", 1.5, 1, 0.0, "chrome and nickel"),
     "constantan": ("crafted", 1.0, 1, 0.0, "copper and nickel"),
     "hop_graphite": ("crafted", 1.0, 3, 0.5, "coke pressed into high-order graphite"),
@@ -160,36 +160,36 @@ METALS = {
     # Thaumaturge and add-ons
     "thaumium": ("crafted", 1.0, 1, 0.5, "iron and aspects in the crucible"),
     "void_metal": ("crafted", 3.0, 2, 1.0, "void seeds and eldritch aspects"),
-    "mithrillium": ("crafted", 2.5, 2, 0.75, "estimate: Thaumic Additions infusion"),
-    "adaminite": ("crafted", 3.5, 3, 0.5, "estimate: Thaumic Additions infusion"),
-    "mithminite": ("crafted", 4.0, 4, 0.5, "estimate: mithrillium and adaminite"),
-    "ichorium": ("crafted", 3.5, 3, 0.5, "estimate: ichor (Thaumaturge Tinkerer)"),
-    "crimson_metal": ("chest", "overworld", 1, 0.5, "estimate: Crimson Cult loot"),
+    "mithrillium": ("crafted", 1.5, 2, 1.0, "thaumium infused with amber, quicksilver, alumentum, fabric and salis mundus"),
+    "adaminite": ("crafted", 4.0, 3, 0.5, "mithrillium infused with two nether stars and a primordial pearl"),
+    "mithminite": ("crafted", 5.0, 4, 0.5, "adaminite infused with mithrillium and quicksilver"),
+    "ichorium": ("crafted", 3.75, 3, 0.5, "thaumium, diamond and ichor (a nether star infusion makes 8)"),
+    "crimson_metal": ("crafted", 4.25, 2, 0.25, "void metal infused with two crimson blades from cultist leaders"),
     "fibric": ("crafted", 2.5, 2, 0.5, "infusion with void metal and taint fibre"),
     "rifting": ("crafted", 2.5, 2, 0.5, "crucible with void metal"),
-    "salis": ("crafted", 1.5, 1, 0.5, "estimate: salis mundus"),
+    "salis": ("crafted", 4.25, 1, 0.0, "void metal infused with salis mundus"),
     # Time Vortex
     "artronic_gold": ("crafted", 1.0, 1, 0.5, "gold, redstone and glowstone in the mixer"),
     "zeiton": ("ore", ("overworld", "rare"), 1, 0.0, "rare ore"),
     "zeiton_steel": ("crafted", 2.0, 2, 0.0, "zeiton, iron and coal"),
-    "dwarf_star_alloy": ("ore", ("mod", "rare"), 1, 0.5, "estimate: rare ore"),
+    "dwarf_star_alloy": ("crafted", 2.5, 3, 0.5, "netherite, zeiton steel and an artron crystal in the forge"),
     # Twilight Forest
     "ironwood_ingot": ("crafted", 2.0, 1, 0.0, "liveroot, raw iron and gold"),
     "steeleaf_ingot": ("mob", "mod", 1, 0.0, "steeleaf from Twilight Forest leaves and mobs"),
     "knightly_ingot": ("boss", ("mod", 1, "Knight Phantoms"), 2, 0.0, "armor shards from the Knight Phantoms' stronghold"),
     "fiery_ingot": ("boss", ("mod", 2, "Hydra"), 1, 0.0, "fiery blood from the Hydra and iron"),
-    "wrought_iron": ("crafted", 2.0, 1, 0.0, "estimate"),
+    "wrought_iron": ("chest", "mod", 2, 0.0, "only by uncrafting wrought iron fences or candelabras from Twilight Forest structures"),
     # Undergarden
     "cloggrum": ("ore", ("mod", "common"), 1, 0.0, "common Undergarden ore"),
     "froststeel": ("ore", ("mod", "uncommon"), 1, 0.0, "Undergarden ore in shiverstone"),
     "rogdorium": ("ore", ("mod", "rare"), 1, 0.0, "rare Undergarden ore"),
     "forgotten_metal": ("boss", ("mod", 2, "Forgotten Guardian"), 1, 0.0, "nuggets from the Forgotten Guardian in the catacombs"),
     # Void Inspire (no clear sources in the data: from the stage)
-    "silverleaf": ("ore", ("overworld", "uncommon"), 1, 0.0, "estimate"),
-    "arcane_silver": ("ore", ("overworld", "uncommon"), 1, 0.25, "estimate"),
-    "crimson_alloy": ("crafted", 2.5, 2, 0.5, "estimate"),
-    "dream_metal": ("crafted", 2.5, 2, 0.5, "estimate"),
-    "charged_void_metal": ("crafted", 3.5, 2, 0.5, "estimate"),
+    "silverleaf": ("crafted", 1.5, 2, 0.75, "thaumium infused with brass, rare earth and shimmerleaf"),
+    "arcane_silver": ("crafted", 2.5, 2, 0.5, "silverleaf infused with brass, thaumium and quicksilver"),
+    "crimson_alloy": ("crafted", 2.5, 2, 0.5, "a crimson shard (Crimson Cult) infused with rare earth and gold and cinnabar clusters"),
+    "dream_metal": ("crafted", 2.5, 2, 0.5, "estimate: dream crystal and silverleaf plates; the dream shards come from late Void Inspire research"),
+    "charged_void_metal": ("crafted", 4.25, 2, 0.25, "void metal infused with a primordial pearl and an Eldritch Guardian void shard"),
 }
 
 
@@ -198,9 +198,9 @@ METALS = {
 GEMS = {
     "amber": ("ore", ("overworld", "common"), 1, 0.0, "Thaumaturge ore; also in treasure chests"),
     "arcane_crystal": ("ore", ("overworld", "uncommon"), 1, 0.0, "deep Forbidden Arcanus ore"),
-    "arcanus_dark_matter": ("crafted", 3.5, 2, 0.5, "estimate: Forbidden Arcanus endgame, at the Hephaestus Forge"),
-    "artron_crystal": ("ore", ("overworld", "uncommon"), 1, 0.0, "estimate: artron crystal clusters"),
-    "bismuth_crystal": ("crafted", 2.0, 2, 0.5, "estimate: grown from bismuth clusters; also in Undergrowth Manor chests"),
+    "arcanus_dark_matter": ("crafted", 1.5, 1, 0.5, "edelwood logs smelted"),
+    "artron_crystal": ("crafted", 1.5, 1, 0.5, "amethyst and huon dust in the forge; also crystal clusters"),
+    "bismuth_crystal": ("crafted", 2.0, 2, 1.0, "Pastel late game: bismuth clusters crushed under an anvil; also manor chests"),
     "black_quartz": ("ore", ("overworld", "common"), 1, 0.0, "common Actually Additions ore"),
     "blazing_crystal": ("crafted", 1.75, 1, 0.5, "blaze rods in the Powah energizing orb"),
     "blazing_quartz": ("ore", ("nether", "uncommon"), 1, 0.0, "Malum Nether ore"),
@@ -213,7 +213,7 @@ GEMS = {
     "charged_certus_quartz": ("crafted", 1.5, 2, 0.5, "certus quartz in the charger"),
     "cinnabar": ("ore", ("overworld", "common"), 1, 0.0, "common All The Ores ore"),
     "citrine_shard": ("ore", ("overworld", "common"), 1, 0.5, "Pastel ore, hidden until the Pastel progression shows it"),
-    "corrupted_arcane_crystal": ("crafted", 1.5, 2, 0.75, "estimate: arcane crystal corrupted in a Forbidden Arcanus ritual"),
+    "corrupted_arcane_crystal": ("crafted", 1.5, 2, 0.75, "estimate: from a corrupted arcane crystal obelisk (Forbidden Arcanus)"),
     "cthonic_gold": ("ore", ("overworld", "rare"), 1, 0.0, "very rare deep Malum ore"),
     "dark_gem": ("ore", ("overworld", "common"), 1, 0.0, "common EvilCraft ore"),
     "dark_power_gem": ("crafted", 1.0, 2, 0.5, "dark gem infused with blood"),
@@ -226,7 +226,7 @@ GEMS = {
     "empowered_palis_crystal": ("crafted", 1.5, 2, 0.75, "palis crystal on the empowerer"),
     "empowered_restonia_crystal": ("crafted", 1.5, 2, 0.75, "restonia crystal on the empowerer"),
     "empowered_void_crystal": ("crafted", 1.5, 2, 0.75, "void crystal on the empowerer"),
-    "ender_crystal": ("crafted", 2.5, 2, 0.5, "estimate: EnderIO vibrant crystal and ender pearls"),
+    "ender_crystal": ("crafted", 3.25, 2, 0.25, "vibrant crystal soul-bound with an enderman"),
     "enori_crystal": ("crafted", 1.0, 1, 0.5, "iron in the atomic reconstructor"),
     "enticing_crystal": ("crafted", 2.0, 2, 0.5, "emerald soul-bound with a villager"),
     "fluix": ("crafted", 2.25, 1, 0.0, "charged certus, redstone and quartz in water"),
@@ -241,12 +241,12 @@ GEMS = {
     "onyx_shard": ("ore", ("overworld", "uncommon"), 1, 1.0, "Pastel ore, hidden until the fusion shrine stage"),
     "palis_crystal": ("crafted", 1.0, 1, 0.5, "lapis in the atomic reconstructor"),
     "paltaeria": ("ore", ("end", "uncommon"), 1, 0.5, "Pastel ore"),
-    "prescient_crystal": ("crafted", 3.0, 2, 0.5, "vibrant crystal soul-bound with a shulker"),
+    "prescient_crystal": ("crafted", 3.25, 2, 0.5, "vibrant crystal soul-bound with a shulker"),
     "primordial_pearl": ("chest", "overworld", 1, 1.5, "rare from Thaumaturge loot crates and urns"),
-    "pulsating_crystal": ("crafted", 1.5, 2, 0.5, "estimate: diamond and pulsating alloy"),
+    "pulsating_crystal": ("crafted", 2.0, 1, 0.0, "diamond and pulsating alloy nuggets"),
     "purple_geode": ("ore", ("end", "common"), 1, 0.0, "common Wyrmroost ore in the End"),
     "quicksilver": ("crafted", 1.0, 1, 0.5, "from cinnabar (Thaumaturge)"),
-    "randomium": ("ore", ("overworld", "rare"), 1, 0.5, "estimate: rare ore that teleports away when mined"),
+    "randomium": ("ore", ("overworld", "uncommon"), 1, 0.5, "ore that teleports away when mined"),
     "raw_brilliance": ("ore", ("overworld", "uncommon"), 1, 0.0, "Malum ore"),
     "red_geode": ("ore", ("nether", "common"), 1, 0.0, "Wyrmroost Nether ore"),
     "refined_soulstone": ("ore", ("overworld", "common"), 1, 0.0, "Malum ore"),
@@ -261,20 +261,27 @@ GEMS = {
     "spirit_attuned_gem": ("crafted", 2.0, 1, 0.5, "diamond in spirit fire"),
     "spirited_crystal": ("crafted", 2.0, 2, 0.75, "emerald in the Powah energizing orb (tier 4)"),
     "stratine": ("ore", ("nether", "common"), 1, 0.5, "Pastel Nether ore"),
-    "time_crystal": ("crafted", 2.5, 2, 0.5, "estimate: grown from budding time crystal"),
+    "time_crystal": ("crafted", 3.0, 2, 0.5, "tier 4 goo turns budding amethyst into budding time crystal"),
     "topaz_shard": ("ore", ("overworld", "common"), 1, 0.5, "Pastel ore"),
     "uraninite": ("ore", ("overworld", "uncommon"), 1, 0.0, "deep Powah ore"),
     "utherium": ("ore", ("mod", "uncommon"), 2, 0.5, "utheric clusters in the Undergarden, infused"),
-    "vibrant_crystal": ("crafted", 2.25, 2, 0.5, "estimate: emerald and vibrant alloy"),
+    "vibrant_crystal": ("crafted", 3.25, 1, 0.0, "emerald and vibrant alloy nuggets"),
     "void_crystal": ("crafted", 1.0, 1, 0.5, "coal in the atomic reconstructor"),
-    "weather_crystal": ("crafted", 3.25, 2, 0.0, "ender, pulsating and vibrant crystals"),
+    "weather_crystal": ("crafted", 3.75, 2, 0.0, "ender, pulsating and vibrant crystals"),
     "zanite": ("ore", ("mod", "common"), 1, 0.0, "common Aether ore"),
+}
+
+
+# Armor-only cloth and hide from bosses: only their armor stats are balanced (balance.py), against the metals' armor.
+CLOTH = {
+    "naga_scale": ("boss", ("mod", 1, "Naga"), 1, 0.0, "dropped by the Naga, the Twilight Forest's first boss"),
+    "alpha_yeti_fur": ("boss", ("mod", 2, "Alpha Yeti"), 1, 0.0, "dropped by the Alpha Yeti"),
 }
 
 
 def difficulty(mid):
     """1..5, or None for a material not listed."""
-    entry = METALS.get(mid) or GEMS.get(mid)
+    entry = METALS.get(mid) or GEMS.get(mid) or CLOTH.get(mid)
     if entry is None:
         return None
     source, detail, depth, gate, _note = entry

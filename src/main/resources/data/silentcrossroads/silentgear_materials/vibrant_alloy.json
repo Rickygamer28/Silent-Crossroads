@@ -74,7 +74,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.25
       },
       "traits": [
         {
@@ -91,7 +91,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 202.0
+        "value": 250.0
       },
       "harvest_speed": {
         "operation": "ADD",

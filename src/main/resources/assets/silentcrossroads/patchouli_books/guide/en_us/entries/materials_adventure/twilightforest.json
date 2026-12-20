@@ -138,7 +138,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/wrought_iron",
       "title": "Wrought Iron",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Heavy II, Sturdy I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 3774 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Heavy II, Sturdy I (head).$(br)$(metal)$(l)Full set:$() Bulwark III.",
       "flag": "silentcrossroads_tag_c_ingots_wrought_iron"
     }
   ],

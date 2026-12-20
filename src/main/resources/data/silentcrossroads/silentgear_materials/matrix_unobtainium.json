@@ -33,7 +33,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 14.0
+        "value": 16.0
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -95,15 +95,15 @@
       "armor/chestplate": 17.0,
       "armor/helmet": 9.0,
       "armor/leggings": 14.0,
-      "armor_durability": 160.0,
+      "armor_durability": 164.0,
       "armor_toughness": 33.5,
       "attack_damage": 52.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 9001.0,
+      "durability": 9226.0,
       "enchantment_value": 32.0,
-      "harvest_speed": 50.0,
+      "harvest_speed": 51.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
         "level_hint": "7",
@@ -151,7 +151,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.31
       },
       "traits": [
         {
@@ -164,7 +164,7 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 8.8
+        "value": 12.5
       },
       "durability": {
         "operation": "ADD",
@@ -172,7 +172,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 3.3
+        "value": 7.5
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",

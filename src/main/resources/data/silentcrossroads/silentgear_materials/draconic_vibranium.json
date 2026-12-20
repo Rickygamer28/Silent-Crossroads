@@ -90,13 +90,13 @@
       "armor/chestplate": 15.0,
       "armor/helmet": 7.0,
       "armor/leggings": 12.0,
-      "armor_durability": 160.0,
+      "armor_durability": 164.0,
       "armor_toughness": 25.5,
       "attack_damage": 26.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 9001.0,
+      "durability": 9226.0,
       "enchantment_value": 28.0,
       "harvest_speed": 26.0,
       "harvest_tier": {
@@ -141,7 +141,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.32
       },
       "traits": [
         {
@@ -162,7 +162,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 3.0
+        "value": 3.8
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "c:incorrect_for_vibranium_tool",
@@ -171,7 +171,7 @@
       },
       "rarity": {
         "operation": "ADD",
-        "value": 24.0
+        "value": 25.0
       },
       "traits": [
         {

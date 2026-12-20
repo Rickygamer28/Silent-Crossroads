@@ -90,7 +90,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 1.1
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

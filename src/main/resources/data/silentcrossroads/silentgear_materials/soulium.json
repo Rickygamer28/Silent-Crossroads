@@ -91,11 +91,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 60.0
+        "value": 85.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 0.8
+        "value": 1.3
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

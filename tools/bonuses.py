@@ -259,6 +259,7 @@ SET_THEME = {
     "evil_infused_iron": "shadow", "rifting": "ender", "fibric": "chaos", "crimson_alloy": "blood",
     "crimson_metal": "blood", "rogdorium": "bulwark", "gronckle_iron": "dragon", "black_steel": "frost",
     # gems
+    "relic_gold": "holy", "bismuth_crystal": "chaos",
     "carminite": "ember", "dragonstone": "dragon", "paltaeria": "sky", "resonating_gem": "star",
     "vibrant_crystal": "energy", "ender_crystal": "ender", "empowered_diamatine_crystal": "bulwark",
     "weather_crystal": "storm",

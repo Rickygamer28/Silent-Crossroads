@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1350.0,
+      "durability": 1384.0,
       "enchantment_value": 18.0,
       "harvest_speed": 11.5,
       "harvest_tier": {
@@ -92,15 +92,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.5
+        "value": 0.8
       },
       "durability": {
         "operation": "ADD",
-        "value": 45.0
+        "value": 155.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 0.9
+        "value": 1.5
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

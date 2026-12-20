@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/time_crystal",
       "title": "Time Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 2685 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Time Warp I (head); Frenzy I, Swiftness I (setting).$(br)$(metal)$(l)Full set:$() Chrono II.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Time Warp I (head); Frenzy I, Swiftness I (setting).$(br)$(metal)$(l)Full set:$() Chrono III.",
       "flag": "silentcrossroads_tag_c_gems_time_crystal"
     }
   ],
