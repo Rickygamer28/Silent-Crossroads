@@ -42,7 +42,9 @@ public final class RecipeViewerInfo {
             if (material == null) continue;
             List<ItemStack> items;
             try {
-                items = Arrays.stream(material.getIngredient().getItems()).filter(s -> !s.isEmpty())
+                // an empty tag (the material's mod isn't installed) shows as a barrier: leave those out
+                items = Arrays.stream(material.getIngredient().getItems())
+                        .filter(s -> !s.isEmpty() && !s.is(Items.BARRIER))
                         .map(s -> s.copyWithCount(1)).toList();
             } catch (RuntimeException ex) {
                 continue;

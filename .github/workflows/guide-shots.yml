@@ -62,7 +62,9 @@ jobs:
           modrinth epic-knights-shields-armor-and-weapons ""
           modrinth architectury-api ""
           modrinth cloth-config ""
-          modrinth ${{ matrix.viewer }} ""   # the recipe viewer's Gear Forge and set bonus pages
+          # the recipe viewer's Gear Forge and set bonus pages. JEI: the version we build against (newer ones need a
+          # newer NeoForge than the dev run's)
+          if [ "${{ matrix.viewer }}" = jei ]; then get jei 238222 5846880; else modrinth emi ""; fi
           ls -la run/mods
 
       - name: Game options
@@ -83,6 +85,8 @@ jobs:
           echo "----- end of the log"; tail -40 run/logs/latest.log || true
           echo "----- crash"; for f in run/crash-reports/*.txt; do [ -f "$f" ] && sed -n '1,/-- System Details/p' "$f" | head -90; done
           echo "----- end of gradle"; tail -5 client.log
+          # the run fails if the game didn't get as far as the recipe viewer loading our pages
+          grep -qE "set bonus pages shown in (EMI|JEI)" run/logs/latest.log || { echo "::error::the recipe viewer didn't load the Silent Crossroads pages"; exit 1; }
 
       - name: Upload screenshots and logs
         if: always()
