@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        setup: [silentgear-only, with-metalworks, with-ars-nouveau, with-epic-knights, with-tech]
+        setup: [silentgear-only, with-metalworks, with-ars-nouveau, with-epic-knights, with-tech, with-magic, with-adventure]
     steps:
       - uses: actions/checkout@v5
 
@@ -72,6 +72,25 @@ jobs:
             modrinth ae2 "19.2"
             modrinth guideme ""
             modrinth immersiveengineering ""
+          fi
+          if [ "${{ matrix.setup }}" = "with-magic" ]; then
+            # magic mods with a little tech: Arcanist's Steel (Ars Nouveau + Botania), Runic Elementium (Iron's
+            # Spellbooks + Botania), Elven Fluix (Botania + AE2), Terran Bulwark (Botania + Mekanism + Immersive
+            # Engineering), Certus Electrum, Luminous Fluix, and Radiant Nitro if Powah is on Modrinth
+            get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
+            get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
+            python3 .github/scripts/modrinth.py server/mods botania ars-nouveau@5.14.0 irons-spells-n-spellbooks \
+              ae2@19.2 mekanism@10.7 immersiveengineering ?powah
+          fi
+          if [ "${{ matrix.setup }}" = "with-adventure" ]; then
+            # adventure mods: Sylvan Zanite and Skyleaf Steel (Twilight Forest + Aether), Knightly Mithril (Twilight
+            # Forest + Iron's Spellbooks), Skyborne Mithril (Aether + Iron's Spellbooks), Skyborn Manasteel (Aether +
+            # Botania), Elvenguard Steel (Botania + Twilight Forest), Bastion Knightmetal (Twilight Forest +
+            # Mekanism), Runic Elementium
+            get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
+            get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
+            get the-twilight-forest 227639 7797302   # 4.8.3345 for 1.21.1 (as in the test pack)
+            python3 .github/scripts/modrinth.py server/mods aether irons-spells-n-spellbooks botania mekanism@10.7
           fi
           if [ "${{ matrix.setup }}" = "with-metalworks" ]; then
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
@@ -144,16 +163,17 @@ jobs:
               if "[epic knights check]" in l:
                   print(l[:300])
           ek_ok = "${{ matrix.setup }}" != "with-epic-knights" or any("[epic knights check] passed" in l for l in log)
-          # with the tech mods, the four alloys they make must register and cast (CastingCheck)
+          # with mod sets that make alloys, those alloys must register and every one must cast (CastingCheck)
+          need = {"with-tech": 4, "with-magic": 6, "with-adventure": 8}.get("${{ matrix.setup }}", 0)
           tech_ok = True
-          if "${{ matrix.setup }}" == "with-tech":
+          if need:
               reg = [l for l in log if "alloys have all their mods installed" in l]
               cast = [l for l in log if "[casting check]" in l and "cast correctly" in l]
               print(reg[-1][:200] if reg else "no alloy registration line")
               print(cast[-1][:200] if cast else "no casting line")
               m = re.search(r"(\d+) of (\d+) Crossroads alloys cast correctly", cast[-1]) if cast else None
-              tech_ok = bool(m) and int(m.group(1)) == int(m.group(2)) >= 4
-              print(f"Tech alloys cast: {tech_ok}")
+              tech_ok = bool(m) and int(m.group(1)) == int(m.group(2)) >= need
+              print(f"Alloys cast (at least {need}): {tech_ok}")
           print(f"Epic Knights check passed: {ek_ok}")
           if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok or not progress_ok or not tech_ok:
               sys.exit(1)
