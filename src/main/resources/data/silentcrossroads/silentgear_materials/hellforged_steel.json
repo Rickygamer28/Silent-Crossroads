@@ -87,7 +87,7 @@
       },
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.27
+        "value": 0.28
       },
       "rarity": 60.0,
       "traits": [

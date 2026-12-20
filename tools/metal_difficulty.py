@@ -907,3 +907,45 @@ def trait_value(traits):
         path = t["trait"].split(":")[-1]
         total += TRAIT_VALUE.get(path, 1.5) * t.get("level", 1)
     return total
+
+
+# ---------------------------------------------------------------- alloys
+# A Crossroads alloy is scored like a crafted metal: it starts from the hardest thing that goes into it (its hardest
+# metal, or the catalyst when that is harder: a nether star, a beacon, dragon's breath...), then a quarter point for the
+# alloying itself and an eighth for each metal past two (more mods' metals to gather). Its stats then come from that
+# difficulty like any other metal's (alloys.py --restat).
+ALLOY_STEP = 0.25
+ALLOY_EXTRA_METAL = 0.125
+EXTERNAL_METALS = {"steel": 1.5}  # Silent Gear's Steel: iron in a blast furnace, or another mod's steel
+CATALYST = {  # vanilla catalysts (a scored material's own difficulty is used where there is one)
+    "minecraft:beacon": 3.75, "minecraft:dragon_breath": 3.0, "minecraft:end_crystal": 2.75,
+    "minecraft:heavy_core": 3.0, "minecraft:enchanted_golden_apple": 3.0, "minecraft:totem_of_undying": 2.5,
+    "minecraft:wither_skeleton_skull": 2.5, "minecraft:wither_rose": 3.75, "minecraft:sculk_catalyst": 2.5,
+    "minecraft:chorus_fruit": 2.5, "minecraft:popped_chorus_fruit": 2.5, "minecraft:netherite_scrap": 2.5,
+    "minecraft:ghast_tear": 2.0, "minecraft:blaze_rod": 2.0, "minecraft:blaze_powder": 2.0, "minecraft:fire_charge": 2.0,
+    "minecraft:ender_eye": 2.0, "minecraft:prismarine_crystals": 2.0, "minecraft:golden_apple": 1.5,
+    "minecraft:phantom_membrane": 1.5, "minecraft:rabbit_foot": 1.5, "minecraft:diamond": 1.5,
+    "minecraft:emerald": 1.5, "minecraft:emerald_block": 1.75, "minecraft:amethyst_shard": 1.5,
+    "minecraft:blue_ice": 1.5, "minecraft:crying_obsidian": 1.5, "minecraft:tinted_glass": 1.5,
+    "minecraft:glowstone_dust": 1.5, "minecraft:spyglass": 1.5, "minecraft:comparator": 1.25, "minecraft:quartz": 1.25,
+    "minecraft:soul_sand": 1.25, "minecraft:soul_soil": 1.25, "minecraft:soul_torch": 1.25,
+    "minecraft:soul_lantern": 1.25, "minecraft:magma_block": 1.25, "minecraft:packed_ice": 1.25,
+    "minecraft:glow_ink_sac": 1.25, "minecraft:glow_berries": 1.25, "minecraft:flowering_azalea": 1.25,
+    "minecraft:slime_ball": 1.25, "minecraft:slime_block": 1.25,
+}
+
+
+def catalyst_difficulty(item):
+    mid = item.split(":", 1)[1]
+    if item in CATALYST:
+        return CATALYST[item]
+    if mid in PARTS or mid in METALS or mid in GEMS:
+        return difficulty(mid)
+    return 1.0
+
+
+def alloy_difficulty(alloy):
+    """An alloy's difficulty from its metals and catalyst (see above)."""
+    metals = [EXTERNAL_METALS.get(p) or difficulty(p) for p in alloy.parents]
+    start = max(max(metals), catalyst_difficulty(alloy.catalyst))
+    return min(5.0, start + ALLOY_STEP + ALLOY_EXTRA_METAL * (len(alloy.parents) - 2))

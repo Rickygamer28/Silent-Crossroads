@@ -94,7 +94,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.22
+        "value": 0.24
       },
       "traits": [
         {

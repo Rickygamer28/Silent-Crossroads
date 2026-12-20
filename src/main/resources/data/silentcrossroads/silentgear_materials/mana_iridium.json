@@ -50,7 +50,7 @@
       "magic_damage": 2.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 2.6,
+      "ranged_damage": 2.7,
       "rarity": 70.0,
       "traits": [
         {
@@ -83,7 +83,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.22
+        "value": 0.23
       },
       "traits": [
         {

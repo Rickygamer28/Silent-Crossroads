@@ -33,7 +33,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 9.4
+        "value": 10.6
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -110,7 +110,7 @@
         "name": "gobber_end"
       },
       "magic_armor": 11.0,
-      "magic_damage": 5.0,
+      "magic_damage": 5.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 4.0,
@@ -151,7 +151,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.27
+        "value": 0.29
       },
       "traits": [
         {

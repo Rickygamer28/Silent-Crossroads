@@ -84,7 +84,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.22
+        "value": 0.23
       },
       "traits": [
         {
@@ -105,7 +105,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.5
+        "value": 1.6
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",

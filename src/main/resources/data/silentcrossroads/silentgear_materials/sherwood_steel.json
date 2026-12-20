@@ -30,9 +30,9 @@
     },
     "silentgear:main": {
       "armor": 24.0,
-      "armor_durability": 37.0,
+      "armor_durability": 41.0,
       "armor_toughness": 9.0,
-      "attack_damage": 4.5,
+      "attack_damage": 6.0,
       "attack_speed": 0.2,
       "attack_speed/axe": -0.1,
       "charging_value": 1.2,
@@ -47,7 +47,7 @@
       },
       "magic_armor": 10.0,
       "magic_damage": 4.5,
-      "ranged_damage": 2.6,
+      "ranged_damage": 2.7,
       "rarity": 45.0,
       "traits": [
         {

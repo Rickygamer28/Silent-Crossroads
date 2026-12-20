@@ -36,7 +36,7 @@
       "draw_speed": 0.0,
       "durability": 1900.0,
       "enchantment_value": 26.0,
-      "harvest_speed": 14.0,
+      "harvest_speed": 16.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
@@ -46,7 +46,7 @@
       "magic_damage": 8.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.0,
+      "ranged_damage": 3.2,
       "rarity": 70.0,
       "traits": [
         {
@@ -89,7 +89,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.24
+        "value": 0.26
       },
       "traits": [
         {
@@ -106,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 249.0
+        "value": 254.0
       },
       "harvest_speed": {
         "operation": "ADD",

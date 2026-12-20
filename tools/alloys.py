@@ -291,18 +291,76 @@ public final class AlloyData {{
     print(len(ALLOYS), "alloys")
 
 
+def difficulty_stats(alloy, parents, cur, ctx, formula):
+    """Head stats from the alloy's difficulty, the way balance.py sets a metal's: the percentile its difficulty picks
+    among all metals (a little lower for strong traits), each stat keeping the alloy's own profile. Then at least its
+    best metal plus its usual step (half of it where the cap holds it), never below its stats before balancing (unless a metal of it meets its own
+    target half way), and held just under the strongest metal unless it is one of the endgame alloys."""
+    import balance
+    import metal_difficulty as md
+    d = md.alloy_difficulty(alloy)
+    main = cur["properties"]["silentgear:main"]
+    tv = md.trait_value(main.get("traits", []))
+    pct = 0.10 + 0.20 * (d - 1) - max(-0.08, min(0.08, 0.01 * (tv - ctx["median_traits"])))
+    before = ctx["base"].get(alloy.id, {})
+    mains = [p["properties"].get("silentgear:main", {}) for p in parents]
+    stats = [st for st in balance.FLOOR_STATS if num(main.get(st)) is not None]
+    ranks = {st: balance.rank(ctx["population"][st], before.get(st, 0.0)) for st in stats}
+    mean_rank = sum(ranks.values()) / len(ranks) if ranks else 0.5
+    keep_before = not (set(alloy.parents) & balance.MIDDLE)
+    bonus = BONUS[len(parents)]
+    out = {}  # formula: the stats alloy_material gives (its best metal plus the usual step)
+    for st in stats:
+        values = [v for v in (num(m.get(st)) for m in mains) if v is not None]
+        best = max(values) if values else 0.0
+        target = balance.tidy(st, balance.smooth_quantile(ctx["population"][st], pct + 0.5 * (ranks[st] - mean_rank)))
+        floor = balance.tidy(st, best * (1 + (bonus - 1) / 2))  # half its step, where the cap holds it
+        new = max(target, before.get(st, 0.0) if keep_before else 0.0)
+        cap = num(ctx["top"].get(st))
+        if cap and alloy.id not in ENDGAME:
+            new = min(new, max(balance.tidy(st, cap * 0.97), floor))
+        # never below the usual alloy step over its best metal (alloy_material, with its own rounding and caps)
+        out[st] = float(max(new, num(formula.get(st)) or 0.0, best))
+    return d, pct, out
+
+
+def restat_context():
+    import balance
+    import metal_difficulty as md
+    base = json.load(open(balance.BASELINE))
+    metals = balance.head_metals()
+
+    def before(mid, st):
+        main = metals[mid][1]["properties"]["silentgear:main"]
+        return base[mid].get(st, 0.0) if mid in base else main.get(st, 0)
+    population = {st: [before(m, st) for m in metals if isinstance(before(m, st), (int, float))] for st in balance.FLOOR_STATS}
+    values = [md.trait_value(metals[m][1]["properties"]["silentgear:main"].get("traits", [])) for m in metals if m in md.METALS]
+    balance.MIDDLE.clear()
+    balance.MIDDLE.update(balance.middle_set(md, base, population))
+    part_base = json.load(open(balance.PART_BASELINE))
+    part_pop = {(part, st): [part_base[m][part][st] for m in part_base if st in part_base[m].get(part, {})]
+                for part, sts in balance.PART_STATS.items() for st in sts}
+    return {"base": base, "population": population, "median_traits": balance.quantile(values, 0.5),
+            "top": load(TOP)["properties"]["silentgear:main"], "part_pop": part_pop}
+
+
 def restat():
-    """After balance.py has raised the metals and gems: work each alloy's head stats out again from its metals' new
-    stats, so an alloy is never weaker than the best of its own metals. Only the stats change; the rest of the file
-    (traits, parts, looks) stays as the later steps left it."""
+    """After balance.py has raised the metals and gems: score each alloy (metal_difficulty.alloy_difficulty) and set
+    its head stats from that difficulty like a metal's (difficulty_stats), never weaker than the best of its own metals.
+    Only the stats change; the rest of the file (traits, parts, looks) stays as the later steps left it."""
+    import balance
     keys = set(SCALED) | {"enchantment_value", "rarity", "armor/helmet", "armor/chestplate", "armor/leggings",
                           "armor/boots"}
-    changed = []
+    ctx = restat_context()
+    changed, scores = [], {}
     for alloy in ALLOYS:
         mat, _parents = alloy_material(alloy)
         path = os.path.join(MATS, f"{alloy.id}.json")
         cur = json.load(open(path))
         new_main, main = mat["properties"]["silentgear:main"], cur["properties"]["silentgear:main"]
+        d, pct, stats = difficulty_stats(alloy, _parents, cur, ctx, new_main)
+        new_main.update({k: v for k, v in stats.items() if k in new_main})
+        scores[alloy.id] = {"difficulty": d, "target": round(pct, 3)}
         # the pieces keep the alloy's own split of its armor, scaled to the new total, so no piece loses armor
         pieces = [k for k in ("armor/helmet", "armor/chestplate", "armor/leggings", "armor/boots") if k in main]
         if pieces and main.get("armor") and new_main.get("armor"):
@@ -317,7 +375,8 @@ def restat():
             new_main.update(split)
         diff = {k: (main.get(k), new_main[k]) for k in keys if k in new_main and main.get(k) != new_main[k]}
         main.update({k: v[1] for k, v in diff.items()})
-        # tips, coatings and rods: at least the best of its metals' (balance.py raises those too)
+        # tips, coatings and rods: at least the best of its metals', and lifted by its difficulty like a metal's
+        # (tip durability, attack and speed and coating toughness to the same percentile; rods +20%, up to +32%)
         for part in ("silentgear:tip", "silentgear:coating", "silentgear:rod"):
             props = cur["properties"].get(part, {})
             for stat, mod in props.items():
@@ -326,17 +385,26 @@ def restat():
                 best = [p["properties"].get(part, {}).get(stat, {}) for p in _parents]
                 best = [b["value"] for b in best if isinstance(b, dict) and b.get("operation") == mod.get("operation")
                         and isinstance(b.get("value"), (int, float))]
-                if best and max(best) > mod["value"]:
-                    diff[part.split(":")[1] + " " + stat] = (mod["value"], max(best))
-                    mod["value"] = float(max(best))
+                want = max(best) if best else mod["value"]
+                if (part, stat) in ctx["part_pop"]:
+                    t = balance.smooth_quantile(ctx["part_pop"][(part, stat)], pct)
+                    want = max(want, round(t) if stat == "durability" else round(t, 1))
+                elif part == "silentgear:rod" and stat == "durability" and mod.get("operation") == "MULTIPLY_TOTAL":
+                    want = max(want, round(0.2 + 0.04 * max(0.0, d - 2), 2))
+                if want > mod["value"]:
+                    diff[part.split(":")[1] + " " + stat] = (mod["value"], want)
+                    mod["value"] = float(want)
         if diff:
             with open(path, "w") as f:
                 json.dump(cur, f, indent=2, sort_keys=True)
                 f.write("\n")
             changed.append((alloy.id, diff))
+    with open(os.path.join(os.path.dirname(__file__), "alloy_difficulty.json"), "w") as f:
+        json.dump(scores, f, indent=1, sort_keys=True)
+        f.write("\n")
     for aid, diff in changed:
-        print("restat %s: %s" % (aid, ", ".join("%s %g -> %g" % (k, a or 0, b) for k, (a, b) in sorted(diff.items()))))
-    print(f"{len(changed)} alloys restated from their balanced metals")
+        print("restat %s (difficulty %g): %s" % (aid, scores[aid]["difficulty"], ", ".join("%s %g -> %g" % (k, a or 0, b) for k, (a, b) in sorted(diff.items()))))
+    print(f"{len(changed)} alloys restated from their difficulty and their balanced metals")
 
 
 if __name__ == "__main__":

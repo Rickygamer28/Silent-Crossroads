@@ -87,13 +87,13 @@
       ]
     },
     "silentgear:main": {
-      "armor": 32.0,
-      "armor/boots": 7.0,
+      "armor": 33.0,
+      "armor/boots": 8.0,
       "armor/chestplate": 11.0,
       "armor/helmet": 6.0,
       "armor/leggings": 8.0,
       "armor_durability": 129.0,
-      "armor_toughness": 14.5,
+      "armor_toughness": 15.0,
       "attack_damage": 15.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,

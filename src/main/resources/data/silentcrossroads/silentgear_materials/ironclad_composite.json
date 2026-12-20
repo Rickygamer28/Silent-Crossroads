@@ -28,13 +28,13 @@
       "armor/chestplate": 13.0,
       "armor/helmet": 6.0,
       "armor/leggings": 7.0,
-      "armor_durability": 110.0,
+      "armor_durability": 115.0,
       "armor_toughness": 16.0,
       "attack_damage": 11.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 5626.0,
+      "durability": 6199.0,
       "enchantment_value": 16.0,
       "harvest_speed": 19.0,
       "harvest_tier": {
@@ -46,7 +46,7 @@
       "magic_damage": 8.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 5.5,
+      "ranged_damage": 8.2,
       "rarity": 45.0,
       "traits": [
         {
@@ -89,7 +89,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.28
+        "value": 0.3
       },
       "traits": [
         {
@@ -102,15 +102,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 2.2
       },
       "durability": {
         "operation": "ADD",
-        "value": 545.0
+        "value": 611.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.5
+        "value": 2.6
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

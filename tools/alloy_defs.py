@@ -3,10 +3,11 @@
 An alloy only exists when all of its mods are installed: its ingot item is registered only then (the list is
 written to assets/silentcrossroads/alloys.json for the Java side), and its recipe has mod_loaded conditions.
 
-Balance (alloys.py): an alloy sits at its strongest parent's harvest tier and stage. Each stat is the best of its
-parents' plus a bonus for the work of making it (5% from two metals, 8% from three, 10% from four), capped at
-5% over the top of the strongest parent's tier band (iron, diamond, netherite) and just under the top Allthemodium
-alloy, so it never jumps a tier. It costs two ingots of each parent plus a catalyst for as many alloy ingots as it
+Balance (alloys.py): an alloy sits at its strongest parent's harvest tier and stage. Each stat starts as the best of
+its parents' plus a bonus for the work of making it (5% from two metals, 8% from three, 10% from four), capped at 5%
+over the top of the strongest parent's tier band (iron, diamond, netherite) and just under the top Allthemodium alloy.
+After the metals are balanced, alloys.py --restat scores the alloy (metal_difficulty.alloy_difficulty) and raises any
+stat its difficulty asks for, never below that starting value. It costs two ingots of each parent plus a catalyst for as many alloy ingots as it
 has parents (two metal ingots per alloy ingot), in the crafting grid or the Gear Forge.
 """
 

@@ -43,10 +43,10 @@
         "name": "iron"
       },
       "magic_armor": 10.0,
-      "magic_damage": 4.0,
+      "magic_damage": 4.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.0,
+      "ranged_damage": 3.3,
       "rarity": 50.0,
       "traits": [
         {
@@ -79,7 +79,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.23
+        "value": 0.24
       },
       "traits": [
         {
@@ -92,11 +92,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.9
+        "value": 1.0
       },
       "durability": {
         "operation": "ADD",
-        "value": 217.0
+        "value": 222.0
       },
       "harvest_speed": {
         "operation": "ADD",
