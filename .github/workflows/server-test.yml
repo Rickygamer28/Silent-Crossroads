@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        setup: [silentgear-only, with-metalworks, with-ars-nouveau, with-epic-knights, with-tech, with-magic, with-adventure]
+        setup: [silentgear-only, with-metalworks, with-ars-nouveau, with-epic-knights, with-tech, with-magic, with-adventure, with-test-pack]
     steps:
       - uses: actions/checkout@v5
 
@@ -94,6 +94,19 @@ jobs:
             get botania-revived 1725641 10398469   # Botania Revived 3.0.8
             python3 .github/scripts/modrinth.py server/mods patchouli aether irons-spells-n-spellbooks mekanism@10.7
           fi
+          if [ "${{ matrix.setup }}" = "with-test-pack" ]; then
+            # the test pack's own mod versions for every alloy's mods and their dependencies (.github/test-pack-mods.txt)
+            get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
+            get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
+            failed=""
+            while read -r slug project file; do
+              case "$slug" in ''|'#'*) continue ;; esac
+              get "$slug" "$project" "$file" || failed="$failed $slug($project/$file)"
+            done < .github/test-pack-mods.txt
+            if [ -n "$failed" ]; then echo "FAILED downloads:$failed"; exit 1; fi
+            # not in the pack's CurseForge list: tried on Modrinth, skipped if missing
+            python3 .github/scripts/modrinth.py server/mods ?buddycards ?thaumaturge-tinkerer
+          fi
           if [ "${{ matrix.setup }}" = "with-metalworks" ]; then
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
             get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
@@ -114,9 +127,12 @@ jobs:
           echo '{"pack": {"pack_format": 48, "description": "Silent Crossroads test: a datapack Gear Forge alloy"}}' > world/datapacks/sc_test/pack.mcmeta
           echo '{"type": "silentcrossroads:gear_forge_alloy", "inputs": ["c:molten_copper", "c:molten_iron"], "output": "minecraft:lava", "ingot": "minecraft:copper_ingot"}' > world/datapacks/sc_test/data/sc_test/recipe/test_alloy.json
           printf "\n-Dsilentcrossroads.selftest=true\n" >> user_jvm_args.txt   # on its own line, not after a comment
+          # the test pack run loads about 80 mods: more memory and time
+          WAIT=900
+          if [ "${{ matrix.setup }}" = "with-test-pack" ]; then printf "\n-Xmx8G\n" >> user_jvm_args.txt; WAIT=2400; fi
           printf "online-mode=false\nlevel-type=minecraft\\:flat\nspawn-protection=0\n" > server.properties
           # "stop" is queued on the console and runs as soon as the server is up
-          (sleep 5; echo "silentcrossroads check_casting"; sleep 3; echo stop) | timeout 900 ./run.sh nogui > console.log 2>&1 || true
+          (sleep 5; echo "silentcrossroads check_casting"; sleep 3; echo stop) | timeout $WAIT ./run.sh nogui > console.log 2>&1 || true
           grep -q "Done (" logs/latest.log && echo "SERVER STARTED" || (echo "SERVER DID NOT START"; tail -120 console.log)
           grep -hE "Silent Crossroads|silentcrossroads" logs/latest.log | grep -vE "/DEBUG|Decoding|Found new data pack" | head -40 || true
           echo "----- casting check"; sed -n '/Crossroads alloys cast/,$p' logs/latest.log | grep -v "Saving chunks" | head -80
@@ -166,12 +182,15 @@ jobs:
                   print(l[:300])
           ek_ok = "${{ matrix.setup }}" != "with-epic-knights" or any("[epic knights check] passed" in l for l in log)
           # with mod sets that make alloys, those alloys must register and every one must cast (CastingCheck)
-          need = {"with-tech": 4, "with-magic": 6, "with-adventure": 8}.get("${{ matrix.setup }}", 0)
+          need = {"with-tech": 4, "with-magic": 6, "with-adventure": 8, "with-test-pack": 100}.get("${{ matrix.setup }}", 0)
           tech_ok = True
           if need:
               reg = [l for l in log if "alloys have all their mods installed" in l]
               cast = [l for l in log if "[casting check]" in l and "cast correctly" in l]
               print(reg[-1][:200] if reg else "no alloy registration line")
+              for l in log:
+                  if "[casting check]" in l and "36/36" not in l:
+                      print(l[:300])
               print(cast[-1][:200] if cast else "no casting line")
               m = re.search(r"(\d+) of (\d+) Crossroads alloys cast correctly", cast[-1]) if cast else None
               tech_ok = bool(m) and int(m.group(1)) == int(m.group(2)) >= need
