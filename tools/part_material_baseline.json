@@ -674,6 +674,7 @@
   }
  },
  "bottled_cloud": {},
+ "brutalfly_wing": {},
  "brute_tusk": {
   "silentgear:tip": {
    "attack_damage": [
@@ -880,6 +881,18 @@
    ],
    "durability": [
     110.0,
+    "ADD"
+   ]
+  }
+ },
+ "chitin_spike": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
     "ADD"
    ]
   }
@@ -1373,6 +1386,7 @@
    ]
   }
  },
+ "divine_pearl": {},
  "divine_soulshard": {},
  "dragon_heart": {
   "silentgear:coating": {
@@ -1443,6 +1457,28 @@
   }
  },
  "dragonfly_wing": {},
+ "dragonskin": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    2.0,
+    "ADD"
+   ]
+  }
+ },
  "drake_backplate": {
   "silentgear:coating": {
    "armor_durability": [
@@ -1708,6 +1744,7 @@
    ]
   }
  },
+ "elder_eye": {},
  "elderscale": {
   "silentgear:coating": {
    "armor_durability": [
@@ -2038,6 +2075,7 @@
    ]
   }
  },
+ "eye_of_the_storm": {},
  "farseer_arm": {
   "silentgear:rod": {
    "attack_damage": [
@@ -2257,6 +2295,7 @@
    ]
   }
  },
+ "frost_pearl": {},
  "froststalker_horn": {
   "silentgear:main": {
    "projectile_accuracy": [
@@ -2319,6 +2358,7 @@
    ]
   }
  },
+ "furious_pearl": {},
  "fused_bone": {
   "silentgear:rod": {
    "attack_damage": [
@@ -2390,6 +2430,7 @@
    ]
   }
  },
+ "gelum_gem": {},
  "gem_dust": {},
  "glass_shard": {
   "silentgear:tip": {
@@ -2509,6 +2550,7 @@
    ]
   }
  },
+ "guster_eye": {},
  "hardened_blood_shard": {
   "silentgear:tip": {
    "attack_damage": [
@@ -2851,6 +2893,7 @@
    ]
   }
  },
+ "ignis_gem": {},
  "ignis_vis_crystal": {
   "silentgear:coating": {
    "armor_durability": [
@@ -2915,6 +2958,22 @@
    ],
    "magic_damage": [
     0.6,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "imbued_bones": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
     "MULTIPLY_TOTAL"
    ]
   }
@@ -3119,6 +3178,22 @@
   }
  },
  "lacrima": {},
+ "large_nautilus_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
  "lava_crab_claw": {
   "silentgear:tip": {
    "attack_damage": [
@@ -3247,6 +3322,7 @@
    ]
   }
  },
+ "lucid_eye": {},
  "lucid_pearl": {},
  "luminous_jelly": {
   "silentgear:binding": {
@@ -3533,6 +3609,18 @@
    "repair_efficiency": [
     -0.15,
     "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "minotaur_horn": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
    ]
   }
  },
@@ -3882,6 +3970,18 @@
    ]
   }
  },
+ "nyxite_spike": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
  "obsidian_hook": {
   "silentgear:tip": {
    "attack_damage": [
@@ -4059,6 +4159,7 @@
   }
  },
  "pixie_wings": {},
+ "plague_pearl": {},
  "plastic": {
   "silentgear:rod": {
    "attack_damage": [
@@ -4158,6 +4259,7 @@
    ]
   }
  },
+ "raven_feather": {},
  "red_string": {
   "silentgear:binding": {
    "repair_efficiency": [
@@ -4284,6 +4386,7 @@
    ]
   }
  },
+ "resplendent_feather": {},
  "roadrunner_feather": {},
  "rocky_shell": {
   "silentgear:main": {
@@ -4627,6 +4730,14 @@
    "durability": [
     50.0,
     "ADD"
+   ]
+  }
+ },
+ "shed_snake_skin": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
    ]
   }
  },
@@ -5352,6 +5463,18 @@
    ]
   }
  },
+ "utheric_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
  "vengeance_essence": {
   "silentgear:tip": {
    "attack_damage": [
@@ -5450,6 +5573,18 @@
    ],
    "rarity": [
     50.0,
+    "ADD"
+   ]
+  }
+ },
+ "void_worm_beak": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    550.0,
     "ADD"
    ]
   }
@@ -5681,6 +5816,7 @@
    ]
   }
  },
+ "withered_heart": {},
  "withering_soul": {
   "silentgear:tip": {
    "attack_damage": [
@@ -5757,6 +5893,7 @@
    ]
   }
  },
+ "wraith_heart": {},
  "xpetrified_orb": {
   "silentgear:coating": {
    "armor_durability": [
@@ -5794,5 +5931,6 @@
     "ADD"
    ]
   }
- }
+ },
+ "zombie_heart": {}
 }

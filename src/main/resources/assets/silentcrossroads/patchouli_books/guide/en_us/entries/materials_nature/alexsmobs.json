@@ -101,6 +101,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/guster_eye",
+      "title": "Guster Eye",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Farsight II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_guster_eye"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hemolymph_sac",
       "title": "Hemolymph Sac",
       "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion II, Cure Poison I, Antivenom II (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Nether.",
@@ -178,6 +185,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/shed_snake_skin",
+      "title": "Shed Snake Skin",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible I, Light I (binding).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_shed_snake_skin"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/fish_bones",
       "title": "Skelewag Bone",
       "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Chipping I, Aquatic I, Angler I (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
@@ -224,6 +238,13 @@
       "title": "Void Worm",
       "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle, Coating.$(br)$(metal)$(l)Traits:$() Void Ward I, Adamant III, Spell Damage II (coating); Hard III (handle).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (void_worm).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_void_worm"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/void_worm_beak",
+      "title": "Void Worm Beak",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Void Ripper III, Void Edge III, Sharp IV (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Void Worm).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_void_worm_beak"
     },
     {
       "type": "patchouli:spotlight",

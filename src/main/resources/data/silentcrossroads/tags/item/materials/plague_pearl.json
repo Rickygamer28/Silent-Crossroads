@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumictwilight:plague_pearl",
+      "required": false
+    }
+  ]
+}

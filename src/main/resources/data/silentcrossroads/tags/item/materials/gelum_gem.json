@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumictwilight:aurora_crystal",
+      "required": false
+    }
+  ]
+}

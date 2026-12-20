@@ -200,6 +200,8 @@ METALS = {
 # Gems and crystals used as head materials, the same way (balance.py lifts them against the metals, so a
 # difficulty 3 gem sits where a difficulty 3 metal does).
 GEMS = {
+    "sapphire": ("ore", ("overworld", "uncommon"), 1, 0.0, "sapphire ore, and ice dragon caves and roosts (Ice and Fire)"),
+    "crimson_gem": ("crafted", 2.5, 1, 0.5, "the crucible: coal, a ghast tear, refined crimson and soul shards (Eidolon)"),
     "amber": ("ore", ("overworld", "common"), 1, 0.0, "Thaumaturge ore; also in treasure chests"),
     "arcane_crystal": ("ore", ("overworld", "uncommon"), 1, 0.0, "deep Forbidden Arcanus ore"),
     "arcanus_dark_matter": ("crafted", 1.5, 1, 0.5, "edelwood logs smelted"),
@@ -375,6 +377,31 @@ for _steps in MOD_ORDER.values():
 # few armor-only hides among them, scored the same way. Their parts are balanced against every material with that
 # part (balance.py part_targets).
 PARTS = {
+    "brutalfly_wing": ('mob', 'mod', 1, 0.25, 'dropped by brutalflies (Antarchy)'),
+    "chitin_spike": ('ore', ('mod', 'uncommon'), 1, 0.0, 'chitin spikes in Antarchy\'s dimensions, and amber'),
+    "divine_pearl": ('crafted', 1.5, 1, 0.0, 'gold and amethyst, or priest houses (Iron\'s Spellbooks)'),
+    "dragonskin": ('boss', ('end', 3, 'Ender Dragon'), 1, 0.0, 'extra loot from the Ender Dragon (Iron\'s Spellbooks)'),
+    "elder_eye": ('boss', ('overworld', 1, 'Elder Guardian'), 1, 0.0, 'dropped by Elder Guardians (Upgrade Aquatic)'),
+    "eye_of_the_storm": ('crafted', 3.0, 1, 0.0, 'a vortex charge and titanium (Antarchy)'),
+    "frost_pearl": ('mob', 'mod', 1, 0.25, 'frost cultists, their portals and camps (Thaumic Twilight)'),
+    "furious_pearl": ('mob', 'mod', 1, 0.25, 'furious skeletons, cult portals and camps (Thaumic Twilight)'),
+    "gelum_gem": ('crafted', 4.0, 1, 0.5, 'infused in the Twilight Forest from the Neo-Crepusculum Crystal, arctic fur and a crepusculum shard (Thaumic Twilight)'),
+    "guster_eye": ('mob', 'overworld', 1, 0.0, 'dropped by gusters in deserts (Alex\'s Mobs)'),
+    "ignis_gem": ('crafted', 4.0, 1, 0.5, 'infused in the Twilight Forest from the Neo-Crepusculum Crystal, furious pearls and fiery blood (Thaumic Twilight)'),
+    "imbued_bones": ('mob', 'overworld', 1, 0.5, 'dropped by giant skeletons in the catacombs (Eidolon)'),
+    "large_nautilus_shell": ('mob', 'overworld', 1, 0.5, 'dropped by the shell beast (Hybrid Aquatic)'),
+    "lucid_eye": ('mob', 'mod', 1, 0.0, 'dropped by lucids, and in Underside ruins (Antarchy)'),
+    "minotaur_horn": ('boss', ('mod', 1, 'Minoshroom'), 1, 0.25, 'a 1 in 4 drop from the Minoshroom (Thaumic Twilight)'),
+    "nyxite_spike": ('crafted', 2.5, 1, 0.0, 'cut from nyxite (Antarchy)'),
+    "plague_pearl": ('mob', 'mod', 1, 0.25, 'plague readers, cult portals and camps (Thaumic Twilight)'),
+    "raven_feather": ('mob', 'overworld', 1, 0.0, 'ravens (Twilight Forest, Eidolon)'),
+    "resplendent_feather": ('mob', 'mod', 1, 0.25, 'clipped from kindlings (Pastel)'),
+    "shed_snake_skin": ('mob', 'overworld', 1, 0.25, 'shed by snakes (Alex\'s Mobs)'),
+    "utheric_shard": ('mob', 'mod', 1, 0.0, 'rotlings and the other rot monsters (Undergarden)'),
+    "void_worm_beak": ('boss', ('end', 2, 'Void Worm'), 1, 0.0, 'two mandibles from the Void Worm (Alex\'s Mobs)'),
+    "withered_heart": ('mob', 'nether', 1, 0.25, 'dropped by wither skeletons (Eidolon)'),
+    "wraith_heart": ('mob', 'overworld', 1, 0.25, 'dropped by wraiths (Eidolon)'),
+    "zombie_heart": ('mob', 'overworld', 1, 0.0, 'zombie brutes and catacomb coffins (Eidolon)'),
     "bat_wing": ('mob', 'overworld', 1, 0.0, 'cut from bats with a knife (Miner\'s Delight)'),
     "big_snail_shell": ('crafted', 1.0, 1, 0.0, 'made from snail shells (Spawn)'),
     "canvas": ('crafted', 1.0, 1, 0.0, 'woven from straw (Farmer\'s Delight)'),
@@ -744,6 +771,8 @@ PARTS = {
     "zeith_fur": ('crafted', 2.25, 1, 0.5, 'white wool, amber and lapis on the infusion altar, after research (Thaumic Additions)'),
 }
 FROM.update({
+    "gelum_gem": ['arctic_fur', 'crepusculum_shard'],
+    "ignis_gem": ['fiery_blood', 'furious_pearl'],
     "big_snail_shell": ['snail_shell'],
     "canvas": ['straw'],
     "crystallized_blood": ['rotten_flesh'],
@@ -820,6 +849,7 @@ FROM.update({
     "wicked_weave": ['shadow_gem'],
 })
 DANGER.update({
+    "imbued_bones": (0.25, 'the catacombs'),
     "typhonite_spike": (0.25, 'Thoraxis'),
     "amethyst_crab_shell": (0.25, 'the amethyst nest'),
     "amphithere_feather": (0.25, 'amphitheres'),

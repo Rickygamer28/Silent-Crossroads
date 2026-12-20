@@ -17,6 +17,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/large_nautilus_shell",
+      "title": "Comically Large Nautilus Shell",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Shell Up III, Tidal III, Bastion III (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_large_nautilus_shell"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crab_claw",
       "title": "Crab Claw",
       "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing I, Aquatic I (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",

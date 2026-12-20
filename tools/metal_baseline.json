@@ -890,6 +890,21 @@
   "magic_damage": 2.4,
   "ranged_damage": 2.7
  },
+ "crimson_gem": {
+  "armor": 18.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 27.0,
+  "armor_toughness": 4.0,
+  "attack_damage": 3.5,
+  "durability": 1032.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 7.0,
+  "magic_damage": 2.1,
+  "ranged_damage": 2.5
+ },
  "crimson_metal": {
   "armor": 20.0,
   "armor/boots": 3.0,
@@ -3490,6 +3505,21 @@
   "magic_armor": 13.0,
   "magic_damage": 6.5,
   "ranged_damage": 2.5
+ },
+ "sapphire": {
+  "armor": 18.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 32.0,
+  "armor_toughness": 4.5,
+  "attack_damage": 3.0,
+  "durability": 1350.0,
+  "harvest_speed": 10.0,
+  "magic_armor": 7.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
  },
  "selenite": {
   "armor": 13.0,

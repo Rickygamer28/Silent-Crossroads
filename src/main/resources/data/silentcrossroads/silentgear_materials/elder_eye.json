@@ -1,0 +1,40 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/elder_eye"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFB39B8F",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.elder_eye"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:farsight"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:swift_swim"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

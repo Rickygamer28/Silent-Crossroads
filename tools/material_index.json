@@ -295,6 +295,10 @@
   "item": "quark:bottled_cloud",
   "mod": "quark"
  },
+ "brutalfly_wing": {
+  "item": "antarchy:brutalfly_wing",
+  "mod": "antarchy"
+ },
  "brute_tusk": {
   "item": "undergarden:brute_tusk",
   "mod": "undergarden"
@@ -366,6 +370,10 @@
  "chitin_claw": {
   "item": "cataclysm:chitin_claw",
   "mod": "cataclysm"
+ },
+ "chitin_spike": {
+  "item": "antarchy:chitin_spike",
+  "mod": "antarchy"
  },
  "chrome": {
   "item": "immersive_mechanical:ingot_chrome",
@@ -446,6 +454,10 @@
  "crimson_eye": {
   "item": "voidinspire:crimson_eye",
   "mod": "voidinspire"
+ },
+ "crimson_gem": {
+  "item": "eidolon_repraised:crimson_gem",
+  "mod": "eidolon_repraised"
  },
  "crimson_metal": {
   "item": "thaumaturgetechcompats:crimson_ingot",
@@ -579,6 +591,10 @@
   "item": "thaumaturgicwonders:disjunction_cloth",
   "mod": "thaumaturgicwonders"
  },
+ "divine_pearl": {
+  "item": "irons_spellbooks:divine_pearl",
+  "mod": "irons_spellbooks"
+ },
  "divine_soulshard": {
   "item": "irons_spellbooks:divine_soulshard",
   "mod": "irons_spellbooks"
@@ -610,6 +626,10 @@
  "dragonfly_wing": {
   "item": "crittersandcompanions:dragonfly_wing",
   "mod": "crittersandcompanions"
+ },
+ "dragonskin": {
+  "item": "irons_spellbooks:dragonskin",
+  "mod": "irons_spellbooks"
  },
  "dragonsteel_fire": {
   "item": "iceandfire:dragonsteel_fire_ingot",
@@ -698,6 +718,10 @@
  "elastic_tendon": {
   "item": "alexsmobs:elastic_tendon",
   "mod": "alexsmobs"
+ },
+ "elder_eye": {
+  "item": "upgrade_aquatic:elder_eye",
+  "mod": "upgrade_aquatic"
  },
  "elderscale": {
   "item": "starcatcher:elderscale",
@@ -859,6 +883,10 @@
   "item": "twilightforest:exanimate_essence",
   "mod": "twilightforest"
  },
+ "eye_of_the_storm": {
+  "item": "antarchy:eye_of_the_storm",
+  "mod": "antarchy"
+ },
  "fading_matter": {
   "item": "projectexpansion:fading_matter",
   "mod": "projectexpansion"
@@ -947,6 +975,10 @@
   "item": "undergarden:forgotten_ingot",
   "mod": "undergarden"
  },
+ "frost_pearl": {
+  "item": "thaumictwilight:frost_pearl",
+  "mod": "thaumictwilight"
+ },
  "froststalker_horn": {
   "item": "alexsmobs:froststalker_horn",
   "mod": "alexsmobs"
@@ -958,6 +990,10 @@
  "frozen_bone": {
   "item": "irons_spellbooks:frozen_bone",
   "mod": "irons_spellbooks"
+ },
+ "furious_pearl": {
+  "item": "thaumictwilight:furious_pearl",
+  "mod": "thaumictwilight"
  },
  "fused_bone": {
   "item": "born_in_chaos_v1:fused_bone",
@@ -978,6 +1014,10 @@
  "gazelle_horn": {
   "item": "alexsmobs:gazelle_horn",
   "mod": "alexsmobs"
+ },
+ "gelum_gem": {
+  "item": "thaumictwilight:aurora_crystal",
+  "mod": "thaumictwilight"
  },
  "gem_dust": {
   "item": "apotheosis:gem_dust",
@@ -1050,6 +1090,10 @@
  "gronckle_scale": {
   "item": "bookofdragons:gronckle_scales",
   "mod": "bookofdragons"
+ },
+ "guster_eye": {
+  "item": "alexsmobs:guster_eye",
+  "mod": "alexsmobs"
  },
  "hallowed_gold": {
   "item": "malum:hallowed_gold_ingot",
@@ -1163,6 +1207,10 @@
   "item": "occultism:iesnium_ingot",
   "mod": "occultism"
  },
+ "ignis_gem": {
+  "item": "thaumictwilight:fury_crystal",
+  "mod": "thaumictwilight"
+ },
  "ignis_vis_crystal": {
   "item": "thaumaturge:crystal_ignis",
   "mod": "thaumaturge"
@@ -1170,6 +1218,10 @@
  "ignitium": {
   "item": "cataclysm:ignitium_ingot",
   "mod": "cataclysm"
+ },
+ "imbued_bones": {
+  "item": "eidolon_repraised:imbued_bones",
+  "mod": "eidolon_repraised"
  },
  "imperium": {
   "item": "mysticalagriculture:imperium_ingot",
@@ -1263,6 +1315,10 @@
   "item": "cataclysm:lacrima",
   "mod": "cataclysm"
  },
+ "large_nautilus_shell": {
+  "item": "hybrid_aquatic:comically_large_nautilus_shell",
+  "mod": "hybrid_aquatic"
+ },
  "lava_crab_claw": {
   "item": "starcatcher:lava_crab_claw",
   "mod": "starcatcher"
@@ -1306,6 +1362,10 @@
  "lost_tentacle": {
   "item": "alexsmobs:lost_tentacle",
   "mod": "alexsmobs"
+ },
+ "lucid_eye": {
+  "item": "antarchy:lucid_eye",
+  "mod": "antarchy"
  },
  "lucid_pearl": {
   "item": "antarchy:lucid_pearl",
@@ -1386,6 +1446,10 @@
  "mimicream": {
   "item": "alexsmobs:mimicream",
   "mod": "alexsmobs"
+ },
+ "minotaur_horn": {
+  "item": "thaumictwilight:minotaur_horn",
+  "mod": "thaumictwilight"
  },
  "mithminite": {
   "item": "thaumadditions:mithminite_ingot",
@@ -1503,6 +1567,10 @@
   "item": "powah:crystal_nitro",
   "mod": "powah"
  },
+ "nyxite_spike": {
+  "item": "antarchy:nyxite_spike",
+  "mod": "antarchy"
+ },
  "obsidian_hook": {
   "item": "aquaculture:obsidian_hook",
   "mod": "aquaculture"
@@ -1595,6 +1663,10 @@
   "item": "iceandfire:pixie_wings",
   "mod": "iceandfire"
  },
+ "plague_pearl": {
+  "item": "thaumictwilight:plague_pearl",
+  "mod": "thaumictwilight"
+ },
  "plastic": {
   "item": "mekanism:hdpe_sheet",
   "mod": "mekanism"
@@ -1683,6 +1755,10 @@
   "item": "quark:ravager_hide",
   "mod": "quark"
  },
+ "raven_feather": {
+  "item": "twilightforest:raven_feather",
+  "mod": "twilightforest"
+ },
  "raw_brilliance": {
   "item": "malum:raw_brilliance",
   "mod": "malum"
@@ -1739,6 +1815,10 @@
   "item": "astralsorcery:resonating_gem",
   "mod": "astralsorcery"
  },
+ "resplendent_feather": {
+  "item": "pastel:resplendent_feather",
+  "mod": "pastel"
+ },
  "restonia_crystal": {
   "item": "actuallyadditions:restonia_crystal",
   "mod": "actuallyadditions"
@@ -1783,6 +1863,10 @@
   "item": "thaumaturgetechcompats:salis_ingot",
   "mod": "thaumaturgetechcompats"
  },
+ "sapphire": {
+  "item": "iceandfire:sapphire_gem",
+  "mod": "iceandfire"
+ },
  "sculk_bone": {
   "item": "deeperdarker:sculk_bone",
   "mod": "deeperdarker"
@@ -1826,6 +1910,10 @@
  "shark_tooth": {
   "item": "hybrid_aquatic:shark_tooth",
   "mod": "hybrid_aquatic"
+ },
+ "shed_snake_skin": {
+  "item": "alexsmobs:shed_snake_skin",
+  "mod": "alexsmobs"
  },
  "shimmerstone_gem": {
   "item": "pastel:shimmerstone_gem",
@@ -2111,6 +2199,10 @@
   "item": "powah:uraninite",
   "mod": "powah"
  },
+ "utheric_shard": {
+  "item": "undergarden:utheric_shard",
+  "mod": "undergarden"
+ },
  "utherium": {
   "item": "undergarden:utherium_crystal",
   "mod": "undergarden"
@@ -2161,6 +2253,10 @@
  },
  "void_worm": {
   "item": "alexsmobs:void_worm_mandible",
+  "mod": "alexsmobs"
+ },
+ "void_worm_beak": {
+  "item": "alexsmobs:void_worm_beak",
   "mod": "alexsmobs"
  },
  "void_worm_eye": {
@@ -2239,6 +2335,10 @@
   "item": "iceandfire:witherbone",
   "mod": "iceandfire"
  },
+ "withered_heart": {
+  "item": "eidolon_repraised:withered_heart",
+  "mod": "eidolon_repraised"
+ },
  "withering_soul": {
   "item": "mysticalagradditions:withering_soul",
   "mod": "mysticalagradditions"
@@ -2250,6 +2350,10 @@
  "worm_tooth": {
   "item": "antarchy:worm_tooth",
   "mod": "antarchy"
+ },
+ "wraith_heart": {
+  "item": "eidolon_repraised:wraith_heart",
+  "mod": "eidolon_repraised"
  },
  "wrought_iron": {
   "item": "twilightforest:wrought_iron_bar",
@@ -2278,5 +2382,9 @@
  "zeiton_steel": {
   "item": "timevortex:zeiton_steel_ingot",
   "mod": "timevortex"
+ },
+ "zombie_heart": {
+  "item": "eidolon_repraised:zombie_heart",
+  "mod": "eidolon_repraised"
  }
 }

@@ -106,11 +106,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 309.0
+        "value": 306.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 1.9
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",

@@ -334,6 +334,11 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
           T(("silentgear:hard", 1), ("silentgear:sturdy", 1)), 1350, ingot="born_in_chaos_v1:dark_metal_ingot",
           nugget="born_in_chaos_v1:dark_metal_nugget", block="born_in_chaos_v1:dark_metal_block")
     # Neptunium: Aquaculture's treasure metal, a little better than diamond (its tools: 2500 uses)
+    # 0.37: gems from mods we already support
+    gem("sapphire", "Sapphire", "iceandfire", 0xFF528BC0, "diamond", 1400, 3.5, 9.5, 18, 2.0, 18, 55,
+        T(("silentgear:lustrous", 2)), ["iceandfire:sapphire_gem"])
+    gem("crimson_gem", "Crimson Gem", "eidolon_repraised", 0xFFB0283A, "diamond", 1100, 4.0, 9.0, 17, 1.5, 24, 55,
+        T(("silentgear:cursed", 1), ("silentgear:lustrous", 1)), ["eidolon_repraised:crimson_gem"])
     # Dragons of Berk: an End ore that upgrades its Gronckle Iron tools
     metal("belzium", "Belzium", "dragonsofberk", 0xFF695694, "netherite", 2000, 5.0, 10.5, 21, 3.5, 16, 70,
           T(("silentgear:hard", 2), ("silentgear:sturdy", 1)), 1500, ingot="dragonsofberk:belzium",

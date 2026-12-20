@@ -390,6 +390,12 @@
   "level": 4
  },
  {
+  "id": "crimson_gem",
+  "difficulty": 3.0,
+  "half": "blood",
+  "level": 2
+ },
+ {
   "id": "bismuth_crystal",
   "difficulty": 3.25,
   "half": "chaos",

@@ -369,7 +369,7 @@ PARTS = {
                       {"tip": tip(150, 2.5)}),
     "wilden_horn": ("Wilden Horn", 0xFFA88A6A, ["organic", "intermediate"],
                     ["ars_nouveau:wilden_horn", "ars_nouveau:wilden_spike"], {"tip": tip(80, 1.5)}),
-    "shark_tooth": ("Shark Tooth", 0xFFF0ECE0, ["organic", "basic"], ["hybrid_aquatic:shark_tooth"],
+    "shark_tooth": ("Shark Tooth", 0xFFF0ECE0, ["organic", "basic"], ["hybrid_aquatic:shark_tooth", "alexsmobs:shark_tooth"],
                     {"tip": tip(50, 1.0)}),
     "crab_claw": ("Crab Claw", 0xFFD0503A, ["organic", "basic"],
                   [f"hybrid_aquatic:{c}_claw" for c in ("coconut_crab", "dungeness_crab", "fiddler_crab", "flower_crab",
@@ -424,7 +424,8 @@ PARTS = {
 
     # ---- coatings
     "aerogel": ("Aerogel", 0xFFB8D0F0, ["gem", "intermediate"], ["aether:aerogel"], {"coating": coating(0.2, 2.0, 12)}),
-    "permafrost_shard": ("Permafrost Shard", 0xFF8AC8F0, ["gem", "intermediate"], ["irons_spellbooks:permafrost_shard"],
+    "permafrost_shard": ("Permafrost Shard", 0xFF8AC8F0, ["gem", "intermediate"], ["irons_spellbooks:permafrost_shard",
+                                                                                        "born_in_chaos_v1:permafrost_shard"],
                          {"coating": coating(0.2, 2.0, 15)}),
     "resonarium": ("Resonarium", 0xFF3A5A8A, ["metal", "intermediate"], ["deeperdarker:resonarium_plate"],
                    {"coating": coating(0.2, 2.0, 15)}),

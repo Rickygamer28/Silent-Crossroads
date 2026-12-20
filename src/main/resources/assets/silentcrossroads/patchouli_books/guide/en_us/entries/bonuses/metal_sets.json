@@ -47,11 +47,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Arcane Ingot:$() Arcane II$(li)$(l)Arcane Silver:$() Hallowed II$(li)$(l)Dragonstone:$() Dragonhide II$(li)$(l)Energite:$() Charged II$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II$(li)$(l)Imperium:$() Warborn II$(li)$(l)Paltaeria:$() Skyborne II"
+      "text": "$(li)$(l)Arcane Ingot:$() Arcane II$(li)$(l)Arcane Silver:$() Hallowed II$(li)$(l)Crimson Gem:$() Bloodthirst II$(li)$(l)Dragonstone:$() Dragonhide II$(li)$(l)Energite:$() Charged II$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II$(li)$(l)Imperium:$() Warborn II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Perfect Buddysteel:$() Fortune II$(li)$(l)Rogdorium:$() Bulwark II$(li)$(l)Steeleaf:$() Verdant II"
+      "text": "$(li)$(l)Paltaeria:$() Skyborne II$(li)$(l)Perfect Buddysteel:$() Fortune II$(li)$(l)Rogdorium:$() Bulwark II$(li)$(l)Steeleaf:$() Verdant II"
     }
   ]
 }

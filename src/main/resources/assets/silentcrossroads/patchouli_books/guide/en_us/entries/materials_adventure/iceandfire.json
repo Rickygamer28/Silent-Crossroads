@@ -157,6 +157,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:c:gems/sapphire",
+      "title": "Sapphire",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Chilled II, Hard II (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_gems_sapphire"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/sea_serpent_fang",
       "title": "Sea Serpent Fang",
       "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Serpent Skin II, Aquatic II, Jagged II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld.",

@@ -257,7 +257,7 @@ SET_THEME = {
     "prometheum": "promethean", "adaminite": "bulwark", "true_perfect_buddysteel": "fortune",
     "unobtainium_allthemodium_alloy": "bulwark", "vibranium_allthemodium_alloy": "bulwark",
     "evil_infused_iron": "shadow", "rifting": "ender", "fibric": "chaos", "crimson_alloy": "blood",
-    "crimson_metal": "blood", "rogdorium": "bulwark", "gronckle_iron": "dragon", "belzium": "dragon", "black_steel": "frost",
+    "crimson_metal": "blood", "rogdorium": "bulwark", "gronckle_iron": "dragon", "belzium": "dragon", "sapphire": "frost", "crimson_gem": "blood", "black_steel": "frost",
     # gems
     "relic_gold": "holy", "bismuth_crystal": "chaos",
     "carminite": "ember", "dragonstone": "dragon", "paltaeria": "sky", "resonating_gem": "star",

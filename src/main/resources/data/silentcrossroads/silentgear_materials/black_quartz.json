@@ -105,7 +105,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 65.0
+        "value": 66.0
       },
       "harvest_speed": {
         "operation": "ADD",

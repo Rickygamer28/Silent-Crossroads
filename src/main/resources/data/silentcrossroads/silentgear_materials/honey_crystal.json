@@ -24,7 +24,7 @@
     "silentgear:coating": {
       "armor_durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.16
+        "value": 0.17
       },
       "armor_toughness": {
         "operation": "ADD",

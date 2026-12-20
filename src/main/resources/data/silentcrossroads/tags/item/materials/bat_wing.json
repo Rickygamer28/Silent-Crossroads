@@ -4,6 +4,14 @@
     {
       "id": "minersdelight:bat_wing",
       "required": false
+    },
+    {
+      "id": "forbidden_arcanus:bat_wing",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:bats_wing",
+      "required": false
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumictwilight:minotaur_horn",
+      "required": false
+    }
+  ]
+}

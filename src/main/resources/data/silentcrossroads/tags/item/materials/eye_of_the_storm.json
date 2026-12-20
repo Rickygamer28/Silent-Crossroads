@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:eye_of_the_storm",
+      "required": false
+    }
+  ]
+}

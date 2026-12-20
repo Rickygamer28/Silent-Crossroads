@@ -17,6 +17,20 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:c:gems/crimson_gem",
+      "title": "Crimson Gem",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2227 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Soul Leech II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Bloodthirst II.",
+      "flag": "silentcrossroads_tag_c_gems_crimson_gem"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/imbued_bones",
+      "title": "Imbued Bones",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Chant Ward III, Sturdy III (handle).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_imbued_bones"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lesser_soul_gem",
       "title": "Lesser Soul Gem",
       "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II, Cure Wither I (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Soul Shard.",
@@ -63,6 +77,27 @@
       "title": "Wicked Weave",
       "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Cursed I (grip); Chant Ward II, Void Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Shadow Gem.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_wicked_weave"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/withered_heart",
+      "title": "Withered Heart",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed I (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Nether.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_withered_heart"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/wraith_heart",
+      "title": "Wraith Heart",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Shade II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_wraith_heart"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/zombie_heart",
+      "title": "Zombie Heart",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_zombie_heart"
     }
   ],
   "flag": "mod:eidolon_repraised"

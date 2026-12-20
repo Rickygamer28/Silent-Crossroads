@@ -8,7 +8,7 @@ Silent Crossroads adds Silent Gear materials for items from other mods. Each one
 
 | Mod | Materials |
 |---|---|
-| Twilight Forest | Fiery, Ironwood, Knightmetal, Steeleaf, Carminite, Naga Scale, Arctic Fur, Alpha Yeti Fur |
+| Twilight Forest | Fiery, Ironwood, Knightmetal, Steeleaf, Carminite, Naga Scale, Arctic Fur, Alpha Yeti Fur, Raven Feather |
 | Alex's Mobs | 29 mob drops (furs, scutes, teeth, horns, feathers, wings…) |
 | Ars Nouveau | Source Gem, Magebloom Fiber |
 | L_Ender's Cataclysm | Ignitium, Witherite, Monstrous Horn |
@@ -18,6 +18,9 @@ Silent Crossroads adds Silent Gear materials for items from other mods. Each one
 | Supplementaries | Flax (binding and bow string) |
 | Farmer's Delight and add-ons | Canvas (lining and binding), Straw (binding and bow string); Bat Wing fletching (Miner's Delight); Hoglin Hide as Hogskin (My Nether's Delight); Deer Antler tip, Phantom Bone and Witchcraft Bone rods (Twilight Delight) |
 | Spawn | Snail Shell and Big Snail Shell (coatings) |
+| Iron's Spellbooks | Dragonskin (lining and coating), Divine Pearl (setting) |
+| Eidolon | Crimson Gem (gem); Wraith, Withered and Zombie Hearts (settings), Imbued Bones (rod), Raven Feather |
+| Upgrade Aquatic / Born in Chaos | Elder Eye (setting); Born in Chaos's Permafrost Shard works as Iron's Spellbooks' |
 
 ### 0.18: everything else the supported mods had
 
@@ -30,24 +33,24 @@ A check of every supported mod for items that make sense as materials added thes
 | Botania | Mana Pearl, Red String, Spellbinding Cloth |
 | Forbidden Arcanus | Arcanus Dark Matter (gem), Enchanted Soul, Xpetrified Orb |
 | EvilCraft | Dark Power Gem, Hardened Blood Shard, Corrupted Tear, Vengeance Essence, Poison Sac |
-| Thaumaturge Tinkers / Thaumic Twilight | Ichorium (metal), Ichor, Celestial Pearl, Smokey Quartz; Twilight Crystal, Crepusculum Shard. All three Tinkerer mods work (Thaumaturge Tinkerer, Thaumaturgic Tinkerer and Thaumaturge Tinkers) |
+| Thaumaturge Tinkers / Thaumic Twilight | Ichorium (metal), Ichor, Celestial Pearl, Smokey Quartz; Twilight Crystal, Crepusculum Shard. All three Tinkerer mods work (Thaumaturge Tinkerer, Thaumaturgic Tinkerer and Thaumaturge Tinkers); Thaumic Twilight's Minotaur Horn, Gelum and Ignis Gems, and Frost, Furious and Plague Pearls |
 | Void Inspire | Dream Crystal, Inspired Void Core, Crimson Eye |
 | Occultism | Awakened Feather (fletching) |
-| Pastel | Dragon Talon, Mermaid's Gem, Shimmerstone, Storm Stone, Star Fragment, Resonance Shard |
+| Pastel | Dragon Talon, Mermaid's Gem, Shimmerstone, Storm Stone, Star Fragment, Resonance Shard, Resplendent Feather |
 | AE2 | Quartz Fiber, Fluix Pearl |
 | Draconic Evolution | Dragon Heart |
 | Excessive Utilities | Moon Stone, Sun Crystal |
 | Powah | Aerial Pearl |
 | Buddycards | Charged Buddysteel, True Perfect Buddysteel |
-| Ice and Fire | Dragon Horn, Fire, Ice and Lightning Dragon Hearts, Hydra Heart, Troll Tusk, Hippogryph Talon, Cyclops Eye, Pixie Wings |
-| Alex's Mobs | Bison Fur Strand, Spiked Turtle Shell, Whole Tarantula Hawk Wing, Void Worm Eye, Soul Heart |
-| Antarchy | Blood Crystal Shard, Tiger's Eye, Lucid Pearl, Primordial Scute, Typhonite Spike, Emperor Scorpion Stinger, Manticore Wing; Antzilla Scale, Antzilla Pincer, Fission Heart (Antzilla, 2.6) |
+| Ice and Fire | Dragon Horn, Fire, Ice and Lightning Dragon Hearts, Hydra Heart, Troll Tusk, Hippogryph Talon, Cyclops Eye, Pixie Wings; Sapphire (gem) |
+| Alex's Mobs | Bison Fur Strand, Spiked Turtle Shell, Whole Tarantula Hawk Wing, Void Worm Eye, Soul Heart, Void Worm Beak, Guster Eye, Shed Snake Skin |
+| Antarchy | Blood Crystal Shard, Tiger's Eye, Lucid Pearl, Primordial Scute, Typhonite Spike, Emperor Scorpion Stinger, Manticore Wing; Antzilla Scale, Antzilla Pincer, Fission Heart (Antzilla, 2.6); Chitin Spike, Nyxite Spike, Brutalfly Wing, Eye of the Storm, Lucid Eye |
 | Allthemodium | Piglich Heart |
 | Deeper and Darker | Heart of the Deep |
 | Wyrmroost | Drake Backplate, Dragon Soul Crystal |
-| The Undergarden | Brute Tusk |
+| The Undergarden | Brute Tusk, Utheric Shard |
 | Mystical Agradditions | Dragon Scale, Withering Soul |
-| Hybrid Aquatic | Black Pearl, Sea Urchin Spine |
+| Hybrid Aquatic | Black Pearl, Sea Urchin Spine, Comically Large Nautilus Shell |
 | Critters and Companions / Companions | Dragonfly Wing, Pearl; Crystallized Blood, Old Cloth |
 | Quark | Heart of Diamond, Soul Bead |
 | Apotheosis | Godforged Pearl |
@@ -133,7 +136,7 @@ AE2 Certus, Charged Certus and Fluix, the six Ender IO crystals, Malum Cthonic G
 
 ### Handles, bindings, grips, fletchings, coatings and tips
 
-323 part-only materials from mod items (`tools/parts.py`): metal, wood and bone rods, strings, silks, ropes and vines, leathers, furs and magic fabrics, feathers, scales, shells and boss drops as coatings, teeth, claws and spikes as tips, and boss eyes, tears and cores as jewelry settings.
+348 part-only materials from mod items (`tools/parts.py`): metal, wood and bone rods, strings, silks, ropes and vines, leathers, furs and magic fabrics, feathers, scales, shells and boss drops as coatings, teeth, claws and spikes as tips, and boss eyes, tears and cores as jewelry settings.
 
 Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handles, its dragon scales (one coating per element: the fire, ice and lightning colours each protect armor against their own element and dragon's breath), Hydra and Sea Serpent Fangs, Dread Shards, Deathworm Chitin, Siren Tears and Cockatrice Eyes; Cataclysm's Essence of the Storm, Void Core, Lava Power Cell, Chitin Claw, Void Jaw, Blazing Bone, Dying Ember, Lacrima and Amethyst Crab Shell; and Twilight Forest's Fiery Blood, Fiery Tears, Exanimate Essence, Borer Essence and Knightmetal Shards.
 

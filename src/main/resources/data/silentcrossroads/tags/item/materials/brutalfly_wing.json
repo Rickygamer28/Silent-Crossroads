@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:brutalfly_wing",
+      "required": false
+    }
+  ]
+}

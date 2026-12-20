@@ -24,7 +24,7 @@
     "silentgear:rod": {
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.07
+        "value": 0.08
       },
       "durability": {
         "operation": "MULTIPLY_TOTAL",

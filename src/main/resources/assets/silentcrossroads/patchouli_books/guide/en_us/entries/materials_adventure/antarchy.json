@@ -38,10 +38,31 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/brutalfly_wing",
+      "title": "Brutalfly Wing",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_brutalfly_wing"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/chitin_spike",
+      "title": "Chitin Spike",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Jagged II (tip).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in a mod's own dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_chitin_spike"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/emperor_scorpion_stinger",
       "title": "Emperor Scorpion Stinger",
       "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Emperor's Venom III, Venom III, Grievous Wounds III (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (emperor_scorpion).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_emperor_scorpion_stinger"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/eye_of_the_storm",
+      "title": "Eye of the Storm",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_eye_of_the_storm"
     },
     {
       "type": "patchouli:spotlight",
@@ -70,6 +91,13 @@
       "title": "Kraken Tooth",
       "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Aquatic II, Jagged II, Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (kraken).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_kraken_tooth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/lucid_eye",
+      "title": "Lucid Eye",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucid III, Farsight III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_lucid_eye"
     },
     {
       "type": "patchouli:spotlight",
@@ -105,6 +133,13 @@
       "title": "Nightmare Scale",
       "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I, Kitty Vision I (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_nightmare_scale"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/nyxite_spike",
+      "title": "Nyxite Spike",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp III, Shade III (tip).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_nyxite_spike"
     },
     {
       "type": "patchouli:spotlight",

@@ -1,0 +1,30 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/brutalfly_wing"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF97353B",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.brutalfly_wing"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:fletching": {
+      "projectile_accuracy": 1.15,
+      "projectile_speed": 1.2
+    }
+  },
+  "type": "silentgear:simple"
+}

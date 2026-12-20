@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twilightforest:raven_feather",
+      "required": false
+    },
+    {
+      "id": "eidolon_repraised:raven_feather",
+      "required": false
+    }
+  ]
+}

@@ -31,10 +31,24 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/divine_pearl",
+      "title": "Divine Pearl",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_divine_pearl"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/divine_soulshard",
       "title": "Divine Soulshard",
       "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Divinity III, Cure Wither I (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (fire_boss).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_divine_soulshard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/dragonskin",
+      "title": "Dragonskin",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Lining.$(br)$(metal)$(l)Traits:$() Dragonhide III, Ender Scale III, Bastion IV (coating).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Ender Dragon).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dragonskin"
     },
     {
       "type": "patchouli:spotlight",

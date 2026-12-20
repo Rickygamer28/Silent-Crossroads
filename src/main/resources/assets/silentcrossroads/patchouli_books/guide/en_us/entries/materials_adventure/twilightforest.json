@@ -108,6 +108,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/raven_feather",
+      "title": "Raven Feather",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_raven_feather"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/red_thread",
       "title": "Red Thread",
       "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Lucky I, Gilded I (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",

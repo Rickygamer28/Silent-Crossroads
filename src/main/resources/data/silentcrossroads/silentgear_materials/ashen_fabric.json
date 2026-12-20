@@ -50,7 +50,7 @@
     "silentgear:lining": {
       "magic_armor": {
         "operation": "ADD",
-        "value": 1.1
+        "value": 1.2
       },
       "traits": [
         {
