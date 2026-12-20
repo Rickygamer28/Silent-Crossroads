@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturgetinker"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "thaumaturge_tinkerer"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "thaumaturgictinkerer"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "item": "productivemetalworks:nugget_cast"
+  },
+  "consume_cast": false,
+  "fluid": {
+    "amount": 10,
+    "tag": "c:molten_ichorium"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturgetinker:ichor_nugget"
+  }
+}

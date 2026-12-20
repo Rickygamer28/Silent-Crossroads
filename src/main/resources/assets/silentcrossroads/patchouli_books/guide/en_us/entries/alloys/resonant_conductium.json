@@ -1,18 +1,23 @@
 {
   "name": "Resonant Conductium",
-  "icon": "silentcrossroads:resonant_conductium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/resonant_conductium.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 25,
+  "sortnum": 27,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:resonant_conductium_ingot",
-      "text": "Made from Energized Steel, Vibrant Alloy, Fluxite and Fluix, with Redstone Block in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1485 durability, 4.5 attack, 13.5 mining speed, 21 armor."
+      "text": "Made from Energized Steel, Vibrant Alloy, Fluxite and Fluix, plus Redstone Block in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 1890 durability, 4.5 attack, 14 speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:resonant_conductium",
+      "text": "Resonant Conductium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 3 of 5 (late game).$(br2)Melts at $(hot)$(l)1300$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Resonant Conductium plates gives:$(br2)$(l)Charged IV:$() Speed II.$(br)$(l)Overclock II:$() Haste I.$(br2)Nine ingots make a $(l)Block of Resonant Conductium$(). With Productive Metalworks, the block melts in the Foundry and molten Resonant Conductium casts back into it in a casting basin."
+      "text": "A full set of Resonant Conductium armor gives:$(br2)$(l)Charged IV:$() Speed II.$(br)$(l)Overclock II:$() Haste I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:powah,mod:enderio,mod:oritech,mod:ae2",

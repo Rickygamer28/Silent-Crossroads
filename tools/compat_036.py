@@ -1,7 +1,9 @@
-"""0.36: Born in Chaos and Aquaculture 2, plus more of Quark, Supplementaries and Vanilla Backport.
+"""0.36: Born in Chaos and Aquaculture 2, plus more of Quark, Supplementaries and Vanilla Backport. 0.37: the
+LOKOpack audit (Farmer's Delight, Miner's, My Nether's and Twilight Delight, Spawn, Thaumaturge Tinkers, Dragons of
+Berk's Belzium) and Antarchy 2.6's Antzilla.
 
-Part materials use the same stat steps as compat_018.py / compat_035.py (by stage). The two new metals (Dark Metal and
-Neptunium) are in group5.py and go through add_metals.py's tier ladder like every other metal. Item ids and colors
+Part materials use the same stat steps as compat_018.py / compat_035.py (by stage). The new metals (Dark Metal,
+Neptunium and Belzium) are in group5.py and go through add_metals.py's tier ladder like every other metal. Item ids and colors
 come from the mods' jars.
 """
 
@@ -92,17 +94,101 @@ P = {
               {"binding": ["organic", "sturdy"], "cord": []}),
     "resin_brick": ("Resin Brick", 0xFFDB5A0B, ["organic", "basic"], ["#c:bricks/resin"], "E",
                     {"coating": ["hard", "sturdy"]}),
+    # ---- LOKOpack audit (0.37): Farmer's Delight and its add-ons, Spawn, Thaumaturge Tinkers
+    "canvas": ("Canvas", 0xFFA67F50, ["cloth", "basic"], ["farmersdelight:canvas"], "E",
+               {"lining": ["flexible"], "binding": ["flexible"]}),
+    "straw": ("Straw", 0xFFB8903F, ["fiber", "basic"], ["farmersdelight:straw"], "E",
+              {"binding": ["flexible"], "cord": []}),
+    "bat_wing": ("Bat Wing", 0xFF372B19, ["organic", "basic"], ["minersdelight:bat_wing", "forbidden_arcanus:bat_wing", "actuallyadditions:bats_wing"], "E",
+                 {"fletching": []}),
+    "deer_antler": ("Deer Antler", 0xFF988D7D, ["organic", "intermediate"], ["twilightdelight:antler"], "E",
+                    {"tip": ["sturdy", "sharp"]}),
+    "phantom_bone": ("Phantom Bone", 0xFF584438, ["organic", "advanced"], ["twilightdelight:phantom_bone"], "L",
+                     {"rod": ["sc:shade", "flexible"]}),
+    "witchcraft_bone": ("Witchcraft Bone", 0xFF806550, ["organic", "advanced"], ["twilightdelight:witchcraft_bone"], "M",
+                        {"rod": ["sc:chant_ward", "sc:lich_bane"]}),
+    "snail_shell": ("Snail Shell", 0xFF583C2D, ["organic", "basic"], ["spawn:snail_shell"], "E",
+                    {"coating": ["sc:shell_up", "hard"]}),
+    "big_snail_shell": ("Big Snail Shell", 0xFF6E4C38, ["organic", "intermediate"], ["spawn:big_snail_shell"], "M",
+                        {"coating": ["sc:shell_up", "bastion"]}),
+    "smokey_quartz": ("Smokey Quartz", 0xFF322F40, ["gem", "intermediate"], ["thaumaturgetinker:dark_quartz"], "M",
+                      {"tip": ["lustrous", "sc:shade"], "setting": ["sc:shade", "lustrous"]}),
+    # ---- boss and mob drops from mods we already support (0.37)
+    "void_worm_beak": ("Void Worm Beak", 0xFF1F1D3A, ["organic", "endgame"], ["alexsmobs:void_worm_beak"], "X",
+                       {"tip": ["sc:void_ripper", "sc:void_edge", "sharp"]}),
+    "guster_eye": ("Guster Eye", 0xFFE88E4D, ["organic", "intermediate"], ["alexsmobs:guster_eye"], "M",
+                   {"setting": ["sc:farsight", "lucky"]}),
+    "shed_snake_skin": ("Shed Snake Skin", 0xFFC8D2DC, ["organic", "basic"], ["alexsmobs:shed_snake_skin"], "E",
+                        {"binding": ["flexible", "light"], "lining": ["flexible"]}),
+    "dragonskin": ("Dragonskin", 0xFF18151A, ["organic", "endgame"], ["irons_spellbooks:dragonskin"], "X",
+                   {"lining": ["sc:dragonhide", "sc:ender_scale"], "coating": ["sc:dragonhide", "sc:ender_scale", "bastion"]}),
+    "divine_pearl": ("Divine Pearl", 0xFFB38B83, ["gem", "intermediate"], ["irons_spellbooks:divine_pearl"], "M",
+                     {"setting": ["holy", "lucky"]}),
+    "minotaur_horn": ("Minotaur Horn", 0xFF8F6B4A, ["organic", "advanced"], ["thaumictwilight:minotaur_horn"], "L",
+                      {"tip": ["crushing", "sc:heavy_blow"]}),
+    "gelum_gem": ("Gelum Gem", 0xFF4EC7D8, ["gem", "endgame"], ["thaumictwilight:aurora_crystal"], "X",
+                  {"setting": ["chilled", "sc:starlit"]}),
+    "ignis_gem": ("Ignis Gem", 0xFFD84E4E, ["gem", "endgame"], ["thaumictwilight:fury_crystal"], "X",
+                  {"setting": ["fiery", "mighty"]}),
+    "frost_pearl": ("Frost Pearl", 0xFF6B88AF, ["gem", "advanced"], ["thaumictwilight:frost_pearl"], "L",
+                    {"setting": ["chilled", "sc:ward_shell"]}),
+    "furious_pearl": ("Furious Pearl", 0xFF963F2C, ["gem", "advanced"], ["thaumictwilight:furious_pearl"], "L",
+                      {"setting": ["fiery", "mighty"]}),
+    "plague_pearl": ("Plague Pearl", 0xFF608A3B, ["gem", "advanced"], ["thaumictwilight:plague_pearl"], "L",
+                     {"setting": ["venom", "sc:ward_shell"]}),
+    "wraith_heart": ("Wraith Heart", 0xFF7C8493, ["organic", "advanced"], ["eidolon_repraised:wraith_heart"], "M",
+                     {"setting": ["sc:shade", "chilled"]}),
+    "withered_heart": ("Withered Heart", 0xFF402732, ["organic", "advanced"], ["eidolon_repraised:withered_heart"], "M",
+                       {"setting": ["cursed", "sc:wicked"]}),
+    "zombie_heart": ("Zombie Heart", 0xFF9A5238, ["organic", "intermediate"], ["eidolon_repraised:zombie_heart"], "E",
+                     {"setting": ["renew", "cursed"]}),
+    "imbued_bones": ("Imbued Bones", 0xFF6B5F4B, ["organic", "advanced"], ["eidolon_repraised:imbued_bones"], "L",
+                     {"rod": ["sc:chant_ward", "sturdy"]}),
+    "chitin_spike": ("Chitin Spike", 0xFF706452, ["organic", "intermediate"], ["antarchy:chitin_spike"], "M",
+                     {"tip": ["sharp", "jagged"]}),
+    "nyxite_spike": ("Nyxite Spike", 0xFF383354, ["gem", "advanced"], ["antarchy:nyxite_spike"], "L",
+                     {"tip": ["sharp", "sc:shade"]}),
+    "brutalfly_wing": ("Brutalfly Wing", 0xFF97353B, ["organic", "advanced"], ["antarchy:brutalfly_wing"], "L",
+                       {"fletching": []}),
+    "eye_of_the_storm": ("Eye of the Storm", 0xFF67A07B, ["gem", "endgame"], ["antarchy:eye_of_the_storm"], "L",
+                         {"setting": ["sc:static_charge", "mighty"]}),
+    "lucid_eye": ("Lucid Eye", 0xFFB86C63, ["organic", "advanced"], ["antarchy:lucid_eye"], "L",
+                  {"setting": ["sc:lucid", "sc:farsight"]}),
+    "large_nautilus_shell": ("Comically Large Nautilus Shell", 0xFFA07C68, ["organic", "advanced"],
+                             ["hybrid_aquatic:comically_large_nautilus_shell"], "L",
+                             {"coating": ["sc:shell_up", "sc:tidal", "bastion"]}),
+    "elder_eye": ("Elder Eye", 0xFFB39B8F, ["organic", "advanced"], ["upgrade_aquatic:elder_eye"], "L",
+                  {"setting": ["sc:farsight", "swift_swim"]}),
+    "utheric_shard": ("Utheric Shard", 0xFF834C3D, ["gem", "intermediate"], ["undergarden:utheric_shard"], "M",
+                      {"tip": ["sc:utheric", "sharp"]}),
+    # ---- feathers
+    "raven_feather": ("Raven Feather", 0xFF353D48, ["organic", "intermediate"],
+                      ["twilightforest:raven_feather", "eidolon_repraised:raven_feather"], "M", {"fletching": []}),
+    "resplendent_feather": ("Resplendent Feather", 0xFFB3575E, ["organic", "advanced"], ["pastel:resplendent_feather"], "L",
+                            {"fletching": []}),
+    # ---- Antarchy 2.6: Antzilla, the boss summoned in Cavaryn
+    "antzilla_scale": ("Antzilla Scale", 0xFF4F7A3A, ["organic", "endgame"], ["antarchy:antzilla_scale"], "X",
+                       {"coating": ["sc:radiation_shield", "sc:scaled", "bastion"]}),
+    "antzilla_pincer": ("Antzilla Pincer", 0xFF5E6B3C, ["organic", "endgame"], ["antarchy:antzilla_pincer"], "X",
+                        {"tip": ["crushing", "jagged", "sc:heavy_blow"]}),
+    "fission_heart": ("Fission Heart", 0xFF9BE34A, ["organic", "endgame"], ["antarchy:fission_heart"], "X",
+                      {"setting": ["mighty", "sc:ward_shell"], "coating": ["sc:radiation_shield", "mighty", "renew"]}),
     "creaking_heart": ("Creaking Heart", 0xFF6B4A3A, ["organic", "advanced"], ["minecraft:creaking_heart"], "M",
                        {"setting": ["sc:heartwood", "bastion"], "tip": ["sc:heartwood", "sturdy"]}),
 }
 
 # items that join materials added before (Aquaculture's own fish bones and fishing line)
-EXTRA_ITEMS = {"fish_bone": ["aquaculture:fish_bones"], "fishing_line": ["aquaculture:fishing_line"]}
+EXTRA_ITEMS = {"fishing_line": ["aquaculture:fishing_line"],
+               "hogskin": ["mynethersdelight:hoglin_hide"],  # My Nether's Delight: the same hide, cut from hoglins
+               "fish_bone": ["aquaculture:fish_bones", "starcatcher:fish_bones"]}
 
 # main materials added in group5.py, and their traits
 MAIN_SETS = [
     ("dark_metal", {"main": ["hard", "sturdy", "sc:weakening", "jagged"]}),
     ("neptunium", {"main": ["aquatic", "swift_swim", "sc:tidal", "lustrous"]}),
+    ("belzium", {"main": ["hard", "sturdy", "sc:dragonhide", "fireproof"]}),
+    ("sapphire", {"main": ["lustrous", "chilled", "hard"]}),
+    ("crimson_gem", {"main": ["cursed", "sc:soul_leech", "lustrous"]}),
 ]
 
 # Silent Gear gear shown upright on Supplementaries pedestals and statues, the Silent Gear arrow in its quiver,

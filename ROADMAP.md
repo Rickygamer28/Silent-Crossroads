@@ -2,10 +2,11 @@
 
 Ideas saved for a later version.
 
-## Alloys from datapacks
+## Alloys from datapacks, with their own items
 
-Load Crossroads alloys from datapacks instead of compiling them into the mod (AlloyData), so modpacks can add their own
-alloys: metals, catalyst, name and colours.
+0.37 lets datapacks add Gear Forge alloys (silentcrossroads:gear_forge_alloy recipes), but the alloy item has to come
+from another mod, since items can't be added after startup. Still planned: a config file read at startup that registers
+whole Crossroads alloys (ingot, block, molten fluid, Silent Gear material balanced by its difficulty) for modpacks.
 
 ## Chainsaw
 

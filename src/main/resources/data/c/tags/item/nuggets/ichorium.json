@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumaturge_tinkerer:ichor_nugget",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:ichorium_nugget",
+      "required": false
+    },
+    {
+      "id": "thaumaturgetinker:ichor_nugget",
+      "required": false
+    }
+  ]
+}

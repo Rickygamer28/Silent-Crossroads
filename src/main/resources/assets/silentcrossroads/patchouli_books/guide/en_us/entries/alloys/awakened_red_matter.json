@@ -1,18 +1,31 @@
 {
   "name": "Awakened Red Matter",
-  "icon": "silentcrossroads:awakened_red_matter_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/awakened_red_matter.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 12,
+  "sortnum": 14,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:awakened_red_matter_ingot",
-      "text": "Made from Awakened Draconium and Red Matter, with Nether Star in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Endgame tier: 9001 durability, 17 attack, 26 mining speed, 35 armor."
+      "text": "Made from Awakened Draconium and Red Matter, plus Nether Star in the crafting grid, or mixed in the Gear Forge.$(br2)Endgame tier: 9226 durability, 17 attack, 26 speed, 35 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:awakened_red_matter",
+      "text": "Awakened Red Matter gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 5 of 5 (the very top)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Melts at $(hot)$(l)3000$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Awakened Red Matter plates gives:$(br2)$(l)Dragonhide IV:$() 60% less fire and explosion damage.$(br)$(l)Dense Matter IV:$() Reflects 40% of the damage you take back at the attacker.$(br2)Nine ingots make a $(l)Block of Awakened Red Matter$(). With Productive Metalworks, the block melts in the Foundry and molten Awakened Red Matter casts back into it in a casting basin."
+      "text": "A full set of Awakened Red Matter armor gives:$(br2)$(l)Dragonhide IV:$() 60% less fire and explosion damage.$(br)$(l)Dense Matter IV:$() Reflects 40% of the damage you take back at the attacker."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:draconicevolution,mod:projecte",

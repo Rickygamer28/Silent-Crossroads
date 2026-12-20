@@ -1,18 +1,23 @@
 {
   "name": "Sanctum Silver",
-  "icon": "silentcrossroads:sanctum_silver_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/sanctum_silver.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 69,
+  "sortnum": 71,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:sanctum_silver_ingot",
-      "text": "Made from Arcane Silver, Hallowed Gold and Thaumium, with Glow Berries in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 596 durability, 3 attack, 12.5 mining speed, 17 armor."
+      "text": "Made from Arcane Silver, Hallowed Gold and Thaumium, plus Glow Berries in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 1888 durability, 4.5 attack, 15 speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:sanctum_silver",
+      "text": "Sanctum Silver gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 3.375 of 5 (late game).$(br2)Melts at $(hot)$(l)1100$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Sanctum Silver plates gives:$(br2)$(l)Hallowed II:$() Regeneration I below half health; +10% damage to undead.$(br)$(l)Arcane I:$() 10% less magic damage.$(br2)Nine ingots make a $(l)Block of Sanctum Silver$(). With Productive Metalworks, the block melts in the Foundry and molten Sanctum Silver casts back into it in a casting basin."
+      "text": "A full set of Sanctum Silver armor gives:$(br2)$(l)Hallowed II:$() Regeneration I below half health; +10% damage to undead.$(br)$(l)Arcane I:$() 10% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:voidinspire,mod:malum,mod:thaumaturge",

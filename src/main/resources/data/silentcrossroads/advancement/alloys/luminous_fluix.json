@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:luminous_fluix_ingot"
+    },
+    "title": "Discovered: Luminous Fluix",
+    "description": "Held Refined Glowstone and Fluix",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "refined_glowstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/refined_glowstone"
+          }
+        ]
+      }
+    },
+    "fluix": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/fluix"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "refined_glowstone"
+    ],
+    [
+      "fluix"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ]
+}

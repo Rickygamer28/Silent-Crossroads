@@ -1,0 +1,35 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/zombie_heart"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF9A5238",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.zombie_heart"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:cursed"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

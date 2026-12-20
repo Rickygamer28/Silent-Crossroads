@@ -1,0 +1,71 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/fission_heart"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF9BE34A",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.fission_heart"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.5
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 6.0
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 40.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentcrossroads:radiation_shield"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:renew"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:ward_shell"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

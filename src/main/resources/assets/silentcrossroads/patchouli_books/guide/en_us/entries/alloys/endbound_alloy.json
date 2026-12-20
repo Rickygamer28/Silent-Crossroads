@@ -1,18 +1,23 @@
 {
   "name": "Endbound Alloy",
-  "icon": "silentcrossroads:endbound_alloy_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/endbound_alloy.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 26,
+  "sortnum": 28,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:endbound_alloy_ingot",
-      "text": "Made from End Gobber, End Steel and Enderite, with Popped Chorus Fruit in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3885 durability, 9 attack, 19 mining speed, 26 armor."
+      "text": "Made from End Gobber, End Steel and Enderite, plus Popped Chorus Fruit in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 3406 durability, 8 attack, 18.5 speed, 26 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:endbound_alloy",
+      "text": "Endbound Alloy gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 4.125 of 5 (endgame).$(br2)Melts at $(hot)$(l)1800$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Endbound Alloy plates gives:$(br2)$(l)Ender V:$() 60% chance for projectiles to pass through you.$(br2)Nine ingots make a $(l)Block of Endbound Alloy$(). With Productive Metalworks, the block melts in the Foundry and molten Endbound Alloy casts back into it in a casting basin."
+      "text": "A full set of Endbound Alloy armor gives:$(br2)$(l)Ender V:$() 60% chance for projectiles to pass through you.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:gobber2,mod:enderio,mod:cataclysm",

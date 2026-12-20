@@ -28,7 +28,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 1.5
+        "value": 1.7
       },
       "rarity": {
         "operation": "ADD",

@@ -235,7 +235,7 @@ public class GearForgeBlockEntity extends BlockEntity implements MenuProvider {
         MetalMaterialMap.Entry entry = MetalMaterialMap.get(level, fluid);
         if (entry == null) {
             // not a Silent Gear metal, but a Crossroads alloy input (Fluix, Bedrockium...)
-            return isAlloyInput(fluid) ? new MetalStack(fluid.copy(), MoltenAlloy.INGOT, fluid.getHoverName()) : null;
+            return isAlloyInput(level, fluid) ? new MetalStack(fluid.copy(), MoltenAlloy.INGOT, fluid.getHoverName()) : null;
         }
         return new MetalStack(fluid.copy(), entry.unitAmount(), materialName(entry, fluid));
     }
@@ -380,9 +380,9 @@ public class GearForgeBlockEntity extends BlockEntity implements MenuProvider {
             return;
         }
 
-        // A Crossroads alloy: its metals (two to four), nothing else, in equal amounts
+        // A Crossroads alloy, or one a datapack adds: its metals (two to four), nothing else, in equal amounts
         for (io.github.rickygamer28.silentcrossroads.AlloyItems.Recipe recipe
-                : io.github.rickygamer28.silentcrossroads.AlloyItems.recipes()) {
+                : io.github.rickygamer28.silentcrossroads.AlloyItems.recipes(level.getRecipeManager())) {
             if (!recipe.available() || !matches(recipe)) continue;
             var outFluid = recipe.fluid(recipe.output()).orElseThrow();
             FluidStack out = new FluidStack(outFluid, MoltenAlloy.INGOT);
@@ -481,9 +481,9 @@ public class GearForgeBlockEntity extends BlockEntity implements MenuProvider {
         return false;
     }
 
-    private static boolean isAlloyInput(FluidStack fluid) {
+    private static boolean isAlloyInput(net.minecraft.world.level.Level level, FluidStack fluid) {
         for (io.github.rickygamer28.silentcrossroads.AlloyItems.Recipe recipe
-                : io.github.rickygamer28.silentcrossroads.AlloyItems.recipes()) {
+                : io.github.rickygamer28.silentcrossroads.AlloyItems.recipes(level.getRecipeManager())) {
             for (var tag : recipe.inputs()) {
                 if (fluid.is(tag)) return true;
             }

@@ -1,18 +1,27 @@
 {
   "name": "Abyssal Bedrockium",
-  "icon": "silentcrossroads:abyssal_bedrockium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/abyssal_bedrockium.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 16,
+  "sortnum": 18,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:abyssal_bedrockium_ingot",
-      "text": "Made from Bedrockium and Ancient Metal, with Crying Obsidian in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3758 durability, 8.5 attack, 13.5 mining speed, 25 armor."
+      "text": "Made from Bedrockium and Ancient Metal, plus Crying Obsidian in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 3758 durability, 8.5 attack, 13.5 speed, 25 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:abyssal_bedrockium",
+      "text": "Abyssal Bedrockium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 3 of 5 (late game)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Melts at $(hot)$(l)3000$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Abyssal Bedrockium plates gives:$(br2)$(l)Bulwark III:$() 9% less damage from everything.$(br)$(l)Chrono III:$() 12% chance to dodge a hit.$(br2)Nine ingots make a $(l)Block of Abyssal Bedrockium$(). With Productive Metalworks, the block melts in the Foundry and molten Abyssal Bedrockium casts back into it in a casting basin."
+      "text": "A full set of Abyssal Bedrockium armor gives:$(br2)$(l)Bulwark III:$() 9% less damage from everything.$(br)$(l)Chrono III:$() 12% chance to dodge a hit.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:excessive_utilities,mod:cataclysm",

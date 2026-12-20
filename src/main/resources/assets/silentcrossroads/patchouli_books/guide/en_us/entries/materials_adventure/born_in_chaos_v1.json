@@ -1,0 +1,153 @@
+{
+  "name": "Born in Chaos",
+  "icon": "born_in_chaos_v1:textures/item/bloodygadflyeye.png",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 139,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Born in Chaos, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/gadfly_eye",
+      "title": "Bloody Gadfly Eye",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Kitty Vision I, Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_gadfly_eye"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/bone_handle",
+      "title": "Bone Handle",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Sturdy I (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Dark Rod.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_bone_handle"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/bone_heart",
+      "title": "Bone Heart",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cure Wither I, Bastion II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Fused Bone.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_bone_heart"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/dark_metal",
+      "title": "Dark Metal",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1290 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Weakening II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_dark_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/dark_metal_plate",
+      "title": "Dark Metal Armor Plate",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Hard II, Dread II (coating).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Dark Metal and Monster Skin.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dark_metal_plate"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/dark_rod",
+      "title": "Dark Rod",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Dark Edge II, Sturdy II (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dark_rod"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/termite_shard",
+      "title": "Diamond Termite Shard",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Lustrous II, Chipping II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_termite_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ethereal_spirit",
+      "title": "Ethereal Spirit",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Moonwalker II, Shade II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ethereal_spirit"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/hound_leader_fang",
+      "title": "Fang of the Hound Leader",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp III, Frenzy III (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_hound_leader_fang"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/fused_bone",
+      "title": "Fused Bone",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Hard II, Flexible II (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_fused_bone"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/glutton_fish_eye",
+      "title": "Glutton Fish Eye",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim II, Kitty Vision I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_glutton_fish_eye"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/krampus_horn",
+      "title": "Krampus Horn",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing III, Chilled III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (krampus).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_krampus_horn"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/lifestealer_bone",
+      "title": "Lifestealer Bone",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Vampiric III, Flexible III (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (lifestealer).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_lifestealer_bone"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/monster_skin",
+      "title": "Monster Skin",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Frenzy II (grip); Bastion II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_monster_skin"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/nightmare_claw",
+      "title": "Nightmare Claw",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged III, Grievous Wounds III (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_nightmare_claw"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/phantom_powder",
+      "title": "Phantom Powder",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Light II, Moonwalker II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_phantom_powder"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/seed_of_chaos",
+      "title": "Seed of Chaos",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty III, Cursed I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_seed_of_chaos"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/infernal_ember",
+      "title": "Smoldering Infernal Ember",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Searing III (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_infernal_ember"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/spider_mandible",
+      "title": "Spider Mandible",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom II, Venomous II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_spider_mandible"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/spiny_shell",
+      "title": "Spiny Shell",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Spiked II, Sturdy II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_spiny_shell"
+    }
+  ],
+  "flag": "mod:born_in_chaos_v1"
+}

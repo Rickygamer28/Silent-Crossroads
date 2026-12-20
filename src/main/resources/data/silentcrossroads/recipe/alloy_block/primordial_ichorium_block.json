@@ -11,8 +11,21 @@
       "type": "neoforge:mod_loaded"
     },
     {
-      "modid": "thaumaturgetinker",
-      "type": "neoforge:mod_loaded"
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge_tinkerer"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturgictinkerer"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturgetinker"
+        }
+      ]
     }
   ],
   "pattern": [

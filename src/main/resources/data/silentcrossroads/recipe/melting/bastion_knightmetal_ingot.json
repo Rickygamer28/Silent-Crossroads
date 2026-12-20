@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:ingots/bastion_knightmetal"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1100,
+  "result": [
+    {
+      "amount": 90,
+      "id": "silentcrossroads:molten_bastion_knightmetal"
+    }
+  ]
+}

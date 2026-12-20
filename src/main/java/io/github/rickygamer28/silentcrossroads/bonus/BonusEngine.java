@@ -53,7 +53,11 @@ public final class BonusEngine {
     private static final Map<String, Optional<Holder<MobEffect>>> EFFECTS = new HashMap<>();
 
     /** A bonus that is on: scale is 1 for a full set or a held combo, a quarter per piece for an armor combo. */
-    private record Active(Bonus bonus, float scale, List<ItemStack> gear) {}
+    private record Active(Bonus bonus, float scale, List<ItemStack> gear, String combo) {
+        Active(Bonus bonus, float scale, List<ItemStack> gear) {
+            this(bonus, scale, gear, null);
+        }
+    }
 
     private BonusEngine() {}
 
@@ -66,7 +70,7 @@ public final class BonusEngine {
             List<ItemStack> pieces = new ArrayList<>(4);
             for (EquipmentSlot slot : ARMOR) {
                 ItemStack stack = entity.getItemBySlot(slot);
-                String a = AlloyGear.mainAlloy(stack);
+                String a = AlloyGear.setMaterial(stack);
                 if (a == null || (alloy != null && !alloy.equals(a))) {
                     alloy = null;
                     break;
@@ -111,7 +115,7 @@ public final class BonusEngine {
             for (BonusData.Combo combo : BonusData.COMBOS) {
                 if (!combo.worn()) {
                     if (heldTraits.contains(combo.traitA()) && heldTraits.contains(combo.traitB())) {
-                        for (Bonus b : combo.bonuses()) out.add(new Active(b, 1f, List.of(held)));
+                        for (Bonus b : combo.bonuses()) out.add(new Active(b, 1f, List.of(held), combo.id()));
                     }
                     continue;
                 }
@@ -122,16 +126,68 @@ public final class BonusEngine {
                     }
                 }
                 if (!pieces.isEmpty()) {
-                    for (Bonus b : combo.bonuses()) out.add(new Active(b, pieces.size() / 4f, pieces));
+                    for (Bonus b : combo.bonuses()) out.add(new Active(b, pieces.size() / 4f, pieces, combo.id()));
                 }
             }
         }
         return out;
     }
 
+    /**
+     * The first time a combo is on, its advancement (silentcrossroads:combos/&lt;id&gt;, hidden until then) is awarded:
+     * a toast, and the Trait Combos tab fills in.
+     */
+    public static void foundCombo(net.minecraft.server.level.ServerPlayer player, String id) {
+        var holder = player.server.getAdvancements().get(io.github.rickygamer28.silentcrossroads.SilentCrossroads.id("combos/" + id));
+        if (holder == null) return;
+        var advancements = player.getAdvancements();
+        if (!advancements.getOrStartProgress(holder).isDone()) advancements.award(holder, "found");
+    }
+
+    private static final java.util.Set<String> ALLOY_IDS = io.github.rickygamer28.silentcrossroads.AlloyData.ALLOYS.stream()
+            .map(io.github.rickygamer28.silentcrossroads.AlloyData.Entry::id).collect(java.util.stream.Collectors.toSet());
+
+    /**
+     * The material of a full set of armor (all four plates the same) that has a set bonus, or null. Set bonuses
+     * switched off in the config still count: the advancement is about the armor.
+     */
+    public static String fullSet(LivingEntity entity) {
+        String set = null;
+        for (EquipmentSlot slot : ARMOR) {
+            String a = AlloyGear.setMaterial(entity.getItemBySlot(slot));
+            if (a == null || (set != null && !set.equals(a))) return null;
+            set = a;
+        }
+        return set != null && BonusData.SETS.containsKey(set) ? set : null;
+    }
+
+    /** Progression advancements (tools/guide.py, progress_advancements): a full alloy set, a full metal or gem set. */
+    public static void awardFullSet(net.minecraft.server.level.ServerPlayer player) {
+        String set = fullSet(player);
+        if (set == null) return;
+        award(player, fullSetAdvancement(set), "worn");
+    }
+
+    /** Which full-set advancement a set's material earns: an alloy's, or a hard metal's or gem's. */
+    public static String fullSetAdvancement(String set) {
+        return ALLOY_IDS.contains(set) ? "progress/full_alloy_set" : "progress/full_metal_set";
+    }
+
+    static void award(net.minecraft.server.level.ServerPlayer player, String path, String criterion) {
+        var holder = player.server.getAdvancements().get(io.github.rickygamer28.silentcrossroads.SilentCrossroads.id(path));
+        if (holder == null) return;
+        var advancements = player.getAdvancements();
+        if (!advancements.getOrStartProgress(holder).isDone()) advancements.award(holder, criterion);
+    }
+
     /** How many bonus effects are on for this entity (the server self-test, BonusCheck). */
     static int activeCount(LivingEntity entity) {
         return active(entity).size();
+    }
+
+    /** How many set and coating bonus effects are on (trait combos left out), for the server self-test. */
+    static int activeSetCount(LivingEntity entity) {
+        return (int) active(entity).stream().filter(a -> a.combo() == null).count();
     }
 
     private static Set<ResourceLocation> traitIds(ItemStack stack) {
@@ -303,8 +359,14 @@ public final class BonusEngine {
     public static void onPlayerTick(PlayerTickEvent.Post event) {
         Player player = event.getEntity();
         if (player.level().isClientSide || player.tickCount % 20 != 0) return;
+        if (player instanceof net.minecraft.server.level.ServerPlayer sp) awardFullSet(sp);
         List<Active> active = active(player);
         if (active.isEmpty()) return;
+        if (player instanceof net.minecraft.server.level.ServerPlayer sp) {
+            for (Active a : active) {
+                if (a.combo() != null) foundCombo(sp, a.combo());
+            }
+        }
         long second = player.tickCount / 20;
         double repairSpeed = Config.get(Config.REPAIR_SPEED);
         for (Active a : active) {
@@ -340,14 +402,14 @@ public final class BonusEngine {
         if (stack.isEmpty() || !GearHelper.isGear(stack)) return;
         List<Component> tip = event.getToolTip();
         if (Config.get(Config.SET_BONUSES) && stack.getItem() instanceof GearArmorItem) {
-            String alloy = AlloyGear.mainAlloy(stack);
+            String alloy = AlloyGear.setMaterial(stack);
             BonusData.SetBonus set = alloy == null ? null : BonusData.SETS.get(alloy);
             if (set != null) {
                 int worn = 0;
                 Player player = event.getEntity();
                 if (player != null) {
                     for (EquipmentSlot slot : ARMOR) {
-                        if (alloy.equals(AlloyGear.mainAlloy(player.getItemBySlot(slot)))) worn++;
+                        if (alloy.equals(AlloyGear.setMaterial(player.getItemBySlot(slot)))) worn++;
                     }
                 }
                 tip.add(Component.translatable("set.silentcrossroads.title",
@@ -380,8 +442,10 @@ public final class BonusEngine {
         }
         if (Config.get(Config.TRAIT_COMBOS)) {
             Set<ResourceLocation> ids = traitIds(stack);
+            boolean armor = stack.getItem() instanceof GearArmorItem;
             for (BonusData.Combo combo : BonusData.COMBOS) {
                 if (!ids.contains(combo.traitA()) || !ids.contains(combo.traitB())) continue;
+                if (combo.worn() != armor) continue;  // held combos on held gear, worn ones on armor
                 tip.add(Component.translatable("combo.silentcrossroads.line",
                         Component.translatable("combo.silentcrossroads." + combo.id())).withStyle(ChatFormatting.AQUA));
                 tip.add(Component.literal("  ").append(Component.translatable("combo.silentcrossroads.desc",

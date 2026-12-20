@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:certus_electrum_ingot"
+    },
+    "title": "Discovered: Certus Electrum",
+    "description": "Held Certus Quartz and Electrum",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "certus_quartz": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:materials/certus_quartz"
+          }
+        ]
+      }
+    },
+    "electrum": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/electrum"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "certus_quartz"
+    ],
+    [
+      "electrum"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

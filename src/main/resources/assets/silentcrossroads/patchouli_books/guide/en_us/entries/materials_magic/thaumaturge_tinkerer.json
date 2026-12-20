@@ -1,0 +1,55 @@
+{
+  "name": "Thaumaturge Tinkerer",
+  "icon": "thaumaturge_tinkerer:textures/items/sky_pearl.png",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 190,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Thaumaturge Tinkerer, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/celestial_pearl",
+      "title": "Celestial Pearl",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Reach III, Wind Rider III (tip); Sky Walker III, Moonlit III (setting).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): made from Ender Pearl and Ichor.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_celestial_pearl"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ichor",
+      "title": "Ichor",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Ichor Flow III, Renew III, Bastion III (coating); Sharp III (tip).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ichor"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ichor_cloth",
+      "title": "Ichor Cloth",
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible III, Ichor Flow III, Unbreakable I (grip); Light III (lining).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Ichor and Thaumic Fabric.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ichor_cloth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ichorcloth_rod",
+      "title": "Ichorcloth Rod",
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Light III, Ichor Flow III, Unbreakable I (handle).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Ichor and Ichor Cloth.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ichorcloth_rod"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ichorium",
+      "title": "Ichorium",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5388 durability.$(br)$(metal)$(l)Traits:$() Ichor Flow III, Mighty III, Renew III (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Thaumium.$(br)$(metal)$(l)Full set:$() Hallowed IV.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ichorium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/smokey_quartz",
+      "title": "Smokey Quartz",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous II, Shade II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_smokey_quartz"
+    }
+  ],
+  "flag": "silentcrossroads_tinkerer"
+}

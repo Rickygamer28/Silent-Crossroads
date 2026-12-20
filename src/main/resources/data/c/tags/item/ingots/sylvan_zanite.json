@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:sylvan_zanite_ingot",
+      "required": false
+    }
+  ]
+}

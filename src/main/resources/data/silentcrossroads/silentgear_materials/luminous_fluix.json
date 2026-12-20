@@ -1,0 +1,92 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "advanced",
+      "casting",
+      "gem",
+      "metal"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/luminous_fluix"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFCB9D9A",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.luminous_fluix"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:main": {
+      "armor": 21.5,
+      "armor/boots": 4.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 7.0,
+      "armor_durability": 37.0,
+      "armor_toughness": 7.0,
+      "attack_damage": 5.0,
+      "attack_speed": 0.0,
+      "charging_value": 0.8,
+      "draw_speed": 0.0,
+      "durability": 1613.0,
+      "enchantment_value": 18.0,
+      "harvest_speed": 14.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_armor": 9.0,
+      "magic_damage": 4.0,
+      "projectile_accuracy": 1.0,
+      "projectile_speed": 1.0,
+      "ranged_damage": 3.0,
+      "rarity": 60.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:me_link"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.22
+      }
+    },
+    "silentgear:setting": {},
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 0.9
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 204.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 5.0
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 14.0
+      }
+    }
+  },
+  "type": "silentgear:simple"
+}

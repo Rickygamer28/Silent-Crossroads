@@ -1,18 +1,23 @@
 {
   "name": "Chaos Slimesteel",
-  "icon": "silentcrossroads:chaos_slimesteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/chaos_slimesteel.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 54,
+  "sortnum": 56,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:chaos_slimesteel_ingot",
-      "text": "Made from Pink Slime and Randomium, with Slime Ball in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1202 durability, 3.5 attack, 11 mining speed, 20 armor."
+      "text": "Made from Pink Slime and Randomium, plus Slime Ball in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 2325 durability, 6 attack, 14.5 speed, 24 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:chaos_slimesteel",
+      "text": "Chaos Slimesteel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 3.5 of 5 (late game).$(br2)Melts at $(hot)$(l)1200$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Chaos Slimesteel plates gives:$(br2)$(l)Bounce II:$() Jump Boost I; 30% less fall damage.$(br)$(l)Chaos II:$() 20% chance to give attackers a random bad effect for 4 s.$(br2)Nine ingots make a $(l)Block of Chaos Slimesteel$(). With Productive Metalworks, the block melts in the Foundry and molten Chaos Slimesteel casts back into it in a casting basin."
+      "text": "A full set of Chaos Slimesteel armor gives:$(br2)$(l)Bounce II:$() Jump Boost I; 30% less fall damage.$(br)$(l)Chaos II:$() 20% chance to give attackers a random bad effect for 4 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:industrialforegoing,mod:randomium",

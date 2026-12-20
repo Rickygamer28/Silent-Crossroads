@@ -1,0 +1,20 @@
+{
+  "name": "Randomium",
+  "icon": "randomium:textures/item/randomium.png",
+  "category": "silentcrossroads:materials_ores",
+  "sortnum": 182,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Randomium: Randomium.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/randomium",
+      "title": "Randomium",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1199 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Chaos Strike II, Fortunate II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_randomium"
+    }
+  ],
+  "flag": "mod:randomium"
+}

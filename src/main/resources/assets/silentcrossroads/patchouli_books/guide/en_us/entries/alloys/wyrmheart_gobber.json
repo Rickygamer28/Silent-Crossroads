@@ -1,18 +1,23 @@
 {
   "name": "Wyrmheart Gobber",
-  "icon": "silentcrossroads:wyrmheart_gobber_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/wyrmheart_gobber.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 64,
+  "sortnum": 66,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:wyrmheart_gobber_ingot",
-      "text": "Made from Purple Geode and Nether Gobber, with Blaze Rod in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3885 durability, 9 attack, 19 mining speed, 26 armor."
+      "text": "Made from Purple Geode and Nether Gobber, plus Blaze Rod in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 2843 durability, 7 attack, 16 speed, 24 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:wyrmheart_gobber",
+      "text": "Wyrmheart Gobber gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 2.75 of 5 (mid game).$(br2)Melts at $(hot)$(l)1500$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Wyrmheart Gobber plates gives:$(br2)$(l)Ender III:$() 45% chance for projectiles to pass through you.$(br)$(l)Ember III:$() Attackers burn for 5 s.$(br2)Nine ingots make a $(l)Block of Wyrmheart Gobber$(). With Productive Metalworks, the block melts in the Foundry and molten Wyrmheart Gobber casts back into it in a casting basin."
+      "text": "A full set of Wyrmheart Gobber armor gives:$(br2)$(l)Ender III:$() 45% chance for projectiles to pass through you.$(br)$(l)Ember III:$() Attackers burn for 5 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:wyrmroost,mod:gobber2",

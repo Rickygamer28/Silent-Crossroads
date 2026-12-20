@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumaturgetinker:dark_quartz",
+      "required": false
+    }
+  ]
+}

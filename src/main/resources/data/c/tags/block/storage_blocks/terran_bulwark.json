@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:terran_bulwark_block",
+      "required": false
+    }
+  ]
+}

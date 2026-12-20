@@ -1,0 +1,27 @@
+{
+  "name": "ProjectE",
+  "icon": "projecte:textures/item/matter/dark.png",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 179,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from ProjectE: Dark Matter and Red Matter.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/dark_matter",
+      "title": "Dark Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 4763 durability.$(br)$(metal)$(l)Traits:$() Hard IV, Mighty IV, Malleable IV (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Dense Matter III.",
+      "flag": "silentcrossroads_tag_c_ingots_dark_matter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/red_matter",
+      "title": "Red Matter",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Red Matter Plate I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made from Dark Matter.",
+      "flag": "silentcrossroads_tag_c_ingots_red_matter"
+    }
+  ],
+  "flag": "mod:projecte"
+}

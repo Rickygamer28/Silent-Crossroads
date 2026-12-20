@@ -1,18 +1,23 @@
 {
   "name": "Sherwood Steel",
-  "icon": "silentcrossroads:sherwood_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/sherwood_steel.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 99,
+  "sortnum": 101,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:sherwood_steel_ingot",
-      "text": "Made from Steeleaf and Steel, with Oak Sapling in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 945 durability, 4 attack, 9.5 mining speed, 21 armor."
+      "text": "Made from Steeleaf and Steel, plus Oak Sapling in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 2070 durability, 5.5 attack, 13 speed, 24 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:sherwood_steel",
+      "text": "Sherwood Steel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 3.25 of 5 (late game).$(br2)Melts at $(hot)$(l)1000$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Sherwood Steel plates gives:$(br2)$(l)Verdant II:$() Each piece repairs 1 durability every 6 s.$(br)$(l)Bulwark II:$() 6% less damage from everything.$(br2)Nine ingots make a $(l)Block of Sherwood Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Sherwood Steel casts back into it in a casting basin."
+      "text": "A full set of Sherwood Steel armor gives:$(br2)$(l)Verdant II:$() Each piece repairs 1 durability every 6 s.$(br)$(l)Bulwark II:$() 6% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:twilightforest,mod:magistuarmory",

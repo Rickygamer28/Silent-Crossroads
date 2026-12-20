@@ -1,0 +1,83 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "advanced",
+      "casting",
+      "metal"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/runic_elementium"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFA182D0",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.runic_elementium"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:main": {
+      "armor": 23.5,
+      "armor/boots": 5.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 4.0,
+      "armor/leggings": 6.0,
+      "armor_durability": 51.0,
+      "armor_toughness": 9.5,
+      "attack_damage": 5.5,
+      "attack_speed": 0.0,
+      "charging_value": 0.8,
+      "draw_speed": 0.0,
+      "durability": 2379.0,
+      "enchantment_value": 22.0,
+      "harvest_speed": 13.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_armor": 13.0,
+      "magic_damage": 6.0,
+      "projectile_accuracy": 1.0,
+      "projectile_speed": 1.0,
+      "ranged_damage": 3.4,
+      "rarity": 65.0
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.25
+      }
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.2
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 295.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 1.9
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 15.0
+      }
+    }
+  },
+  "type": "silentgear:simple"
+}

@@ -1,0 +1,53 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/void_worm_beak"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF1F1D3A",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.void_worm_beak"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 2.5
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 550.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:void_ripper"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:void_edge"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:sharp"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

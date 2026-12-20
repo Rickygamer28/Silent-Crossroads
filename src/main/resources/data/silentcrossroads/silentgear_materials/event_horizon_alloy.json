@@ -96,30 +96,30 @@
       ]
     },
     "silentgear:main": {
-      "armor": 52.0,
-      "armor/boots": 9.0,
-      "armor/chestplate": 19.0,
-      "armor/helmet": 9.0,
+      "armor": 55.0,
+      "armor/boots": 10.0,
+      "armor/chestplate": 20.0,
+      "armor/helmet": 10.0,
       "armor/leggings": 15.0,
-      "armor_durability": 168.0,
-      "armor_toughness": 37.0,
-      "attack_damage": 75.0,
+      "armor_durability": 176.0,
+      "armor_toughness": 39.0,
+      "attack_damage": 79.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 9500.0,
+      "durability": 9975.0,
       "enchantment_value": 22.0,
-      "harvest_speed": 75.0,
+      "harvest_speed": 79.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "c:incorrect_for_allthemodium_tool",
         "level_hint": "5",
         "name": "allthemodium"
       },
-      "magic_armor": 21.0,
-      "magic_damage": 45.0,
+      "magic_armor": 22.0,
+      "magic_damage": 47.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 24.0,
+      "ranged_damage": 25.0,
       "rarity": 110.0,
       "traits": [
         {
@@ -167,7 +167,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.32
       },
       "traits": [
         {

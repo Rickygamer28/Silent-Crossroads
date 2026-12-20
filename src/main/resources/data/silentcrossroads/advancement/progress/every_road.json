@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:compass"
+    },
+    "title": "Every Road",
+    "description": "Get a Crossroads alloy of every stage: early, mid, late and endgame",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "early": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:progress/alloy_early"
+          }
+        ]
+      }
+    },
+    "mid": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:progress/alloy_mid"
+          }
+        ]
+      }
+    },
+    "late": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:progress/alloy_late"
+          }
+        ]
+      }
+    },
+    "endgame": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:progress/alloy_endgame"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "early"
+    ],
+    [
+      "mid"
+    ],
+    [
+      "late"
+    ],
+    [
+      "endgame"
+    ]
+  ],
+  "parent": "silentcrossroads:progress/alloy_endgame"
+}

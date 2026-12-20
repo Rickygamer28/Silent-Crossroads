@@ -1,18 +1,23 @@
 {
   "name": "Elvenguard Steel",
-  "icon": "silentcrossroads:elvenguard_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/elvenguard_steel.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 17,
+  "sortnum": 19,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:elvenguard_steel_ingot",
-      "text": "Made from Terrasteel and Knightmetal, with Emerald in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 3388 durability, 7.5 attack, 16.5 mining speed, 25 armor."
+      "text": "Made from Terrasteel and Knightmetal, plus Emerald in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 3882 durability, 9 attack, 17 speed, 26 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:elvenguard_steel",
+      "text": "Elvenguard Steel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 4.25 of 5 (endgame).$(br2)Melts at $(hot)$(l)1300$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Elvenguard Steel plates gives:$(br2)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a $(l)Block of Elvenguard Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Elvenguard Steel casts back into it in a casting basin."
+      "text": "A full set of Elvenguard Steel armor gives:$(br2)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:botania,mod:twilightforest",

@@ -1,0 +1,28 @@
+{
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:ingots/bastion_knightmetal"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "twilightforest",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "mekanism",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentcrossroads:bastion_knightmetal_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

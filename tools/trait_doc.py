@@ -10,52 +10,12 @@ TRAITS, ASSIGN, PLANNED = ns["TRAITS"], ns["ASSIGN"], ns["PLANNED"]
 R = os.path.join(HERE, "..", "src", "main", "resources")
 lang = json.load(open(os.path.join(R, "assets/silentcrossroads/lang/en_us.json")))
 
-MOD_NAMES = {
-    "ars_nouveau": "Ars Nouveau", "malum": "Malum", "forbidden_arcanus": "Forbidden Arcanus", "thaumaturge": "Thaumaturge",
-    "thaumadditions": "Thaumic Additions", "voidinspire": "Void Inspire", "thaumaturgetechcompats": "Thaumaturge Tech Compats",
-    "thaumaturgetinker": "Thaumaturge Tinkers", "thaumaturgicwonders": "Thaumic Wonders", "thaumictwilight": "Thaumic Twilight",
-    "occultism": "Occultism", "eidolon_repraised": "Eidolon", "astralsorcery": "Astral Sorcery", "hexerei": "Hexerei",
-    "evilcraft": "EvilCraft", "pastel": "Pastel", "enderio": "Ender IO", "powah": "Powah",
-    "draconicevolution": "Draconic Evolution", "draconicadditions": "Draconic Additions",
-    "immersiveengineering": "Immersive Engineering", "immersive_mechanical": "Immersive Mechanical", "create": "Create",
-    "ae2": "Applied Energistics 2", "refinedstorage": "Refined Storage", "projecte": "ProjectE",
-    "projectexpansion": "ProjectExpansion", "actuallyadditions": "Actually Additions",
-    "excessive_utilities": "Excessive Utilities", "timevortex": "Time Vortex", "justdirethings": "Just Dire Things",
-    "mysticalagriculture": "Mystical Agriculture", "mysticalagradditions": "Mystical Agradditions", "mekanism": "Mekanism",
-    "iceandfire": "Ice and Fire", "cataclysm": "L_Ender's Cataclysm", "twilightforest": "Twilight Forest",
-    "mowziesmobs": "Mowzie's Mobs", "bookofdragons": "Book of Dragons", "randomium": "Randomium",
-    "fluxnetworks": "Flux Networks", "avaritia": "Avaritia",
-    "supplementaries": "Supplementaries", "solarflux": "Solar Flux Reborn", "wyrmroost": "Wyrmroost", "antarchy": "Antarchy", "knightquest": "Knight Quest",
-    "allthemodium": "Allthemodium", "alltheores": "All the Ores", "gobber2": "Gobber", "alexsmobs": "Alex's Mobs",
-    "quark": "Quark", "crittersandcompanions": "Critters and Companions", "companions": "Companions",
-    "upgrade_aquatic": "Upgrade Aquatic", "hybrid_aquatic": "Hybrid Aquatic", "starcatcher": "Starcatcher",
-    "tide": "Tide", "buddycards": "Buddycards", "aether": "The Aether", "undergarden": "The Undergarden",
-    "botania": "Botania", "embers": "Embers", "irons_spellbooks": "Iron's Spells", "apotheosis": "Apotheosis",
-    "deeperdarker": "Deeper and Darker", "the_bumblezone": "The Bumblezone", "oritech": "Oritech",
-    "industrialforegoing": "Industrial Foregoing", "minecraft": "Vanilla", "c": "Several mods", "silentcrossroads": "Several mods",
-}
 import sys
+sys.path.insert(0, HERE)
+from mod_names import MOD_NAMES, SECTIONS  # noqa: E402
 sys.path.insert(0, HERE)
 from alloy_defs import ALLOYS
 ALLOY_MODS = {a.id: " + ".join(MOD_NAMES.get(m, m) for m in a.mods) for a in ALLOYS}
-SECTIONS = {
-    "Crossroads alloys": set(),
-    "Magic mods": {"ars_nouveau", "malum", "forbidden_arcanus", "thaumaturge", "thaumadditions", "voidinspire",
-                   "thaumaturgetechcompats", "thaumaturgetinker", "thaumaturgicwonders", "thaumictwilight", "occultism",
-                   "eidolon_repraised", "astralsorcery", "hexerei", "evilcraft", "pastel", "botania", "irons_spellbooks",
-                   "apotheosis"},
-    "Tech mods": {"enderio", "powah", "draconicevolution", "draconicadditions", "immersiveengineering",
-                  "immersive_mechanical", "create", "ae2", "refinedstorage", "projecte", "projectexpansion",
-                  "actuallyadditions", "excessive_utilities", "timevortex", "justdirethings", "mysticalagriculture",
-                  "embers", "oritech", "industrialforegoing", "fluxnetworks", "solarflux",
-                  "mysticalagradditions", "mekanism", "avaritia"},
-    "Adventure and boss mods": {"iceandfire", "cataclysm", "twilightforest", "mowziesmobs", "wyrmroost", "antarchy",
-                                "knightquest", "aether", "undergarden", "deeperdarker", "the_bumblezone",
-                                "bookofdragons"},
-    "Ore mods": {"allthemodium", "alltheores", "gobber2", "randomium"},
-    "Creatures, nature and vanilla": {"alexsmobs", "quark", "crittersandcompanions", "companions", "upgrade_aquatic",
-                                      "hybrid_aquatic", "starcatcher", "tide", "supplementaries", "minecraft", "c", "silentcrossroads"},
-}
 PART_NAMES = {"rod": "handle", "binding": "binding", "grip": "grip", "lining": "lining", "coating": "coating",
               "tip": "tip", "fletching": "fletching", "cord": "bow string"}
 EFFECT_HOOK = {

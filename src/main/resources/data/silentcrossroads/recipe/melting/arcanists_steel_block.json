@@ -1,0 +1,28 @@
+{
+  "ingredient": {
+    "tag": "c:storage_blocks/arcanists_steel"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1000,
+  "neoforge:conditions": [
+    {
+      "modid": "productivemetalworks",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "botania",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "ars_nouveau",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "result": [
+    {
+      "amount": 810,
+      "id": "silentcrossroads:molten_arcanists_steel"
+    }
+  ],
+  "type": "productivemetalworks:item_melting"
+}

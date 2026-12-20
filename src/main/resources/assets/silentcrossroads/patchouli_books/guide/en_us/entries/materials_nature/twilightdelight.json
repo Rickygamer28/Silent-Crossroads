@@ -1,0 +1,34 @@
+{
+  "name": "Twilight Delight",
+  "icon": "minecraft:turtle_scute",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 199,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Twilight Delight: Deer Antler, Phantom Bone and Witchcraft Bone.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/deer_antler",
+      "title": "Deer Antler",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sturdy I, Sharp I (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_deer_antler"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/phantom_bone",
+      "title": "Phantom Bone",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Shade III, Flexible III (handle).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Knight Phantom).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_phantom_bone"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/witchcraft_bone",
+      "title": "Witchcraft Bone",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Chant Ward II, Lich Bane II (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Twilight Lich).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_witchcraft_bone"
+    }
+  ],
+  "flag": "mod:twilightdelight"
+}

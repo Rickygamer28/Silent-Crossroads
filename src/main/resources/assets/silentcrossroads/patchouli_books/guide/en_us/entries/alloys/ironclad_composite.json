@@ -1,18 +1,23 @@
 {
   "name": "Ironclad Composite",
-  "icon": "silentcrossroads:ironclad_composite_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/ironclad_composite.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 22,
+  "sortnum": 24,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:ironclad_composite_ingot",
-      "text": "Made from Wrought Iron, Ferricore and Quartz Enriched Iron, with Copper Ingot in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 540 durability, 2.5 attack, 7.5 mining speed, 17 armor."
+      "text": "Made from Wrought Iron, Ferricore and Quartz Enriched Iron, plus Copper Ingot in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 5962 durability, 11 attack, 19 speed, 31 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:ironclad_composite",
+      "text": "Ironclad Composite gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 4.375 of 5 (endgame).$(br2)Melts at $(hot)$(l)1000$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Ironclad Composite plates gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Overclock I:$() Haste I.$(br2)Nine ingots make a $(l)Block of Ironclad Composite$(). With Productive Metalworks, the block melts in the Foundry and molten Ironclad Composite casts back into it in a casting basin."
+      "text": "A full set of Ironclad Composite armor gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Overclock I:$() Haste I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:twilightforest,mod:justdirethings,mod:refinedstorage",

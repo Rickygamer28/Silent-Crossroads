@@ -8,6 +8,10 @@
     {
       "id": "aquaculture:fish_bones",
       "required": false
+    },
+    {
+      "id": "starcatcher:fish_bones",
+      "required": false
     }
   ]
 }

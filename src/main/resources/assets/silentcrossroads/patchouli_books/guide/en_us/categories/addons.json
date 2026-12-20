@@ -1,6 +1,6 @@
 {
   "name": "Add-on Gear",
-  "description": "Casts and fixes for other Silent Gear add-ons.",
+  "description": "Casts, shading and fixes for other Silent Gear add-ons.",
   "icon": "minecraft:trident",
-  "sortnum": 3
+  "sortnum": 6
 }

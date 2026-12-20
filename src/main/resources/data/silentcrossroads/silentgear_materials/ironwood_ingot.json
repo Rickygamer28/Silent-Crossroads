@@ -24,28 +24,28 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 16.0,
-      "armor/boots": 2,
-      "armor/chestplate": 7,
-      "armor/helmet": 2,
-      "armor/leggings": 5,
-      "armor_durability": 20.0,
-      "armor_toughness": 1.0,
-      "attack_damage": 2.5,
+      "armor": 19.0,
+      "armor/boots": 2.4,
+      "armor/chestplate": 8.3,
+      "armor/helmet": 2.4,
+      "armor/leggings": 5.9,
+      "armor_durability": 29.0,
+      "armor_toughness": 4.0,
+      "attack_damage": 3.0,
       "attack_speed": 0.1,
       "charging_value": 1.0,
       "draw_speed": 0.2,
-      "durability": 400.0,
+      "durability": 870.0,
       "enchantment_value": 16.0,
-      "harvest_speed": 6.5,
+      "harvest_speed": 9.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "twilightforest:incorrect_for_ironwood_tool",
         "level_hint": "2",
         "name": "ironwood"
       },
-      "magic_armor": 6.0,
-      "magic_damage": 3.0,
-      "ranged_damage": 0.5,
+      "magic_armor": 8.0,
+      "magic_damage": 3.5,
+      "ranged_damage": 2.4,
       "rarity": 40.0,
       "traits": [
         {
@@ -77,7 +77,7 @@
       },
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.1
+        "value": 0.2
       },
       "rarity": 40.0,
       "repair_efficiency": {

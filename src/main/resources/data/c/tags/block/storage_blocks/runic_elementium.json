@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:runic_elementium_block",
+      "required": false
+    }
+  ]
+}

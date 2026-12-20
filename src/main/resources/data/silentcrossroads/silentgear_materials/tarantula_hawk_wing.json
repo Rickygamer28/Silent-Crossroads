@@ -35,7 +35,7 @@
     },
     "silentgear:main": {
       "armor": 4.0,
-      "armor_durability": 10.0,
+      "armor_durability": 11.0,
       "armor_durability/elytra": 30.0,
       "charging_value": 0.5,
       "durability": 0.0,

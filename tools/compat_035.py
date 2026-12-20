@@ -117,7 +117,8 @@ COAT_SETS = {**{f"{s}_spirit": t for s, _, t, _ in SPIRITS}, **{f"{a}_vis_crysta
 # Tide line bow strings climb by metal
 CORD = {"fishing_line": 0.1, "copper_line": 0.12, "iron_line": 0.15, "golden_line": 0.2, "diamond_line": 0.25,
         "twistytwig": 0.1, "blank_thread": 0.15, "algae": 0.1, "resin": 0.1}
-FLETCHING = {"wilden_wing": (1.15, 1.1), "blue_crystal_fin": (1.15, 1.25)}
+FLETCHING = {"wilden_wing": (1.15, 1.1), "blue_crystal_fin": (1.15, 1.25), "bat_wing": (1.05, 1.05), "raven_feather": (1.1, 1.1),
+             "brutalfly_wing": (1.2, 1.15), "resplendent_feather": (1.15, 1.25)}
 SPIRIT_COAT = (0.15, 1.5, 12)
 # rods by stage, like the handles in parts.py (Cuttlebone, Frozen Bone, Blazing Bone, Netherite Rod)
 ROD = {"E": (0.05, 0.05, 0.1), "M": (0.15, 0.15, 0.05), "L": (0.25, 0.25, 0.1), "X": (0.35, 0.2, 0.1)}

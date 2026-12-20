@@ -1,0 +1,53 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/antzilla_pincer"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF5E6B3C",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.antzilla_pincer"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 2.5
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 550.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:jagged"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:heavy_blow"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

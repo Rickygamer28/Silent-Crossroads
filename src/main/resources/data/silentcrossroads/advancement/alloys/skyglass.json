@@ -16,7 +16,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#c:gems/rock_crystal"
+            "items": "#silentcrossroads:materials/rock_crystal"
           }
         ]
       }

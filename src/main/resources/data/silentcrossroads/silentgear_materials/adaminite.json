@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 4.2
+        "value": 11.5
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -81,30 +81,30 @@
       ]
     },
     "silentgear:main": {
-      "armor": 24.0,
-      "armor/boots": 4.0,
-      "armor/chestplate": 9.0,
-      "armor/helmet": 4.0,
-      "armor/leggings": 7.0,
-      "armor_durability": 58.0,
-      "armor_toughness": 8.5,
-      "attack_damage": 7.5,
+      "armor": 25.0,
+      "armor/boots": 4.2,
+      "armor/chestplate": 9.4,
+      "armor/helmet": 4.2,
+      "armor/leggings": 7.3,
+      "armor_durability": 69.0,
+      "armor_toughness": 11.0,
+      "attack_damage": 8.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2850.0,
+      "durability": 3480.0,
       "enchantment_value": 26.0,
-      "harvest_speed": 13.5,
+      "harvest_speed": 16.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",
         "name": "netherite"
       },
-      "magic_armor": 20.0,
-      "magic_damage": 10.0,
+      "magic_armor": 24.0,
+      "magic_damage": 12.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.8,
+      "ranged_damage": 4.1,
       "rarity": 85.0,
       "traits": [
         {
@@ -137,7 +137,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.3
       },
       "traits": [
         {
@@ -154,11 +154,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 428.0
+        "value": 446.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 2.3
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",

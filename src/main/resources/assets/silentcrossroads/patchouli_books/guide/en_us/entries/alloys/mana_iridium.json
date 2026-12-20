@@ -1,18 +1,23 @@
 {
   "name": "Mana Iridium",
-  "icon": "silentcrossroads:mana_iridium_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/mana_iridium.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 55,
+  "sortnum": 57,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:mana_iridium_ingot",
-      "text": "Made from Iridium and Mana Diamond, with Prismarine Crystals in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1747 durability, 3 attack, 9 mining speed, 21 armor."
+      "text": "Made from Iridium and Mana Diamond, plus Prismarine Crystals in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 1944 durability, 4 attack, 12 speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:mana_iridium",
+      "text": "Mana Iridium gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 2.75 of 5 (mid game).$(br2)Melts at $(hot)$(l)1200$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Mana Iridium plates gives:$(br2)$(l)Overclock II:$() Haste I.$(br)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a $(l)Block of Mana Iridium$(). With Productive Metalworks, the block melts in the Foundry and molten Mana Iridium casts back into it in a casting basin."
+      "text": "A full set of Mana Iridium armor gives:$(br2)$(l)Overclock II:$() Haste I.$(br)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:alltheores,mod:botania",

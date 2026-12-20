@@ -1,0 +1,57 @@
+{
+  "name": "Metal Sets",
+  "icon": "minecraft:netherite_ingot",
+  "category": "silentcrossroads:bonuses",
+  "sortnum": 212,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A full set of armor whose plates are all one of these metals or gems gives that half on its own, stronger the harder the material is to get. Alloys bring two or more halves, so they stay the better sets. Only materials whose mod is installed can be made.$(br)",
+      "title": "Metal Sets"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Blue Matter:$() Dense Matter IV$(li)$(l)Chaos Heart:$() Chaos IV$(li)$(l)Cyan Matter:$() Dense Matter IV$(li)$(l)Fading Matter:$() Dense Matter IV$(li)$(l)Green Matter:$() Dense Matter IV$(li)$(l)Infinity:$() Starlit IV$(li)$(l)Lime Matter:$() Dense Matter IV$(li)$(l)Mithminite:$() Arcane IV"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Orange Matter:$() Dense Matter IV$(li)$(l)Pink Matter:$() Dense Matter IV$(li)$(l)Prometheum:$() Promethean IV$(li)$(l)Purple Matter:$() Dense Matter IV$(li)$(l)Violet Matter:$() Dense Matter IV$(li)$(l)White Matter:$() Dense Matter IV$(li)$(l)Yellow Matter:$() Dense Matter IV"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Neutronium:$() Dense Matter IV$(li)$(l)Unobtainium:$() Dense Matter IV$(li)$(l)Unobtainium-Allthemodium Alloy:$() Bulwark IV$(li)$(l)Unobtainium-Vibranium Alloy:$() Warborn IV$(li)$(l)Adaminite:$() Bulwark IV$(li)$(l)Charged Void Metal:$() Void IV"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Crimson Metal:$() Bloodthirst IV$(li)$(l)Crystal Matrix:$() Warborn IV$(li)$(l)Cursium:$() Bloodthirst IV$(li)$(l)Gaia Spirit Ingot:$() Verdant IV$(li)$(l)Ichorium:$() Hallowed IV$(li)$(l)Insanium:$() Warborn IV$(li)$(l)Magenta Matter:$() Dense Matter IV$(li)$(l)Carminite:$() Ember III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Dream Metal:$() Starlit III$(li)$(l)Eclipse Alloy:$() Nightstalker III$(li)$(l)Fibric:$() Chaos III$(li)$(l)Rifting Metal:$() Ender III$(li)$(l)Vibranium:$() Warborn III$(li)$(l)Vibranium-Allthemodium Alloy:$() Bulwark III$(li)$(l)Awakened Supremium:$() Warborn III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Nitro Crystal:$() Storm III$(li)$(l)Primordial Pearl:$() Chaos III$(li)$(l)Salis Metal:$() Arcane III$(li)$(l)Void Metal:$() Void III$(li)$(l)Wrought Iron:$() Bulwark III$(li)$(l)Allthemodium:$() Bulwark III$(li)$(l)Enderite:$() Ender III$(li)$(l)Evil Infused Iron:$() Nightstalker III$(li)$(l)Fiery:$() Ember III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Forgotten Metal:$() Chrono III$(li)$(l)Relic Gold:$() Hallowed III$(li)$(l)Time Crystal:$() Chrono III$(li)$(l)Celestial Crystal:$() Starlit III$(li)$(l)Dark Matter:$() Dense Matter III$(li)$(l)Malignant Pewter:$() Bloodthirst III$(li)$(l)Prescient Crystal:$() Chrono III$(li)$(l)Pyrium:$() Ember III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Supremium:$() Warborn III$(li)$(l)Terrasteel:$() Verdant III$(li)$(l)True Perfect Buddysteel:$() Fortune III$(li)$(l)Belzium:$() Dragonhide II$(li)$(l)Bismuth Crystal:$() Chaos II$(li)$(l)Crimson Alloy:$() Bloodthirst II$(li)$(l)Duratium:$() Bulwark II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Dwarf Star Alloy:$() Dense Matter II$(li)$(l)Empowered Diamatine Crystal:$() Bulwark II$(li)$(l)Ghost Ingot:$() Nightstalker II$(li)$(l)Pink Slime:$() Bounce II$(li)$(l)Shadow Gem:$() Nightstalker II$(li)$(l)Utherium:$() Nightstalker II$(li)$(l)Arcane Gold:$() Arcane II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Arcane Ingot:$() Arcane II$(li)$(l)Arcane Silver:$() Hallowed II$(li)$(l)Crimson Gem:$() Bloodthirst II$(li)$(l)Dragonstone:$() Dragonhide II$(li)$(l)Energite:$() Charged II$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II$(li)$(l)Imperium:$() Warborn II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Paltaeria:$() Skyborne II$(li)$(l)Perfect Buddysteel:$() Fortune II$(li)$(l)Rogdorium:$() Bulwark II$(li)$(l)Steeleaf:$() Verdant II"
+    }
+  ]
+}

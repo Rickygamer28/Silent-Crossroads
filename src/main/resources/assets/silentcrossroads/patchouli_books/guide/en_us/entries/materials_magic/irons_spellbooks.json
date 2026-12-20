@@ -1,0 +1,125 @@
+{
+  "name": "Iron's Spells",
+  "icon": "irons_spellbooks:textures/item/arcane_essence.png",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 165,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Iron's Spells, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/arcane_essence",
+      "title": "Arcane Essence",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mana Well I, Arcane Focus I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_arcane_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/arcane_ingot",
+      "title": "Arcane Ingot",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1780 durability.$(br)$(metal)$(l)Traits:$() Arcane Focus II, Mana Well II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Dead King).$(br)$(metal)$(l)Full set:$() Arcane II.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_arcane_ingot"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/cinder_essence",
+      "title": "Cinder Essence",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery Forge III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (citadel_keeper).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_cinder_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/divine_pearl",
+      "title": "Divine Pearl",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_divine_pearl"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/divine_soulshard",
+      "title": "Divine Soulshard",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Divinity III, Cure Wither I (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (fire_boss).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_divine_soulshard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/dragonskin",
+      "title": "Dragonskin",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Lining.$(br)$(metal)$(l)Traits:$() Dragonhide III, Ender Scale III, Bastion IV (coating).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Ender Dragon).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dragonskin"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/energized_core",
+      "title": "Energized Core",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Stormcasting III, Swiftness III (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_energized_core"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/frozen_bone",
+      "title": "Frozen Bone",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Cryomancy II, Chilled II, Flexible II (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_frozen_bone"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/hogskin",
+      "title": "Hogskin",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Mana Well I (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Nether.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_hogskin"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/icy_fang",
+      "title": "Icy Fang",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Cryomancy II, Chilled II, Froststeel Chill II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_icy_fang"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/magic_cloth",
+      "title": "Magic Cloth",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Arcane Focus II, Flexible II (grip); Mana Well II (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Arcane Essence.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_magic_cloth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/mithril",
+      "title": "Mithril",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Swift Casting II, Mana Well II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_mithril"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/mithril_weave",
+      "title": "Mithril Weave",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Swift Casting III, Flexible III (binding); Arcane Focus III (bowstring).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Chainmail and Mithril.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_mithril_weave"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/permafrost_shard",
+      "title": "Permafrost Shard",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Cryomancy II, Snow Walker I, Frostproof II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): found in chests in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_permafrost_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/phylactery_shard",
+      "title": "Phylactery Shard",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Blood Pact III, Evoker III, Cursed I (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Dead King).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_phylactery_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/pyrium",
+      "title": "Pyrium",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2458 durability.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery II, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): found in chests in the Nether.$(br)$(metal)$(l)Full set:$() Ember III.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_pyrium"
+    }
+  ],
+  "flag": "mod:irons_spellbooks"
+}

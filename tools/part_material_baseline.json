@@ -1,0 +1,5936 @@
+{
+ "abjuration_essence": {},
+ "adaminite_fabric": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.25,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    4.0,
+    "ADD"
+   ]
+  }
+ },
+ "aer_vis_crystal": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "aerial_pearl": {},
+ "aerial_spirit": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "aerogel": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "agradditions_dragon_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
+ "air_essence": {},
+ "algae": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "ambrosium": {},
+ "amethyst_crab_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "amphithere_feather": {},
+ "antimatter": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "antlion_fur": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "antzilla_pincer": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    550.0,
+    "ADD"
+   ]
+  }
+ },
+ "antzilla_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "aqua_vis_crystal": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "aqueous_spirit": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "arcane_dragon_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "arcane_essence": {},
+ "arcane_spirit": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "arctic_fur": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.1,
+    "ADD"
+   ],
+   "durability": [
+    20.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.2,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    5.0,
+    "ADD"
+   ]
+  },
+  "silentgear:lining": {
+   "armor_durability": [
+    4.0,
+    "ADD"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ]
+  },
+  "silentgear:main": {
+   "armor": [
+    16.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    2.0,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    7.0,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    2.0,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    5.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    10.0,
+    "VALUE"
+   ],
+   "armor_toughness": [
+    8.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    1.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    8.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    6.0,
+    "VALUE"
+   ],
+   "rarity": [
+    40.0,
+    "VALUE"
+   ]
+  }
+ },
+ "armor_shard": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "ash": {},
+ "ashen_fabric": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    1.0,
+    "ADD"
+   ]
+  }
+ },
+ "atomic_alloy": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "awakened_feather": {},
+ "basic_photovoltaic_cell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    0.5,
+    "ADD"
+   ],
+   "durability": [
+    60.0,
+    "ADD"
+   ]
+  }
+ },
+ "basilisk_fang": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    100.0,
+    "ADD"
+   ]
+  }
+ },
+ "bat_wing": {},
+ "bear_fur": {
+  "silentgear:grip": {
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    1.0,
+    "ADD"
+   ]
+  },
+  "silentgear:main": {
+   "armor": [
+    7.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    1.0,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    3.0,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    1.0,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    2.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    7.0,
+    "VALUE"
+   ],
+   "armor_durability/elytra": [
+    9.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.8,
+    "VALUE"
+   ],
+   "durability": [
+    0.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    14.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    10.0,
+    "VALUE"
+   ],
+   "rarity": [
+    10.0,
+    "VALUE"
+   ]
+  }
+ },
+ "bee_stinger": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "big_snail_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "bison_fur": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "bison_fur_strand": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "black_pearl": {},
+ "blank_thread": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "blaze_cube": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    300.0,
+    "ADD"
+   ]
+  }
+ },
+ "blazing_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "blood_crystal_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "blood_sac": {
+  "silentgear:coating": {
+   "armor_durability": [
+    -10.0,
+    "ADD"
+   ],
+   "attack_damage": [
+    0.5,
+    "ADD"
+   ],
+   "durability": [
+    -15.0,
+    "ADD"
+   ]
+  }
+ },
+ "blue_crystal_fin": {},
+ "bluff_rod": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "bonded_leather": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "bone_handle": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "bone_heart": {},
+ "borer_essence": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    80.0,
+    "ADD"
+   ]
+  }
+ },
+ "bottled_cloud": {},
+ "brutalfly_wing": {},
+ "brute_tusk": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "canvas": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "carbon_fibre": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.25,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "celestial_pearl": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "centipede_leg": {
+  "silentgear:lining": {
+   "armor_durability": [
+    2.0,
+    "ADD"
+   ]
+  },
+  "silentgear:main": {
+   "armor": [
+    14.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    37.0,
+    "VALUE"
+   ],
+   "armor_toughness": [
+    6.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.8,
+    "VALUE"
+   ],
+   "draw_speed": [
+    0.3,
+    "VALUE"
+   ],
+   "durability": [
+    0.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    10.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    8.0,
+    "VALUE"
+   ],
+   "ranged_damage": [
+    1.0,
+    "VALUE"
+   ],
+   "rarity": [
+    30.0,
+    "VALUE"
+   ]
+  }
+ },
+ "chains": {
+  "silentgear:binding": {
+   "durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ]
+  },
+  "silentgear:main": {
+   "armor": [
+    12.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    1.0,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    5.0,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    2.0,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    4.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    15.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.9,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    12.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    3.0,
+    "VALUE"
+   ],
+   "rarity": [
+    15.0,
+    "VALUE"
+   ]
+  }
+ },
+ "chaos_fragment": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    22.0,
+    "ADD"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "chaos_shard": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.4,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    30.0,
+    "ADD"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    3.0,
+    "ADD"
+   ],
+   "durability": [
+    400.0,
+    "ADD"
+   ]
+  }
+ },
+ "chitin_claw": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    110.0,
+    "ADD"
+   ]
+  }
+ },
+ "chitin_spike": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "cinder_essence": {},
+ "cockatrice_eye": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    100.0,
+    "ADD"
+   ]
+  }
+ },
+ "cockroach_wing": {
+  "silentgear:main": {
+   "armor": [
+    2.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    10.0,
+    "VALUE"
+   ],
+   "armor_durability/elytra": [
+    10.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.7,
+    "VALUE"
+   ],
+   "durability": [
+    0.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    7.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    1.0,
+    "VALUE"
+   ],
+   "rarity": [
+    10.0,
+    "VALUE"
+   ]
+  }
+ },
+ "conjuration_essence": {},
+ "copper_line": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.12,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "corrupted_tear": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
+ "crab_claw": {
+  "silentgear:tip": {
+   "attack_damage": [
+    0.5,
+    "ADD"
+   ],
+   "durability": [
+    50.0,
+    "ADD"
+   ]
+  }
+ },
+ "crab_leg": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "crab_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    8.0,
+    "ADD"
+   ]
+  }
+ },
+ "creaking_heart": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "crepusculum_shard": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "crimson_eye": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "critter_pearl": {},
+ "crocodile": {
+  "silentgear:main": {
+   "armor": [
+    16.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    2,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    6,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    2,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    4,
+    "VALUE"
+   ],
+   "armor_durability": [
+    22.0,
+    "VALUE"
+   ],
+   "armor_toughness": [
+    4.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.5,
+    "VALUE"
+   ],
+   "durability": [
+    0.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    9.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    4.0,
+    "VALUE"
+   ],
+   "rarity": [
+    20.0,
+    "VALUE"
+   ]
+  }
+ },
+ "crystallized_blood": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "crystallized_coral": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "cuttlebone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "cyclops_eye": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "dark_metal_plate": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "dark_rod": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "dark_spike": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "dark_stick": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "deadly_nadder_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "deathworm_chitin": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "deer_antler": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "diamond_heart": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "diamond_hook": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "diamond_lattice": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    2.2,
+    "ADD"
+   ],
+   "durability": [
+    360.0,
+    "ADD"
+   ]
+  }
+ },
+ "diamond_line": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.25,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "dielectric_rod": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "disjunction_cloth": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    3.0,
+    "ADD"
+   ]
+  }
+ },
+ "divine_pearl": {},
+ "divine_soulshard": {},
+ "dragon_heart": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "dragon_horn": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "dragon_soul_crystal": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "dragon_talon": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "dragonbone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "dragonfly_wing": {},
+ "dragonskin": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    2.0,
+    "ADD"
+   ]
+  }
+ },
+ "drake_backplate": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "dread_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    140.0,
+    "ADD"
+   ]
+  }
+ },
+ "dream_crystal": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "dreamwood_twig": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "dried_kelp": {
+  "silentgear:grip": {
+   "durability": [
+    -40.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    1.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:main": {
+   "armor": [
+    4.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    1.0,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    2.0,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    1.0,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    2.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    8.0,
+    "VALUE"
+   ],
+   "armor_durability/elytra": [
+    6.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.6,
+    "VALUE"
+   ],
+   "durability": [
+    0.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    3.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    2.0,
+    "VALUE"
+   ],
+   "rarity": [
+    5.0,
+    "VALUE"
+   ]
+  }
+ },
+ "driftwood": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "dropbear_claw": {
+  "silentgear:main": {
+   "projectile_accuracy": [
+    1.0,
+    "VALUE"
+   ],
+   "projectile_speed": [
+    0.5,
+    "VALUE"
+   ],
+   "ranged_damage": [
+    2.5,
+    "VALUE"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "attack_speed/dagger": [
+    0.1,
+    "ADD"
+   ],
+   "attack_speed/knife": [
+    0.1,
+    "ADD"
+   ],
+   "durability": [
+    356.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    1.0,
+    "ADD"
+   ],
+   "ranged_damage": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "dying_ember": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    100.0,
+    "ADD"
+   ]
+  }
+ },
+ "earth_essence": {},
+ "earthen_spirit": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "echo_shard": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "ranged_damage": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "edelwood": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "elastic_tendon": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    -0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "ranged_damage": [
+    0.3,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "elder_eye": {},
+ "elderscale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "eldritch_spirit": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "elite_photovoltaic_cell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    1.2,
+    "ADD"
+   ],
+   "durability": [
+    160.0,
+    "ADD"
+   ]
+  }
+ },
+ "elokosa_paw": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.8,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "ember_crystal": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    90.0,
+    "ADD"
+   ]
+  }
+ },
+ "ember_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "emperor_scorpion_stinger": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "emperors_cloth": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    2.0,
+    "ADD"
+   ]
+  }
+ },
+ "emu_feather": {},
+ "enchanted_fabric": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    3.0,
+    "ADD"
+   ]
+  }
+ },
+ "enchanted_soul": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "enchanted_string": {
+  "silentgear:binding": {
+   "magic_armor": [
+    1.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "ender_dragon_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.35,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
+ "ender_dragonbone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "ender_pearl": {
+  "silentgear:main": {
+   "armor": [
+    18.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    3.0,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    7.0,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    3.0,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    5.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    15.0,
+    "VALUE"
+   ],
+   "armor_toughness": [
+    2.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    1.2,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    10.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    8.0,
+    "VALUE"
+   ],
+   "projectile_accuracy": [
+    0.6,
+    "VALUE"
+   ],
+   "projectile_speed": [
+    1.5,
+    "VALUE"
+   ],
+   "rarity": [
+    10.0,
+    "VALUE"
+   ]
+  }
+ },
+ "endest_pearl": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    340.0,
+    "ADD"
+   ]
+  }
+ },
+ "energized_core": {},
+ "esoteric_spool": {
+  "silentgear:binding": {
+   "magic_armor": [
+    2.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "essence_of_the_bees": {},
+ "essence_of_the_storm": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.35,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
+ "ethereal_spirit": {},
+ "exanimate_essence": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    90.0,
+    "ADD"
+   ]
+  }
+ },
+ "eye_of_the_storm": {},
+ "farseer_arm": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "ranged_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "repair_efficiency": [
+    -0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "fiery_blood": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.5,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "fiery_tears": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "final_star_shard": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "fire_dragon_heart": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "fire_dragonscale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "fire_essence": {},
+ "fireproof_scalemail": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "fish_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "fish_bones": {
+  "silentgear:rod": {
+   "attack_damage": [
+    -0.75,
+    "MULTIPLY_TOTAL"
+   ],
+   "attack_speed": [
+    0.5,
+    "ADD"
+   ],
+   "attack_speed/axe": [
+    0.0,
+    "ADD"
+   ],
+   "attack_speed/dagger": [
+    1.0,
+    "ADD"
+   ],
+   "attack_speed/knife": [
+    1.0,
+    "ADD"
+   ],
+   "draw_speed": [
+    0.5,
+    "ADD"
+   ],
+   "durability": [
+    100.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "ranged_damage": [
+    -0.75,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "fishing_line": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "fission_heart": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "fluix_pearl": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "flux_dust": {
+  "silentgear:tip": {
+   "attack_damage": [
+    0.8,
+    "ADD"
+   ],
+   "durability": [
+    90.0,
+    "ADD"
+   ]
+  }
+ },
+ "frost_pearl": {},
+ "froststalker_horn": {
+  "silentgear:main": {
+   "projectile_accuracy": [
+    1.0,
+    "VALUE"
+   ],
+   "projectile_speed": [
+    0.8,
+    "VALUE"
+   ],
+   "ranged_damage": [
+    1.0,
+    "VALUE"
+   ]
+  },
+  "silentgear:tip": {
+   "armor": [
+    1.0,
+    "ADD"
+   ],
+   "armor_toughness": [
+    0.5,
+    "ADD"
+   ],
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "attack_speed/spear": [
+    0.1,
+    "ADD"
+   ],
+   "durability": [
+    -156.0,
+    "ADD"
+   ],
+   "ranged_damage": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "frozen_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "furious_pearl": {},
+ "fused_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "gadfly_eye": {},
+ "gaia_spirit": {
+  "silentgear:tip": {
+   "attack_damage": [
+    3.0,
+    "ADD"
+   ],
+   "durability": [
+    180.0,
+    "ADD"
+   ]
+  }
+ },
+ "gazelle_horn": {
+  "silentgear:main": {
+   "projectile_accuracy": [
+    0.5,
+    "VALUE"
+   ],
+   "projectile_speed": [
+    1.0,
+    "VALUE"
+   ],
+   "ranged_damage": [
+    2.0,
+    "VALUE"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "attack_speed/spear": [
+    0.1,
+    "ADD"
+   ],
+   "durability": [
+    156.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    2.4,
+    "ADD"
+   ],
+   "ranged_damage": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "gelum_gem": {},
+ "gem_dust": {},
+ "glass_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "glistering_honey_crystal": {},
+ "glowstone_hook": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "glutton_fish_eye": {},
+ "godforged_pearl": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    550.0,
+    "ADD"
+   ]
+  }
+ },
+ "gold_hook": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "golden_line": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "golden_string": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "goo": {
+  "silentgear:lining": {
+   "armor_toughness": [
+    0.5,
+    "ADD"
+   ]
+  }
+ },
+ "great_naga_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.5,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "gronckle_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "guster_eye": {},
+ "hardened_blood_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "heart_of_the_deep": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
+ "heart_of_the_sea": {
+  "silentgear:setting": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ]
+  }
+ },
+ "heavy_hook": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "hemolymph_sac": {
+  "silentgear:coating": {
+   "armor_durability": [
+    -5.0,
+    "ADD"
+   ],
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    -10.0,
+    "ADD"
+   ]
+  }
+ },
+ "hemp_fabric": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.1,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "hemp_fiber": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "hercules_horn": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    150.0,
+    "ADD"
+   ]
+  }
+ },
+ "hideous_zippleback_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "hippogryph_talon": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "hobgobbler_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    8.0,
+    "ADD"
+   ]
+  }
+ },
+ "hogskin": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "honey_crystal": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    8.0,
+    "ADD"
+   ]
+  }
+ },
+ "hound_leader_fang": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "hydra_fang": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "hydra_heart": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
+ "ice_crystal": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    320.0,
+    "ADD"
+   ]
+  }
+ },
+ "ice_dragon_heart": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "ice_dragonscale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "ichor": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "ichor_cloth": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.3,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.25,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    6.0,
+    "ADD"
+   ]
+  }
+ },
+ "ichorcloth_rod": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.35,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "icy_fang": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    90.0,
+    "ADD"
+   ]
+  }
+ },
+ "ignis_gem": {},
+ "ignis_vis_crystal": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "ignitium": {
+  "silentgear:coating": {
+   "armor/boots": [
+    1.0,
+    "ADD"
+   ],
+   "armor/chestplate": [
+    2.0,
+    "ADD"
+   ],
+   "armor/helmet": [
+    1.0,
+    "ADD"
+   ],
+   "armor/leggings": [
+    1.0,
+    "ADD"
+   ],
+   "armor_durability": [
+    0.21621621622,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "attack_damage": [
+    0.6,
+    "MULTIPLY_TOTAL"
+   ],
+   "attack_speed": [
+    -0.5,
+    "ADD"
+   ],
+   "enchantment_value": [
+    5.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.125,
+    "MULTIPLY_TOTAL"
+   ],
+   "knockback_resistance": [
+    1.5,
+    "ADD"
+   ],
+   "magic_damage": [
+    0.6,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "imbued_bones": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "infernal_ember": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "infernal_spirit": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "infinity_catalyst": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    5.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "inflictor_gem": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.5,
+    "ADD"
+   ],
+   "rarity": [
+    18.0,
+    "ADD"
+   ]
+  }
+ },
+ "infused_alloy": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    8.0,
+    "ADD"
+   ]
+  }
+ },
+ "insect_chitin": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "inspired_void_core": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
+ "iron_hook": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "iron_line": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "kangaroo_hide": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "karkinos_claw": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "koboleton_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "komodo_spit": {},
+ "kraken_tooth": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    160.0,
+    "ADD"
+   ]
+  }
+ },
+ "krampus_horn": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "lacrima": {},
+ "large_nautilus_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
+ "lava_crab_claw": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    80.0,
+    "ADD"
+   ]
+  }
+ },
+ "lava_power_cell": {},
+ "lesser_soul_gem": {},
+ "lifestealer_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "lightning_dragon_heart": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "lightning_dragonscale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "lionfish_spike": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    60.0,
+    "ADD"
+   ]
+  }
+ },
+ "livingwood_twig": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "lizzy_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ]
+  }
+ },
+ "lost_tentacle": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "ranged_damage": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    -0.15,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "lucid_eye": {},
+ "lucid_pearl": {},
+ "luminous_jelly": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "lumisene": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "magebloom_fiber": {
+  "silentgear:binding": {
+   "armor_durability": [
+    0.04,
+    "MULTIPLY_BASE"
+   ],
+   "enchantment_value": [
+    8.0,
+    "ADD"
+   ],
+   "magic_armor": [
+    3.5,
+    "ADD"
+   ],
+   "rarity": [
+    4.0,
+    "ADD"
+   ]
+  },
+  "silentgear:cord": {
+   "durability": [
+    0.04,
+    "MULTIPLY_BASE"
+   ],
+   "enchantment_value": [
+    8.0,
+    "ADD"
+   ],
+   "ranged_damage": [
+    0.05,
+    "MULTIPLY_BASE"
+   ],
+   "rarity": [
+    4.0,
+    "ADD"
+   ]
+  },
+  "silentgear:grip": {
+   "enchantment_value": [
+    8.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.25,
+    "MULTIPLY_BASE"
+   ],
+   "rarity": [
+    4.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "armor_durability": [
+    0.02,
+    "MULTIPLY_BASE"
+   ],
+   "enchantment_value": [
+    8.0,
+    "ADD"
+   ],
+   "magic_armor": [
+    4.0,
+    "ADD"
+   ]
+  },
+  "silentgear:main": {
+   "armor": [
+    11.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    1.0,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    5.0,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    2.0,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    3.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    25.0,
+    "VALUE"
+   ],
+   "armor_durability/elytra": [
+    16.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    1.0,
+    "VALUE"
+   ],
+   "durability": [
+    0.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    25.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    16.0,
+    "VALUE"
+   ],
+   "rarity": [
+    20.0,
+    "VALUE"
+   ]
+  }
+ },
+ "magic_cloth": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    3.0,
+    "ADD"
+   ]
+  }
+ },
+ "magma_cream": {
+  "silentgear:coating": {
+   "armor_toughness": [
+    0.5,
+    "ADD"
+   ],
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "mana_pearl": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "mana_string": {
+  "silentgear:binding": {
+   "magic_armor": [
+    1.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "manaweave_cloth": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    3.0,
+    "ADD"
+   ]
+  }
+ },
+ "manipulation_essence": {},
+ "manticore_wing": {},
+ "mantis_claw": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    100.0,
+    "ADD"
+   ]
+  }
+ },
+ "maze_slime": {
+  "silentgear:lining": {
+   "armor_toughness": [
+    0.5,
+    "ADD"
+   ]
+  }
+ },
+ "mermaids_gem": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "mimicream": {
+  "silentgear:coating": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "magic_damage": [
+    3.2,
+    "ADD"
+   ],
+   "ranged_damage": [
+    2.2,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    -0.15,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "minotaur_horn": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "mithminite_fabric": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.3,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.25,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    6.0,
+    "ADD"
+   ]
+  }
+ },
+ "mithminite_handle": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.4,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "mithril_weave": {
+  "silentgear:binding": {
+   "magic_armor": [
+    3.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.25,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "monarch_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "monster_skin": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    1.0,
+    "ADD"
+   ]
+  }
+ },
+ "monsterous_horn": {
+  "silentgear:coating": {
+   "armor_toughness/helmet": [
+    1.0,
+    "ADD"
+   ]
+  }
+ },
+ "monstrous_nightmare_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.5,
+    "ADD"
+   ],
+   "rarity": [
+    18.0,
+    "ADD"
+   ]
+  }
+ },
+ "moon_stone": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "moose_antler": {
+  "silentgear:main": {
+   "armor": [
+    12.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    2,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    5,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    2,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    3,
+    "VALUE"
+   ],
+   "armor_durability": [
+    19.0,
+    "VALUE"
+   ],
+   "armor_toughness": [
+    2.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.7,
+    "VALUE"
+   ],
+   "durability": [
+    0.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    10.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    6.0,
+    "VALUE"
+   ],
+   "rarity": [
+    15.0,
+    "VALUE"
+   ]
+  }
+ },
+ "moss_paste": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "naga_fang": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    100.0,
+    "ADD"
+   ]
+  }
+ },
+ "nautilus_shell": {
+  "silentgear:main": {
+   "armor": [
+    20.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    3.0,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    8.0,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    3.0,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    6.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    16.0,
+    "VALUE"
+   ],
+   "armor_toughness": [
+    2.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    1.5,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    5.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    8.0,
+    "VALUE"
+   ],
+   "rarity": [
+    20.0,
+    "VALUE"
+   ]
+  }
+ },
+ "nether_star": {
+  "silentgear:tip": {
+   "attack_damage": [
+    4.0,
+    "ADD"
+   ],
+   "durability": [
+    -400.0,
+    "ADD"
+   ],
+   "ranged_damage": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    -0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "nether_star_hook": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "netherite_rod": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.35,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "night_fury_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.5,
+    "ADD"
+   ],
+   "rarity": [
+    18.0,
+    "ADD"
+   ]
+  }
+ },
+ "nightmare_claw": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "nightmare_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "nyxite_spike": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "obsidian_hook": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "old_cloth": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "ordo_vis_crystal": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "overcharged_crystal": {},
+ "perditio_vis_crystal": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "permafrost_shard": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "pewter_inlay": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ]
+  }
+ },
+ "phantom_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "phantom_powder": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "photovoltaic_cell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    0.8,
+    "ADD"
+   ],
+   "durability": [
+    100.0,
+    "ADD"
+   ]
+  }
+ },
+ "phylactery_shard": {},
+ "piglich_heart": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
+ "pixie_dust": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "pixie_wings": {},
+ "plague_pearl": {},
+ "plastic": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "poison_sac": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "primordial_scute": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
+ "prismarine_rod": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "quartz_fiber": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "quartz_hook": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "racoon_tail": {},
+ "ravager_hide": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "raven_feather": {},
+ "red_string": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "red_thread": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "redstone_hook": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "reinforced_alloy": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "reinforced_echo_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    160.0,
+    "ADD"
+   ]
+  }
+ },
+ "resin": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "resin_brick": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ]
+  }
+ },
+ "resonance_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "resonarium": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "resplendent_feather": {},
+ "roadrunner_feather": {},
+ "rocky_shell": {
+  "silentgear:main": {
+   "armor": [
+    19.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    3.0,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    7.0,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    3.0,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    6.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    20.0,
+    "VALUE"
+   ],
+   "armor_toughness": [
+    2.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.6,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    0.0,
+    "VALUE"
+   ],
+   "knockback_resistance": [
+    2.0,
+    "ADD"
+   ],
+   "magic_armor": [
+    4.0,
+    "VALUE"
+   ],
+   "rarity": [
+    10.0,
+    "VALUE"
+   ],
+   "repair_value": [
+    0.0,
+    "VALUE"
+   ]
+  },
+  "silentgear:rod": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    -0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "rope": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "rose_quartz": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "rotten_flesh": {
+  "silentgear:grip": {
+   "durability": [
+    -150.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    -0.15,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    1.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    -0.15,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:main": {
+   "armor": [
+    4.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    1.0,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    2.0,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    1.0,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    2.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    4.0,
+    "VALUE"
+   ],
+   "armor_durability/elytra": [
+    4.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.4,
+    "VALUE"
+   ],
+   "durability": [
+    0.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    1.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    2.0,
+    "VALUE"
+   ],
+   "rarity": [
+    5.0,
+    "VALUE"
+   ],
+   "repair_value": [
+    0.1,
+    "VALUE"
+   ]
+  }
+ },
+ "sacred_spirit": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "sculk_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "sculk_jaw": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    100.0,
+    "ADD"
+   ]
+  }
+ },
+ "sea_serpent_fang": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    110.0,
+    "ADD"
+   ]
+  }
+ },
+ "sea_serpent_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "sea_urchin_spine": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "seed_of_chaos": {},
+ "serpent_tooth": {
+  "silentgear:main": {
+   "projectile_accuracy": [
+    1.2,
+    "VALUE"
+   ],
+   "projectile_speed": [
+    1.0,
+    "VALUE"
+   ],
+   "ranged_damage": [
+    1.6,
+    "VALUE"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    256.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    1.2,
+    "ADD"
+   ],
+   "ranged_damage": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ]
+  }
+ },
+ "serrated_shark_tooth": {
+  "silentgear:main": {
+   "projectile_accuracy": [
+    1.0,
+    "VALUE"
+   ],
+   "projectile_speed": [
+    1.1,
+    "VALUE"
+   ],
+   "ranged_damage": [
+    2.0,
+    "VALUE"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    56.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    2.3,
+    "ADD"
+   ],
+   "ranged_damage": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "shark_tooth": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    50.0,
+    "ADD"
+   ]
+  }
+ },
+ "shed_snake_skin": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "shimmerstone_gem": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "shiny_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ]
+  }
+ },
+ "silk": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "siren_tear": {},
+ "skrill_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.5,
+    "ADD"
+   ],
+   "rarity": [
+    18.0,
+    "ADD"
+   ]
+  }
+ },
+ "smokey_quartz": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "snail_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ]
+  }
+ },
+ "soul_bead": {},
+ "soul_crystal": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    140.0,
+    "ADD"
+   ]
+  }
+ },
+ "soul_heart": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "soulscale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "soulwoven_silk": {
+  "silentgear:binding": {
+   "magic_armor": [
+    2.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "speed_stinger_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "spell_cloth": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "spider_mandible": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "spiked_scute": {
+  "silentgear:main": {
+   "armor": [
+    15.0,
+    "VALUE"
+   ],
+   "armor/boots": [
+    3,
+    "VALUE"
+   ],
+   "armor/chestplate": [
+    5,
+    "VALUE"
+   ],
+   "armor/helmet": [
+    3,
+    "VALUE"
+   ],
+   "armor/leggings": [
+    4,
+    "VALUE"
+   ],
+   "armor_durability": [
+    35.0,
+    "VALUE"
+   ],
+   "armor_toughness": [
+    4.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.5,
+    "VALUE"
+   ],
+   "durability": [
+    0.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    9.0,
+    "VALUE"
+   ],
+   "knockback_resistance": [
+    2.0,
+    "ADD"
+   ],
+   "magic_armor": [
+    4.0,
+    "VALUE"
+   ],
+   "rarity": [
+    20.0,
+    "VALUE"
+   ]
+  }
+ },
+ "spiked_turtle_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "spikey_claws": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "spiny_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "star_fragment": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "steel_chainmail": {
+  "silentgear:lining": {
+   "armor_durability": [
+    5.0,
+    "ADD"
+   ],
+   "armor_toughness": [
+    0.5,
+    "ADD"
+   ]
+  }
+ },
+ "storm_stone": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "straddlite": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.08,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "enchantment_value": [
+    5.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.08,
+    "MULTIPLY_TOTAL"
+   ],
+   "knockback_resistance": [
+    0.5,
+    "ADD"
+   ],
+   "magic_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "ranged_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "straw": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "stymphalian_feather": {},
+ "sun_crystal": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "supplementaries_flax": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "taint_fibre": {
+  "silentgear:binding": {
+   "magic_armor": [
+    1.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "tanned_leather": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "tarantula_hawk_wing": {
+  "silentgear:main": {
+   "armor": [
+    4.0,
+    "VALUE"
+   ],
+   "armor_durability": [
+    10.0,
+    "VALUE"
+   ],
+   "armor_durability/elytra": [
+    30.0,
+    "VALUE"
+   ],
+   "charging_value": [
+    0.5,
+    "VALUE"
+   ],
+   "durability": [
+    0.0,
+    "VALUE"
+   ],
+   "enchantment_value": [
+    3.0,
+    "VALUE"
+   ],
+   "magic_armor": [
+    1.0,
+    "VALUE"
+   ],
+   "rarity": [
+    15.0,
+    "VALUE"
+   ]
+  }
+ },
+ "tattered_cloth": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "teleportation_core": {},
+ "termite_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "terra_vis_crystal": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "terrible_terror_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    8.0,
+    "ADD"
+   ]
+  }
+ },
+ "thaumic_fabric": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.1,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    2.0,
+    "ADD"
+   ]
+  }
+ },
+ "thrasher_tooth": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    60.0,
+    "ADD"
+   ]
+  }
+ },
+ "tigers_eye": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "timeworn_fabric": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    2.0,
+    "ADD"
+   ]
+  }
+ },
+ "treated_leather": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    1.0,
+    "ADD"
+   ]
+  }
+ },
+ "treated_wood": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "troll_leather": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "troll_tusk": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "twilight_crystal": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "twisting_vines": {
+  "silentgear:binding": {
+   "ranged_damage": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.025,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "twistytwig": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "typhonite_spike": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "umbral_spirit": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "utheric_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "vengeance_essence": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "vitium_vis_crystal": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "void_core": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "void_jaw": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
+ "void_worm": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.7,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    8.0,
+    "ADD"
+   ],
+   "attack_speed": [
+    -0.2,
+    "ADD"
+   ],
+   "knockback_resistance": [
+    2.0,
+    "ADD"
+   ],
+   "magic_damage": [
+    3.0,
+    "ADD"
+   ],
+   "ranged_damage": [
+    3.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ],
+   "repair_efficiency": [
+    -0.5,
+    "ADD"
+   ]
+  },
+  "silentgear:rod": {
+   "attack_damage": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "rarity": [
+    50.0,
+    "ADD"
+   ]
+  }
+ },
+ "void_worm_beak": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    550.0,
+    "ADD"
+   ]
+  }
+ },
+ "void_worm_eye": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "warden_carapace": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.35,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.5,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
+ "warden_tendril": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.25,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "water_essence": {},
+ "weeping_vines": {
+  "silentgear:binding": {
+   "ranged_damage": [
+    0.2,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.02,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "werewolf_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "werewolf_fur": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "whale_tooth": {
+  "silentgear:main": {
+   "projectile_accuracy": [
+    0.5,
+    "VALUE"
+   ],
+   "projectile_speed": [
+    0.2,
+    "VALUE"
+   ],
+   "ranged_damage": [
+    2.0,
+    "VALUE"
+   ]
+  },
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    256.0,
+    "ADD"
+   ],
+   "ranged_damage": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    20.0,
+    "ADD"
+   ]
+  }
+ },
+ "whispering_death_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "whole_tarantula_hawk_wing": {},
+ "wicked_spirit": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.5,
+    "ADD"
+   ],
+   "rarity": [
+    12.0,
+    "ADD"
+   ]
+  }
+ },
+ "wicked_weave": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    1.0,
+    "ADD"
+   ]
+  }
+ },
+ "wild_vines": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "wilden_horn": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    80.0,
+    "ADD"
+   ]
+  }
+ },
+ "wilden_wing": {},
+ "witchcraft_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "witherbone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "withered_heart": {},
+ "withering_soul": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "witherite": {
+  "silentgear:coating": {
+   "armor/boots": [
+    1.0,
+    "ADD"
+   ],
+   "armor/chestplate": [
+    2.0,
+    "ADD"
+   ],
+   "armor/helmet": [
+    1.0,
+    "ADD"
+   ],
+   "armor/leggings": [
+    1.0,
+    "ADD"
+   ],
+   "armor_durability": [
+    0.21621621622,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    3.0,
+    "ADD"
+   ],
+   "attack_damage": [
+    0.6,
+    "MULTIPLY_TOTAL"
+   ],
+   "attack_speed": [
+    -0.5,
+    "ADD"
+   ],
+   "enchantment_value": [
+    5.0,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.125,
+    "MULTIPLY_TOTAL"
+   ],
+   "knockback_resistance": [
+    1.5,
+    "ADD"
+   ],
+   "magic_damage": [
+    0.6,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "worm_tooth": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
+ "wraith_heart": {},
+ "xpetrified_orb": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "zeith_fur": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    2.0,
+    "ADD"
+   ]
+  }
+ },
+ "zombie_heart": {}
+}

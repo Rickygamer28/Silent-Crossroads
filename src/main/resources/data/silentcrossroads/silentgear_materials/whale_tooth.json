@@ -49,7 +49,7 @@
       },
       "ranged_damage": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 1.2
       },
       "rarity": {
         "operation": "ADD",

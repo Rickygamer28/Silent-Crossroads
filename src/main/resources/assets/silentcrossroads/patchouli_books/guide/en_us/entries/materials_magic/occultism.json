@@ -1,0 +1,34 @@
+{
+  "name": "Occultism",
+  "icon": "occultism:textures/item/spirit_attuned_gem.png",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 175,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Occultism: Awakened Feather, Iesnium and Spirit Attuned Gem.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/awakened_feather",
+      "title": "Awakened Feather",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_awakened_feather"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/iesnium",
+      "title": "Iesnium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1898 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Void Ward I, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): rare ore in the Nether.$(br)$(metal)$(l)Full set:$() Ender II.",
+      "flag": "silentcrossroads_tag_c_ingots_iesnium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/spirit_attuned_gem",
+      "title": "Spirit Attuned Gem",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1661 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Lucky II, Holy II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_gems_spirit_attuned_gem"
+    }
+  ],
+  "flag": "mod:occultism"
+}

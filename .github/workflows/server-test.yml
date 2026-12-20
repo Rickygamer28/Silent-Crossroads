@@ -13,16 +13,16 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        setup: [silentgear-only, with-metalworks, with-ars-nouveau, with-epic-knights]
+        setup: [silentgear-only, with-metalworks, with-ars-nouveau, with-epic-knights, with-tech, with-magic, with-adventure]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 21
 
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v5
         with:
           gradle-version: '8.14.3'
 
@@ -58,15 +58,47 @@ jobs:
             modrinth epic-knights-shields-armor-and-weapons ""
             modrinth architectury-api ""
             modrinth cloth-config ""
-            get the-twilight-forest 227639 6472889   # 4.7.3196 for 1.21.1
+            get the-twilight-forest 227639 7797302   # 4.8.3345 for 1.21.1 (as in the test pack)
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
             get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
+          fi
+          if [ "${{ matrix.setup }}" = "with-tech" ]; then
+            # the most used tech mods: Kinetic Brass (Create + Mekanism), Certus Electrum (AE2 + Immersive
+            # Engineering), Luminous Fluix (Mekanism + AE2) and Quartzsteel (Create + AE2) register, melt and cast
+            get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
+            get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
+            modrinth create "6.0"
+            modrinth mekanism "10.7"
+            modrinth ae2 "19.2"
+            modrinth guideme ""
+            modrinth immersiveengineering ""
+          fi
+          if [ "${{ matrix.setup }}" = "with-magic" ]; then
+            # magic mods with a little tech: Arcanist's Steel (Ars Nouveau + Botania), Runic Elementium (Iron's
+            # Spellbooks + Botania), Elven Fluix (Botania + AE2), Terran Bulwark (Botania + Mekanism + Immersive
+            # Engineering), Certus Electrum, Luminous Fluix, and Radiant Nitro if Powah is on Modrinth
+            get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
+            get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
+            get botania-revived 1725641 10398469   # Botania Revived 3.0.8 (as in the test pack; Botania is not on Modrinth for 1.21.1)
+            python3 .github/scripts/modrinth.py server/mods patchouli ars-nouveau@5.14.0 irons-spells-n-spellbooks \
+              ae2@19.2 mekanism@10.7 immersiveengineering ?powah
+          fi
+          if [ "${{ matrix.setup }}" = "with-adventure" ]; then
+            # adventure mods: Sylvan Zanite and Skyleaf Steel (Twilight Forest + Aether), Knightly Mithril (Twilight
+            # Forest + Iron's Spellbooks), Skyborne Mithril (Aether + Iron's Spellbooks), Skyborn Manasteel (Aether +
+            # Botania), Elvenguard Steel (Botania + Twilight Forest), Bastion Knightmetal (Twilight Forest +
+            # Mekanism), Runic Elementium
+            get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
+            get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
+            get the-twilight-forest 227639 7797302   # 4.8.3345 for 1.21.1 (as in the test pack)
+            get botania-revived 1725641 10398469   # Botania Revived 3.0.8
+            python3 .github/scripts/modrinth.py server/mods patchouli aether irons-spells-n-spellbooks mekanism@10.7
           fi
           if [ "${{ matrix.setup }}" = "with-metalworks" ]; then
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
             get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
             # add-ons whose parts get Silent Crossroads casts
-            get reveriegear 1541739 10104287
+            get reveriegear 1541739 10326971   # 1.3.5
             get shuriken 1565789 9930250
           fi
           cp build/libs/silentcrossroads-*.jar server/mods/
@@ -77,6 +109,10 @@ jobs:
         working-directory: server
         run: |
           echo "eula=true" > eula.txt
+          # a datapack with one Gear Forge alloy recipe, for the progress check (ProgressCheck.java)
+          mkdir -p world/datapacks/sc_test/data/sc_test/recipe
+          echo '{"pack": {"pack_format": 48, "description": "Silent Crossroads test: a datapack Gear Forge alloy"}}' > world/datapacks/sc_test/pack.mcmeta
+          echo '{"type": "silentcrossroads:gear_forge_alloy", "inputs": ["c:molten_copper", "c:molten_iron"], "output": "minecraft:lava", "ingot": "minecraft:copper_ingot"}' > world/datapacks/sc_test/data/sc_test/recipe/test_alloy.json
           printf "\n-Dsilentcrossroads.selftest=true\n" >> user_jvm_args.txt   # on its own line, not after a comment
           printf "online-mode=false\nlevel-type=minecraft\\:flat\nspawn-protection=0\n" > server.properties
           # "stop" is queued on the console and runs as soon as the server is up
@@ -120,18 +156,34 @@ jobs:
           print(f"Bonus check passed: {bonus_ok}")
           craft_ok = any("[crafting check] passed" in l for l in log)
           print(f"Crafting check passed: {craft_ok}")
+          progress_ok = any("[progress check] passed" in l for l in log)
+          print(f"Progress check passed: {progress_ok}")
+          for l in log:
+              if "[progress check]" in l:
+                  print(l[:300])
           for l in log:
               if "[epic knights check]" in l:
                   print(l[:300])
           ek_ok = "${{ matrix.setup }}" != "with-epic-knights" or any("[epic knights check] passed" in l for l in log)
+          # with mod sets that make alloys, those alloys must register and every one must cast (CastingCheck)
+          need = {"with-tech": 4, "with-magic": 6, "with-adventure": 8}.get("${{ matrix.setup }}", 0)
+          tech_ok = True
+          if need:
+              reg = [l for l in log if "alloys have all their mods installed" in l]
+              cast = [l for l in log if "[casting check]" in l and "cast correctly" in l]
+              print(reg[-1][:200] if reg else "no alloy registration line")
+              print(cast[-1][:200] if cast else "no casting line")
+              m = re.search(r"(\d+) of (\d+) Crossroads alloys cast correctly", cast[-1]) if cast else None
+              tech_ok = bool(m) and int(m.group(1)) == int(m.group(2)) >= need
+              print(f"Alloys cast (at least {need}): {tech_ok}")
           print(f"Epic Knights check passed: {ek_ok}")
-          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok:
+          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok or not progress_ok or not tech_ok:
               sys.exit(1)
           EOF
 
       - name: Upload logs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: server-logs-${{ matrix.setup }}
           path: |

@@ -20,6 +20,7 @@ import net.silentchaos512.gear.api.item.GearItem;
 import net.silentchaos512.gear.api.item.GearType;
 import net.silentchaos512.gear.api.part.PartType;
 import net.silentchaos512.gear.client.renderer.GearItemRenderer;
+import net.silentchaos512.gear.client.renderer.GearRangedItemRenderer;
 import net.silentchaos512.gear.client.util.GearColorUtils;
 import net.silentchaos512.gear.core.component.GearConstructionData;
 import net.silentchaos512.gear.gear.material.MaterialInstance;
@@ -28,6 +29,7 @@ import net.silentchaos512.gear.setup.SgRegistries;
 import net.silentchaos512.gear.setup.gear.GearTypes;
 import net.silentchaos512.gear.setup.gear.PartTypes;
 import net.silentchaos512.gear.util.GearData;
+import net.silentchaos512.gear.util.GearHelper;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -36,22 +38,29 @@ import java.util.Map;
 import java.util.function.Function;
 
 /**
- * Draws Silent Gear gear with Crossroads gear shading, in place of Silent Gear's own GearItemRenderer drawing (tools,
- * armor icons, curios; called from GearItemRendererMixin). Each part layer Silent Gear would draw as one grey texture
- * tinted with one colour is drawn instead as its bands ({@link GearBandSource}), each tinted with the colour from
- * {@link GearShading} for that band's shade and place along the part, from the colours of the part's materials
- * ({@link MaterialPalettes}). A sword, pickaxe, axe, shovel or hoe takes vanilla's shape (when the option is on): its
- * main part is vanilla's head, its rod vanilla's handle; a tip colours the far end of the head, a grip the lower half of
- * the handle and a binding the upper half. Anything it can't draw is left to Silent Gear: everything is worked out
- * before anything is drawn, so a failure falls back cleanly.
+ * Draws Silent Gear gear with Crossroads gear shading, in place of Silent Gear's own drawing: GearItemRenderer (tools,
+ * armor icons, curios, arrows, fishing rods) and GearRangedItemRenderer (bows, crossbows, slingshots), called from their
+ * mixins. Each part layer Silent Gear would draw as one grey texture tinted with one colour is drawn instead as its
+ * bands ({@link GearBandSource}), each tinted with the colour {@link GearShading} gives that band's shade and place along
+ * the part, from the part's materials ({@link MaterialPalettes}).
+ * <p>
+ * With vanilla shapes on, a sword, pickaxe, axe, shovel or hoe takes vanilla's head and handle (a tip colours the far
+ * end of the head, a grip the lower handle, a binding the upper handle), and the other tools' rods are drawn
+ * stick-style. Example gear (creative tab, JEI), which has no parts, is drawn with steel and oak.
+ * <p>
+ * Everything is worked out before anything is drawn, so whatever it can't do falls back to Silent Gear cleanly.
  */
 public final class CrossroadsGearRenderer {
     private CrossroadsGearRenderer() {}
 
     /** Head sections from this one up take the tip's colours (on vanilla-style tools with a tip). */
     private static final int TIP_FROM = GearShading.SEGMENTS - 2;
+    /** Colours for example gear (no parts): a steel head, an oak handle, a white string, a teal gem. */
+    private static final int[] EX_HEAD = {0xD0D2D8}, EX_ROD = {0x896727}, EX_STRING = {0xEEEEEE}, EX_GEM = {0x3FD8C8};
     private static final Map<TextureAtlasSprite, List<BakedQuad>> QUADS = new HashMap<>();
     private static final Map<Key, int[]> COLOURS = new HashMap<>();
+    /** One array per paint colour (the colour cache keys on the array). */
+    private static final Map<Integer, int[]> PAINT = new java.util.concurrent.ConcurrentHashMap<>();
     private static boolean failed;
 
     private record Key(int[] bases, int[] alt, Object bands, boolean soft, int altFrom) {}
@@ -59,60 +68,168 @@ public final class CrossroadsGearRenderer {
     /** One sprite to draw with one colour; expand: grow the pose a hair after it, as Silent Gear does per layer. */
     private record Op(TextureAtlasSprite sprite, int colour, boolean expand) {}
 
+    /** The parts of Silent Gear's drawing this needs, from either of its renderers. */
+    private interface Sg {
+        List<ResourceLocation> locations(GearType type, PartInstance part, GearConstructionData construction);
+
+        void expand(ItemDisplayContext ctx, PoseStack pose);
+
+        void after(GearConstructionData construction, VertexConsumer vc, ItemStack stack, Function<ResourceLocation, TextureAtlasSprite> atlas,
+                   PoseStack pose, ItemDisplayContext ctx, int light, int overlay);
+
+        boolean ranged();
+    }
+
     public static void clear() {
         QUADS.clear();
         COLOURS.clear();
         failed = false;
     }
 
-    /** Draws the gear and returns true, or returns false (nothing drawn) to leave it to Silent Gear. */
+    // ------------------------------------------------------------------------------------------ entry points
+
+    /** Tools, armor icons, curios: draws the gear and returns true, or returns false (nothing drawn) for Silent Gear. */
     public static boolean render(GearItemRenderer sg, ItemStack stack, ItemDisplayContext ctx, PoseStack pose,
                                  MultiBufferSource buffer, int light, int overlay) {
-        if (failed || !ClientConfig.shadingOn() || GearBandSource.index().isEmpty()) return false;
+        return render(new Sg() {
+            @Override
+            public List<ResourceLocation> locations(GearType type, PartInstance part, GearConstructionData construction) {
+                return sg.getPartTextureLocations(type, part, construction);
+            }
+
+            @Override
+            public void expand(ItemDisplayContext c, PoseStack p) {
+                sg.expandIfNotGui(c, p);
+            }
+
+            @Override
+            public void after(GearConstructionData construction, VertexConsumer vc, ItemStack s, Function<ResourceLocation, TextureAtlasSprite> atlas,
+                              PoseStack p, ItemDisplayContext c, int l, int o) {
+                if (s.getItem() instanceof GearItem g && g.getGearType().matches(GearTypes.FISHING_ROD.get())) {
+                    sg.rodLineRendering(construction, vc, s, atlas, p, c, l, o);
+                }
+            }
+
+            @Override
+            public boolean ranged() {
+                return false;
+            }
+        }, stack, ctx, pose, buffer, light, overlay);
+    }
+
+    /** Bows, crossbows, slingshots. */
+    public static boolean renderRanged(GearRangedItemRenderer sg, ItemStack stack, ItemDisplayContext ctx, PoseStack pose,
+                                       MultiBufferSource buffer, int light, int overlay) {
+        return render(new Sg() {
+            @Override
+            public List<ResourceLocation> locations(GearType type, PartInstance part, GearConstructionData construction) {
+                return sg.getPartTextureLocations(type, part, construction);
+            }
+
+            @Override
+            public void expand(ItemDisplayContext c, PoseStack p) {
+                sg.expandIfNotGui(c, p);
+            }
+
+            @Override
+            public void after(GearConstructionData construction, VertexConsumer vc, ItemStack s, Function<ResourceLocation, TextureAtlasSprite> atlas,
+                              PoseStack p, ItemDisplayContext c, int l, int o) {
+                sg.crossbowProjectileRendering(vc, s, atlas, p, c, l, o);
+            }
+
+            @Override
+            public boolean ranged() {
+                return true;
+            }
+        }, stack, ctx, pose, buffer, light, overlay, sg.getPullState(stack));
+    }
+
+    private static boolean render(Sg sg, ItemStack stack, ItemDisplayContext ctx, PoseStack pose, MultiBufferSource buffer,
+                                  int light, int overlay) {
+        return render(sg, stack, ctx, pose, buffer, light, overlay, -1);
+    }
+
+    private static boolean render(Sg sg, ItemStack stack, ItemDisplayContext ctx, PoseStack pose, MultiBufferSource buffer,
+                                  int light, int overlay, int pull) {
+        if (failed || !ClientConfig.itemsOn() || GearBandSource.index().isEmpty()) return false;
         if (!(stack.getItem() instanceof GearItem item)) return false;
         List<Op> ops;
         try {
-            ops = plan(sg, stack, item.getGearType());
+            ops = plan(sg, stack, item.getGearType(), pull);
         } catch (Throwable t) {
             failed = true;
             SilentCrossroads.LOGGER.error("Silent Crossroads: gear shading failed, falling back to Silent Gear's drawing until the next resource reload", t);
             return false;
         }
         if (ops == null) return false;
+        Function<ResourceLocation, TextureAtlasSprite> atlas = Minecraft.getInstance().getTextureAtlas(InventoryMenu.BLOCK_ATLAS);
         pose.pushPose();
         VertexConsumer vc = buffer.getBuffer(RenderType.cutout());
         for (Op op : ops) {
             draw(op.sprite, op.colour, vc, pose, light, overlay);
-            if (op.expand) sg.expandIfNotGui(ctx, pose);
+            if (op.expand) sg.expand(ctx, pose);
         }
-        if (item.getGearType().matches(GearTypes.FISHING_ROD.get())) {
-            sg.rodLineRendering(GearData.getConstruction(stack), vc, stack, Minecraft.getInstance().getTextureAtlas(InventoryMenu.BLOCK_ATLAS),
-                    pose, ctx, light, overlay);
-        }
+        sg.after(GearData.getConstruction(stack), vc, stack, atlas, pose, ctx, light, overlay);
         pose.popPose();
         return true;
     }
 
     // ------------------------------------------------------------------------------------------ planning
 
-    private static List<Op> plan(GearItemRenderer sg, ItemStack stack, GearType type) {
+    private static List<Op> plan(Sg sg, ItemStack stack, GearType type, int pull) {
         Function<ResourceLocation, TextureAtlasSprite> atlas = Minecraft.getInstance().getTextureAtlas(InventoryMenu.BLOCK_ATLAS);
         Map<ResourceLocation, GearBandSource.BandSet> index = GearBandSource.index();
         GearConstructionData construction = GearData.getConstruction(stack);
-        // example gear (JEI, creative tab) has no main part or rod: Silent Gear draws plain ones; so do we
-        if (!GearData.hasPartOfType(stack, PartTypes.MAIN.get())) return null;
-        if (!type.isArmor() && !type.matches(GearTypes.CURIO.get()) && !GearData.hasPartOfType(stack, PartTypes.ROD.get())) return null;
-        if (type == GearTypes.ARROW.get() && !GearData.hasPartOfType(stack, PartTypes.FLETCHING.get())) return null;
-        if (type.matches(GearTypes.CURIO.get()) && !GearData.hasPartOfType(stack, PartTypes.SETTING.get())) return null;
+        String typeName = GearHelper.gearTypeName(type);
+        String suffix = pull >= 0 ? "_" + pull : "";
+        boolean vanillaShapes = ClientConfig.vanillaShapes();
+        // broken gear keeps Silent Gear's broken shapes (cracked head), shaded, so it still looks broken
+        String vanilla = vanillaShapes && !sg.ranged() && !GearHelper.isBroken(stack) ? vanillaTool(type) : null;
 
-        String vanilla = ClientConfig.vanillaShapes() ? vanillaTool(type) : null;
+        List<Op> ops = new ArrayList<>();
+        // example gear (creative tab, JEI) has no parts: draw the missing ones in example colours, as Silent Gear does
+        boolean needsRod = !type.isArmor() && !type.matches(GearTypes.CURIO.get());
+        if (!GearData.hasPartOfType(stack, PartTypes.MAIN.get())) {
+            if (vanilla != null) {
+                GearBandSource.BandSet head = index.get(GearBandSource.vanillaKey(vanilla, true));
+                if (head == null) return null;
+                addBands(ops, atlas, head, still(EX_HEAD), null, Integer.MAX_VALUE, false);
+            } else if (!addExample(ops, atlas, index, sgTexture(typeName, "main_generic_lc" + suffix), EX_HEAD, false)) {
+                return null;
+            }
+        }
+        if (needsRod && !GearData.hasPartOfType(stack, PartTypes.ROD.get())) {
+            if (vanilla != null) {
+                GearBandSource.BandSet handle = index.get(GearBandSource.vanillaKey(vanilla, false));
+                if (handle == null) return null;
+                addHandle(ops, atlas, handle, still(EX_ROD), null, null);
+            } else {
+                ResourceLocation rod = sgTexture(typeName, "rod_generic_lc" + suffix);
+                if (vanillaShapes && !sg.ranged() && index.containsKey(GearBandSource.stickKey(rod))) rod = GearBandSource.stickKey(rod);
+                if (!addExample(ops, atlas, index, rod, EX_ROD, true)) return null;
+            }
+        }
+        if (sg.ranged() && needsRod && !GearData.hasPartOfType(stack, PartTypes.CORD.get())
+                && !addExample(ops, atlas, index, sgTexture(typeName, "bowstring_string" + suffix), EX_STRING, true)) return null;
+        if (type == GearTypes.ARROW.get() && !GearData.hasPartOfType(stack, PartTypes.FLETCHING.get())
+                && !addExample(ops, atlas, index, sgTexture("arrow", "fletching_generic"), EX_STRING, true)) return null;
+        if (type.matches(GearTypes.CURIO.get()) && !GearData.hasPartOfType(stack, PartTypes.SETTING.get())
+                && !addExample(ops, atlas, index, sgTexture(typeName, "adornment_generic"), EX_GEM, false)) return null;
+
         PartInstance tip = vanilla != null ? construction.getPartOfType(PartTypes.TIP.get()) : null;
         PartInstance grip = vanilla != null ? construction.getPartOfType(PartTypes.GRIP.get()) : null;
         PartInstance binding = vanilla != null ? construction.getPartOfType(PartTypes.BINDING.get()) : null;
         PartInstance coating = construction.getPartOfType(PartTypes.COATING.get());
 
-        List<Op> ops = new ArrayList<>();
-        for (PartInstance part : construction.parts()) {
+        // Silent Gear draws a bow's string last (crossbows need it on top)
+        List<PartInstance> parts = new ArrayList<>();
+        for (PartInstance p : construction.parts()) {
+            if (sg.ranged() && p.getType() == PartTypes.CORD.get()) parts.add(p);
+            else parts.addFirst(p);
+        }
+        if (!sg.ranged()) parts = new ArrayList<>(construction.parts());
+
+        for (PartInstance part : parts) {
             PartType pt = part.getType();
             boolean soft = pt == PartTypes.ROD.get() || pt == PartTypes.GRIP.get() || pt == PartTypes.BINDING.get()
                     || pt == PartTypes.CORD.get() || pt == PartTypes.FLETCHING.get();
@@ -137,21 +254,44 @@ public final class CrossroadsGearRenderer {
                 }
             }
 
-            for (ResourceLocation loc : sg.getPartTextureLocations(type, part, construction)) {
+            for (ResourceLocation loc : sg.locations(type, part, construction)) {
                 String name = loc.getPath().substring(loc.getPath().lastIndexOf('/') + 1);
                 if (name.endsWith("highlight")) continue;         // the shading has its own highlights
-                GearBandSource.BandSet set = index.get(loc);
+                if (sg.ranged() && name.endsWith("arrow")) {       // the nocked arrow: Silent Gear draws it uncoloured
+                    ops.add(new Op(atlas.apply(loc.withSuffix(suffix)), 0xFFFFFFFF, true));
+                    continue;
+                }
+                ResourceLocation full = loc.withSuffix(suffix);
+                GearBandSource.BandSet set = null;
+                if (pt == PartTypes.ROD.get() && vanillaShapes && !sg.ranged()) set = index.get(GearBandSource.stickKey(full));
+                if (set == null) set = index.get(full);
                 if (set == null) {                                   // a texture without bands: Silent Gear's way
                     int colour = pt == PartTypes.MAIN.get() && coating != null
                             ? GearColorUtils.getBlendedColorForPartInGear(stack, PartTypes.COATING.get())
                             : GearColorUtils.getBlendedColorForPartInGear(stack, pt);
-                    ops.add(new Op(atlas.apply(loc), colour, true));
+                    ops.add(new Op(atlas.apply(full), colour, true));
                     continue;
                 }
                 addBands(ops, atlas, set, sample(colourFrom, type, pt), null, Integer.MAX_VALUE, soft);
             }
         }
         return ops;
+    }
+
+    private static ResourceLocation sgTexture(String typeName, String part) {
+        return ResourceLocation.fromNamespaceAndPath("silentgear", "item/" + typeName + "/" + part);
+    }
+
+    private static boolean addExample(List<Op> ops, Function<ResourceLocation, TextureAtlasSprite> atlas,
+                                      Map<ResourceLocation, GearBandSource.BandSet> index, ResourceLocation texture, int[] bases, boolean soft) {
+        GearBandSource.BandSet set = index.get(texture);
+        if (set == null) return false;
+        addBands(ops, atlas, set, still(bases), null, Integer.MAX_VALUE, soft);
+        return true;
+    }
+
+    private static MaterialPalettes.Sample still(int[] bases) {
+        return new MaterialPalettes.Sample(bases, bases, 0f);
     }
 
     private static String vanillaTool(GearType type) {
@@ -161,7 +301,14 @@ public final class CrossroadsGearRenderer {
     }
 
     /** The colours of a part's materials, in order (one material's colours, or several materials one after another). */
-    private static MaterialPalettes.Sample sample(PartInstance part, GearType type, PartType pt) {
+    static MaterialPalettes.Sample sample(PartInstance part, GearType type, PartType pt) {
+        // a part painted in the paint mixer: shaded in its paint colour
+        var paint = net.silentchaos512.gear.block.paintmixer.PaintUtils.getPaintColor(part.getItem());
+        if (paint.isPresent()) {
+            int c = paint.getAsInt() & 0xFFFFFF;
+            int[] one = PAINT.computeIfAbsent(c, k -> new int[]{k});
+            return new MaterialPalettes.Sample(one, one, 0f);
+        }
         List<MaterialInstance> mats = part.getMaterials();
         if (mats.isEmpty()) {
             int c = part.getColor(type, 0, 0) & 0xFFFFFF;
@@ -178,8 +325,8 @@ public final class CrossroadsGearRenderer {
         return Combined.of(distinct);
     }
 
-    private static void addBands(List<Op> ops, Function<ResourceLocation, TextureAtlasSprite> atlas, GearBandSource.BandSet set, MaterialPalettes.Sample s,
-                                 MaterialPalettes.Sample alt, int altFrom, boolean soft) {
+    private static void addBands(List<Op> ops, Function<ResourceLocation, TextureAtlasSprite> atlas, GearBandSource.BandSet set,
+                                 MaterialPalettes.Sample s, MaterialPalettes.Sample alt, int altFrom, boolean soft) {
         int[] now = colours(s.now(), alt != null ? alt.now() : null, set, soft, altFrom);
         int[] next = s.f() > 0 || (alt != null && alt.f() > 0)
                 ? colours(s.next(), alt != null ? alt.next() : null, set, soft, altFrom) : now;
@@ -191,8 +338,8 @@ public final class CrossroadsGearRenderer {
         }
     }
 
-    private static void addHandle(List<Op> ops, Function<ResourceLocation, TextureAtlasSprite> atlas, GearBandSource.BandSet set, MaterialPalettes.Sample rod,
-                                  MaterialPalettes.Sample grip, MaterialPalettes.Sample binding) {
+    private static void addHandle(List<Op> ops, Function<ResourceLocation, TextureAtlasSprite> atlas, GearBandSource.BandSet set,
+                                  MaterialPalettes.Sample rod, MaterialPalettes.Sample grip, MaterialPalettes.Sample binding) {
         int[] rodC = colours(rod.now(), null, set, true, Integer.MAX_VALUE);
         int[] gripC = grip != null ? colours(grip.now(), null, set, true, Integer.MAX_VALUE) : null;
         int[] bindC = binding != null ? colours(binding.now(), null, set, true, Integer.MAX_VALUE) : null;
@@ -205,7 +352,7 @@ public final class CrossroadsGearRenderer {
     }
 
     /** Each band's colour for these colours (cached per colour set and texture). Bands from altFrom on use alt. */
-    private static int[] colours(int[] bases, int[] alt, GearBandSource.BandSet set, boolean soft, int altFrom) {
+    static int[] colours(int[] bases, int[] alt, GearBandSource.BandSet set, boolean soft, int altFrom) {
         Key key = new Key(bases, alt, set, soft, altFrom);
         int[] c = COLOURS.get(key);
         if (c != null) return c;

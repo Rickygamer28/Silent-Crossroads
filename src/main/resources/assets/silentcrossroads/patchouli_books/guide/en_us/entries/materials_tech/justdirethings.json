@@ -1,0 +1,48 @@
+{
+  "name": "Just Dire Things",
+  "icon": "justdirethings:textures/item/blazegold_ingot.png",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 166,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Just Dire Things: Blazegold, Celestigem, Eclipse Alloy, Ferricore and Time Crystal.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/blazegold",
+      "title": "Blazegold",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1014 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Flame Ward I, Heat-Resistant I (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_blazegold"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/celestigem",
+      "title": "Celestigem",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1792 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Light II, Moonwalker II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted (takes time).",
+      "flag": "silentcrossroads_tag_c_gems_celestigem"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/eclipsealloy",
+      "title": "Eclipse Alloy",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3950 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Kitty Vision I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): crafted (takes time).$(br)$(metal)$(l)Full set:$() Nightstalker III.",
+      "flag": "silentcrossroads_tag_c_ingots_eclipsealloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ferricore",
+      "title": "Ferricore",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 634 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Sturdy I, Magnetic I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_ferricore"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/time_crystal",
+      "title": "Time Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 3924 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Time Warp I (head); Frenzy I, Swiftness I (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): crafted (takes time).$(br)$(metal)$(l)Full set:$() Chrono III.",
+      "flag": "silentcrossroads_tag_c_gems_time_crystal"
+    }
+  ],
+  "flag": "mod:justdirethings"
+}

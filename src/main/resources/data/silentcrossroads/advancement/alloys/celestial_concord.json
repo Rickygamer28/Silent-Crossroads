@@ -16,7 +16,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#c:gems/celestial_crystal"
+            "items": "#silentcrossroads:materials/celestial_crystal"
           }
         ]
       }

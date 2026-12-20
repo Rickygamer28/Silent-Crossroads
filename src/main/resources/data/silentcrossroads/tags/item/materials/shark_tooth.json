@@ -4,6 +4,10 @@
     {
       "id": "hybrid_aquatic:shark_tooth",
       "required": false
+    },
+    {
+      "id": "alexsmobs:shark_tooth",
+      "required": false
     }
   ]
 }

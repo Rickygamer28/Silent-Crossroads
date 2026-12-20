@@ -2,15 +2,23 @@
   "name": "ReverieGear Weapons",
   "icon": "minecraft:trident",
   "category": "silentcrossroads:addons",
-  "sortnum": 108,
+  "sortnum": 120,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "ReverieGear's weapons and armor are built on Silent Gear's own gear types, so every material and trait works on them.$(br2)$(l)Lunge Spear:$() hold use to charge, then release to dash forward and strike everything in front of you. A full charge goes further and hits harder."
+      "text": "ReverieGear's weapons and armor are built on Silent Gear's own gear types, so every material and trait works on them.$(br2)$(l)Lunge Spear:$() hold use to charge, then release to dash forward and strike everything in front of you."
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Gale Spinner:$() its whirl hits harder and every hit lands, instead of most being lost to the target's hurt cooldown.$(br2)$(l)Mode Pickaxe and Wide Excavator:$() each swing takes part of the time the extra blocks would take. Sneak to mine one block at full speed.$(br2)These are off when Reverie Gear Fixes is installed."
+      "text": "A full charge goes further and hits harder."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Gale Spinner:$() its whirl hits harder and every hit lands, instead of most being lost to the target's hurt cooldown.$(br2)$(l)Mode Pickaxe and Wide Excavator:$() each swing takes part of the time the extra blocks would take. Sneak to mine one block at full speed."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "These are off when Reverie Gear Fixes is installed."
     }
   ],
   "flag": "mod:reveriegear"

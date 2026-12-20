@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:awakened_red_matter_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sovereign_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:draconic_vibranium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:umbral_mithminite_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:chaotic_violet_matter_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:matrix_unobtainium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:umbral_eclipse_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:event_horizon_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:chaosforged_allthemodium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:neutronic_draconium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:eternium_ingot",
+      "required": false
+    }
+  ]
+}

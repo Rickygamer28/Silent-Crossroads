@@ -1,0 +1,27 @@
+{
+  "name": "Create",
+  "icon": "create:textures/item/andesite_alloy.png",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 143,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Create: Andesite Alloy and Rose Quartz.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/andesite_alloy",
+      "title": "Andesite Alloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 519 durability.$(br)$(metal)$(l)Traits:$() Wrench I, Malleable I, Crude II (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_andesite_alloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rose_quartz",
+      "title": "Rose Quartz",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II (coating); Lucky II, Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rose_quartz"
+    }
+  ],
+  "flag": "mod:create"
+}

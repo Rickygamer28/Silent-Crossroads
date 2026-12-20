@@ -1,0 +1,27 @@
+{
+  "name": "Farmer's Delight",
+  "icon": "minecraft:turtle_scute",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 155,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Farmer's Delight: Canvas and Straw.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/canvas",
+      "title": "Canvas",
+      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Straw.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_canvas"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/straw",
+      "title": "Straw",
+      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): grown on a farm.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_straw"
+    }
+  ],
+  "flag": "mod:farmersdelight"
+}

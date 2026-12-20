@@ -1662,7 +1662,7 @@
         {
           "detail": null,
           "ingot": false,
-          "texture": "thaumaturgetinker:items/ichorium"
+          "texture": "thaumaturge_tinkerer:items/ichor_ingot"
         }
       ],
       "rainbow_rim": []
@@ -2850,7 +2850,7 @@
         {
           "detail": null,
           "ingot": false,
-          "texture": "thaumaturgetinker:items/ichorium"
+          "texture": "thaumaturge_tinkerer:items/ichor_ingot"
         },
         {
           "detail": null,
@@ -3088,6 +3088,290 @@
           "detail": null,
           "ingot": true,
           "texture": "magistuarmory:item/steel_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "kinetic_brass",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "create:item/brass_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "mekanism:item/ingot_osmium"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "arcanists_steel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "botania:item/manasteel_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "ars_nouveau:item/source_gem"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "certus_electrum",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "ae2:item/certus_quartz_crystal"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "immersiveengineering:item/metal_ingot_electrum"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "sylvan_zanite",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "twilightforest:item/ironwood_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "aether:item/materials/zanite_gemstone"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "luminous_fluix",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "mekanism:item/ingot_refined_glowstone"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "ae2:item/fluix_crystal"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "skyleaf_steel",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "twilightforest:item/steeleaf_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "aether:block/construction/enchanted_gravitite"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "runic_elementium",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "irons_spellbooks:item/arcane_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "botania:item/elementium_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1,
+        2
+      ],
+      "details": [
+        0,
+        1,
+        2
+      ],
+      "fusion": true,
+      "id": "terran_bulwark",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "botania:item/terrasteel_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "mekanism:item/ingot_refined_obsidian"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "magistuarmory:item/steel_ingot"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1
+      ],
+      "details": [
+        0,
+        1
+      ],
+      "fusion": true,
+      "id": "bastion_knightmetal",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "twilightforest:item/knightmetal_ingot"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "mekanism:item/ingot_refined_obsidian"
+        }
+      ],
+      "rainbow_rim": []
+    },
+    {
+      "base": -1,
+      "colors": [
+        0,
+        1,
+        2
+      ],
+      "details": [
+        0,
+        1,
+        2
+      ],
+      "fusion": true,
+      "id": "radiant_nitro",
+      "max_shade": 1.0,
+      "parents": [
+        {
+          "detail": null,
+          "ingot": false,
+          "texture": "powah:item/crystal_nitro"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "mekanism:item/ingot_refined_glowstone"
+        },
+        {
+          "detail": null,
+          "ingot": true,
+          "texture": "immersiveengineering:item/metal_ingot_electrum"
         }
       ],
       "rainbow_rim": []

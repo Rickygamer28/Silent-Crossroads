@@ -1,0 +1,48 @@
+{
+  "name": "Time Vortex",
+  "icon": "timevortex:textures/item/artron_crystal.png",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 198,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Time Vortex: Artron Crystal, Artronic Gold, Dwarf Star Alloy, Zeiton and Zeiton Steel.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/artron_crystal",
+      "title": "Artron Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1332 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Chronal I (head); Artron Spark I, Swiftness I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_gems_artron_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/artronic_gold",
+      "title": "Artronic Gold",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 700 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Brilliant I, Gold Digger I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_artronic_gold"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/dwarf_star_alloy",
+      "title": "Dwarf Star Alloy",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Radiation Shield III, Hard III, Heavy I (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Zeiton Steel and Artron Crystal.$(br)$(metal)$(l)Full set:$() Dense Matter II.",
+      "flag": "silentcrossroads_tag_c_ingots_dwarf_star_alloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/zeiton",
+      "title": "Zeiton",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Lustrous II, Temporal II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): rare ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_zeiton"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/zeiton_steel",
+      "title": "Zeiton Steel",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1800 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Sturdy II, Hard II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Zeiton.",
+      "flag": "silentcrossroads_tag_c_ingots_zeiton_steel"
+    }
+  ],
+  "flag": "mod:timevortex"
+}

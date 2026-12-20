@@ -1,0 +1,121 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:draconic_matter_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:abyssal_bedrockium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:skyborne_mithril_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sunforged_pyrium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:resonant_conductium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bloomsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:aurelian_thaumium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:moonsilver_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:ambergild_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:fortune_crystal_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:celestial_concord_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:runeforged_mithril_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:chaos_slimesteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:spirit_dynamo_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:collapsar_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:imperial_perfection_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:prescient_emerald_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sanctum_silver_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:frostcircuit_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:skyglass_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:runic_starsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:quantum_iridite_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:infernal_dawnsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:zephyr_celestium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:spellwoven_zeiton_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:bouncing_gildsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sherwood_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:skyleaf_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:runic_elementium_ingot",
+      "required": false
+    }
+  ]
+}

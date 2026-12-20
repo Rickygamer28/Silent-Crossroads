@@ -1,18 +1,27 @@
 {
   "name": "Verdant Knightsteel",
-  "icon": "silentcrossroads:verdant_knightsteel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/verdant_knightsteel.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 82,
+  "sortnum": 84,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:verdant_knightsteel_ingot",
-      "text": "Made from Knightmetal, Prudentium and Elementium, with Emerald in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 2041 durability, 5 attack, 12 mining speed, 24 armor."
+      "text": "Made from Knightmetal, Prudentium and Elementium, plus Emerald in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 5199 durability, 10.5 attack, 17.5 speed, 30 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:verdant_knightsteel",
+      "text": "Verdant Knightsteel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 4.375 of 5 (endgame).$(br2)Melts at $(hot)$(l)1100$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Verdant Knightsteel plates gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Verdant II:$() Each piece repairs 1 durability every 6 s.$(br)$(l)Hallowed II:$() Regeneration I below half health; +10% damage to undead.$(br2)Nine ingots make a $(l)Block of Verdant Knightsteel$(). With Productive Metalworks, the block melts in the Foundry and molten Verdant Knightsteel casts back into it in a casting basin."
+      "text": "A full set of Verdant Knightsteel armor gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Verdant II:$() Each piece repairs 1 durability every 6 s.$(br)$(l)Hallowed II:$() Regeneration I below half health; +10% damage to undead."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:twilightforest,mod:mysticalagriculture,mod:botania",

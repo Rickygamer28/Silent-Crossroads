@@ -29,7 +29,7 @@
       },
       "projectile_accuracy": 1.0,
       "projectile_speed": 0.8,
-      "ranged_damage": 1.0,
+      "ranged_damage": 1.4,
       "traits": [
         {
           "conditions": [],
@@ -61,7 +61,7 @@
       },
       "ranged_damage": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 1.1
       },
       "rarity": {
         "operation": "ADD",

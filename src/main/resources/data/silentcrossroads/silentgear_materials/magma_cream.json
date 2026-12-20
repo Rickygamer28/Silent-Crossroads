@@ -25,7 +25,7 @@
     "silentgear:coating": {
       "armor_toughness": {
         "operation": "ADD",
-        "value": 0.5
+        "value": 1.9
       },
       "attack_damage": {
         "operation": "ADD",

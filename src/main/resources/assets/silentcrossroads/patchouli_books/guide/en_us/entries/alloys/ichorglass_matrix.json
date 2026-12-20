@@ -1,20 +1,29 @@
 {
   "name": "Ichorglass Matrix",
-  "icon": "silentcrossroads:ichorglass_matrix_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/ichorglass_matrix.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 93,
+  "sortnum": 95,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:ichorglass_matrix_ingot",
-      "text": "Made from Crystal Matrix, Ichorium and Primordial Pearl, with End Crystal in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Netherite tier: 8888 durability, 54 attack, 50 mining speed, 48 armor."
+      "text": "Made from Crystal Matrix, Ichorium and Primordial Pearl, plus End Crystal in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 9244 durability, 54 attack, 52 speed, 49 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:ichorglass_matrix",
+      "text": "Ichorglass Matrix gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 4.875 of 5 (the very top).$(br2)Melts at $(hot)$(l)1500$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Ichorglass Matrix plates gives:$(br2)$(l)Warborn III:$() +15% damage dealt.$(br)$(l)Hallowed III:$() Regeneration I below half health; +15% damage to undead.$(br)$(l)Chaos III:$() 30% chance to give attackers a random bad effect for 4 s.$(br2)Nine ingots make a $(l)Block of Ichorglass Matrix$(). With Productive Metalworks, the block melts in the Foundry and molten Ichorglass Matrix casts back into it in a casting basin."
+      "text": "A full set of Ichorglass Matrix armor gives:$(br2)$(l)Warborn III:$() +15% damage dealt.$(br)$(l)Hallowed III:$() Regeneration I below half health; +15% damage to undead.$(br)$(l)Chaos III:$() 30% chance to give attackers a random bad effect for 4 s."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:avaritia,mod:thaumaturgetinker,mod:thaumaturge",
+  "flag": "&mod:avaritia,silentcrossroads_tinkerer,mod:thaumaturge",
   "advancement": "silentcrossroads:alloys/ichorglass_matrix"
 }

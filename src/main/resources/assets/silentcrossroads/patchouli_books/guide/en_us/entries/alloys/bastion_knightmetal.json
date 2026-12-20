@@ -1,0 +1,25 @@
+{
+  "name": "Bastion Knightmetal",
+  "icon": "silentcrossroads:textures/item/alloy/bastion_knightmetal.png",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 111,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:bastion_knightmetal_ingot",
+      "text": "Made from Knightmetal and Refined Obsidian, plus Heavy Core in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 6240 durability, 19.5 attack, 23 speed, 36 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:bastion_knightmetal",
+      "text": "Bastion Knightmetal gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 4.25 of 5 (endgame).$(br2)Melts at $(hot)$(l)1100$() in the Foundry."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of Bastion Knightmetal armor gives:$(br2)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
+    }
+  ],
+  "flag": "&mod:twilightforest,mod:mekanism",
+  "advancement": "silentcrossroads:alloys/bastion_knightmetal"
+}

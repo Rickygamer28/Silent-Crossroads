@@ -1,0 +1,121 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:spirit_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:arcane_conduit_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:starlit_fluix_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sanctified_gold_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:manaforged_draconium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:cinderforged_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:quartzsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:skyborn_manasteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:elven_fluix_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:hearthfire_cinnabar_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:frostpulse_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:shadowquartz_copper_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:arc_chrome_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:umbral_arcanite_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:crimson_wyrmstone_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:hellbound_obsidian_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:soulgilt_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:mana_iridium_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:vortex_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:wyrmheart_gobber_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:gearwright_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:solar_ember_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:grimsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:templar_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:kinetic_brass_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:arcanists_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:certus_electrum_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:sylvan_zanite_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:luminous_fluix_ingot",
+      "required": false
+    }
+  ]
+}

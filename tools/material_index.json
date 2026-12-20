@@ -1,0 +1,2390 @@
+{
+ "abjuration_essence": {
+  "item": "ars_nouveau:abjuration_essence",
+  "mod": "ars_nouveau"
+ },
+ "adamant": {
+  "item": "oritech:adamant_ingot",
+  "mod": "oritech"
+ },
+ "adaminite": {
+  "item": "thaumadditions:adaminite_ingot",
+  "mod": "thaumadditions"
+ },
+ "adaminite_fabric": {
+  "item": "thaumadditions:adaminite_fabric",
+  "mod": "thaumadditions"
+ },
+ "aer_vis_crystal": {
+  "item": "thaumaturge:crystal_aer",
+  "mod": "thaumaturge"
+ },
+ "aerial_pearl": {
+  "item": "powah:aerial_pearl",
+  "mod": "powah"
+ },
+ "aerial_spirit": {
+  "item": "malum:aerial_spirit",
+  "mod": "malum"
+ },
+ "aerogel": {
+  "item": "aether:aerogel",
+  "mod": "aether"
+ },
+ "agradditions_dragon_scale": {
+  "item": "mysticalagradditions:dragon_scale",
+  "mod": "mysticalagradditions"
+ },
+ "air_essence": {
+  "item": "ars_nouveau:air_essence",
+  "mod": "ars_nouveau"
+ },
+ "algae": {
+  "item": "aquaculture:algae",
+  "mod": "aquaculture"
+ },
+ "allthemodium": {
+  "item": "allthemodium:allthemodium_ingot",
+  "mod": "allthemodium"
+ },
+ "alpha_yeti_fur": {
+  "item": "twilightforest:alpha_yeti_fur",
+  "mod": "twilightforest"
+ },
+ "amber": {
+  "item": "thaumaturge:amber",
+  "mod": "thaumaturge"
+ },
+ "ambrosium": {
+  "item": "aether:ambrosium_shard",
+  "mod": "aether"
+ },
+ "amethyst_crab_shell": {
+  "item": "cataclysm:amethyst_crab_shell",
+  "mod": "cataclysm"
+ },
+ "amphithere_feather": {
+  "item": "iceandfire:amphithere_feather",
+  "mod": "iceandfire"
+ },
+ "ancient_metal": {
+  "item": "cataclysm:ancient_metal_ingot",
+  "mod": "cataclysm"
+ },
+ "andesite_alloy": {
+  "item": "create:andesite_alloy",
+  "mod": "create"
+ },
+ "antimatter": {
+  "item": "mekanism:pellet_antimatter",
+  "mod": "mekanism"
+ },
+ "antlion_fur": {
+  "item": "companions:antlion_fur",
+  "mod": "companions"
+ },
+ "antzilla_pincer": {
+  "item": "antarchy:antzilla_pincer",
+  "mod": "antarchy"
+ },
+ "antzilla_scale": {
+  "item": "antarchy:antzilla_scale",
+  "mod": "antarchy"
+ },
+ "aqua_vis_crystal": {
+  "item": "thaumaturge:crystal_aqua",
+  "mod": "thaumaturge"
+ },
+ "aqueous_spirit": {
+  "item": "malum:aqueous_spirit",
+  "mod": "malum"
+ },
+ "arcane_crystal": {
+  "item": "forbidden_arcanus:arcane_crystal",
+  "mod": "forbidden_arcanus"
+ },
+ "arcane_dragon_scale": {
+  "item": "forbidden_arcanus:dragon_scale",
+  "mod": "forbidden_arcanus"
+ },
+ "arcane_essence": {
+  "item": "irons_spellbooks:arcane_essence",
+  "mod": "irons_spellbooks"
+ },
+ "arcane_gold": {
+  "item": "eidolon_repraised:arcane_gold_ingot",
+  "mod": "eidolon_repraised"
+ },
+ "arcane_ingot": {
+  "item": "irons_spellbooks:arcane_ingot",
+  "mod": "irons_spellbooks"
+ },
+ "arcane_silver": {
+  "item": "voidinspire:arcane_silver_ingot",
+  "mod": "voidinspire"
+ },
+ "arcane_spirit": {
+  "item": "malum:arcane_spirit",
+  "mod": "malum"
+ },
+ "arcanus_dark_matter": {
+  "item": "forbidden_arcanus:dark_matter",
+  "mod": "forbidden_arcanus"
+ },
+ "arctic_fur": {
+  "item": "twilightforest:arctic_fur",
+  "mod": "twilightforest"
+ },
+ "armor_shard": {
+  "item": "twilightforest:armor_shard",
+  "mod": "twilightforest"
+ },
+ "artron_crystal": {
+  "item": "timevortex:artron_crystal",
+  "mod": "timevortex"
+ },
+ "artronic_gold": {
+  "item": "timevortex:artronic_gold_ingot",
+  "mod": "timevortex"
+ },
+ "ash": {
+  "item": "supplementaries:ash",
+  "mod": "supplementaries"
+ },
+ "ashen_fabric": {
+  "item": "embers:ashen_fabric",
+  "mod": "embers"
+ },
+ "atomic_alloy": {
+  "item": "mekanism:alloy_atomic",
+  "mod": "mekanism"
+ },
+ "awakened_draconium": {
+  "item": "draconicevolution:awakened_draconium_ingot",
+  "mod": "draconicevolution"
+ },
+ "awakened_feather": {
+  "item": "occultism:awakened_feather",
+  "mod": "occultism"
+ },
+ "awakened_supremium": {
+  "item": "mysticalagriculture:awakened_supremium_ingot",
+  "mod": "mysticalagriculture"
+ },
+ "basic_photovoltaic_cell": {
+  "item": "solarflux:photovoltaic_cell_1",
+  "mod": "solarflux"
+ },
+ "basilisk_fang": {
+  "item": "antarchy:basilisk_fang",
+  "mod": "antarchy"
+ },
+ "bat_wing": {
+  "item": "minersdelight:bat_wing",
+  "mod": "minersdelight"
+ },
+ "bear_fur": {
+  "item": "alexsmobs:bear_fur",
+  "mod": "alexsmobs"
+ },
+ "bedrockium": {
+  "item": "excessive_utilities:bedrockium_ingot",
+  "mod": "excessive_utilities"
+ },
+ "bee_stinger": {
+  "item": "the_bumblezone:bee_stinger",
+  "mod": "the_bumblezone"
+ },
+ "belzium": {
+  "item": "dragonsofberk:belzium",
+  "mod": "dragonsofberk"
+ },
+ "big_snail_shell": {
+  "item": "spawn:big_snail_shell",
+  "mod": "spawn"
+ },
+ "bismuth_crystal": {
+  "item": "pastel:bismuth_crystal",
+  "mod": "pastel"
+ },
+ "bison_fur": {
+  "item": "alexsmobs:bison_fur_block",
+  "mod": "alexsmobs"
+ },
+ "bison_fur_strand": {
+  "item": "alexsmobs:bison_fur",
+  "mod": "alexsmobs"
+ },
+ "black_pearl": {
+  "item": "hybrid_aquatic:black_pearl",
+  "mod": "hybrid_aquatic"
+ },
+ "black_quartz": {
+  "item": "actuallyadditions:black_quartz",
+  "mod": "actuallyadditions"
+ },
+ "black_steel": {
+  "item": "cataclysm:black_steel_ingot",
+  "mod": "cataclysm"
+ },
+ "blank_thread": {
+  "item": "ars_nouveau:blank_thread",
+  "mod": "ars_nouveau"
+ },
+ "blaze_cube": {
+  "item": "avaritia:blaze_cube",
+  "mod": "avaritia"
+ },
+ "blazegold": {
+  "item": "justdirethings:blazegold_ingot",
+  "mod": "justdirethings"
+ },
+ "blazing_bone": {
+  "item": "cataclysm:blazing_bone",
+  "mod": "cataclysm"
+ },
+ "blazing_crystal": {
+  "item": "powah:crystal_blazing",
+  "mod": "powah"
+ },
+ "blazing_quartz": {
+  "item": "malum:blazing_quartz",
+  "mod": "malum"
+ },
+ "blood_crystal_shard": {
+  "item": "antarchy:blood_crystal_shard",
+  "mod": "antarchy"
+ },
+ "blood_sac": {
+  "item": "alexsmobs:blood_sac",
+  "mod": "alexsmobs"
+ },
+ "blue_crystal_fin": {
+  "item": "starcatcher:blue_crystal_fin",
+  "mod": "starcatcher"
+ },
+ "blue_geode": {
+  "item": "wyrmroost:blue_geode",
+  "mod": "wyrmroost"
+ },
+ "blue_matter": {
+  "item": "projectexpansion:blue_matter",
+  "mod": "projectexpansion"
+ },
+ "bluff_rod": {
+  "item": "mowziesmobs:bluff_rod",
+  "mod": "mowziesmobs"
+ },
+ "bonded_leather": {
+  "item": "quark:bonded_leather",
+  "mod": "quark"
+ },
+ "bone_handle": {
+  "item": "born_in_chaos_v1:bone_handle",
+  "mod": "born_in_chaos_v1"
+ },
+ "bone_heart": {
+  "item": "born_in_chaos_v1:bone_heart",
+  "mod": "born_in_chaos_v1"
+ },
+ "borer_essence": {
+  "item": "twilightforest:borer_essence",
+  "mod": "twilightforest"
+ },
+ "bottled_cloud": {
+  "item": "quark:bottled_cloud",
+  "mod": "quark"
+ },
+ "brutalfly_wing": {
+  "item": "antarchy:brutalfly_wing",
+  "mod": "antarchy"
+ },
+ "brute_tusk": {
+  "item": "undergarden:brute_tusk",
+  "mod": "undergarden"
+ },
+ "buddysteel": {
+  "item": "buddycards:buddysteel_ingot",
+  "mod": "buddycards"
+ },
+ "canvas": {
+  "item": "farmersdelight:canvas",
+  "mod": "farmersdelight"
+ },
+ "carbon_fibre": {
+  "item": "oritech:carbon_fibre_strands",
+  "mod": "oritech"
+ },
+ "carminite": {
+  "item": "twilightforest:carminite",
+  "mod": "twilightforest"
+ },
+ "celestial_crystal": {
+  "item": "astralsorcery:celestial_crystal",
+  "mod": "astralsorcery"
+ },
+ "celestial_pearl": {
+  "item": "thaumaturge_tinkerer:sky_pearl",
+  "mod": "thaumaturge_tinkerer"
+ },
+ "celestigem": {
+  "item": "justdirethings:celestigem",
+  "mod": "justdirethings"
+ },
+ "centipede_leg": {
+  "item": "alexsmobs:centipede_leg",
+  "mod": "alexsmobs"
+ },
+ "certus_quartz": {
+  "item": "ae2:certus_quartz_crystal",
+  "mod": "ae2"
+ },
+ "chains": {
+  "item": "minecraft:chain",
+  "mod": "minecraft"
+ },
+ "chaos_fragment": {
+  "item": "draconicevolution:medium_chaos_frag",
+  "mod": "draconicevolution"
+ },
+ "chaos_heart": {
+  "item": "draconicadditions:chaos_heart",
+  "mod": "draconicadditions"
+ },
+ "chaos_shard": {
+  "item": "draconicevolution:chaos_shard",
+  "mod": "draconicevolution"
+ },
+ "charged_buddysteel": {
+  "item": "buddycards:charged_buddysteel_ingot",
+  "mod": "buddycards"
+ },
+ "charged_certus_quartz": {
+  "item": "ae2:charged_certus_quartz_crystal",
+  "mod": "ae2"
+ },
+ "charged_void_metal": {
+  "item": "voidinspire:charged_void_metal",
+  "mod": "voidinspire"
+ },
+ "chitin_claw": {
+  "item": "cataclysm:chitin_claw",
+  "mod": "cataclysm"
+ },
+ "chitin_spike": {
+  "item": "antarchy:chitin_spike",
+  "mod": "antarchy"
+ },
+ "chrome": {
+  "item": "immersive_mechanical:ingot_chrome",
+  "mod": "immersive_mechanical"
+ },
+ "cinder_essence": {
+  "item": "irons_spellbooks:cinder_essence",
+  "mod": "irons_spellbooks"
+ },
+ "cinnabar": {
+  "item": "alltheores:cinnabar",
+  "mod": "alltheores"
+ },
+ "citrine_shard": {
+  "item": "pastel:citrine_shard",
+  "mod": "pastel"
+ },
+ "cloggrum": {
+  "item": "undergarden:cloggrum_ingot",
+  "mod": "undergarden"
+ },
+ "cockatrice_eye": {
+  "item": "iceandfire:cockatrice_eye",
+  "mod": "iceandfire"
+ },
+ "cockroach_wing": {
+  "item": "alexsmobs:cockroach_wing",
+  "mod": "alexsmobs"
+ },
+ "conductive_alloy": {
+  "item": "enderio:conductive_alloy_ingot",
+  "mod": "enderio"
+ },
+ "conjuration_essence": {
+  "item": "ars_nouveau:conjuration_essence",
+  "mod": "ars_nouveau"
+ },
+ "constantan": {
+  "item": "immersiveengineering:ingot_constantan",
+  "mod": "immersiveengineering"
+ },
+ "copper_line": {
+  "item": "tide:copper_line",
+  "mod": "tide"
+ },
+ "corrupted_arcane_crystal": {
+  "item": "forbidden_arcanus:corrupted_arcane_crystal",
+  "mod": "forbidden_arcanus"
+ },
+ "corrupted_tear": {
+  "item": "evilcraft:corrupted_tear",
+  "mod": "evilcraft"
+ },
+ "crab_claw": {
+  "item": "hybrid_aquatic:coconut_crab_claw",
+  "mod": "hybrid_aquatic"
+ },
+ "crab_leg": {
+  "item": "quark:crab_leg",
+  "mod": "quark"
+ },
+ "crab_shell": {
+  "item": "quark:crab_shell",
+  "mod": "quark"
+ },
+ "creaking_heart": {
+  "item": "minecraft:creaking_heart",
+  "mod": "vanillabackport"
+ },
+ "crepusculum_shard": {
+  "item": "thaumictwilight:twilight_heart",
+  "mod": "thaumictwilight"
+ },
+ "crimson_alloy": {
+  "item": "voidinspire:crimson_alloy_ingot",
+  "mod": "voidinspire"
+ },
+ "crimson_eye": {
+  "item": "voidinspire:crimson_eye",
+  "mod": "voidinspire"
+ },
+ "crimson_gem": {
+  "item": "eidolon_repraised:crimson_gem",
+  "mod": "eidolon_repraised"
+ },
+ "crimson_metal": {
+  "item": "thaumaturgetechcompats:crimson_ingot",
+  "mod": "thaumaturgetechcompats"
+ },
+ "critter_pearl": {
+  "item": "crittersandcompanions:pearl",
+  "mod": "crittersandcompanions"
+ },
+ "crocodile": {
+  "item": "alexsmobs:crocodile_scute",
+  "mod": "alexsmobs"
+ },
+ "crystal_matrix": {
+  "item": "avaritia:crystal_matrix_ingot",
+  "mod": "avaritia"
+ },
+ "crystallized_blood": {
+  "item": "companions:crystallized_blood",
+  "mod": "companions"
+ },
+ "crystallized_coral": {
+  "item": "cataclysm:crystallized_coral_fragments",
+  "mod": "cataclysm"
+ },
+ "cthonic_gold": {
+  "item": "malum:cthonic_gold",
+  "mod": "malum"
+ },
+ "cursium": {
+  "item": "cataclysm:cursium_ingot",
+  "mod": "cataclysm"
+ },
+ "cuttlebone": {
+  "item": "hybrid_aquatic:cuttlebone",
+  "mod": "hybrid_aquatic"
+ },
+ "cyan_matter": {
+  "item": "projectexpansion:cyan_matter",
+  "mod": "projectexpansion"
+ },
+ "cyclops_eye": {
+  "item": "iceandfire:cyclops_eye",
+  "mod": "iceandfire"
+ },
+ "dark_gem": {
+  "item": "evilcraft:dark_gem",
+  "mod": "evilcraft"
+ },
+ "dark_matter": {
+  "item": "projecte:dark_matter",
+  "mod": "projecte"
+ },
+ "dark_metal": {
+  "item": "born_in_chaos_v1:dark_metal_ingot",
+  "mod": "born_in_chaos_v1"
+ },
+ "dark_metal_plate": {
+  "item": "born_in_chaos_v1:armor_plate_from_dark_metal",
+  "mod": "born_in_chaos_v1"
+ },
+ "dark_power_gem": {
+  "item": "evilcraft:dark_power_gem",
+  "mod": "evilcraft"
+ },
+ "dark_rod": {
+  "item": "born_in_chaos_v1:dark_rod",
+  "mod": "born_in_chaos_v1"
+ },
+ "dark_spike": {
+  "item": "evilcraft:dark_spike",
+  "mod": "evilcraft"
+ },
+ "dark_steel": {
+  "item": "enderio:dark_steel_ingot",
+  "mod": "enderio"
+ },
+ "dark_stick": {
+  "item": "evilcraft:dark_stick",
+  "mod": "evilcraft"
+ },
+ "dawnstone": {
+  "item": "embers:dawnstone_ingot",
+  "mod": "embers"
+ },
+ "deadly_nadder_scale": {
+  "item": "bookofdragons:deadlynadder_scales",
+  "mod": "bookofdragons"
+ },
+ "deathworm_chitin": {
+  "item": "iceandfire:deathworm_chitin_yellow",
+  "mod": "iceandfire"
+ },
+ "deer_antler": {
+  "item": "twilightdelight:antler",
+  "mod": "twilightdelight"
+ },
+ "demon_metal": {
+  "item": "excessive_utilities:demon_ingot",
+  "mod": "excessive_utilities"
+ },
+ "deorum": {
+  "item": "forbidden_arcanus:deorum_ingot",
+  "mod": "forbidden_arcanus"
+ },
+ "diamatine_crystal": {
+  "item": "actuallyadditions:diamatine_crystal",
+  "mod": "actuallyadditions"
+ },
+ "diamond_heart": {
+  "item": "quark:diamond_heart",
+  "mod": "quark"
+ },
+ "diamond_hook": {
+  "item": "aquaculture:diamond_hook",
+  "mod": "aquaculture"
+ },
+ "diamond_lattice": {
+  "item": "avaritia:diamond_lattice",
+  "mod": "avaritia"
+ },
+ "diamond_line": {
+  "item": "tide:diamond_line",
+  "mod": "tide"
+ },
+ "dielectric_rod": {
+  "item": "powah:dielectric_rod",
+  "mod": "powah"
+ },
+ "disjunction_cloth": {
+  "item": "thaumaturgicwonders:disjunction_cloth",
+  "mod": "thaumaturgicwonders"
+ },
+ "divine_pearl": {
+  "item": "irons_spellbooks:divine_pearl",
+  "mod": "irons_spellbooks"
+ },
+ "divine_soulshard": {
+  "item": "irons_spellbooks:divine_soulshard",
+  "mod": "irons_spellbooks"
+ },
+ "draconium": {
+  "item": "draconicevolution:draconium_ingot",
+  "mod": "draconicevolution"
+ },
+ "dragon_heart": {
+  "item": "draconicevolution:dragon_heart",
+  "mod": "draconicevolution"
+ },
+ "dragon_horn": {
+  "item": "iceandfire:dragon_horn",
+  "mod": "iceandfire"
+ },
+ "dragon_soul_crystal": {
+  "item": "wyrmroost:soul_crystal",
+  "mod": "wyrmroost"
+ },
+ "dragon_talon": {
+  "item": "pastel:dragon_talon",
+  "mod": "pastel"
+ },
+ "dragonbone": {
+  "item": "iceandfire:dragonbone",
+  "mod": "iceandfire"
+ },
+ "dragonfly_wing": {
+  "item": "crittersandcompanions:dragonfly_wing",
+  "mod": "crittersandcompanions"
+ },
+ "dragonskin": {
+  "item": "irons_spellbooks:dragonskin",
+  "mod": "irons_spellbooks"
+ },
+ "dragonsteel_fire": {
+  "item": "iceandfire:dragonsteel_fire_ingot",
+  "mod": "iceandfire"
+ },
+ "dragonsteel_ice": {
+  "item": "iceandfire:dragonsteel_ice_ingot",
+  "mod": "iceandfire"
+ },
+ "dragonsteel_lightning": {
+  "item": "iceandfire:dragonsteel_lightning_ingot",
+  "mod": "iceandfire"
+ },
+ "dragonstone": {
+  "item": "botania:dragonstone",
+  "mod": "botania"
+ },
+ "drake_backplate": {
+  "item": "wyrmroost:drake_backplate",
+  "mod": "wyrmroost"
+ },
+ "dread_shard": {
+  "item": "iceandfire:dread_shard",
+  "mod": "iceandfire"
+ },
+ "dream_crystal": {
+  "item": "voidinspire:dream_crystal",
+  "mod": "voidinspire"
+ },
+ "dream_metal": {
+  "item": "voidinspire:dream_ingot",
+  "mod": "voidinspire"
+ },
+ "dreamwood_twig": {
+  "item": "botania:dreamwood_twig",
+  "mod": "botania"
+ },
+ "dried_kelp": {
+  "item": "minecraft:dried_kelp",
+  "mod": "minecraft"
+ },
+ "driftwood": {
+  "item": "aquaculture:driftwood",
+  "mod": "aquaculture"
+ },
+ "dropbear_claw": {
+  "item": "alexsmobs:dropbear_claw",
+  "mod": "alexsmobs"
+ },
+ "duratium": {
+  "item": "oritech:duratium_ingot",
+  "mod": "oritech"
+ },
+ "dwarf_star_alloy": {
+  "item": "timevortex:dwarf_star_alloy_ingot",
+  "mod": "timevortex"
+ },
+ "dwarven_mithril": {
+  "item": "embers:mithril_ingot",
+  "mod": "embers"
+ },
+ "dying_ember": {
+  "item": "cataclysm:dying_ember",
+  "mod": "cataclysm"
+ },
+ "earth_essence": {
+  "item": "ars_nouveau:earth_essence",
+  "mod": "ars_nouveau"
+ },
+ "earthen_spirit": {
+  "item": "malum:earthen_spirit",
+  "mod": "malum"
+ },
+ "echo_shard": {
+  "item": "minecraft:echo_shard",
+  "mod": "minecraft"
+ },
+ "eclipse_alloy": {
+  "item": "justdirethings:eclipsealloy_ingot",
+  "mod": "justdirethings"
+ },
+ "edelwood": {
+  "item": "forbidden_arcanus:edelwood_stick",
+  "mod": "forbidden_arcanus"
+ },
+ "elastic_tendon": {
+  "item": "alexsmobs:elastic_tendon",
+  "mod": "alexsmobs"
+ },
+ "elder_eye": {
+  "item": "upgrade_aquatic:elder_eye",
+  "mod": "upgrade_aquatic"
+ },
+ "elderscale": {
+  "item": "starcatcher:elderscale",
+  "mod": "starcatcher"
+ },
+ "eldritch_spirit": {
+  "item": "malum:eldritch_spirit",
+  "mod": "malum"
+ },
+ "elementium": {
+  "item": "botania:elementium_ingot",
+  "mod": "botania"
+ },
+ "elite_photovoltaic_cell": {
+  "item": "solarflux:photovoltaic_cell_5",
+  "mod": "solarflux"
+ },
+ "elokosa_paw": {
+  "item": "mowziesmobs:elokosa_paw",
+  "mod": "mowziesmobs"
+ },
+ "ember_crystal": {
+  "item": "embers:ember_crystal",
+  "mod": "embers"
+ },
+ "ember_shard": {
+  "item": "embers:ember_shard",
+  "mod": "embers"
+ },
+ "emeradic_crystal": {
+  "item": "actuallyadditions:emeradic_crystal",
+  "mod": "actuallyadditions"
+ },
+ "emperor_scorpion_stinger": {
+  "item": "antarchy:emperor_scorpion_stinger",
+  "mod": "antarchy"
+ },
+ "emperors_cloth": {
+  "item": "twilightforest:emperors_cloth",
+  "mod": "twilightforest"
+ },
+ "empowered_diamatine_crystal": {
+  "item": "actuallyadditions:empowered_diamatine_crystal",
+  "mod": "actuallyadditions"
+ },
+ "empowered_emeradic_crystal": {
+  "item": "actuallyadditions:empowered_emeradic_crystal",
+  "mod": "actuallyadditions"
+ },
+ "empowered_enori_crystal": {
+  "item": "actuallyadditions:empowered_enori_crystal",
+  "mod": "actuallyadditions"
+ },
+ "empowered_palis_crystal": {
+  "item": "actuallyadditions:empowered_palis_crystal",
+  "mod": "actuallyadditions"
+ },
+ "empowered_restonia_crystal": {
+  "item": "actuallyadditions:empowered_restonia_crystal",
+  "mod": "actuallyadditions"
+ },
+ "empowered_void_crystal": {
+  "item": "actuallyadditions:empowered_void_crystal",
+  "mod": "actuallyadditions"
+ },
+ "emu_feather": {
+  "item": "alexsmobs:emu_feather",
+  "mod": "alexsmobs"
+ },
+ "enchanted_fabric": {
+  "item": "voidinspire:enchanted_thaumic_fabric",
+  "mod": "voidinspire"
+ },
+ "enchanted_metal": {
+  "item": "excessive_utilities:enchanted_ingot",
+  "mod": "excessive_utilities"
+ },
+ "enchanted_soul": {
+  "item": "forbidden_arcanus:enchanted_soul",
+  "mod": "forbidden_arcanus"
+ },
+ "enchanted_string": {
+  "item": "voidinspire:enchanted_string",
+  "mod": "voidinspire"
+ },
+ "end_steel": {
+  "item": "enderio:end_steel_ingot",
+  "mod": "enderio"
+ },
+ "ender_crystal": {
+  "item": "enderio:ender_crystal",
+  "mod": "enderio"
+ },
+ "ender_dragon_scale": {
+  "item": "quark:dragon_scale",
+  "mod": "quark"
+ },
+ "ender_dragonbone": {
+  "item": "pastel:dragonbone",
+  "mod": "pastel"
+ },
+ "ender_pearl": {
+  "item": "minecraft:ender_pearl",
+  "mod": "minecraft"
+ },
+ "enderite": {
+  "item": "cataclysm:enderite_ingot",
+  "mod": "cataclysm"
+ },
+ "endest_pearl": {
+  "item": "avaritia:endest_pearl",
+  "mod": "avaritia"
+ },
+ "energetic_alloy": {
+  "item": "enderio:energetic_alloy_ingot",
+  "mod": "enderio"
+ },
+ "energite": {
+  "item": "oritech:energite_ingot",
+  "mod": "oritech"
+ },
+ "energized_core": {
+  "item": "irons_spellbooks:energized_core",
+  "mod": "irons_spellbooks"
+ },
+ "energized_steel": {
+  "item": "powah:steel_energized",
+  "mod": "powah"
+ },
+ "enori_crystal": {
+  "item": "actuallyadditions:enori_crystal",
+  "mod": "actuallyadditions"
+ },
+ "enticing_crystal": {
+  "item": "enderio:enticing_crystal",
+  "mod": "enderio"
+ },
+ "esoteric_spool": {
+  "item": "malum:esoteric_spool",
+  "mod": "malum"
+ },
+ "essence_of_the_bees": {
+  "item": "the_bumblezone:essence_of_the_bees",
+  "mod": "the_bumblezone"
+ },
+ "essence_of_the_storm": {
+  "item": "cataclysm:essence_of_the_storm",
+  "mod": "cataclysm"
+ },
+ "ethereal_spirit": {
+  "item": "born_in_chaos_v1:ethereal_spirit",
+  "mod": "born_in_chaos_v1"
+ },
+ "evil_infused_iron": {
+  "item": "excessive_utilities:evil_infused_iron_ingot",
+  "mod": "excessive_utilities"
+ },
+ "exanimate_essence": {
+  "item": "twilightforest:exanimate_essence",
+  "mod": "twilightforest"
+ },
+ "eye_of_the_storm": {
+  "item": "antarchy:eye_of_the_storm",
+  "mod": "antarchy"
+ },
+ "fading_matter": {
+  "item": "projectexpansion:fading_matter",
+  "mod": "projectexpansion"
+ },
+ "farseer_arm": {
+  "item": "alexsmobs:farseer_arm",
+  "mod": "alexsmobs"
+ },
+ "ferricore": {
+  "item": "justdirethings:ferricore_ingot",
+  "mod": "justdirethings"
+ },
+ "fibric": {
+  "item": "thaumaturgetechcompats:fibric_ingot",
+  "mod": "thaumaturgetechcompats"
+ },
+ "fiery_blood": {
+  "item": "twilightforest:fiery_blood",
+  "mod": "twilightforest"
+ },
+ "fiery_ingot": {
+  "item": "twilightforest:fiery_ingot",
+  "mod": "twilightforest"
+ },
+ "fiery_tears": {
+  "item": "twilightforest:fiery_tears",
+  "mod": "twilightforest"
+ },
+ "final_star_shard": {
+  "item": "projectexpansion:final_star_shard",
+  "mod": "projectexpansion"
+ },
+ "fire_dragon_heart": {
+  "item": "iceandfire:fire_dragon_heart",
+  "mod": "iceandfire"
+ },
+ "fire_dragonscale": {
+  "item": "iceandfire:dragonscales_red",
+  "mod": "iceandfire"
+ },
+ "fire_essence": {
+  "item": "ars_nouveau:fire_essence",
+  "mod": "ars_nouveau"
+ },
+ "fireproof_scalemail": {
+  "item": "bookofdragons:fireproof_scalemail",
+  "mod": "bookofdragons"
+ },
+ "fish_bone": {
+  "item": "tide:fish_bone",
+  "mod": "tide"
+ },
+ "fish_bones": {
+  "item": "alexsmobs:fish_bones",
+  "mod": "alexsmobs"
+ },
+ "fishing_line": {
+  "item": "tide:fishing_line",
+  "mod": "tide"
+ },
+ "fission_heart": {
+  "item": "antarchy:fission_heart",
+  "mod": "antarchy"
+ },
+ "fluix": {
+  "item": "ae2:fluix_crystal",
+  "mod": "ae2"
+ },
+ "fluix_pearl": {
+  "item": "ae2:fluix_pearl",
+  "mod": "ae2"
+ },
+ "fluorite": {
+  "item": "alltheores:fluorite",
+  "mod": "alltheores"
+ },
+ "flux_dust": {
+  "item": "fluxnetworks:flux_dust",
+  "mod": "fluxnetworks"
+ },
+ "fluxite": {
+  "item": "oritech:fluxite",
+  "mod": "oritech"
+ },
+ "forgotten_metal": {
+  "item": "undergarden:forgotten_ingot",
+  "mod": "undergarden"
+ },
+ "frost_pearl": {
+  "item": "thaumictwilight:frost_pearl",
+  "mod": "thaumictwilight"
+ },
+ "froststalker_horn": {
+  "item": "alexsmobs:froststalker_horn",
+  "mod": "alexsmobs"
+ },
+ "froststeel": {
+  "item": "undergarden:froststeel_ingot",
+  "mod": "undergarden"
+ },
+ "frozen_bone": {
+  "item": "irons_spellbooks:frozen_bone",
+  "mod": "irons_spellbooks"
+ },
+ "furious_pearl": {
+  "item": "thaumictwilight:furious_pearl",
+  "mod": "thaumictwilight"
+ },
+ "fused_bone": {
+  "item": "born_in_chaos_v1:fused_bone",
+  "mod": "born_in_chaos_v1"
+ },
+ "gadfly_eye": {
+  "item": "born_in_chaos_v1:bloody_gadfly_eye",
+  "mod": "born_in_chaos_v1"
+ },
+ "gaia": {
+  "item": "botania:gaia_ingot",
+  "mod": "botania"
+ },
+ "gaia_spirit": {
+  "item": "botania:life_essence",
+  "mod": "botania"
+ },
+ "gazelle_horn": {
+  "item": "alexsmobs:gazelle_horn",
+  "mod": "alexsmobs"
+ },
+ "gelum_gem": {
+  "item": "thaumictwilight:aurora_crystal",
+  "mod": "thaumictwilight"
+ },
+ "gem_dust": {
+  "item": "apotheosis:gem_dust",
+  "mod": "apotheosis"
+ },
+ "ghost_ingot": {
+  "item": "iceandfire:ghost_ingot",
+  "mod": "iceandfire"
+ },
+ "glistering_honey_crystal": {
+  "item": "the_bumblezone:glistering_honey_crystal",
+  "mod": "the_bumblezone"
+ },
+ "glowstone_hook": {
+  "item": "aquaculture:glowstone_hook",
+  "mod": "aquaculture"
+ },
+ "glutton_fish_eye": {
+  "item": "born_in_chaos_v1:sea_terror_eye",
+  "mod": "born_in_chaos_v1"
+ },
+ "gobber": {
+  "item": "gobber2:gobber2_ingot",
+  "mod": "gobber2"
+ },
+ "gobber_end": {
+  "item": "gobber2:gobber2_ingot_end",
+  "mod": "gobber2"
+ },
+ "gobber_nether": {
+  "item": "gobber2:gobber2_ingot_nether",
+  "mod": "gobber2"
+ },
+ "godforged_pearl": {
+  "item": "apotheosis:godforged_pearl",
+  "mod": "apotheosis"
+ },
+ "gold_hook": {
+  "item": "aquaculture:gold_hook",
+  "mod": "aquaculture"
+ },
+ "golden_line": {
+  "item": "tide:golden_line",
+  "mod": "tide"
+ },
+ "golden_string": {
+  "item": "evilcraft:golden_string",
+  "mod": "evilcraft"
+ },
+ "goo": {
+  "item": "undergarden:goo_ball",
+  "mod": "undergarden"
+ },
+ "gravitite": {
+  "item": "aether:enchanted_gravitite",
+  "mod": "aether"
+ },
+ "great_naga_scale": {
+  "item": "thaumictwilight:great_naga_scale",
+  "mod": "thaumictwilight"
+ },
+ "green_matter": {
+  "item": "projectexpansion:green_matter",
+  "mod": "projectexpansion"
+ },
+ "gronckle_iron": {
+  "item": "bookofdragons:gronckle_iron",
+  "mod": "bookofdragons"
+ },
+ "gronckle_scale": {
+  "item": "bookofdragons:gronckle_scales",
+  "mod": "bookofdragons"
+ },
+ "guster_eye": {
+  "item": "alexsmobs:guster_eye",
+  "mod": "alexsmobs"
+ },
+ "hallowed_gold": {
+  "item": "malum:hallowed_gold_ingot",
+  "mod": "malum"
+ },
+ "hardened_blood_shard": {
+  "item": "evilcraft:hardened_blood_shard",
+  "mod": "evilcraft"
+ },
+ "heart_of_the_deep": {
+  "item": "deeperdarker:heart_of_the_deep",
+  "mod": "deeperdarker"
+ },
+ "heart_of_the_sea": {
+  "item": "minecraft:heart_of_the_sea",
+  "mod": "minecraft"
+ },
+ "heavy_hook": {
+  "item": "aquaculture:heavy_hook",
+  "mod": "aquaculture"
+ },
+ "hemolymph_sac": {
+  "item": "alexsmobs:hemolymph_sac",
+  "mod": "alexsmobs"
+ },
+ "hemp_fabric": {
+  "item": "immersiveengineering:hemp_fabric",
+  "mod": "immersiveengineering"
+ },
+ "hemp_fiber": {
+  "item": "immersiveengineering:hemp_fiber",
+  "mod": "immersiveengineering"
+ },
+ "hercules_horn": {
+  "item": "antarchy:hercules_horn",
+  "mod": "antarchy"
+ },
+ "hideous_zippleback_scale": {
+  "item": "bookofdragons:hideouszippleback_scales",
+  "mod": "bookofdragons"
+ },
+ "hippogryph_talon": {
+  "item": "iceandfire:hippogryph_talon",
+  "mod": "iceandfire"
+ },
+ "hobgobbler_scale": {
+  "item": "bookofdragons:hobgobbler_scales",
+  "mod": "bookofdragons"
+ },
+ "hogskin": {
+  "item": "irons_spellbooks:hogskin",
+  "mod": "irons_spellbooks"
+ },
+ "honey_crystal": {
+  "item": "the_bumblezone:honey_crystal_shards",
+  "mod": "the_bumblezone"
+ },
+ "hop_graphite": {
+  "item": "immersiveengineering:ingot_hop_graphite",
+  "mod": "immersiveengineering"
+ },
+ "hound_leader_fang": {
+  "item": "born_in_chaos_v1:fangofthe_hound_leader",
+  "mod": "born_in_chaos_v1"
+ },
+ "hydra_fang": {
+  "item": "iceandfire:hydra_fang",
+  "mod": "iceandfire"
+ },
+ "hydra_heart": {
+  "item": "iceandfire:hydra_heart",
+  "mod": "iceandfire"
+ },
+ "ianthium": {
+  "item": "projectexpansion:ianthium_ingot",
+  "mod": "projectexpansion"
+ },
+ "ice_crystal": {
+  "item": "mowziesmobs:ice_crystal",
+  "mod": "mowziesmobs"
+ },
+ "ice_dragon_heart": {
+  "item": "iceandfire:ice_dragon_heart",
+  "mod": "iceandfire"
+ },
+ "ice_dragonscale": {
+  "item": "iceandfire:dragonscales_blue",
+  "mod": "iceandfire"
+ },
+ "ichor": {
+  "item": "thaumaturge_tinkerer:ichor",
+  "mod": "thaumaturge_tinkerer"
+ },
+ "ichor_cloth": {
+  "item": "thaumaturge_tinkerer:ichor_cloth",
+  "mod": "thaumaturge_tinkerer"
+ },
+ "ichorcloth_rod": {
+  "item": "thaumaturge_tinkerer:ichorcloth_rod",
+  "mod": "thaumaturge_tinkerer"
+ },
+ "ichorium": {
+  "item": "thaumaturge_tinkerer:ichor_ingot",
+  "mod": "thaumaturge_tinkerer"
+ },
+ "icy_fang": {
+  "item": "irons_spellbooks:icy_fang",
+  "mod": "irons_spellbooks"
+ },
+ "iesnium": {
+  "item": "occultism:iesnium_ingot",
+  "mod": "occultism"
+ },
+ "ignis_gem": {
+  "item": "thaumictwilight:fury_crystal",
+  "mod": "thaumictwilight"
+ },
+ "ignis_vis_crystal": {
+  "item": "thaumaturge:crystal_ignis",
+  "mod": "thaumaturge"
+ },
+ "ignitium": {
+  "item": "cataclysm:ignitium_ingot",
+  "mod": "cataclysm"
+ },
+ "imbued_bones": {
+  "item": "eidolon_repraised:imbued_bones",
+  "mod": "eidolon_repraised"
+ },
+ "imperium": {
+  "item": "mysticalagriculture:imperium_ingot",
+  "mod": "mysticalagriculture"
+ },
+ "inferium": {
+  "item": "mysticalagriculture:inferium_ingot",
+  "mod": "mysticalagriculture"
+ },
+ "infernal_ember": {
+  "item": "born_in_chaos_v1:smoldering_infernal_ember",
+  "mod": "born_in_chaos_v1"
+ },
+ "infernal_spirit": {
+  "item": "malum:infernal_spirit",
+  "mod": "malum"
+ },
+ "infinity": {
+  "item": "avaritia:infinity_ingot",
+  "mod": "avaritia"
+ },
+ "infinity_catalyst": {
+  "item": "avaritia:infinity_catalyst",
+  "mod": "avaritia"
+ },
+ "inflictor_gem": {
+  "item": "embers:inflictor_gem",
+  "mod": "embers"
+ },
+ "infused_alloy": {
+  "item": "mekanism:alloy_infused",
+  "mod": "mekanism"
+ },
+ "insanium": {
+  "item": "mysticalagradditions:insanium_ingot",
+  "mod": "mysticalagradditions"
+ },
+ "insect_chitin": {
+  "item": "antarchy:chitin",
+  "mod": "antarchy"
+ },
+ "inspired_void_core": {
+  "item": "voidinspire:void_core",
+  "mod": "voidinspire"
+ },
+ "iridium": {
+  "item": "alltheores:iridium_ingot",
+  "mod": "alltheores"
+ },
+ "iron_hook": {
+  "item": "aquaculture:iron_hook",
+  "mod": "aquaculture"
+ },
+ "iron_line": {
+  "item": "tide:iron_line",
+  "mod": "tide"
+ },
+ "ironwood_ingot": {
+  "item": "twilightforest:ironwood_ingot",
+  "mod": "twilightforest"
+ },
+ "kangaroo_hide": {
+  "item": "alexsmobs:kangaroo_hide",
+  "mod": "alexsmobs"
+ },
+ "karkinos_claw": {
+  "item": "hybrid_aquatic:karkinos_claw",
+  "mod": "hybrid_aquatic"
+ },
+ "knightly_ingot": {
+  "item": "twilightforest:knightmetal_ingot",
+  "mod": "twilightforest"
+ },
+ "koboleton_bone": {
+  "item": "cataclysm:koboleton_bone",
+  "mod": "cataclysm"
+ },
+ "komodo_spit": {
+  "item": "alexsmobs:komodo_spit",
+  "mod": "alexsmobs"
+ },
+ "kraken_tooth": {
+  "item": "antarchy:kraken_tooth",
+  "mod": "antarchy"
+ },
+ "krampus_horn": {
+  "item": "born_in_chaos_v1:krampus_horn",
+  "mod": "born_in_chaos_v1"
+ },
+ "lacrima": {
+  "item": "cataclysm:lacrima",
+  "mod": "cataclysm"
+ },
+ "large_nautilus_shell": {
+  "item": "hybrid_aquatic:comically_large_nautilus_shell",
+  "mod": "hybrid_aquatic"
+ },
+ "lava_crab_claw": {
+  "item": "starcatcher:lava_crab_claw",
+  "mod": "starcatcher"
+ },
+ "lava_power_cell": {
+  "item": "cataclysm:lava_power_cell",
+  "mod": "cataclysm"
+ },
+ "lesser_soul_gem": {
+  "item": "eidolon_repraised:lesser_soul_gem",
+  "mod": "eidolon_repraised"
+ },
+ "lifestealer_bone": {
+  "item": "born_in_chaos_v1:lifestealer_bone",
+  "mod": "born_in_chaos_v1"
+ },
+ "lightning_dragon_heart": {
+  "item": "iceandfire:lightning_dragon_heart",
+  "mod": "iceandfire"
+ },
+ "lightning_dragonscale": {
+  "item": "iceandfire:dragonscales_electric",
+  "mod": "iceandfire"
+ },
+ "lime_matter": {
+  "item": "projectexpansion:lime_matter",
+  "mod": "projectexpansion"
+ },
+ "lionfish_spike": {
+  "item": "cataclysm:lionfish_spike",
+  "mod": "cataclysm"
+ },
+ "livingwood_twig": {
+  "item": "botania:livingwood_twig",
+  "mod": "botania"
+ },
+ "lizzy_scale": {
+  "item": "knightquest:lizzy_scale",
+  "mod": "knightquest"
+ },
+ "lost_tentacle": {
+  "item": "alexsmobs:lost_tentacle",
+  "mod": "alexsmobs"
+ },
+ "lucid_eye": {
+  "item": "antarchy:lucid_eye",
+  "mod": "antarchy"
+ },
+ "lucid_pearl": {
+  "item": "antarchy:lucid_pearl",
+  "mod": "antarchy"
+ },
+ "luminous_crystal": {
+  "item": "apotheosis:luminous_crystal_shard",
+  "mod": "apotheosis"
+ },
+ "luminous_jelly": {
+  "item": "mowziesmobs:glowing_jelly",
+  "mod": "mowziesmobs"
+ },
+ "lumisene": {
+  "item": "supplementaries:lumisene_bottle",
+  "mod": "supplementaries"
+ },
+ "magebloom_fiber": {
+  "item": "ars_nouveau:magebloom_fiber",
+  "mod": "ars_nouveau"
+ },
+ "magenta_matter": {
+  "item": "projectexpansion:magenta_matter",
+  "mod": "projectexpansion"
+ },
+ "magic_cloth": {
+  "item": "irons_spellbooks:magic_cloth",
+  "mod": "irons_spellbooks"
+ },
+ "magma_cream": {
+  "item": "minecraft:magma_cream",
+  "mod": "minecraft"
+ },
+ "malignant_pewter": {
+  "item": "malum:malignant_pewter_ingot",
+  "mod": "malum"
+ },
+ "mana_diamond": {
+  "item": "botania:mana_diamond",
+  "mod": "botania"
+ },
+ "mana_pearl": {
+  "item": "botania:mana_pearl",
+  "mod": "botania"
+ },
+ "mana_string": {
+  "item": "botania:mana_string",
+  "mod": "botania"
+ },
+ "manasteel": {
+  "item": "botania:manasteel_ingot",
+  "mod": "botania"
+ },
+ "manaweave_cloth": {
+  "item": "botania:manaweave_cloth",
+  "mod": "botania"
+ },
+ "manipulation_essence": {
+  "item": "ars_nouveau:manipulation_essence",
+  "mod": "ars_nouveau"
+ },
+ "manticore_wing": {
+  "item": "antarchy:manticore_wing",
+  "mod": "antarchy"
+ },
+ "mantis_claw": {
+  "item": "antarchy:mantis_claw",
+  "mod": "antarchy"
+ },
+ "maze_slime": {
+  "item": "twilightforest:maze_slime_ball",
+  "mod": "twilightforest"
+ },
+ "mermaids_gem": {
+  "item": "pastel:mermaids_gem",
+  "mod": "pastel"
+ },
+ "mimicream": {
+  "item": "alexsmobs:mimicream",
+  "mod": "alexsmobs"
+ },
+ "minotaur_horn": {
+  "item": "thaumictwilight:minotaur_horn",
+  "mod": "thaumictwilight"
+ },
+ "mithminite": {
+  "item": "thaumadditions:mithminite_ingot",
+  "mod": "thaumadditions"
+ },
+ "mithminite_fabric": {
+  "item": "thaumadditions:mithminite_fabric",
+  "mod": "thaumadditions"
+ },
+ "mithminite_handle": {
+  "item": "thaumadditions:mithminite_handle",
+  "mod": "thaumadditions"
+ },
+ "mithril": {
+  "item": "irons_spellbooks:mithril_ingot",
+  "mod": "irons_spellbooks"
+ },
+ "mithril_weave": {
+  "item": "irons_spellbooks:mithril_weave",
+  "mod": "irons_spellbooks"
+ },
+ "mithrillium": {
+  "item": "thaumadditions:mithrillium_ingot",
+  "mod": "thaumadditions"
+ },
+ "monarch_scale": {
+  "item": "antarchy:king_scale",
+  "mod": "antarchy"
+ },
+ "monster_skin": {
+  "item": "born_in_chaos_v1:monster_skin",
+  "mod": "born_in_chaos_v1"
+ },
+ "monsterous_horn": {
+  "item": "cataclysm:monstrous_horn",
+  "mod": "cataclysm"
+ },
+ "monstrous_nightmare_scale": {
+  "item": "bookofdragons:monstrousnightmare_scales",
+  "mod": "bookofdragons"
+ },
+ "moon_stone": {
+  "item": "excessive_utilities:moon_stone",
+  "mod": "excessive_utilities"
+ },
+ "moonstone_shard": {
+  "item": "pastel:moonstone_shard",
+  "mod": "pastel"
+ },
+ "moose_antler": {
+  "item": "alexsmobs:moose_antler",
+  "mod": "alexsmobs"
+ },
+ "moss_paste": {
+  "item": "quark:moss_paste",
+  "mod": "quark"
+ },
+ "myalite_crystal": {
+  "item": "quark:myalite_crystal",
+  "mod": "quark"
+ },
+ "naga_fang": {
+  "item": "mowziesmobs:naga_fang",
+  "mod": "mowziesmobs"
+ },
+ "naga_scale": {
+  "item": "twilightforest:naga_scale",
+  "mod": "twilightforest"
+ },
+ "nautilus_shell": {
+  "item": "minecraft:nautilus_shell",
+  "mod": "minecraft"
+ },
+ "neptunium": {
+  "item": "aquaculture:neptunium_ingot",
+  "mod": "aquaculture"
+ },
+ "nether_star": {
+  "item": "minecraft:nether_star",
+  "mod": "minecraft"
+ },
+ "nether_star_hook": {
+  "item": "aquaculture:nether_star_hook",
+  "mod": "aquaculture"
+ },
+ "netherite_rod": {
+  "item": "alltheores:netherite_rod",
+  "mod": "alltheores"
+ },
+ "neutronium": {
+  "item": "avaritia:neutron_ingot",
+  "mod": "avaritia"
+ },
+ "nichrome": {
+  "item": "immersive_mechanical:ingot_nichrome",
+  "mod": "immersive_mechanical"
+ },
+ "night_fury_scale": {
+  "item": "bookofdragons:nightfury_scales",
+  "mod": "bookofdragons"
+ },
+ "nightmare_claw": {
+  "item": "born_in_chaos_v1:nightmare_claw",
+  "mod": "born_in_chaos_v1"
+ },
+ "nightmare_scale": {
+  "item": "antarchy:nightmare_scale",
+  "mod": "antarchy"
+ },
+ "niotic_crystal": {
+  "item": "powah:crystal_niotic",
+  "mod": "powah"
+ },
+ "nitro_crystal": {
+  "item": "powah:crystal_nitro",
+  "mod": "powah"
+ },
+ "nyxite_spike": {
+  "item": "antarchy:nyxite_spike",
+  "mod": "antarchy"
+ },
+ "obsidian_hook": {
+  "item": "aquaculture:obsidian_hook",
+  "mod": "aquaculture"
+ },
+ "obsidiansteel": {
+  "item": "forbidden_arcanus:obsidiansteel_ingot",
+  "mod": "forbidden_arcanus"
+ },
+ "old_cloth": {
+  "item": "companions:old_cloth",
+  "mod": "companions"
+ },
+ "onyx_shard": {
+  "item": "pastel:onyx_shard",
+  "mod": "pastel"
+ },
+ "orange_matter": {
+  "item": "projectexpansion:orange_matter",
+  "mod": "projectexpansion"
+ },
+ "ordo_vis_crystal": {
+  "item": "thaumaturge:crystal_ordo",
+  "mod": "thaumaturge"
+ },
+ "overcharged_crystal": {
+  "item": "oritech:overcharged_crystal",
+  "mod": "oritech"
+ },
+ "palis_crystal": {
+  "item": "actuallyadditions:palis_crystal",
+  "mod": "actuallyadditions"
+ },
+ "paltaeria": {
+  "item": "pastel:paltaeria_gem",
+  "mod": "pastel"
+ },
+ "perditio_vis_crystal": {
+  "item": "thaumaturge:crystal_perditio",
+  "mod": "thaumaturge"
+ },
+ "perfect_buddysteel": {
+  "item": "buddycards:perfect_buddysteel_ingot",
+  "mod": "buddycards"
+ },
+ "permafrost_shard": {
+  "item": "irons_spellbooks:permafrost_shard",
+  "mod": "irons_spellbooks"
+ },
+ "pewter": {
+  "item": "eidolon_repraised:pewter_ingot",
+  "mod": "eidolon_repraised"
+ },
+ "pewter_inlay": {
+  "item": "eidolon_repraised:pewter_inlay",
+  "mod": "eidolon_repraised"
+ },
+ "phantom_bone": {
+  "item": "twilightdelight:phantom_bone",
+  "mod": "twilightdelight"
+ },
+ "phantom_powder": {
+  "item": "born_in_chaos_v1:phantom_powder",
+  "mod": "born_in_chaos_v1"
+ },
+ "photovoltaic_cell": {
+  "item": "solarflux:photovoltaic_cell_3",
+  "mod": "solarflux"
+ },
+ "phylactery_shard": {
+  "item": "irons_spellbooks:dead_king_phylactery_shard",
+  "mod": "irons_spellbooks"
+ },
+ "piglich_heart": {
+  "item": "allthemodium:piglich_heart",
+  "mod": "allthemodium"
+ },
+ "pink_matter": {
+  "item": "projectexpansion:pink_matter",
+  "mod": "projectexpansion"
+ },
+ "pink_slime": {
+  "item": "industrialforegoing:pink_slime_ingot",
+  "mod": "industrialforegoing"
+ },
+ "pixie_dust": {
+  "item": "botania:pixie_dust",
+  "mod": "botania"
+ },
+ "pixie_wings": {
+  "item": "iceandfire:pixie_wings",
+  "mod": "iceandfire"
+ },
+ "plague_pearl": {
+  "item": "thaumictwilight:plague_pearl",
+  "mod": "thaumictwilight"
+ },
+ "plastic": {
+  "item": "mekanism:hdpe_sheet",
+  "mod": "mekanism"
+ },
+ "poison_sac": {
+  "item": "evilcraft:poison_sac",
+  "mod": "evilcraft"
+ },
+ "prescient_crystal": {
+  "item": "enderio:prescient_crystal",
+  "mod": "enderio"
+ },
+ "primordial_pearl": {
+  "item": "thaumaturge:primordial_pearl",
+  "mod": "thaumaturge"
+ },
+ "primordial_scute": {
+  "item": "antarchy:primordial_scute",
+  "mod": "antarchy"
+ },
+ "prismarine_rod": {
+  "item": "upgrade_aquatic:prismarine_rod",
+  "mod": "upgrade_aquatic"
+ },
+ "prometheum": {
+  "item": "oritech:prometheum_ingot",
+  "mod": "oritech"
+ },
+ "prosperity": {
+  "item": "mysticalagriculture:prosperity_ingot",
+  "mod": "mysticalagriculture"
+ },
+ "prudentium": {
+  "item": "mysticalagriculture:prudentium_ingot",
+  "mod": "mysticalagriculture"
+ },
+ "pulsating_alloy": {
+  "item": "enderio:pulsating_alloy_ingot",
+  "mod": "enderio"
+ },
+ "pulsating_crystal": {
+  "item": "enderio:pulsating_crystal",
+  "mod": "enderio"
+ },
+ "purple_geode": {
+  "item": "wyrmroost:purple_geode",
+  "mod": "wyrmroost"
+ },
+ "purple_matter": {
+  "item": "projectexpansion:purple_matter",
+  "mod": "projectexpansion"
+ },
+ "pyrium": {
+  "item": "irons_spellbooks:pyrium_ingot",
+  "mod": "irons_spellbooks"
+ },
+ "quartz_enriched_copper": {
+  "item": "refinedstorage:quartz_enriched_copper",
+  "mod": "refinedstorage"
+ },
+ "quartz_enriched_iron": {
+  "item": "refinedstorage:quartz_enriched_iron",
+  "mod": "refinedstorage"
+ },
+ "quartz_fiber": {
+  "item": "ae2:quartz_fiber",
+  "mod": "ae2"
+ },
+ "quartz_hook": {
+  "item": "aquaculture:quartz_hook",
+  "mod": "aquaculture"
+ },
+ "quicksilver": {
+  "item": "thaumaturge:quicksilver",
+  "mod": "thaumaturge"
+ },
+ "racoon_tail": {
+  "item": "alexsmobs:raccoon_tail",
+  "mod": "alexsmobs"
+ },
+ "randomium": {
+  "item": "randomium:randomium",
+  "mod": "randomium"
+ },
+ "ravager_hide": {
+  "item": "quark:ravager_hide",
+  "mod": "quark"
+ },
+ "raven_feather": {
+  "item": "twilightforest:raven_feather",
+  "mod": "twilightforest"
+ },
+ "raw_brilliance": {
+  "item": "malum:raw_brilliance",
+  "mod": "malum"
+ },
+ "red_geode": {
+  "item": "wyrmroost:red_geode",
+  "mod": "wyrmroost"
+ },
+ "red_matter": {
+  "item": "projecte:red_matter",
+  "mod": "projecte"
+ },
+ "red_string": {
+  "item": "botania:red_string",
+  "mod": "botania"
+ },
+ "red_thread": {
+  "item": "twilightforest:red_thread",
+  "mod": "twilightforest"
+ },
+ "redstone_hook": {
+  "item": "aquaculture:redstone_hook",
+  "mod": "aquaculture"
+ },
+ "refined_soulstone": {
+  "item": "malum:refined_soulstone",
+  "mod": "malum"
+ },
+ "regalium": {
+  "item": "undergarden:regalium_crystal",
+  "mod": "undergarden"
+ },
+ "reinforced_alloy": {
+  "item": "mekanism:alloy_reinforced",
+  "mod": "mekanism"
+ },
+ "reinforced_echo_shard": {
+  "item": "deeperdarker:reinforced_echo_shard",
+  "mod": "deeperdarker"
+ },
+ "relic_gold": {
+  "item": "companions:relic_gold",
+  "mod": "companions"
+ },
+ "resonance_shard": {
+  "item": "pastel:resonance_shard",
+  "mod": "pastel"
+ },
+ "resonarium": {
+  "item": "deeperdarker:resonarium_plate",
+  "mod": "deeperdarker"
+ },
+ "resonating_gem": {
+  "item": "astralsorcery:resonating_gem",
+  "mod": "astralsorcery"
+ },
+ "resplendent_feather": {
+  "item": "pastel:resplendent_feather",
+  "mod": "pastel"
+ },
+ "restonia_crystal": {
+  "item": "actuallyadditions:restonia_crystal",
+  "mod": "actuallyadditions"
+ },
+ "rifting": {
+  "item": "thaumaturgetechcompats:rifting_ingot",
+  "mod": "thaumaturgetechcompats"
+ },
+ "roadrunner_feather": {
+  "item": "alexsmobs:roadrunner_feather",
+  "mod": "alexsmobs"
+ },
+ "rock_crystal": {
+  "item": "astralsorcery:rock_crystal",
+  "mod": "astralsorcery"
+ },
+ "rocky_shell": {
+  "item": "alexsmobs:rocky_shell",
+  "mod": "alexsmobs"
+ },
+ "rogdorium": {
+  "item": "undergarden:rogdorium",
+  "mod": "undergarden"
+ },
+ "rope": {
+  "item": "quark:rope",
+  "mod": "quark"
+ },
+ "rose_quartz": {
+  "item": "create:polished_rose_quartz",
+  "mod": "create"
+ },
+ "rotten_flesh": {
+  "item": "minecraft:rotten_flesh",
+  "mod": "minecraft"
+ },
+ "sacred_spirit": {
+  "item": "malum:sacred_spirit",
+  "mod": "malum"
+ },
+ "salis": {
+  "item": "thaumaturgetechcompats:salis_ingot",
+  "mod": "thaumaturgetechcompats"
+ },
+ "sapphire": {
+  "item": "iceandfire:sapphire_gem",
+  "mod": "iceandfire"
+ },
+ "sculk_bone": {
+  "item": "deeperdarker:sculk_bone",
+  "mod": "deeperdarker"
+ },
+ "sculk_jaw": {
+  "item": "deeperdarker:sculk_jaw",
+  "mod": "deeperdarker"
+ },
+ "sea_serpent_fang": {
+  "item": "iceandfire:sea_serpent_fang",
+  "mod": "iceandfire"
+ },
+ "sea_serpent_scale": {
+  "item": "iceandfire:sea_serpent_scales_blue",
+  "mod": "iceandfire"
+ },
+ "sea_urchin_spine": {
+  "item": "hybrid_aquatic:sea_urchin_spine",
+  "mod": "hybrid_aquatic"
+ },
+ "seed_of_chaos": {
+  "item": "born_in_chaos_v1:seedof_chaos",
+  "mod": "born_in_chaos_v1"
+ },
+ "selenite": {
+  "item": "hexerei:selenite_shard",
+  "mod": "hexerei"
+ },
+ "serpent_tooth": {
+  "item": "alexsmobs:bone_serpent_tooth",
+  "mod": "alexsmobs"
+ },
+ "serrated_shark_tooth": {
+  "item": "alexsmobs:serrated_shark_tooth",
+  "mod": "alexsmobs"
+ },
+ "shadow_gem": {
+  "item": "eidolon_repraised:shadow_gem",
+  "mod": "eidolon_repraised"
+ },
+ "shark_tooth": {
+  "item": "hybrid_aquatic:shark_tooth",
+  "mod": "hybrid_aquatic"
+ },
+ "shed_snake_skin": {
+  "item": "alexsmobs:shed_snake_skin",
+  "mod": "alexsmobs"
+ },
+ "shimmerstone_gem": {
+  "item": "pastel:shimmerstone_gem",
+  "mod": "pastel"
+ },
+ "shiny_scale": {
+  "item": "iceandfire:shiny_scales",
+  "mod": "iceandfire"
+ },
+ "silk": {
+  "item": "crittersandcompanions:silk",
+  "mod": "crittersandcompanions"
+ },
+ "silverleaf": {
+  "item": "voidinspire:silverleaf_ingot",
+  "mod": "voidinspire"
+ },
+ "siren_tear": {
+  "item": "iceandfire:siren_tear",
+  "mod": "iceandfire"
+ },
+ "skrill_scale": {
+  "item": "bookofdragons:skrill_scales",
+  "mod": "bookofdragons"
+ },
+ "smokey_quartz": {
+  "item": "thaumaturgetinker:dark_quartz",
+  "mod": "thaumaturge_tinkerer"
+ },
+ "snail_shell": {
+  "item": "spawn:snail_shell",
+  "mod": "spawn"
+ },
+ "soul_bead": {
+  "item": "quark:soul_bead",
+  "mod": "quark"
+ },
+ "soul_crystal": {
+  "item": "deeperdarker:soul_crystal",
+  "mod": "deeperdarker"
+ },
+ "soul_heart": {
+  "item": "alexsmobs:soul_heart",
+  "mod": "alexsmobs"
+ },
+ "soul_shard": {
+  "item": "eidolon_repraised:soul_shard",
+  "mod": "eidolon_repraised"
+ },
+ "soul_stained_steel": {
+  "item": "malum:soul_stained_steel_ingot",
+  "mod": "malum"
+ },
+ "soularium": {
+  "item": "enderio:soularium_ingot",
+  "mod": "enderio"
+ },
+ "soulium": {
+  "item": "mysticalagriculture:soulium_ingot",
+  "mod": "mysticalagriculture"
+ },
+ "soulscale": {
+  "item": "tide:soulscale",
+  "mod": "tide"
+ },
+ "soulwoven_silk": {
+  "item": "malum:soulwoven_silk",
+  "mod": "malum"
+ },
+ "source_gem": {
+  "item": "ars_nouveau:source_gem",
+  "mod": "ars_nouveau"
+ },
+ "speed_stinger_scale": {
+  "item": "bookofdragons:speed_stinger_scales",
+  "mod": "bookofdragons"
+ },
+ "spell_cloth": {
+  "item": "botania:spell_cloth",
+  "mod": "botania"
+ },
+ "spider_mandible": {
+  "item": "born_in_chaos_v1:spider_mandible",
+  "mod": "born_in_chaos_v1"
+ },
+ "spiked_scute": {
+  "item": "alexsmobs:spiked_scute",
+  "mod": "alexsmobs"
+ },
+ "spiked_turtle_shell": {
+  "item": "alexsmobs:spiked_turtle_shell",
+  "mod": "alexsmobs"
+ },
+ "spikey_claws": {
+  "item": "evilcraft:spikey_claws",
+  "mod": "evilcraft"
+ },
+ "spiny_shell": {
+  "item": "born_in_chaos_v1:spiny_shell",
+  "mod": "born_in_chaos_v1"
+ },
+ "spirit_attuned_gem": {
+  "item": "occultism:spirit_attuned_gem",
+  "mod": "occultism"
+ },
+ "spirited_crystal": {
+  "item": "powah:crystal_spirited",
+  "mod": "powah"
+ },
+ "star_fragment": {
+  "item": "pastel:star_fragment",
+  "mod": "pastel"
+ },
+ "starmetal": {
+  "item": "astralsorcery:starmetal_ingot",
+  "mod": "astralsorcery"
+ },
+ "steel_chainmail": {
+  "item": "magistuarmory:steel_chainmail",
+  "mod": "magistuarmory"
+ },
+ "steeleaf_ingot": {
+  "item": "twilightforest:steeleaf_ingot",
+  "mod": "twilightforest"
+ },
+ "storm_stone": {
+  "item": "pastel:storm_stone",
+  "mod": "pastel"
+ },
+ "straddlite": {
+  "item": "alexsmobs:straddlite",
+  "mod": "alexsmobs"
+ },
+ "stratine": {
+  "item": "pastel:stratine_gem",
+  "mod": "pastel"
+ },
+ "straw": {
+  "item": "farmersdelight:straw",
+  "mod": "farmersdelight"
+ },
+ "stymphalian_feather": {
+  "item": "iceandfire:stymphalian_bird_feather",
+  "mod": "iceandfire"
+ },
+ "sun_crystal": {
+  "item": "excessive_utilities:sun_crystal",
+  "mod": "excessive_utilities"
+ },
+ "supplementaries_flax": {
+  "item": "supplementaries:flax",
+  "mod": "supplementaries"
+ },
+ "supremium": {
+  "item": "mysticalagriculture:supremium_ingot",
+  "mod": "mysticalagriculture"
+ },
+ "taint_fibre": {
+  "item": "thaumaturge:taint_fibre",
+  "mod": "thaumaturge"
+ },
+ "tanned_leather": {
+  "item": "twilightforest:tanned_leather",
+  "mod": "twilightforest"
+ },
+ "tarantula_hawk_wing": {
+  "item": "alexsmobs:tarantula_hawk_wing_fragment",
+  "mod": "alexsmobs"
+ },
+ "tattered_cloth": {
+  "item": "eidolon_repraised:tattered_cloth",
+  "mod": "eidolon_repraised"
+ },
+ "teleportation_core": {
+  "item": "mekanism:teleportation_core",
+  "mod": "mekanism"
+ },
+ "termite_shard": {
+  "item": "born_in_chaos_v1:diamond_termite_shard",
+  "mod": "born_in_chaos_v1"
+ },
+ "terra_vis_crystal": {
+  "item": "thaumaturge:crystal_terra",
+  "mod": "thaumaturge"
+ },
+ "terrasteel": {
+  "item": "botania:terrasteel_ingot",
+  "mod": "botania"
+ },
+ "terrible_terror_scale": {
+  "item": "bookofdragons:terrible_terror_scales",
+  "mod": "bookofdragons"
+ },
+ "tertium": {
+  "item": "mysticalagriculture:tertium_ingot",
+  "mod": "mysticalagriculture"
+ },
+ "thaumic_fabric": {
+  "item": "thaumaturge:fabric",
+  "mod": "thaumaturge"
+ },
+ "thaumium": {
+  "item": "thaumaturge:ingot_thaumium",
+  "mod": "thaumaturge"
+ },
+ "thrasher_tooth": {
+  "item": "upgrade_aquatic:thrasher_tooth",
+  "mod": "upgrade_aquatic"
+ },
+ "tigers_eye": {
+  "item": "antarchy:tigers_eye",
+  "mod": "antarchy"
+ },
+ "time_crystal": {
+  "item": "justdirethings:time_crystal",
+  "mod": "justdirethings"
+ },
+ "timeworn_fabric": {
+  "item": "apotheosis:timeworn_fabric",
+  "mod": "apotheosis"
+ },
+ "topaz_shard": {
+  "item": "pastel:topaz_shard",
+  "mod": "pastel"
+ },
+ "treated_leather": {
+  "item": "twilightforest:treated_leather",
+  "mod": "twilightforest"
+ },
+ "treated_wood": {
+  "item": "immersiveengineering:stick_treated",
+  "mod": "immersiveengineering"
+ },
+ "troll_leather": {
+  "item": "iceandfire:troll_leather_forest",
+  "mod": "iceandfire"
+ },
+ "troll_tusk": {
+  "item": "iceandfire:troll_tusk",
+  "mod": "iceandfire"
+ },
+ "true_perfect_buddysteel": {
+  "item": "buddycards:true_perfect_buddysteel_ingot",
+  "mod": "buddycards"
+ },
+ "twilight_crystal": {
+  "item": "thaumictwilight:twilight_crystal",
+  "mod": "thaumictwilight"
+ },
+ "twisting_vines": {
+  "item": "minecraft:twisting_vines",
+  "mod": "minecraft"
+ },
+ "twistytwig": {
+  "item": "undergarden:twistytwig",
+  "mod": "undergarden"
+ },
+ "typhonite_spike": {
+  "item": "antarchy:typhonite_spike",
+  "mod": "antarchy"
+ },
+ "umbral_spirit": {
+  "item": "malum:umbral_spirit",
+  "mod": "malum"
+ },
+ "unobtainium": {
+  "item": "allthemodium:unobtainium_ingot",
+  "mod": "allthemodium"
+ },
+ "unobtainium_allthemodium_alloy": {
+  "item": "allthemodium:unobtainium_allthemodium_alloy_ingot",
+  "mod": "allthemodium"
+ },
+ "unobtainium_vibranium_alloy": {
+  "item": "allthemodium:unobtainium_vibranium_alloy_ingot",
+  "mod": "allthemodium"
+ },
+ "unstable_ingot": {
+  "item": "excessive_utilities:unstable_ingot",
+  "mod": "excessive_utilities"
+ },
+ "uraninite": {
+  "item": "powah:uraninite",
+  "mod": "powah"
+ },
+ "utheric_shard": {
+  "item": "undergarden:utheric_shard",
+  "mod": "undergarden"
+ },
+ "utherium": {
+  "item": "undergarden:utherium_crystal",
+  "mod": "undergarden"
+ },
+ "vengeance_essence": {
+  "item": "evilcraft:vengeance_essence",
+  "mod": "evilcraft"
+ },
+ "vibranium": {
+  "item": "allthemodium:vibranium_ingot",
+  "mod": "allthemodium"
+ },
+ "vibranium_allthemodium_alloy": {
+  "item": "allthemodium:vibranium_allthemodium_alloy_ingot",
+  "mod": "allthemodium"
+ },
+ "vibrant_alloy": {
+  "item": "enderio:vibrant_alloy_ingot",
+  "mod": "enderio"
+ },
+ "vibrant_crystal": {
+  "item": "enderio:vibrant_crystal",
+  "mod": "enderio"
+ },
+ "violet_matter": {
+  "item": "projectexpansion:violet_matter",
+  "mod": "projectexpansion"
+ },
+ "vitium_vis_crystal": {
+  "item": "thaumaturge:crystal_vitium",
+  "mod": "thaumaturge"
+ },
+ "void_core": {
+  "item": "cataclysm:void_core",
+  "mod": "cataclysm"
+ },
+ "void_crystal": {
+  "item": "actuallyadditions:void_crystal",
+  "mod": "actuallyadditions"
+ },
+ "void_jaw": {
+  "item": "cataclysm:void_jaw",
+  "mod": "cataclysm"
+ },
+ "void_metal": {
+  "item": "thaumaturge:ingot_void",
+  "mod": "thaumaturge"
+ },
+ "void_worm": {
+  "item": "alexsmobs:void_worm_mandible",
+  "mod": "alexsmobs"
+ },
+ "void_worm_beak": {
+  "item": "alexsmobs:void_worm_beak",
+  "mod": "alexsmobs"
+ },
+ "void_worm_eye": {
+  "item": "alexsmobs:void_worm_eye",
+  "mod": "alexsmobs"
+ },
+ "warden_carapace": {
+  "item": "deeperdarker:warden_carapace",
+  "mod": "deeperdarker"
+ },
+ "warden_tendril": {
+  "item": "apothic_enchanting:warden_tendril",
+  "mod": "apothic_enchanting"
+ },
+ "water_essence": {
+  "item": "ars_nouveau:water_essence",
+  "mod": "ars_nouveau"
+ },
+ "weather_crystal": {
+  "item": "enderio:weather_crystal",
+  "mod": "enderio"
+ },
+ "weeping_vines": {
+  "item": "minecraft:weeping_vines",
+  "mod": "minecraft"
+ },
+ "werewolf_bone": {
+  "item": "evilcraft:werewolf_bone",
+  "mod": "evilcraft"
+ },
+ "werewolf_fur": {
+  "item": "evilcraft:werewolf_fur",
+  "mod": "evilcraft"
+ },
+ "whale_tooth": {
+  "item": "alexsmobs:cachalot_whale_tooth",
+  "mod": "alexsmobs"
+ },
+ "whispering_death_scale": {
+  "item": "bookofdragons:whisperingdeath_scales",
+  "mod": "bookofdragons"
+ },
+ "white_matter": {
+  "item": "projectexpansion:white_matter",
+  "mod": "projectexpansion"
+ },
+ "whole_tarantula_hawk_wing": {
+  "item": "alexsmobs:tarantula_hawk_wing",
+  "mod": "alexsmobs"
+ },
+ "wicked_spirit": {
+  "item": "malum:wicked_spirit",
+  "mod": "malum"
+ },
+ "wicked_weave": {
+  "item": "eidolon_repraised:wicked_weave",
+  "mod": "eidolon_repraised"
+ },
+ "wild_vines": {
+  "item": "quark:cut_vine",
+  "mod": "quark"
+ },
+ "wilden_horn": {
+  "item": "ars_nouveau:wilden_horn",
+  "mod": "ars_nouveau"
+ },
+ "wilden_wing": {
+  "item": "ars_nouveau:wilden_wing",
+  "mod": "ars_nouveau"
+ },
+ "witchcraft_bone": {
+  "item": "twilightdelight:witchcraft_bone",
+  "mod": "twilightdelight"
+ },
+ "witherbone": {
+  "item": "iceandfire:witherbone",
+  "mod": "iceandfire"
+ },
+ "withered_heart": {
+  "item": "eidolon_repraised:withered_heart",
+  "mod": "eidolon_repraised"
+ },
+ "withering_soul": {
+  "item": "mysticalagradditions:withering_soul",
+  "mod": "mysticalagradditions"
+ },
+ "witherite": {
+  "item": "cataclysm:witherite_ingot",
+  "mod": "cataclysm"
+ },
+ "worm_tooth": {
+  "item": "antarchy:worm_tooth",
+  "mod": "antarchy"
+ },
+ "wraith_heart": {
+  "item": "eidolon_repraised:wraith_heart",
+  "mod": "eidolon_repraised"
+ },
+ "wrought_iron": {
+  "item": "twilightforest:wrought_iron_bar",
+  "mod": "twilightforest"
+ },
+ "xpetrified_orb": {
+  "item": "forbidden_arcanus:xpetrified_orb",
+  "mod": "forbidden_arcanus"
+ },
+ "yellow_matter": {
+  "item": "projectexpansion:yellow_matter",
+  "mod": "projectexpansion"
+ },
+ "zanite": {
+  "item": "aether:zanite_gemstone",
+  "mod": "aether"
+ },
+ "zeith_fur": {
+  "item": "thaumadditions:zeith_fur",
+  "mod": "thaumadditions"
+ },
+ "zeiton": {
+  "item": "timevortex:zeiton_ingot",
+  "mod": "timevortex"
+ },
+ "zeiton_steel": {
+  "item": "timevortex:zeiton_steel_ingot",
+  "mod": "timevortex"
+ },
+ "zombie_heart": {
+  "item": "eidolon_repraised:zombie_heart",
+  "mod": "eidolon_repraised"
+ }
+}

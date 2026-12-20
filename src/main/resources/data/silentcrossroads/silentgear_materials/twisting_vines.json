@@ -1,6 +1,4 @@
 {
-  "type": "silentgear:simple",
-  "parent": "silentgear:empty",
   "crafting": {
     "can_salvage": true,
     "categories": [
@@ -21,15 +19,16 @@
     },
     "name_prefix": ""
   },
+  "parent": "silentgear:empty",
   "properties": {
     "silentgear:binding": {
-      "repair_efficiency": {
-        "operation": "MULTIPLY_BASE",
-        "value": 0.025
-      },
       "ranged_damage": {
         "operation": "MULTIPLY_BASE",
-        "value": 0.1
+        "value": 0.15
+      },
+      "repair_efficiency": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.05
       },
       "traits": [
         {
@@ -39,5 +38,6 @@
         }
       ]
     }
-  }
+  },
+  "type": "silentgear:simple"
 }

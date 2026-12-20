@@ -1,0 +1,476 @@
+[
+ {
+  "id": "allthemodium",
+  "difficulty": 3.75,
+  "half": "bulwark",
+  "level": 3
+ },
+ {
+  "id": "vibranium",
+  "difficulty": 4.25,
+  "half": "warborn",
+  "level": 3
+ },
+ {
+  "id": "unobtainium",
+  "difficulty": 4.75,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "unobtainium_allthemodium_alloy",
+  "difficulty": 4.75,
+  "half": "bulwark",
+  "level": 4
+ },
+ {
+  "id": "unobtainium_vibranium_alloy",
+  "difficulty": 4.75,
+  "half": "warborn",
+  "level": 4
+ },
+ {
+  "id": "vibranium_allthemodium_alloy",
+  "difficulty": 4.25,
+  "half": "bulwark",
+  "level": 3
+ },
+ {
+  "id": "crystal_matrix",
+  "difficulty": 4.5,
+  "half": "warborn",
+  "level": 4
+ },
+ {
+  "id": "neutronium",
+  "difficulty": 4.75,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "infinity",
+  "difficulty": 5.0,
+  "half": "star",
+  "level": 4
+ },
+ {
+  "id": "gronckle_iron",
+  "difficulty": 3.0,
+  "half": "dragon",
+  "level": 2
+ },
+ {
+  "id": "belzium",
+  "difficulty": 3.25,
+  "half": "dragon",
+  "level": 2
+ },
+ {
+  "id": "terrasteel",
+  "difficulty": 3.5,
+  "half": "verdant",
+  "level": 3
+ },
+ {
+  "id": "gaia",
+  "difficulty": 4.5,
+  "half": "verdant",
+  "level": 4
+ },
+ {
+  "id": "perfect_buddysteel",
+  "difficulty": 3.0,
+  "half": "fortune",
+  "level": 2
+ },
+ {
+  "id": "true_perfect_buddysteel",
+  "difficulty": 3.5,
+  "half": "fortune",
+  "level": 3
+ },
+ {
+  "id": "cursium",
+  "difficulty": 4.5,
+  "half": "blood",
+  "level": 4
+ },
+ {
+  "id": "enderite",
+  "difficulty": 3.75,
+  "half": "ender",
+  "level": 3
+ },
+ {
+  "id": "relic_gold",
+  "difficulty": 3.75,
+  "half": "holy",
+  "level": 3
+ },
+ {
+  "id": "arcane_gold",
+  "difficulty": 3.0,
+  "half": "arcane",
+  "level": 2
+ },
+ {
+  "id": "evil_infused_iron",
+  "difficulty": 3.75,
+  "half": "shadow",
+  "level": 3
+ },
+ {
+  "id": "ghost_ingot",
+  "difficulty": 3.25,
+  "half": "shadow",
+  "level": 2
+ },
+ {
+  "id": "pink_slime",
+  "difficulty": 3.25,
+  "half": "bounce",
+  "level": 2
+ },
+ {
+  "id": "arcane_ingot",
+  "difficulty": 3.0,
+  "half": "arcane",
+  "level": 2
+ },
+ {
+  "id": "pyrium",
+  "difficulty": 3.5,
+  "half": "ember",
+  "level": 3
+ },
+ {
+  "id": "eclipse_alloy",
+  "difficulty": 4.25,
+  "half": "shadow",
+  "level": 3
+ },
+ {
+  "id": "malignant_pewter",
+  "difficulty": 3.5,
+  "half": "blood",
+  "level": 3
+ },
+ {
+  "id": "imperium",
+  "difficulty": 3.0,
+  "half": "warborn",
+  "level": 2
+ },
+ {
+  "id": "supremium",
+  "difficulty": 3.5,
+  "half": "warborn",
+  "level": 3
+ },
+ {
+  "id": "awakened_supremium",
+  "difficulty": 4.0,
+  "half": "warborn",
+  "level": 3
+ },
+ {
+  "id": "insanium",
+  "difficulty": 4.5,
+  "half": "warborn",
+  "level": 4
+ },
+ {
+  "id": "iesnium",
+  "difficulty": 3.0,
+  "half": "ender",
+  "level": 2
+ },
+ {
+  "id": "energite",
+  "difficulty": 3.0,
+  "half": "energy",
+  "level": 2
+ },
+ {
+  "id": "duratium",
+  "difficulty": 3.25,
+  "half": "bulwark",
+  "level": 2
+ },
+ {
+  "id": "prometheum",
+  "difficulty": 5.0,
+  "half": "promethean",
+  "level": 4
+ },
+ {
+  "id": "dark_matter",
+  "difficulty": 3.5,
+  "half": "matter",
+  "level": 3
+ },
+ {
+  "id": "magenta_matter",
+  "difficulty": 4.5,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "pink_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "purple_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "violet_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "blue_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "cyan_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "green_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "lime_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "yellow_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "orange_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "white_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "fading_matter",
+  "difficulty": 5.0,
+  "half": "matter",
+  "level": 4
+ },
+ {
+  "id": "void_metal",
+  "difficulty": 4.0,
+  "half": "void",
+  "level": 3
+ },
+ {
+  "id": "adaminite",
+  "difficulty": 4.5,
+  "half": "bulwark",
+  "level": 4
+ },
+ {
+  "id": "mithminite",
+  "difficulty": 5.0,
+  "half": "arcane",
+  "level": 4
+ },
+ {
+  "id": "ichorium",
+  "difficulty": 4.5,
+  "half": "holy",
+  "level": 4
+ },
+ {
+  "id": "crimson_metal",
+  "difficulty": 4.5,
+  "half": "blood",
+  "level": 4
+ },
+ {
+  "id": "fibric",
+  "difficulty": 4.25,
+  "half": "chaos",
+  "level": 3
+ },
+ {
+  "id": "rifting",
+  "difficulty": 4.25,
+  "half": "ender",
+  "level": 3
+ },
+ {
+  "id": "salis",
+  "difficulty": 4.0,
+  "half": "arcane",
+  "level": 3
+ },
+ {
+  "id": "dwarf_star_alloy",
+  "difficulty": 3.25,
+  "half": "matter",
+  "level": 2
+ },
+ {
+  "id": "steeleaf_ingot",
+  "difficulty": 3.0,
+  "half": "verdant",
+  "level": 2
+ },
+ {
+  "id": "fiery_ingot",
+  "difficulty": 3.75,
+  "half": "ember",
+  "level": 3
+ },
+ {
+  "id": "wrought_iron",
+  "difficulty": 4.0,
+  "half": "bulwark",
+  "level": 3
+ },
+ {
+  "id": "rogdorium",
+  "difficulty": 3.0,
+  "half": "bulwark",
+  "level": 2
+ },
+ {
+  "id": "forgotten_metal",
+  "difficulty": 3.75,
+  "half": "time",
+  "level": 3
+ },
+ {
+  "id": "arcane_silver",
+  "difficulty": 3.0,
+  "half": "holy",
+  "level": 2
+ },
+ {
+  "id": "crimson_alloy",
+  "difficulty": 3.25,
+  "half": "blood",
+  "level": 2
+ },
+ {
+  "id": "dream_metal",
+  "difficulty": 4.25,
+  "half": "star",
+  "level": 3
+ },
+ {
+  "id": "charged_void_metal",
+  "difficulty": 4.5,
+  "half": "void",
+  "level": 4
+ },
+ {
+  "id": "crimson_gem",
+  "difficulty": 3.0,
+  "half": "blood",
+  "level": 2
+ },
+ {
+  "id": "bismuth_crystal",
+  "difficulty": 3.25,
+  "half": "chaos",
+  "level": 2
+ },
+ {
+  "id": "carminite",
+  "difficulty": 4.25,
+  "half": "ember",
+  "level": 3
+ },
+ {
+  "id": "celestial_crystal",
+  "difficulty": 3.5,
+  "half": "star",
+  "level": 3
+ },
+ {
+  "id": "chaos_heart",
+  "difficulty": 5.0,
+  "half": "chaos",
+  "level": 4
+ },
+ {
+  "id": "dragonstone",
+  "difficulty": 3.0,
+  "half": "dragon",
+  "level": 2
+ },
+ {
+  "id": "empowered_diamatine_crystal",
+  "difficulty": 3.25,
+  "half": "bulwark",
+  "level": 2
+ },
+ {
+  "id": "nitro_crystal",
+  "difficulty": 4.0,
+  "half": "storm",
+  "level": 3
+ },
+ {
+  "id": "paltaeria",
+  "difficulty": 3.0,
+  "half": "sky",
+  "level": 2
+ },
+ {
+  "id": "prescient_crystal",
+  "difficulty": 3.5,
+  "half": "time",
+  "level": 3
+ },
+ {
+  "id": "primordial_pearl",
+  "difficulty": 4.0,
+  "half": "chaos",
+  "level": 3
+ },
+ {
+  "id": "shadow_gem",
+  "difficulty": 3.25,
+  "half": "shadow",
+  "level": 2
+ },
+ {
+  "id": "time_crystal",
+  "difficulty": 3.75,
+  "half": "time",
+  "level": 3
+ },
+ {
+  "id": "utherium",
+  "difficulty": 3.25,
+  "half": "shadow",
+  "level": 2
+ }
+]

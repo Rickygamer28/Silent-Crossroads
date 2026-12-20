@@ -22,11 +22,13 @@ public class SilentCrossroads {
         if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
             container.registerConfig(net.neoforged.fml.config.ModConfig.Type.CLIENT, ClientConfig.SPEC);
             ConfigScreen.register(container);
+            io.github.rickygamer28.silentcrossroads.client.GuideShots.register();
         }
         modBus.addListener(CompatPacks::onAddPackFinders);
         io.github.rickygamer28.silentcrossroads.trait.SilentCrossroadsTraits.register(modBus);
         io.github.rickygamer28.silentcrossroads.trait.ModComponents.register(modBus);
         AlloyItems.register(modBus);
+        GearForgeAlloyRecipe.register(modBus);
         io.github.rickygamer28.silentcrossroads.drill.DrillSetup.register(modBus);
         CrossroadsTab.register(modBus);
         // the item predicate LambDynamicLights uses for glowing gear (compat/dynlights; harmless without it)
@@ -37,6 +39,7 @@ public class SilentCrossroads {
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.register(io.github.rickygamer28.silentcrossroads.bonus.BonusEngine.class);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.bonus.BonusCheck::onServerStarted);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.CraftingCheck::onServerStarted);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ProgressCheck::onServerStarted);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(GearCommand::register);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.compat.EpicKnightsCheck::onServerStarted);
         // trait effects are rebuilt on every data reload: drop the cached trait indexes then
@@ -55,6 +58,19 @@ public class SilentCrossroads {
             LOGGER.info("Productive Metalworks found, enabling the Gear Forge");
             MetalworksCompat.init(modBus);
         }
+        // the guide's flags for materials two mods share under different mod ids (tools/mod_aliases.py)
+        if (ModList.get().isLoaded("patchouli")) {
+            modBus.addListener((net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent e) ->
+                    e.enqueueWork(io.github.rickygamer28.silentcrossroads.compat.PatchouliFlags::set));
+        }
+    }
+
+    /** Whether a mod is loaded; "a|b" (tools/mod_aliases.py): whether any of them is. */
+    public static boolean loaded(String mods) {
+        for (String mod : mods.split("\\|")) {
+            if (ModList.get().isLoaded(mod)) return true;
+        }
+        return false;
     }
 
     public static ResourceLocation id(String path) {

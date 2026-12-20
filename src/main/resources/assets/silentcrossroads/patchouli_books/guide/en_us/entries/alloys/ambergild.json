@@ -1,18 +1,23 @@
 {
   "name": "Ambergild",
-  "icon": "silentcrossroads:ambergild_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/ambergild.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 42,
+  "sortnum": 44,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:ambergild_ingot",
-      "text": "Made from Arcane Gold and Amber, with Honeycomb in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Iron tier: 365 durability, 2 attack, 12 mining speed, 15 armor."
+      "text": "Made from Arcane Gold and Amber, plus Honeycomb in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 1953 durability, 5.5 attack, 16 speed, 23 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:ambergild",
+      "text": "Ambergild gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 3.25 of 5 (late game).$(br2)Melts at $(hot)$(l)1000$() in the Foundry."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Ambergild plates gives:$(br2)$(l)Arcane I:$() 10% less magic damage.$(br)$(l)Chrono I:$() 4% chance to dodge a hit.$(br2)Nine ingots make a $(l)Block of Ambergild$(). With Productive Metalworks, the block melts in the Foundry and molten Ambergild casts back into it in a casting basin."
+      "text": "A full set of Ambergild armor gives:$(br2)$(l)Arcane I:$() 10% less magic damage.$(br)$(l)Chrono I:$() 4% chance to dodge a hit.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:eidolon_repraised,mod:thaumaturge",

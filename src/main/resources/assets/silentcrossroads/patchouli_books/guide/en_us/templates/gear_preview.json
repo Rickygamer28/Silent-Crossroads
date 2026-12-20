@@ -1,0 +1,18 @@
+{
+  "components": [
+    {
+      "type": "patchouli:custom",
+      "class": "io.github.rickygamer28.silentcrossroads.client.GuideGearPreview",
+      "material": "#material",
+      "gear": "#gear",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text",
+      "x": 0,
+      "y": 42
+    }
+  ]
+}

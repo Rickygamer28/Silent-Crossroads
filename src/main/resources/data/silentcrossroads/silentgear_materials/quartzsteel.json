@@ -23,30 +23,31 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 14.0,
-      "armor/boots": 2.0,
-      "armor/chestplate": 6.0,
-      "armor/helmet": 2.0,
-      "armor/leggings": 4.0,
-      "armor_durability": 15.0,
-      "attack_damage": 2.0,
+      "armor": 19.0,
+      "armor/boots": 3.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 5.0,
+      "armor_durability": 24.0,
+      "armor_toughness": 3.0,
+      "attack_damage": 3.0,
       "attack_speed": 0.0,
       "attack_speed/axe": -0.1,
       "charging_value": 0.7,
       "draw_speed": 0.1,
-      "durability": 262.0,
+      "durability": 798.0,
       "enchantment_value": 14.0,
-      "harvest_speed": 6.5,
+      "harvest_speed": 10.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 6.0,
-      "magic_damage": 1.5,
+      "magic_armor": 8.0,
+      "magic_damage": 2.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 0.8,
-      "ranged_damage": 2.0,
+      "ranged_damage": 2.5,
       "rarity": 35.0,
       "traits": [
         {
@@ -84,7 +85,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": -0.1
+        "value": 0.2
       },
       "enchantment_value": [
         {
@@ -112,7 +113,7 @@
       },
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.5
+        "value": 0.8
       },
       "draw_speed": {
         "operation": "ADD",
@@ -120,11 +121,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 30.0
+        "value": 96.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 1.3
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -133,7 +134,7 @@
       },
       "rarity": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 8.0
       },
       "traits": [
         {

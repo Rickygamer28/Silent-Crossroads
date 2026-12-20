@@ -1,0 +1,55 @@
+{
+  "name": "Embers",
+  "icon": "embers:textures/item/ashen_fabric.png",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 150,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Embers, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ashen_fabric",
+      "title": "Ashen Fabric",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Heat-Resistant II, Flexible II (grip); Ashen Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Ash and Dawnstone.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ashen_fabric"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/dawnstone",
+      "title": "Dawnstone",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 855 durability.$(br)$(metal)$(l)Traits:$() Emberforged II, Heat-Resistant II, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_dawnstone"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/dwarven_mithril",
+      "title": "Dwarven Mithril",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1619 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Ashen Ward II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_dwarven_mithril"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ember_crystal",
+      "title": "Ember Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Emberforged II, Fiery II (tip); Fiery Forge II, Searing II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made in a machine.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ember_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ember_shard",
+      "title": "Ember Shard",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Emberforged I, Fiery I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made in a machine.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ember_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/inflictor_gem",
+      "title": "Inflictor Gem",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Inflictor III, Bastion III (coating); Ward Shell III (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Dawnstone.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_inflictor_gem"
+    }
+  ],
+  "flag": "mod:embers"
+}

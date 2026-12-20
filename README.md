@@ -8,7 +8,7 @@ Silent Crossroads adds Silent Gear materials for items from other mods. Each one
 
 | Mod | Materials |
 |---|---|
-| Twilight Forest | Fiery, Ironwood, Knightmetal, Steeleaf, Carminite, Naga Scale, Arctic Fur, Alpha Yeti Fur |
+| Twilight Forest | Fiery, Ironwood, Knightmetal, Steeleaf, Carminite, Naga Scale, Arctic Fur, Alpha Yeti Fur, Raven Feather |
 | Alex's Mobs | 29 mob drops (furs, scutes, teeth, horns, feathers, wings…) |
 | Ars Nouveau | Source Gem, Magebloom Fiber |
 | L_Ender's Cataclysm | Ignitium, Witherite, Monstrous Horn |
@@ -16,6 +16,11 @@ Silent Crossroads adds Silent Gear materials for items from other mods. Each one
 | Mowzie's Mobs | Naga Fang, Ice Crystal (tip), Luminous Jelly (binding), Elokosa Paw (tip), Bluff Rod (handle) |
 | Book of Dragons | Scales of all ten dragons (coatings: Terrible Terror and Hobgobbler early; Gronckle, Deadly Nadder, Speed Stinger, Whispering Death and Hideous Zippleback mid; Monstrous Nightmare, Skrill and Night Fury late) and Fireproof Scalemail (lining and coating) |
 | Supplementaries | Flax (binding and bow string) |
+| Farmer's Delight and add-ons | Canvas (lining and binding), Straw (binding and bow string); Bat Wing fletching (Miner's Delight); Hoglin Hide as Hogskin (My Nether's Delight); Deer Antler tip, Phantom Bone and Witchcraft Bone rods (Twilight Delight) |
+| Spawn | Snail Shell and Big Snail Shell (coatings) |
+| Iron's Spellbooks | Dragonskin (lining and coating), Divine Pearl (setting) |
+| Eidolon | Crimson Gem (gem); Wraith, Withered and Zombie Hearts (settings), Imbued Bones (rod), Raven Feather |
+| Upgrade Aquatic / Born in Chaos | Elder Eye (setting); Born in Chaos's Permafrost Shard works as Iron's Spellbooks' |
 
 ### 0.18: everything else the supported mods had
 
@@ -28,24 +33,24 @@ A check of every supported mod for items that make sense as materials added thes
 | Botania | Mana Pearl, Red String, Spellbinding Cloth |
 | Forbidden Arcanus | Arcanus Dark Matter (gem), Enchanted Soul, Xpetrified Orb |
 | EvilCraft | Dark Power Gem, Hardened Blood Shard, Corrupted Tear, Vengeance Essence, Poison Sac |
-| Thaumaturge Tinkers / Thaumic Twilight | Ichorium (metal), Ichor, Celestial Pearl; Twilight Crystal, Crepusculum Shard |
+| Thaumaturge Tinkers / Thaumic Twilight | Ichorium (metal), Ichor, Celestial Pearl, Smokey Quartz; Twilight Crystal, Crepusculum Shard. All three Tinkerer mods work (Thaumaturge Tinkerer, Thaumaturgic Tinkerer and Thaumaturge Tinkers); Thaumic Twilight's Minotaur Horn, Gelum and Ignis Gems, and Frost, Furious and Plague Pearls |
 | Void Inspire | Dream Crystal, Inspired Void Core, Crimson Eye |
 | Occultism | Awakened Feather (fletching) |
-| Pastel | Dragon Talon, Mermaid's Gem, Shimmerstone, Storm Stone, Star Fragment, Resonance Shard |
+| Pastel | Dragon Talon, Mermaid's Gem, Shimmerstone, Storm Stone, Star Fragment, Resonance Shard, Resplendent Feather |
 | AE2 | Quartz Fiber, Fluix Pearl |
 | Draconic Evolution | Dragon Heart |
 | Excessive Utilities | Moon Stone, Sun Crystal |
 | Powah | Aerial Pearl |
 | Buddycards | Charged Buddysteel, True Perfect Buddysteel |
-| Ice and Fire | Dragon Horn, Fire, Ice and Lightning Dragon Hearts, Hydra Heart, Troll Tusk, Hippogryph Talon, Cyclops Eye, Pixie Wings |
-| Alex's Mobs | Bison Fur Strand, Spiked Turtle Shell, Whole Tarantula Hawk Wing, Void Worm Eye, Soul Heart |
-| Antarchy | Blood Crystal Shard, Tiger's Eye, Lucid Pearl, Primordial Scute, Typhonite Spike, Emperor Scorpion Stinger, Manticore Wing |
+| Ice and Fire | Dragon Horn, Fire, Ice and Lightning Dragon Hearts, Hydra Heart, Troll Tusk, Hippogryph Talon, Cyclops Eye, Pixie Wings; Sapphire (gem) |
+| Alex's Mobs | Bison Fur Strand, Spiked Turtle Shell, Whole Tarantula Hawk Wing, Void Worm Eye, Soul Heart, Void Worm Beak, Guster Eye, Shed Snake Skin |
+| Antarchy | Blood Crystal Shard, Tiger's Eye, Lucid Pearl, Primordial Scute, Typhonite Spike, Emperor Scorpion Stinger, Manticore Wing; Antzilla Scale, Antzilla Pincer, Fission Heart (Antzilla, 2.6); Chitin Spike, Nyxite Spike, Brutalfly Wing, Eye of the Storm, Lucid Eye |
 | Allthemodium | Piglich Heart |
 | Deeper and Darker | Heart of the Deep |
 | Wyrmroost | Drake Backplate, Dragon Soul Crystal |
-| The Undergarden | Brute Tusk |
+| The Undergarden | Brute Tusk, Utheric Shard |
 | Mystical Agradditions | Dragon Scale, Withering Soul |
-| Hybrid Aquatic | Black Pearl, Sea Urchin Spine |
+| Hybrid Aquatic | Black Pearl, Sea Urchin Spine, Comically Large Nautilus Shell |
 | Critters and Companions / Companions | Dragonfly Wing, Pearl; Crystallized Blood, Old Cloth |
 | Quark | Heart of Diamond, Soul Bead |
 | Apotheosis | Godforged Pearl |
@@ -95,10 +100,12 @@ A check of every supported mod for items that make sense as materials added thes
 | Botania (Revived) | Manasteel, Elementium, Terrasteel, Gaia Spirit Ingot, Mana Diamond, Dragonstone |
 | Embers / Iron's Spells | Dawnstone, Dwarven Mithril; Arcane Ingot, Mithril, Pyrium |
 | Oritech / Industrial Foregoing | Energite, Fluxite, Adamant, Duratium, Prometheum; Pink Slime |
-| Book of Dragons / Randomium | Gronckle Iron; Randomium (gem, with Chaos Strike) |
+| Book of Dragons, Dragons of Berk / Randomium | Gronckle Iron (either mod's); Belzium (Dragons of Berk's End ore); Randomium (gem, with Chaos Strike) |
 | Avaritia (Re:Avaritia) | Crystal Matrix, Neutronium and Infinity (as strong as Avaritia's own tools: Infinity has +100 attack and 100 mining speed, Unbreakable); Blaze Cube, Endest Pearl and Diamond Lattice (tips), Infinity Catalyst (coating) |
 
 Up to the netherite tier, their stats sit on one ladder built around Silent Gear's own metals (`LADDER` in `tools/add_metals.py`): iron tier 250 to 650 durability, diamond tier 900 to 1800, netherite tier 2000 to 3700 (tyrian steel is 3652). A material whose mod has gear of its own takes that gear's numbers, read from the mod's jar (`tools/native_gear.py`), converted to Silent Gear's scale for its tier: vanilla iron and diamond gear match Silent Gear's own, and vanilla netherite gear sits in the middle of Silent Gear's netherite tier. They stay within 5% of their tier, and their armor follows their place in it. Materials without gear of their own keep their order in their tier, and one crafted from another is never weaker than it. Buddysteel, Inferium and Prudentium are diamond tier and Tertium, Perfect Buddysteel, Gobber and Ghost Ingot netherite tier, as strong as their own gear (2026-12 balance review; Void Metal keeps its stats, since Thaumaturge's void tools repair themselves). `tools/balance_review.py` writes the review report.
+
+**Effort and reward (2026-12):** on top of that, every mod metal and gem used as a head is as strong as it is hard to get. `tools/metal_difficulty.py` scores each one from 1 to 5 from where it comes from (ore, mob, chest, boss, fishing, farming or a recipe), how rare the ore is and in which dimension, how tough the boss is, how many steps the recipe takes and any progression lock, read from the mods' jars and checked by hand (entries marked "estimate" had no clear source). That score picks a target among all metals: difficulty 1 aims at the 10th percentile, 5 at the 90th, a little lower for materials with strong traits and a little higher for weak ones, and each stat keeps the material's own profile (what it was best at stays its best). Stats below the target are raised; nothing is lowered. Gems are measured against the metals, so a difficulty 3 gem sits where a difficulty 3 metal does. A crafted material's score starts from its hardest ingredient's own difficulty and counts only the steps after it, and it is never weaker than a listed ingredient. Targets are read off a smoothed curve through all the metals' stats, so a quarter point of difficulty never doubles a stat where many endgame metals crowd together. The score also counts built-in waiting (`TIME`: the neutron collector, one dream shard a night, goo spreading, slow-growing crystals), dangerous places (`DANGER`: the Frosted Prison, the Dark Tower, Eidolon catacombs, the deep dark, the Eldritch Guardian...) and the material's place in its own mod (`MOD_ORDER`: each mod's progression, so Twilight Forest's Knightmetal comes after the Hydra's Fiery ingot and before Carminite, a quarter point at each step). A material whose stats before balancing sit well above what its difficulty asks for (more than 25 points above its target percentile, or 14 for one that copies its own mod's gear) meets its target half way where it is above it (`MIDDLE` in `tools/balance.py`, measured each build, so new materials sort themselves out); these, such as the Allthemodium and Mystical Agriculture metals and the Gobbers, and the alloys made from them are the only materials balancing lowers. `tools/balance_check.py` checks every material after each build (nothing below the 0.36.4 release, alloys and crafted materials at least as strong as what they're made from, armor pieces adding up, set levels) and stops the build on a failure. `tools/balance.py` does it from the stats before balancing (`tools/metal_baseline.json`), so running it again changes nothing. Then `tools/alloys.py --restat` scores every Crossroads alloy like a crafted metal (`alloy_difficulty` in `tools/metal_difficulty.py`): it starts from the hardest thing that goes into it, its hardest metal or its catalyst when that is harder (a nether star, a beacon, dragon's breath, a heavy core...), plus a quarter point for the alloying and an eighth for each metal past two. Its stats are set from that difficulty the same way as a metal's (the percentile, the trait adjustment and its own profile, which moves a stat at most 5 percentile points so one metal far off the curve can't push it to the top), and are never below its best metal plus the usual alloy bonus (5% from two metals, 8% from three, 10% from four), nor below its stats before balancing. Tips and coatings are lifted to the same percentile and rods grow with difficulty, like the metals'; each armor piece keeps its share. Alloys stay just under the strongest metal (Unobtainium-Vibranium Alloy), but still beat their best metal by half their usual step; Neutronic Draconium and Eternium are allowed past it. The scores are written to `tools/alloy_difficulty.json`. Players can see every score: each material's card in the guide and each alloy's page has a Difficulty line (the score, early game to the very top, and where it comes from), and with JEI or EMI every material and alloy has a difficulty page saying the same (`tools/difficulty_info.py` writes `material_difficulty.json`, which the pages read). Tips (durability, attack, mining speed) and coating toughness are lifted the same way as heads, against every metal's and gem's tip or coating, and a rod's durability bonus grows with difficulty past 2 (+20% up to +32% at difficulty 5); alloys take the best of their metals' tips, coatings and rods (`tools/part_baseline.json` keeps the parts before balancing). The Twilight Forest boss hides (Naga Scale, Alpha Yeti Fur) are scored as boss drops and only their armor stats are lifted. The 392 materials only used for parts (bones, strings, furs, scales, shells, teeth, spirits, essences, cells...) are scored the same way (`PARTS` in `tools/metal_difficulty.py`: mob or boss drop, chest, fishing, farming, a recipe, with the same `TIME`, `DANGER` and ingredient rules), and each useful stat of each of their parts (rod, binding, grip, cord, lining, coating, tip, setting, fletching) is raised to the percentile its difficulty picks among the other part materials with that same part, stat and operation, never lowered, and never below an ingredient's same part. Penalties stay as they are. The few that also make armor or arrowheads have those stats measured against each other, so cheap hides stay light armor and elytra wings keep their elytra armor (`tools/part_material_baseline.json` keeps their stats before balancing).
 
 Endgame materials (`ENDGAME` in `tools/add_metals.py`) are as strong as their own mod's gear, with the numbers read from each mod's tool tiers. Mining speed is never below 18, the top of the netherite tier.
 
@@ -129,7 +136,7 @@ AE2 Certus, Charged Certus and Fluix, the six Ender IO crystals, Malum Cthonic G
 
 ### Handles, bindings, grips, fletchings, coatings and tips
 
-311 part-only materials from mod items (`tools/parts.py`): metal, wood and bone rods, strings, silks, ropes and vines, leathers, furs and magic fabrics, feathers, scales, shells and boss drops as coatings, teeth, claws and spikes as tips, and boss eyes, tears and cores as jewelry settings.
+348 part-only materials from mod items (`tools/parts.py`): metal, wood and bone rods, strings, silks, ropes and vines, leathers, furs and magic fabrics, feathers, scales, shells and boss drops as coatings, teeth, claws and spikes as tips, and boss eyes, tears and cores as jewelry settings.
 
 Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handles, its dragon scales (one coating per element: the fire, ice and lightning colours each protect armor against their own element and dragon's breath), Hydra and Sea Serpent Fangs, Dread Shards, Deathworm Chitin, Siren Tears and Cockatrice Eyes; Cataclysm's Essence of the Storm, Void Core, Lava Power Cell, Chitin Claw, Void Jaw, Blazing Bone, Dying Ember, Lacrima and Amethyst Crab Shell; and Twilight Forest's Fiery Blood, Fiery Tears, Exanimate Essence, Borer Essence and Knightmetal Shards.
 
@@ -184,11 +191,13 @@ All new materials use the same balance as the rest: the two metals are ranked on
 Ninety-eight alloy ingots made from two, three or four mods' metals, which only exist when all of their mods are installed.
 
 - **Without Productive Metalworks:** crafting table, 2 of each metal and a catalyst make one ingot per metal (2, 3 or 4).
-- **With Productive Metalworks:** the crafting recipe is off and the **Gear Forge** makes them. Melt its metals in the Foundry, pull equal amounts of each into the Gear Forge basin (in any order) and press Mix; the Foundry gets half as much molten alloy as went in, which casts into alloy ingots on an ingot cast (and the ingots melt back). Every input metal melts, including Fluix, Bedrockium, Terrasteel, Manasteel, Gravitite, Mithril, Pyrium, Dawnstone and Fluxite (Allthemodium and Vibranium melt into Allthemodium's own fluids). With JEI installed, a "Gear Forge: Crossroads Alloys" page shows every recipe.
+- **With Productive Metalworks:** the crafting recipe is off and the **Gear Forge** makes them. Melt its metals in the Foundry, pull equal amounts of each into the Gear Forge basin (in any order) and press Mix; the Foundry gets half as much molten alloy as went in, which casts into alloy ingots on an ingot cast (and the ingots melt back). Every input metal melts, including Fluix, Bedrockium, Terrasteel, Manasteel, Gravitite, Mithril, Pyrium, Dawnstone and Fluxite (Allthemodium and Vibranium melt into Allthemodium's own fluids). With JEI or EMI installed, a "Gear Forge: Crossroads Alloys" page shows every recipe, and every alloy ingot has an info page saying how it is made.
 
 The six alloys listed with a stage (early, mid, endgame) and no further mark come from the most widely used mods (Create, Applied Energistics 2, Botania, the Aether, Twilight Forest, Iron's Spells, Allthemodium, Mystical Agriculture, Draconic Evolution), so most packs can make them. The thirty marked early, mid or late after them each pair two metals no other alloy uses, from two mods no other alloy pairs; alloys made only of gems or crystals take the shape of an iron ingot.
 
-Each alloy sits at its strongest metal's tier and stage. Every stat is the best of its metals' plus 5% (two metals), 8% (three) or 10% (four), but never more than 5% past the top of that tier on the ladder, so an alloy doesn't skip a tier; endgame alloys stay under the top Allthemodium alloy. It carries its metals' signature traits, and has at most 6 traits with two metals, 7 with three and 8 with four (the signatures included), so mixing more metals doesn't just stack more traits.
+The ten added in 0.37 (Kinetic Brass to Radiant Nitro) use the most played tech and adventure mods: Create, Mekanism, Immersive Engineering, Applied Energistics 2, Botania, Ars Nouveau, Twilight Forest, the Aether, Iron's Spells and Powah, four for early game, three mid and three late. Mekanism's and Create's metals (Osmium, Refined Obsidian, Refined Glowstone, Brass) and Electrum are Silent Gear's own materials. Refined Obsidian is far stronger in Silent Gear than its effort, so it is only in late alloys.
+
+Each alloy sits at its strongest metal's tier and stage. Every stat starts as the best of its metals' plus 5% (two metals), 8% (three) or 10% (four), then is raised to what the alloy's difficulty asks for (see Balance), with its own stat profile moving a stat at most 5 percentile points; endgame alloys stay under the top Allthemodium alloy. It carries its metals' signature traits, and has at most 6 traits with two metals, 7 with three and 8 with four (the signatures included), so mixing more metals doesn't just stack more traits.
 
 | Alloy | Made from | Catalyst |
 |---|---|---|
@@ -288,12 +297,22 @@ Each alloy sits at its strongest metal's tier and stage. Every stat is the best 
 | Templar Steel (early) | Malum Hallowed Gold + Epic Knights Steel | Gold Nugget |
 | Sherwood Steel (mid) | Twilight Forest Steeleaf + Epic Knights Steel | Oak Sapling |
 | Dragonslayer Steel (late) | Ice and Fire Fire Dragonsteel + Epic Knights Steel | Blaze Powder |
+| Kinetic Brass (early) | Create Brass + Mekanism Osmium | Redstone |
+| Arcanist's Steel (early) | Botania Manasteel + Ars Nouveau Source Gem | Lapis Lazuli |
+| Certus Electrum (early) | Applied Energistics 2 Certus Quartz + Immersive Engineering Electrum | Quartz |
+| Sylvan Zanite (early) | Twilight Forest Ironwood + Aether Zanite | Moss Block |
+| Luminous Fluix (mid) | Mekanism Refined Glowstone + Applied Energistics 2 Fluix | Glowstone Dust |
+| Skyleaf Steel (mid) | Twilight Forest Steeleaf + Aether Gravitite | Phantom Membrane |
+| Runic Elementium (mid) | Iron's Spellbooks Arcane Ingot + Botania Elementium | Amethyst Shard |
+| Terran Bulwark (late) | Botania Terrasteel + Mekanism Refined Obsidian + Immersive Engineering Steel | Emerald Block |
+| Bastion Knightmetal (late) | Twilight Forest Knightmetal + Mekanism Refined Obsidian | Heavy Core |
+| Radiant Nitro (late) | Powah Nitro Crystal + Mekanism Refined Glowstone + Immersive Engineering Electrum | Nether Star |
 | **Neutronic Draconium** (endgame) | Avaritia Neutronium + Awakened Draconium + Red Matter | Nether Star |
 | **Eternium** (endgame) | Avaritia Infinity + Unobtainium-Vibranium Alloy + Mystical Agriculture Awakened Supremium | Heavy Core |
 
 The two endgame alloys follow the same rule but aren't held under the top Allthemodium alloy: Neutronic Draconium (10260 durability, 81 attack, 81 mining speed) sits just over Neutronium, and Eternium (10799, 108, 108) tops Infinity as the strongest material in the mod.
 
-**Allthemodium's alloys:** Allthemodium has no recipe for its three alloy ingots (only blocks and back), so the Gear Forge makes them: equal amounts of molten Vibranium and Allthemodium, Unobtainium and Allthemodium, or Unobtainium and Vibranium mix into the molten alloy, which casts into Allthemodium's own alloy ingot (or block). JEI shows these on the Gear Forge page too.
+**Allthemodium's alloys:** Allthemodium has no recipe for its three alloy ingots (only blocks and back), so the Gear Forge makes them: equal amounts of molten Vibranium and Allthemodium, Unobtainium and Allthemodium, or Unobtainium and Vibranium mix into the molten alloy, which casts into Allthemodium's own alloy ingot (or block). JEI and EMI show these on the Gear Forge page too.
 
 Each ingot is built in game from its metals' own textures, so it matches their style: when the game loads its textures, Silent Crossroads takes the shape and shading of the alloy's first ingot-shaped metal, recolors it so the color flows along the bar through every one of its metals (each shade taken from that metal's own colors), and lays the other metals' signature extras on top as they are on their own ingots: the Ice Dragonsteel crystal on the right end, the glowing outline of Fiery metal, Red Matter or Vibrant Alloy round the whole ingot, Lightning Dragonsteel's horns, Enderite's veins, Malignant Pewter's glow, Starmetal's stars, Ignitium's flames. The other mods' textures are only read on your computer while the game loads; nothing of theirs is copied into this mod. If a resource pack changes a metal, the alloy follows it. If a metal's texture can't be found, the alloy uses the texture the mod ships (drawn by `tools/alloy_art.py`). To see them without starting the game: `python3 -I tools/fusion_preview.py preview.png <mods folder>`.
 
@@ -332,10 +351,17 @@ Set bonuses aren't traits: they never take one of the alloy's trait slots (`set_
 | Overclock | Certus Quartz, Chrome, Fluix, Iridium, Quartz Enriched Copper, Quartz Enriched Iron | Haste I | Haste II |
 | Bounce | Pink Slime | Jump Boost I; 15% less fall damage | Jump Boost II; 75% less fall damage |
 | Warborn | Awakened Supremium, Crystal Matrix, Imperium, Insanium, Supremium, Unobtainium-Vibranium Alloy, Vibranium | +5% damage dealt | +25% damage dealt |
+| Promethean | Prometheum (metal set only) | 20% less fire damage; +4% damage dealt | 100% less fire damage; +20% damage dealt |
+
+### Metal sets
+
+A full set of armor whose plates are all one hard-to-get mod metal or gem (difficulty 3 or more) gives that material's half on its own, at a level from its difficulty: II at 3, III at 3.5 to 4, IV at 4.5 to 5. An alloy brings two or more halves, so alloys stay the better sets. Cursium gives Bloodthirst IV, Prometheum Promethean IV, Mithminite Arcane IV, the ProjectE and ProjectExpansion matters Dense Matter IV; 78 materials in all, listed in the guide's **Metal Sets** page and on each material's guide card. Materials that already carry a set trait of their own (Awakened Draconium, Red Matter, the Dragonsteels, Knightmetal, End Gobber) are left out. The armor tooltip shows it like an alloy set, and with JEI or EMI every material with a set bonus has an info page saying what it gives.
 
 ### Trait combos
 
 Two particular traits on one piece of gear unlock a **combo**: an extra effect no material carries. The traits can come from any of the gear's parts (head, rod, tip, coating, grip, binding...), so combos reward mixing materials. Weapon combos work while the gear is in your main hand; armor combos work for every piece that has them, a quarter of the full effect per piece (potion effects need two pieces). Combos aren't traits, so they don't count toward any trait budget. The gear's tooltip shows its combos (`trait_combos` in the config turns them off).
+
+The first time a combo is on, you get a toast and it appears in the **Trait Combos** advancement tab, which fills in as you find them (each one is hidden until then).
 
 | Combo | Traits | Where | Effect |
 |---|---|---|---|
@@ -357,6 +383,17 @@ Two particular traits on one piece of gear unlock a **combo**: an extra effect n
 | Sanctuary | Holy + Brilliant | armor | Regeneration below half health (with two or more pieces) |
 | Prism Ward | Refractive + Lustrous | armor | Reflects up to 20% of the damage you take |
 | Null Field | Void Ward + Refractive | armor | Up to 30% less magic damage |
+| Juggernaut | Hard + Mighty | weapon or tool | 15% chance for a hit to deal +50% damage |
+| Soul Reaper | Cursed + Renew | weapon or tool | Hits heal you for 6% of their damage |
+| Wildfire | Fiery + Accelerate | weapon or tool | +15% damage to burning targets; Haste while held |
+| Void Edge | Jagged + Void Ward | weapon or tool | Hits give Weakness II |
+| Hexblade | Cursed + Sharp | weapon or tool | +20% damage to targets at full health |
+| Titan | Hard + Sturdy | armor | Up to 10% less damage, and up to 30% less from explosions |
+| Phoenix | Renew + Flame Ward | armor | Up to 50% less fire damage |
+| Undying | Renew + Mighty | armor | Once every 40 s, a hit on you is cut by up to 60% |
+| Event Horizon | Void Ward + Renew | armor | Up to 25% chance for projectiles to pass through you |
+| Bedrock | Heavy + Bastion | armor | Up to 12% less damage from everything |
+| Swiftstep | Light + Flexible | armor | Speed (with two or more pieces) |
 
 ### Alloy blocks, armor and discovery
 
@@ -378,7 +415,7 @@ Most melt with lava (1500). Hotter metals (Dragonsteel, Cursium, Enderite, Supre
 
 ### Traits
 
-Nearly every material has a signature trait built on what its mod is known for (`tools/traits.py`, 287 traits). Most use Silent Gear's own effect types; seven new effect types add damage, repair and potion effects that depend on a condition (night, moon phase, rain, water, sunlight, sneaking and more), damage reduction against bosses and mob groups, pull-on-hit, Second Wind and Reveal.
+Nearly every material has a signature trait built on what its mod is known for (`tools/traits.py`, 300 traits). Most use Silent Gear's own effect types; seven new effect types add damage, repair and potion effects that depend on a condition (night, moon phase, rain, water, sunlight, sneaking and more), damage reduction against bosses and mob groups, pull-on-hit, Second Wind and Reveal.
 
 Traits that use another mod's potion effects or attributes ship in that mod's compat pack and only load when it is installed: Alex's Mobs, Ars Nouveau, L_Ender's Cataclysm, Ice and Fire, Malum, Occultism, Pastel, Thaumaturge and Twilight Forest. Boss and mob groups are entity tags under `silentcrossroads:` (for example `crimson_cult`, `ignis`, `end_mobs`), so packs can add their own mobs.
 
@@ -404,7 +441,22 @@ Silent Gear draws each part of a tool as one grey texture tinted with one flat c
 - The colours come from the item the material was made from, so iron looks like the iron ingot and an item with several colours keeps them in the order they sit on it. Animated items (Infinity) animate the tool. Crossroads alloys show their metals along the part, and a head made from several materials shows each one.
 - Swords, pickaxes, axes, shovels and hoes take vanilla's shapes, read from the game's textures (resource packs carry over). A tip colours the end of the head, a grip the lower handle, a binding the upper handle.
 
-Both are client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen): `gear_shading` and `vanilla_shapes`. Bows, crossbows, slingshots and Reverie Gear's weapons have their own renderers and keep their look for now.
+- Bows, crossbows and slingshots are shaded too, at rest and while drawn (the string and the nocked arrow keep their own colours).
+- With vanilla shapes on, the other tools' handles (hammer, katana, sickle...) are drawn stick-style, like vanilla's.
+- Example gear (creative tab, JEI) is drawn with a steel head and an oak handle instead of plain grey.
+- Worn armor is shaded from its materials too: several colours (alloys' metals) flow from the helmet down to the boots, and animated materials animate.
+
+- Gear drawn by an ordinary item model gets it too: Silent Gear's shield and part items (tool heads, rods, bindings and the rest), and Reverie Gear's flat weapons and armor icons (each tinted face is drawn band by band).
+- Worn Silent Gear elytra are drawn (Silent Gear 4.2.6 and older don't draw them at all), shaded from the wings' material.
+- Arrows in flight and the trident's 3D model (in hand and thrown) are shaded too: in hand from its materials; arrows and thrown tridents from their parts' colours (that's all they carry).
+- This mod's drill is shaded from its parts (body, bit, tip, grip pads and cord).
+- Parts painted in Silent Gear's paint mixer are shaded in their paint colour.
+- Everywhere the game draws an item: in hand, in the inventory, dropped on the ground and in item frames. That covers every Silent Gear gear type (knives, daggers, katanas, rings, bracelets, necklaces...), broken gear (which keeps Silent Gear's cracked shapes even with vanilla shapes on, so it still looks broken), the sword's guard and splotchy heads with Silent Gear's shapes, the spear's iron tip, the fishing rod's bobber and the turtle helmet's shell.
+- Reverie Gear's 3D weapons (the Cataclysm and Nether Expansion ones: Brontes, Tidal Claws, the Incinerator...) are shaded layer by layer from their parts; their dark sheets stay dark (each grey keeps its brightness on the material's ramp). A thrown Brontes, which Cataclysm draws with its own texture, is drawn as in hand (with thrown-weapon shading on).
+- Reverie's worn armor is shaded too: the GeckoLib sets (Monk, Ranger, Summoner, Traveler), its plain armor and mage robe, and the Soul Hunter and Malignant Stronghold sets (Malum's textures: their glowing trims keep Reverie's tint). Reverie's flat weapons and armor icons are shaded part by part, each layer matched to the part Reverie colours it with.
+- The Silent Gear: Shuriken add-on's shuriken is shaded blade by blade (each blade's own material, colours running out from the centre), in hand and thrown, and so are its blade parts.
+
+Client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen; changes apply at once): `gear_shading` (all of it), `shading_strength` (0 flat colours, 1 normal, up to 2 stronger), `shade_items`, `shade_worn_armor`, `shade_projectiles`, `shade_models`, and `vanilla_shapes`. The guide shows each alloy's gear as the game draws it, and has a Gear Shading entry.
 
 ### Config
 
@@ -458,7 +510,7 @@ Molten alloy sits in the Foundry like any other metal, so you can tap it onto a 
 
 The line above your inventory always says what's missing.
 
-With **Silent Gear Metalworks** installed, its crafting-table recipes for parts made from alloy items are turned off, so alloy parts are cast from molten alloy. The ninety-five Crossroads alloys (and Bedrockium) are castable metals too: their molten forms fill ingot casts and every part cast.
+With **Silent Gear Metalworks** installed, its crafting-table recipes for parts made from alloy items are turned off, so alloy parts are cast from molten alloy. The 108 Crossroads alloys (and Bedrockium) are castable metals too: their molten forms fill ingot casts and every part cast.
 
 `/silentcrossroads check_casting` (operators) asks Productive Metalworks' own casting lookup whether each Crossroads alloy casts into an ingot and into part casts, whether molten iron fills every add-on part cast, and whether each of those casts can be made, and lists anything that doesn't work.
 
@@ -511,7 +563,16 @@ A **Drill**, after Super Multi Drills: a Silent Gear tool that mines everything 
 
 ### Guide and advancements
 
-With **Patchouli** installed, craft a book with an iron ingot to get the **Silent Crossroads Guide** (it's also in the creative tab). It covers the materials, energy traits, settings, the Crossroads alloys, building and using the Gear Forge, melting and repairing gear, the drill (parts, batteries, modules and readout), and the add-on casts and weapons; pages for mods you don't have stay hidden. Each Crossroads alloy has its own page, locked until you've held all of its metals. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill, and a Crossroads Alloys tab fills in as you discover alloys.
+With **Patchouli** installed, craft a book with an iron ingot to get the **Crossroads Guide** (it's also in the creative tab). It covers:
+
+- **Getting Started:** what the mod adds, what's new, gear shading, energy traits and settings.
+- **Materials by Mod:** every material (with its difficulty: the score, the stage and where it comes from), grouped into magic, tech, adventure, ore and creature mods, one entry per mod and one page per material: the item, the parts it makes, its head stats and its main traits.
+- **Crossroads Alloys:** one page per alloy with its recipe, stats, gear preview, melting temperature and set bonus.
+- **Set Bonuses:** how alloy sets, coating sets and trait combos work, every bonus half by level and the metals that bring it, every combo and every coating set.
+- **The Foundry** (with Productive Metalworks): fuels and coils with their temperatures and costs, the metals that need more than 1500, what to check when something won't melt (heat, paying for the whole item at once, tank room), and amounts and casts.
+- **The Gear Forge**, **Add-on Gear** and **The Drill** (parts, batteries, modules and readout).
+
+The advancement tab has a Progression line (see Progression advancements below), a Crossroads Alloys tab that fills in as you discover alloys, and a Trait Combos tab. Pages for mods you don't have stay hidden. Text pages are split automatically so nothing runs off the page. The book has its own look, drawn by `tools/guide_theme.py`: a smith's ledger with blued steel covers, copper rivets and corner plates, a molten seam down the spine, warm grey pages with a faint crossroads seal, copper slots and arrows on recipe pages, copper hover states, its own book item, and a smithing-table sound when it opens. Each Crossroads alloy has its own page, locked until you've held all of its metals. A Silent Crossroads advancement tab tracks your first alloy ingot, your Gear Forge controller, your first add-on cast and your first drill, and a Crossroads Alloys tab fills in as you discover alloys.
 
 Planned ideas for later versions are in [ROADMAP.md](ROADMAP.md).
 
@@ -522,3 +583,24 @@ GitHub Actions builds the jar on every push. Open the **Actions** tab, pick the 
 Locally, with Gradle 8.14 and Java 21: `gradle build`. The jar ends up in `build/libs/`.
 
 The generated data (materials, traits, alloys, recipes, guide) comes from the scripts in `tools/`: `sh tools/generate_all.sh` rebuilds all of it. It needs a tag index of a modpack's jars (`python3 -I tools/build_jarindex.py "<pack>/mods" /home/claude/scripts/jarindex1.json silentcrossroads`) and dragoni7's Silent-Compat (branch `1.20.1`) at `/home/claude/ref/dragoni-compat`.
+
+## Progression advancements
+
+A Progression line in the Silent Crossroads advancement tab: a material from each difficulty band (First Steps, Getting Somewhere, Hard-Won, Endgame Material, The Very Top: any material whose score falls in that band, from the band item tags `silentcrossroads:progress/band_1` to `band_5`), a Crossroads alloy of each stage (Common Ground, Crossroads Smith, Master Alloyer, Beyond the Crossroads) and all four (Every Road), and a full set of armor plated with one hard metal or gem (Plated in Glory) or one alloy (Alloyed Head to Toe), awarded the first time its set bonus would apply. `tools/guide.py` writes them with the other advancements.
+
+## Gear Forge alloys from datapacks
+
+A datapack can add Gear Forge alloys with recipes of the type `silentcrossroads:gear_forge_alloy`: two to four molten metals (fluid tags), mixed in equal amounts, become half as much of the output fluid, which casts into the ingot. The ingot and molten output are any mod's own (a datapack can't add new items, so the alloy item comes from another mod or from KubeJS); give it a Silent Gear material the usual way, with a `silentgear_materials` file. The recipes sync to clients, so JEI and EMI show them in the Gear Forge category.
+
+```json
+{
+  "type": "silentcrossroads:gear_forge_alloy",
+  "inputs": ["c:molten_copper", "c:molten_zinc"],
+  "output": "productivemetalworks:molten_brass",
+  "ingot": "create:brass_ingot"
+}
+```
+
+## Tests
+
+`tools/balance_check.py` checks every material after each build, and `tools/check_stable.sh` runs the whole build twice and fails if the second run changes anything. The CI server test starts a real server with Silent Gear (and, in turn, Productive Metalworks, Ars Nouveau, Epic Knights, a tech set, a magic set and an adventure set) and runs the in-game checks: set bonuses switch on with four pieces and off with three and really cut damage (BonusCheck), recipes and casting work (CraftingCheck, CastingCheck), the drill (DrillCheck), and the progress check (ProgressCheck): the difficulty data matches the materials that loaded, every progression advancement loads, full metal and alloy sets are told apart, and a datapack Gear Forge alloy (the test run ships one) loads and reaches the Gear Forge. The tech, magic and adventure sets (Create, Mekanism, AE2, Immersive Engineering, Botania, Ars Nouveau, Iron's Spellbooks, Powah, Twilight Forest, the Aether) load 16 different Crossroads alloys between them (17 with Sherwood Steel in the Epic Knights run), and every one must melt into an ingot and its part casts. A failed check fails the run.

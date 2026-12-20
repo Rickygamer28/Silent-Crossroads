@@ -28,13 +28,13 @@
       "armor/chestplate": 8.0,
       "armor/helmet": 5.0,
       "armor/leggings": 7.0,
-      "armor_durability": 42.0,
+      "armor_durability": 45.0,
       "armor_toughness": 8.5,
       "attack_damage": 4.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1855.0,
+      "durability": 1973.0,
       "enchantment_value": 24.0,
       "harvest_speed": 13.0,
       "harvest_tier": {
@@ -89,7 +89,7 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.2
+        "value": 0.24
       },
       "traits": [
         {
@@ -106,11 +106,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 237.0
+        "value": 258.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.6
+        "value": 1.8
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",

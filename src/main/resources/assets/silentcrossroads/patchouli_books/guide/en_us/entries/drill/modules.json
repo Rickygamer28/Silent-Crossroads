@@ -2,11 +2,15 @@
   "name": "Upgrade Modules",
   "icon": "silentcrossroads:drill_module_speed",
   "category": "silentcrossroads:drill",
-  "sortnum": 112,
+  "sortnum": 124,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Craft a module together with the drill to install it, one level per craft. A module is iron round a $(l)tech component$() of a supported mod: a Mekanism circuit, Powah capacitor, Ender IO capacitor, AE2 processor, Refined Storage processor, Draconic core and others (a block of redstone works too). Area, Silk Touch and Fortune take an advanced one (or a block of diamond)."
+      "text": "Craft a module together with the drill to install it, one level per craft."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A module is iron round a $(l)tech component$() of a supported mod: a Mekanism circuit, Powah capacitor, Ender IO capacitor, AE2 processor, Refined Storage processor, Draconic core and others (a block of redstone works too). Area, Silk Touch and Fortune take an advanced one (or a block of diamond)."
     },
     {
       "type": "patchouli:crafting",

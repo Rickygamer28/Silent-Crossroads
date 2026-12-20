@@ -24,7 +24,7 @@
     "silentgear:binding": {
       "repair_efficiency": {
         "operation": "MULTIPLY_BASE",
-        "value": 0.05
+        "value": 0.1
       },
       "traits": [
         {

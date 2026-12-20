@@ -70,13 +70,13 @@
       ]
     },
     "silentgear:main": {
-      "armor": 18.0,
-      "armor_durability": 21.0,
-      "armor_toughness": 2.0,
+      "armor": 22.5,
+      "armor_durability": 43.0,
+      "armor_toughness": 8.5,
       "charging_value": 1.0,
       "durability": 440.0,
       "enchantment_value": 16.0,
-      "magic_armor": 6.0,
+      "magic_armor": 9.5,
       "rarity": 60.0,
       "traits": [
         {

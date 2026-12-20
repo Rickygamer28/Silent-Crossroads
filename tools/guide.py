@@ -2,6 +2,7 @@
 and the mod's advancements. Run after alloys.py and casts.py:  python3 tools/guide.py
 """
 import json
+import re
 import os
 import shutil
 import sys
@@ -34,14 +35,36 @@ def text(*pages):
 # ---------------------------------------------------------------- the book
 
 CATEGORIES = {
-    "basics": ("Getting Started", "What Silent Crossroads adds to Silent Gear.", "minecraft:iron_ingot", 0, None),
-    "alloys": ("Crossroads Alloys", "Metals made from two to four mods at once.", "minecraft:gold_ingot", 1, None),
+    # id: (name, description, icon, sort, flag, parent)
+    "basics": ("Getting Started", "What Silent Crossroads adds to Silent Gear, and how to read this book.",
+               "minecraft:iron_ingot", 0, None, None),
+    "materials": ("Materials by Mod", "Every Silent Gear material Silent Crossroads adds, mod by mod: what it's made "
+                  "from, what parts it makes and its traits.", "minecraft:diamond", 1, None, None),
+    "alloys": ("Crossroads Alloys", "Metals made from two to four mods at once.", "minecraft:gold_ingot", 2, None, None),
+    "bonuses": ("Set Bonuses", "Full alloy armor sets, coating sets and trait combos: the bonuses that come from "
+                "putting the right pieces together.", "minecraft:netherite_chestplate", 3, None, None),
+    "foundry": ("The Foundry", "Melting and casting metals with Productive Metalworks: heat, fuel, amounts, and what "
+                "to check when something won't melt.", "productivemetalworks:casting_table", 4,
+                "mod:productivemetalworks", None),
     "gear_forge": ("The Gear Forge", "Mixing molten metals into alloys, with Productive Metalworks.",
-                   "minecraft:blast_furnace", 2, "mod:productivemetalworks"),
-    "addons": ("Add-on Gear", "Casts and fixes for other Silent Gear add-ons.", "minecraft:trident", 3, None),
+                   "minecraft:blast_furnace", 5, "mod:productivemetalworks", None),
+    "addons": ("Add-on Gear", "Casts, shading and fixes for other Silent Gear add-ons.", "minecraft:trident", 6,
+               None, None),
     "drill": ("The Drill", "A battery-powered Silent Gear drill, its parts, batteries and modules.",
-              f"{NS}:drill_head", 4, None),
+              f"{NS}:drill_head", 7, None, None),
 }
+# Materials by Mod is split like the docs (tools/mod_names.py)
+MATERIAL_SECTIONS = {
+    "Magic mods": ("materials_magic", "minecraft:enchanted_book", "Spirits, vis, mana, souls and spellbooks."),
+    "Tech mods": ("materials_tech", "minecraft:redstone", "Machines, energy, matter and automation."),
+    "Adventure and boss mods": ("materials_adventure", "minecraft:wither_skeleton_skull",
+                                "Dimensions, dragons and boss drops."),
+    "Ore mods": ("materials_ores", "minecraft:raw_iron", "New ores and their metals."),
+    "Creatures, nature and vanilla": ("materials_nature", "minecraft:turtle_scute",
+                                      "Mob drops, the sea, plants and vanilla items."),
+}
+for _i, (_name, (_cid, _icon, _desc)) in enumerate(MATERIAL_SECTIONS.items()):
+    CATEGORIES[_cid] = (_name, _desc, _icon, _i, None, "materials")
 
 MODULES = [("speed", "Speed", "+25% mining speed a level (up to 3)."),
            ("efficiency", "Efficiency", "20% less energy a block a level (up to 3)."),
@@ -84,10 +107,10 @@ def drill_entries():
                 "Blueprints are kept when you craft; templates (template boards instead of paper) are used up.$(br2)"
                 "Then craft the head, the body and a battery together, in any order, to get the drill."}]),
         "drill/batteries": ("Batteries", "minecraft:redstone_block", None, text(
-            "Any battery item or block of a supported mod: Powah batteries and energy cells, Mekanism energy "
-            "tablets and cubes, Draconic Evolution capacitors, Actually Additions batteries, Ender IO capacitor "
-            "banks, Oritech batteries, Immersive Engineering capacitors, Flux Networks storages and Allthemodium "
-            "capacitors (item tag silentcrossroads:drill_batteries).",
+            "Any battery of a supported mod:$(li)Powah batteries and cells$(li)Mekanism tablets and cubes"
+            "$(li)Draconic capacitors$(li)Actually Additions batteries$(li)Ender IO capacitor banks$(li)Oritech "
+            "batteries$(li)Immersive Engineering capacitors$(li)Flux Networks storages$(li)Allthemodium capacitors"
+            "$(br2)Packs can add more with the tag silentcrossroads:drill_batteries.",
             "The drill holds what its battery holds and keeps its charge. Each battery's tooltip says how much "
             "that is. A Draconic capacitor holds nothing until you install Energy modules in it.$(br2)Craft the "
             "drill with another battery to swap it: the old one comes back with the drill's charge in it. Craft "
@@ -126,10 +149,20 @@ def mod_flag(mods):
 TIER_NAMES = ["Wood", "Stone", "Iron", "Diamond", "Netherite", "Endgame"]
 
 
+def alloy_difficulty_line(aid):
+    """"Difficulty: 4.5 of 5 (endgame)." from tools/difficulty_info.py."""
+    import difficulty_info
+    x = difficulty_info.info(aid)
+    if not x:
+        return ""
+    return f"$(br2)$(l)Difficulty:$() {x['d']:g} of 5 ({difficulty_info.BANDS[difficulty_info.band(x['d']) - 1][1]})."
+
+
 def alloy_entries():
     """One page per Crossroads alloy, locked until you've held all of its metals (its discovery advancement)."""
     import bonuses
     out = {}
+    temps = melting_temperatures()
     for a in ALLOYS:
         main = json.load(open(os.path.join(ROOT, f"data/{NS}/silentgear_materials/{a.id}.json")))["properties"][
             "silentgear:main"]
@@ -142,16 +175,260 @@ def alloy_entries():
             f"$(l){bonuses.HALVES[h][0]} {bonuses.ROMAN[lvl]}:$() {bonuses.HALVES[h][1](lvl)[1]}." for h, lvl in halves)
         out[f"alloys/{a.id}"] = (a.name, f"{NS}:{a.id}_ingot", mod_flag(a.mods), [
             {"type": "patchouli:spotlight", "item": f"{NS}:{a.id}_ingot", "text":
-                f"Made from {listed(metals)}, with {catalyst} in the crafting grid (or mixed in equal parts in the "
-                f"Gear Forge).$(br2){TIER_NAMES[min(5, int(main['harvest_tier']['level_hint']))]} tier: "
+                f"Made from {listed(metals)}, plus {catalyst} in the crafting grid, or mixed in the Gear Forge."
+                f"$(br2){TIER_NAMES[min(5, int(main['harvest_tier']['level_hint']))]} tier: "
                 f"{round(v['durability'])} durability, {v['attack_damage']:g} attack, "
-                f"{v['harvest_speed']:g} mining speed, {round(v['armor'] or 0)} armor."},
+                f"{v['harvest_speed']:g} speed, {round(v['armor'] or 0)} armor."},
+            {"type": f"{NS}:gear_preview", "material": f"{NS}:{a.id}", "text":
+                f"{a.name} gear, shaded in its metals' colours. Hover over a piece to see its name."
+                + alloy_difficulty_line(a.id)
+                + (f"$(br2)Melts at $(hot)$(l){temps[a.id]}$() in the Foundry"
+                   f"{', with soul lava or high-powered coils' if temps[a.id] > 1500 else ''}." if a.id in temps else "")},
             {"type": "patchouli:text", "title": "Set Bonus", "text":
-                f"A full set of armor with {a.name} plates gives:$(br2){set_lines}$(br2)Nine ingots make a "
-                f"$(l)Block of {a.name}$(). With Productive Metalworks, the block melts in the Foundry and molten {a.name} "
-                f"casts back into it in a casting basin."}],
+                f"A full set of {a.name} armor gives:$(br2){set_lines}"
+                f"$(br2)Nine ingots make a block, which melts and casts like the ingots."}],
             f"{NS}:alloys/{a.id}")
     return out
+
+
+# ---------------------------------------------------------------- shared helpers for the new sections
+
+STAGES = {"basic": "early game", "intermediate": "mid game", "advanced": "late game", "endgame": "endgame"}
+PARTS = {"main": "Head", "rod": "Handle", "tip": "Tip", "coating": "Coating", "grip": "Grip", "binding": "Binding",
+         "lining": "Lining", "setting": "Setting", "cord": "Bowstring", "fletching": "Fletching",
+         "adornment": "Adornment"}
+KINDS = {"metal": "Metal", "gem": "Gem", "organic": "Mob drop", "cloth": "Cloth", "fiber": "Fiber", "wood": "Wood",
+         "rock": "Stone", "slime": "Slime", "dust": "Dust", "crystal": "Crystal"}
+SG_TRAITS = {}
+
+
+def trait_name(tid):
+    ns, path = tid.split(":", 1) if ":" in tid else ("silentgear", tid)
+    if ns == "silentgear":
+        if not SG_TRAITS:
+            SG_TRAITS.update(json.load(open(os.path.join(os.path.dirname(__file__), "silentgear_trait_names.json"))))
+        return SG_TRAITS.get(path, path.replace("_", " ").title())
+    name_of("x")
+    return LANG.get(f"trait.{ns}.{path}", path.replace("_", " ").title())
+
+
+ROMAN_LV = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
+
+
+def material_json(mid):
+    return json.load(open(os.path.join(ROOT, f"data/{NS}/silentgear_materials/{mid}.json")))
+
+
+def material_card(mid):
+    """The short text under a material's item: what it is, the parts it makes, its head stats and its traits."""
+    d = material_json(mid)
+    cats = d["crafting"]["categories"]
+    kind = next((KINDS[c] for c in cats if c in KINDS), "Material")
+    stage = next((STAGES[c] for c in cats if c in STAGES), None)
+    props = {k.split(":", 1)[1]: v for k, v in d["properties"].items()}
+    parts = [PARTS[p] for p in PARTS if p in props]
+    lines = [f"{kind}{', ' + stage if stage else ''}.", "$(metal)$(l)Parts:$() " + ", ".join(parts) + "."]
+    main = props.get("main")
+    if main and "durability" in main:
+        tier = main.get("harvest_tier", {}).get("name", "")
+        dur = main["durability"]["value"] if isinstance(main["durability"], dict) else main["durability"]
+        lines.append(f"$(metal)$(l)Head:$() {tier.replace('_', ' ').title() + ' tier, ' if tier else ''}{round(dur)} durability.")
+    shown, seen = [], set()
+    for part in ("main", "coating", "rod", "tip", "grip", "binding", "lining", "setting", "cord", "fletching"):
+        traits = [t for t in props.get(part, {}).get("traits", []) if t["trait"] not in seen][:3]
+        seen |= {t["trait"] for t in props.get(part, {}).get("traits", [])}
+        if traits and len(shown) < 2:
+            names = [f"{trait_name(t['trait'])} {ROMAN_LV[min(10, t.get('level', 1))]}" for t in traits]
+            shown.append(f"{', '.join(names)} ({PARTS[part].lower()})")
+    if shown:
+        lines.append("$(metal)$(l)Traits:$() " + "; ".join(shown) + ".")
+    import difficulty_info
+    name_of("x")
+    how = difficulty_info.english(mid, LANG)
+    if how:
+        lines.append(f"$(metal)$(l)Difficulty:$() {how}")
+    ms = METAL_SETS.get(mid)
+    if ms:
+        import bonuses
+        lines.append(f"$(metal)$(l)Full set:$() {bonuses.HALVES[ms['half']][0]} {bonuses.ROMAN[ms['level']]}.")
+    return "$(br)".join(lines)
+
+
+METAL_SETS = {x["id"]: x for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "metal_sets.json")))} \
+    if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "metal_sets.json")) else {}
+
+
+def melting_temperatures():
+    """material or alloy id -> the temperature its ingot or gem melts at, from our melting recipes."""
+    out = {}
+    for f in sorted(os.listdir(os.path.join(ROOT, f"data/{NS}/recipe/melting"))):
+        for form in ("_ingot.json", "_gem.json", "_metal.json"):
+            if f.endswith(form):
+                d = json.load(open(os.path.join(ROOT, f"data/{NS}/recipe/melting", f)))
+                out.setdefault(f[: -len(form)], d.get("minimum_temperature", 0))
+    return out
+
+
+def paged(title, lines, per_page=None, intro=None):
+    """A list as one text page; fit_pages splits it over as many pages as it needs."""
+    page = {"type": "patchouli:text", "text": (intro + "$(br)" if intro else "") + "".join(f"$(li){l}" for l in lines)}
+    if title:
+        page["title"] = title
+    return [page]
+
+
+GUIDE_TAGS = set()
+
+
+def tag_flag(tag):
+    """The config flag compat/PatchouliFlags.java sets when an item tag has items."""
+    return "silentcrossroads_tag_" + tag.replace(":", "_").replace("/", "_")
+
+
+# ---------------------------------------------------------------- Materials by Mod
+
+def material_entries():
+    sys.path.insert(0, os.path.dirname(__file__))
+    from mod_names import MOD_NAMES, SECTIONS
+    index = json.load(open(os.path.join(os.path.dirname(__file__), "material_index.json")))
+    by_mod = {}
+    for mid, info in index.items():
+        if os.path.exists(os.path.join(ROOT, f"data/{NS}/silentgear_materials/{mid}.json")):
+            by_mod.setdefault(info["mod"], []).append(mid)
+    section_of = {m: sec for sec, mods in SECTIONS.items() for m in mods}
+    out = {}
+    for mod in sorted(by_mod, key=lambda m: MOD_NAMES.get(m, m).lower()):
+        mids = sorted(by_mod[mod], key=lambda m: name_of(m).lower())
+        cat = MATERIAL_SECTIONS[section_of.get(mod, "Creatures, nature and vanilla")][0]
+        mod_name = MOD_NAMES.get(mod, mod)
+        names = [name_of(m) for m in mids]
+        intro = (f"Silent Gear materials from {mod_name}"
+                 + (f": {listed(names)}." if len(mids) <= 5 else ", one per page.")
+                 + "$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent "
+                   "Gear's own book has every stat.")
+        pages = [{"type": "patchouli:text", "text": intro}]
+        icon = next((index[m]["item"] for m in mids if safe_icon(index[m]["item"], "") != ""), index[mids[0]]["item"])
+        for mid in mids:
+            # the material's own tag, not one item: an item missing from the game would stop the whole book
+            # loading, and the page only shows when the tag has items (compat/PatchouliFlags.java)
+            tag = material_json(mid)["crafting"]["ingredient"]["tag"]
+            GUIDE_TAGS.add(tag)
+            pages.append({"type": "patchouli:spotlight", "item": f"tag:{tag}", "title": name_of(mid),
+                          "text": material_card(mid), "flag": tag_flag(tag)})
+        flag = None if mod == "minecraft" else f"mod:{mod}"
+        out[f"{cat}/{mod}"] = (mod_name, icon, flag, pages)
+    return out
+
+
+# ---------------------------------------------------------------- the Foundry
+
+FUELS = [  # Productive Metalworks 1.15: what heats the Foundry, how hot, and what melting costs
+    ("Lava", 1500, "0.2 mB of lava for each mB melted"),
+    ("Soul lava (Allthemodium)", 3000, "0.1 mB for each mB melted"),
+    ("Powered heating coil", 1500, "30 FE for each mB melted"),
+    ("High-powered heating coil", 3000, "40 FE for each mB melted"),
+]
+
+
+def foundry_entries():
+    temps = melting_temperatures()
+    alloy_ids = {a.id for a in ALLOYS}
+    hot = {}
+    for m, t in temps.items():
+        if t > 1500:
+            hot.setdefault(t, set()).add(name_of(m))
+    hot_lines = []
+    for t, names in sorted(hot.items()):
+        names = sorted(names)
+        for k in range(0, len(names), 8):
+            hot_lines.append(f"$(hot)$(l){t}:$() {listed(names[k:k + 8])}")
+    stage_temps = "".join(f"$(li){n}: $(hot){t}$()" for n, t in (("Early game", 800), ("Mid game", 1000), ("Late game", 1200), ("Endgame", 1500)))
+    return {
+        "foundry/heat": ("Heat and Fuel", "minecraft:lava_bucket", None, [
+            {"type": "patchouli:text", "title": "Heat and Fuel", "text":
+                "Every metal melts at a $(l)temperature$(): the Foundry's heat has to reach it. The heat comes from "
+                "what fuels it:" + "".join(f"$(li){n}: $(hot){t}$()" for n, t, _ in FUELS)},
+            {"type": "patchouli:text", "text":
+                "Melting costs fuel for every mB that comes out:" + "".join(f"$(li){n}: {c}" for n, _, c in FUELS) +
+                "$(br2)So a block costs nine times what an ingot does."},
+            {"type": "patchouli:text", "text":
+                "Silent Crossroads' metals and gems melt at their stage's temperature:" + stage_temps +
+                f"$(br2)A few hotter ones need soul lava or high-powered coils: see $(l:{NS}:foundry/hot)Hot Metals$(/l). "
+                "An alloy melts at its hottest metal's temperature."}]),
+        "foundry/hot": ("Hot Metals", "productivemetalworks:high_powered_heating_coil", None, paged(
+            "Hot Metals", hot_lines, 9,
+            "These melt above 1500, out of reach of lava and powered coils: use soul lava or high-powered heating "
+            "coils (3000). Only the ones your pack has can be made.")),
+        "foundry/wont_melt": ("When Something Won't Melt", "minecraft:barrier", None, text(
+            "Check, in order:$(li)$(l)Heat:$() is the Foundry hot enough? See Hot Metals.$(li)$(l)Fuel at once:$() the "
+            "Foundry only starts on an item when it can pay the whole item's fuel in one go.",
+            "With powered coils an ingot needs 2,700 FE stored, a block 24,300 FE (high-powered: 3,600 and 32,400). "
+            "A capacitor holds 40,000. If ingots keep melting while power trickles in, a block can wait forever: "
+            "let the capacitors fill. With lava, a block needs 162 mB of lava in the fuel tank.",
+            "$(li)$(l)Room:$() the tank needs space for everything the item makes (810 mB for a block).$(li)$(l)Its "
+            "mods:$() an alloy and its block only exist with all of the alloy's mods installed.$(br2)Stuck? Craft the "
+            "block back into nine ingots: those always fit.",
+            "Other mods' or a pack's recipes can't melt Silent Crossroads' metals colder than their own temperature, "
+            "so a hotter Foundry is the only way.")),
+        "foundry/amounts": ("Amounts and Casts", "productivemetalworks:ingot_cast", None, text(
+            "How much metal comes out:$(li)Nugget: 10 mB$(li)Ingot: 90 mB$(li)Block: 810 mB$(li)Gem: 100 mB$(li)Gem "
+            "block: 900 mB$(li)Raw ore: 2 ingots' worth",
+            "Pour it back out with the $(l)Foundry Tap$() onto a $(l)casting table$() with a cast (ingot, nugget or "
+            "gem) or into a $(l)casting basin$() for a block. Casts are kept.$(br2)Silent Gear Metalworks' part casts "
+            "make Silent Gear parts straight from molten metal, molten alloys included.",
+            f"Silent Crossroads' alloys melt into their own molten alloy. You can also mix one in the "
+            f"$(l:{NS}:gear_forge/mixing)Gear Forge$(/l) from its metals.")),
+    }
+
+
+# ---------------------------------------------------------------- Set Bonuses
+
+def bonus_entries():
+    import bonuses
+    halves = []
+    metals_of = {}
+    for metal, half in bonuses.METAL_HALF.items():
+        metals_of.setdefault(half, []).append(name_of(metal))
+    for hid, (hname, fn) in bonuses.HALVES.items():
+        levels = "".join(f"$(li){bonuses.ROMAN[l]}: {fn(l)[1]}" for l in range(1, 6))
+        by = sorted(metals_of.get(hid, []))
+        halves.append({"type": "patchouli:text", "title": hname, "text":
+                       levels + (f"$(br2)$(l)From:$() {listed(by[:8])}{' and more' if len(by) > 8 else ''}." if by else "")})
+    combo_lines = [f"$(l){name}$() ({trait_name(a)} + {trait_name(b)}, {'worn' if worn else 'held'}): {desc}."
+                   for _cid, name, a, b, worn, _eff, desc in bonuses.COMBOS]
+    coat_lines = [f"$(l){name_of(m)}:$() {desc}." for m, (_eff, desc) in bonuses.COAT_SETS.items()]
+    metal_lines = [f"$(l){name_of(x['id'])}:$() {bonuses.HALVES[x['half']][0]} {bonuses.ROMAN[x['level']]}"
+                   for x in sorted(METAL_SETS.values(), key=lambda x: (-x["difficulty"], name_of(x["id"])))]
+    return {
+        "bonuses/overview": ("How Set Bonuses Work", "minecraft:netherite_chestplate", None, text(
+            "Four kinds of bonus come from putting the right gear together:$(li)$(l)Alloy sets:$() a full set of armor "
+            "whose plates are all one Crossroads alloy.$(li)$(l)Metal sets:$() a full set of one hard-to-get mod "
+            "metal or gem.$(li)$(l)Coating sets:$() four armor pieces coated with the same "
+            "spirit or primal crystal.$(li)$(l)Trait combos:$() two traits on one piece of gear.",
+            "$(l)Alloy sets:$() each metal in the alloy brings a $(l)half$() of the set bonus (Ember, Frost, Arcane and "
+            "so on). Two metals that bring the same half make it a level stronger, and a higher-tier alloy starts "
+            "higher.$(br2)Every alloy's page in this book lists its set bonus, and so does its armor's tooltip.",
+            "Bonuses switch on as you put the pieces on, and off as you take them off. Turn any of them off, or "
+            "scale them, in the server config.")),
+        "bonuses/halves": ("Bonus Halves", "minecraft:gold_ingot", None,
+                           [{"type": "patchouli:text", "text":
+                             "Every half by level, and the metals that bring it. A set's halves add up: an alloy of "
+                             "fire and ice metals gets both Ember and Frost."}] + halves),
+        "bonuses/metal_sets": ("Metal Sets", "minecraft:netherite_ingot", None, paged(
+            "Metal Sets", metal_lines, 6,
+            "A full set of armor whose plates are all one of these metals or gems gives that half on its own, "
+            "stronger the harder the material is to get. Alloys bring two or more halves, so they stay the better "
+            "sets. Only materials whose mod is installed can be made.")),
+        "bonuses/combos": ("Trait Combos", "minecraft:blaze_powder", None, paged(
+            "Trait Combos", combo_lines, 3,
+            "Two traits on the same piece, from any of its parts. Held: tools and weapons in your main hand. Worn: "
+            "each armor piece that has both. The first time one is on, you'll get a toast and it joins the Trait "
+            "Combos advancement tab.")),
+        "bonuses/coating_sets": ("Coating Sets", "minecraft:amethyst_shard", "|mod:malum,mod:thaumaturge", paged(
+            "Coating Sets", coat_lines, 4,
+            "All four armor pieces coated with the same Malum spirit or Thaumaturge primal crystal, whatever the "
+            "plates are made of.")),
+    }
 
 
 def entries():
@@ -164,7 +441,31 @@ def entries():
             "whose items aren't in your pack are left out of the book (and of Silent Gear Catalog), so the list "
             "only shows what you can actually make.",
             "Materials follow a stage ladder: early, mid, late and endgame. Traits on a material grow a level with "
-            "each stage, and the material's stats sit on the same ladder as Silent Gear's own metals.")),
+            "each stage, and the material's stats sit on the same ladder as Silent Gear's own metals.",
+            "$(l)In this book:$()"
+            f"$(li)$(l:{NS}:basics/gear_shading)Gear Shading$(/l): how your gear looks"
+            "$(li)Materials by Mod: every material, mod by mod"
+            "$(li)Crossroads Alloys: one page per alloy"
+            f"$(li)$(l:{NS}:bonuses/overview)Set Bonuses$(/l): sets, coatings and combos"
+            "$(li)The Foundry and the Gear Forge (with Productive Metalworks)"
+            "$(li)Add-on Gear and the Drill")),
+        "basics/whats_new": ("What's New", "minecraft:writable_book", None, text(
+            "$(l)Gear shading:$() every part of Silent Gear gear is shaded in the colours of what it's made of, with "
+            "vanilla-style shapes, on held, worn and flying gear. See "
+            f"$(l:{NS}:basics/gear_shading)Gear Shading$(/l).",
+            "$(l)Add-ons:$() ReverieGear's 3D weapons and armor sets and the Shuriken add-on are shaded too, and a thrown "
+            "Brontes keeps its materials.$(br2)$(l)More mods:$() Thaumaturge Tinkerer and Thaumaturgic Tinkerer both work "
+            "for Ichorium, Ichor and the rest.",
+            "$(l)Balance:$() mod materials, parts included, are as strong as they are hard to get: where they come "
+            "from, how rare, how tough the boss, how many steps. Stats went up, except a few far above it (Allthemodium, "
+            "the Gobbers) that meet it half way.$(br2)"
+            f"$(l)Metal sets:$() a full set of one hard metal or gem gives a set bonus. See $(l:{NS}:bonuses/metal_sets)"
+            "Metal Sets$(/l). There are 11 new trait combos too.",
+            "$(l)New alloys:$() ten from Create, Mekanism, Immersive Engineering, AE2, Botania, Ars Nouveau, Twilight "
+            "Forest, the Aether, Iron's Spells and Powah, from Kinetic Brass to Radiant Nitro.$(br2)"
+            "$(l)Advancements:$() a Progression line, from your first material to the very top.",
+            "$(l)This book:$() Materials by Mod, Set Bonuses and The Foundry are new sections, and alloy pages show "
+            "their gear and melting temperature.")),
         "basics/energy": ("Energy Traits", "minecraft:redstone", None, text(
             "Some materials store Forge Energy on the gear itself. Energy traits show the stored energy in the "
             "tooltip, and can be charged in any charger that takes Forge Energy items.",
@@ -176,7 +477,29 @@ def entries():
             "turns any trait off, scales energy, damage bonuses, repair and rewards, and turns off teleports, area "
             "mining and the add-on weapon changes.",
             "$(l)/silentcrossroads check_casting$() (operators) asks Productive Metalworks' casting table, for every "
-            "Crossroads alloy and every add-on cast, whether casting works, and lists anything that doesn't.")),
+            "Crossroads alloy and every add-on cast, whether casting works, and lists anything that doesn't.",
+            "$(l)/silentcrossroads gear <type>$() (operators) gives Silent Gear gear with random materials it can be "
+            "made from: $(l)random$() or $(l)armor_set$() for the type, then $(l)material <id>$() for the head, or "
+            "$(l)mixed$() for a head of three materials with a tip, grip and binding, then a count and players.",
+            "Each player's own $(l)config/silentcrossroads-client.toml$() sets gear shading: on or off, its strength, "
+            "and on or off for held items, worn armor, arrows and the trident, and item models; and vanilla shapes.")),
+        "basics/gear_shading": ("Gear Shading", "minecraft:iron_sword", None, [
+            {"type": "patchouli:text", "text":
+                "Silent Gear tints each part of a tool with one flat colour, so an alloy, a head made from several "
+                "materials or a rainbow material all come out one colour. With Silent Crossroads every part is "
+                "$(l)shaded$() instead, in the colours of the item it was made from: shadows and highlights in the "
+                "material's own hues, every colour of a multi-colour item, and animated items animate."},
+            {"type": "patchouli:text", "text":
+                "It covers tools, bows, armor icons, curios, part items, worn armor and elytra, shields, arrows in "
+                "flight, the trident and the drill. Swords, pickaxes, axes, shovels and hoes take $(l)vanilla's "
+                "shapes$(); the other tools get stick-style handles.$(br2)Each player can tune it in the client "
+                "settings (the Mods list's config screen): the shading strength, and each part of it on or off."},
+            {"type": f"{NS}:gear_preview", "material": "silentgear:iron", "text": "Iron."},
+            {"type": f"{NS}:gear_preview", "material": "silentgear:gold", "text": "Gold: amber shadows, bright highlights."},
+            {"type": f"{NS}:gear_preview", "material": "silentgear:diamond", "text": "Diamond."},
+            {"type": f"{NS}:gear_preview", "material": "silentgear:crimson_steel", "text": "Crimson Steel."},
+            {"type": f"{NS}:gear_preview", "material": f"{NS}:infinity", "flag": "mod:avaritia",
+             "text": "Infinity: its ingot's animated rainbow runs over the gear."}]),
         "basics/spirits": ("Spirits and Primal Crystals", "minecraft:amethyst_shard", "|mod:malum,mod:thaumaturge", text(
             "Malum's nine $(l)spirits$() and Thaumaturge's seven $(l)primal vis crystals$() (Aer, Aqua, Ignis, Ordo, "
             "Perditio, Terra, Vitium) are Silent Gear materials. Each brings one trait of its own: Sacred heals and "
@@ -198,17 +521,44 @@ def entries():
             "you've found.$(br2)A full set of armor made from one alloy gets a $(l)set bonus$(), put together from "
             "halves its metals bring. Its armor's tooltip shows the set bonus.")),
         **alloy_entries(),
-        "gear_forge/building": ("Building the Gear Forge", "silentcrossroads:gear_forge_controller", "mod:productivemetalworks", [
+        "gear_forge/building": ("Building the Gear Forge", f"{NS}:gear_forge_controller", "mod:productivemetalworks", [
             {"type": "patchouli:text", "text":
-                "A 3x3 structure, two layers high. The bottom layer is all $(l)Gear Forge Bricks$(). The top layer is a "
-                "ring of bricks around an empty basin, with the $(l)Gear Forge Controller$() in the middle of one side, "
-                "facing out.$(br2)At least one brick of the top ring has to be a $(l)Gear Forge Link$(), touching a "
-                "Foundry Drain of a formed Foundry."},
+                "Mixes molten metals from the $(l)Foundry$() into alloys: a 3x3 basin, two blocks high, built against "
+                "the Foundry's wall.$(br2)$(l)You'll need:$()"
+                "$(li)25 Gear Forge Bricks (7 crafts)"
+                "$(li)an Anvil and a Bucket"
+                "$(li)a Foundry with a Foundry Drain"},
             {"type": "patchouli:multiblock", "name": "Gear Forge", "multiblock": {
-                "pattern": [["BBB", "B B", "BCB"], ["BBB", "B0B", "BBB"]],
+                "pattern": [["BBBW", "B_LD", "BCBW"], ["BBBW", "B0BW", "BBBW"]],
                 "mapping": {"B": f"{NS}:gear_forge_bricks", "0": f"{NS}:gear_forge_bricks",
-                            "C": f"{NS}:gear_forge_controller"}},
-             "text": "Swap any top brick for a Gear Forge Link touching a Foundry Drain."}]),
+                            "L": f"{NS}:gear_forge_link", "C": f"{NS}:gear_forge_controller[facing=south]",
+                            "D": "productivemetalworks:gray_foundry_drain[facing=west]",
+                            "W": "productivemetalworks:gray_fire_bricks"}},
+             "text": "On the right: the Foundry's wall and its drain. Press $(l)Visualize$() to see it in the world."},
+            {"type": "patchouli:text", "title": "Step by Step", "text":
+                "$(hot)$(l)1.$() Build your Foundry first, with a Foundry Drain where the Gear Forge will go."
+                "$(br2)$(hot)$(l)2.$() Lay a 3x3 floor of Gear Forge Bricks against the wall, one block below the "
+                "drain."
+                "$(br2)$(hot)$(l)3.$() On it, build a ring of 8 blocks. Leave the middle open: that's the basin."},
+            {"type": "patchouli:text", "text":
+                "$(hot)$(l)4.$() The ring block touching the drain is the $(l)Gear Forge Link$(). The rest are "
+                "bricks."
+                "$(br2)$(hot)$(l)5.$() The $(l)Controller$() takes the middle of a side, not a corner. Place it "
+                "from outside so it faces you."
+                "$(br2)$(hot)$(l)6.$() Right-click it. The line at the bottom of its screen says what's next."},
+            {"type": "patchouli:text", "title": "If It Won't Work", "text":
+                "$(l)Structure not complete:$()"
+                "$(li)all 9 floor blocks are Gear Forge Bricks (Fire Bricks don't count)"
+                "$(li)the middle of the ring is empty: no torch, block or fluid"
+                "$(li)the corners are filled"
+                "$(li)the Controller sits in the middle of a side, facing out"},
+            {"type": "patchouli:text", "text":
+                "$(l)No Foundry Drain next to a Link:$() the Link has to touch the drain itself, above, below or beside "
+                "it, and the Foundry has to be formed.$(br2)$(l)No Silent Gear metals in the Foundry:$() melt some "
+                "first. Only metals Silent Gear uses show up in the list."},
+            {"type": "patchouli:crafting", "recipe": f"{NS}:gear_forge_bricks", "recipe2": f"{NS}:gear_forge_controller"},
+            {"type": "patchouli:crafting", "recipe": f"{NS}:gear_forge_link",
+             "text": "The Link passes molten metal between the drain and the basin. A Gear Forge can have more than one."}]),
         "gear_forge/mixing": ("Mixing Alloys", "minecraft:lava_bucket", "mod:productivemetalworks", text(
             "Open the controller. The left panel lists the Foundry metals Silent Gear can use. Click $(l)+$() to "
             "pour an ingot's worth into the basin (shift: as much as fits), $(l)-$() to pour one back.",
@@ -247,7 +597,106 @@ def entries():
             "the extra blocks would take. Sneak to mine one block at full speed.$(br2)These are off when Reverie Gear "
             "Fixes is installed.")),
         **drill_entries(),
+        **material_entries(),
+        **foundry_entries(),
+        **bonus_entries(),
     }
+
+
+# ---------------------------------------------------------------- keeping text on the page
+
+ADVANCE = {**{c: 6 for c in map(chr, range(32, 127))}, **dict.fromkeys("i!,.:;|'", 2), "l": 3,
+           **dict.fromkeys("It[] ", 4), **dict.fromkeys('fk<>(){}"*', 5), "@": 7, "~": 7}
+PAGE_LINES = {"patchouli:text": 16, "patchouli:spotlight": 12, f"{NS}:gear_preview": 12}
+
+
+def text_lines(text, width=114):
+    """About how many lines Patchouli wraps this text to on a 116 px page, with vanilla font advances."""
+    text = text.replace("$(br2)", "\n\n").replace("$(br)", "\n").replace("$(li)", "\n•  ")
+    text = re.sub(r"\$\([^)]*\)", "", text)
+    n = 0
+    for para in text.split("\n"):
+        cur, n = 0, n + 1
+        for word in para.split(" "):
+            w = sum(ADVANCE.get(c, 6) for c in word)
+            if cur and cur + 4 + w > width:
+                n, cur = n + 1, w
+            else:
+                cur += (4 if cur else 0) + w
+    return n
+
+
+def page_room(page, first):
+    room = PAGE_LINES.get(page["type"], 99)
+    if page["type"] == "patchouli:text" and (first or page.get("title")):
+        room -= 2
+    return room
+
+
+def fit_pages(pages):
+    """Splits any text page that would run off the bottom, at a blank line, a list item or a sentence."""
+    out = []
+    for page in pages:
+        first = not out
+        if page["type"] != "patchouli:text" and "text" in page and text_lines(page["text"]) > page_room(page, first):
+            paras = page["text"].split("$(br2)")
+            keep = max([k for k in range(1, len(paras) + 1)
+                        if text_lines("$(br2)".join(paras[:k])) <= page_room(page, first)] or [1])
+            if text_lines("$(br2)".join(paras[:keep])) > page_room(page, first):
+                print(f"  too long ({page['type']}): {page.get('title') or page['text'][:50]!r}")
+            out.append({**page, "text": "$(br2)".join(paras[:keep])})
+            if paras[keep:]:
+                out.append({"type": "patchouli:text", "text": "$(br2)".join(paras[keep:])})
+            continue
+        if page["type"] != "patchouli:text" or text_lines(page["text"]) <= page_room(page, first):
+            out.append(page)
+            continue
+        bits = re.split(r"(\$\(br2\)|(?=\$\(li\))|(?=\$\(br\))|(?<=\. ))", page["text"])
+        cur, head = "", True
+        pieces = [b for b in bits if b]
+        for b in pieces:
+            trial = cur + b
+            room = page_room(page if head else {"type": "patchouli:text"}, first and head)
+            if cur and text_lines(trial.rstrip()) > room and b != "$(br2)":
+                new = {**page, "text": re.sub(r"(\$\(br2\))+$", "", cur.rstrip())} if head else \
+                    {"type": "patchouli:text", "text": re.sub(r"(\$\(br2\))+$", "", cur.rstrip())}
+                out.append(new)
+                cur, head = ("" if b == "$(br2)" else re.sub(r"^\$\(br\)", "", b)), False
+            else:
+                cur = trial
+        if cur.strip():
+            out.append({**page, "text": cur.strip()} if head else
+                       {"type": "patchouli:text", "text": re.sub(r"^(\$\(br2\))+", "", cur.strip())})
+    return out
+
+
+# ---------------------------------------------------------------- icons that are always safe to load
+# Patchouli reads every entry's and category's icon when the book loads, hidden ones too, and logs a warning for each
+# item that isn't in the game. So an icon from another mod (or one of our items that only exists with other mods)
+# is given as a texture instead: tools/guide_icons.json maps those items to their textures (from the mods' jars).
+ICON_TEXTURES = None
+VANILLA_MISSING = {"minecraft:creaking_heart"}  # 1.21.4 items a backport mod adds under the minecraft namespace
+
+
+def safe_icon(icon, fallback="minecraft:book"):
+    global ICON_TEXTURES
+    if ICON_TEXTURES is None:
+        ICON_TEXTURES = json.load(open(os.path.join(os.path.dirname(__file__), "guide_icons.json")))
+    if icon.endswith(".png"):
+        return icon
+    ns, path = icon.split(":", 1)
+    if icon in VANILLA_MISSING:
+        return fallback
+    if ns in ("minecraft", "silentgear"):
+        return icon
+    if ns == NS:
+        alloy = path[:-len("_ingot")] if path.endswith("_ingot") else None
+        if alloy and any(a.id == alloy for a in ALLOYS):
+            return f"{NS}:textures/item/alloy/{alloy}.png"
+        if path.startswith("gear_forge"):
+            return f"{NS}:textures/gui/guide_icon_gear_forge.png"
+        return icon
+    return ICON_TEXTURES.get(icon) or fallback
 
 
 def book():
@@ -255,23 +704,45 @@ def book():
     if os.path.isdir(out):
         shutil.rmtree(out)
     write(f"data/{NS}/patchouli_books/guide/book.json", {
-        "name": "Silent Crossroads Guide",
-        "landing_text": "Silent Gear materials for the mods in your pack, Crossroads alloys, the Gear Forge and casts "
-                        "for add-on gear. Everything here only shows up when the mods it needs are installed.",
-        "version": 1, "use_resource_pack": True, "show_progress": False, "i18n": False,
-        "model": "patchouli:book_brown", "creative_tab": f"{NS}:main"})
-    for cid, (name, desc, icon, sort, flag) in CATEGORIES.items():
-        cat = {"name": name, "description": desc, "icon": icon, "sortnum": sort}
+        # short enough for the nameplate; Patchouli shows "Nth Edition" instead of the subtitle when version > 0
+        "name": "Crossroads Guide",
+        "subtitle": "Silent Crossroads",
+        "landing_text": "Forge notes for $(l)Silent Gear$(): your pack's materials, Crossroads alloys, set bonuses, "
+                        f"the Foundry and more.$(br2)New here? Start with $(l:{NS}:basics/overview)Getting Started$(/l).",
+        "version": 0, "use_resource_pack": True, "show_progress": True, "i18n": False,
+        # the look: tools/guide_theme.py draws the textures
+        "model": f"{NS}:guide_book",
+        "book_texture": f"{NS}:textures/gui/guide_book.png",
+        "filler_texture": f"{NS}:textures/gui/guide_filler.png",
+        "crafting_texture": f"{NS}:textures/gui/guide_crafting.png",
+        "text_color": "2E2923", "header_color": "7A3412", "nameplate_color": "FFD9A0",
+        "link_color": "1F6A80", "link_hover_color": "D0601E",
+        "progress_bar_color": "E0802E", "progress_bar_background": "3A4352",
+        "open_sound": "minecraft:block.smithing_table.use", "flip_sound": "minecraft:item.book.page_turn",
+        "macros": {"$(hot)": "$(#C0501A)", "$(cool)": "$(#2A6F8A)", "$(metal)": "$(#5A6475)"}, "creative_tab": f"{NS}:main"})
+    for cid, (name, desc, icon, sort, flag, parent) in CATEGORIES.items():
+        cat = {"name": name, "description": desc, "icon": safe_icon(icon), "sortnum": sort}
         if flag:
             cat["flag"] = flag
+        if parent:
+            cat["parent"] = f"{NS}:{parent}"
         write(f"assets/{NS}/patchouli_books/guide/en_us/categories/{cid}.json", cat)
     for i, (path, (name, icon, flag, pages, *lock)) in enumerate(entries().items()):
-        entry = {"name": name, "icon": icon, "category": f"{NS}:{path.split('/')[0]}", "sortnum": i, "pages": pages}
+        cat_icon = CATEGORIES.get(path.split("/")[0], (None, None, "minecraft:book"))[2]
+        entry = {"name": name, "icon": safe_icon(icon, safe_icon(cat_icon)), "category": f"{NS}:{path.split('/')[0]}",
+                 "sortnum": i, "pages": fit_pages(pages)}
         if flag:
             entry["flag"] = flag
         if lock:
             entry["advancement"] = lock[0]
         write(f"assets/{NS}/patchouli_books/guide/en_us/entries/{path}.json", entry)
+    # the item tags whose pages show only when they have items (compat/PatchouliFlags.java reads this)
+    write(f"assets/{NS}/guide_tags.json", sorted(GUIDE_TAGS))
+    # the gear preview page: a row of real gear made from one material, drawn by the game (client/GuideGearPreview)
+    write(f"assets/{NS}/patchouli_books/guide/en_us/templates/gear_preview.json", {"components": [
+        {"type": "patchouli:custom", "class": f"io.github.rickygamer28.{NS}.client.GuideGearPreview",
+         "material": "#material", "gear": "#gear", "x": 0, "y": 6},
+        {"type": "patchouli:text", "text": "#text", "x": 0, "y": 42}]})
     write(f"data/{NS}/recipe/guide.json", {
         "neoforge:conditions": loaded("patchouli"), "type": "minecraft:crafting_shapeless", "category": "misc",
         "ingredients": [{"item": "minecraft:book"}, {"tag": "c:ingots/iron"}],
@@ -335,10 +806,83 @@ def advancements():
                     hidden=True, all_of=True, announce=False)
 
 
+def progress_advancements():
+    """Progression: a material from each difficulty band (the balance scores, difficulty_info.py), a Crossroads alloy
+    of each stage, every stage of alloy, and a full set of armor with a set bonus (awarded by bonus/BonusEngine.java).
+    The band and stage item tags list each material's own ingredient, every entry optional."""
+    import difficulty_info
+    from alloy_defs import material_file
+    bands = {b: [] for b in range(1, 6)}
+    for mid in sorted(set(difficulty_info.md.METALS) | set(difficulty_info.md.GEMS) | set(difficulty_info.md.CLOTH)
+                      | set(difficulty_info.md.PARTS)):
+        path = os.path.join(ROOT, f"data/{NS}/silentgear_materials/{mid}.json")
+        if not os.path.exists(path):
+            continue
+        ing = json.load(open(path))["crafting"]["ingredient"]
+        bands[difficulty_info.band(difficulty_info.md.difficulty(mid))].append("#" + ing["tag"] if "tag" in ing else ing["item"])
+    for b, items in bands.items():
+        write(f"data/{NS}/tags/item/progress/band_{b}.json",
+              {"replace": False, "values": [{"id": i, "required": False} for i in sorted(set(items))]})
+    names = [("band_1", "First Steps", "minecraft:copper_ingot", "an early-game"),
+             ("band_2", "Getting Somewhere", "minecraft:iron_ingot", "a mid-game"),
+             ("band_3", "Hard-Won", "minecraft:diamond", "a late-game"),
+             ("band_4", "Endgame Material", "minecraft:netherite_ingot", "an endgame"),
+             ("band_5", "The Very Top", "minecraft:nether_star", "one of the very hardest")]
+    parent = "root"
+    for i, (aid, title, icon, what) in enumerate(names):
+        advancement(f"progress/{aid}", parent, icon, title,
+                    f"Get {what} Silent Gear material",
+                    {"material": has(f"#{NS}:progress/{aid}")}, frame="challenge" if i == 4 else "goal" if i == 3 else "task")
+        parent = f"progress/{aid}"
+    # alloys by stage, from their scores: early (up to 2.75), mid (3 to 3.75), late (4 to 4.75), endgame (5)
+    stages = {"early": [], "mid": [], "late": [], "endgame": []}
+    for a in ALLOYS:
+        d = difficulty_info.info(a.id)["d"]
+        stages["early" if d <= 2.75 else "mid" if d <= 3.75 else "late" if d < 5 else "endgame"].append(a.id)
+    parent = "first_alloy"
+    titles = {"early": ("Common Ground", "minecraft:copper_ingot"), "mid": ("Crossroads Smith", "minecraft:gold_ingot"),
+              "late": ("Master Alloyer", "minecraft:diamond"), "endgame": ("Beyond the Crossroads", "minecraft:nether_star")}
+    for stage, ids in stages.items():
+        write(f"data/{NS}/tags/item/progress/alloy_{stage}.json",
+              {"replace": False, "values": [{"id": f"{NS}:{i}_ingot", "required": False} for i in ids]})
+        title, icon = titles[stage]
+        advancement(f"progress/alloy_{stage}", parent, icon, title,
+                    {"early": "Get an early-game", "mid": "Get a mid-game", "late": "Get a late-game",
+                     "endgame": "Get an endgame"}[stage] + " Crossroads alloy ingot",
+                    {"alloy": has(f"#{NS}:progress/alloy_{stage}")}, frame="goal" if stage == "endgame" else "task")
+        parent = f"progress/alloy_{stage}"
+    advancement("progress/every_road", "progress/alloy_endgame", "minecraft:compass", "Every Road",
+                "Get a Crossroads alloy of every stage: early, mid, late and endgame",
+                {s: has(f"#{NS}:progress/alloy_{s}") for s in stages}, frame="challenge", all_of=True)
+    # full sets: awarded by the bonus engine the first time one is on (impossible criteria here)
+    advancement("progress/full_metal_set", "progress/band_3", "minecraft:iron_chestplate", "Plated in Glory",
+                "Wear a full set of armor plated with one hard metal or gem that has a set bonus",
+                {"worn": {"trigger": "minecraft:impossible"}}, frame="goal")
+    advancement("progress/full_alloy_set", "first_alloy", "minecraft:golden_chestplate", "Alloyed Head to Toe",
+                "Wear a full set of armor plated with one Crossroads alloy, for its set bonus",
+                {"worn": {"trigger": "minecraft:impossible"}}, frame="goal")
+
+
+def combo_advancements():
+    """Trait Combos tab: each combo is found the first time it's on (BonusEngine awards it), hidden until then, with
+    a toast; the tab fills in as you find them."""
+    import bonuses
+    advancement("combos/root", None, "minecraft:blaze_powder", "Trait Combos",
+                "Put two matching traits on one piece of gear to find a combo", {"tick": {"trigger": "minecraft:tick"}})
+    for cid, name, a, b, worn, _eff, desc in bonuses.COMBOS:
+        advancement(f"combos/{cid}", "combos/root", "minecraft:iron_chestplate" if worn else "minecraft:iron_sword",
+                    f"Combo found: {name}",
+                    f"{trait_name(a)} + {trait_name(b)}, {'worn' if worn else 'held'}: {desc}",
+                    {"found": {"trigger": "minecraft:impossible"}}, frame="goal", hidden=True, announce=False)
+    return len(bonuses.COMBOS)
+
+
 def main():
     book()
     advancements()
-    print(len(entries()), f"guide entries, {5 + 1 + len(ALLOYS)} advancements")
+    progress_advancements()
+    combos = combo_advancements()
+    print(len(entries()), f"guide entries, {5 + 1 + len(ALLOYS) + 1 + 12 + combos} advancements")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,7 @@
+{
+  "name": "Creatures, nature and vanilla",
+  "description": "Mob drops, the sea, plants and vanilla items.",
+  "icon": "minecraft:turtle_scute",
+  "sortnum": 4,
+  "parent": "silentcrossroads:materials"
+}

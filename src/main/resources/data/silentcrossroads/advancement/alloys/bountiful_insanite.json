@@ -16,7 +16,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#c:ingots/insanium"
+            "items": "#silentcrossroads:materials/insanium"
           }
         ]
       }

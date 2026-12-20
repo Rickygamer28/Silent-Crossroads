@@ -1,0 +1,34 @@
+{
+  "name": "Upgrade Aquatic",
+  "icon": "upgrade_aquatic:textures/item/prismarine_rod.png",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 201,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Upgrade Aquatic: Elder Eye, Prismarine Rod and Thrasher Tooth.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/elder_eye",
+      "title": "Elder Eye",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Farsight III, Swift Swim III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Elder Guardian).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_elder_eye"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:rods/prismarine",
+      "title": "Prismarine Rod",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Aquatic I, Swift Swim I, Tidecaller I (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_rods_prismarine"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/thrasher_tooth",
+      "title": "Thrasher Tooth",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Aquatic I, Thrasher Bite I (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_thrasher_tooth"
+    }
+  ],
+  "flag": "mod:upgrade_aquatic"
+}

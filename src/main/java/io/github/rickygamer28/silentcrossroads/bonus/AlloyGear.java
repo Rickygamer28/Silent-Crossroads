@@ -37,6 +37,25 @@ public final class AlloyGear {
     }
 
     /**
+     * The material whose set bonus the armor counts toward (BonusData.SETS): a Crossroads alloy, or one of the hard
+     * mod metals and gems that have a set of their own; null otherwise.
+     */
+    @Nullable
+    public static String setMaterial(ItemStack stack) {
+        if (stack.isEmpty() || !(stack.getItem() instanceof GearArmorItem)) return null;
+        PartInstance main = part(stack, PartTypes.MAIN.get());
+        if (main == null) return null;
+        try {
+            MaterialInstance material = main.getPrimaryMaterial();
+            ResourceLocation id = material == null ? null : material.getId();
+            if (id == null || !SilentCrossroads.MOD_ID.equals(id.getNamespace())) return null;
+            return BonusData.SETS.containsKey(id.getPath()) ? id.getPath() : null;
+        } catch (RuntimeException e) {
+            return null;
+        }
+    }
+
+    /**
      * The alloy that shows on the outside of the armor: the coating's if it has one, otherwise the main part's (the
      * same part Silent Gear colours worn armor by).
      */

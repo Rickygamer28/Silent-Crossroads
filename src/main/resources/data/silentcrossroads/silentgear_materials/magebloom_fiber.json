@@ -63,7 +63,7 @@
       },
       "ranged_damage": {
         "operation": "MULTIPLY_BASE",
-        "value": 0.05
+        "value": 0.12
       },
       "rarity": {
         "operation": "ADD",

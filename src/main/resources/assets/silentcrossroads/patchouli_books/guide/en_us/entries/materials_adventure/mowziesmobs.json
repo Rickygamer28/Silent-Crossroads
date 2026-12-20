@@ -1,0 +1,48 @@
+{
+  "name": "Mowzie's Mobs",
+  "icon": "mowziesmobs:textures/item/bluff_rod.png",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 172,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Mowzie's Mobs: Bluff Rod, Elokosa Paw, Ice Crystal, Luminous Jelly and Naga Fang.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/bluff_rod",
+      "title": "Bluff Rod",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Sturdy II (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_bluff_rod"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/elokosa_paw",
+      "title": "Elokosa Paw",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Elokosa Hunt II, Jagged II, Lunar Fury II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_elokosa_paw"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ice_crystal",
+      "title": "Ice Crystal",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Frostmaw's Wrath III, Deep Freeze III, Chilled III (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (frostmaw).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ice_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/luminous_jelly",
+      "title": "Luminous Jelly",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Bioluminescent II, Flexible II, Fluorescent II (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_luminous_jelly"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/naga_fang",
+      "title": "Naga Fang",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Venom I, Naga Venom II (tip).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_naga_fang"
+    }
+  ],
+  "flag": "mod:mowziesmobs"
+}

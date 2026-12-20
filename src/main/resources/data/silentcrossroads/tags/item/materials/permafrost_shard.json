@@ -4,6 +4,10 @@
     {
       "id": "irons_spellbooks:permafrost_shard",
       "required": false
+    },
+    {
+      "id": "born_in_chaos_v1:permafrost_shard",
+      "required": false
     }
   ]
 }

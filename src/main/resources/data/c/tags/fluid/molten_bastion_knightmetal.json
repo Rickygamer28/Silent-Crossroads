@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:molten_bastion_knightmetal",
+      "required": false
+    }
+  ]
+}

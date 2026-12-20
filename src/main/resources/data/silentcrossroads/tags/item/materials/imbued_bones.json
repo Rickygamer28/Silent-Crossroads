@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "eidolon_repraised:imbued_bones",
+      "required": false
+    }
+  ]
+}

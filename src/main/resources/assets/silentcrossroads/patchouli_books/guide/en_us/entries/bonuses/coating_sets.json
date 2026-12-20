@@ -1,0 +1,30 @@
+{
+  "name": "Coating Sets",
+  "icon": "minecraft:amethyst_shard",
+  "category": "silentcrossroads:bonuses",
+  "sortnum": 214,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "All four armor pieces coated with the same Malum spirit or Thaumaturge primal crystal, whatever the plates are made of.$(br)$(li)$(l)Sacred Spirit:$() Regeneration at low health; +10% damage to undead.",
+      "title": "Coating Sets"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Wicked Spirit:$() Attackers are weakened; hits heal you for 5% of their damage.$(li)$(l)Arcane Spirit:$() -10% magic damage; Luck.$(li)$(l)Eldritch Spirit:$() +8% damage; 10% chance of +50% damage.$(li)$(l)Aqueous Spirit:$() Water Breathing and Dolphin's Grace in water."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Aerial Spirit:$() Speed; -50% fall damage.$(li)$(l)Earthen Spirit:$() -8% damage taken; -30% explosion damage.$(li)$(l)Infernal Spirit:$() Fire Resistance; attackers catch fire.$(li)$(l)Umbral Spirit:$() Night Vision; 8% chance to dodge a hit.$(li)$(l)Aer Vis Crystal:$() Jump Boost; -50% fall damage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Aqua Vis Crystal:$() Conduit Power in water.$(li)$(l)Ignis Vis Crystal:$() -30% fire damage; attackers catch fire.$(li)$(l)Ordo Vis Crystal:$() -10% damage taken; once every 30 s a hit is halved.$(li)$(l)Perditio Vis Crystal:$() Attackers wither; +5% damage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Terra Vis Crystal:$() -6% damage taken; each piece repairs 1 durability every 10 s.$(li)$(l)Vitium Vis Crystal:$() +15% damage; attackers may get a random harmful effect; Bad Luck."
+    }
+  ],
+  "flag": "|mod:malum,mod:thaumaturge"
+}

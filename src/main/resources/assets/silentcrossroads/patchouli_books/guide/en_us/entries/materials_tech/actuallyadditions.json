@@ -1,0 +1,104 @@
+{
+  "name": "Actually Additions",
+  "icon": "actuallyadditions:textures/item/black_quartz.png",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 126,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Actually Additions, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/black_quartz",
+      "title": "Black Quartz",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 517 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Jagged I, Cursed II (head); Shade I, Kitty Vision I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_gems_black_quartz"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/diamatine_crystal",
+      "title": "Diamatine Crystal",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1524 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Imperial II (head); Ward Shell II, Bastion II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_gems_diamatine_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/emeradic_crystal",
+      "title": "Emeradic Crystal",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1036 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Imperial II, Fortunate II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_gems_emeradic_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/empowered_diamatine_crystal",
+      "title": "Empowered Diamatine Crystal",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2304 durability.$(br)$(metal)$(l)Traits:$() Hard III, Sturdy III, Imperial III (head); Ward Shell III, Bastion III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Diamatine Crystal.$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_diamatine_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/empowered_emeradic_crystal",
+      "title": "Empowered Emeradic Crystal",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2304 durability.$(br)$(metal)$(l)Traits:$() Lucky III, Imperial III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Emeradic Crystal.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_emeradic_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/empowered_enori_crystal",
+      "title": "Empowered Enori Crystal",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Bastion II, Enori II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Enori Crystal.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_enori_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/empowered_palis_crystal",
+      "title": "Empowered Palis Crystal",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky II, Aquatic II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Palis Crystal.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_palis_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/empowered_restonia_crystal",
+      "title": "Empowered Restonia Crystal",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Fiery II, Restonia II (head); Frenzy II, Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Restonia Crystal.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_restonia_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/empowered_void_crystal",
+      "title": "Empowered Void Crystal",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1477 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Void Ward I (head); Shade II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Void Crystal.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_void_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/enori_crystal",
+      "title": "Enori Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 809 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Bastion I, Enori I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_gems_enori_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/palis_crystal",
+      "title": "Palis Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 722 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Aquatic I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_gems_palis_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/restonia_crystal",
+      "title": "Restonia Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 696 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Fiery I, Restonia I (head); Frenzy I, Mighty I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_gems_restonia_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/void_crystal",
+      "title": "Void Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 787 durability.$(br)$(metal)$(l)Traits:$() Cursed II, Jagged I, Void Ward I (head); Shade I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_gems_void_crystal"
+    }
+  ],
+  "flag": "mod:actuallyadditions"
+}

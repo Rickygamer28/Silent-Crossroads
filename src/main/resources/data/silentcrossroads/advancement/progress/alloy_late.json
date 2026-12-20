@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond"
+    },
+    "title": "Master Alloyer",
+    "description": "Get a late-game Crossroads alloy ingot",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "alloy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#silentcrossroads:progress/alloy_late"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "alloy"
+    ]
+  ],
+  "parent": "silentcrossroads:progress/alloy_mid"
+}

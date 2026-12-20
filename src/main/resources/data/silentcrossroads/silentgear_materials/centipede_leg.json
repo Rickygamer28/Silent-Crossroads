@@ -24,7 +24,7 @@
     "silentgear:lining": {
       "armor_durability": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 3.0
       },
       "traits": [
         {
@@ -48,7 +48,7 @@
         "name": "diamond"
       },
       "magic_armor": 8.0,
-      "ranged_damage": 1.0,
+      "ranged_damage": 1.5,
       "rarity": 30.0,
       "traits": [
         {

@@ -1,0 +1,97 @@
+{
+  "name": "Aquaculture 2",
+  "icon": "aquaculture:textures/item/algae.png",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 134,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Aquaculture 2, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/algae",
+      "title": "Algae",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Organic I, Aquatic I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_algae"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/diamond_hook",
+      "title": "Diamond Hook",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Lustrous II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Iron Hook.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_diamond_hook"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/driftwood",
+      "title": "Driftwood",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Aquatic I (handle).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_driftwood"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/glowstone_hook",
+      "title": "Glowstone Hook",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Refractive I (tip).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_glowstone_hook"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/gold_hook",
+      "title": "Gold Hook",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Brilliant I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Iron Hook.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_gold_hook"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/heavy_hook",
+      "title": "Heavy Hook",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Heavy I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Iron Hook.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_heavy_hook"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/iron_hook",
+      "title": "Iron Hook",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_iron_hook"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/neptunium",
+      "title": "Neptunium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1664 durability.$(br)$(metal)$(l)Traits:$() Aquatic II, Swift Swim II, Tidal II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): caught by fishing.",
+      "flag": "silentcrossroads_tag_c_ingots_neptunium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/nether_star_hook",
+      "title": "Nether Star Hook",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged III, Mighty III (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): made from Diamond Hook and Nether Star.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_nether_star_hook"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/obsidian_hook",
+      "title": "Obsidian Hook",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Sturdy II (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_obsidian_hook"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/quartz_hook",
+      "title": "Quartz Hook",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Sharp I (tip).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_quartz_hook"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/redstone_hook",
+      "title": "Redstone Hook",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Accelerate I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Iron Hook.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_redstone_hook"
+    }
+  ],
+  "flag": "mod:aquaculture"
+}

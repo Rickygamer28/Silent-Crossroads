@@ -1,0 +1,97 @@
+{
+  "name": "Ars Nouveau",
+  "icon": "ars_nouveau:textures/item/abjuration_essence.png",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 135,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Ars Nouveau, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/abjuration_essence",
+      "title": "Abjuration Essence",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Bastion II, Cure Poison I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Source Gem.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_abjuration_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/air_essence",
+      "title": "Air Essence",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Moonwalker II, Sky Walker II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Source Gem and Wilden Wing.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_air_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/blank_thread",
+      "title": "Blank Thread",
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Mana Weave I (binding).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magebloom Fiber.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_blank_thread"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/conjuration_essence",
+      "title": "Conjuration Essence",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Spell Damage II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Source Gem and Wilden Horn.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_conjuration_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/earth_essence",
+      "title": "Earth Essence",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Bastion II, Rooted II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Source Gem.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_earth_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/fire_essence",
+      "title": "Fire Essence",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Fiery Forge II, Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Source Gem.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_fire_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/magebloom_fiber",
+      "title": "Magebloom Fiber",
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Head, Grip, Binding, Lining, Bowstring.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Spellbound II, Mana Boost II, Organic II (head); Spell Damage II (grip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): grown on a farm.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_magebloom_fiber"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/manipulation_essence",
+      "title": "Manipulation Essence",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Reach II, Frenzy II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Source Gem.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_manipulation_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/source",
+      "title": "Source Gem",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 623 durability.$(br)$(metal)$(l)Traits:$() Spellbound I, Brittle II, Mana Regen I (head); Holy I, Spell Damage I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_gems_source"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/water_essence",
+      "title": "Water Essence",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim II, Tidal II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Source Gem.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_water_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/wilden_horn",
+      "title": "Wilden Horn",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Spell Damage II, Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_wilden_horn"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/wilden_wing",
+      "title": "Wilden Wing",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_wilden_wing"
+    }
+  ],
+  "flag": "mod:ars_nouveau"
+}

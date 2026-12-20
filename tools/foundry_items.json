@@ -767,10 +767,12 @@
   "tag": "c:ingots/ianthium"
  },
  "ichorium": {
-  "item": "thaumaturgetinker:ichorium",
+  "block": "thaumaturge_tinkerer:ichor_block",
+  "item": "thaumaturge_tinkerer:ichor_ingot",
   "kind": "metal",
   "melts": false,
-  "mod": "thaumaturgetinker",
+  "mod": "thaumaturge_tinkerer",
+  "nugget": "thaumaturge_tinkerer:ichor_nugget",
   "tag": "silentcrossroads:materials/ichorium"
  },
  "iesnium": {

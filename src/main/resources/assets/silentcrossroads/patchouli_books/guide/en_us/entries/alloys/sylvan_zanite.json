@@ -1,0 +1,25 @@
+{
+  "name": "Sylvan Zanite",
+  "icon": "silentcrossroads:textures/item/alloy/sylvan_zanite.png",
+  "category": "silentcrossroads:alloys",
+  "sortnum": 106,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentcrossroads:sylvan_zanite_ingot",
+      "text": "Made from Ironwood and Zanite, plus Moss Block in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 1398 durability, 3.5 attack, 11.5 speed, 21 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:sylvan_zanite",
+      "text": "Sylvan Zanite gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 2.25 of 5 (mid game).$(br2)Melts at $(hot)$(l)900$() in the Foundry."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Set Bonus",
+      "text": "A full set of Sylvan Zanite armor gives:$(br2)$(l)Verdant I:$() Each piece repairs 1 durability every 7 s.$(br)$(l)Skyborne I:$() 25% less fall damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
+    }
+  ],
+  "flag": "&mod:twilightforest,mod:aether",
+  "advancement": "silentcrossroads:alloys/sylvan_zanite"
+}

@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "silentcrossroads:radiant_nitro_ingot"
+    },
+    "title": "Discovered: Radiant Nitro",
+    "description": "Held Nitro Crystal, Refined Glowstone and Electrum",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "nitro_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/nitro_crystal"
+          }
+        ]
+      }
+    },
+    "refined_glowstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/refined_glowstone"
+          }
+        ]
+      }
+    },
+    "electrum": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/electrum"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "nitro_crystal"
+    ],
+    [
+      "refined_glowstone"
+    ],
+    [
+      "electrum"
+    ]
+  ],
+  "parent": "silentcrossroads:alloys/root",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

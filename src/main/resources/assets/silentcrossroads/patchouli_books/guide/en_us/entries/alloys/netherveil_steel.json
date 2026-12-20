@@ -1,18 +1,27 @@
 {
   "name": "Netherveil Steel",
-  "icon": "silentcrossroads:netherveil_steel_ingot",
+  "icon": "silentcrossroads:textures/item/alloy/netherveil_steel.png",
   "category": "silentcrossroads:alloys",
-  "sortnum": 79,
+  "sortnum": 81,
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:netherveil_steel_ingot",
-      "text": "Made from Soul Stained Steel, Void Metal, Iesnium and Shadow Gem, with Soul Lantern in the crafting grid (or mixed in equal parts in the Gear Forge).$(br2)Diamond tier: 1717 durability, 4.5 attack, 11.5 mining speed, 23 armor."
+      "text": "Made from Soul Stained Steel, Void Metal, Iesnium and Shadow Gem, plus Soul Lantern in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 3273 durability, 8.5 attack, 16.5 speed, 26 armor."
+    },
+    {
+      "type": "silentcrossroads:gear_preview",
+      "material": "silentcrossroads:netherveil_steel",
+      "text": "Netherveil Steel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 4.5 of 5 (endgame).$(br2)Melts at $(hot)$(l)1600$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",
       "title": "Set Bonus",
-      "text": "A full set of armor with Netherveil Steel plates gives:$(br2)$(l)Soulguard II:$() Once every 30 s, a hit on you is cut by 60%.$(br)$(l)Void II:$() Attackers get Wither I for 3 s.$(br)$(l)Ender II:$() 30% chance for projectiles to pass through you.$(br)$(l)Nightstalker II:$() +16% damage at night.$(br2)Nine ingots make a $(l)Block of Netherveil Steel$(). With Productive Metalworks, the block melts in the Foundry and molten Netherveil Steel casts back into it in a casting basin."
+      "text": "A full set of Netherveil Steel armor gives:$(br2)$(l)Soulguard II:$() Once every 30 s, a hit on you is cut by 60%.$(br)$(l)Void II:$() Attackers get Wither I for 3 s.$(br)$(l)Ender II:$() 30% chance for projectiles to pass through you.$(br)$(l)Nightstalker II:$() +16% damage at night."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
   "flag": "&mod:malum,mod:thaumaturge,mod:occultism,mod:eidolon_repraised",

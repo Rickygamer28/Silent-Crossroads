@@ -2,11 +2,15 @@
   "name": "The Drill",
   "icon": "silentcrossroads:drill_head",
   "category": "silentcrossroads:drill",
-  "sortnum": 109,
+  "sortnum": 121,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "A Silent Gear drill that runs on a battery. Compared with a pickaxe of the same head it mines $(l)1.5x faster$() (more with Speed modules), digs everything a pickaxe $(l)and$() a shovel can, and spends energy instead of durability while it has charge. With an empty battery the motor stalls: it mines as slowly as your hand until you charge it."
+      "text": "A Silent Gear drill that runs on a battery. Compared with a pickaxe of the same head it mines $(l)1.5x faster$() (more with Speed modules), digs everything a pickaxe $(l)and$() a shovel can, and spends energy instead of durability while it has charge."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With an empty battery the motor stalls: it mines as slowly as your hand until you charge it."
     },
     {
       "type": "patchouli:text",
@@ -14,7 +18,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Energy per block is the block's hardness: Efficiency (the enchantment and the module) lowers it. Any Forge Energy charger refills the drill.$(br2)Silent Gear's tips, coatings, grips, bindings and upgrades work on it and show on the model: a tip colours the front of the bit, a coating the rest, and the Wide Plate makes the bit bigger."
+      "text": "Energy per block is the block's hardness: Efficiency (the enchantment and the module) lowers it. Any Forge Energy charger refills the drill."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear's tips, coatings, grips, bindings and upgrades work on it and show on the model: a tip colours the front of the bit, a coating the rest, and the Wide Plate makes the bit bigger."
     }
   ]
 }
