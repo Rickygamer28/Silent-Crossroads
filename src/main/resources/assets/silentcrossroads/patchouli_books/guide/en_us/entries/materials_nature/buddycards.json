@@ -12,28 +12,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/buddysteel",
       "title": "Buddysteel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Bonded II, Lucky II, Malleable II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Bonded II, Lucky II, Malleable II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_buddysteel"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/charged_buddysteel",
       "title": "Charged Buddysteel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Static Charge II, Malleable II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1890 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Static Charge II, Malleable II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Buddysteel.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_charged_buddysteel"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/perfect_buddysteel",
       "title": "Perfect Buddysteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2801 durability.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Lucky III, Fortunate III (head).$(br)$(metal)$(l)Full set:$() Fortune II.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2801 durability.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Lucky III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Charged Buddysteel.$(br)$(metal)$(l)Full set:$() Fortune II.",
       "flag": "silentcrossroads_tag_c_ingots_perfect_buddysteel"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/true_perfect_buddysteel",
       "title": "True Perfect Buddysteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Lucky III, Fortunate III (head).$(br)$(metal)$(l)Full set:$() Fortune III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Lucky III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): made from Perfect Buddysteel.$(br)$(metal)$(l)Full set:$() Fortune III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_true_perfect_buddysteel"
     }
   ],

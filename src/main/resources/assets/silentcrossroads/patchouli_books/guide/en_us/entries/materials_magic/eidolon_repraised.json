@@ -12,56 +12,56 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/arcane_gold",
       "title": "Arcane Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1828 durability.$(br)$(metal)$(l)Traits:$() Holy I, Brilliant I, Gold Digger I (head).$(br)$(metal)$(l)Full set:$() Arcane II.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1828 durability.$(br)$(metal)$(l)Traits:$() Holy I, Brilliant I, Gold Digger I (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Soul Shard.$(br)$(metal)$(l)Full set:$() Arcane II.",
       "flag": "silentcrossroads_tag_c_ingots_arcane_gold"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lesser_soul_gem",
       "title": "Lesser Soul Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II, Cure Wither I (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II, Cure Wither I (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Soul Shard.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lesser_soul_gem"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/pewter",
       "title": "Pewter",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 522 durability.$(br)$(metal)$(l)Traits:$() Holy I, Malleable I, Chant Ward I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 522 durability.$(br)$(metal)$(l)Traits:$() Holy I, Malleable I, Chant Ward I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_pewter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/pewter_inlay",
       "title": "Pewter Inlay",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Holy I, Chant Ward I (coating).",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Holy I, Chant Ward I (coating).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Pewter.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_pewter_inlay"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/shadow_gem",
       "title": "Shadow Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2355 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Kitty Vision I (head).$(br)$(metal)$(l)Full set:$() Nightstalker II.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2355 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Jagged II, Kitty Vision I (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Nightstalker II.",
       "flag": "silentcrossroads_tag_c_gems_shadow_gem"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/soul_shard",
       "title": "Soul Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1828 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Weakening I, Cursed II (head); Mighty I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1828 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Weakening I, Cursed II (head); Mighty I (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): found in chests in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_c_gems_soul_shard"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/tattered_cloth",
       "title": "Tattered Cloth",
-      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Chant Ward I (lining).",
+      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Chant Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tattered_cloth"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/wicked_weave",
       "title": "Wicked Weave",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Cursed I (grip); Chant Ward II, Void Ward I (lining).",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Cursed I (grip); Chant Ward II, Void Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Shadow Gem.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_wicked_weave"
     }
   ],

@@ -12,35 +12,35 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/draconium_awakened",
       "title": "Awakened Draconium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Draconic Ward I, Magnetic IV, Renew IV (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Draconic Ward I, Magnetic IV, Renew IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): a boss drop (Ender Dragon).",
       "flag": "silentcrossroads_tag_c_ingots_draconium_awakened"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/chaos_fragment",
       "title": "Chaos Fragment",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Void Ward I, Mighty II (coating); Chaos Strike II (tip).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Void Ward I, Mighty II (coating); Chaos Strike II (tip).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Chaos Guardian).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_chaos_fragment"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/chaos_shard",
       "title": "Chaos Shard",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Void Ward I, Mighty III, Accelerate III (coating); Jagged IV, Chaos Strike III (tip).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Void Ward I, Mighty III, Accelerate III (coating); Jagged IV, Chaos Strike III (tip).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): a boss drop (Chaos Guardian).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_chaos_shard"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/draconium",
       "title": "Draconium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 1938 durability.$(br)$(metal)$(l)Traits:$() Magnetic III, Hard III, Sturdy III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 1938 durability.$(br)$(metal)$(l)Traits:$() Magnetic III, Hard III, Sturdy III (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in the End.",
       "flag": "silentcrossroads_tag_c_ingots_draconium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dragon_heart",
       "title": "Dragon Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Chaos Splinter III, Mighty IV, Second Wind I (coating); Ambrosial IV (setting).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Chaos Splinter III, Mighty IV, Second Wind I (coating); Ambrosial IV (setting).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Ender Dragon).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dragon_heart"
     }
   ],

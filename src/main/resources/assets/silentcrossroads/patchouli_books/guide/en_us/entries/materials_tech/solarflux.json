@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/basic_photovoltaic_cell",
       "title": "Basic Photovoltaic Cell",
-      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Solar Cell I, Light I (coating).",
+      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Solar Cell I, Light I (coating).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_basic_photovoltaic_cell"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/elite_photovoltaic_cell",
       "title": "Elite Photovoltaic Cell",
-      "text": "Material, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Solar Cell III, Light III (coating).",
+      "text": "Material, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Solar Cell III, Light III (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Photovoltaic Cell.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_elite_photovoltaic_cell"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/photovoltaic_cell",
       "title": "Photovoltaic Cell",
-      "text": "Material, late game.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Solar Cell II, Light II (coating).",
+      "text": "Material, late game.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Solar Cell II, Light II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Basic Photovoltaic Cell.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_photovoltaic_cell"
     }
   ],

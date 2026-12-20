@@ -58,6 +58,12 @@ public class SilentCrossroadsJei implements IModPlugin {
             sets++;
         }
         SilentCrossroads.LOGGER.info("Silent Crossroads: {} set bonus pages shown in JEI", sets);
+        int hard = 0;
+        for (var page : io.github.rickygamer28.silentcrossroads.compat.RecipeViewerInfo.difficultyPages()) {
+            registration.addItemStackInfo(page.items(), page.lines().toArray(net.minecraft.network.chat.Component[]::new));
+            hard++;
+        }
+        SilentCrossroads.LOGGER.info("Silent Crossroads: {} difficulty pages shown in JEI", hard);
         if (!enabled()) return;
         for (var page : io.github.rickygamer28.silentcrossroads.compat.RecipeViewerInfo.gearForgePages()) {
             registration.addItemStackInfo(page.items(), page.lines().toArray(net.minecraft.network.chat.Component[]::new));

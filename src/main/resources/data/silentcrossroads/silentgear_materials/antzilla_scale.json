@@ -1,0 +1,57 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/antzilla_scale"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF4F7A3A",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.antzilla_scale"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.5
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 6.0
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 40.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentcrossroads:radiation_shield"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:scaled"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:bastion"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

@@ -92,6 +92,13 @@ P = {
               {"binding": ["organic", "sturdy"], "cord": []}),
     "resin_brick": ("Resin Brick", 0xFFDB5A0B, ["organic", "basic"], ["#c:bricks/resin"], "E",
                     {"coating": ["hard", "sturdy"]}),
+    # ---- Antarchy 2.6: Antzilla, the boss summoned in Cavaryn
+    "antzilla_scale": ("Antzilla Scale", 0xFF4F7A3A, ["organic", "endgame"], ["antarchy:antzilla_scale"], "X",
+                       {"coating": ["sc:radiation_shield", "sc:scaled", "bastion"]}),
+    "antzilla_pincer": ("Antzilla Pincer", 0xFF5E6B3C, ["organic", "endgame"], ["antarchy:antzilla_pincer"], "X",
+                        {"tip": ["crushing", "jagged", "sc:heavy_blow"]}),
+    "fission_heart": ("Fission Heart", 0xFF9BE34A, ["organic", "endgame"], ["antarchy:fission_heart"], "X",
+                      {"setting": ["mighty", "sc:ward_shell"], "coating": ["sc:radiation_shield", "mighty", "renew"]}),
     "creaking_heart": ("Creaking Heart", 0xFF6B4A3A, ["organic", "advanced"], ["minecraft:creaking_heart"], "M",
                        {"setting": ["sc:heartwood", "bastion"], "tip": ["sc:heartwood", "sturdy"]}),
 }

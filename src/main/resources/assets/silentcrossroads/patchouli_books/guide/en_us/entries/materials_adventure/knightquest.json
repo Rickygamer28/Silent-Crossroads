@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lizzy_scale",
       "title": "Lizzy Scale",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flexible I, Bastion I, Scaled I (coating).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flexible I, Bastion I, Scaled I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lizzy_scale"
     }
   ],

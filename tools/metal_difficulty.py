@@ -373,6 +373,9 @@ for _steps in MOD_ORDER.values():
 # few armor-only hides among them, scored the same way. Their parts are balanced against every material with that
 # part (balance.py part_targets).
 PARTS = {
+    "antzilla_pincer": ('boss', ('mod', 3, 'Antzilla'), 1, 0.0, 'dropped by Antzilla, summoned in Cavaryn with uranium blocks and a Fission Heart (Antarchy)'),
+    "antzilla_scale": ('boss', ('mod', 3, 'Antzilla'), 1, 0.0, 'dropped by Antzilla, summoned in Cavaryn with uranium blocks and a Fission Heart (Antarchy)'),
+    "fission_heart": ('boss', ('mod', 3, 'Antzilla'), 1, 0.25, 'a 1 in 4 drop from Antzilla, and what summons it again (Antarchy)'),
     "abjuration_essence": ('crafted', 1.5, 1, 0.0, 'imbuement: gems/source, fermented_spider_eye, sugar, milk_bucket'),
     "adaminite_fabric": ('crafted', 2.0, 1, 0.5, 'fabric infused with adaminite'),
     "aer_vis_crystal": ('ore', ('overworld', 'common'), 1, 0.5, 'vis crystal clusters, or infused (Thaumaturge)'),

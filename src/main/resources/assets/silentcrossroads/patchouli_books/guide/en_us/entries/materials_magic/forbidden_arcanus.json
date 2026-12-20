@@ -12,63 +12,63 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/arcane_crystal",
       "title": "Arcane Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 640 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lustrous I, Lucky I (head).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 640 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lustrous I, Lucky I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_arcane_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/arcane_dragon_scale",
       "title": "Arcane Dragon Scale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fireproof I, Flame Ward I, Heat-Resistant II (coating).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fireproof I, Flame Ward I, Heat-Resistant II (coating).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Ender Dragon).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_arcane_dragon_scale"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/arcanus_dark_matter",
       "title": "Arcanus Dark Matter",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 1684 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Void Edge III, Hard III (head); Shade III, Aureal Focus III (setting).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 1684 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Void Edge III, Hard III (head); Shade III, Aureal Focus III (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_arcanus_dark_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/corrupted_arcane_crystal",
       "title": "Corrupted Arcane Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1497 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Brilliant I, Jagged II (head); Shade II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1497 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Brilliant I, Jagged II (head); Shade II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_corrupted_arcane_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/deorum",
       "title": "Deorum",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1518 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lucky I, Brilliant I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1518 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lucky I, Brilliant I (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Arcane Crystal.",
       "flag": "silentcrossroads_tag_c_ingots_deorum"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/edelwood",
       "title": "Edelwood",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible I, Organic I (handle).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible I, Organic I (handle).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_edelwood"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/enchanted_soul",
       "title": "Enchanted Soul",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Soul Leech II, Aureal Gilding II (tip); Aureal Focus II, Lucky II (setting).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Soul Leech II, Aureal Gilding II (tip); Aureal Focus II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_enchanted_soul"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/obsidiansteel",
       "title": "Obsidiansteel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1678 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Flame Ward I, Heat-Resistant II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1678 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Flame Ward I, Heat-Resistant II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_obsidiansteel"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/xpetrified_orb",
       "title": "Xpetrified Orb",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Experience Mend II, Bastion II (coating); Lucky II, Gilded II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Experience Mend II, Bastion II (coating); Lucky II, Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_xpetrified_orb"
     }
   ],

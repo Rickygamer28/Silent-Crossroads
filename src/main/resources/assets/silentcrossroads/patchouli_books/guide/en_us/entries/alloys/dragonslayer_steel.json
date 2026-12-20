@@ -12,7 +12,11 @@
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:dragonslayer_steel",
-      "text": "Dragonslayer Steel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)Melts at $(hot)$(l)2000$() in the Foundry, with soul lava or high-powered coils."
+      "text": "Dragonslayer Steel gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 4.75 of 5 (endgame)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Melts at $(hot)$(l)2000$() in the Foundry, with soul lava or high-powered coils."
     },
     {
       "type": "patchouli:text",

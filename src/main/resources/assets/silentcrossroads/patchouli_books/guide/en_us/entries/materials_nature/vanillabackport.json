@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/creaking_heart",
       "title": "Creaking Heart",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Heartwood II, Sturdy II (tip); Bastion II (setting).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Heartwood II, Sturdy II (tip); Bastion II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): rare ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_creaking_heart"
     }
   ],

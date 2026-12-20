@@ -12,42 +12,42 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/black_pearl",
       "title": "Black Pearl",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Shade II, Swift Swim II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Shade II, Swift Swim II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): rare ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_black_pearl"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crab_claw",
       "title": "Crab Claw",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing I, Aquatic I (tip).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing I, Aquatic I (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_crab_claw"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/cuttlebone",
       "title": "Cuttlebone",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Light I, Aquatic I (handle).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Light I, Aquatic I (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_cuttlebone"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/karkinos_claw",
       "title": "Karkinos Claw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Crushing Claw II (tip).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Crushing Claw II (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (karkinos).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_karkinos_claw"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/sea_urchin_spine",
       "title": "Sea Urchin Spine",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Venom II (tip).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Venom II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_sea_urchin_spine"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/shark_tooth",
       "title": "Shark Tooth",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Aquatic I, Frenzy I (tip).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Aquatic I, Frenzy I (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_shark_tooth"
     }
   ],

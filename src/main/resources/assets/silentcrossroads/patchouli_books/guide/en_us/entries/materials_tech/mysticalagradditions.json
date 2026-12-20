@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/agradditions_dragon_scale",
       "title": "Dragon Scale",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Ender Scale III, Bastion III, Dragonhide III (coating).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Ender Scale III, Bastion III, Dragonhide III (coating).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Ender Dragon).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_agradditions_dragon_scale"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/insanium",
       "title": "Insanium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).$(br)$(metal)$(l)Full set:$() Warborn IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): grown from Supremium.$(br)$(metal)$(l)Full set:$() Warborn IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_insanium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/withering_soul",
       "title": "Withering Soul",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Serrated III, Wicked III (tip); Harbinger's Bane III (setting).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Serrated III, Wicked III (tip); Harbinger's Bane III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_withering_soul"
     }
   ],

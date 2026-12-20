@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ash",
       "title": "Ash",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Heat-Resistant I, Flame Ward I (lining).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Heat-Resistant I, Flame Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ash"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/supplementaries_flax",
       "title": "Flax Fibre",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I (binding).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): grown on a farm.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_supplementaries_flax"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lumisene",
       "title": "Lumisene",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fiery II, Lustrous II (coating).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fiery II, Lustrous II (coating).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lumisene"
     }
   ],

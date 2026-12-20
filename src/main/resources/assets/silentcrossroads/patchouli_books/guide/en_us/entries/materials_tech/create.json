@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/andesite_alloy",
       "title": "Andesite Alloy",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 531 durability.$(br)$(metal)$(l)Traits:$() Wrench I, Malleable I, Crude II (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 531 durability.$(br)$(metal)$(l)Traits:$() Wrench I, Malleable I, Crude II (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_andesite_alloy"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/rose_quartz",
       "title": "Rose Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II (coating); Lucky II, Gilded II (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II (coating); Lucky II, Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_rose_quartz"
     }
   ],

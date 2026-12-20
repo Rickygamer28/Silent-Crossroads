@@ -149,6 +149,15 @@ def mod_flag(mods):
 TIER_NAMES = ["Wood", "Stone", "Iron", "Diamond", "Netherite", "Endgame"]
 
 
+def alloy_difficulty_line(aid):
+    """"Difficulty: 4.5 of 5 (endgame)." from tools/difficulty_info.py."""
+    import difficulty_info
+    x = difficulty_info.info(aid)
+    if not x:
+        return ""
+    return f"$(br2)$(l)Difficulty:$() {x['d']:g} of 5 ({difficulty_info.BANDS[difficulty_info.band(x['d']) - 1][1]})."
+
+
 def alloy_entries():
     """One page per Crossroads alloy, locked until you've held all of its metals (its discovery advancement)."""
     import bonuses
@@ -172,6 +181,7 @@ def alloy_entries():
                 f"{v['harvest_speed']:g} speed, {round(v['armor'] or 0)} armor."},
             {"type": f"{NS}:gear_preview", "material": f"{NS}:{a.id}", "text":
                 f"{a.name} gear, shaded in its metals' colours. Hover over a piece to see its name."
+                + alloy_difficulty_line(a.id)
                 + (f"$(br2)Melts at $(hot)$(l){temps[a.id]}$() in the Foundry"
                    f"{', with soul lava or high-powered coils' if temps[a.id] > 1500 else ''}." if a.id in temps else "")},
             {"type": "patchouli:text", "title": "Set Bonus", "text":
@@ -232,6 +242,11 @@ def material_card(mid):
             shown.append(f"{', '.join(names)} ({PARTS[part].lower()})")
     if shown:
         lines.append("$(metal)$(l)Traits:$() " + "; ".join(shown) + ".")
+    import difficulty_info
+    name_of("x")
+    how = difficulty_info.english(mid, LANG)
+    if how:
+        lines.append(f"$(metal)$(l)Difficulty:$() {how}")
     ms = METAL_SETS.get(mid)
     if ms:
         import bonuses

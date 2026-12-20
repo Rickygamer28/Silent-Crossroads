@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crepusculum_shard",
       "title": "Crepusculum Shard",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Hydra Bane III, Snow Queen Bane III, Bastion III (coating); Lich Bane III, Ghast Bane III (tip).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Hydra Bane III, Snow Queen Bane III, Bastion III (coating); Lich Bane III, Ghast Bane III (tip).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Primordial Pearl.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_crepusculum_shard"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/great_naga_scale",
       "title": "Great Naga Scale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Lich Bane II, Sturdy II, Bastion II (coating).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Lich Bane II, Sturdy II, Bastion II (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): made from Naga Scale.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_great_naga_scale"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/twilight_crystal",
       "title": "Twilight Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lich Bane II, Lustrous II (tip); Starlit II, Lucky II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lich Bane II, Lustrous II (tip); Starlit II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_twilight_crystal"
     }
   ],

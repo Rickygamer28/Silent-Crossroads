@@ -50,6 +50,12 @@ public class SilentCrossroadsEmi implements EmiPlugin {
             sets++;
         }
         SilentCrossroads.LOGGER.info("Silent Crossroads: {} set bonus pages shown in EMI", sets);
+        int hard = 0;
+        for (var page : io.github.rickygamer28.silentcrossroads.compat.RecipeViewerInfo.difficultyPages()) {
+            registry.addRecipe(info(page));
+            hard++;
+        }
+        SilentCrossroads.LOGGER.info("Silent Crossroads: {} difficulty pages shown in EMI", hard);
         if (!ModList.get().isLoaded("productivemetalworks")) return;
         for (var page : io.github.rickygamer28.silentcrossroads.compat.RecipeViewerInfo.gearForgePages()) {
             registry.addRecipe(info(page));

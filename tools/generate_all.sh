@@ -16,6 +16,7 @@ python3 dynlights.py    # LambDynamicLights light levels (DynamicLightData.java)
 python3 extras.py       # second ingredients (MA gemstones, attuned crystals)
 python3 balance.py --report > /tmp/balance_report.txt
 python3 alloys.py --restat > /tmp/alloy_restat.txt   # alloys from their balanced metals
+python3 difficulty_info.py   # how hard each material is to get, for the JEI/EMI pages and the guide
 python3 tag_names.py     # names for every tag we ship (recipe viewers show them)
 python3 guide.py         # after everything it describes: traits, stats, melting temperatures, bonuses
 python3 guide_theme.py

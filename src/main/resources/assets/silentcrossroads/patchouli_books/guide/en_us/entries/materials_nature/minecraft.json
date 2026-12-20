@@ -12,77 +12,77 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/chains",
       "title": "Chainmail",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Head, Binding.$(br)$(metal)$(l)Traits:$() Crude II, Sturdy I, Heavy II (head).",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Head, Binding.$(br)$(metal)$(l)Traits:$() Crude II, Sturdy I, Heavy II (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_chains"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dried_kelp",
       "title": "Dried Kelp",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Soft II, Swift Swim I (head); Light I (fletching).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Soft II, Swift Swim I (head); Light I (fletching).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dried_kelp"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/echo_shard",
       "title": "Echo Shard",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Ancient II, Flexible II, Kitty Vision I (handle).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Ancient II, Flexible II, Kitty Vision I (handle).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): found in chests in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_echo_shard"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ender_pearl",
       "title": "Ender Pearl",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Setting.$(br)$(metal)$(l)Traits:$() Brittle I, Moonwalker II, Void Ward I (head); Mana Regen II (setting).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Setting.$(br)$(metal)$(l)Traits:$() Brittle I, Moonwalker II, Void Ward I (head); Mana Regen II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ender_pearl"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/heart_of_the_sea",
       "title": "Heart of the Sea",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim III, Mana Regen III, Conduit III (setting).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim III, Mana Regen III, Conduit III (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): found in chests in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_heart_of_the_sea"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/magma_cream",
       "title": "Magma Cream",
-      "text": "Slime, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bounce I, Ignite I, Heat-Resistant I (coating).",
+      "text": "Slime, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bounce I, Ignite I, Heat-Resistant I (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_magma_cream"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/nautilus_shell",
       "title": "Nautilus Shell",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Setting.$(br)$(metal)$(l)Traits:$() Aquatic II, Chipping II, Turtle I (head); Swift Swim II (setting).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Setting.$(br)$(metal)$(l)Traits:$() Aquatic II, Chipping II, Turtle I (head); Swift Swim II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_nautilus_shell"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/nether_star",
       "title": "Nether Star",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Withering III, Mighty II (tip); Spell Damage III, Cure Wither I, Starborn III (setting).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Withering III, Mighty II (tip); Spell Damage III, Cure Wither I, Starborn III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_nether_star"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/rotten_flesh",
       "title": "Rotten Flesh",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Yummy I, Hungering I (head); Soft II (grip).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Yummy I, Hungering I (head); Soft II (grip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_rotten_flesh"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/twisting_vines",
       "title": "Twisting Vines",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Racker I (binding).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Racker I (binding).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_twisting_vines"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/weeping_vines",
       "title": "Weeping Vines",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Racker I (binding).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Racker I (binding).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_weeping_vines"
     }
   ]

@@ -83,6 +83,14 @@
   "item": "companions:antlion_fur",
   "mod": "companions"
  },
+ "antzilla_pincer": {
+  "item": "antarchy:antzilla_pincer",
+  "mod": "antarchy"
+ },
+ "antzilla_scale": {
+  "item": "antarchy:antzilla_scale",
+  "mod": "antarchy"
+ },
  "aqua_vis_crystal": {
   "item": "thaumaturge:crystal_aqua",
   "mod": "thaumaturge"
@@ -890,6 +898,10 @@
  "fishing_line": {
   "item": "tide:fishing_line",
   "mod": "tide"
+ },
+ "fission_heart": {
+  "item": "antarchy:fission_heart",
+  "mod": "antarchy"
  },
  "fluix": {
   "item": "ae2:fluix_crystal",

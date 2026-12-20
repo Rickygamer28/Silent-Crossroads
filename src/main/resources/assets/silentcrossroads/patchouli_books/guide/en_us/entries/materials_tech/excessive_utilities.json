@@ -12,49 +12,49 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/bedrockium",
       "title": "Bedrockium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Adamant III, Bastion III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3579 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Adamant III, Bastion III (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_bedrockium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/demon",
       "title": "Demon Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Cursed I, Heat-Resistant II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Cursed I, Heat-Resistant II (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_demon"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/enchanted_metal",
       "title": "Enchanted Metal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 748 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Experience Mend I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 748 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Experience Mend I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_enchanted_metal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/evil_infused_iron",
       "title": "Evil Infused Iron",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3649 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Mighty II, Withering II (head).$(br)$(metal)$(l)Full set:$() Nightstalker III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3649 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Mighty II, Withering II (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither (nether star)).$(br)$(metal)$(l)Full set:$() Nightstalker III.",
       "flag": "silentcrossroads_tag_c_ingots_evil_infused_iron"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/moon_stone",
       "title": "Moon Stone",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lunar Fury II (tip); Lunar II, Moonlit II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lunar Fury II (tip); Lunar II, Moonlit II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Unstable Ingot.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_moon_stone"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/sun_crystal",
       "title": "Sun Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Solar Flare II, Fiery II (tip); Starlight Lens II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Solar Flare II, Fiery II (tip); Starlight Lens II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted (takes time).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_sun_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/unstable_ingot",
       "title": "Unstable Ingot",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1499 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Accelerate II, Brittle I (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1499 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Accelerate II, Brittle I (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_unstable_ingot"
     }
   ],

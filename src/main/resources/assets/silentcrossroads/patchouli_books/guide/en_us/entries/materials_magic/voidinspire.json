@@ -12,70 +12,70 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/arcane_silver",
       "title": "Arcane Silver",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1827 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lustrous I, Malleable I (head).$(br)$(metal)$(l)Full set:$() Hallowed II.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1827 durability.$(br)$(metal)$(l)Traits:$() Holy I, Lustrous I, Malleable I (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Silverleaf, Quicksilver and Thaumium.$(br)$(metal)$(l)Full set:$() Hallowed II.",
       "flag": "silentcrossroads_tag_c_ingots_arcane_silver"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/charged_void_metal",
       "title": "Charged Void Metal",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 4748 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Accelerate III (head).$(br)$(metal)$(l)Full set:$() Void IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 4748 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Accelerate III (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Void Metal and Primordial Pearl (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Void IV.",
       "flag": "silentcrossroads_tag_c_ingots_charged_void_metal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/crimson_alloy",
       "title": "Crimson Alloy",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2043 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Sharp II (head).$(br)$(metal)$(l)Full set:$() Bloodthirst II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2043 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Cursed I, Sharp II (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Bloodthirst II.",
       "flag": "silentcrossroads_tag_c_ingots_crimson_alloy"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crimson_eye",
       "title": "Crimson Eye",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Crimson Rite III, Serrated III (tip); Farsight III, Mighty III (setting).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Crimson Rite III, Serrated III (tip); Farsight III, Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): made from Crimson Alloy.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_crimson_eye"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dream_crystal",
       "title": "Dream Crystal",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous III, Void Edge III (tip); Lucid III, Moonlit III (setting).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous III, Void Edge III (tip); Lucid III, Moonlit III (setting).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): crafted (takes time).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dream_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dream",
       "title": "Dream Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 6448 durability.$(br)$(metal)$(l)Traits:$() Moonwalker II, Lustrous II, Kitty Vision I (head).$(br)$(metal)$(l)Full set:$() Starlit III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 6448 durability.$(br)$(metal)$(l)Traits:$() Moonwalker II, Lustrous II, Kitty Vision I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Silverleaf (takes time).$(br)$(metal)$(l)Full set:$() Starlit III.",
       "flag": "silentcrossroads_tag_c_ingots_dream"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/enchanted_fabric",
       "title": "Enchanted Fabric",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Lucky II, Enchanted Weave II (grip).",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Lucky II, Enchanted Weave II (grip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Enchanted String, Thaumic Fabric and Thaumium.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_enchanted_fabric"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/enchanted_string",
       "title": "Enchanted String",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Lucky I, Enchanted Weave I (binding).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Lucky I, Enchanted Weave I (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_enchanted_string"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/inspired_void_core",
       "title": "Inspired Void Core",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Ward I, Void Heart III, Hard III (coating); Shade III, Steadfast I (setting).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Ward I, Void Heart III, Hard III (coating); Shade III, Steadfast I (setting).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_inspired_void_core"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/silverleaf",
       "title": "Silverleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1715 durability.$(br)$(metal)$(l)Traits:$() Light I, Holy I, Organic I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1715 durability.$(br)$(metal)$(l)Traits:$() Light I, Holy I, Organic I (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Thaumium.",
       "flag": "silentcrossroads_tag_c_ingots_silverleaf"
     }
   ],

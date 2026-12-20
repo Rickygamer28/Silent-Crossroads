@@ -88,6 +88,7 @@ jobs:
           echo "----- end of gradle"; tail -5 client.log
           # the run fails if the game didn't get as far as the recipe viewer loading our pages
           grep -qE "set bonus pages shown in (EMI|JEI)" run/logs/latest.log || { echo "::error::the recipe viewer didn't load the Silent Crossroads pages"; exit 1; }
+          grep -E "difficulty pages shown in (EMI|JEI)" run/logs/latest.log | grep -qvE " 0 difficulty pages" || { echo "::error::the recipe viewer showed no difficulty pages"; exit 1; }
 
       - name: Upload screenshots and logs
         if: always()

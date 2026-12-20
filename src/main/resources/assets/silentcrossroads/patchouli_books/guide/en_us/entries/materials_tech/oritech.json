@@ -12,49 +12,49 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/adamant",
       "title": "Adamant",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2850 durability.$(br)$(metal)$(l)Traits:$() Energite Cell III, Adamant III, Hard III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2850 durability.$(br)$(metal)$(l)Traits:$() Energite Cell III, Adamant III, Hard III (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_adamant"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/carbon_fibre",
       "title": "Carbon Fibre",
-      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Light II, Flexible II (binding).",
+      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Light II, Flexible II (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_carbon_fibre"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/duratium",
       "title": "Duratium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3457 durability.$(br)$(metal)$(l)Traits:$() Second Wind I, Sturdy III, Bastion III (head).$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3457 durability.$(br)$(metal)$(l)Traits:$() Second Wind I, Sturdy III, Bastion III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Adamant.$(br)$(metal)$(l)Full set:$() Bulwark II.",
       "flag": "silentcrossroads_tag_c_ingots_duratium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/energite",
       "title": "Energite",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1900 durability.$(br)$(metal)$(l)Traits:$() Energite Cell II, Accelerate II, Lustrous II (head).$(br)$(metal)$(l)Full set:$() Charged II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1900 durability.$(br)$(metal)$(l)Traits:$() Energite Cell II, Accelerate II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Fluxite.$(br)$(metal)$(l)Full set:$() Charged II.",
       "flag": "silentcrossroads_tag_c_ingots_energite"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/fluxite",
       "title": "Fluxite",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1750 durability.$(br)$(metal)$(l)Traits:$() Flux Capacitor II, Accelerate II, Brittle I (head); Swiftness II, Frenzy II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1750 durability.$(br)$(metal)$(l)Traits:$() Flux Capacitor II, Accelerate II, Brittle I (head); Swiftness II, Frenzy II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_fluxite"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/overcharged_crystal",
       "title": "Overcharged Crystal",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Overclocked III, Frenzy III (setting).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Overclocked III, Frenzy III (setting).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made from Fluxite.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_overcharged_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/prometheum",
       "title": "Prometheum",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8948 durability.$(br)$(metal)$(l)Traits:$() Overclocked III, Accelerate III, Fiery II (head).$(br)$(metal)$(l)Full set:$() Promethean IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8948 durability.$(br)$(metal)$(l)Traits:$() Overclocked III, Accelerate III, Fiery II (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): crafted.$(br)$(metal)$(l)Full set:$() Promethean IV.",
       "flag": "silentcrossroads_tag_c_ingots_prometheum"
     }
   ],

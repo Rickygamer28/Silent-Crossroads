@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/blue_crystal_fin",
       "title": "Blue Crystal Fin",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): caught by fishing.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_blue_crystal_fin"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/elderscale",
       "title": "Elderscale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic II, Sturdy II, Turtle I (coating).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic II, Sturdy II, Turtle I (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): caught by fishing.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_elderscale"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lava_crab_claw",
       "title": "Lava Crab Claw",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant II, Searing II (tip).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant II, Searing II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): caught by fishing.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lava_crab_claw"
     }
   ],

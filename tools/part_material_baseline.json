@@ -152,6 +152,34 @@
    ]
   }
  },
+ "antzilla_pincer": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.5,
+    "ADD"
+   ],
+   "durability": [
+    550.0,
+    "ADD"
+   ]
+  }
+ },
+ "antzilla_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
+   ]
+  }
+ },
  "aqua_vis_crystal": {
   "silentgear:coating": {
    "armor_durability": [
@@ -2149,6 +2177,22 @@
    "draw_speed": [
     0.1,
     "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "fission_heart": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.5,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    6.0,
+    "ADD"
+   ],
+   "rarity": [
+    40.0,
+    "ADD"
    ]
   }
  },

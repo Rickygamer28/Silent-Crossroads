@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dragonfly_wing",
       "title": "Dragonfly Wing",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dragonfly_wing"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/critter_pearl",
       "title": "Pearl",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Tidal II, Swift Swim II (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Tidal II, Swift Swim II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_critter_pearl"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/silk",
       "title": "Silk",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Silken I (binding).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Silken I (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_silk"
     }
   ],

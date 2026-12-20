@@ -12,28 +12,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/bee_stinger",
       "title": "Bee Stinger",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I, Sticky Honey I (tip).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I, Sticky Honey I (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_bee_stinger"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/essence_of_the_bees",
       "title": "Essence of the Bees",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Beenergized III, Hive Ambassador I, Lucky III (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Beenergized III, Hive Ambassador I, Lucky III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): crafted (takes time).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_essence_of_the_bees"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/glistering_honey_crystal",
       "title": "Glistering Honey Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Hive Ambassador I, Beenergized II (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Hive Ambassador I, Beenergized II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_glistering_honey_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/honey_crystal",
       "title": "Honey Crystal",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sticky Honey I, Organic I, Hive Ambassador I (coating).",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sticky Honey I, Organic I, Hive Ambassador I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_honey_crystal"
     }
   ],

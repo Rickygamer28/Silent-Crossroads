@@ -41,7 +41,7 @@
       },
       "armor_durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.25
+        "value": 0.26
       },
       "armor_toughness": {
         "operation": "ADD",

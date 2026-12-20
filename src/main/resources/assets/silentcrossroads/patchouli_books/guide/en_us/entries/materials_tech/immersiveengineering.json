@@ -12,35 +12,35 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/constantan",
       "title": "Constantan",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 517 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Malleable I, Heat-Resistant I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 517 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Malleable I, Heat-Resistant I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_constantan"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hemp_fabric",
       "title": "Hemp Fabric",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Bonded I, Flexible I, Hardy I (grip); Light I (lining).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Bonded I, Flexible I, Hardy I (grip); Light I (lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Hemp Fiber and Treated Wood.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hemp_fabric"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hemp_fiber",
       "title": "Hemp Fiber",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Hardy I (binding).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Hardy I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hemp_fiber"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/hop_graphite",
       "title": "HOP Graphite",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1304 durability.$(br)$(metal)$(l)Traits:$() Light I, Flexible I, Accelerate I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1304 durability.$(br)$(metal)$(l)Traits:$() Light I, Flexible I, Accelerate I (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_hop_graphite"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:rods/treated_wood",
       "title": "Treated Wood",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Sturdy I, Insulated I (handle).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Sturdy I, Insulated I (handle).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_rods_treated_wood"
     }
   ],
