@@ -41,6 +41,7 @@ public class SilentCrossroads {
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.CraftingCheck::onServerStarted);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ProgressCheck::onServerStarted);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(GearCommand::register);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ShowcaseCommand::register);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.compat.EpicKnightsCheck::onServerStarted);
         // trait effects are rebuilt on every data reload: drop the cached trait indexes then
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.TagsUpdatedEvent e) ->

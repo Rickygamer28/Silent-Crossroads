@@ -206,7 +206,7 @@ public final class GearCommand {
     }
 
     /** The material with the first item it's made from (so the part looks like that item). */
-    private static MaterialInstance instance(Material m) {
+    static MaterialInstance instance(Material m) {
         ItemStack[] items = m.getIngredient().getItems();
         return items.length > 0 ? MaterialInstance.of(m, items[0].copyWithCount(1)) : MaterialInstance.of(m);
     }
@@ -221,7 +221,7 @@ public final class GearCommand {
     }
 
     /** Materials you could actually craft with here: simple ones, with items from installed mods, not intangible. */
-    private static List<Material> usable() {
+    static List<Material> usable() {
         List<Material> out = new ArrayList<>();
         for (Material m : SgRegistries.MATERIAL.getValues(false)) {
             if (!m.isSimple() || m.isInCategory(MaterialCategories.INTANGIBLE)) continue;
@@ -249,7 +249,7 @@ public final class GearCommand {
         return id.getNamespace().equals("silentgear") ? id.getPath() : id.toString();
     }
 
-    private static Optional<GearType> find(ResourceLocation id) {
+    static Optional<GearType> find(ResourceLocation id) {
         List<GearType> all = gearTypes();
         for (GearType t : all) if (id.equals(SgRegistries.GEAR_TYPE.getKey(t))) return Optional.of(t);
         // typed without a namespace (minecraft: by default): Silent Gear's, else any mod's of that name
