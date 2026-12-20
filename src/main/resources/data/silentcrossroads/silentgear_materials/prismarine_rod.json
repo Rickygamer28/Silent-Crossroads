@@ -24,11 +24,11 @@
     "silentgear:rod": {
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.1
+        "value": 0.11
       },
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.1
+        "value": 0.11
       },
       "traits": [
         {

@@ -14,11 +14,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Balance:$() mod metals and gems are as strong as they are hard to get: where they come from, how rare the ore is, how tough the boss is and how many steps the recipe takes. Stats only went up.$(br2)$(l)Metal sets:$() a full set of one hard metal or gem gives a set bonus. See $(l:silentcrossroads:bonuses/metal_sets)Metal Sets$(/l)."
+      "text": "$(l)Balance:$() mod materials, parts included, are as strong as they are hard to get: where they come from, how rare, how tough the boss, how many steps. Stats went up, except a few far above it (Allthemodium, the Gobbers) that meet it half way.$(br2)$(l)Metal sets:$() a full set of one hard metal or gem gives a set bonus."
     },
     {
       "type": "patchouli:text",
-      "text": "There are 11 new trait combos too."
+      "text": "See $(l:silentcrossroads:bonuses/metal_sets)Metal Sets$(/l). There are 11 new trait combos too."
     },
     {
       "type": "patchouli:text",

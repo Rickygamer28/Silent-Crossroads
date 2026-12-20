@@ -28,7 +28,7 @@
       },
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.05
+        "value": 0.06
       },
       "harvest_speed": {
         "operation": "MULTIPLY_TOTAL",

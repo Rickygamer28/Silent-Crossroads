@@ -28,7 +28,7 @@
       },
       "harvest_speed": {
         "operation": "MULTIPLY_BASE",
-        "value": 0.1
+        "value": 0.11
       },
       "repair_efficiency": {
         "operation": "MULTIPLY_BASE",

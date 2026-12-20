@@ -29,7 +29,7 @@
       },
       "projectile_accuracy": 1.2,
       "projectile_speed": 1.0,
-      "ranged_damage": 1.6,
+      "ranged_damage": 1.7,
       "traits": [
         {
           "conditions": [],
@@ -49,7 +49,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.2
+        "value": 1.6
       },
       "ranged_damage": {
         "operation": "ADD",

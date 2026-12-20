@@ -55,7 +55,7 @@ def main():
     verbose = "--verbose" in sys.argv
     fail, warn = [], []
     alloy_ids = {a.id for a in ALLOYS}
-    scored = {**md.METALS, **md.GEMS, **md.CLOTH}
+    scored = {**md.METALS, **md.GEMS, **md.CLOTH, **md.PARTS}
     mats = {}
     for f in sorted(glob.glob(os.path.join(MATS, "*.json"))):
         mid = os.path.basename(f)[:-5]
@@ -103,7 +103,7 @@ def main():
                 if av is not None and pv and av < max(pv) - 1e-9:
                     fail.append(f"alloy {a.id} {part} {stat}: {av:g} is below its metal's {max(pv):g}")
     # 3. armor pieces add up
-    for mid in list(scored) + list(alloy_ids):
+    for mid in [m for m in scored if m not in md.PARTS] + list(alloy_ids):
         main = (mats.get(mid) or {}).get("properties", {}).get("silentgear:main", {})
         pieces = [main.get(f"armor/{s}") for s in ("helmet", "chestplate", "leggings", "boots")]
         if all(isinstance(p, (int, float)) for p in pieces) and isinstance(main.get("armor"), (int, float)):
@@ -133,6 +133,8 @@ def main():
         for ing in ings:
             if mid not in mats or ing not in mats:
                 continue
+            if mid in md.PARTS:
+                continue  # checked in 8 with every stat
             for part, stats in parts.items():
                 if mid in md.CLOTH and part == "silentgear:main":
                     stats = set(balance.ARMOR_STATS)
@@ -141,11 +143,44 @@ def main():
                     iv = num(mats[ing]["properties"].get(part, {}).get(st))
                     if mv is not None and iv is not None and mv < iv - 1e-9:
                         fail.append(f"{mid} {part} {st}: {mv:g} is below its ingredient {ing}'s {iv:g}")
+    # 8. materials only used for parts: no useful stat below where it started, armor pieces moved with the armor value,
+    #    and never below a listed ingredient's same part stat (same operation)
+    pbase = json.load(open(balance.PART_MATERIAL_BASELINE))
+    for mid in md.PARTS:
+        if mid not in mats:
+            continue
+        props = mats[mid]["properties"]
+        for part, stats in pbase.get(mid, {}).items():
+            for st, (was, op) in stats.items():
+                new = num(props.get(part, {}).get(st))
+                if new is None:
+                    fail.append(f"{mid} {part} {st}: missing")
+                elif isinstance(new, float) and math.isnan(new):
+                    fail.append(f"{mid} {part} {st}: NaN")
+                elif st in balance.GOOD and was > 0 and new < was - 1e-9:
+                    fail.append(f"{mid} {part} {st}: {new:g} is below where it started ({was:g})")
+                elif st not in balance.GOOD and part != "silentgear:main" and new != was:
+                    fail.append(f"{mid} {part} {st}: changed from {was:g} to {new:g} but the balance doesn't touch it")
+        main, bm = props.get("silentgear:main", {}), pbase.get(mid, {}).get("silentgear:main", {})
+        if "armor" in bm and bm["armor"][0]:
+            k = num(main.get("armor")) / bm["armor"][0]
+            for sl in ("helmet", "chestplate", "leggings", "boots"):
+                if f"armor/{sl}" in bm and abs(num(main.get(f"armor/{sl}")) - bm[f"armor/{sl}"][0] * k) > 0.051:
+                    fail.append(f"{mid} armor/{sl}: {num(main.get(f'armor/{sl}')):g} didn't move with its armor")
+        for ing in md.FROM.get(mid, []):
+            for part, ps in props.items():
+                if part == "silentgear:main" or ing not in mats:
+                    continue
+                for st, v in ps.items():
+                    w = mats[ing]["properties"].get(part, {}).get(st)
+                    if st in balance.GOOD and isinstance(v, dict) and isinstance(w, dict) and \
+                            v.get("operation") == w.get("operation") and v["value"] > 0 and w["value"] > v["value"] + 1e-9:
+                        fail.append(f"{mid} {part} {st}: {v['value']:g} is below its ingredient {ing}'s {w['value']:g}")
     # 7. much stronger than its difficulty asks for (the measured MIDDLE rule should leave none)
     for mid in scored:
         d = md.difficulty(mid)
         main = (mats.get(mid) or {}).get("properties", {}).get("silentgear:main", {})
-        if mid in md.CLOTH or mid in balance.MIDDLE or not isinstance(main.get("durability"), (int, float)):
+        if mid in md.CLOTH or mid in md.PARTS or mid in balance.MIDDLE or not isinstance(main.get("durability"), (int, float)):
             continue
         ranks = [balance.rank(pop[s], main[s]) for s in ("durability", "attack_damage", "armor")
                  if isinstance(main.get(s), (int, float))]

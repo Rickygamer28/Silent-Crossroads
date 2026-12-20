@@ -25,7 +25,7 @@
     "silentgear:grip": {
       "attack_speed": {
         "operation": "ADD",
-        "value": 0.1
+        "value": 0.2
       },
       "durability": {
         "operation": "ADD",
@@ -84,7 +84,7 @@
       "armor/chestplate": 7.0,
       "armor/helmet": 2.0,
       "armor/leggings": 5.0,
-      "armor_durability": 10.0,
+      "armor_durability": 16.0,
       "armor_toughness": 8.0,
       "charging_value": 1.0,
       "enchantment_value": 8.0,

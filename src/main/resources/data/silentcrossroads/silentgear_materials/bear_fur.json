@@ -25,7 +25,7 @@
     "silentgear:grip": {
       "harvest_speed": {
         "operation": "MULTIPLY_BASE",
-        "value": 0.05
+        "value": 0.12
       },
       "repair_efficiency": {
         "operation": "MULTIPLY_BASE",
@@ -42,7 +42,7 @@
     "silentgear:lining": {
       "magic_armor": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 1.1
       },
       "traits": [
         {
@@ -63,12 +63,12 @@
       ]
     },
     "silentgear:main": {
-      "armor": 7.0,
-      "armor/boots": 1.0,
-      "armor/chestplate": 3.0,
-      "armor/helmet": 1.0,
-      "armor/leggings": 2.0,
-      "armor_durability": 7.0,
+      "armor": 10.3,
+      "armor/boots": 1.5,
+      "armor/chestplate": 4.4,
+      "armor/helmet": 1.5,
+      "armor/leggings": 2.9,
+      "armor_durability": 11.0,
       "armor_durability/elytra": 9.0,
       "charging_value": 0.8,
       "durability": 0.0,

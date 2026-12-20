@@ -398,6 +398,184 @@ def part_targets(rebaseline=False):
     return changed
 
 
+# ---------------------------------------------------------------- materials only used for parts
+# metal_difficulty.PARTS: rods, bindings, grips, cords, linings, coatings, tips, settings and fletchings from mob drops,
+# essences, cloth, strings, feathers... Each useful stat of each part is raised to the percentile its difficulty picks,
+# measured against that same part and stat (and operation) on every other part material. Penalties
+# (negative values) are left alone. Measured against the other part materials, not the metals. The few that are also an armor, elytra or arrowhead material have their head stats
+# measured against each other (not the metals), so cheap hides stay light armor. Never lowered, worked out from the
+# stats before balancing (part_baseline.json), and never below a listed ingredient's same part.
+PART_MATERIAL_BASELINE = os.path.join(HERE, "part_material_baseline.json")
+GOOD = {"durability", "armor_durability", "attack_damage", "magic_damage", "harvest_speed", "attack_speed", "draw_speed",
+        "ranged_damage", "armor", "armor_toughness", "magic_armor", "knockback_resistance", "repair_efficiency",
+        "enchantment_value", "projectile_speed", "projectile_accuracy"}
+PART_HEAD_STATS = ("armor", "armor_toughness", "armor_durability", "magic_armor", "ranged_damage")
+
+
+def part_material_targets(rebaseline=False):
+    import sys
+    sys.path.insert(0, HERE)
+    import metal_difficulty as md
+    files = {os.path.basename(f)[:-5]: f for f in glob.glob(os.path.join(MATS, "*.json"))}
+    mats = {mid: json.load(open(f)) for mid, f in files.items()}
+    base = {} if rebaseline or not os.path.exists(PART_MATERIAL_BASELINE) else json.load(open(PART_MATERIAL_BASELINE))
+    metal_parts = json.load(open(PART_BASELINE)) if os.path.exists(PART_BASELINE) else {}
+    added = False
+    for mid in md.PARTS:
+        if mid in base or mid not in mats:
+            continue
+        entry = {}
+        for part, props in mats[mid]["properties"].items():
+            vals = {k: (v["value"], v.get("operation")) if isinstance(v, dict) else (v, "VALUE") for k, v in props.items()
+                    if isinstance(v, dict) and isinstance(v.get("value"), (int, float))
+                    or part == "silentgear:main" and isinstance(v, (int, float))}
+            if vals:
+                entry[part] = vals
+        base[mid] = entry
+        added = True
+    if added or rebaseline:
+        with open(PART_MATERIAL_BASELINE, "w") as out:
+            json.dump(base, out, indent=1, sort_keys=True)
+            out.write("\n")
+
+    def now(mid, part, stat):
+        """(value, operation) of a part stat in the file as it is (other materials, already balanced or not)."""
+        v = mats[mid]["properties"].get(part, {}).get(stat)
+        if isinstance(v, dict) and isinstance(v.get("value"), (int, float)):
+            return v["value"], v.get("operation")
+        return None
+
+    def before(mid, part, stat):
+        if mid in md.PARTS:
+            b = base.get(mid, {}).get(part, {}).get(stat)
+            return tuple(b) if b else None
+        b = metal_parts.get(mid, {}).get(part, {}).get(stat)  # metals and gems: their tip/coating/rod before balancing
+        if isinstance(b, (int, float)):
+            cur = now(mid, part, stat)
+            return (b, cur[1]) if cur else None
+        return now(mid, part, stat)
+    # population of every part stat, by operation, over the part materials themselves (positive values only): metals
+    # carry their own rods and coatings, so measuring a fishing-junk rod against them would lift it to metal level
+    population = {}
+    for mid, mat in mats.items():
+        if mid not in md.PARTS:
+            continue
+        for part, props in mat["properties"].items():
+            if part == "silentgear:main":
+                continue
+            for stat in props:
+                if stat not in GOOD:
+                    continue
+                b = before(mid, part, stat)
+                if b and b[0] > 0:
+                    population.setdefault((part, stat, b[1]), []).append(b[0])
+    armor_wearers = {mid for mid in md.PARTS
+                     if any(k.startswith("armor/") and not k.startswith("armor_durability")
+                            for k in base.get(mid, {}).get("silentgear:main", {}))}
+    heads = {}
+    for mid in md.PARTS:
+        for stat in PART_HEAD_STATS:
+            if stat != "ranged_damage" and mid not in armor_wearers:
+                continue  # armor measured among armor makers; arrowhead damage among every arrowhead
+            b = base.get(mid, {}).get("silentgear:main", {}).get(stat)
+            if b and b[0] > 0:
+                heads.setdefault(stat, []).append(b[0])
+
+    def tidy_part(stat, op, v):
+        if op in ("MULTIPLY_TOTAL", "MULTIPLY_BASE"):
+            return round(v, 2)
+        return float(round(v)) if stat in ("durability", "armor_durability") else round(v, 1)
+    changed = []
+    for mid in sorted(md.PARTS):
+        if mid not in mats:
+            continue
+        mat, d = mats[mid], md.difficulty(mid)
+        pct = 0.10 + 0.20 * (d - 1)
+        lifted, dirty = [], False
+        for part, props in mat["properties"].items():
+            for stat, v in props.items():
+                if part == "silentgear:main":
+                    if stat not in PART_HEAD_STATS or not isinstance(v, (int, float)):
+                        continue
+                    b = base.get(mid, {}).get(part, {}).get(stat)
+                    if not b or b[0] <= 0 or stat not in heads:
+                        continue
+                    if stat in ("armor", "armor_toughness", "magic_armor") and mid not in armor_wearers:
+                        continue  # elytra wings and bow parts: no armor pieces, so their armor is not body armor
+                    target = tidy_part(stat, "ADD", smooth_quantile(heads[stat], pct))
+                    new = max(b[0], target)
+                    if props[stat] != float(new):
+                        props[stat] = float(new)
+                        dirty = True
+                    if new > b[0]:
+                        lifted.append(("main " + stat, b[0], new))
+                    continue
+                if stat not in GOOD or not isinstance(v, dict):
+                    continue
+                b = before(mid, part, stat)
+                if not b or b[0] <= 0 or (part, stat, b[1]) not in population:
+                    continue
+                target = tidy_part(stat, b[1], smooth_quantile(population[(part, stat, b[1])], pct))
+                new = max(b[0], target)
+                if v["value"] != new:
+                    v["value"] = float(new)
+                    dirty = True
+                if new > b[0]:
+                    lifted.append((part.split(":")[1] + " " + stat, b[0], new))
+        # armor pieces follow the armor value
+        main = mat["properties"].get("silentgear:main", {})
+        pieces = {sl: base.get(mid, {}).get("silentgear:main", {}).get(f"armor/{sl}") for sl in ("helmet", "chestplate", "leggings", "boots")}
+        old_armor = (base.get(mid, {}).get("silentgear:main", {}).get("armor") or (0,))[0]
+        if old_armor and isinstance(main.get("armor"), (int, float)):
+            for sl, p in pieces.items():
+                if p:  # by the change in armor (some source files' pieces do not add up to their armor value)
+                    nv = round(p[0] * main["armor"] / old_armor, 1)
+                    nv = int(nv) if nv == int(nv) and isinstance(p[0], int) else nv
+                    if main.get(f"armor/{sl}") != nv:
+                        main[f"armor/{sl}"] = nv
+                        dirty = True
+        if dirty:
+            with open(files[mid], "w") as out:
+                json.dump(mat, out, indent=2, sort_keys=True)
+                out.write("\n")
+        if lifted:
+            changed.append((mid, round(d, 2), lifted))
+    # never below a listed ingredient's same part
+    done, order = set(), []
+
+    def visit(mid):
+        if mid in done:
+            return
+        done.add(mid)
+        for ing in md.FROM.get(mid, []):
+            visit(ing)
+        order.append(mid)
+    for mid in md.PARTS:
+        visit(mid)
+    for mid in order:
+        if mid not in md.PARTS or mid not in mats:
+            continue
+        mat, lifted = mats[mid], []
+        for ing in md.FROM.get(mid, []):
+            if ing not in mats:
+                continue
+            for part, props in mat["properties"].items():
+                if part == "silentgear:main":
+                    continue
+                for stat, v in props.items():
+                    w = mats[ing]["properties"].get(part, {}).get(stat)
+                    if stat in GOOD and isinstance(v, dict) and isinstance(w, dict) and v.get("operation") == w.get("operation") \
+                            and isinstance(w.get("value"), (int, float)) and v.get("value", 0) > 0 and w["value"] > v["value"]:
+                        lifted.append((part.split(":")[1] + " " + stat + " (from " + ing + ")", v["value"], w["value"]))
+                        v["value"] = float(w["value"])
+        if lifted:
+            with open(files[mid], "w") as out:
+                json.dump(mat, out, indent=2, sort_keys=True)
+                out.write("\n")
+            changed.append((mid, round(md.difficulty(mid), 2), lifted))
+    return changed
+
+
 if __name__ == "__main__":
     import sys
     for row in limit_parts():
@@ -409,6 +587,7 @@ if __name__ == "__main__":
             print("raised %s (difficulty %s, traits %s, target %d%%): %s" % (
                 mid, d, tv, round(pct * 100), ", ".join("%s %g -> %g" % x for x in lifted)))
     parts = part_targets(rebaseline="--rebaseline" in sys.argv)
+    parts += part_material_targets(rebaseline="--rebaseline" in sys.argv)
     if "--report" in sys.argv:
         for mid, d, lifted in sorted(parts, key=lambda r: -r[1]):
             print("parts %s (difficulty %s): %s" % (mid, d, ", ".join("%s %g -> %g" % x for x in lifted)))

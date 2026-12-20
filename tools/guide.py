@@ -441,8 +441,9 @@ def entries():
             "$(l)Add-ons:$() ReverieGear's 3D weapons and armor sets and the Shuriken add-on are shaded too, and a thrown "
             "Brontes keeps its materials.$(br2)$(l)More mods:$() Thaumaturge Tinkerer and Thaumaturgic Tinkerer both work "
             "for Ichorium, Ichor and the rest.",
-            "$(l)Balance:$() mod metals and gems are as strong as they are hard to get: where they come from, how rare "
-            "the ore is, how tough the boss is and how many steps the recipe takes. Stats only went up.$(br2)"
+            "$(l)Balance:$() mod materials, parts included, are as strong as they are hard to get: where they come "
+            "from, how rare, how tough the boss, how many steps. Stats went up, except a few far above it (Allthemodium, "
+            "the Gobbers) that meet it half way.$(br2)"
             f"$(l)Metal sets:$() a full set of one hard metal or gem gives a set bonus. See $(l:{NS}:bonuses/metal_sets)"
             "Metal Sets$(/l). There are 11 new trait combos too.",
             "$(l)This book:$() Materials by Mod, Set Bonuses and The Foundry are new sections, and alloy pages show "

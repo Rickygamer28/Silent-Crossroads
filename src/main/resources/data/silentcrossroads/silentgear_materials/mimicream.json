@@ -32,7 +32,7 @@
       },
       "ranged_damage": {
         "operation": "ADD",
-        "value": 2.2
+        "value": 2.6
       },
       "repair_efficiency": {
         "operation": "MULTIPLY_BASE",

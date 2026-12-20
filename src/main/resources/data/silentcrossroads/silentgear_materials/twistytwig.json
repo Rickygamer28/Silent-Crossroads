@@ -43,7 +43,7 @@
     "silentgear:cord": {
       "draw_speed": {
         "operation": "MULTIPLY_BASE",
-        "value": 0.1
+        "value": 0.12
       }
     }
   },

@@ -42,7 +42,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 90.0
+        "value": 120.0
       },
       "traits": [
         {
