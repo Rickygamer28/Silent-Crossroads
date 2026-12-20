@@ -104,8 +104,8 @@ jobs:
               get "$slug" "$project" "$file" || failed="$failed $slug($project/$file)"
             done < .github/test-pack-mods.txt
             if [ -n "$failed" ]; then echo "FAILED downloads:$failed"; exit 1; fi
-            # not in the pack's CurseForge list: tried on Modrinth, skipped if missing
-            python3 .github/scripts/modrinth.py server/mods ?buddycards ?thaumaturge-tinkerer
+            # Buddycards is not in the pack's CurseForge list; it comes from Modrinth
+            python3 .github/scripts/modrinth.py server/mods buddycards
           fi
           if [ "${{ matrix.setup }}" = "with-metalworks" ]; then
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
@@ -182,7 +182,7 @@ jobs:
                   print(l[:300])
           ek_ok = "${{ matrix.setup }}" != "with-epic-knights" or any("[epic knights check] passed" in l for l in log)
           # with mod sets that make alloys, those alloys must register and every one must cast (CastingCheck)
-          need = {"with-tech": 4, "with-magic": 6, "with-adventure": 8, "with-test-pack": 100}.get("${{ matrix.setup }}", 0)
+          need = {"with-tech": 4, "with-magic": 6, "with-adventure": 8, "with-test-pack": 108}.get("${{ matrix.setup }}", 0)
           tech_ok = True
           if need:
               reg = [l for l in log if "alloys have all their mods installed" in l]

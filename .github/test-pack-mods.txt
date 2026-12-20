@@ -66,6 +66,7 @@ refined-storage 243076 8211701
 smartbrainlib-forge-fabric-quilt 661293 7055149
 thaumaturge 1628024 9815157
 thaumaturge-tech-compats 1801758 10344885
+thaumaturge-tinkerer 1793843 9905587
 thaumic-additions-ce 1786566 9664684
 the-aether 255308 7043502
 the-time-vortex-tardis 955501 9767284
