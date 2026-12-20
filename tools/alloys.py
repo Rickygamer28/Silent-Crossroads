@@ -83,8 +83,9 @@ def alloy_material(alloy):
             # held just under the top Allthemodium alloy, but never below its own strongest metal: an alloy of an
             # endgame metal (neutronium, crystal matrix, chaos heart, insanium) stays at least as good as that metal
             best = min(best, max(cap * 0.97, max(values)))
-        main[key] = float(round(best)) if key in ("durability", "armor", "armor_durability", "magic_armor") \
+        rounded = float(round(best)) if key in ("durability", "armor", "armor_durability", "magic_armor") \
             else round(best * 2) / 2
+        main[key] = max(rounded, float(max(values)))  # rounding never takes it below its best metal
     main["enchantment_value"] = max(num(m.get("enchantment_value")) or 0 for m in mains)
     main["rarity"] = float(max(num(m.get("rarity")) or 0 for m in mains) + 5 * (len(parents) - 1))
     pieces = [k for k in ("armor/helmet", "armor/chestplate", "armor/leggings", "armor/boots") if k in main]
@@ -288,5 +289,39 @@ public final class AlloyData {{
     print(len(ALLOYS), "alloys")
 
 
+def restat():
+    """After balance.py has raised the metals and gems: work each alloy's head stats out again from its metals' new
+    stats, so an alloy is never weaker than the best of its own metals. Only the stats change; the rest of the file
+    (traits, parts, looks) stays as the later steps left it."""
+    keys = set(SCALED) | {"enchantment_value", "rarity", "armor/helmet", "armor/chestplate", "armor/leggings",
+                          "armor/boots"}
+    changed = []
+    for alloy in ALLOYS:
+        mat, _parents = alloy_material(alloy)
+        path = os.path.join(MATS, f"{alloy.id}.json")
+        cur = json.load(open(path))
+        new_main, main = mat["properties"]["silentgear:main"], cur["properties"]["silentgear:main"]
+        # the pieces keep the alloy's own split of its armor, scaled to the new total, so no piece loses armor
+        pieces = [k for k in ("armor/helmet", "armor/chestplate", "armor/leggings", "armor/boots") if k in main]
+        if pieces and main.get("armor") and new_main.get("armor"):
+            total = sum(main[k] for k in pieces) or 1
+            scaled = {k: main[k] * new_main["armor"] / total for k in pieces}
+            split = {k: max(main[k], float(int(v))) for k, v in scaled.items()}
+            left = int(round(new_main["armor"] - sum(split.values())))
+            for k in sorted(pieces, key=lambda k: -(scaled[k] % 1))[:max(0, left)]:
+                split[k] += 1
+            new_main.update(split)
+        diff = {k: (main.get(k), new_main[k]) for k in keys if k in new_main and main.get(k) != new_main[k]}
+        if diff:
+            main.update({k: v[1] for k, v in diff.items()})
+            with open(path, "w") as f:
+                json.dump(cur, f, indent=2, sort_keys=True)
+                f.write("\n")
+            changed.append((alloy.id, diff))
+    for aid, diff in changed:
+        print("restat %s: %s" % (aid, ", ".join("%s %g -> %g" % (k, a or 0, b) for k, (a, b) in sorted(diff.items()))))
+    print(f"{len(changed)} alloys restated from their balanced metals")
+
+
 if __name__ == "__main__":
-    main()
+    restat() if "--restat" in sys.argv else main()

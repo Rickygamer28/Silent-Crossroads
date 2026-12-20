@@ -106,7 +106,7 @@
         "name": "netherite"
       },
       "magic_armor": 10.0,
-      "magic_damage": 5.5,
+      "magic_damage": 6.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 4.5,

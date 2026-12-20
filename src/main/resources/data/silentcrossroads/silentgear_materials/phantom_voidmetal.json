@@ -110,8 +110,8 @@
         "level_hint": "4",
         "name": "netherite"
       },
-      "magic_armor": 13.0,
-      "magic_damage": 6.5,
+      "magic_armor": 16.0,
+      "magic_damage": 13.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 4.5,

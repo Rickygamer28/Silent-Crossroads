@@ -96,7 +96,10 @@ def difficulty_targets(rebaseline=False):
     gems = {k: v for k, v in head_metals("gem").items() if k in md.GEMS}
     every = {**metals, **gems}
     base = {} if rebaseline or not os.path.exists(BASELINE) else json.load(open(BASELINE))
-    for mid in list(md.METALS) + list(md.GEMS):
+    # the alloys are in the population too, at their stats before alloys.py --restat raises them with their metals,
+    # so the restat never moves a metal's target
+    from alloy_defs import ALLOYS
+    for mid in list(md.METALS) + list(md.GEMS) + [a.id for a in ALLOYS]:
         if mid in every and mid not in base:
             main = every[mid][1]["properties"]["silentgear:main"]
             base[mid] = {k: v for k, v in main.items() if isinstance(v, (int, float)) and (k in FLOOR_STATS or k.startswith("armor/"))}
