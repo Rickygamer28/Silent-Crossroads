@@ -512,6 +512,8 @@ The line above your inventory always says what's missing.
 
 With **Silent Gear Metalworks** installed, its crafting-table recipes for parts made from alloy items are turned off, so alloy parts are cast from molten alloy. The 108 Crossroads alloys (and Bedrockium) are castable metals too: their molten forms fill ingot casts and every part cast.
 
+`/silentcrossroads showcase` (operators) puts up armor stands in rows in front of you, one per material, each wearing a full armor set of it and holding a sword and a pickaxe of it, with the material's name above: `new` (the 10 new alloys), `alloys` (every alloy you have the mods for), `silentgear` (Silent Gear's own materials) or `mod <mod>` (the materials from one mod's items). Flip `gear_shading` in the config screen to compare shaded and flat. `showcase clear` removes the stands. Best in a creative superflat world.
+
 `/silentcrossroads check_casting` (operators) asks Productive Metalworks' own casting lookup whether each Crossroads alloy casts into an ingot and into part casts, whether molten iron fills every add-on part cast, and whether each of those casts can be made, and lists anything that doesn't work.
 
 All of the mod's items (the alloy ingots, the Gear Forge blocks and the casts) are in the **Silent Crossroads** creative tab; the alloy ingots are also in Ingredients.

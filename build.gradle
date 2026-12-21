@@ -63,6 +63,12 @@ neoForge {
                 systemProperty 'silentcrossroads.guideshots', 'true'
                 programArguments.addAll('--width', '1280', '--height', '800')
             }
+            // gradle runClient -Pgallery: gallery pictures of the showcase, then quits (.github/workflows/gallery.yml)
+            if (project.hasProperty('gallery')) {
+                systemProperty 'silentcrossroads.gallery', 'true'
+                programArguments.addAll('--width', '1920', '--height', '1080')
+                jvmArguments.add('-Xmx6G')
+            }
         }
         server {
             server()

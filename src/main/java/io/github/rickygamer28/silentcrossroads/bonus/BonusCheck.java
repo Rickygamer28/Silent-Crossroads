@@ -123,6 +123,14 @@ public final class BonusCheck {
         if (Math.abs(seen - 9f) > 0.01f) problems.add("a full set let " + seen + " of 10 magic damage through, not 9");
         else SilentCrossroads.LOGGER.info("[bonus check] a full set of {} cut 10 magic damage to {}", ALLOY, seen);
 
+        // how long the bonus lookups take: once a second per player, and on every hit for both sides
+        Zombie plain = EntityType.ZOMBIE.create(server.overworld());
+        if (plain != null) {
+            SilentCrossroads.LOGGER.info("[bonus check] timing: bonus lookup {} for a full alloy set, {} for a mob with no gear;"
+                            + " full-set check {}", micros(() -> BonusEngine.activeCount(zombie)),
+                    micros(() -> BonusEngine.activeCount(plain)), micros(() -> BonusEngine.fullSet(zombie)));
+        }
+
         zombie.setItemSlot(EquipmentSlot.HEAD, ItemStack.EMPTY);
         if (BonusEngine.activeCount(zombie) != 0) problems.add("three pieces still give the set bonus");
 
@@ -189,5 +197,14 @@ public final class BonusCheck {
             }
         }
         zombie.discard();
+    }
+
+    /** Microseconds per call, as text, after a warm-up. */
+    static String micros(Runnable call) {
+        for (int i = 0; i < 5000; i++) call.run();
+        int n = 50000;
+        long t = System.nanoTime();
+        for (int i = 0; i < n; i++) call.run();
+        return String.format(java.util.Locale.ROOT, "%.2f us", (System.nanoTime() - t) / 1000.0 / n);
     }
 }

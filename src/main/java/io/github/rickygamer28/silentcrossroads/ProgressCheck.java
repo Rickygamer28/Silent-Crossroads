@@ -61,6 +61,12 @@ public final class ProgressCheck {
         } catch (Throwable t) {
             problems.add("crashed: " + t);
         }
+        // the showcase command's armor stands, for every alloy (ShowcaseCommand)
+        try {
+            SilentCrossroads.LOGGER.info("[progress check] showcase: {}", ShowcaseCommand.selfTest(event.getServer().overworld(), problems));
+        } catch (Throwable t) {
+            problems.add("showcase crashed: " + t);
+        }
         if (problems.isEmpty()) {
             SilentCrossroads.LOGGER.info("[progress check] passed");
         } else {

@@ -64,6 +64,8 @@ public final class BonusEngine {
     // ------------------------------------------------------------------ what's on
 
     private static List<Active> active(LivingEntity entity) {
+        // every hit on every mob comes here: most wear and hold no Silent Gear gear at all, so stop at once
+        if (!wearsOrHoldsGear(entity)) return List.of();
         List<Active> out = new ArrayList<>();
         if (Config.get(Config.SET_BONUSES)) {
             String alloy = null;
@@ -131,6 +133,16 @@ public final class BonusEngine {
             }
         }
         return out;
+    }
+
+    /** Any Silent Gear armor worn, or Silent Gear gear in the main hand (set bonuses and trait combos need one). */
+    private static boolean wearsOrHoldsGear(LivingEntity entity) {
+        for (EquipmentSlot slot : ARMOR) {
+            ItemStack stack = entity.getItemBySlot(slot);
+            if (!stack.isEmpty() && GearHelper.isGear(stack)) return true;
+        }
+        ItemStack held = entity.getMainHandItem();
+        return !held.isEmpty() && GearHelper.isGear(held);
     }
 
     /**

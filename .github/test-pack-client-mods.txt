@@ -1,0 +1,2 @@
+# Mods the test pack's client needs on top of .github/test-pack-mods.txt (client-only dependencies), for the Gallery run.
+athena 841890 8061947
