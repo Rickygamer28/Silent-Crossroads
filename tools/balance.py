@@ -348,6 +348,35 @@ def difficulty_targets(rebaseline=False):
                 json.dump(mat, out, indent=2, sort_keys=True)
                 out.write("\n")
             changed.append((mid, round(md.difficulty(mid), 2), 0.0, 0.0, [(st + " (from " + "/".join(md.FROM[mid]) + ")", a, b) for st, a, b in lifted]))
+    # a later step of a mod's own progression (metal_difficulty.MOD_ORDER) is never weaker than an earlier one in any
+    # head stat (Oritech's Energite comes after Adamant), hides and other part materials aside
+    for mod, steps in md.MOD_ORDER.items():
+        for i in range(1, len(steps)):
+            for mid in steps[i]:
+                if mid not in every or mid in md.CLOTH or mid in md.PARTS:
+                    continue
+                f, mat = every[mid]
+                main = mat["properties"]["silentgear:main"]
+                lifted = []
+                for st in FLOOR_STATS:
+                    v = main.get(st)
+                    prev = [every[e][1]["properties"]["silentgear:main"].get(st) for step in steps[:i] for e in step
+                            if e in every and e not in md.CLOTH and e not in md.PARTS]
+                    prev = [x for x in prev if isinstance(x, (int, float))]
+                    if isinstance(v, (int, float)) and prev and max(prev) > v:
+                        main[st] = float(max(prev))
+                        lifted.append((st, v, max(prev)))
+                if lifted:
+                    pieces = {sl: main.get(f"armor/{sl}") for sl in ("helmet", "chestplate", "leggings", "boots")}
+                    total = sum(x for x in pieces.values() if isinstance(x, (int, float)))
+                    if total and abs(total - main.get("armor", 0)) > 0.05:
+                        for sl, x in pieces.items():
+                            if isinstance(x, (int, float)):
+                                main[f"armor/{sl}"] = round(x * main["armor"] / total, 1)
+                    with open(f, "w") as out:
+                        json.dump(mat, out, indent=2, sort_keys=True)
+                        out.write("\n")
+                    changed.append((mid, round(md.difficulty(mid), 2), 0.0, 0.0, [(st + " (after " + mod + "'s earlier steps)", a, b) for st, a, b in lifted]))
     return changed
 
 

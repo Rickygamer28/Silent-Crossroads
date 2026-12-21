@@ -10,6 +10,7 @@ Hard failures (the build stops):
     balanced head stat, tip, coating or rod
   - a metal set whose level doesn't match its difficulty, or a hard material without a set theme
   - a material file that isn't valid JSON, or a stat that is NaN
+  - a later step of a mod's own progression (metal_difficulty.MOD_ORDER) weaker than an earlier one in a head stat
   - effort against reward (9): a head material or a part material's tips and coatings whose strength (its average
     percentile in the stats that matter) sits more than 30 points below its difficulty's percentile among all
     materials; or a metal, gem or alloy more than 15 points below where its tier puts it (balance.TIERS, measured
@@ -192,6 +193,20 @@ def main():
         if ranks and sum(ranks) / len(ranks) > target + 0.25:
             warn.append(f"{mid}: difficulty {d} asks for about the {round(target * 100)}th percentile, but its stats "
                         f"sit near the {round(sum(ranks) / len(ranks) * 100)}th (kept from before balancing)")
+    # 10. a mod's own progression: no later step weaker than an earlier one in a head stat (hides and other part
+    #     materials aside)
+    for mod, steps in md.MOD_ORDER.items():
+        for i in range(1, len(steps)):
+            for mid in steps[i]:
+                main = (mats.get(mid) or {}).get("properties", {}).get("silentgear:main")
+                if not main or mid in md.CLOTH or mid in md.PARTS:
+                    continue
+                for e in [x for step in steps[:i] for x in step if x not in md.CLOTH and x not in md.PARTS]:
+                    emain = (mats.get(e) or {}).get("properties", {}).get("silentgear:main", {})
+                    for st in HEAD_STATS:
+                        v, w = num(main.get(st)), num(emain.get(st))
+                        if v is not None and w is not None and v < w - 1e-9:
+                            fail.append(f"{mid} {st}: {v:g} is below {e}'s {w:g}, an earlier step of {mod}")
     # 9. effort against reward
     gaps = effort_vs_reward(mats, alloy_ids)
     for gap, kind, mid, d, power in gaps:
