@@ -11,6 +11,7 @@ on:
     paths:
       - 'src/main/java/io/github/rickygamer28/silentcrossroads/client/GalleryShots.java'
       - 'src/main/java/io/github/rickygamer28/silentcrossroads/ShowcaseCommand.java'
+      - '.github/test-pack-client-mods.txt'
       - '.github/workflows/gallery.yml'
 
 jobs:
@@ -48,7 +49,7 @@ jobs:
           while read -r slug project file; do
             case "$slug" in ''|'#'*) continue ;; esac
             get "$slug" "$project" "$file" || failed="$failed $slug($project/$file)"
-          done < .github/test-pack-mods.txt
+          done < <(cat .github/test-pack-mods.txt .github/test-pack-client-mods.txt)
           if [ -n "$failed" ]; then echo "FAILED downloads:$failed"; exit 1; fi
           ls run/mods | wc -l
 
@@ -62,7 +63,14 @@ jobs:
         run: |
           # the test pack's mods need the NeoForge the server test uses, newer than the one the mod builds against
           NEO=$(grep '^test_neo_version=' gradle.properties | cut -d= -f2)
-          timeout 2700 xvfb-run -a -s "-screen 0 1920x1080x24" gradle runClient -Pgallery -Pneo_version=$NEO --stacktrace > client.log 2>&1 || true
+          timeout 2700 xvfb-run -a -s "-screen 0 1920x1080x24" gradle runClient -Pgallery -Pneo_version=$NEO --stacktrace > client.log 2>&1 &
+          pid=$!
+          # a crash leaves the game on its error screen: stop at once instead of waiting for the time limit
+          while kill -0 $pid 2>/dev/null; do
+            if ls run/crash-reports/*.txt > /dev/null 2>&1; then echo "crash report written: stopping the game"; sleep 5; pkill -f 'java' || true; break; fi
+            sleep 10
+          done
+          wait $pid || true
           echo "----- gallery"; grep -E "\[gallery\]" run/logs/latest.log | grep -v "Saved screenshot" | tail -80 || true
           echo "----- warnings about this mod"; grep -E "/WARN|/ERROR" run/logs/latest.log | grep -i "silentcrossroads" | grep -v "refmap" | head -60 || true
           echo "----- crash"; for f in run/crash-reports/*.txt; do [ -f "$f" ] && sed -n '1,/-- System Details/p' "$f" | head -90; done
