@@ -20,6 +20,6 @@
       "text": "A full set of Crimson Wyrmstone armor gives:$(br2)$(l)Dragonhide II:$() 30% less fire and explosion damage.$(br)$(l)Charged II:$() Speed I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:wyrmroost,mod:actuallyadditions",
+  "flag": "silentcrossroads_alloy_crimson_wyrmstone",
   "advancement": "silentcrossroads:alloys/crimson_wyrmstone"
 }

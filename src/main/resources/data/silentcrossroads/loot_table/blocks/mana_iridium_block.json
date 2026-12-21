@@ -7,6 +7,10 @@
     {
       "modid": "botania",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "mana_iridium"
     }
   ],
   "pools": [

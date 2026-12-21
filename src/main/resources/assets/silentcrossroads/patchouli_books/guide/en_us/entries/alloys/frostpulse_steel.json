@@ -20,6 +20,6 @@
       "text": "A full set of Frostpulse Steel armor gives:$(br2)$(l)Frost I:$() Attackers get Slowness I for 3 s.$(br)$(l)Charged I:$() Speed I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:undergarden,mod:enderio",
+  "flag": "silentcrossroads_alloy_frostpulse_steel",
   "advancement": "silentcrossroads:alloys/frostpulse_steel"
 }

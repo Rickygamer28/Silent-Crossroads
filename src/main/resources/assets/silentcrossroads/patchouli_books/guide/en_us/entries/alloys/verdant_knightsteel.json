@@ -24,6 +24,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:twilightforest,mod:mysticalagriculture,mod:botania",
+  "flag": "silentcrossroads_alloy_verdant_knightsteel",
   "advancement": "silentcrossroads:alloys/verdant_knightsteel"
 }

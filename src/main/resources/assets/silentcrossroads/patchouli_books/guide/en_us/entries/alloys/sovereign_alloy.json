@@ -20,6 +20,6 @@
       "text": "A full set of Sovereign Alloy armor gives:$(br2)$(l)Warborn V:$() +25% damage dealt.$(br)$(l)Dragonhide IV:$() 60% less fire and explosion damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:mysticalagradditions,mod:allthemodium,mod:draconicevolution",
+  "flag": "silentcrossroads_alloy_sovereign_alloy",
   "advancement": "silentcrossroads:alloys/sovereign_alloy"
 }

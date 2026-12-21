@@ -20,6 +20,6 @@
       "text": "A full set of Hearthfire Cinnabar armor gives:$(br2)$(l)Ember I:$() Attackers burn for 3 s.$(br)$(l)Chaos I:$() 10% chance to give attackers a random bad effect for 4 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:powah,mod:alltheores",
+  "flag": "silentcrossroads_alloy_hearthfire_cinnabar",
   "advancement": "silentcrossroads:alloys/hearthfire_cinnabar"
 }

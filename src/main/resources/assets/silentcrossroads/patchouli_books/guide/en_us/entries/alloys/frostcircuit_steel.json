@@ -24,6 +24,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:undergarden,mod:powah,mod:ae2",
+  "flag": "silentcrossroads_alloy_frostcircuit_steel",
   "advancement": "silentcrossroads:alloys/frostcircuit_steel"
 }

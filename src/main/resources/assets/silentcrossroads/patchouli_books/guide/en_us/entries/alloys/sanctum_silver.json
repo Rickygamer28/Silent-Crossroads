@@ -20,6 +20,6 @@
       "text": "A full set of Sanctum Silver armor gives:$(br2)$(l)Hallowed II:$() Regeneration I below half health; +10% damage to undead.$(br)$(l)Arcane I:$() 10% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:voidinspire,mod:malum,mod:thaumaturge",
+  "flag": "silentcrossroads_alloy_sanctum_silver",
   "advancement": "silentcrossroads:alloys/sanctum_silver"
 }

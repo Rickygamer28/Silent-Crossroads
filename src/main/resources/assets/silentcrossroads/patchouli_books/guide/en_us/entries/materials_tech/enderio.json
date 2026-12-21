@@ -96,7 +96,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/weather_crystal",
       "title": "Weather Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1798 durability.$(br)$(metal)$(l)Traits:$() Aquatic II, Flutter II, Accelerate II (head); Aer Cap II, Tidal II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Ender Crystal, Pulsating Crystal and Vibrant Crystal.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1798 durability.$(br)$(metal)$(l)Traits:$() Aquatic II, Flutter II, Accelerate II (head); Aer Cap II, Tidal II (setting).",
+      "flag": "silentcrossroads_tag_c_gems_weather_crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Ender Crystal, Pulsating Crystal and Vibrant Crystal.",
       "flag": "silentcrossroads_tag_c_gems_weather_crystal"
     }
   ],

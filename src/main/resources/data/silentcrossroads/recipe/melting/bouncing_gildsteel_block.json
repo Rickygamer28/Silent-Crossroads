@@ -20,6 +20,10 @@
     {
       "modid": "malum",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "bouncing_gildsteel"
     }
   ],
   "result": [

@@ -20,6 +20,6 @@
       "text": "A full set of Endbound Alloy armor gives:$(br2)$(l)Ender V:$() 60% chance for projectiles to pass through you.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:gobber2,mod:enderio,mod:cataclysm",
+  "flag": "silentcrossroads_alloy_endbound_alloy",
   "advancement": "silentcrossroads:alloys/endbound_alloy"
 }

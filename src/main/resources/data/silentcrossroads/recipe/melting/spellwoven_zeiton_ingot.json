@@ -19,6 +19,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "ars_nouveau"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "spellwoven_zeiton"
     }
   ],
   "type": "productivemetalworks:item_melting",

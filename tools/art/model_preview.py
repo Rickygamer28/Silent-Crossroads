@@ -1,5 +1,5 @@
 """Tiny preview renderer for Minecraft item models made of cubes (orthographic, painter's algorithm, MC face shading)."""
-import json, math, sys
+import math
 from PIL import Image, ImageDraw
 def rot_matrix(rx, ry, rz):
     def Rx(a): c,s=math.cos(a),math.sin(a); return [[1,0,0],[0,c,-s],[0,s,c]]

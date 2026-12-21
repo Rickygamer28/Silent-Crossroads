@@ -20,6 +20,6 @@
       "text": "A full set of Cinderforged Steel armor gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Ember III:$() Attackers burn for 5 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:enderio,mod:justdirethings,mod:immersive_mechanical",
+  "flag": "silentcrossroads_alloy_cinderforged_steel",
   "advancement": "silentcrossroads:alloys/cinderforged_steel"
 }

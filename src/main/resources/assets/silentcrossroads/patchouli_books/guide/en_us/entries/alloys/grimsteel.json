@@ -20,6 +20,6 @@
       "text": "A full set of Grimsteel armor gives:$(br2)$(l)Soulguard I:$() Once every 30 s, a hit on you is cut by 50%.$(br)$(l)Nightstalker II:$() +16% damage at night.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:enderio,mod:evilcraft,mod:actuallyadditions",
+  "flag": "silentcrossroads_alloy_grimsteel",
   "advancement": "silentcrossroads:alloys/grimsteel"
 }

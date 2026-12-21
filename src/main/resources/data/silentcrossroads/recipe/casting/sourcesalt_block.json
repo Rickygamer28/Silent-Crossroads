@@ -17,6 +17,10 @@
     {
       "modid": "thaumaturgetechcompats",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "sourcesalt"
     }
   ],
   "result": {

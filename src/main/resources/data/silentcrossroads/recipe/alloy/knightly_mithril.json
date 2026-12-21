@@ -32,6 +32,10 @@
         "modid": "productivemetalworks",
         "type": "neoforge:mod_loaded"
       }
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "knightly_mithril"
     }
   ],
   "result": {

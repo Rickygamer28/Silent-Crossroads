@@ -23,6 +23,8 @@ public final class AlloyItems {
     private static final List<DeferredItem<Item>> REGISTERED = new ArrayList<>();
     private static final List<DeferredItem<net.minecraft.world.item.BlockItem>> BLOCK_ITEMS = new ArrayList<>();
     private static final List<Recipe> RECIPES = new ArrayList<>();
+    /** Ids of the alloys and Gear Forge mixes in this game: their mods are installed and the startup config keeps them. */
+    private static final java.util.Set<String> ON = new java.util.HashSet<>();
 
     /**
      * How the Gear Forge makes an alloy: equal amounts of each of its two to four input fluids (Productive Metalworks
@@ -82,12 +84,24 @@ public final class AlloyItems {
         return out;
     }
 
+    /** Whether this alloy (or Gear Forge mix) is in the game: its mods are installed and the startup config keeps it. */
+    public static boolean on(String id) {
+        return ON.contains(id);
+    }
+
     private AlloyItems() {}
 
     public static void register(IEventBus modBus) {
+        int off = 0;
         for (AlloyData.Entry alloy : AlloyData.ALLOYS) {
             if (!alloy.mods().stream().allMatch(SilentCrossroads::loaded)) continue;
             String id = alloy.id();
+            // left out by the pack (silentcrossroads-startup.toml): as if one of its mods were missing
+            if (StartupConfig.disabled(id, alloy.mods())) {
+                off++;
+                continue;
+            }
+            ON.add(id);
             DeferredItem<Item> ingot = ITEMS.registerSimpleItem(id + "_ingot");
             REGISTERED.add(ingot);
             // the storage block: a metal block like iron's, mined with an iron pickaxe or better
@@ -104,17 +118,55 @@ public final class AlloyItems {
         // other mods' alloys with no recipe of their own, made in the Gear Forge (their ingots are the mod's own)
         for (AlloyData.Mix mix : AlloyData.MIXES) {
             if (!mix.mods().stream().allMatch(SilentCrossroads::loaded)) continue;
+            if (StartupConfig.disabled(mix.id(), mix.mods())) {
+                off++;
+                continue;
+            }
+            ON.add(mix.id());
             RECIPES.add(new Recipe(mix.id(), mix.inputs().stream().map(AlloyItems::fluidTag).toList(),
                     ResourceLocation.parse(mix.output()), ResourceLocation.parse(mix.ingot())));
         }
         SilentCrossroads.LOGGER.info("Silent Crossroads: {} of {} alloys have all their mods installed and are registered",
                 REGISTERED.size(), AlloyData.ALLOYS.size());
+        if (off > 0) {
+            SilentCrossroads.LOGGER.info("Silent Crossroads: {} alloys left out by disabled_alloys in silentcrossroads-startup.toml", off);
+        }
+        warnMissingInputs();
+        for (String unknown : StartupConfig.unknown()) {
+            SilentCrossroads.LOGGER.warn("Silent Crossroads: disabled_alloys entry \"{}\" matches no alloy or alloy mod", unknown);
+        }
         BLOCKS.register(modBus);
         ITEMS.register(modBus);
         modBus.addListener(AlloyItems::onCreativeTab);
         if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
             // the ingot textures are built in game from the alloy's metals' own textures
             io.github.rickygamer28.silentcrossroads.client.AlloyTextures.register(modBus);
+        }
+    }
+
+    /**
+     * An alloy that is made from another alloy or Gear Forge mix (Eternium from Unobtainium-Vibranium Alloy) can't be
+     * made once the startup config leaves that one out: say so, so a pack maker isn't left wondering.
+     */
+    private static void warnMissingInputs() {
+        java.util.Map<String, String> made = new java.util.HashMap<>(); // the molten output's path -> its alloy or mix
+        java.util.Map<String, List<String>> mods = new java.util.HashMap<>();
+        for (AlloyData.Entry a : AlloyData.ALLOYS) {
+            made.put(ResourceLocation.parse(a.output()).getPath(), a.id());
+            mods.put(a.id(), a.mods());
+        }
+        for (AlloyData.Mix m : AlloyData.MIXES) {
+            made.put(ResourceLocation.parse(m.output()).getPath(), m.id());
+            mods.put(m.id(), m.mods());
+        }
+        for (AlloyData.Entry a : AlloyData.ALLOYS) {
+            if (!on(a.id())) continue;
+            for (String input : a.inputs()) {
+                String from = made.get(ResourceLocation.parse(input).getPath());
+                if (from == null || on(from) || !mods.get(from).stream().allMatch(SilentCrossroads::loaded)) continue;
+                SilentCrossroads.LOGGER.warn("Silent Crossroads: {} is made from {}, which disabled_alloys leaves out, so the Gear Forge can't make it"
+                        + "; leave both out or neither", a.id(), from);
+            }
         }
     }
 

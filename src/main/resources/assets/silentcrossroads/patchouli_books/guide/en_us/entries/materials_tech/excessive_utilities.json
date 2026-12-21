@@ -33,7 +33,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/evil_infused_iron",
       "title": "Evil Infused Iron",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3520 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Mighty II, Withering II (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither (nether star)).$(br)$(metal)$(l)Full set:$() Nightstalker III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3520 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Mighty II, Withering II (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither (nether star)).",
+      "flag": "silentcrossroads_tag_c_ingots_evil_infused_iron"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Nightstalker III.",
       "flag": "silentcrossroads_tag_c_ingots_evil_infused_iron"
     },
     {

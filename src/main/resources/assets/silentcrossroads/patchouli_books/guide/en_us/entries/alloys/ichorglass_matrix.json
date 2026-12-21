@@ -24,6 +24,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:avaritia,silentcrossroads_tinkerer,mod:thaumaturge",
+  "flag": "silentcrossroads_alloy_ichorglass_matrix",
   "advancement": "silentcrossroads:alloys/ichorglass_matrix"
 }

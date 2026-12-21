@@ -20,6 +20,6 @@
       "text": "A full set of Ambergild armor gives:$(br2)$(l)Arcane I:$() 10% less magic damage.$(br)$(l)Chrono I:$() 4% chance to dodge a hit.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:eidolon_repraised,mod:thaumaturge",
+  "flag": "silentcrossroads_alloy_ambergild",
   "advancement": "silentcrossroads:alloys/ambergild"
 }

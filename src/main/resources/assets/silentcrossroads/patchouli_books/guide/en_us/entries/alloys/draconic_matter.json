@@ -20,6 +20,6 @@
       "text": "A full set of Draconic Matter armor gives:$(br2)$(l)Dragonhide III:$() 45% less fire and explosion damage.$(br)$(l)Dense Matter III:$() Reflects 30% of the damage you take back at the attacker.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:draconicevolution,mod:projecte",
+  "flag": "silentcrossroads_alloy_draconic_matter",
   "advancement": "silentcrossroads:alloys/draconic_matter"
 }

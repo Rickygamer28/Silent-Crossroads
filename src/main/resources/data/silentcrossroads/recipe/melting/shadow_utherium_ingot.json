@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "eidolon_repraised"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "shadow_utherium"
     }
   ],
   "type": "productivemetalworks:item_melting",

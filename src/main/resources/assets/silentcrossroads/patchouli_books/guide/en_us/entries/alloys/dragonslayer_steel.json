@@ -24,6 +24,6 @@
       "text": "A full set of Dragonslayer Steel armor gives:$(br2)$(l)Ember III:$() Attackers burn for 5 s.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:iceandfire,mod:magistuarmory",
+  "flag": "silentcrossroads_alloy_dragonslayer_steel",
   "advancement": "silentcrossroads:alloys/dragonslayer_steel"
 }

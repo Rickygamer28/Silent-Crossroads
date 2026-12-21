@@ -16,6 +16,10 @@
     {
       "modid": "cataclysm",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "abyssal_bedrockium"
     }
   ],
   "result": [

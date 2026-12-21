@@ -20,6 +20,6 @@
       "text": "A full set of Templar Steel armor gives:$(br2)$(l)Hallowed I:$() Regeneration I below half health; +5% damage to undead.$(br)$(l)Bulwark I:$() 3% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:malum,mod:magistuarmory",
+  "flag": "silentcrossroads_alloy_templar_steel",
   "advancement": "silentcrossroads:alloys/templar_steel"
 }

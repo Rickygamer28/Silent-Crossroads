@@ -66,6 +66,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "thaumaturge"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "sanctum_silver"
     }
   ]
 }

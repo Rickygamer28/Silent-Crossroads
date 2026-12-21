@@ -21,6 +21,10 @@
     {
       "modid": "ars_nouveau",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "quadrivium_gold"
     }
   ],
   "pattern": [

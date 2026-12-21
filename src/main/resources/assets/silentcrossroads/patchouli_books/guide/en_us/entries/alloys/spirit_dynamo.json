@@ -20,6 +20,6 @@
       "text": "A full set of Spirit Dynamo armor gives:$(br2)$(l)Charged III:$() Speed II.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:oritech,mod:powah",
+  "flag": "silentcrossroads_alloy_spirit_dynamo",
   "advancement": "silentcrossroads:alloys/spirit_dynamo"
 }

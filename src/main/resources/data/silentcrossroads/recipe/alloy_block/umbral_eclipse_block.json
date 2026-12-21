@@ -21,6 +21,10 @@
     {
       "modid": "wyrmroost",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "umbral_eclipse"
     }
   ],
   "pattern": [

@@ -20,6 +20,6 @@
       "text": "A full set of Hellbound Obsidian armor gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Bloodthirst II:$() Your melee hits heal you for 6% of their damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:forbidden_arcanus,mod:excessive_utilities",
+  "flag": "silentcrossroads_alloy_hellbound_obsidian",
   "advancement": "silentcrossroads:alloys/hellbound_obsidian"
 }

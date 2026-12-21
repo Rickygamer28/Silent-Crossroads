@@ -13,6 +13,10 @@
     {
       "modid": "magistuarmory",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "templar_steel"
     }
   ],
   "pattern": [

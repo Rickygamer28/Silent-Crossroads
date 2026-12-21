@@ -7,6 +7,10 @@
     {
       "modid": "enderio",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "spirit_steel"
     }
   ],
   "pools": [

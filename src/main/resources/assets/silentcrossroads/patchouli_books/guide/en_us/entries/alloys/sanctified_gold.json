@@ -20,6 +20,6 @@
       "text": "A full set of Sanctified Gold armor gives:$(br2)$(l)Hallowed I:$() Regeneration I below half health; +5% damage to undead.$(br)$(l)Fortune I:$() Luck I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:malum,mod:forbidden_arcanus",
+  "flag": "silentcrossroads_alloy_sanctified_gold",
   "advancement": "silentcrossroads:alloys/sanctified_gold"
 }

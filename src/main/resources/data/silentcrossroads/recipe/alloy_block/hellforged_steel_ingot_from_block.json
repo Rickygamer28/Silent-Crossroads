@@ -13,6 +13,10 @@
     {
       "modid": "cataclysm",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "hellforged_steel"
     }
   ],
   "result": {

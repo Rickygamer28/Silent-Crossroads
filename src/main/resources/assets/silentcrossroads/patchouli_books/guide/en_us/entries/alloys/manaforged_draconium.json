@@ -20,6 +20,6 @@
       "text": "A full set of Manaforged Draconium armor gives:$(br2)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br)$(l)Dragonhide III:$() 45% less fire and explosion damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:botania,mod:draconicevolution",
+  "flag": "silentcrossroads_alloy_manaforged_draconium",
   "advancement": "silentcrossroads:alloys/manaforged_draconium"
 }

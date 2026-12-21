@@ -20,6 +20,6 @@
       "text": "A full set of Sunforged Pyrium armor gives:$(br2)$(l)Ember IV:$() Attackers burn for 6 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:embers,mod:irons_spellbooks",
+  "flag": "silentcrossroads_alloy_sunforged_pyrium",
   "advancement": "silentcrossroads:alloys/sunforged_pyrium"
 }

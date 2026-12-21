@@ -16,6 +16,10 @@
     {
       "modid": "thaumaturge",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "ambergild"
     }
   ],
   "result": [

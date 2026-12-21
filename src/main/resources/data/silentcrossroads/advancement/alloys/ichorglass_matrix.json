@@ -79,6 +79,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "thaumaturge"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "ichorglass_matrix"
     }
   ]
 }

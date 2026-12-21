@@ -33,7 +33,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/empowered_diamatine_crystal",
       "title": "Empowered Diamatine Crystal",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2304 durability.$(br)$(metal)$(l)Traits:$() Hard III, Sturdy III, Imperial III (head); Ward Shell III, Bastion III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Diamatine Crystal.$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2304 durability.$(br)$(metal)$(l)Traits:$() Hard III, Sturdy III, Imperial III (head); Ward Shell III, Bastion III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Diamatine Crystal.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_diamatine_crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Bulwark II.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_diamatine_crystal"
     },
     {

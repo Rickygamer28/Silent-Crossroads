@@ -20,6 +20,6 @@
       "text": "A full set of Quartzsteel armor gives:$(br2)$(l)Bulwark I:$() 3% less damage from everything.$(br)$(l)Overclock I:$() Haste I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:create,mod:ae2",
+  "flag": "silentcrossroads_alloy_quartzsteel",
   "advancement": "silentcrossroads:alloys/quartzsteel"
 }

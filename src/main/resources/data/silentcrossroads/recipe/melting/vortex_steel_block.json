@@ -16,6 +16,10 @@
     {
       "modid": "projectexpansion",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "vortex_steel"
     }
   ],
   "result": [

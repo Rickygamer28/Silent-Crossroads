@@ -20,6 +20,6 @@
       "text": "A full set of Bloomsteel armor gives:$(br2)$(l)Verdant IV:$() Each piece repairs 1 durability every 4 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:botania,mod:mysticalagriculture,mod:twilightforest",
+  "flag": "silentcrossroads_alloy_bloomsteel",
   "advancement": "silentcrossroads:alloys/bloomsteel"
 }

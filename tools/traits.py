@@ -1126,6 +1126,16 @@ CONFIG_LANG = {
     C + "enable_linked_storage": "ME / RS link", C + "linked_storage_range": "Link range (0 = unlimited)",
     C + "enable_drops_to_inventory": "Ender Pocket", C + "enable_time_warp": "Time Warp",
     C + "time_warp_tick_multiplier": "Time Warp tick multiplier",
+    # client options (ClientConfig.java): how gear is drawn
+    C + "section.silentcrossroads.client.toml": "Look",
+    C + "section.silentcrossroads.client.toml.title": "Silent Crossroads look",
+    C + "gear_look": "Gear look", C + "gear_shading": "Gear shading", C + "shading_strength": "Shading strength",
+    C + "shade_items": "Shade items", C + "shade_worn_armor": "Shade worn armor", C + "shade_projectiles": "Shade projectiles",
+    C + "shade_models": "Shade 3D models", C + "vanilla_shapes": "Vanilla tool shapes",
+    # startup options (StartupConfig.java): read when the game starts
+    C + "section.silentcrossroads.startup.toml": "Pack settings",
+    C + "section.silentcrossroads.startup.toml.title": "Silent Crossroads pack settings (restart to apply)",
+    C + "disabled_alloys": "Disabled alloys",
 }
 
 

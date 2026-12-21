@@ -20,6 +20,6 @@
       "text": "A full set of Eternium armor gives:$(br2)$(l)Starlit IV:$() Night Vision and Luck III.$(br)$(l)Warborn V:$() +25% damage dealt.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:avaritia,mod:allthemodium,mod:mysticalagriculture",
+  "flag": "silentcrossroads_alloy_eternium",
   "advancement": "silentcrossroads:alloys/eternium"
 }

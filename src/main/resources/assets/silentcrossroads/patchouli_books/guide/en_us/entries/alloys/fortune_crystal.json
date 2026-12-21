@@ -20,6 +20,6 @@
       "text": "A full set of Fortune Crystal armor gives:$(br2)$(l)Fortune I:$() Luck I.$(br)$(l)Starlit I:$() Night Vision.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:mysticalagriculture,mod:astralsorcery",
+  "flag": "silentcrossroads_alloy_fortune_crystal",
   "advancement": "silentcrossroads:alloys/fortune_crystal"
 }

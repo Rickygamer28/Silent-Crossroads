@@ -26,7 +26,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/black_steel",
       "title": "Black Steel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1859 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1859 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_black_steel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_c_ingots_black_steel"
     },
     {
@@ -54,7 +59,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/cursium",
       "title": "Cursium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7667 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Maledictus).$(br)$(metal)$(l)Full set:$() Bloodthirst IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7667 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Maledictus).",
+      "flag": "silentcrossroads_tag_c_ingots_cursium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Bloodthirst IV.",
       "flag": "silentcrossroads_tag_c_ingots_cursium"
     },
     {
@@ -68,7 +78,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/enderite",
       "title": "Enderite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Accelerate III, Reach III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Ender Guardian).$(br)$(metal)$(l)Full set:$() Ender III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Accelerate III, Reach III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Ender Guardian).",
+      "flag": "silentcrossroads_tag_c_ingots_enderite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Ender III.",
       "flag": "silentcrossroads_tag_c_ingots_enderite"
     },
     {

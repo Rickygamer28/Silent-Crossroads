@@ -49,6 +49,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "thaumaturge"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "voidcursed_metal"
     }
   ]
 }

@@ -20,6 +20,6 @@
       "text": "A full set of Zephyr Celestium armor gives:$(br2)$(l)Skyborne III:$() 75% less fall damage.$(br)$(l)Charged II:$() Speed I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:justdirethings,mod:aether,mod:powah",
+  "flag": "silentcrossroads_alloy_zephyr_celestium",
   "advancement": "silentcrossroads:alloys/zephyr_celestium"
 }

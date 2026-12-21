@@ -20,6 +20,6 @@
       "text": "A full set of Runic Starsteel armor gives:$(br2)$(l)Starlit II:$() Night Vision and Luck I.$(br)$(l)Arcane III:$() 30% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:astralsorcery,mod:irons_spellbooks,mod:botania",
+  "flag": "silentcrossroads_alloy_runic_starsteel",
   "advancement": "silentcrossroads:alloys/runic_starsteel"
 }

@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "projecte"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "draconic_matter"
     }
   ],
   "type": "productivemetalworks:item_melting",
