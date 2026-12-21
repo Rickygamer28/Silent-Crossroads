@@ -24,11 +24,11 @@
     "silentgear:coating": {
       "armor_durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.17
+        "value": 0.3
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 1.6
+        "value": 6.0
       },
       "rarity": {
         "operation": "ADD",
@@ -54,7 +54,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 110.0
+        "value": 157.0
       },
       "traits": [
         {

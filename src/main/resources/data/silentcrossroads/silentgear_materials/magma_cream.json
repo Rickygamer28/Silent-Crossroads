@@ -25,7 +25,7 @@
     "silentgear:coating": {
       "armor_toughness": {
         "operation": "ADD",
-        "value": 1.9
+        "value": 5.9
       },
       "attack_damage": {
         "operation": "ADD",
@@ -33,7 +33,7 @@
       },
       "harvest_speed": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.1
+        "value": 0.12
       },
       "traits": [
         {

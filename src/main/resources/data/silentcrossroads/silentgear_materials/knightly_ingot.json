@@ -28,7 +28,7 @@
       "armor/chestplate": 10.2,
       "armor/helmet": 3.8,
       "armor/leggings": 7.7,
-      "armor_durability": 59.0,
+      "armor_durability": 71.0,
       "armor_toughness": 12.5,
       "attack_damage": 9.0,
       "attack_speed": 0.2,
@@ -37,15 +37,15 @@
       "draw_speed": 0.0,
       "durability": 3697.0,
       "enchantment_value": 16.0,
-      "harvest_speed": 14.5,
+      "harvest_speed": 17.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "twilightforest:incorrect_for_knightmetal_tool",
         "level_hint": "3",
         "name": "knightmetal"
       },
-      "magic_armor": 10.5,
-      "magic_damage": 5.0,
-      "ranged_damage": 3.1,
+      "magic_armor": 12.0,
+      "magic_damage": 5.5,
+      "ranged_damage": 3.8,
       "rarity": 50.0,
       "traits": [
         {

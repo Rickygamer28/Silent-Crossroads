@@ -43,10 +43,10 @@
         "name": "diamond"
       },
       "magic_armor": 8.5,
-      "magic_damage": 1.5,
+      "magic_damage": 2.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 2.3,
+      "ranged_damage": 2.4,
       "rarity": 60.0,
       "traits": [
         {

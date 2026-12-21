@@ -310,7 +310,8 @@ def difficulty_stats(alloy, parents, cur, ctx, formula):
     stats = [st for st in balance.FLOOR_STATS if num(main.get(st)) is not None]
     ranks = {st: balance.rank(ctx["population"][st], before.get(st, 0.0)) for st in stats}
     mean_rank = sum(ranks.values()) / len(ranks) if ranks else 0.5
-    keep_before = not (set(alloy.parents) & balance.MIDDLE)
+    # never below its stats before balancing, whatever its metals: an alloy that players already had never gets weaker
+    keep_before = True
     bonus = BONUS[len(parents)]
     out = {}  # formula: the stats alloy_material gives (its best metal plus the usual step)
     for st in stats:
@@ -320,11 +321,15 @@ def difficulty_stats(alloy, parents, cur, ctx, formula):
         # Gear's own Refined Obsidian) would otherwise push its strong stats to the very top
         lean = max(-PROFILE_LEAN, min(PROFILE_LEAN, 0.5 * (ranks[st] - mean_rank)))
         target = balance.tidy(st, balance.smooth_quantile(ctx["population"][st], pct + lean))
+        # and at least its tier's target for an alloy (balance.TIERS): above the middle of the metals of its tier
+        target = max(target, balance.tier_target(ctx["pairs"], st, d, balance.ALLOY_PREMIUM))
         floor = balance.tidy(st, best * (1 + (bonus - 1) / 2))  # half its step, where the cap holds it
         new = max(target, before.get(st, 0.0) if keep_before else 0.0)
         cap = num(ctx["top"].get(st))
         if cap and alloy.id not in ENDGAME:
             new = min(new, max(balance.tidy(st, cap * 0.97), floor))
+            # but never below its stats before balancing (some already sat at the top alloy's)
+            new = max(new, before.get(st, 0.0))
         # never below the usual alloy step over its best metal (alloy_material, with its own rounding and caps)
         out[st] = float(max(new, num(formula.get(st)) or 0.0, best))
     return d, pct, out
@@ -347,7 +352,8 @@ def restat_context():
     part_pop = {(part, st): [part_base[m][part][st] for m in part_base if st in part_base[m].get(part, {})]
                 for part, sts in balance.PART_STATS.items() for st in sts}
     return {"base": base, "population": population, "median_traits": balance.quantile(values, 0.5),
-            "top": load(TOP)["properties"]["silentgear:main"], "part_pop": part_pop}
+            "top": load(TOP)["properties"]["silentgear:main"], "part_pop": part_pop,
+            "pairs": balance.tier_pairs(md, base, metals)}
 
 
 def restat():

@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/gobber_end",
       "title": "End Gobber",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Gobber End tier, 2708 durability.$(br)$(metal)$(l)Traits:$() Ender Wings I, Void Ward I, Renew III (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Nether Gobber.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Gobber End tier, 2728 durability.$(br)$(metal)$(l)Traits:$() Ender Wings I, Void Ward I, Renew III (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Nether Gobber.",
       "flag": "silentcrossroads_tag_c_ingots_gobber_end"
     },
     {

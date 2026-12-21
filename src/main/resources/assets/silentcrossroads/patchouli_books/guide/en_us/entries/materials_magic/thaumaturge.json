@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/primordial_pearl",
       "title": "Primordial Pearl",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2971 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Lucky IV (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): found in chests in the Overworld.$(br)$(metal)$(l)Full set:$() Chaos III.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 3599 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Lucky IV (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): found in chests in the Overworld.$(br)$(metal)$(l)Full set:$() Chaos III.",
       "flag": "silentcrossroads_tag_c_gems_primordial_pearl"
     },
     {
@@ -103,7 +103,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/void_metal",
       "title": "Void Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2752 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I, Jagged III (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): crafted.$(br)$(metal)$(l)Full set:$() Void III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3599 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Void Ward I, Jagged III (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): crafted.$(br)$(metal)$(l)Full set:$() Void III.",
       "flag": "silentcrossroads_tag_c_ingots_void_metal"
     }
   ],
