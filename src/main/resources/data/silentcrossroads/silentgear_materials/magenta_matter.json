@@ -86,13 +86,13 @@
       ]
     },
     "silentgear:main": {
-      "armor": 31.0,
-      "armor/boots": 5.0,
-      "armor/chestplate": 11.0,
-      "armor/helmet": 6.0,
-      "armor/leggings": 9.0,
+      "armor": 32.5,
+      "armor/boots": 5.2,
+      "armor/chestplate": 11.5,
+      "armor/helmet": 6.3,
+      "armor/leggings": 9.4,
       "armor_durability": 160.0,
-      "armor_toughness": 17.5,
+      "armor_toughness": 19.0,
       "attack_damage": 13.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
@@ -105,7 +105,7 @@
         "level_hint": "5",
         "name": "allthemodium"
       },
-      "magic_armor": 12.0,
+      "magic_armor": 13.5,
       "magic_damage": 8.1,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,

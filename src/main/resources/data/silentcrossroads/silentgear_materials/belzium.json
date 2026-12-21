@@ -82,7 +82,7 @@
       "armor/helmet": 4.0,
       "armor/leggings": 6.0,
       "armor_durability": 43.0,
-      "armor_toughness": 8.0,
+      "armor_toughness": 8.5,
       "attack_damage": 6.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
@@ -95,7 +95,7 @@
         "level_hint": "4",
         "name": "netherite"
       },
-      "magic_armor": 9.5,
+      "magic_armor": 10.0,
       "magic_damage": 4.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,

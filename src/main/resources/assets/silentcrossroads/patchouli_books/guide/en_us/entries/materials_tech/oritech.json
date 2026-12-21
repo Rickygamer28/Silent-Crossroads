@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/prometheum",
       "title": "Prometheum",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8936 durability.$(br)$(metal)$(l)Traits:$() Overclocked III, Accelerate III, Fiery II (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): crafted.$(br)$(metal)$(l)Full set:$() Promethean IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Overclocked III, Accelerate III, Fiery II (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): crafted.$(br)$(metal)$(l)Full set:$() Promethean IV.",
       "flag": "silentcrossroads_tag_c_ingots_prometheum"
     }
   ],

@@ -29,7 +29,7 @@
       "armor/chestplate": 8.9,
       "armor/helmet": 4.5,
       "armor/leggings": 6.7,
-      "armor_durability": 47.0,
+      "armor_durability": 51.0,
       "armor_toughness": 11.0,
       "attack_damage": 8.5,
       "attack_speed/axe": 0.0,
@@ -45,7 +45,7 @@
       },
       "magic_armor": 12.0,
       "magic_damage": 5.5,
-      "ranged_damage": 2.8,
+      "ranged_damage": 3.6,
       "rarity": 60.0,
       "traits": [
         {

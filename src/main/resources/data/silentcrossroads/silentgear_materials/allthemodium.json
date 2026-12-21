@@ -101,14 +101,14 @@
       "armor/helmet": 4.5,
       "armor/leggings": 7.2,
       "armor_durability": 108.0,
-      "armor_toughness": 12.5,
-      "attack_damage": 9.0,
+      "armor_toughness": 13.0,
+      "attack_damage": 9.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
       "durability": 5872.0,
       "enchantment_value": 25.0,
-      "harvest_speed": 15.5,
+      "harvest_speed": 16.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "c:incorrect_for_allthemodium_tool",
         "level_hint": "5",
@@ -118,7 +118,7 @@
       "magic_damage": 6.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 4.2,
+      "ranged_damage": 4.3,
       "rarity": 90.0,
       "traits": [
         {

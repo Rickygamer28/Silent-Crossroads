@@ -23,11 +23,11 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 21.0,
-      "armor/boots": 3.1,
-      "armor/chestplate": 7.3,
-      "armor/helmet": 4.2,
-      "armor/leggings": 6.3,
+      "armor": 21.5,
+      "armor/boots": 3.2,
+      "armor/chestplate": 7.5,
+      "armor/helmet": 4.3,
+      "armor/leggings": 6.5,
       "armor_durability": 40.0,
       "armor_toughness": 7.5,
       "attack_damage": 4.0,
@@ -42,7 +42,7 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 8.5,
+      "magic_armor": 9.0,
       "magic_damage": 3.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,

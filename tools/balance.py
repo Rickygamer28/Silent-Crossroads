@@ -124,6 +124,65 @@ def smooth_quantile(values, q):
     return math.expm1(smooth[i] + (smooth[j] - smooth[i]) * (x - i))
 
 
+# ---------------------------------------------------------------- tiers
+# The five stages players see (difficulty_info.BANDS): early game, mid game, late game, endgame, the very top. Next to
+# its target among all metals, each metal or gem gets one among the metals of its own tier: the easiest material of a
+# tier aims at the tier's 35th percentile, the hardest at its 65th, and alloys 15 points higher (two or more metals, a
+# catalyst and the Gear Forge). It keeps the higher of the two. Within a tier, values far above the rest (more than
+# 1.5 interquartile ranges past the upper quartile: Infinity, Eternium) are left out, and a tier with fewer than 8
+# metals in a stat takes in its neighbours a quarter point at a time. Without this the very top, where 39 materials
+# range from 13 to 108 attack, sat at the bottom of its own tier (2026-12, from a player's report).
+TIERS = [(1.0, 1.75), (1.75, 2.75), (2.75, 3.75), (3.75, 4.75), (4.75, 5.0)]
+TIER_LOW, TIER_HIGH = 0.35, 0.65
+ALLOY_PREMIUM = 0.15
+MIN_PEERS = 8
+
+
+def tier_of(d):
+    for i, (lo, hi) in enumerate(TIERS):
+        if d <= hi + 1e-9:
+            return i
+    return len(TIERS) - 1
+
+
+def tier_pairs(md, base, metals):
+    """(difficulty, value before balancing) of every metal, by stat: what tier targets are measured against."""
+    out = {}
+    for mid in metals:
+        d = md.difficulty(mid)
+        if d is None or mid not in base:
+            continue
+        for st in FLOOR_STATS:
+            v = base[mid].get(st)
+            if isinstance(v, (int, float)) and v > 0:
+                out.setdefault(st, []).append((d, v))
+    return out
+
+
+def tier_peers(pairs, stat, d):
+    t = tier_of(d)
+    lo, hi = TIERS[t]
+    vals = [v for pd, v in pairs.get(stat, []) if tier_of(pd) == t]
+    widen = 0.25
+    while len(vals) < MIN_PEERS and widen <= 2:
+        vals = [v for pd, v in pairs.get(stat, []) if lo - widen < pd <= hi + widen]
+        widen += 0.25
+    vals = sorted(vals)
+    if len(vals) >= 4:
+        q1, q3 = quantile(vals, 0.25), quantile(vals, 0.75)
+        vals = [v for v in vals if v <= q3 + 1.5 * (q3 - q1)]
+    return vals
+
+
+def tier_target(pairs, stat, d, premium=0.0):
+    """This stat's target among the metals of the tier difficulty d is in (0 if it has none)."""
+    t = tier_of(d)
+    lo, hi = TIERS[t]
+    pos = max(0.0, min(1.0, (d - lo) / (hi - lo)))
+    vals = tier_peers(pairs, stat, d)
+    return tidy(stat, smooth_quantile(vals, TIER_LOW + (TIER_HIGH - TIER_LOW) * pos + premium)) if vals else 0.0
+
+
 def tidy(stat, v):
     """Rounded the way the materials are written: whole durability, armor and magic armor in halves, ranged damage
     in tenths, everything else in halves."""
@@ -185,6 +244,7 @@ def difficulty_targets(rebaseline=False):
     median_traits = quantile([v for k, v in values.items() if k in md.METALS], 0.5)
     MIDDLE.clear()
     MIDDLE.update(middle_set(md, base, population))
+    pairs = tier_pairs(md, base, metals)
 
     def level(m, seen=()):
         return 1 + max([level(x, seen + (m,)) for x in md.FROM.get(m, []) if x not in seen and x in every] or [0])
@@ -207,6 +267,8 @@ def difficulty_targets(rebaseline=False):
         for s, r in ranks.items():
             old = before(mid, s)
             target = smooth_quantile(population[s], pct + 0.5 * (r - mean_rank))
+            if mid not in md.CLOTH:
+                target = max(target, tier_target(pairs, s, d))
             if mid in MIDDLE and old > target:
                 new = tidy(s, max(target, (old + target) / 2))
             else:
@@ -481,14 +543,17 @@ def part_material_targets(rebaseline=False):
             if b and b[0] > 0:
                 heads.setdefault(stat, []).append(b[0])
 
-    # late and endgame part materials (bosses' drops and the like): a tip or coating at least as good as a typical
-    # metal's or alloy's of the same difficulty (within a quarter), so a hard drop is never a weak part
+    # part materials (bones, scales, spirits, bosses' drops...): a tip or coating at least as good as a typical metal's
+    # or gem's of the same difficulty (within a quarter point, widened until at least MIN_PEERS), so a drop is never
+    # a weak part for how hard it is to get. Rods stay measured among part materials only (fishing junk)
     hard_parts = ("silentgear:tip", "silentgear:coating")
     diff_file = os.path.join(HERE, "..", "src", "main", "resources", "assets", "silentcrossroads", "material_difficulty.json")
     known = json.load(open(diff_file)) if os.path.exists(diff_file) else {}
     peers = {}
+    from alloy_defs import ALLOYS
+    alloy_ids = {a.id for a in ALLOYS}  # alloys are restatted later, so the floor is measured against metals and gems
     for mid, mat in mats.items():
-        if mid in md.PARTS or "silentgear:main" not in mat["properties"] or mid not in known:
+        if mid in md.PARTS or mid in alloy_ids or "silentgear:main" not in mat["properties"] or mid not in known:
             continue
         for part in hard_parts:
             for stat, v in mat["properties"].get(part, {}).items():
@@ -496,8 +561,12 @@ def part_material_targets(rebaseline=False):
                     peers.setdefault((part, stat, v.get("operation")), []).append((known[mid]["d"], v["value"]))
 
     def peer_floor(part, stat, op, d):
-        vals = sorted(v for pd, v in peers.get((part, stat, op), []) if abs(pd - d) <= 0.25)
-        if d <= 3.75 or len(vals) < 3:
+        widen = 0.25
+        vals = sorted(v for pd, v in peers.get((part, stat, op), []) if abs(pd - d) <= widen)
+        while len(vals) < MIN_PEERS and widen < 1.0:
+            widen += 0.25
+            vals = sorted(v for pd, v in peers.get((part, stat, op), []) if abs(pd - d) <= widen)
+        if len(vals) < 3:
             return 0.0
         n = len(vals)
         return vals[n // 2] if n % 2 else (vals[n // 2 - 1] + vals[n // 2]) / 2

@@ -3,13 +3,17 @@ failure, so a bad balance never ships unnoticed. Run on its own:  python3 tools/
 
 Hard failures (the build stops):
   - a stat on any part of any material below the last CurseForge release (RELEASE, the stats before balancing),
-    except the heads of balance.MIDDLE and of the alloys made from them
+    except the heads of balance.MIDDLE
   - a Crossroads alloy below one of its own metals in a balanced stat, tip, coating or rod
   - armor pieces that don't add up to the material's armor value (balanced materials)
   - a crafted material scored easier than a listed ingredient (metal_difficulty.FROM), or weaker than it in a
     balanced head stat, tip, coating or rod
   - a metal set whose level doesn't match its difficulty, or a hard material without a set theme
   - a material file that isn't valid JSON, or a stat that is NaN
+  - effort against reward (9): a head material or a part material's tips and coatings whose strength (its average
+    percentile in the stats that matter) sits more than 30 points below its difficulty's percentile among all
+    materials; or a metal, gem or alloy more than 15 points below where its tier puts it (balance.TIERS, measured
+    against the metals of its tier before balancing, as the targets are)
 
 Warnings (listed for review):
   - a material much stronger than its difficulty asks for (balancing never lowers, so it keeps its old stats)
@@ -69,7 +73,7 @@ def main():
     base = json.load(open(balance.BASELINE))
     pop = {s: [base[k].get(s, 0.0) for k in metals if k in base] for s in HEAD_STATS}
     balance.MIDDLE.update(balance.middle_set(md, base, pop))
-    lowered = set(balance.MIDDLE) | {a.id for a in ALLOYS if set(a.parents) & set(balance.MIDDLE)}
+    lowered = set(balance.MIDDLE)  # alloys keep their stats before balancing, whatever their metals
     for mid, mat in mats.items():
         if mid not in scored and mid not in alloy_ids:
             continue
@@ -188,6 +192,21 @@ def main():
         if ranks and sum(ranks) / len(ranks) > target + 0.25:
             warn.append(f"{mid}: difficulty {d} asks for about the {round(target * 100)}th percentile, but its stats "
                         f"sit near the {round(sum(ranks) / len(ranks) * 100)}th (kept from before balancing)")
+    # 9. effort against reward
+    gaps = effort_vs_reward(mats, alloy_ids)
+    for gap, kind, mid, d, power in gaps:
+        if kind == "tips and coatings in its tier" and gap > 0.15:
+            fail.append(f"{mid}: its tips and coatings beat only {round(power * 100)}% of metals' and gems' of difficulty "
+                        f"{d:g} (at least half expected)")
+        elif kind == "tier" and gap > 0.15:
+            fail.append(f"{mid}: difficulty {d:g} puts it about {round(gap * 100)} points higher in its tier than its stats "
+                        f"(they beat {round(power * 100)}% of the metals there)")
+        elif kind in ("head", "tips and coatings") and gap > 0.30:
+            fail.append(f"{mid}: harder to get than {round((power + gap) * 100)}% of materials, but stronger than only "
+                        f"{round(power * 100)}% ({kind})")
+    print("largest effort-against-reward gaps (points of percentile; 30 overall or 15 in the tier fails):")
+    for gap, kind, mid, d, power in sorted(gaps, reverse=True)[:8]:
+        print(f"  {gap * 100:+5.1f}  {mid} (difficulty {d:g}, {kind})")
     print(f"meet their target half way (own-gear strength): {', '.join(sorted(balance.MIDDLE))}")
     print(f"balance check: {len(scored)} scored materials, {len(alloy_ids)} alloys, {len(sets)} metal sets: "
           f"{len(fail)} failures, {len(warn)} warnings")
@@ -198,6 +217,91 @@ def main():
     if len(warn) > 40 and not verbose:
         print(f"  ... {len(warn) - 40} more warnings (--verbose)")
     sys.exit(1 if fail else 0)
+
+
+def effort_vs_reward(mats, alloy_ids):
+    """(gap, kind, id, difficulty, strength percentile) for every head material and every part material with a tip
+    or coating: how far its strength sits below its difficulty, overall and within its tier."""
+    import bisect
+    import alloys as alloy_tools
+    diff_file = os.path.join(ROOT, "src/main/resources/assets/silentcrossroads/material_difficulty.json")
+    diff = {k: v["d"] for k, v in json.load(open(diff_file)).items()}
+    head = ["attack_damage", "magic_damage", "armor", "armor_toughness", "durability", "harvest_speed"]
+    parts = {"silentgear:tip": ["attack_damage", "durability"], "silentgear:coating": ["armor_toughness"]}
+
+    def pct(vals, v):
+        return (bisect.bisect_left(vals, v) + bisect.bisect_right(vals, v)) / 2 / len(vals)
+    out = []
+    # overall: head materials (not cloth, hides or other part materials) among each other
+    heads = {m: j["properties"]["silentgear:main"] for m, j in mats.items() if m in diff and "silentgear:main" in j["properties"]
+             and m not in md.CLOTH and m not in md.PARTS and (num(j["properties"]["silentgear:main"].get("durability")) or 0) > 0}
+    pops = {s: sorted(num(p.get(s)) for p in heads.values() if num(p.get(s)) is not None) for s in head}
+    ds = sorted(diff[m] for m in heads)
+    for m, p in heads.items():
+        ps = [pct(pops[s], num(p.get(s))) for s in head if num(p.get(s)) is not None]
+        if ps:
+            out.append((pct(ds, diff[m]) - sum(ps) / len(ps), "head", m, diff[m], sum(ps) / len(ps)))
+    # overall: part materials' tips and coatings among every material's
+    part_pops = {(pt, s): sorted(num(j["properties"][pt].get(s)) for j in mats.values() if pt in j["properties"]
+                                 and (num(j["properties"][pt].get(s)) or 0) > 0) for pt, ss in parts.items() for s in ss}
+    only = [m for m in mats if m in md.PARTS and m in diff]
+    for m in only:
+        props = mats[m]["properties"]
+        ps = [pct(part_pops[(pt, s)], num(props[pt].get(s))) for pt, ss in parts.items() if pt in props
+              for s in ss if (num(props[pt].get(s)) or 0) > 0]
+        if ps:
+            out.append((pct(ds, diff[m]) - sum(ps) / len(ps), "tips and coatings", m, diff[m], sum(ps) / len(ps)))
+    # part materials' tips and coatings against the tips and coatings of metals and gems of about the same difficulty
+    # (within a quarter point, widened until at least balance.MIN_PEERS): the gap is how far the average sits below
+    # the middle of those, or how far the weakest stat sits below a quarter of the way up, whichever is more
+    peer_parts = {}
+    for m, j in mats.items():
+        if m in md.PARTS or m in alloy_ids or m not in diff or "silentgear:main" not in j["properties"]:
+            continue
+        for pt, ss in parts.items():
+            for s in ss:
+                v = j["properties"].get(pt, {}).get(s)
+                if (num(v) or 0) > 0:
+                    peer_parts.setdefault((pt, s, v.get("operation") if isinstance(v, dict) else None), []).append((diff[m], num(v)))
+    for m in only:
+        props, d, ranks = mats[m]["properties"], diff[m], []
+        for pt, ss in parts.items():
+            for s in ss:
+                v = props.get(pt, {}).get(s)
+                if (num(v) or 0) <= 0:
+                    continue
+                key = (pt, s, v.get("operation") if isinstance(v, dict) else None)
+                widen, vals = 0.25, []
+                while widen <= 1.0:
+                    vals = sorted(x for pd, x in peer_parts.get(key, []) if abs(pd - d) <= widen)
+                    if len(vals) >= balance.MIN_PEERS:
+                        break
+                    widen += 0.25
+                if len(vals) >= 3:
+                    ranks.append(balance.rank(vals, num(v)))
+        if ranks:
+            mean = sum(ranks) / len(ranks)
+            out.append((max(0.5 - mean, 0.25 - min(ranks)), "tips and coatings in its tier", m, d, mean))
+    # within the tier: metals, gems and alloys against the metals of their tier before balancing
+    base = json.load(open(balance.BASELINE))
+    pairs = balance.tier_pairs(md, base, balance.head_metals())
+    for m, p in heads.items():
+        if m in alloy_tools.ENDGAME or m in balance.MIDDLE or (m not in alloy_ids and m not in md.METALS and m not in md.GEMS):
+            continue
+        d = diff[m]
+        t = balance.tier_of(d)
+        lo, hi = balance.TIERS[t]
+        expected = balance.TIER_LOW + (balance.TIER_HIGH - balance.TIER_LOW) * max(0.0, min(1.0, (d - lo) / (hi - lo)))
+        expected += balance.ALLOY_PREMIUM if m in alloy_ids else 0.0
+        ps = []
+        for s in head:
+            v = num(p.get(s))
+            vals = balance.tier_peers(pairs, s, d) if v and v > 0 else []
+            if len(vals) >= 3:
+                ps.append(balance.rank(vals, v))
+        if ps:
+            out.append((expected - sum(ps) / len(ps), "tier", m, d, sum(ps) / len(ps)))
+    return out
 
 
 if __name__ == "__main__":

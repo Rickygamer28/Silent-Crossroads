@@ -55,11 +55,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 2.2
       },
       "durability": {
         "operation": "ADD",
-        "value": 524.0
+        "value": 589.0
       },
       "traits": [
         {
