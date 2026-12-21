@@ -334,7 +334,6 @@ FUELS = [  # Productive Metalworks 1.15: what heats the Foundry, how hot, and wh
 
 def foundry_entries():
     temps = melting_temperatures()
-    alloy_ids = {a.id for a in ALLOYS}
     hot = {}
     for m, t in temps.items():
         if t > 1500:
@@ -640,15 +639,28 @@ def fit_pages(pages):
     out = []
     for page in pages:
         first = not out
+        # a page's own flag and advancement lock go with it onto the pages its text runs over to
+        carry = {k: page[k] for k in ("flag", "advancement") if k in page}
         if page["type"] != "patchouli:text" and "text" in page and text_lines(page["text"]) > page_room(page, first):
-            paras = page["text"].split("$(br2)")
-            keep = max([k for k in range(1, len(paras) + 1)
-                        if text_lines("$(br2)".join(paras[:k])) <= page_room(page, first)] or [1])
-            if text_lines("$(br2)".join(paras[:keep])) > page_room(page, first):
+            # a page with a picture (spotlight, gear preview) keeps what fits under it, cut at a blank line, a line
+            # break or a sentence; the rest goes on text pages after it
+            room = page_room(page, first)
+            bits = [b for b in re.split(r"(\$\(br2\)|\$\(br\)|(?<=\. ))", page["text"]) if b]
+            head = ""
+            for i, b in enumerate(bits):
+                if head and b not in ("$(br2)", "$(br)") and text_lines((head + b).rstrip()) > room:
+                    break
+                head += b
+            else:
+                i = len(bits)
+            rest = "".join(bits[i:])
+            head = re.sub(r"(\$\(br2?\))+$", "", head.rstrip())
+            if text_lines(head) > room:
                 print(f"  too long ({page['type']}): {page.get('title') or page['text'][:50]!r}")
-            out.append({**page, "text": "$(br2)".join(paras[:keep])})
-            if paras[keep:]:
-                out.append({"type": "patchouli:text", "text": "$(br2)".join(paras[keep:])})
+            out.append({**page, "text": head})
+            rest = re.sub(r"^(\$\(br2?\))+", "", rest.strip())
+            if rest:
+                out.extend(fit_pages([{"type": "patchouli:text", "text": rest, **carry}]))
             continue
         if page["type"] != "patchouli:text" or text_lines(page["text"]) <= page_room(page, first):
             out.append(page)
@@ -661,14 +673,14 @@ def fit_pages(pages):
             room = page_room(page if head else {"type": "patchouli:text"}, first and head)
             if cur and text_lines(trial.rstrip()) > room and b != "$(br2)":
                 new = {**page, "text": re.sub(r"(\$\(br2\))+$", "", cur.rstrip())} if head else \
-                    {"type": "patchouli:text", "text": re.sub(r"(\$\(br2\))+$", "", cur.rstrip())}
+                    {"type": "patchouli:text", "text": re.sub(r"(\$\(br2\))+$", "", cur.rstrip()), **carry}
                 out.append(new)
                 cur, head = ("" if b == "$(br2)" else re.sub(r"^\$\(br\)", "", b)), False
             else:
                 cur = trial
         if cur.strip():
             out.append({**page, "text": cur.strip()} if head else
-                       {"type": "patchouli:text", "text": re.sub(r"^(\$\(br2\))+", "", cur.strip())})
+                       {"type": "patchouli:text", "text": re.sub(r"^(\$\(br2\))+", "", cur.strip()), **carry})
     return out
 
 
@@ -813,7 +825,6 @@ def progress_advancements():
     of each stage, every stage of alloy, and a full set of armor with a set bonus (awarded by bonus/BonusEngine.java).
     The band and stage item tags list each material's own ingredient, every entry optional."""
     import difficulty_info
-    from alloy_defs import material_file
     bands = {b: [] for b in range(1, 6)}
     for mid in sorted(set(difficulty_info.md.METALS) | set(difficulty_info.md.GEMS) | set(difficulty_info.md.CLOTH)
                       | set(difficulty_info.md.PARTS)):

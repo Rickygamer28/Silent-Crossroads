@@ -131,6 +131,7 @@ public final class AlloyItems {
         if (off > 0) {
             SilentCrossroads.LOGGER.info("Silent Crossroads: {} alloys left out by disabled_alloys in silentcrossroads-startup.toml", off);
         }
+        warnMissingInputs();
         for (String unknown : StartupConfig.unknown()) {
             SilentCrossroads.LOGGER.warn("Silent Crossroads: disabled_alloys entry \"{}\" matches no alloy or alloy mod", unknown);
         }
@@ -140,6 +141,32 @@ public final class AlloyItems {
         if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
             // the ingot textures are built in game from the alloy's metals' own textures
             io.github.rickygamer28.silentcrossroads.client.AlloyTextures.register(modBus);
+        }
+    }
+
+    /**
+     * An alloy that is made from another alloy or Gear Forge mix (Eternium from Unobtainium-Vibranium Alloy) can't be
+     * made once the startup config leaves that one out: say so, so a pack maker isn't left wondering.
+     */
+    private static void warnMissingInputs() {
+        java.util.Map<String, String> made = new java.util.HashMap<>(); // the molten output's path -> its alloy or mix
+        java.util.Map<String, List<String>> mods = new java.util.HashMap<>();
+        for (AlloyData.Entry a : AlloyData.ALLOYS) {
+            made.put(ResourceLocation.parse(a.output()).getPath(), a.id());
+            mods.put(a.id(), a.mods());
+        }
+        for (AlloyData.Mix m : AlloyData.MIXES) {
+            made.put(ResourceLocation.parse(m.output()).getPath(), m.id());
+            mods.put(m.id(), m.mods());
+        }
+        for (AlloyData.Entry a : AlloyData.ALLOYS) {
+            if (!on(a.id())) continue;
+            for (String input : a.inputs()) {
+                String from = made.get(ResourceLocation.parse(input).getPath());
+                if (from == null || on(from) || !mods.get(from).stream().allMatch(SilentCrossroads::loaded)) continue;
+                SilentCrossroads.LOGGER.warn("Silent Crossroads: {} is made from {}, which disabled_alloys leaves out, so the Gear Forge can't make it"
+                        + "; leave both out or neither", a.id(), from);
+            }
         }
     }
 

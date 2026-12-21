@@ -9,7 +9,7 @@ Follows the vanilla transform chain:
   ItemTransform.apply: translate(t/16), rotationXYZ(rx, ry, rz) (= Rx*Ry*Rz), scale.
 The player is drawn as plain coloured boxes (no skin texture). Painter's algorithm per texel, 2x supersampled.
 """
-import json, math
+import math
 import numpy as np
 from PIL import Image, ImageDraw
 from model_preview import faces_of, default_uv

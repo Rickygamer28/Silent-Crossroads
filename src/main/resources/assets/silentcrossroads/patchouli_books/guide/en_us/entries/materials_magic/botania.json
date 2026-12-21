@@ -110,7 +110,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/terrasteel",
       "title": "Terrasteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3227 durability.$(br)$(metal)$(l)Traits:$() Mana Mend III, Renew III, Mighty III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): made from Manasteel and Mana Diamond.$(br)$(metal)$(l)Full set:$() Verdant III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3227 durability.$(br)$(metal)$(l)Traits:$() Mana Mend III, Renew III, Mighty III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): made from Manasteel and Mana Diamond.",
+      "flag": "silentcrossroads_tag_c_ingots_terrasteel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Verdant III.",
       "flag": "silentcrossroads_tag_c_ingots_terrasteel"
     }
   ],

@@ -26,7 +26,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/mithminite",
       "title": "Mithminite",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Mighty III (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Adaminite, Mithrillium and Quicksilver.$(br)$(metal)$(l)Full set:$() Arcane IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Stellar IV, Mighty III (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Adaminite, Mithrillium and Quicksilver.",
+      "flag": "silentcrossroads_tag_c_ingots_mithminite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Arcane IV.",
       "flag": "silentcrossroads_tag_c_ingots_mithminite"
     },
     {

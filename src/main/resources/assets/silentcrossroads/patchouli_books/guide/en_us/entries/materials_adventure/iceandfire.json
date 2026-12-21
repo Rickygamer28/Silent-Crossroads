@@ -82,7 +82,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ghost",
       "title": "Ghost Ingot",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3068 durability.$(br)$(metal)$(l)Traits:$() Light III, Void Ward I, Moonwalker III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Nightstalker II.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3068 durability.$(br)$(metal)$(l)Traits:$() Light III, Void Ward I, Moonwalker III (head).",
+      "flag": "silentcrossroads_tag_c_ingots_ghost"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Nightstalker II.",
       "flag": "silentcrossroads_tag_c_ingots_ghost"
     },
     {
@@ -145,7 +150,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dragonsteel_lightning",
       "title": "Lightning Dragonsteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Lightning III, Storm Plate I, Accelerate IV (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (lightning dragon).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8000 durability.$(br)$(metal)$(l)Traits:$() Dragon Strike: Lightning III, Storm Plate I, Accelerate IV (head).",
+      "flag": "silentcrossroads_tag_c_ingots_dragonsteel_lightning"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (lightning dragon).",
       "flag": "silentcrossroads_tag_c_ingots_dragonsteel_lightning"
     },
     {

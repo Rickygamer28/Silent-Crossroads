@@ -12,21 +12,36 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/certus_quartz",
       "title": "Certus Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 779 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Brittle II, Imperial I (head); Grasp I, Lucky I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 779 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Brittle II, Imperial I (head); Grasp I, Lucky I (setting).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_certus_quartz"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_certus_quartz"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/charged_certus_quartz",
       "title": "Charged Certus Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1056 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Accelerate I (head); Grasp I, Frenzy I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Certus Quartz.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1056 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Accelerate I (head); Grasp I, Frenzy I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_charged_certus_quartz"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Certus Quartz.",
       "flag": "silentcrossroads_tag_c_gems_charged_certus_quartz"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/fluix",
       "title": "Fluix",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1356 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Accelerate II (head); Grasp II, Magnetic II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Charged Certus Quartz.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1356 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Accelerate II (head); Grasp II, Magnetic II (setting).",
+      "flag": "silentcrossroads_tag_c_gems_fluix"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Charged Certus Quartz.",
       "flag": "silentcrossroads_tag_c_gems_fluix"
     },
     {

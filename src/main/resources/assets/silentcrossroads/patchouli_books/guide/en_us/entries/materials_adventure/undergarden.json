@@ -26,7 +26,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/forgotten_metal",
       "title": "Forgotten Metal",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2632 durability.$(br)$(metal)$(l)Traits:$() Forgotten Wrath III, Utheric III, Hard III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Forgotten Guardian).$(br)$(metal)$(l)Full set:$() Chrono III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2632 durability.$(br)$(metal)$(l)Traits:$() Forgotten Wrath III, Utheric III, Hard III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Forgotten Guardian).",
+      "flag": "silentcrossroads_tag_c_ingots_forgotten_metal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Chrono III.",
       "flag": "silentcrossroads_tag_c_ingots_forgotten_metal"
     },
     {
@@ -75,7 +80,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/utherium",
       "title": "Utherium",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2265 durability.$(br)$(metal)$(l)Traits:$() Utheric II, Sharp II, Lustrous II (head); Steadfast I, Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): uncommon ore in a mod's own dimension.$(br)$(metal)$(l)Full set:$() Nightstalker II.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2265 durability.$(br)$(metal)$(l)Traits:$() Utheric II, Sharp II, Lustrous II (head); Steadfast I, Mighty II (setting).",
+      "flag": "silentcrossroads_tag_c_gems_utherium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): uncommon ore in a mod's own dimension.$(br)$(metal)$(l)Full set:$() Nightstalker II.",
       "flag": "silentcrossroads_tag_c_gems_utherium"
     }
   ],

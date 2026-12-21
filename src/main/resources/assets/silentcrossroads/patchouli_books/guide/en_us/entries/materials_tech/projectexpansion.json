@@ -12,21 +12,36 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/blue_matter",
       "title": "Blue Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Violet Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Violet Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_blue_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_blue_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/cyan_matter",
       "title": "Cyan Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Blue Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Blue Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_cyan_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_cyan_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/fading_matter",
       "title": "Fading Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from White Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from White Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_fading_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_fading_matter"
     },
     {
@@ -40,7 +55,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/green_matter",
       "title": "Green Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Cyan Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Cyan Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_green_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_green_matter"
     },
     {
@@ -54,56 +74,96 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lime_matter",
       "title": "Lime Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Green Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Green Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_lime_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lime_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/magenta_matter",
       "title": "Magenta Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Red Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Red Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_magenta_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_magenta_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/orange_matter",
       "title": "Orange Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Yellow Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Yellow Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_orange_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_orange_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/pink_matter",
       "title": "Pink Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Magenta Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Magenta Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_pink_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_pink_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/purple_matter",
       "title": "Purple Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Pink Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Pink Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_purple_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_purple_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/violet_matter",
       "title": "Violet Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Purple Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Purple Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_violet_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_violet_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/white_matter",
       "title": "White Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Orange Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Orange Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_white_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_white_matter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/yellow_matter",
       "title": "Yellow Matter",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Lime Matter.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Mighty IV, Hard IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Lime Matter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_yellow_matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_yellow_matter"
     }
   ],

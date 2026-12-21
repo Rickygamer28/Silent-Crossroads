@@ -19,7 +19,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/fluorite",
       "title": "Fluorite",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 745 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Fluorescent I (head); Lucid I, Lucky I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 745 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Fluorescent I (head); Lucid I, Lucky I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_fluorite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_fluorite"
     },
     {
