@@ -1,0 +1,25 @@
+name: Mod updates
+
+# Every two weeks (the 1st and 15th of each month): the server test with the newest Minecraft 1.21.1 NeoForge file of
+# every mod in the test pack (.github/test-pack-mods.txt), the newest Silent Gear and the newest NeoForge 21.1, so a mod
+# update that breaks an alloy or a check shows up before players find it. A failure opens an issue listing the mods
+# that changed. Run it by hand from the Actions tab any time.
+
+on:
+  schedule:
+    - cron: '23 5 1,15 * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/mod-updates.yml'
+      - '.github/scripts/latest_mods.py'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  test:
+    uses: ./.github/workflows/server-test.yml
+    with:
+      latest: true
