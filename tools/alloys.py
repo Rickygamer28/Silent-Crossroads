@@ -310,7 +310,8 @@ def difficulty_stats(alloy, parents, cur, ctx, formula):
     stats = [st for st in balance.FLOOR_STATS if num(main.get(st)) is not None]
     ranks = {st: balance.rank(ctx["population"][st], before.get(st, 0.0)) for st in stats}
     mean_rank = sum(ranks.values()) / len(ranks) if ranks else 0.5
-    keep_before = not (set(alloy.parents) & balance.MIDDLE)
+    # never below its stats before balancing, whatever its metals: an alloy that players already had never gets weaker
+    keep_before = True
     bonus = BONUS[len(parents)]
     out = {}  # formula: the stats alloy_material gives (its best metal plus the usual step)
     for st in stats:

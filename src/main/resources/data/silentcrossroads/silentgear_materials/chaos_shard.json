@@ -28,7 +28,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 5.0
+        "value": 12.7
       },
       "rarity": {
         "operation": "ADD",
@@ -60,11 +60,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 3.0
+        "value": 5.7
       },
       "durability": {
         "operation": "ADD",
-        "value": 400.0
+        "value": 1350.0
       },
       "traits": [
         {

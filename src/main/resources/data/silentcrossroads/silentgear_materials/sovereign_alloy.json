@@ -90,14 +90,14 @@
       ]
     },
     "silentgear:main": {
-      "armor": 40.0,
+      "armor": 41.0,
       "armor/boots": 6.0,
-      "armor/chestplate": 14.0,
+      "armor/chestplate": 15.0,
       "armor/helmet": 8.0,
       "armor/leggings": 12.0,
       "armor_durability": 166.0,
-      "armor_toughness": 25.5,
-      "attack_damage": 24.5,
+      "armor_toughness": 26.5,
+      "attack_damage": 27.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
@@ -110,10 +110,10 @@
         "name": "vibranium"
       },
       "magic_armor": 16.0,
-      "magic_damage": 14.5,
+      "magic_damage": 16.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 9.0,
+      "ranged_damage": 9.5,
       "rarity": 110.0,
       "traits": [
         {

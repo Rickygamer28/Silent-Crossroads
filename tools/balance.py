@@ -481,6 +481,27 @@ def part_material_targets(rebaseline=False):
             if b and b[0] > 0:
                 heads.setdefault(stat, []).append(b[0])
 
+    # late and endgame part materials (bosses' drops and the like): a tip or coating at least as good as a typical
+    # metal's or alloy's of the same difficulty (within a quarter), so a hard drop is never a weak part
+    hard_parts = ("silentgear:tip", "silentgear:coating")
+    diff_file = os.path.join(HERE, "..", "src", "main", "resources", "assets", "silentcrossroads", "material_difficulty.json")
+    known = json.load(open(diff_file)) if os.path.exists(diff_file) else {}
+    peers = {}
+    for mid, mat in mats.items():
+        if mid in md.PARTS or "silentgear:main" not in mat["properties"] or mid not in known:
+            continue
+        for part in hard_parts:
+            for stat, v in mat["properties"].get(part, {}).items():
+                if isinstance(v, dict) and isinstance(v.get("value"), (int, float)) and v["value"] > 0:
+                    peers.setdefault((part, stat, v.get("operation")), []).append((known[mid]["d"], v["value"]))
+
+    def peer_floor(part, stat, op, d):
+        vals = sorted(v for pd, v in peers.get((part, stat, op), []) if abs(pd - d) <= 0.25)
+        if d <= 3.75 or len(vals) < 3:
+            return 0.0
+        n = len(vals)
+        return vals[n // 2] if n % 2 else (vals[n // 2 - 1] + vals[n // 2]) / 2
+
     def tidy_part(stat, op, v):
         if op in ("MULTIPLY_TOTAL", "MULTIPLY_BASE"):
             return round(v, 2)
@@ -516,6 +537,8 @@ def part_material_targets(rebaseline=False):
                 if not b or b[0] <= 0 or (part, stat, b[1]) not in population:
                     continue
                 target = tidy_part(stat, b[1], smooth_quantile(population[(part, stat, b[1])], pct))
+                if part in hard_parts:
+                    target = max(target, tidy_part(stat, b[1], peer_floor(part, stat, b[1], d)))
                 new = max(b[0], target)
                 if v["value"] != new:
                     v["value"] = float(new)
