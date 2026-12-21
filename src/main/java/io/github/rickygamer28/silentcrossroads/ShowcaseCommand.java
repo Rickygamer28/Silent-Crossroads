@@ -46,8 +46,8 @@ import java.util.TreeSet;
 public final class ShowcaseCommand {
     private ShowcaseCommand() {}
 
-    static final String TAG = "silentcrossroads_showcase";
-    static final List<String> NEW_ALLOYS = List.of("kinetic_brass", "arcanists_steel", "certus_electrum", "sylvan_zanite",
+    public static final String TAG = "silentcrossroads_showcase";
+    public static final List<String> NEW_ALLOYS = List.of("kinetic_brass", "arcanists_steel", "certus_electrum", "sylvan_zanite",
             "luminous_fluix", "skyleaf_steel", "runic_elementium", "terran_bulwark", "bastion_knightmetal", "radiant_nitro");
     private static final int MAX = 240, PER_ROW = 12;
     private static final List<EquipmentSlot> ARMOR_SLOTS = List.of(EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET);
