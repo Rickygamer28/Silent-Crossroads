@@ -18,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Each player can tune it in the client settings (the Mods list's config screen): the shading strength, and each part of it on or off."
+      "text": "Gear made from the $(l)very top tier$() of materials shimmers: a faint glint runs along its head every few seconds.$(br2)Each player can tune it in the client settings (the Mods list's config screen): the shading strength, the shimmer, and each part of it on or off."
     },
     {
       "type": "silentcrossroads:gear_preview",

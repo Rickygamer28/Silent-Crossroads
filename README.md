@@ -456,7 +456,7 @@ Silent Gear draws each part of a tool as one grey texture tinted with one flat c
 - Reverie's worn armor is shaded too: the GeckoLib sets (Monk, Ranger, Summoner, Traveler), its plain armor and mage robe, and the Soul Hunter and Malignant Stronghold sets (Malum's textures: their glowing trims keep Reverie's tint). Reverie's flat weapons and armor icons are shaded part by part, each layer matched to the part Reverie colours it with.
 - The Silent Gear: Shuriken add-on's shuriken is shaded blade by blade (each blade's own material, colours running out from the centre), in hand and thrown, and so are its blade parts.
 
-Client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen; changes apply at once): `gear_shading` (all of it), `shading_strength` (0 flat colours, 1 normal, up to 2 stronger), `shade_items`, `shade_worn_armor`, `shade_projectiles`, `shade_models`, and `vanilla_shapes`. The guide shows each alloy's gear as the game draws it, and has a Gear Shading entry.
+Client options (`config/silentcrossroads-client.toml`, or the Mods list's config screen; changes apply at once): `gear_shading` (all of it), `shading_strength` (0 flat colours, 1 normal, up to 2 stronger), `shade_items`, `shade_worn_armor`, `shade_projectiles`, `shade_models`, `vanilla_shapes`, and `top_tier_shimmer`: tools, bows, armor icons and curios whose head is made from a material of the very top tier (difficulty above 4.75) shimmer, a faint glint running along the head for about a second every 3.2 seconds, each item at its own time (`client/shading/TopTier.java`, `CrossroadsGearRenderer`). The guide shows each alloy's gear as the game draws it, and has a Gear Shading entry.
 
 ### Config
 

@@ -492,8 +492,10 @@ def entries():
             {"type": "patchouli:text", "text":
                 "It covers tools, bows, armor icons, curios, part items, worn armor and elytra, shields, arrows in "
                 "flight, the trident and the drill. Swords, pickaxes, axes, shovels and hoes take $(l)vanilla's "
-                "shapes$(); the other tools get stick-style handles.$(br2)Each player can tune it in the client "
-                "settings (the Mods list's config screen): the shading strength, and each part of it on or off."},
+                "shapes$(); the other tools get stick-style handles. Gear made from the $(l)very top tier$() of materials "
+                "shimmers: a faint glint runs along its head every few seconds.$(br2)Each player can tune it in the "
+                "client settings (the Mods list's config screen): the shading strength, the shimmer, and each part of "
+                "it on or off."},
             {"type": f"{NS}:gear_preview", "material": "silentgear:iron", "text": "Iron."},
             {"type": f"{NS}:gear_preview", "material": "silentgear:gold", "text": "Gold: amber shadows, bright highlights."},
             {"type": f"{NS}:gear_preview", "material": "silentgear:diamond", "text": "Diamond."},

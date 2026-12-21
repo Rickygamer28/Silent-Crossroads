@@ -36,6 +36,10 @@ public final class ClientConfig {
             .comment("With gear shading on, draw swords, pickaxes, axes, shovels and hoes in vanilla's shapes (read from",
                     "the game's own textures, so resource packs carry over). Off: Silent Gear's shapes.")
             .define("vanilla_shapes", true);
+    public static final ModConfigSpec.BooleanValue TOP_TIER_SHIMMER = BUILDER
+            .comment("Gear made from the very top tier of materials (difficulty above 4.75: Draconic Vibranium, Umbral",
+                    "Eclipse and the like) shimmers: a faint glint of light runs along its head every few seconds.")
+            .define("top_tier_shimmer", true);
 
     static {
         BUILDER.pop();
@@ -71,6 +75,10 @@ public final class ClientConfig {
 
     private static boolean get(ModConfigSpec.BooleanValue v) {
         return SPEC.isLoaded() ? v.get() : v.getDefault();
+    }
+
+    public static boolean shimmerOn() {
+        return itemsOn() && get(TOP_TIER_SHIMMER);
     }
 
     public static boolean vanillaShapes() {

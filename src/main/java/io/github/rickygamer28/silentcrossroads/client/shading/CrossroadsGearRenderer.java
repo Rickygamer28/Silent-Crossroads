@@ -76,7 +76,17 @@ public final class CrossroadsGearRenderer {
     private record Key(int[] bases, int[] alt, Object bands, boolean soft, int altFrom) {}
 
     /** One sprite to draw with one colour; expand: grow the pose a hair after it, as Silent Gear does per layer. */
-    private record Op(TextureAtlasSprite sprite, int colour, boolean expand) {}
+    /** A sprite to draw in a colour; glint: the band's place along a top-tier head (0 to 1) for the shimmer, else -1. */
+    private record Op(TextureAtlasSprite sprite, int colour, boolean expand, float glint) {
+        Op(TextureAtlasSprite sprite, int colour, boolean expand) {
+            this(sprite, colour, expand, -1f);
+        }
+    }
+
+    // the shimmer of top-tier gear (TopTier): every PERIOD milliseconds a glint runs along the head in SWEEP
+    // milliseconds, brightening the bands near it; each item starts at its own time
+    private static final long PERIOD = 3200, SWEEP = 900;
+    private static final float GLINT_WIDTH = 0.2f, GLINT_STRENGTH = 0.55f;
 
     /** The parts of Silent Gear's drawing this needs, from either of its renderers. */
     private interface Sg {
@@ -189,8 +199,14 @@ public final class CrossroadsGearRenderer {
         Function<ResourceLocation, TextureAtlasSprite> atlas = Minecraft.getInstance().getTextureAtlas(InventoryMenu.BLOCK_ATLAS);
         pose.pushPose();
         VertexConsumer vc = buffer.getBuffer(RenderType.cutout());
+        float glint = glintAt(stack);
         for (Op op : ops) {
-            draw(op.sprite, op.colour, vc, pose, light, overlay);
+            int colour = op.colour;
+            if (op.glint >= 0 && !Float.isNaN(glint)) {
+                float k = Math.max(0f, 1f - Math.abs(op.glint - glint) / GLINT_WIDTH) * GLINT_STRENGTH;
+                if (k > 0) colour = brighten(colour, k);
+            }
+            draw(op.sprite, colour, vc, pose, light, overlay);
             if (op.expand) sg.expand(ctx, pose);
         }
         sg.after(GearData.getConstruction(stack), vc, stack, atlas, pose, ctx, light, overlay);
@@ -268,7 +284,7 @@ public final class CrossroadsGearRenderer {
                     MaterialPalettes.Sample base = sample(colourFrom, type, pt);
                     if (head) {
                         MaterialPalettes.Sample tipS = tip != null ? sample(tip, type, PartTypes.TIP.get()) : null;
-                        addBands(ops, atlas, set, base, tipS, TIP_FROM, false);
+                        addBands(ops, atlas, set, base, tipS, TIP_FROM, false, TopTier.has(part));
                     } else {
                         // lower handle half: the grip; upper: the binding
                         addHandle(ops, atlas, set, base, grip != null ? sample(grip, type, PartTypes.GRIP.get()) : null,
@@ -296,7 +312,8 @@ public final class CrossroadsGearRenderer {
                     ops.add(new Op(atlas.apply(full), colour, true));
                     continue;
                 }
-                addBands(ops, atlas, set, sample(colourFrom, type, pt), null, Integer.MAX_VALUE, soft);
+                addBands(ops, atlas, set, sample(colourFrom, type, pt), null, Integer.MAX_VALUE, soft,
+                        pt == PartTypes.MAIN.get() && TopTier.has(part));
             }
         }
         return ops;
@@ -351,6 +368,11 @@ public final class CrossroadsGearRenderer {
 
     private static void addBands(List<Op> ops, Function<ResourceLocation, TextureAtlasSprite> atlas, GearBandSource.BandSet set,
                                  MaterialPalettes.Sample s, MaterialPalettes.Sample alt, int altFrom, boolean soft) {
+        addBands(ops, atlas, set, s, alt, altFrom, soft, false);
+    }
+
+    private static void addBands(List<Op> ops, Function<ResourceLocation, TextureAtlasSprite> atlas, GearBandSource.BandSet set,
+                                 MaterialPalettes.Sample s, MaterialPalettes.Sample alt, int altFrom, boolean soft, boolean glint) {
         int[] now = colours(s.now(), alt != null ? alt.now() : null, set, soft, altFrom);
         int[] next = s.f() > 0 || (alt != null && alt.f() > 0)
                 ? colours(s.next(), alt != null ? alt.next() : null, set, soft, altFrom) : now;
@@ -358,7 +380,8 @@ public final class CrossroadsGearRenderer {
         List<GearBandSource.BandRef> bands = set.bands();
         for (int i = 0; i < bands.size(); i++) {
             int c = f > 0 ? lerp(now[i], next[i], f) : now[i];
-            ops.add(new Op(atlas.apply(bands.get(i).sprite()), 0xFF000000 | c, i == bands.size() - 1));
+            ops.add(new Op(atlas.apply(bands.get(i).sprite()), 0xFF000000 | c, i == bands.size() - 1,
+                    glint ? (float) bands.get(i).t() : -1f));
         }
     }
 
@@ -395,6 +418,24 @@ public final class CrossroadsGearRenderer {
         if (COLOURS.size() > 20000) COLOURS.clear();
         COLOURS.put(key, c);
         return c;
+    }
+
+    /** Where the shimmer's glint is along this item's head now (0 to 1, a little past either end), or NaN between glints. */
+    private static float glintAt(ItemStack stack) {
+        if (!ClientConfig.shimmerOn()) return Float.NaN;
+        // each item its own start, so a full inventory doesn't flash all at once
+        long phase = Math.floorMod(net.minecraft.Util.getMillis() + (System.identityHashCode(GearData.getConstruction(stack)) & 0xFFFF) * 37L, PERIOD);
+        if (phase >= SWEEP) return Float.NaN;
+        return -0.25f + 1.5f * phase / SWEEP;
+    }
+
+    /** k of the way toward white, keeping a little of the colour. */
+    private static int brighten(int argb, float k) {
+        int r = argb >> 16 & 255, g = argb >> 8 & 255, b = argb & 255;
+        r += (int) ((250 - r) * k);
+        g += (int) ((250 - g) * k);
+        b += (int) ((246 - b) * k);
+        return argb & 0xFF000000 | Math.max(0, r) << 16 | Math.max(0, g) << 8 | Math.max(0, b);
     }
 
     private static int lerp(int a, int b, float f) {
