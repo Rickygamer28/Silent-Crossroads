@@ -49,6 +49,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "excessive_utilities"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "hellbound_obsidian"
     }
   ]
 }

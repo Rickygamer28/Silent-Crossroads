@@ -24,6 +24,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:thaumaturge,silentcrossroads_tinkerer",
+  "flag": "silentcrossroads_alloy_primordial_ichorium",
   "advancement": "silentcrossroads:alloys/primordial_ichorium"
 }

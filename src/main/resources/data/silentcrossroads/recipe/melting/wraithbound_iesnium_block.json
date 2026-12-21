@@ -20,6 +20,10 @@
     {
       "modid": "enderio",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "wraithbound_iesnium"
     }
   ],
   "result": [

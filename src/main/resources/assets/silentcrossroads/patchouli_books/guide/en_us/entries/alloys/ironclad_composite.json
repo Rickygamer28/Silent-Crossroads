@@ -20,6 +20,6 @@
       "text": "A full set of Ironclad Composite armor gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Overclock I:$() Haste I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:twilightforest,mod:justdirethings,mod:refinedstorage",
+  "flag": "silentcrossroads_alloy_ironclad_composite",
   "advancement": "silentcrossroads:alloys/ironclad_composite"
 }

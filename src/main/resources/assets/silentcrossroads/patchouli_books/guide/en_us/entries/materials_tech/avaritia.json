@@ -40,7 +40,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/infinity",
       "title": "Infinity",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9999 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Infinity Edge III, Mighty IV (head).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Crystal Matrix and Neutronium.$(br)$(metal)$(l)Full set:$() Starlit IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9999 durability.$(br)$(metal)$(l)Traits:$() Unbreakable I, Infinity Edge III, Mighty IV (head).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_infinity"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Crystal Matrix and Neutronium.$(br)$(metal)$(l)Full set:$() Starlit IV.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_infinity"
     },
     {
@@ -54,7 +59,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/neutronium",
       "title": "Neutronium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9500 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Crushing IV, Sturdy IV (head).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): made in a machine (takes time).$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 9500 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Crushing IV, Sturdy IV (head).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): made in a machine (takes time).",
+      "flag": "silentcrossroads_tag_c_ingots_neutronium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_c_ingots_neutronium"
     }
   ],

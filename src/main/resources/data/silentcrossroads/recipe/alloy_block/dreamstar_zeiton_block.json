@@ -17,6 +17,10 @@
     {
       "modid": "timevortex",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "dreamstar_zeiton"
     }
   ],
   "pattern": [

@@ -1131,6 +1131,10 @@ CONFIG_LANG = {
     C + "enable_linked_storage": "ME / RS link", C + "linked_storage_range": "Link range (0 = unlimited)",
     C + "enable_drops_to_inventory": "Ender Pocket", C + "enable_time_warp": "Time Warp",
     C + "time_warp_tick_multiplier": "Time Warp tick multiplier",
+    # startup options (StartupConfig.java): read when the game starts
+    C + "section.silentcrossroads.startup.toml": "Pack settings",
+    C + "section.silentcrossroads.startup.toml.title": "Silent Crossroads pack settings (restart to apply)",
+    C + "disabled_alloys": "Disabled alloys",
 }
 
 

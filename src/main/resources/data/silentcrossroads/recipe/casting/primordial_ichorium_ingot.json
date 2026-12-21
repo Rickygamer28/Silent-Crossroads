@@ -24,6 +24,10 @@
           "modid": "thaumaturgetinker"
         }
       ]
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "primordial_ichorium"
     }
   ],
   "type": "productivemetalworks:item_casting",

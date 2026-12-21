@@ -24,6 +24,6 @@
       "text": "A full set of Bountiful Insanite armor gives:$(br2)$(l)Warborn III:$() +15% damage dealt.$(br)$(l)Fortune IV:$() Luck IV.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:mysticalagradditions,mod:buddycards,mod:actuallyadditions",
+  "flag": "silentcrossroads_alloy_bountiful_insanite",
   "advancement": "silentcrossroads:alloys/bountiful_insanite"
 }

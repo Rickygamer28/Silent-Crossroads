@@ -11,6 +11,10 @@
     {
       "modid": "immersiveengineering",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "terran_bulwark"
     }
   ],
   "pools": [

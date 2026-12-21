@@ -66,6 +66,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "twilightforest"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "wyrmflame_draconium"
     }
   ]
 }

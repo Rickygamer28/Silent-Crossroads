@@ -15,6 +15,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "enderio"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "wraithbound_iesnium"
     }
   ],
   "type": "productivemetalworks:item_melting",

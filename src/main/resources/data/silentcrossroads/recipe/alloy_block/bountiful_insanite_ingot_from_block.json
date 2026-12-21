@@ -17,6 +17,10 @@
     {
       "modid": "actuallyadditions",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "bountiful_insanite"
     }
   ],
   "result": {

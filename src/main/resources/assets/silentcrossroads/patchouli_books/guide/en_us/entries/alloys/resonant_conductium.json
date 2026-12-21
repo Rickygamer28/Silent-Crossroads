@@ -20,6 +20,6 @@
       "text": "A full set of Resonant Conductium armor gives:$(br2)$(l)Charged IV:$() Speed II.$(br)$(l)Overclock II:$() Haste I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:powah,mod:enderio,mod:oritech,mod:ae2",
+  "flag": "silentcrossroads_alloy_resonant_conductium",
   "advancement": "silentcrossroads:alloys/resonant_conductium"
 }

@@ -42,6 +42,10 @@
         "modid": "productivemetalworks",
         "type": "neoforge:mod_loaded"
       }
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "infernal_dawnsteel"
     }
   ],
   "result": {

@@ -26,7 +26,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dwarf_star_alloy",
       "title": "Dwarf Star Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Radiation Shield III, Hard III, Heavy I (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Zeiton Steel and Artron Crystal.$(br)$(metal)$(l)Full set:$() Dense Matter II.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3154 durability.$(br)$(metal)$(l)Traits:$() Radiation Shield III, Hard III, Heavy I (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Zeiton Steel and Artron Crystal.",
+      "flag": "silentcrossroads_tag_c_ingots_dwarf_star_alloy"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Dense Matter II.",
       "flag": "silentcrossroads_tag_c_ingots_dwarf_star_alloy"
     },
     {

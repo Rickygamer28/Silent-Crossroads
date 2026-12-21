@@ -20,6 +20,6 @@
       "text": "A full set of Chrono Gold armor gives:$(br2)$(l)Chrono II:$() 8% chance to dodge a hit.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:timevortex,mod:justdirethings",
+  "flag": "silentcrossroads_alloy_chrono_gold",
   "advancement": "silentcrossroads:alloys/chrono_gold"
 }

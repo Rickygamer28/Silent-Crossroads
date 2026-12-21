@@ -66,6 +66,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "refinedstorage"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "ironclad_composite"
     }
   ]
 }

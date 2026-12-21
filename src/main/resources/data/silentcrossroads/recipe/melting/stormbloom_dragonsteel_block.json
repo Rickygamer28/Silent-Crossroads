@@ -20,6 +20,10 @@
     {
       "modid": "powah",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "stormbloom_dragonsteel"
     }
   ],
   "result": [

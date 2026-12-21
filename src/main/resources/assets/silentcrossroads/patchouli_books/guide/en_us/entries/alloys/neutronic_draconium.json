@@ -28,6 +28,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:avaritia,mod:draconicevolution,mod:projecte",
+  "flag": "silentcrossroads_alloy_neutronic_draconium",
   "advancement": "silentcrossroads:alloys/neutronic_draconium"
 }

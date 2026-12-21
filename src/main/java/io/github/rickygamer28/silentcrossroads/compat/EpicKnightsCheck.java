@@ -82,7 +82,7 @@ public final class EpicKnightsCheck {
             recipe(server, problems, "productivemetalworks:casting/magistuarmory/steel_ingot");
         }
         for (AlloyData.Entry alloy : AlloyData.ALLOYS) {
-            if (!alloy.mods().contains(EPIC_KNIGHTS) || !alloy.mods().stream().allMatch(SilentCrossroads::loaded)) continue;
+            if (!alloy.mods().contains(EPIC_KNIGHTS) || !io.github.rickygamer28.silentcrossroads.AlloyItems.on(alloy.id())) continue;
             String id = alloy.id();
             if (item(SilentCrossroads.MOD_ID + ":" + id + "_ingot") == Items.AIR) problems.add(id + " ingot isn't registered");
             if (item(SilentCrossroads.MOD_ID + ":" + id + "_block") == Items.AIR) problems.add(id + " block isn't registered");

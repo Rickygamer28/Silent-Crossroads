@@ -20,6 +20,6 @@
       "text": "A full set of Arc Chrome armor gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Storm I:$() 5% chance to strike attackers with lightning (8 s cooldown).$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:immersive_mechanical,mod:ae2",
+  "flag": "silentcrossroads_alloy_arc_chrome",
   "advancement": "silentcrossroads:alloys/arc_chrome"
 }

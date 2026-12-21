@@ -17,6 +17,10 @@
     {
       "modid": "oritech",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "collapsar_steel"
     }
   ],
   "result": {

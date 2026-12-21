@@ -24,6 +24,6 @@
       "text": "A full set of Voidcursed Metal armor gives:$(br2)$(l)Bloodthirst III:$() Your melee hits heal you for 9% of their damage.$(br)$(l)Void III:$() Attackers get Wither II for 3 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:cataclysm,mod:thaumaturge",
+  "flag": "silentcrossroads_alloy_voidcursed_metal",
   "advancement": "silentcrossroads:alloys/voidcursed_metal"
 }

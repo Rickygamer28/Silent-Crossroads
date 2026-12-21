@@ -20,6 +20,6 @@
       "text": "A full set of Quantum Iridite armor gives:$(br2)$(l)Overclock II:$() Haste I.$(br)$(l)Chrono II:$() 8% chance to dodge a hit.$(br)$(l)Charged II:$() Speed I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:alltheores,mod:timevortex,mod:oritech",
+  "flag": "silentcrossroads_alloy_quantum_iridite",
   "advancement": "silentcrossroads:alloys/quantum_iridite"
 }

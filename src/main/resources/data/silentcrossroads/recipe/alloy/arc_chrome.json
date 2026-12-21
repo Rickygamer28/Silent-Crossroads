@@ -32,6 +32,10 @@
         "modid": "productivemetalworks",
         "type": "neoforge:mod_loaded"
       }
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "arc_chrome"
     }
   ],
   "result": {

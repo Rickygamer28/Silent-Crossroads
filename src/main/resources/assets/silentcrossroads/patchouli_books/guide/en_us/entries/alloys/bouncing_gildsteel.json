@@ -24,6 +24,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:industrialforegoing,mod:projectexpansion,mod:malum",
+  "flag": "silentcrossroads_alloy_bouncing_gildsteel",
   "advancement": "silentcrossroads:alloys/bouncing_gildsteel"
 }

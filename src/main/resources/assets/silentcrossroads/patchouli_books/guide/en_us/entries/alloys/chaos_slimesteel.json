@@ -20,6 +20,6 @@
       "text": "A full set of Chaos Slimesteel armor gives:$(br2)$(l)Bounce II:$() Jump Boost I; 30% less fall damage.$(br)$(l)Chaos II:$() 20% chance to give attackers a random bad effect for 4 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:industrialforegoing,mod:randomium",
+  "flag": "silentcrossroads_alloy_chaos_slimesteel",
   "advancement": "silentcrossroads:alloys/chaos_slimesteel"
 }

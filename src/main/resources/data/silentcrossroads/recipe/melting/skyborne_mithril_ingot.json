@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "irons_spellbooks"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "skyborne_mithril"
     }
   ],
   "type": "productivemetalworks:item_melting",

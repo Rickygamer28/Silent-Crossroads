@@ -17,6 +17,10 @@
     {
       "modid": "eidolon_repraised",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "shadow_utherium"
     }
   ],
   "result": {

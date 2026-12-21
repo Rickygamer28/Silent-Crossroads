@@ -13,6 +13,10 @@
     {
       "modid": "pastel",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "moonsilver"
     }
   ],
   "result": {

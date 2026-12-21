@@ -20,6 +20,6 @@
       "text": "A full set of Luminous Fluix armor gives:$(br2)$(l)Starlit II:$() Night Vision and Luck I.$(br)$(l)Overclock II:$() Haste I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:mekanism,mod:ae2",
+  "flag": "silentcrossroads_alloy_luminous_fluix",
   "advancement": "silentcrossroads:alloys/luminous_fluix"
 }

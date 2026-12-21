@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "actuallyadditions"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "shadowquartz_copper"
     }
   ],
   "type": "productivemetalworks:item_melting",

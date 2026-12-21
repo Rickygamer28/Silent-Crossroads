@@ -17,6 +17,10 @@
     {
       "modid": "draconicevolution",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "draconic_vibranium"
     }
   ],
   "result": {

@@ -13,6 +13,10 @@
     {
       "modid": "irons_spellbooks",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "runeforged_mithril"
     }
   ],
   "pattern": [

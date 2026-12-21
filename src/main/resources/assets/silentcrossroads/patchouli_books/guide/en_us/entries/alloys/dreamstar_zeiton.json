@@ -20,6 +20,6 @@
       "text": "A full set of Dreamstar Zeiton armor gives:$(br2)$(l)Starlit III:$() Night Vision and Luck II.$(br)$(l)Chrono II:$() 8% chance to dodge a hit.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:astralsorcery,mod:voidinspire,mod:timevortex",
+  "flag": "silentcrossroads_alloy_dreamstar_zeiton",
   "advancement": "silentcrossroads:alloys/dreamstar_zeiton"
 }

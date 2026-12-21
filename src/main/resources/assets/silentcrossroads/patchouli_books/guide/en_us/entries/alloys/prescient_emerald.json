@@ -20,6 +20,6 @@
       "text": "A full set of Prescient Emerald armor gives:$(br2)$(l)Chrono III:$() 12% chance to dodge a hit.$(br)$(l)Fortune III:$() Luck III.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:enderio,mod:actuallyadditions",
+  "flag": "silentcrossroads_alloy_prescient_emerald",
   "advancement": "silentcrossroads:alloys/prescient_emerald"
 }

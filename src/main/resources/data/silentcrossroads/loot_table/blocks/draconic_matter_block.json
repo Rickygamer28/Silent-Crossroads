@@ -7,6 +7,10 @@
     {
       "modid": "projecte",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "draconic_matter"
     }
   ],
   "pools": [

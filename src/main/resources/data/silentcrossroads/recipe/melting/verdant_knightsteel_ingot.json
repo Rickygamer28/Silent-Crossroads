@@ -15,6 +15,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "botania"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "verdant_knightsteel"
     }
   ],
   "type": "productivemetalworks:item_melting",

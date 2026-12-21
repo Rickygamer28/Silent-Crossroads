@@ -13,6 +13,10 @@
     {
       "modid": "ae2",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "elven_fluix"
     }
   ],
   "pattern": [

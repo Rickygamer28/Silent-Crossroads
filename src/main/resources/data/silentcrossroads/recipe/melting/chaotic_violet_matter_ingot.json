@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "projectexpansion"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "chaotic_violet_matter"
     }
   ],
   "type": "productivemetalworks:item_melting",

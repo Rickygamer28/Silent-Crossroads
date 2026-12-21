@@ -55,6 +55,10 @@
         "modid": "productivemetalworks",
         "type": "neoforge:mod_loaded"
       }
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "ichorglass_matrix"
     }
   ],
   "result": {

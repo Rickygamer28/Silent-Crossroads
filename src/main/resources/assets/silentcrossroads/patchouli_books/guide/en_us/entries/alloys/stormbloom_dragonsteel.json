@@ -28,6 +28,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:iceandfire,mod:botania,mod:powah",
+  "flag": "silentcrossroads_alloy_stormbloom_dragonsteel",
   "advancement": "silentcrossroads:alloys/stormbloom_dragonsteel"
 }

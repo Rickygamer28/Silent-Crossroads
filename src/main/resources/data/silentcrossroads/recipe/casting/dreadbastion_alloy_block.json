@@ -25,6 +25,10 @@
     {
       "modid": "forbidden_arcanus",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "dreadbastion_alloy"
     }
   ],
   "result": {

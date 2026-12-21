@@ -17,6 +17,10 @@
     {
       "modid": "cataclysm",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "endbound_alloy"
     }
   ],
   "pattern": [

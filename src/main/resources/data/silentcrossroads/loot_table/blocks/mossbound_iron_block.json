@@ -11,6 +11,10 @@
     {
       "modid": "mysticalagriculture",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "mossbound_iron"
     }
   ],
   "pools": [

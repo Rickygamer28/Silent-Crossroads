@@ -7,6 +7,10 @@
     {
       "modid": "actuallyadditions",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "crimson_wyrmstone"
     }
   ],
   "pools": [

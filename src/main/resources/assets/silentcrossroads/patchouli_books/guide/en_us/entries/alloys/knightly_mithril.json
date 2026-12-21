@@ -20,6 +20,6 @@
       "text": "A full set of Knightly Mithril armor gives:$(br2)$(l)Bulwark II:$() 6% less damage from everything.$(br)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:twilightforest,mod:irons_spellbooks",
+  "flag": "silentcrossroads_alloy_knightly_mithril",
   "advancement": "silentcrossroads:alloys/knightly_mithril"
 }

@@ -15,6 +15,10 @@
     {
       "modid": "eidolon_repraised",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "netherveil_steel"
     }
   ],
   "pools": [

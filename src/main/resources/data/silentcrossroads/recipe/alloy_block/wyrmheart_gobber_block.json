@@ -13,6 +13,10 @@
     {
       "modid": "gobber2",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "wyrmheart_gobber"
     }
   ],
   "pattern": [

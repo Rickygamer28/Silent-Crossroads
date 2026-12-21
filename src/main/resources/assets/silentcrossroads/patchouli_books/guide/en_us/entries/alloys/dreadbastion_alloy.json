@@ -24,6 +24,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:malum,mod:enderio,mod:cataclysm,mod:forbidden_arcanus",
+  "flag": "silentcrossroads_alloy_dreadbastion_alloy",
   "advancement": "silentcrossroads:alloys/dreadbastion_alloy"
 }

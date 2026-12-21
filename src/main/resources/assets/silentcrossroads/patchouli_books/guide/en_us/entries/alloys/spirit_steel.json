@@ -20,6 +20,6 @@
       "text": "A full set of Spirit Steel armor gives:$(br2)$(l)Soulguard II:$() Once every 30 s, a hit on you is cut by 60%.$(br)$(l)Bulwark II:$() 6% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:malum,mod:enderio",
+  "flag": "silentcrossroads_alloy_spirit_steel",
   "advancement": "silentcrossroads:alloys/spirit_steel"
 }

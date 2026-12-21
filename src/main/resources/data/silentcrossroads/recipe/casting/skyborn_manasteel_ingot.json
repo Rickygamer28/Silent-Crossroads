@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "aether"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "skyborn_manasteel"
     }
   ],
   "type": "productivemetalworks:item_casting",

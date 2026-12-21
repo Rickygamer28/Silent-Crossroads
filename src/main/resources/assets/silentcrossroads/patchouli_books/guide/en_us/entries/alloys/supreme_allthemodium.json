@@ -24,6 +24,6 @@
       "text": "A full set of Supreme Allthemodium armor gives:$(br2)$(l)Bulwark IV:$() 12% less damage from everything.$(br)$(l)Warborn IV:$() +20% damage dealt.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:allthemodium,mod:mysticalagriculture",
+  "flag": "silentcrossroads_alloy_supreme_allthemodium",
   "advancement": "silentcrossroads:alloys/supreme_allthemodium"
 }

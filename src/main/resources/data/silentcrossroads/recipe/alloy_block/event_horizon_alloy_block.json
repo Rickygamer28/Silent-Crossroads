@@ -21,6 +21,10 @@
     {
       "modid": "avaritia",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "event_horizon_alloy"
     }
   ],
   "pattern": [

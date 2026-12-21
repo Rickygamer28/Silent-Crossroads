@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "twilightforest"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "elvenguard_steel"
     }
   ],
   "type": "productivemetalworks:item_casting",

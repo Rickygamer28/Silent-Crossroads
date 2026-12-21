@@ -7,6 +7,10 @@
     {
       "modid": "oritech",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "overcharged_allthemodium"
     }
   ],
   "pools": [

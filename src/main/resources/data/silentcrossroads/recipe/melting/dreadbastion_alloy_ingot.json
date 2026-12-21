@@ -19,6 +19,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "forbidden_arcanus"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "dreadbastion_alloy"
     }
   ],
   "type": "productivemetalworks:item_melting",

@@ -61,7 +61,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/soul_shard",
       "title": "Soul Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1816 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Weakening I, Cursed II (head); Mighty I (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): found in chests in the Overworld (somewhere dangerous).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1816 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Weakening I, Cursed II (head); Mighty I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_soul_shard"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): found in chests in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_c_gems_soul_shard"
     },
     {

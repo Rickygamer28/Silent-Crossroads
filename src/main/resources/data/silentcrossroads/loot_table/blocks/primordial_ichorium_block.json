@@ -20,6 +20,10 @@
           "modid": "thaumaturgetinker"
         }
       ]
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "primordial_ichorium"
     }
   ],
   "pools": [

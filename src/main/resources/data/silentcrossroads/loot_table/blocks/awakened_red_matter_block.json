@@ -7,6 +7,10 @@
     {
       "modid": "projecte",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "awakened_red_matter"
     }
   ],
   "pools": [

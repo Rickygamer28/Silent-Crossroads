@@ -24,6 +24,6 @@
       "text": "A full set of Frostforged Steel armor gives:$(br2)$(l)Frost III:$() Attackers get Slowness III for 3 s.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:iceandfire,mod:twilightforest",
+  "flag": "silentcrossroads_alloy_frostforged_steel",
   "advancement": "silentcrossroads:alloys/frostforged_steel"
 }

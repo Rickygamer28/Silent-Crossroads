@@ -13,6 +13,10 @@
     {
       "modid": "excessive_utilities",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "hellbound_obsidian"
     }
   ],
   "result": {

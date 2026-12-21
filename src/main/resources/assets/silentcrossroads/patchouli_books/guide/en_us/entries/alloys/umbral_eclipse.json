@@ -20,6 +20,6 @@
       "text": "A full set of Umbral Eclipse armor gives:$(br2)$(l)Nightstalker IV:$() +32% damage at night.$(br)$(l)Void III:$() Attackers get Wither II for 3 s.$(br)$(l)Ender III:$() 45% chance for projectiles to pass through you.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:justdirethings,mod:iceandfire,mod:voidinspire,mod:wyrmroost",
+  "flag": "silentcrossroads_alloy_umbral_eclipse",
   "advancement": "silentcrossroads:alloys/umbral_eclipse"
 }

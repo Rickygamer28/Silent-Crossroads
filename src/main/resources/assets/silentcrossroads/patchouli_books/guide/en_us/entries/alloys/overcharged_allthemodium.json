@@ -24,6 +24,6 @@
       "text": "A full set of Overcharged Allthemodium armor gives:$(br2)$(l)Bulwark IV:$() 12% less damage from everything.$(br)$(l)Charged IV:$() Speed II.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:allthemodium,mod:oritech",
+  "flag": "silentcrossroads_alloy_overcharged_allthemodium",
   "advancement": "silentcrossroads:alloys/overcharged_allthemodium"
 }

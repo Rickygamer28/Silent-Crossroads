@@ -24,6 +24,6 @@
       "text": "A full set of Stormcharged Steel armor gives:$(br2)$(l)Storm III:$() 15% chance to strike attackers with lightning (8 s cooldown).$(br)$(l)Charged III:$() Speed II.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:iceandfire,mod:powah",
+  "flag": "silentcrossroads_alloy_stormcharged_steel",
   "advancement": "silentcrossroads:alloys/stormcharged_steel"
 }

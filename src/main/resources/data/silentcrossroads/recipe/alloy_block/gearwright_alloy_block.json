@@ -17,6 +17,10 @@
     {
       "modid": "justdirethings",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "gearwright_alloy"
     }
   ],
   "pattern": [

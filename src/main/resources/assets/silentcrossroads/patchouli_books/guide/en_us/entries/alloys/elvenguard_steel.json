@@ -20,6 +20,6 @@
       "text": "A full set of Elvenguard Steel armor gives:$(br2)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:botania,mod:twilightforest",
+  "flag": "silentcrossroads_alloy_elvenguard_steel",
   "advancement": "silentcrossroads:alloys/elvenguard_steel"
 }

@@ -25,6 +25,10 @@
     {
       "modid": "projecte",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "chaosforged_allthemodium"
     }
   ],
   "result": {

@@ -20,6 +20,6 @@
       "text": "A full set of Mana Iridium armor gives:$(br2)$(l)Overclock II:$() Haste I.$(br)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:alltheores,mod:botania",
+  "flag": "silentcrossroads_alloy_mana_iridium",
   "advancement": "silentcrossroads:alloys/mana_iridium"
 }

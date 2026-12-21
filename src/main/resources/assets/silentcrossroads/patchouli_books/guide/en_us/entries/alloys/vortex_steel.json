@@ -20,6 +20,6 @@
       "text": "A full set of Vortex Steel armor gives:$(br2)$(l)Chrono II:$() 8% chance to dodge a hit.$(br)$(l)Dense Matter II:$() Reflects 20% of the damage you take back at the attacker.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:timevortex,mod:projectexpansion",
+  "flag": "silentcrossroads_alloy_vortex_steel",
   "advancement": "silentcrossroads:alloys/vortex_steel"
 }

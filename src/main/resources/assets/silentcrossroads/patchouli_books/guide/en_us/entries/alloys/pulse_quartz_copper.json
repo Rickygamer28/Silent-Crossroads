@@ -20,6 +20,6 @@
       "text": "A full set of Pulse Quartz Copper armor gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Charged I:$() Speed I.$(br)$(l)Chrono I:$() 4% chance to dodge a hit.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:refinedstorage,mod:enderio,mod:justdirethings",
+  "flag": "silentcrossroads_alloy_pulse_quartz_copper",
   "advancement": "silentcrossroads:alloys/pulse_quartz_copper"
 }

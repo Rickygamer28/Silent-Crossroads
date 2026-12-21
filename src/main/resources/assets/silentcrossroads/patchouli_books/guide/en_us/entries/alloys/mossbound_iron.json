@@ -24,6 +24,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:twilightforest,mod:botania,mod:mysticalagriculture",
+  "flag": "silentcrossroads_alloy_mossbound_iron",
   "advancement": "silentcrossroads:alloys/mossbound_iron"
 }

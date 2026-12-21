@@ -19,7 +19,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/fireproof_scalemail",
       "title": "Fireproof Scalemail",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating, Lining.$(br)$(metal)$(l)Traits:$() Fireproof I, Flame Ward I, Heat-Resistant III (coating).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Deadly Nadder Scales, Gronckle Scales, Hideous Zippleback Scales, Hobgobbler Scales, Monstrous Nightmare Scales, Night Fury Scales, Skrill Scales, Speed Stinger Scales, Terrible Terror Scales and Whispering Death Scales.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating, Lining.$(br)$(metal)$(l)Traits:$() Fireproof I, Flame Ward I, Heat-Resistant III (coating).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_fireproof_scalemail"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Deadly Nadder Scales, Gronckle Scales, Hideous Zippleback Scales, Hobgobbler Scales, Monstrous Nightmare Scales, Night Fury Scales, Skrill Scales, Speed Stinger Scales, Terrible Terror Scales and Whispering Death Scales.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_fireproof_scalemail"
     },
     {

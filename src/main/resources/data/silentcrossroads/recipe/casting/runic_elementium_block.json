@@ -17,6 +17,10 @@
     {
       "modid": "botania",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "runic_elementium"
     }
   ],
   "result": {

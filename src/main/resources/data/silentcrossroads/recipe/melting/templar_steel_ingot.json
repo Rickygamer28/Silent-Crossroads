@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "magistuarmory"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "templar_steel"
     }
   ],
   "type": "productivemetalworks:item_melting",

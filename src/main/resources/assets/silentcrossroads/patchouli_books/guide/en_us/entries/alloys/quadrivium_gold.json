@@ -20,6 +20,6 @@
       "text": "A full set of Quadrivium Gold armor gives:$(br2)$(l)Arcane III:$() 30% less magic damage.$(br)$(l)Fortune I:$() Luck I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:eidolon_repraised,mod:forbidden_arcanus,mod:thaumaturgetechcompats,mod:ars_nouveau",
+  "flag": "silentcrossroads_alloy_quadrivium_gold",
   "advancement": "silentcrossroads:alloys/quadrivium_gold"
 }

@@ -40,7 +40,12 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/red_geode",
       "title": "Red Geode",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1480 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant II, Magma Heart II (head); Mighty II, Ravager II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Nether.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1480 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant II, Magma Heart II (head); Mighty II, Ravager II (setting).",
+      "flag": "silentcrossroads_tag_c_gems_red_geode"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Nether.",
       "flag": "silentcrossroads_tag_c_gems_red_geode"
     }
   ],

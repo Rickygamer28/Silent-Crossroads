@@ -20,6 +20,6 @@
       "text": "A full set of Celestial Concord armor gives:$(br2)$(l)Starlit II:$() Night Vision and Luck I.$(br)$(l)Skyborne II:$() 50% less fall damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:astralsorcery,mod:justdirethings",
+  "flag": "silentcrossroads_alloy_celestial_concord",
   "advancement": "silentcrossroads:alloys/celestial_concord"
 }
