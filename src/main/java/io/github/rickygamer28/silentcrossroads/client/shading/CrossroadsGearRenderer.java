@@ -62,6 +62,16 @@ public final class CrossroadsGearRenderer {
     /** One array per paint colour (the colour cache keys on the array). */
     private static final Map<Integer, int[]> PAINT = new java.util.concurrent.ConcurrentHashMap<>();
     private static boolean failed;
+    /**
+     * What to draw, by the gear's construction data: Silent Gear keeps the same data object frame after frame while
+     * the stack's parts don't change, so the plan is made once (the type, draw pull, broken look and ranged drawing
+     * must match too: example gear of every type shares one empty construction).
+     */
+    private static final Map<GearConstructionData, Plan> PLANS = new java.util.IdentityHashMap<>();
+    /** The gallery run's timing turns this off to compare. */
+    public static boolean cachePlans = true;
+
+    private record Plan(GearType type, int pull, boolean broken, boolean ranged, @javax.annotation.Nullable List<Op> ops) {}
 
     private record Key(int[] bases, int[] alt, Object bands, boolean soft, int altFrom) {}
 
@@ -83,6 +93,7 @@ public final class CrossroadsGearRenderer {
     public static void clear() {
         QUADS.clear();
         COLOURS.clear();
+        PLANS.clear();
         failed = false;
     }
 
@@ -155,7 +166,20 @@ public final class CrossroadsGearRenderer {
         if (!(stack.getItem() instanceof GearItem item)) return false;
         List<Op> ops;
         try {
-            ops = plan(sg, stack, item.getGearType(), pull);
+            GearType type = item.getGearType();
+            GearConstructionData construction = GearData.getConstruction(stack);
+            boolean broken = GearHelper.isBroken(stack);
+            Plan cached = cachePlans ? PLANS.get(construction) : null;
+            if (cached != null && cached.type() == type && cached.pull() == pull && cached.broken() == broken
+                    && cached.ranged() == sg.ranged()) {
+                ops = cached.ops();
+            } else {
+                ops = plan(sg, stack, type, pull);
+                if (cachePlans) {
+                    if (PLANS.size() > 4096) PLANS.clear();
+                    PLANS.put(construction, new Plan(type, pull, broken, sg.ranged(), ops));
+                }
+            }
         } catch (Throwable t) {
             failed = true;
             SilentCrossroads.LOGGER.error("Silent Crossroads: gear shading failed, falling back to Silent Gear's drawing until the next resource reload", t);

@@ -72,7 +72,7 @@ public final class ShowcaseCommand {
 
     // ------------------------------------------------------------------------------------------ which materials
 
-    private static List<Material> alloys(List<String> ids) {
+    public static List<Material> alloys(List<String> ids) {
         List<Material> usable = GearCommand.usable();
         List<Material> out = new ArrayList<>();
         for (String id : ids) {
@@ -82,13 +82,21 @@ public final class ShowcaseCommand {
         return out;
     }
 
-    private static List<Material> byNamespace(String namespace) {
+    public static List<Material> byNamespace(String namespace) {
         List<Material> out = new ArrayList<>();
         for (Material m : GearCommand.usable()) {
             ResourceLocation key = SgRegistries.MATERIAL.getKey(m);
             if (key != null && key.getNamespace().equals(namespace)) out.add(m);
         }
         out.sort((a, b) -> String.valueOf(SgRegistries.MATERIAL.getKey(a)).compareTo(String.valueOf(SgRegistries.MATERIAL.getKey(b))));
+        return out;
+    }
+
+    /** The materials that make a chestplate (so a stand shows a full armor set of them). */
+    public static List<Material> withArmor(List<Material> materials) {
+        Optional<GearType> chest = GearCommand.find(ResourceLocation.withDefaultNamespace("chestplate"));
+        List<Material> out = new ArrayList<>();
+        for (Material m : materials) if (!make(chest, m).isEmpty()) out.add(m);
         return out;
     }
 
@@ -132,6 +140,11 @@ public final class ShowcaseCommand {
      * many stands went up and how many materials were skipped for making no sword, pickaxe or armor.
      */
     static int[] place(ServerLevel level, BlockPos from, Direction facing, List<Material> materials) {
+        return place(level, from, facing, materials, PER_ROW, 2.0);
+    }
+
+    /** As above, with this many stands to a row, this far apart (rows stay 3 blocks apart). */
+    public static int[] place(ServerLevel level, BlockPos from, Direction facing, List<Material> materials, int perRow, double spacing) {
         Optional<GearType> sword = GearCommand.find(ResourceLocation.withDefaultNamespace("sword"));
         Optional<GearType> pickaxe = GearCommand.find(ResourceLocation.withDefaultNamespace("pickaxe"));
         List<Optional<GearType>> armor = ARMOR_TYPES.stream().map(t -> GearCommand.find(ResourceLocation.withDefaultNamespace(t))).toList();
@@ -147,16 +160,19 @@ public final class ShowcaseCommand {
                 skipped++;
                 continue;
             }
-            int row = placed / PER_ROW, col = placed % PER_ROW;
-            BlockPos column = origin.relative(facing, row * 3).relative(right, col * 2 - (PER_ROW - 1));
+            int row = placed / perRow, col = placed % perRow;
+            double side = (col - (perRow - 1) / 2.0) * spacing;   // across the row, centred on from
+            BlockPos column = origin.relative(facing, row * 3).relative(right, (int) Math.floor(side + 0.5));
             BlockPos at = level.getHeightmapPos(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, column);
+            double x = origin.getX() + 0.5 + right.getStepX() * side + facing.getStepX() * row * 3;
+            double z = origin.getZ() + 0.5 + right.getStepZ() * side + facing.getStepZ() * row * 3;
             ArmorStand stand = EntityType.ARMOR_STAND.create(level);
             if (stand == null) break;
             CompoundTag flags = new CompoundTag();
             flags.putBoolean("ShowArms", true);
             flags.putBoolean("NoBasePlate", true);
             stand.load(flags);
-            stand.moveTo(at.getX() + 0.5, at.getY(), at.getZ() + 0.5, yaw, 0f);
+            stand.moveTo(x, at.getY(), z, yaw, 0f);
             stand.setYHeadRot(yaw);
             stand.setYBodyRot(yaw);
             stand.setNoGravity(true);

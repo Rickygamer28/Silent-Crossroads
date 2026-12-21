@@ -23,6 +23,7 @@ public class SilentCrossroads {
             container.registerConfig(net.neoforged.fml.config.ModConfig.Type.CLIENT, ClientConfig.SPEC);
             ConfigScreen.register(container);
             io.github.rickygamer28.silentcrossroads.client.GuideShots.register();
+            io.github.rickygamer28.silentcrossroads.client.GalleryShots.register();
         }
         modBus.addListener(CompatPacks::onAddPackFinders);
         io.github.rickygamer28.silentcrossroads.trait.SilentCrossroadsTraits.register(modBus);
