@@ -13,6 +13,10 @@
     {
       "modid": "botania",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "glacial_gaiasteel"
     }
   ],
   "result": {

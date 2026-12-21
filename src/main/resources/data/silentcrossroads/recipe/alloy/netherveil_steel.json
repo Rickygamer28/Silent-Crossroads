@@ -52,6 +52,10 @@
         "modid": "productivemetalworks",
         "type": "neoforge:mod_loaded"
       }
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "netherveil_steel"
     }
   ],
   "result": {

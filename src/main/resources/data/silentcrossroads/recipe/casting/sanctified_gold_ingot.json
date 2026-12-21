@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "forbidden_arcanus"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "sanctified_gold"
     }
   ],
   "type": "productivemetalworks:item_casting",

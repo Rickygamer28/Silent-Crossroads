@@ -20,6 +20,6 @@
       "text": "A full set of Terran Bulwark armor gives:$(br2)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br)$(l)Bulwark IV:$() 12% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:botania,mod:mekanism,mod:immersiveengineering",
+  "flag": "silentcrossroads_alloy_terran_bulwark",
   "advancement": "silentcrossroads:alloys/terran_bulwark"
 }

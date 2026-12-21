@@ -20,6 +20,6 @@
       "text": "A full set of Umbral Arcanite armor gives:$(br2)$(l)Nightstalker I:$() +8% damage at night.$(br)$(l)Arcane I:$() 10% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:evilcraft,mod:forbidden_arcanus",
+  "flag": "silentcrossroads_alloy_umbral_arcanite",
   "advancement": "silentcrossroads:alloys/umbral_arcanite"
 }

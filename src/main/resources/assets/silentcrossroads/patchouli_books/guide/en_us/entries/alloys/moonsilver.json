@@ -20,6 +20,6 @@
       "text": "A full set of Moonsilver armor gives:$(br2)$(l)Hallowed I:$() Regeneration I below half health; +5% damage to undead.$(br)$(l)Starlit I:$() Night Vision.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:voidinspire,mod:pastel",
+  "flag": "silentcrossroads_alloy_moonsilver",
   "advancement": "silentcrossroads:alloys/moonsilver"
 }

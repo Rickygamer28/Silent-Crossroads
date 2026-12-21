@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "alltheores"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "hearthfire_cinnabar"
     }
   ],
   "type": "productivemetalworks:item_melting",

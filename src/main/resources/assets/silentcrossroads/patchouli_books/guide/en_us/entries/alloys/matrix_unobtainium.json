@@ -24,6 +24,6 @@
       "text": "A full set of Matrix Unobtainium armor gives:$(br2)$(l)Warborn IV:$() +20% damage dealt.$(br)$(l)Dense Matter IV:$() Reflects 40% of the damage you take back at the attacker.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:avaritia,mod:allthemodium",
+  "flag": "silentcrossroads_alloy_matrix_unobtainium",
   "advancement": "silentcrossroads:alloys/matrix_unobtainium"
 }

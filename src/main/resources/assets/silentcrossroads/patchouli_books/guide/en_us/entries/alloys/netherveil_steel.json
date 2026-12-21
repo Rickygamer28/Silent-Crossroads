@@ -24,6 +24,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:malum,mod:thaumaturge,mod:occultism,mod:eidolon_repraised",
+  "flag": "silentcrossroads_alloy_netherveil_steel",
   "advancement": "silentcrossroads:alloys/netherveil_steel"
 }

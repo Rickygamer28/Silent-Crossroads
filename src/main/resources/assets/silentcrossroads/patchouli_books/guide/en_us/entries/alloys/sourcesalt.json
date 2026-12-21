@@ -20,6 +20,6 @@
       "text": "A full set of Sourcesalt armor gives:$(br2)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:ars_nouveau,mod:thaumaturgetechcompats",
+  "flag": "silentcrossroads_alloy_sourcesalt",
   "advancement": "silentcrossroads:alloys/sourcesalt"
 }

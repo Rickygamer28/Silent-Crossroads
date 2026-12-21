@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "magistuarmory"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "sherwood_steel"
     }
   ],
   "type": "productivemetalworks:item_casting",

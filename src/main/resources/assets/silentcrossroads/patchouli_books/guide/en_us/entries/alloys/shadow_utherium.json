@@ -20,6 +20,6 @@
       "text": "A full set of Shadow Utherium armor gives:$(br2)$(l)Nightstalker III:$() +24% damage at night.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:undergarden,mod:eidolon_repraised",
+  "flag": "silentcrossroads_alloy_shadow_utherium",
   "advancement": "silentcrossroads:alloys/shadow_utherium"
 }

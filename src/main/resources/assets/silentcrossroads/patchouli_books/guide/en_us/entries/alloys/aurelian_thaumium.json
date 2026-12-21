@@ -20,6 +20,6 @@
       "text": "A full set of Aurelian Thaumium armor gives:$(br2)$(l)Arcane III:$() 30% less magic damage.$(br)$(l)Fortune II:$() Luck II.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:thaumaturge,mod:thaumadditions,mod:forbidden_arcanus",
+  "flag": "silentcrossroads_alloy_aurelian_thaumium",
   "advancement": "silentcrossroads:alloys/aurelian_thaumium"
 }

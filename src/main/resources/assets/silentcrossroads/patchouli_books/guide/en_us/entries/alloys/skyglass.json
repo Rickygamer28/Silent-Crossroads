@@ -20,6 +20,6 @@
       "text": "A full set of Skyglass armor gives:$(br2)$(l)Starlit II:$() Night Vision and Luck I.$(br)$(l)Skyborne I:$() 25% less fall damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:astralsorcery,mod:pastel,mod:aether",
+  "flag": "silentcrossroads_alloy_skyglass",
   "advancement": "silentcrossroads:alloys/skyglass"
 }

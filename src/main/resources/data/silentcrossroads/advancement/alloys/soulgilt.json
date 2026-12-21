@@ -49,6 +49,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "occultism"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "soulgilt"
     }
   ]
 }

@@ -7,6 +7,10 @@
     {
       "modid": "buddycards",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "imperial_perfection"
     }
   ],
   "pools": [

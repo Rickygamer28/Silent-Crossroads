@@ -19,6 +19,8 @@ public class SilentCrossroads {
 
     public SilentCrossroads(IEventBus modBus, ModContainer container) {
         container.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, Config.SPEC);
+        // read right away, before AlloyItems registers the alloys it may leave out
+        container.registerConfig(net.neoforged.fml.config.ModConfig.Type.STARTUP, StartupConfig.SPEC);
         if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) {
             container.registerConfig(net.neoforged.fml.config.ModConfig.Type.CLIENT, ClientConfig.SPEC);
             ConfigScreen.register(container);
@@ -29,6 +31,7 @@ public class SilentCrossroads {
         io.github.rickygamer28.silentcrossroads.trait.SilentCrossroadsTraits.register(modBus);
         io.github.rickygamer28.silentcrossroads.trait.ModComponents.register(modBus);
         AlloyItems.register(modBus);
+        AlloyCondition.register(modBus);
         GearForgeAlloyRecipe.register(modBus);
         io.github.rickygamer28.silentcrossroads.drill.DrillSetup.register(modBus);
         CrossroadsTab.register(modBus);
@@ -43,6 +46,7 @@ public class SilentCrossroads {
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ProgressCheck::onServerStarted);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(GearCommand::register);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ShowcaseCommand::register);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ExportCommand::register);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.compat.EpicKnightsCheck::onServerStarted);
         // trait effects are rebuilt on every data reload: drop the cached trait indexes then
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.TagsUpdatedEvent e) ->

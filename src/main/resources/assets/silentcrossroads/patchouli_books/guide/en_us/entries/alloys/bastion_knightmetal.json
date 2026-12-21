@@ -20,6 +20,6 @@
       "text": "A full set of Bastion Knightmetal armor gives:$(br2)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:twilightforest,mod:mekanism",
+  "flag": "silentcrossroads_alloy_bastion_knightmetal",
   "advancement": "silentcrossroads:alloys/bastion_knightmetal"
 }

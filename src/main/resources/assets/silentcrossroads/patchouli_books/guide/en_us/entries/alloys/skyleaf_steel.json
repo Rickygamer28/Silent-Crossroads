@@ -20,6 +20,6 @@
       "text": "A full set of Skyleaf Steel armor gives:$(br2)$(l)Verdant II:$() Each piece repairs 1 durability every 6 s.$(br)$(l)Skyborne II:$() 50% less fall damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:twilightforest,mod:aether",
+  "flag": "silentcrossroads_alloy_skyleaf_steel",
   "advancement": "silentcrossroads:alloys/skyleaf_steel"
 }

@@ -20,6 +20,10 @@
     {
       "modid": "iceandfire",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "phantom_voidmetal"
     }
   ],
   "result": [

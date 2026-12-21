@@ -66,6 +66,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "draconicevolution"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "sovereign_alloy"
     }
   ]
 }

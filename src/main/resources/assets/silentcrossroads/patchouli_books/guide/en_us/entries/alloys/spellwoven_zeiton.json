@@ -20,6 +20,6 @@
       "text": "A full set of Spellwoven Zeiton armor gives:$(br2)$(l)Arcane IV:$() 40% less magic damage.$(br)$(l)Chrono II:$() 8% chance to dodge a hit.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:irons_spellbooks,mod:timevortex,mod:thaumadditions,mod:ars_nouveau",
+  "flag": "silentcrossroads_alloy_spellwoven_zeiton",
   "advancement": "silentcrossroads:alloys/spellwoven_zeiton"
 }

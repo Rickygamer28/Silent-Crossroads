@@ -17,6 +17,10 @@
     {
       "modid": "immersive_mechanical",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "cinderforged_steel"
     }
   ],
   "result": {

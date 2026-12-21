@@ -173,7 +173,9 @@ def alloy_entries():
         halves, _ = bonuses.set_for(a)
         set_lines = "$(br)".join(
             f"$(l){bonuses.HALVES[h][0]} {bonuses.ROMAN[lvl]}:$() {bonuses.HALVES[h][1](lvl)[1]}." for h, lvl in halves)
-        out[f"alloys/{a.id}"] = (a.name, f"{NS}:{a.id}_ingot", mod_flag(a.mods), [
+        # shown when the alloy is in the game: its mods installed and not left out by the startup config
+        # (compat/PatchouliFlags.java sets the flag)
+        out[f"alloys/{a.id}"] = (a.name, f"{NS}:{a.id}_ingot", f"{NS}_alloy_{a.id}", [
             {"type": "patchouli:spotlight", "item": f"{NS}:{a.id}_ingot", "text":
                 f"Made from {listed(metals)}, plus {catalyst} in the crafting grid, or mixed in the Gear Forge."
                 f"$(br2){TIER_NAMES[min(5, int(main['harvest_tier']['level_hint']))]} tier: "

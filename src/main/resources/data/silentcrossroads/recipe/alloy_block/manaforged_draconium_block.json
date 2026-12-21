@@ -13,6 +13,10 @@
     {
       "modid": "draconicevolution",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "manaforged_draconium"
     }
   ],
   "pattern": [

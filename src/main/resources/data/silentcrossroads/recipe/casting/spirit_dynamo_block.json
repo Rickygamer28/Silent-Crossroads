@@ -17,6 +17,10 @@
     {
       "modid": "powah",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "spirit_dynamo"
     }
   ],
   "result": {

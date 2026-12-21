@@ -20,6 +20,6 @@
       "text": "A full set of Skyborn Manasteel armor gives:$(br2)$(l)Verdant I:$() Each piece repairs 1 durability every 7 s.$(br)$(l)Skyborne I:$() 25% less fall damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:botania,mod:aether",
+  "flag": "silentcrossroads_alloy_skyborn_manasteel",
   "advancement": "silentcrossroads:alloys/skyborn_manasteel"
 }

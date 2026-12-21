@@ -15,6 +15,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "actuallyadditions"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "grimsteel"
     }
   ],
   "type": "productivemetalworks:item_casting",

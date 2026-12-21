@@ -17,6 +17,10 @@
     {
       "modid": "randomium",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "chaos_slimesteel"
     }
   ],
   "result": {

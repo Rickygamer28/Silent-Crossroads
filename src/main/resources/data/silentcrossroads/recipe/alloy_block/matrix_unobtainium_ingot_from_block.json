@@ -13,6 +13,10 @@
     {
       "modid": "allthemodium",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "matrix_unobtainium"
     }
   ],
   "result": {

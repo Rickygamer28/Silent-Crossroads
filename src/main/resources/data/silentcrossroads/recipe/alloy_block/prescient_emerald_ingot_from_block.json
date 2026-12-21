@@ -13,6 +13,10 @@
     {
       "modid": "actuallyadditions",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "prescient_emerald"
     }
   ],
   "result": {

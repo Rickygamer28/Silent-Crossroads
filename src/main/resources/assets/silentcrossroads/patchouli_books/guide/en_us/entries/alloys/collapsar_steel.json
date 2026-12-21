@@ -20,6 +20,6 @@
       "text": "A full set of Collapsar Steel armor gives:$(br2)$(l)Dense Matter III:$() Reflects 30% of the damage you take back at the attacker.$(br)$(l)Bulwark III:$() 9% less damage from everything.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:timevortex,mod:oritech",
+  "flag": "silentcrossroads_alloy_collapsar_steel",
   "advancement": "silentcrossroads:alloys/collapsar_steel"
 }

@@ -13,6 +13,10 @@
     {
       "modid": "aether",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "skyleaf_steel"
     }
   ],
   "result": {

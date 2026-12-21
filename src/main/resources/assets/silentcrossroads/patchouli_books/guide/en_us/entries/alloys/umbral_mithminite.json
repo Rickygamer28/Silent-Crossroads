@@ -20,6 +20,6 @@
       "text": "A full set of Umbral Mithminite armor gives:$(br2)$(l)Void III:$() Attackers get Wither II for 3 s.$(br)$(l)Arcane III:$() 30% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:forbidden_arcanus,mod:thaumadditions",
+  "flag": "silentcrossroads_alloy_umbral_mithminite",
   "advancement": "silentcrossroads:alloys/umbral_mithminite"
 }

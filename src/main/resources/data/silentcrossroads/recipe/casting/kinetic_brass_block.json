@@ -17,6 +17,10 @@
     {
       "modid": "mekanism",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "kinetic_brass"
     }
   ],
   "result": {

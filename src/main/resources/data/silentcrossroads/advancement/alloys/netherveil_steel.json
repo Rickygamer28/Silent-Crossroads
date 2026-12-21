@@ -83,6 +83,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "eidolon_repraised"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "netherveil_steel"
     }
   ]
 }

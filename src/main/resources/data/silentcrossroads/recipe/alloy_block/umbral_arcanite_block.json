@@ -13,6 +13,10 @@
     {
       "modid": "forbidden_arcanus",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "umbral_arcanite"
     }
   ],
   "pattern": [

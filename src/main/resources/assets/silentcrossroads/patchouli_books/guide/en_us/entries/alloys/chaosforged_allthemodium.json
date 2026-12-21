@@ -28,6 +28,6 @@
       "text": "$(l)Dragonhide IV:$() 60% less fire and explosion damage.$(br)$(l)Dense Matter IV:$() Reflects 40% of the damage you take back at the attacker.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:allthemodium,mod:draconicadditions,mod:draconicevolution,mod:projecte",
+  "flag": "silentcrossroads_alloy_chaosforged_allthemodium",
   "advancement": "silentcrossroads:alloys/chaosforged_allthemodium"
 }

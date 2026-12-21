@@ -20,6 +20,6 @@
       "text": "A full set of Imperial Perfection armor gives:$(br2)$(l)Warborn III:$() +15% damage dealt.$(br)$(l)Fortune III:$() Luck III.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:mysticalagriculture,mod:buddycards",
+  "flag": "silentcrossroads_alloy_imperial_perfection",
   "advancement": "silentcrossroads:alloys/imperial_perfection"
 }

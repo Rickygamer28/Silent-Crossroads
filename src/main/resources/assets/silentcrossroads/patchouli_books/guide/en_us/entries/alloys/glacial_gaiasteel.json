@@ -20,6 +20,6 @@
       "text": "A full set of Glacial Gaiasteel armor gives:$(br2)$(l)Frost III:$() Attackers get Slowness III for 3 s.$(br)$(l)Verdant III:$() Each piece repairs 1 durability every 5 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:iceandfire,mod:botania",
+  "flag": "silentcrossroads_alloy_glacial_gaiasteel",
   "advancement": "silentcrossroads:alloys/glacial_gaiasteel"
 }

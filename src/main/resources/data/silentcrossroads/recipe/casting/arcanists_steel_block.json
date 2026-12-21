@@ -17,6 +17,10 @@
     {
       "modid": "ars_nouveau",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "arcanists_steel"
     }
   ],
   "result": {

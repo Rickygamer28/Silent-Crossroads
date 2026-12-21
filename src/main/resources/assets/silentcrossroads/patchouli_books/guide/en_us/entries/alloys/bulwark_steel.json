@@ -20,6 +20,6 @@
       "text": "A full set of Bulwark Steel armor gives:$(br2)$(l)Bulwark I:$() 3% less damage from everything.$(br)$(l)Overclock II:$() Haste I.$(br)$(l)Charged I:$() Speed I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:twilightforest,mod:immersive_mechanical,mod:powah,mod:ae2",
+  "flag": "silentcrossroads_alloy_bulwark_steel",
   "advancement": "silentcrossroads:alloys/bulwark_steel"
 }

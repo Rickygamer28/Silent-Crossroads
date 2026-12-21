@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "astralsorcery"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "eclipsed_starmetal"
     }
   ],
   "type": "productivemetalworks:item_casting",

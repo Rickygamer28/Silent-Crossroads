@@ -16,6 +16,10 @@
     {
       "modid": "iceandfire",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "nitroflame_dragonsteel"
     }
   ],
   "result": [

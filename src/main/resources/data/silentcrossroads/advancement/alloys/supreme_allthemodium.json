@@ -49,6 +49,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "mysticalagriculture"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "supreme_allthemodium"
     }
   ]
 }

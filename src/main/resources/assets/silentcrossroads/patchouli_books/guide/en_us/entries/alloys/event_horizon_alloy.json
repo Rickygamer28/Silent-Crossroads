@@ -28,6 +28,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:oritech,mod:excessive_utilities,mod:timevortex,mod:avaritia",
+  "flag": "silentcrossroads_alloy_event_horizon_alloy",
   "advancement": "silentcrossroads:alloys/event_horizon_alloy"
 }

@@ -13,6 +13,10 @@
     {
       "modid": "projectexpansion",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "chaotic_violet_matter"
     }
   ],
   "result": {

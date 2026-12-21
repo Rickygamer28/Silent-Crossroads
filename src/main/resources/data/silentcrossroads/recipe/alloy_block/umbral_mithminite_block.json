@@ -13,6 +13,10 @@
     {
       "modid": "thaumadditions",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "umbral_mithminite"
     }
   ],
   "pattern": [

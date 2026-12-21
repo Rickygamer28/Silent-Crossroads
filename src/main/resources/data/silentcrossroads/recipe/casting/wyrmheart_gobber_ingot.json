@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "gobber2"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "wyrmheart_gobber"
     }
   ],
   "type": "productivemetalworks:item_casting",

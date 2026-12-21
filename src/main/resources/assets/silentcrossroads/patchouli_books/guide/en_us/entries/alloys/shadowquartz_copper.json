@@ -20,6 +20,6 @@
       "text": "A full set of Shadowquartz Copper armor gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Nightstalker I:$() +8% damage at night.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:refinedstorage,mod:actuallyadditions",
+  "flag": "silentcrossroads_alloy_shadowquartz_copper",
   "advancement": "silentcrossroads:alloys/shadowquartz_copper"
 }

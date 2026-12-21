@@ -17,6 +17,10 @@
     {
       "modid": "astralsorcery",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "starborn_vibranium"
     }
   ],
   "result": {

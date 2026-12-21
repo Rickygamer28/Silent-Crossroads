@@ -20,6 +20,6 @@
       "text": "A full set of Wyrmflame Draconium armor gives:$(br2)$(l)Dragonhide III:$() 45% less fire and explosion damage.$(br)$(l)Ember IV:$() Attackers burn for 6 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:draconicevolution,mod:irons_spellbooks,mod:twilightforest",
+  "flag": "silentcrossroads_alloy_wyrmflame_draconium",
   "advancement": "silentcrossroads:alloys/wyrmflame_draconium"
 }

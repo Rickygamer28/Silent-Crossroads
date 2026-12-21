@@ -19,6 +19,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "ae2"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "resonant_conductium"
     }
   ],
   "type": "productivemetalworks:item_melting",

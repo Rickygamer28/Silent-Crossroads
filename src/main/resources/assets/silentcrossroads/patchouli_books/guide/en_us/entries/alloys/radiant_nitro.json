@@ -20,6 +20,6 @@
       "text": "A full set of Radiant Nitro armor gives:$(br2)$(l)Storm III:$() 15% chance to strike attackers with lightning (8 s cooldown).$(br)$(l)Starlit III:$() Night Vision and Luck II.$(br)$(l)Charged III:$() Speed II.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:powah,mod:mekanism,mod:immersiveengineering",
+  "flag": "silentcrossroads_alloy_radiant_nitro",
   "advancement": "silentcrossroads:alloys/radiant_nitro"
 }

@@ -20,6 +20,6 @@
       "text": "A full set of Wyrmheart Gobber armor gives:$(br2)$(l)Ender III:$() 45% chance for projectiles to pass through you.$(br)$(l)Ember III:$() Attackers burn for 5 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:wyrmroost,mod:gobber2",
+  "flag": "silentcrossroads_alloy_wyrmheart_gobber",
   "advancement": "silentcrossroads:alloys/wyrmheart_gobber"
 }

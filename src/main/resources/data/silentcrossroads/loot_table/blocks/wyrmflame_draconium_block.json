@@ -11,6 +11,10 @@
     {
       "modid": "twilightforest",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "wyrmflame_draconium"
     }
   ],
   "pools": [

@@ -7,6 +7,10 @@
     {
       "modid": "astralsorcery",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "fortune_crystal"
     }
   ],
   "pools": [

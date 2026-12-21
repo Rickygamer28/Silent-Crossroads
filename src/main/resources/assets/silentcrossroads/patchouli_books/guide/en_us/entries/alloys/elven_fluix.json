@@ -20,6 +20,6 @@
       "text": "A full set of Elven Fluix armor gives:$(br2)$(l)Hallowed II:$() Regeneration I below half health; +10% damage to undead.$(br)$(l)Overclock II:$() Haste I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:botania,mod:ae2",
+  "flag": "silentcrossroads_alloy_elven_fluix",
   "advancement": "silentcrossroads:alloys/elven_fluix"
 }

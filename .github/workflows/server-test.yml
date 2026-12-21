@@ -87,7 +87,8 @@ jobs:
           fi
           if [ "${{ matrix.setup }}" = "with-tech" ]; then
             # the most used tech mods: Kinetic Brass (Create + Mekanism), Certus Electrum (AE2 + Immersive
-            # Engineering), Luminous Fluix (Mekanism + AE2) and Quartzsteel (Create + AE2) register, melt and cast
+            # Engineering) and Luminous Fluix (Mekanism + AE2) register, melt and cast; Quartzsteel (Create + AE2) is
+            # left out by the startup config (disabled_alloys, set below)
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
             get silent-gear-metalworks 1199188 "$(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
             modrinth create "6.0"
@@ -157,12 +158,17 @@ jobs:
           echo '{"pack": {"pack_format": 48, "description": "Silent Crossroads test: a datapack Gear Forge alloy"}}' > world/datapacks/sc_test/pack.mcmeta
           echo '{"type": "silentcrossroads:gear_forge_alloy", "inputs": ["c:molten_copper", "c:molten_iron"], "output": "minecraft:lava", "ingot": "minecraft:copper_ingot"}' > world/datapacks/sc_test/data/sc_test/recipe/test_alloy.json
           printf "\n-Dsilentcrossroads.selftest=true\n" >> user_jvm_args.txt   # on its own line, not after a comment
+          # the tech setup leaves Quartzsteel out with the startup config: its data must switch off without errors
+          if [ "${{ matrix.setup }}" = "with-tech" ]; then
+            mkdir -p config
+            printf 'disabled_alloys = ["quartzsteel"]\n' > config/silentcrossroads-startup.toml
+          fi
           # the test pack run loads about 80 mods: more memory and time
           WAIT=900
           if [ "${{ matrix.setup }}" = "with-test-pack" ]; then printf "\n-Xmx8G\n" >> user_jvm_args.txt; WAIT=2400; fi
           printf "online-mode=false\nlevel-type=minecraft\\:flat\nspawn-protection=0\n" > server.properties
           # "stop" is queued on the console and runs as soon as the server is up
-          (sleep 5; echo "silentcrossroads check_casting"; sleep 3; echo stop) | timeout $WAIT ./run.sh nogui > console.log 2>&1 || true
+          (sleep 5; echo "silentcrossroads check_casting"; sleep 3; echo "silentcrossroads export materials"; echo "silentcrossroads export materials alloys"; sleep 3; echo stop) | timeout $WAIT ./run.sh nogui > console.log 2>&1 || true
           grep -q "Done (" logs/latest.log && echo "SERVER STARTED" || (echo "SERVER DID NOT START"; tail -120 console.log)
           grep -hE "Silent Crossroads|silentcrossroads" logs/latest.log | grep -vE "/DEBUG|Decoding|Found new data pack" | head -40 || true
           echo "----- casting check"; sed -n '/Crossroads alloys cast/,$p' logs/latest.log | grep -v "Saving chunks" | head -80
@@ -212,7 +218,7 @@ jobs:
                   print(l[:300])
           ek_ok = "${{ matrix.setup }}" != "with-epic-knights" or any("[epic knights check] passed" in l for l in log)
           # with mod sets that make alloys, those alloys must register and every one must cast (CastingCheck)
-          need = {"with-tech": 4, "with-magic": 6, "with-adventure": 8, "with-test-pack": 108}.get("${{ matrix.setup }}", 0)
+          need = {"with-tech": 3, "with-magic": 6, "with-adventure": 8, "with-test-pack": 108}.get("${{ matrix.setup }}", 0)
           tech_ok = True
           if need:
               reg = [l for l in log if "alloys have all their mods installed" in l]
@@ -226,11 +232,33 @@ jobs:
               tech_ok = bool(m) and int(m.group(1)) == int(m.group(2)) >= need
               print(f"Alloys cast (at least {need}): {tech_ok}")
           print(f"Epic Knights check passed: {ek_ok}")
+          # the startup config: the tech setup leaves Quartzsteel out
+          off_ok = True
+          if "${{ matrix.setup }}" == "with-tech":
+              off_ok = any("1 alloys left out by disabled_alloys" in l for l in log)
+              print(f"Quartzsteel left out by the startup config: {off_ok}")
+          # /silentcrossroads export materials: a spreadsheet with a header and a row per material
+          export_ok = True
+          import csv, os
+          for scope in ("usable", "alloys"):
+              path = f"silentcrossroads/export/materials-{scope}.csv"
+              if not os.path.exists(path):
+                  print(f"no {path}"); export_ok = False; continue
+              rows = list(csv.DictReader(open(path, encoding="utf-8-sig")))
+              print(f"{path}: {len(rows)} materials; first: {rows[0] if rows else None}")
+              if scope == "alloys":
+                  export_ok &= len(rows) == 108
+                  ingame = {r["id"]: r["in game"] for r in rows}
+                  if "${{ matrix.setup }}" == "with-tech":
+                      export_ok &= ingame.get("silentcrossroads:quartzsteel") == "no" and ingame.get("silentcrossroads:kinetic_brass") == "yes"
+              else:
+                  export_ok &= len(rows) > 0 and all(r["durability"] != "" for r in rows[:20])
+          print(f"Export written: {export_ok}")
           # any problem the casting check lists (CastingCheck) fails the run
           cast_problems = [l for l in log if "[casting check]" in l and "casting problems:" in l]
           casting_ok = not cast_problems
           print(f"Casting check without problems: {casting_ok}")
-          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok or not progress_ok or not tech_ok or not casting_ok:
+          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok or not progress_ok or not tech_ok or not casting_ok or not off_ok or not export_ok:
               sys.exit(1)
           EOF
 

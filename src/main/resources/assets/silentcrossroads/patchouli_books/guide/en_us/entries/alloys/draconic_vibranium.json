@@ -24,6 +24,6 @@
       "text": "A full set of Draconic Vibranium armor gives:$(br2)$(l)Warborn IV:$() +20% damage dealt.$(br)$(l)Dragonhide IV:$() 60% less fire and explosion damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:allthemodium,mod:draconicevolution",
+  "flag": "silentcrossroads_alloy_draconic_vibranium",
   "advancement": "silentcrossroads:alloys/draconic_vibranium"
 }

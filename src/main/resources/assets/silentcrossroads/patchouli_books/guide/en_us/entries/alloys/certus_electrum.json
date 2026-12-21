@@ -20,6 +20,6 @@
       "text": "A full set of Certus Electrum armor gives:$(br2)$(l)Overclock I:$() Haste I.$(br)$(l)Charged I:$() Speed I.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:ae2,mod:immersiveengineering",
+  "flag": "silentcrossroads_alloy_certus_electrum",
   "advancement": "silentcrossroads:alloys/certus_electrum"
 }

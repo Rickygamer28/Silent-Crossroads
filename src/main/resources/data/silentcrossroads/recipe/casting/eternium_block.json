@@ -21,6 +21,10 @@
     {
       "modid": "mysticalagriculture",
       "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "eternium"
     }
   ],
   "result": {

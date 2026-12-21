@@ -22,6 +22,7 @@ import java.util.List;
  * <ul>
  * <li>silentcrossroads_tinkerer: materials that several mods ship under different mod ids (tools/mod_aliases.py):
  * Patchouli's flags can't put an OR inside an AND, so the pair gets one flag.</li>
+ * <li>silentcrossroads_alloy_&lt;id&gt;: whether that Crossroads alloy is in the game (AlloyItems.on), for its page.</li>
  * <li>silentcrossroads_tag_&lt;namespace&gt;_&lt;path&gt;: whether an item tag a guide page shows has any item in this
  * game, so each Materials by Mod page only shows when its material can be made. A page that names a missing item
  * would stop the whole book loading; pages show tags instead and hide when the tag is empty. The tags are listed in
@@ -36,6 +37,10 @@ public final class PatchouliFlags {
     public static void set() {
         // Ichorium, Ichor and the rest: Thaumaturge Tinkerer, Thaumaturgic Tinkerer or Thaumaturge Tinkers
         PatchouliAPI.get().setConfigFlag("silentcrossroads_tinkerer", SilentCrossroads.loaded("thaumaturge_tinkerer|thaumaturgictinkerer|thaumaturgetinker"));
+        // each alloy's page: shown when the alloy is in the game (its mods installed, not left out by the startup config)
+        for (io.github.rickygamer28.silentcrossroads.AlloyData.Entry a : io.github.rickygamer28.silentcrossroads.AlloyData.ALLOYS) {
+            PatchouliAPI.get().setConfigFlag("silentcrossroads_alloy_" + a.id(), io.github.rickygamer28.silentcrossroads.AlloyItems.on(a.id()));
+        }
         // known (and off) until the tags arrive, so a book built before that doesn't ask about unknown flags
         for (String tag : tags()) PatchouliAPI.get().setConfigFlag(flagFor(tag), false);
         NeoForge.EVENT_BUS.addListener(PatchouliFlags::onTags);

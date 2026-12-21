@@ -24,6 +24,6 @@
       "text": "A full set of Abyssal Bedrockium armor gives:$(br2)$(l)Bulwark III:$() 9% less damage from everything.$(br)$(l)Chrono III:$() 12% chance to dodge a hit.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:excessive_utilities,mod:cataclysm",
+  "flag": "silentcrossroads_alloy_abyssal_bedrockium",
   "advancement": "silentcrossroads:alloys/abyssal_bedrockium"
 }

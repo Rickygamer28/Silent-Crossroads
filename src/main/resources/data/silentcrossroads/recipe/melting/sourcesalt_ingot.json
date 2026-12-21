@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "thaumaturgetechcompats"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "sourcesalt"
     }
   ],
   "type": "productivemetalworks:item_melting",

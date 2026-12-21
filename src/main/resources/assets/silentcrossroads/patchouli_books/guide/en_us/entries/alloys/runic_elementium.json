@@ -20,6 +20,6 @@
       "text": "A full set of Runic Elementium armor gives:$(br2)$(l)Arcane II:$() 20% less magic damage.$(br)$(l)Hallowed II:$() Regeneration I below half health; +10% damage to undead.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:irons_spellbooks,mod:botania",
+  "flag": "silentcrossroads_alloy_runic_elementium",
   "advancement": "silentcrossroads:alloys/runic_elementium"
 }

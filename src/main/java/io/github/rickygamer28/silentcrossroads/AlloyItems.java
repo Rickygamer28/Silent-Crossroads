@@ -23,6 +23,8 @@ public final class AlloyItems {
     private static final List<DeferredItem<Item>> REGISTERED = new ArrayList<>();
     private static final List<DeferredItem<net.minecraft.world.item.BlockItem>> BLOCK_ITEMS = new ArrayList<>();
     private static final List<Recipe> RECIPES = new ArrayList<>();
+    /** Ids of the alloys and Gear Forge mixes in this game: their mods are installed and the startup config keeps them. */
+    private static final java.util.Set<String> ON = new java.util.HashSet<>();
 
     /**
      * How the Gear Forge makes an alloy: equal amounts of each of its two to four input fluids (Productive Metalworks
@@ -82,12 +84,24 @@ public final class AlloyItems {
         return out;
     }
 
+    /** Whether this alloy (or Gear Forge mix) is in the game: its mods are installed and the startup config keeps it. */
+    public static boolean on(String id) {
+        return ON.contains(id);
+    }
+
     private AlloyItems() {}
 
     public static void register(IEventBus modBus) {
+        int off = 0;
         for (AlloyData.Entry alloy : AlloyData.ALLOYS) {
             if (!alloy.mods().stream().allMatch(SilentCrossroads::loaded)) continue;
             String id = alloy.id();
+            // left out by the pack (silentcrossroads-startup.toml): as if one of its mods were missing
+            if (StartupConfig.disabled(id, alloy.mods())) {
+                off++;
+                continue;
+            }
+            ON.add(id);
             DeferredItem<Item> ingot = ITEMS.registerSimpleItem(id + "_ingot");
             REGISTERED.add(ingot);
             // the storage block: a metal block like iron's, mined with an iron pickaxe or better
@@ -104,11 +118,22 @@ public final class AlloyItems {
         // other mods' alloys with no recipe of their own, made in the Gear Forge (their ingots are the mod's own)
         for (AlloyData.Mix mix : AlloyData.MIXES) {
             if (!mix.mods().stream().allMatch(SilentCrossroads::loaded)) continue;
+            if (StartupConfig.disabled(mix.id(), mix.mods())) {
+                off++;
+                continue;
+            }
+            ON.add(mix.id());
             RECIPES.add(new Recipe(mix.id(), mix.inputs().stream().map(AlloyItems::fluidTag).toList(),
                     ResourceLocation.parse(mix.output()), ResourceLocation.parse(mix.ingot())));
         }
         SilentCrossroads.LOGGER.info("Silent Crossroads: {} of {} alloys have all their mods installed and are registered",
                 REGISTERED.size(), AlloyData.ALLOYS.size());
+        if (off > 0) {
+            SilentCrossroads.LOGGER.info("Silent Crossroads: {} alloys left out by disabled_alloys in silentcrossroads-startup.toml", off);
+        }
+        for (String unknown : StartupConfig.unknown()) {
+            SilentCrossroads.LOGGER.warn("Silent Crossroads: disabled_alloys entry \"{}\" matches no alloy or alloy mod", unknown);
+        }
         BLOCKS.register(modBus);
         ITEMS.register(modBus);
         modBus.addListener(AlloyItems::onCreativeTab);

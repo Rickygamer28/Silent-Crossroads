@@ -11,6 +11,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "ae2"
+    },
+    {
+      "type": "silentcrossroads:alloy",
+      "alloy": "elven_fluix"
     }
   ],
   "type": "productivemetalworks:item_casting",

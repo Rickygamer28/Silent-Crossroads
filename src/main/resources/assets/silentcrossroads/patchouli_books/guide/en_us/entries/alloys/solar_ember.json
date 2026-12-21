@@ -20,6 +20,6 @@
       "text": "A full set of Solar Ember armor gives:$(br2)$(l)Ember II:$() Attackers burn for 4 s.$(br)$(l)Chrono I:$() 4% chance to dodge a hit.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:justdirethings,mod:timevortex,mod:powah",
+  "flag": "silentcrossroads_alloy_solar_ember",
   "advancement": "silentcrossroads:alloys/solar_ember"
 }

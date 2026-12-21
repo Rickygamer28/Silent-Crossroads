@@ -20,6 +20,6 @@
       "text": "A full set of Skyborne Mithril armor gives:$(br2)$(l)Skyborne II:$() 50% less fall damage.$(br)$(l)Arcane II:$() 20% less magic damage.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:aether,mod:irons_spellbooks",
+  "flag": "silentcrossroads_alloy_skyborne_mithril",
   "advancement": "silentcrossroads:alloys/skyborne_mithril"
 }

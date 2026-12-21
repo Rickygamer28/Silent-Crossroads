@@ -20,6 +20,6 @@
       "text": "A full set of Hellforged Steel armor gives:$(br2)$(l)Ember IV:$() Attackers burn for 6 s.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:twilightforest,mod:cataclysm",
+  "flag": "silentcrossroads_alloy_hellforged_steel",
   "advancement": "silentcrossroads:alloys/hellforged_steel"
 }

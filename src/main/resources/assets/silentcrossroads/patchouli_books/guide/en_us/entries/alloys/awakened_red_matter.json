@@ -28,6 +28,6 @@
       "text": "Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:draconicevolution,mod:projecte",
+  "flag": "silentcrossroads_alloy_awakened_red_matter",
   "advancement": "silentcrossroads:alloys/awakened_red_matter"
 }

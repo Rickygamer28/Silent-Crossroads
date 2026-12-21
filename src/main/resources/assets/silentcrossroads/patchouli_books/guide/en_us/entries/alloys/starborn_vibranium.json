@@ -24,6 +24,6 @@
       "text": "A full set of Starborn Vibranium armor gives:$(br2)$(l)Warborn IV:$() +20% damage dealt.$(br)$(l)Ender IV:$() 60% chance for projectiles to pass through you.$(br)$(l)Starlit IV:$() Night Vision and Luck III.$(br2)Nine ingots make a block, which melts and casts like the ingots."
     }
   ],
-  "flag": "&mod:allthemodium,mod:gobber2,mod:astralsorcery",
+  "flag": "silentcrossroads_alloy_starborn_vibranium",
   "advancement": "silentcrossroads:alloys/starborn_vibranium"
 }
