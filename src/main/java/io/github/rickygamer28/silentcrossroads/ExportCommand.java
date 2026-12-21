@@ -50,7 +50,8 @@ import java.util.function.Supplier;
  * <ul>
  * <li>usable (default): every Silent Gear material that can be made in this pack</li>
  * <li>crossroads: Silent Crossroads' own, usable ones</li>
- * <li>alloys: the Crossroads alloys, including ones left out or whose mods are missing (the "in game" column says)</li>
+ * <li>alloys: all 108 Crossroads alloys; ones not in this game (mods missing, or left out by the startup config) get
+ * a row with "in game" no and no stats</li>
  * <li>all: every material that loaded, usable or not</li>
  * </ul>
  */
@@ -86,7 +87,8 @@ public final class ExportCommand {
 
     private static final List<Column> COLUMNS = List.of(
             new Column("id", r -> r.id().toString()),
-            new Column("name", r -> name(r.material())),
+            new Column("name", r -> r.material() != null ? name(r.material())
+                    : ourName("material." + r.id().getNamespace() + "." + r.id().getPath(), r.id().getPath())),
             new Column("mod", r -> r.id().getNamespace()),
             new Column("in game", r -> r.usable() ? "yes" : "no"),
             new Column("categories", r -> String.join(" ", r.material().getCategories().stream().map(IMaterialCategory::getName).sorted().toList())),
@@ -180,6 +182,16 @@ public final class ExportCommand {
                 default -> usable.contains(m);
             };
             if (keep) rows.add(new Row(id, m, MaterialInstance.of(m), main, usable.contains(m)));
+        }
+        if (scope.equals("alloys")) {
+            // every Crossroads alloy gets a row, also ones that aren't in this game (their mods are missing or the
+            // startup config leaves them out: no material loaded), so the ids for disabled_alloys are all listed
+            java.util.Set<ResourceLocation> have = new java.util.HashSet<>();
+            for (Row r : rows) have.add(r.id());
+            for (AlloyData.Entry a : AlloyData.ALLOYS) {
+                ResourceLocation id = SilentCrossroads.id(a.id());
+                if (!have.contains(id)) rows.add(new Row(id, null, null, main, false));
+            }
         }
         rows.sort(Comparator.comparing((Row r) -> r.id().getNamespace()).thenComparing(r -> r.id().getPath()));
         if (rows.isEmpty()) {
@@ -275,25 +287,29 @@ public final class ExportCommand {
         if (c.getContents() instanceof net.minecraft.network.chat.contents.TranslatableContents t) {
             String key = t.getKey();
             if (Language.getInstance().has(key)) return c.getString();
-            if (ourNames == null) {
-                Map<String, String> map = new LinkedHashMap<>();
-                for (Map.Entry<String, JsonElement> e : json("/assets/" + SilentCrossroads.MOD_ID + "/lang/en_us.json").entrySet()) {
-                    if (e.getValue().isJsonPrimitive()) map.put(e.getKey(), e.getValue().getAsString());
-                }
-                ourNames = map;
-            }
-            String ours = ourNames.get(key);
-            if (ours != null) return ours;
-            String last = key.substring(key.lastIndexOf('.') + 1);
-            StringBuilder b = new StringBuilder();
-            for (String word : last.split("_")) {
-                if (word.isEmpty()) continue;
-                if (b.length() > 0) b.append(' ');
-                b.append(Character.toUpperCase(word.charAt(0))).append(word.substring(1));
-            }
-            return b.toString();
+            return ourName(key, key.substring(key.lastIndexOf('.') + 1));
         }
         return c.getString();
+    }
+
+    /** A name from our en_us file, or the id written out as words ("kinetic_brass" -> "Kinetic Brass"). */
+    private static String ourName(String key, String id) {
+        if (ourNames == null) {
+            Map<String, String> map = new LinkedHashMap<>();
+            for (Map.Entry<String, JsonElement> e : json("/assets/" + SilentCrossroads.MOD_ID + "/lang/en_us.json").entrySet()) {
+                if (e.getValue().isJsonPrimitive()) map.put(e.getKey(), e.getValue().getAsString());
+            }
+            ourNames = map;
+        }
+        String ours = ourNames.get(key);
+        if (ours != null) return ours;
+        StringBuilder b = new StringBuilder();
+        for (String word : id.split("_")) {
+            if (word.isEmpty()) continue;
+            if (b.length() > 0) b.append(' ');
+            b.append(Character.toUpperCase(word.charAt(0))).append(word.substring(1));
+        }
+        return b.toString();
     }
 
     private static JsonObject json(String path) {

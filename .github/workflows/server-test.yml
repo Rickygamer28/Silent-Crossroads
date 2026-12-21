@@ -182,6 +182,9 @@ jobs:
           started = any("Done (" in l for l in log)
           hits = []
           for i, l in enumerate(log):
+              # the tech run's startup config is written by hand without its comments, so NeoForge adds them
+              if "silentcrossroads-startup.toml is not correct" in l:
+                  continue
               if re.search(r"/(ERROR|FATAL)\]|/WARN\].*(silentcrossroads|Silent Gear|productivemetalworks|sgearmetalworks|[Mm]ixin)", l):
                   # the line plus any exception lines under it (they don't start with a timestamp)
                   block = [l]
