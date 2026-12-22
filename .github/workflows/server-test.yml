@@ -250,7 +250,8 @@ jobs:
               rows = list(csv.DictReader(open(path, encoding="utf-8-sig")))
               print(f"{path}: {len(rows)} materials; first: {rows[0] if rows else None}")
               if scope == "alloys":
-                  export_ok &= len(rows) == 108
+                  # every alloy's material loads, so every row has stats, in game or not
+                  export_ok &= len(rows) == 108 and all(r["durability"] != "" for r in rows)
                   ingame = {r["id"]: r["in game"] for r in rows}
                   if "${{ matrix.setup }}" == "with-tech":
                       export_ok &= ingame.get("silentcrossroads:quartzsteel") == "no" and ingame.get("silentcrossroads:kinetic_brass") == "yes"

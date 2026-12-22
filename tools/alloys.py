@@ -172,9 +172,11 @@ def write_block(alloy, mod_conditions, lang):
 def block_tags():
     """Pickaxe, iron tool, beacon base: the same as vanilla's metal blocks."""
     blocks = [{"id": f"{NS}:{a.id}_block", "required": False} for a in ALLOYS]
+    # the Gear Forge's bricks need a pickaxe to drop too (any pickaxe, like nether bricks); they exist with Metalworks
+    forge = [{"id": f"{NS}:{b}", "required": False} for b in ("gear_forge_bricks", "gear_forge_link", "gear_forge_controller")]
     for tag in ("minecraft/tags/block/mineable/pickaxe", "minecraft/tags/block/needs_iron_tool",
                 "minecraft/tags/block/beacon_base_blocks", f"{NS}/tags/block/alloy_blocks"):
-        write(f"data/{tag}.json", {"replace": False, "values": blocks})
+        write(f"data/{tag}.json", {"replace": False, "values": blocks + (forge if tag.endswith("mineable/pickaxe") else [])})
     write(f"data/{NS}/tags/item/alloy_blocks.json", {"replace": False, "values": blocks})
 
 

@@ -38,6 +38,7 @@ import java.util.Set;
  * <li>every progression advancement loaded (tools/guide.py, progress_advancements);</li>
  * <li>a full set of one hard metal's armor and one of an alloy's are told apart, so the right one of the two full-set
  * advancements is awarded (BonusEngine.awardFullSet), and three pieces give none;</li>
+ * <li>every block of ours that needs the right tool to drop is in a mineable tag;</li>
  * <li>a Gear Forge alloy a datapack adds (recipe type silentcrossroads:gear_forge_alloy) is read, and the Gear Forge's
  * list of alloys includes it: the CI run ships one in the world's datapacks (pack "file/sc_test").</li>
  * </ul>
@@ -60,6 +61,23 @@ public final class ProgressCheck {
             run(event.getServer(), problems);
         } catch (Throwable t) {
             problems.add("crashed: " + t);
+        }
+        // every block of ours that only drops with the right tool is mineable by some tool: otherwise breaking it is
+        // slow with anything and drops nothing (the Gear Forge's bricks once were)
+        try {
+            int blocks = 0;
+            for (var entry : net.minecraft.core.registries.BuiltInRegistries.BLOCK.entrySet()) {
+                if (!SilentCrossroads.MOD_ID.equals(entry.getKey().location().getNamespace())) continue;
+                var state = entry.getValue().defaultBlockState();
+                blocks++;
+                if (!state.requiresCorrectToolForDrops()) continue;
+                boolean tool = state.is(net.minecraft.tags.BlockTags.MINEABLE_WITH_PICKAXE) || state.is(net.minecraft.tags.BlockTags.MINEABLE_WITH_AXE)
+                        || state.is(net.minecraft.tags.BlockTags.MINEABLE_WITH_SHOVEL) || state.is(net.minecraft.tags.BlockTags.MINEABLE_WITH_HOE);
+                if (!tool) problems.add(entry.getKey().location() + " needs the right tool to drop but no tool can mine it (no mineable tag)");
+            }
+            SilentCrossroads.LOGGER.info("[progress check] {} blocks: each that needs a tool has one", blocks);
+        } catch (Throwable t) {
+            problems.add("block tool check crashed: " + t);
         }
         // the showcase command's armor stands, for every alloy (ShowcaseCommand)
         try {
