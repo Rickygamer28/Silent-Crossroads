@@ -432,6 +432,18 @@
     {
       "id": "silentcrossroads:eternium_block",
       "required": false
+    },
+    {
+      "id": "silentcrossroads:gear_forge_bricks",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:gear_forge_link",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:gear_forge_controller",
+      "required": false
     }
   ]
 }

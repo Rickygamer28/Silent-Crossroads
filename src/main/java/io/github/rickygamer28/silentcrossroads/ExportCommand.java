@@ -50,8 +50,8 @@ import java.util.function.Supplier;
  * <ul>
  * <li>usable (default): every Silent Gear material that can be made in this pack</li>
  * <li>crossroads: Silent Crossroads' own, usable ones</li>
- * <li>alloys: all 108 Crossroads alloys; ones not in this game (mods missing, or left out by the startup config) get
- * a row with "in game" no and no stats</li>
+ * <li>alloys: all 108 Crossroads alloys with their stats; ones not in this game (mods missing, or left out by the
+ * startup config) say "no" under "in game"</li>
  * <li>all: every material that loaded, usable or not</li>
  * </ul>
  */
@@ -172,9 +172,12 @@ public final class ExportCommand {
         usable.addAll(GearCommand.usable());
         List<Row> rows = new ArrayList<>();
         PartType main = PartTypes.MAIN.get();
-        for (Material m : SgRegistries.MATERIAL.getValues(false)) {
-            ResourceLocation id = SgRegistries.MATERIAL.getKey(m);
-            if (id == null) continue;
+        // every material that loaded: getValues() would leave out child materials and ones Silent Gear marks invalid
+        // (no item to make them from), which "all" and "alloys" are meant to show
+        for (Map.Entry<ResourceLocation, Material> entry : SgRegistries.MATERIAL.entrySet()) {
+            ResourceLocation id = entry.getKey();
+            Material m = entry.getValue();
+            if (id == null || m == null) continue;
             boolean keep = switch (scope) {
                 case "crossroads" -> id.getNamespace().equals(SilentCrossroads.MOD_ID) && usable.contains(m);
                 case "alloys" -> alloy(id) != null;
@@ -184,8 +187,8 @@ public final class ExportCommand {
             if (keep) rows.add(new Row(id, m, MaterialInstance.of(m), main, usable.contains(m)));
         }
         if (scope.equals("alloys")) {
-            // every Crossroads alloy gets a row, also ones that aren't in this game (their mods are missing or the
-            // startup config leaves them out: no material loaded), so the ids for disabled_alloys are all listed
+            // every Crossroads alloy gets a row, so the ids for disabled_alloys are all listed (normally each one's
+            // material loaded above; this only fills in if one didn't)
             java.util.Set<ResourceLocation> have = new java.util.HashSet<>();
             for (Row r : rows) have.add(r.id());
             for (AlloyData.Entry a : AlloyData.ALLOYS) {
