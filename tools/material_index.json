@@ -1940,7 +1940,7 @@
   "mod": "bookofdragons"
  },
  "smokey_quartz": {
-  "item": "thaumaturgetinker:dark_quartz",
+  "item": "thaumaturge_tinkerer:black_quartz",
   "mod": "thaumaturge_tinkerer"
  },
  "snail_shell": {

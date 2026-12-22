@@ -111,7 +111,7 @@ P = {
                     {"coating": ["sc:shell_up", "hard"]}),
     "big_snail_shell": ("Big Snail Shell", 0xFF6E4C38, ["organic", "intermediate"], ["spawn:big_snail_shell"], "M",
                         {"coating": ["sc:shell_up", "bastion"]}),
-    "smokey_quartz": ("Smokey Quartz", 0xFF322F40, ["gem", "intermediate"], ["thaumaturgetinker:dark_quartz"], "M",
+    "smokey_quartz": ("Smokey Quartz", 0xFF322F40, ["gem", "intermediate"], ["thaumaturge_tinkerer:black_quartz", "thaumaturgetinker:dark_quartz"], "M",
                       {"tip": ["lustrous", "sc:shade"], "setting": ["sc:shade", "lustrous"]}),
     # ---- boss and mob drops from mods we already support (0.37)
     "void_worm_beak": ("Void Worm Beak", 0xFF1F1D3A, ["organic", "endgame"], ["alexsmobs:void_worm_beak"], "X",
