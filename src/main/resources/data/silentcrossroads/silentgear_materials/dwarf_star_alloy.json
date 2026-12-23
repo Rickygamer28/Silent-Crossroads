@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 6.1
+        "value": 6.5
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -57,11 +57,6 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:radiation_shield"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:hard"
         },
         {
           "conditions": [],
@@ -114,11 +109,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:hard"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentgear:heavy"
         },
@@ -144,13 +134,7 @@
         "operation": "MULTIPLY_TOTAL",
         "value": 0.25
       },
-      "traits": [
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:hard"
-        }
-      ]
+      "traits": []
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -175,11 +159,6 @@
         "value": 22.0
       },
       "traits": [
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:hard"
-        },
         {
           "conditions": [],
           "level": 2,

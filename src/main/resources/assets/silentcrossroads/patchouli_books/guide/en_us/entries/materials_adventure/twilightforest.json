@@ -45,7 +45,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/emperors_cloth",
       "title": "Emperor's Cloth",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Trophy Hunter II, Brilliant I, Flexible II (grip); Lucky II, Charmed II (lining).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Trophy Hunter II, Brilliant I, Flexible II (grip); Charmed II (lining).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_emperors_cloth"
     },
     {
@@ -59,7 +59,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/fiery",
       "title": "Fiery",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Fiery tier, 3583 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Flame Ward I, Heat-Resistant III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Hydra).$(br)$(metal)$(l)Full set:$() Ember III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Fiery tier, 3703 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Magmatic I (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Hydra).$(br)$(metal)$(l)Full set:$() Ember III.",
       "flag": "silentcrossroads_tag_c_ingots_fiery"
     },
     {
@@ -87,7 +87,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/knightmetal",
       "title": "Knightmetal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Knightmetal tier, 3697 durability.$(br)$(metal)$(l)Traits:$() Knight's Bulwark I, Adamant II, Sturdy II (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (Knight Phantoms).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Knightmetal tier, 3703 durability.$(br)$(metal)$(l)Traits:$() Knight's Bulwark I, Adamant II, Sturdy II (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (Knight Phantoms).",
       "flag": "silentcrossroads_tag_c_ingots_knightmetal"
     },
     {
@@ -122,14 +122,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/red_thread",
       "title": "Red Thread",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Lucky I, Gilded I (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Gilded I (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_red_thread"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/steeleaf",
       "title": "Steeleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 1971 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Malleable II (head); Light II (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 2027 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Malleable II (head); Light II (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
       "flag": "silentcrossroads_tag_c_ingots_steeleaf"
     },
     {
@@ -155,7 +155,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/wrought_iron",
       "title": "Wrought Iron",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 5107 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Heavy II, Sturdy I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 5436 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Heavy II, Sturdy I (head).",
       "flag": "silentcrossroads_tag_c_ingots_wrought_iron"
     },
     {

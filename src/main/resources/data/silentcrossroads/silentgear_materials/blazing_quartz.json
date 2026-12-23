@@ -33,7 +33,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1108.0,
+      "durability": 1173.0,
       "enchantment_value": 20.0,
       "harvest_speed": 11.0,
       "harvest_tier": {
@@ -48,11 +48,6 @@
       "ranged_damage": 2.6,
       "rarity": 45.0,
       "traits": [
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:fiery"
-        },
         {
           "conditions": [],
           "level": 1,
@@ -104,7 +99,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 138.0
+        "value": 144.0
       },
       "harvest_speed": {
         "operation": "ADD",

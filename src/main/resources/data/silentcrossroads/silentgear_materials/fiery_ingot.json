@@ -30,20 +30,20 @@
       "armor/helmet": 4.5,
       "armor/leggings": 6.7,
       "armor_durability": 51.0,
-      "armor_toughness": 11.0,
+      "armor_toughness": 11.5,
       "attack_damage": 8.5,
       "attack_speed/axe": 0.0,
       "charging_value": 1.1,
       "draw_speed": 0.15,
-      "durability": 3583.0,
+      "durability": 3703.0,
       "enchantment_value": 16.0,
-      "harvest_speed": 17.0,
+      "harvest_speed": 17.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "twilightforest:incorrect_for_fiery_tool",
         "level_hint": "4",
         "name": "fiery"
       },
-      "magic_armor": 12.0,
+      "magic_armor": 12.5,
       "magic_damage": 5.5,
       "ranged_damage": 3.6,
       "rarity": 60.0,
@@ -52,11 +52,6 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:fiery"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
         },
         {
           "conditions": [],

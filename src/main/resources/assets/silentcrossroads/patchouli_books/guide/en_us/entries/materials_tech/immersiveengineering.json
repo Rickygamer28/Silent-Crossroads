@@ -19,14 +19,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hemp_fabric",
       "title": "Hemp Fabric",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Bonded I, Flexible I, Hardy I (grip); Light I (lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Hemp Fiber and Treated Wood.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Bonded I, Hardy I (grip); Flexible I, Light I (lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Hemp Fiber and Treated Wood.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hemp_fabric"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hemp_fiber",
       "title": "Hemp Fiber",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Hardy I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Hardy I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hemp_fiber"
     },
     {

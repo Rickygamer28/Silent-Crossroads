@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 11.5
+        "value": 11.7
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -72,16 +72,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:snow_walker"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:venom"
         },
         {
           "conditions": [],
@@ -136,16 +126,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:snow_walker"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:venom"
         },
         {
           "conditions": [],

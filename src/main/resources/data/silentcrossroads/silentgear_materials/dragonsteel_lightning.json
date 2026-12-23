@@ -75,16 +75,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:swift_swim"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:stormcaller"
         }
@@ -136,16 +126,6 @@
           "conditions": [],
           "level": 4,
           "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:swift_swim"
         },
         {
           "conditions": [],

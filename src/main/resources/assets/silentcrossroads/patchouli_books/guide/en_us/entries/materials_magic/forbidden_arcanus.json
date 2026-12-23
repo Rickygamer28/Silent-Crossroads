@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/edelwood",
       "title": "Edelwood",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible I, Organic I (handle).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Organic I, Charmed I (handle).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_edelwood"
     },
     {
@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/xpetrified_orb",
       "title": "Xpetrified Orb",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Experience Mend II, Bastion II (coating); Lucky II, Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Experience Mend II, Bastion II (coating); Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_xpetrified_orb"
     }
   ],

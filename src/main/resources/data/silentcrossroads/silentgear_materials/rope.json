@@ -31,17 +31,12 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:sturdy"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flexible"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:hardy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:kraken_grip"
         }
       ]
     },

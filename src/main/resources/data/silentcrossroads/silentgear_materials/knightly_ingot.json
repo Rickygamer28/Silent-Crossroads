@@ -35,15 +35,15 @@
       "attack_speed/axe": -0.1,
       "charging_value": 1.0,
       "draw_speed": 0.0,
-      "durability": 3697.0,
+      "durability": 3703.0,
       "enchantment_value": 16.0,
-      "harvest_speed": 17.0,
+      "harvest_speed": 17.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "twilightforest:incorrect_for_knightmetal_tool",
         "level_hint": "3",
         "name": "knightmetal"
       },
-      "magic_armor": 12.0,
+      "magic_armor": 12.5,
       "magic_damage": 5.5,
       "ranged_damage": 3.8,
       "rarity": 50.0,

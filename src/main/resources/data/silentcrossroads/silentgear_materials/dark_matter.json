@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 6.8
+        "value": 7.1
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -65,11 +65,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:matter_charge"
         },
@@ -86,13 +81,13 @@
       "armor/chestplate": 8.5,
       "armor/helmet": 4.7,
       "armor/leggings": 6.6,
-      "armor_durability": 90.0,
+      "armor_durability": 91.0,
       "armor_toughness": 11.0,
       "attack_damage": 7.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 4770.0,
+      "durability": 4809.0,
       "enchantment_value": 15.0,
       "harvest_speed": 16.0,
       "harvest_tier": {
@@ -116,11 +111,6 @@
           "conditions": [],
           "level": 4,
           "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:malleable"
         },
         {
           "conditions": [],

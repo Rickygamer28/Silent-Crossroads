@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1370.0,
+      "durability": 1393.0,
       "enchantment_value": 18.0,
       "harvest_speed": 10.0,
       "harvest_tier": {
@@ -53,11 +53,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:replant"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:organic"
         },
         {
           "conditions": [],
@@ -121,11 +116,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:replant"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:organic"
         }
       ]
     }

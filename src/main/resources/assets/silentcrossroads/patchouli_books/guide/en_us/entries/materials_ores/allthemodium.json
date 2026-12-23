@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/allthemodium",
       "title": "Allthemodium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 5872 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Brilliant I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 6001 durability.$(br)$(metal)$(l)Traits:$() Crushing IV, Brilliant I, Heat-Resistant IV (head); Malleable III (handle).",
       "flag": "silentcrossroads_tag_c_ingots_allthemodium"
     },
     {
@@ -31,19 +31,19 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/unobtainium",
       "title": "Unobtainium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): rare ore in the End, after Vibranium.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Unobtainium tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Crushing IV, Void Ward I, Mighty III (head); Malleable III (handle).",
       "flag": "silentcrossroads_tag_c_ingots_unobtainium"
     },
     {
       "type": "patchouli:text",
-      "text": "$(metal)$(l)Full set:$() Dense Matter IV.",
+      "text": "$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): rare ore in the End, after Vibranium.$(br)$(metal)$(l)Full set:$() Dense Matter IV.",
       "flag": "silentcrossroads_tag_c_ingots_unobtainium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/unobtainium_allthemodium_alloy",
       "title": "Unobtainium-Allthemodium Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Crushing IV, Void Ward I, Flame Ward I (head); Malleable III (handle).",
       "flag": "silentcrossroads_tag_c_ingots_unobtainium_allthemodium_alloy"
     },
     {
@@ -55,7 +55,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/unobtainium_vibranium_alloy",
       "title": "Unobtainium-Vibranium Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Void Ward I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 9001 durability.$(br)$(metal)$(l)Traits:$() Crushing IV, Void Ward I, Light IV (head); Malleable III (handle).",
       "flag": "silentcrossroads_tag_c_ingots_unobtainium_vibranium_alloy"
     },
     {
@@ -67,19 +67,19 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/vibranium",
       "title": "Vibranium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 7164 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): rare ore in the Nether, after Allthemodium.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Vibranium tier, 7164 durability.$(br)$(metal)$(l)Traits:$() Crushing IV, Flame Ward I, Light IV (head); Malleable III (handle).",
       "flag": "silentcrossroads_tag_c_ingots_vibranium"
     },
     {
       "type": "patchouli:text",
-      "text": "$(metal)$(l)Full set:$() Warborn III.",
+      "text": "$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): rare ore in the Nether, after Allthemodium.$(br)$(metal)$(l)Full set:$() Warborn III.",
       "flag": "silentcrossroads_tag_c_ingots_vibranium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/vibranium_allthemodium_alloy",
       "title": "Vibranium-Allthemodium Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 7164 durability.$(br)$(metal)$(l)Traits:$() Malleable IV, Crushing IV, Flame Ward I (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium Alloy tier, 7164 durability.$(br)$(metal)$(l)Traits:$() Crushing IV, Flame Ward I, Light IV (head); Malleable III (handle).",
       "flag": "silentcrossroads_tag_c_ingots_vibranium_allthemodium_alloy"
     },
     {
