@@ -83,7 +83,8 @@ public final class TraitCheck {
         List<String> skipped = new ArrayList<>();
         int[] ran = {0};
         ServerLevel level = event.getServer().overworld();
-        Player player = net.neoforged.neoforge.common.util.FakePlayerFactory.getMinimal(level);
+        Player player = net.neoforged.neoforge.common.util.FakePlayerFactory.get(level, new com.mojang.authlib.GameProfile(
+                java.util.UUID.fromString("5c0ffee0-7e57-4a11-b0b5-c5055c0ad5c0"), "[SilentCrossroadsTest]"));
         BlockPos at = level.getHeightmapPos(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, level.getSharedSpawnPos()).above(2);
         player.moveTo(at.getX() + 0.5, at.getY(), at.getZ() - 3.5, 0f, 0f);
         Map<String, Case> cases = new LinkedHashMap<>();
