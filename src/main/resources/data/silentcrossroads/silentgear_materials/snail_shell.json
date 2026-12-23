@@ -44,6 +44,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:shell_retreat"
         }
       ]
     }

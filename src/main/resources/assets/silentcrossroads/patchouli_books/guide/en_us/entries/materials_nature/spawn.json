@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/big_snail_shell",
       "title": "Big Snail Shell",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Shell Up II, Bastion II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Snail Shell.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Shell Up II, Bastion II, Shell Retreat II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Snail Shell.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_big_snail_shell"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/snail_shell",
       "title": "Snail Shell",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Shell Up I, Hard I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Shell Up I, Hard I, Shell Retreat I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_snail_shell"
     }
   ],

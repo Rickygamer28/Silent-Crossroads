@@ -486,6 +486,16 @@ trait("catch_of_the_day", "Catch of the Day", "Mobs you kill in water can drop a
       [hook("catch", value=0.08)], conditions=TOOL, mod="aquaculture")
 trait("reel_in", "Reel In", "Fishing has a 10% chance per level to land one more of what you caught",
       [hook("reel", value=0.1)], mod="tide")
+trait("hearty", "Hearty", "Food you eat restores 10% more per level while you wear or hold this", [hook("hearty", value=0.1)])
+trait("antler_charge", "Antler Charge", "Sprinting hits knock the target far back", [hook("antler_charge", value=0.4)],
+      conditions=TOOL)
+trait("riposte", "Riposte", "Blocking with a shield makes your next hit within 3 seconds deal 10% more per level",
+      [hook("riposte", value=0.1)])
+trait("moon_mend", "Moon Mend", "Repairs itself under the moonlight", [crepair(15, "moonlight")])
+trait("shell_retreat", "Shell Retreat", "Dropping below 30% health gives Resistance II for 3 seconds per level, once a minute",
+      [hook("shell_retreat", value=3, interval=60)])
+trait("lucky_catch", "Lucky Catch", "Fishing has a 5% chance per level to also land a treasure",
+      [hook("lucky_catch", value=0.05)])
 trait("feeding_frenzy", "Feeding Frenzy", "Each hit on the same target within 3 seconds deals 3% more per level, up to 4 more hits",
       [hook("feeding_frenzy", value=0.03)], conditions=TOOL, mod="hybrid_aquatic")
 # Oritech and Industrial Foregoing
@@ -989,7 +999,16 @@ give("reel_in", 1, "copper_line", "diamond_line", "fishing_line", "golden_line",
 give("reel_in", 1, "fish_bone", part="rod")
 give("feeding_frenzy", 1, "shark_tooth", "karkinos_claw", "crab_claw", part="tip")
 give("hive_friend", 1, "honey_crystal", part="coating")
-give("hive_friend", 1, "bee_stinger", part="tip")  # a fletching is on arrows, where Dodge (worn armor) does nothing
+give("hive_friend", 1, "bee_stinger", part="tip")
+# second batch: Farmer's Delight, Twilight Delight, Epic Knights, Hexerei, Spawn, Starcatcher
+give("hearty", 1, "canvas", part="lining")
+give("hearty", 1, "straw", part="binding")
+give("antler_charge", 1, "deer_antler", part="tip")
+give("riposte", 1, "steel_chainmail", part="lining")
+give("moon_mend", 1, "selenite")
+give("shell_retreat", 1, "snail_shell", "big_snail_shell", part="coating")
+give("lucky_catch", 1, "elderscale", part="coating")
+give("lucky_catch", 1, "lava_crab_claw", part="tip")  # a fletching is on arrows, where Dodge (worn armor) does nothing
 give("farsight", 1, "farseer_arm")
 give("angler", 1, "fish_bones")
 give("frost_gore", 1, "froststalker_horn")

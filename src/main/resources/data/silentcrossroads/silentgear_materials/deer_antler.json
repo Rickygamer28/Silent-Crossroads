@@ -40,6 +40,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:sharp"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:antler_charge"
         }
       ]
     }

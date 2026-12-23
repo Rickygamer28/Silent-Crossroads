@@ -1,0 +1,20 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.moon_mend.desc"
+  },
+  "effects": [
+    {
+      "amount": 1,
+      "condition": {
+        "kind": "moonlight"
+      },
+      "interval_ticks": 300,
+      "type": "silentcrossroads:conditional_repair"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.moon_mend"
+  }
+}

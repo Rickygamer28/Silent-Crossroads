@@ -197,6 +197,86 @@ public final class TraitEvents {
         bee.stopBeingAngry();
     }
 
+    // ------------------------------------------------------------------ Hearty: food restores more
+
+    @SubscribeEvent
+    public static void onHearty(net.neoforged.neoforge.event.entity.living.LivingEntityUseItemEvent.Finish event) {
+        if (!(event.getEntity() instanceof ServerPlayer player)) return;
+        net.minecraft.world.food.FoodProperties food = event.getItem().getFoodProperties(player);
+        if (food == null || food.nutrition() <= 0) return;
+        float bonus = TraitScan.total(TraitScan.equipped(player, Hook.HEARTY));
+        if (bonus <= 0) return;
+        int extra = Math.max(1, Math.round(food.nutrition() * bonus));
+        player.getFoodData().eat(extra, food.saturation() / (2f * food.nutrition()));
+    }
+
+    // ------------------------------------------------------------------ Riposte: a shield block sets up a stronger hit
+
+    private static final String RIPOSTE_BONUS = "silentcrossroads_riposte_bonus";
+    private static final String RIPOSTE_UNTIL = "silentcrossroads_riposte_until";
+
+    @SubscribeEvent
+    public static void onRiposteBlock(net.neoforged.neoforge.event.entity.living.LivingShieldBlockEvent event) {
+        if (!(event.getEntity() instanceof ServerPlayer player) || !event.getBlocked()) return;
+        float bonus = TraitScan.total(TraitScan.equipped(player, Hook.RIPOSTE));
+        if (bonus <= 0) return;
+        CompoundTag data = player.getPersistentData();
+        data.putFloat(RIPOSTE_BONUS, bonus);
+        data.putLong(RIPOSTE_UNTIL, player.level().getGameTime() + 60);
+    }
+
+    @SubscribeEvent
+    public static void onRiposteHit(LivingIncomingDamageEvent event) {
+        if (!(event.getSource().getEntity() instanceof ServerPlayer player)) return;
+        CompoundTag data = player.getPersistentData();
+        if (!data.contains(RIPOSTE_UNTIL)) return;
+        long until = data.getLong(RIPOSTE_UNTIL);
+        float bonus = data.getFloat(RIPOSTE_BONUS);
+        data.remove(RIPOSTE_UNTIL);
+        data.remove(RIPOSTE_BONUS);
+        if (player.level().getGameTime() > until) return;
+        event.setAmount(event.getAmount() * (1f + bonus * (float) Config.get(Config.DAMAGE_BONUS)));
+    }
+
+    // ------------------------------------------------------------------ Shell Retreat: Resistance when you drop low
+
+    private static final String SHELL_READY = "silentcrossroads_shell_ready";
+
+    @SubscribeEvent
+    public static void onShellRetreat(net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Post event) {
+        if (!(event.getEntity() instanceof ServerPlayer player) || !player.isAlive()) return;
+        if (player.getHealth() > player.getMaxHealth() * 0.3f) return;
+        java.util.List<Found> found = TraitScan.equipped(player, Hook.SHELL_RETREAT);
+        if (found.isEmpty()) return;
+        long now = player.level().getGameTime();
+        CompoundTag data = player.getPersistentData();
+        if (data.getLong(SHELL_READY) > now) return;
+        int seconds = Math.max(1, Math.round(TraitScan.total(found)));
+        player.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.DAMAGE_RESISTANCE, seconds * 20, 1));
+        int cooldown = Math.max(1, found.get(0).effect().interval());
+        data.putLong(SHELL_READY, now + cooldown * 20L);
+    }
+
+    // ------------------------------------------------------------------ Lucky Catch: fishing can land a treasure
+
+    @SubscribeEvent
+    public static void onLuckyCatch(net.neoforged.neoforge.event.entity.player.ItemFishedEvent event) {
+        if (!(event.getEntity() instanceof ServerPlayer player)) return;
+        float chance = TraitScan.total(TraitScan.equipped(player, Hook.LUCKY_CATCH)) * (float) Config.get(Config.KILL_REWARDS);
+        if (chance <= 0 || player.getRandom().nextFloat() >= chance) return;
+        ServerLevel level = player.serverLevel();
+        net.minecraft.world.level.storage.loot.LootTable table = level.getServer().reloadableRegistries()
+                .getLootTable(net.minecraft.world.level.storage.loot.BuiltInLootTables.FISHING_TREASURE);
+        net.minecraft.world.level.storage.loot.LootParams params = new net.minecraft.world.level.storage.loot.LootParams.Builder(level)
+                .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.ORIGIN, event.getHookEntity().position())
+                .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.TOOL, player.getMainHandItem())
+                .withLuck(player.getLuck())
+                .create(net.minecraft.world.level.storage.loot.parameters.LootContextParamSets.FISHING);
+        for (ItemStack stack : table.getRandomItems(params)) {
+            if (!player.getInventory().add(stack)) player.drop(stack, false);
+        }
+    }
+
     // ------------------------------------------------------------------ Trophy Hunter: extra boss drops
 
     @SubscribeEvent
