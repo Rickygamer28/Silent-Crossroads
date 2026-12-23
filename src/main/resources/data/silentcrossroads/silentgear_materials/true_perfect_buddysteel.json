@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 6.8
+        "value": 6.9
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -62,16 +62,6 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:lucky"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:brilliant"
         },
         {
           "conditions": [],
@@ -126,16 +116,6 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:lucky"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:brilliant"
         },
         {
           "conditions": [],

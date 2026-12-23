@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/chrome",
       "title": "Chrome",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 771 durability.$(br)$(metal)$(l)Traits:$() Hard I, Lustrous I, Sturdy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 810 durability.$(br)$(metal)$(l)Traits:$() Hard I, Lustrous I, Polished I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_ingots_chrome"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/nichrome",
       "title": "Nichrome",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 803 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant I, Flame Ward I, Malleable I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Chrome.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 810 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant I, Flame Ward I, Malleable I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Chrome.",
       "flag": "silentcrossroads_tag_c_ingots_nichrome"
     }
   ],

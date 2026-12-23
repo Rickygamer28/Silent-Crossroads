@@ -71,17 +71,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentcrossroads:emc_condensing"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:renew"
         },
         {
           "conditions": [],
@@ -134,18 +124,8 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:emc_condensing"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:renew"
         },
         {
           "conditions": [],

@@ -68,11 +68,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:swiftness"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:light"
         }
       ]
     }

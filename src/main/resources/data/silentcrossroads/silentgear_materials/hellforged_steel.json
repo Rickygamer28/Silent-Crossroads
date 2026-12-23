@@ -37,7 +37,7 @@
       "draw_speed": 0.15,
       "durability": 7667.0,
       "enchantment_value": 16.0,
-      "harvest_speed": 18.0,
+      "harvest_speed": 18.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "twilightforest:incorrect_for_fiery_tool",
         "level_hint": "4",

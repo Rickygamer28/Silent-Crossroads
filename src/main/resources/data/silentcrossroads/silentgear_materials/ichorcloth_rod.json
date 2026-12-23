@@ -42,11 +42,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentcrossroads:ichor_flow"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
         }

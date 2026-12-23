@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/true_perfect_buddysteel",
       "title": "True Perfect Buddysteel",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Lucky III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): made from Perfect Buddysteel.$(br)$(metal)$(l)Full set:$() Fortune III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Lucky III, Gold Digger III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): made from Perfect Buddysteel.$(br)$(metal)$(l)Full set:$() Fortune III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_true_perfect_buddysteel"
     }
   ],

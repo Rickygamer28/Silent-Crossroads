@@ -71,11 +71,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentcrossroads:collapsing_star"
         },
         {
@@ -126,11 +121,6 @@
           "conditions": [],
           "level": 4,
           "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:renew"
         },
         {
           "conditions": [],

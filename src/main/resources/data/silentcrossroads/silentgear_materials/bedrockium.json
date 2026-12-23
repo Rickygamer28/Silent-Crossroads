@@ -66,11 +66,6 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:sturdy"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:crushing"
         },
         {
@@ -125,11 +120,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:sturdy"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:crushing"
         },
         {
@@ -179,11 +169,6 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:adamant"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:sturdy"
         }
       ]
     }

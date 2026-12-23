@@ -71,11 +71,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:jagged"
         },
         {
@@ -126,11 +121,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],

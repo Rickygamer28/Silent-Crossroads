@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/bismuth_crystal",
       "title": "Bismuth Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2404 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Crushing II (head); Lucky II, Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted (takes time).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2404 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Crushing II (head); Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted (takes time).",
       "flag": "silentcrossroads_tag_c_gems_bismuth_crystal"
     },
     {
@@ -24,7 +24,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/citrine_shard",
       "title": "Citrine Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 752 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Charmed I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 789 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Charmed I (head); Lucky I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_citrine_shard"
     },
     {
@@ -38,7 +38,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ender_dragonbone",
       "title": "Dragonbone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible III, Fireproof I, Sturdy III (handle).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): rare ore in a mod's own dimension.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Fireproof I, Hardy III (handle).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): rare ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ender_dragonbone"
     },
     {
@@ -87,7 +87,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/shimmerstone_gem",
       "title": "Shimmerstone",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous II, Brilliant I (tip); Gilded II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous II, Brilliant I (tip); Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_shimmerstone_gem"
     },
     {

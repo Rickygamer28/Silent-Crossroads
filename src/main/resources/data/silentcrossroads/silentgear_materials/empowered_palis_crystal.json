@@ -42,7 +42,7 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 8.0,
+      "magic_armor": 8.5,
       "magic_damage": 2.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
@@ -53,11 +53,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:brilliant"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:lucky"
         },
         {
           "conditions": [],

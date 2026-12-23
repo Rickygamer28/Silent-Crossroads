@@ -59,7 +59,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/cursium",
       "title": "Cursium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7667 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Maledictus).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8005 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Maledictus).",
       "flag": "silentcrossroads_tag_c_ingots_cursium"
     },
     {
@@ -125,7 +125,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lionfish_spike",
       "title": "Lionfish Spike",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I, Aquatic I, Venomous I (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Aquatic I, Venomous I (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lionfish_spike"
     },
     {

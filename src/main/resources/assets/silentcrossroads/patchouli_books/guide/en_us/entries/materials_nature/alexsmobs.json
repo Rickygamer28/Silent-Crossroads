@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/centipede_leg",
       "title": "Centipede",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Lining.$(br)$(metal)$(l)Head:$() Diamond tier, 0 durability.$(br)$(metal)$(l)Traits:$() Flexible II, Organic II, Venom I (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Lining.$(br)$(metal)$(l)Head:$() Diamond tier, 0 durability.$(br)$(metal)$(l)Traits:$() Flexible II, Organic II, Venomous II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_centipede_leg"
     },
     {
@@ -96,7 +96,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/gazelle_horn",
       "title": "Gazelle Horn",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Bounding I (head); Swiftness I, Light I (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Bounding I (head); Swiftness I (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_gazelle_horn"
     },
     {
@@ -131,7 +131,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lost_tentacle",
       "title": "Lost Tentacle",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Reach II, Grasp II (binding); Aquatic II (bowstring).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Grasp II (binding); Aquatic II (bowstring).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lost_tentacle"
     },
     {

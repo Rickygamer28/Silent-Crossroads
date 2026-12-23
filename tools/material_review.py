@@ -1,0 +1,124 @@
+"""Step 7 of the trait rework: a per-mod look at every material's traits, with the problems a full pass should fix.
+
+    python3 material_review.py              # summary of problems per mod
+    python3 material_review.py alexsmobs    # every material of a mod, part by part, with its problems
+    python3 material_review.py --json out.json
+    python3 material_review.py --check      # fails the build on any problem (generate_all.sh)
+
+Problems it looks for, all on one part of one material:
+  - redundant: one of our traits next to a Silent Gear trait that does the same thing (luck twice, armor twice ...)
+  - wasted: durability or repair traits on a part that also has Unbreakable, which never loses durability
+  - clashing: Heavy (slower) next to a trait that makes you faster, or Light next to Heavy
+  - crowded: more than five traits on one part (set bonuses and Unbreakable not counted)
+"""
+import glob
+import json
+import os
+import sys
+from collections import defaultdict
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.join(HERE, "..", "src", "main", "resources")
+NS = "silentcrossroads"
+SG = "silentgear"
+
+# our trait -> the Silent Gear traits that already give the same thing
+SAME_AS_SG = {
+    "charmed": {"lucky"}, "gilded": {"lucky"}, "regal_luster": {"lucky"},
+    "scaled": {"bastion"}, "forged": {"bastion"},
+    "grasp": {"reach"}, "overreach": {"reach"},
+    "prosperous": {"fortunate"},
+    "emberforged": {"fiery"}, "infernal_spirit": {"fiery"}, "ignis_vis": {"fiery"},
+    "venomous": {"venom"},
+    "swiftness": {"light"},
+    "hardy": {"sturdy", "flexible"}, "polished": {"sturdy", "flexible"},
+    "fiery_forge": {"flame_ward"},
+}
+DURABILITY = {f"{SG}:{t}" for t in ("sturdy", "malleable", "flexible", "renew")} | {
+    f"{NS}:{t}" for t in ("hardy", "polished", "aura_mend", "ichor_flow", "primal_weave", "vis_attuned", "void_hunger",
+                          "mana_mend", "experience_mend", "moon_mend", "overgrown", "photosynthesis", "verdant",
+                          "rooted", "heat_sink", "starborn", "empowered", "energite_cell", "energy_core",
+                          "power_core", "overclocked")}
+FASTER = {f"{NS}:{t}" for t in ("swiftness", "wind_rider", "stampede", "aer_cap", "aer_vis", "aerial_spirit",
+                                "gronckle_forged", "beenergized", "fleet_footed")} | {f"{SG}:light"}
+
+
+def materials():
+    out = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "data", NS, "silentgear_materials", "*.json")) +
+                    glob.glob(os.path.join(ROOT, "compat", "*", "data", NS, "silentgear_materials", "*.json"))):
+        out.setdefault(os.path.splitext(os.path.basename(f))[0], json.load(open(f, encoding="utf-8")))
+    return out
+
+
+def problems(parts):
+    found = []
+    for part, traits in parts.items():
+        ids = {t for t, _ in traits}
+        for ours, sg in SAME_AS_SG.items():
+            for s in sg:
+                if f"{NS}:{ours}" in ids and f"{SG}:{s}" in ids:
+                    found.append(("redundant", part, f"{ours} and {SG}:{s} do the same thing"))
+        if f"{NS}:unbreakable" in ids:
+            waste = sorted(ids & DURABILITY)
+            if waste:
+                found.append(("wasted", part, f"{', '.join(w.split(':')[1] for w in waste)} next to Unbreakable"))
+        if f"{SG}:heavy" in ids and ids & FASTER:
+            found.append(("clashing", part, f"heavy next to {', '.join(sorted(x.split(':')[1] for x in ids & FASTER))}"))
+        # set bonuses and Unbreakable cost the part nothing, so they don't count toward crowding
+        counted = {t for t in ids if not t.split(":")[1].startswith("set_") and t != f"{NS}:unbreakable"}
+        if len(counted) > 5:
+            found.append(("crowded", part, f"{len(counted)} traits"))
+    return found
+
+
+def main():
+    idx = json.load(open(os.path.join(HERE, "material_index.json"), encoding="utf-8"))
+    alloys = {a["id"] for a in json.load(open(os.path.join(ROOT, "assets", NS, "alloys.json"), encoding="utf-8"))}
+    by_mod, report = defaultdict(list), {}
+    for mid, mat in materials().items():
+        if mid in alloys:
+            continue
+        parts = {}
+        for p, v in (mat.get("properties") or {}).items():
+            if isinstance(v, dict) and v.get("traits"):
+                parts[p.split(":")[1]] = [(t["trait"], t.get("level", 1)) for t in v["traits"]]
+        mod = idx.get(mid, {}).get("mod", "?")
+        entry = {"material": mid, "mod": mod, "parts": parts, "problems": problems(parts)}
+        by_mod[mod].append(entry)
+        report[mid] = entry
+    if "--check" in sys.argv:
+        bad = [(m, k, p, t) for m, e in report.items() for k, p, t in e["problems"]]
+        for m, k, p, t in bad:
+            print(f"  FAIL {m} {p}: {k}: {t}")
+        print(f"material review: {len(report)} materials, {len(bad)} problems")
+        sys.exit(1 if bad else 0)
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--json" in sys.argv:
+        json.dump(report, open(sys.argv[sys.argv.index("--json") + 1], "w"), indent=1)
+        args = args[1:]
+    if args:
+        for mod in args:
+            for e in by_mod.get(mod, []):
+                print(e["material"])
+                for p, ts in e["parts"].items():
+                    print(f"  {p:9} " + ", ".join(t.split(":")[1] + ("" if lvl == 1 else f" {lvl}") +
+                                                  ("" if t.startswith(NS) else "*") for t, lvl in ts))
+                for kind, p, text in e["problems"]:
+                    print(f"  ! {kind} ({p}): {text}")
+        return
+    counts = defaultdict(lambda: defaultdict(int))
+    for mod, es in by_mod.items():
+        for e in es:
+            for kind, _, _ in e["problems"]:
+                counts[mod][kind] += 1
+    total = defaultdict(int)
+    for mod in sorted(counts, key=lambda m: -sum(counts[m].values())):
+        print(f"{mod:24} {len(by_mod[mod]):3} materials  " + ", ".join(f"{k} {v}" for k, v in sorted(counts[mod].items())))
+        for k, v in counts[mod].items():
+            total[k] += v
+    print("total: " + ", ".join(f"{k} {v}" for k, v in sorted(total.items())))
+
+
+if __name__ == "__main__":
+    main()

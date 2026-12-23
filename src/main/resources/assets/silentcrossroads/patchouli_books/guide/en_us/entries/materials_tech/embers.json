@@ -33,14 +33,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ember_crystal",
       "title": "Ember Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Emberforged II, Fiery II (tip); Fiery Forge II, Searing II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made in a machine.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Emberforged II (tip); Fiery Forge II, Searing II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made in a machine.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ember_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ember_shard",
       "title": "Ember Shard",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Emberforged I, Fiery I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made in a machine.",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Emberforged I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made in a machine.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ember_shard"
     },
     {

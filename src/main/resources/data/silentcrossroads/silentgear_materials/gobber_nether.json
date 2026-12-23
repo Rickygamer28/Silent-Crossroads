@@ -69,11 +69,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentgear:lucky"
         },
@@ -96,9 +91,9 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2708.0,
+      "durability": 2719.0,
       "enchantment_value": 17.0,
-      "harvest_speed": 15.0,
+      "harvest_speed": 15.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "silentcrossroads:incorrect_for_nether_gobber_tools",
         "level_hint": "4",
@@ -120,11 +115,6 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:flexible"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
         },
         {
           "conditions": [],

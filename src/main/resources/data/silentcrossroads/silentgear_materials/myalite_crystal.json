@@ -28,13 +28,13 @@
       "armor/chestplate": 7.1,
       "armor/helmet": 4.3,
       "armor/leggings": 5.7,
-      "armor_durability": 30.0,
+      "armor_durability": 31.0,
       "armor_toughness": 5.5,
       "attack_damage": 3.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1276.0,
+      "durability": 1331.0,
       "enchantment_value": 22.0,
       "harvest_speed": 11.5,
       "harvest_tier": {
@@ -58,11 +58,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:lustrous"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:reach"
         },
         {
           "conditions": [],
@@ -100,7 +95,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 141.0
+        "value": 147.0
       },
       "harvest_speed": {
         "operation": "ADD",

@@ -1148,7 +1148,9 @@ give("second_wind", 1, "diamond_heart")
 give("bounding", 1, "maze_slime")
 give("lunar", 1, "lacrima")
 give("tidecaller", 1, "water_essence")
-give("dread", 1, "monster_skin")  # a fletching is on arrows, where Dodge (worn armor) does nothing
+give("dread", 1, "monster_skin")
+# step 7
+give("kraken_grip", 1, "rope", part="binding")  # a fletching is on arrows, where Dodge (worn armor) does nothing
 give("farsight", 1, "farseer_arm")
 give("lucky_catch", 1, "fish_bones")
 give("crippling", 1, "froststalker_horn")
@@ -1539,6 +1541,55 @@ def retire():
     return changed
 
 
+# step 7: parts with more than five traits, trimmed by hand (off-theme picks, or a second trait doing the same job)
+TRIM = {
+    "alpha_yeti_fur": {"mighty"}, "awakened_draconium": {"sturdy"}, "awakened_supremium": {"organic"},
+    "bedrockium": {"sturdy"}, "chaos_heart": {"accelerate"}, "cursium": {"renew"},
+    "dragonsteel_fire": {"chilled", "malleable"}, "dragonsteel_ice": {"venom", "malleable"},
+    "dragonsteel_lightning": {"swift_swim", "malleable"}, "dwarf_star_alloy": {"hard"}, "gaia": {"renew"},
+    "insanium": {"organic", "renew"}, "perfect_buddysteel": {"brilliant"},
+    "true_perfect_buddysteel": {"brilliant", "fortunate"}, "prudentium": {"organic"}, "steeleaf_ingot": {"flexible"},
+    "unobtainium_vibranium_alloy": {"cure_wither"},
+}
+
+
+def tidy():
+    """Step 7 cleanup on every non-alloy material, after all traits are on: drop a Silent Gear trait that one of ours
+    already covers on the same part (ours takes the higher level), and durability or repair traits next to
+    Unbreakable, which never loses durability. See material_review.py."""
+    from material_review import SAME_AS_SG, DURABILITY
+    alloys = {a["id"] for a in json.load(open(os.path.join(ROOT, f"assets/{NS}/alloys.json")))}
+    sg_max, dropped = sg_max_levels(), 0
+    for path in glob.glob(os.path.join(ROOT, "**", "silentgear_materials", "*.json"), recursive=True):
+        if f"/{NS}/" not in path.replace(os.sep, "/") or os.path.basename(path)[:-5] in alloys:
+            continue
+        mat, dirty = json.load(open(path)), False
+        for props in (mat.get("properties") or {}).values():
+            if not isinstance(props, dict) or not props.get("traits"):
+                continue
+            lst = props["traits"]
+            by_id = {t["trait"]: t for t in lst}
+            drop = set()
+            for ours, sg in SAME_AS_SG.items():
+                mine = by_id.get(f"{NS}:{ours}")
+                for name in sg:
+                    theirs = by_id.get(f"silentgear:{name}")
+                    if mine and theirs:
+                        mine["level"] = min(max(mine["level"], theirs["level"]), max_level(mine["trait"], sg_max))
+                        drop.add(theirs["trait"])
+            if f"{NS}:unbreakable" in by_id:
+                drop |= set(by_id) & DURABILITY
+            drop |= {f"silentgear:{t}" for t in TRIM.get(os.path.basename(path)[:-5], ())} & set(by_id)
+            if drop:
+                lst[:] = [t for t in lst if t["trait"] not in drop]
+                dirty, dropped = True, dropped + len(drop)
+        if dirty:
+            with open(path, "w") as f:
+                json.dump(mat, f, indent=2, sort_keys=True)
+                f.write("\n")
+    return dropped
+
+
 def main():
     # traits
     lang_path = os.path.join(ROOT, f"assets/{NS}/lang/en_us.json")
@@ -1630,6 +1681,7 @@ def main():
     if empty:
         print("ring settings with no traits:", ", ".join(sorted(empty)))
     print(f"retired {len(RETIRED)} merged traits; {retire()} materials pointed at their replacements")
+    print(f"tidied: {tidy()} traits dropped (covered by another trait on the part, useless next to Unbreakable, or trimmed)")
     print(len(TRAITS), "traits,", sum(len(v) for v in ASSIGN.values()), "assignments; compat mods:", sorted(mods))
     return sorted(mods)
 

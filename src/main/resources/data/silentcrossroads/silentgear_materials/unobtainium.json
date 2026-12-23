@@ -60,22 +60,12 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:crushing"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:renew"
         },
         {
           "conditions": [],
@@ -124,22 +114,12 @@
         {
           "conditions": [],
           "level": 4,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 4,
           "trait": "silentgear:crushing"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:renew"
         },
         {
           "conditions": [],

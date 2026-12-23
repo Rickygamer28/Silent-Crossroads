@@ -66,11 +66,6 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:lucky"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentcrossroads:charmed"
         }
       ]

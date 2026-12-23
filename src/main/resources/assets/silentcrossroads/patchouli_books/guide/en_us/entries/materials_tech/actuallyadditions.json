@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/diamatine_crystal",
       "title": "Diamatine Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1606 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Imperial II (head); Ward Shell II, Bastion II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1678 durability.$(br)$(metal)$(l)Traits:$() Hard II, Imperial II, Polished II (head); Sturdy I (tip).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_diamatine_crystal"
     },
     {
@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/empowered_diamatine_crystal",
       "title": "Empowered Diamatine Crystal",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2304 durability.$(br)$(metal)$(l)Traits:$() Hard III, Sturdy III, Imperial III (head); Ward Shell III, Bastion III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Diamatine Crystal.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2304 durability.$(br)$(metal)$(l)Traits:$() Hard III, Imperial III, Polished III (head); Sturdy II (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Diamatine Crystal.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_diamatine_crystal"
     },
     {
@@ -52,14 +52,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/empowered_enori_crystal",
       "title": "Empowered Enori Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Bastion II, Forged II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Enori Crystal.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1477 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Forged II (head); Bastion I (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Enori Crystal.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_enori_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/empowered_palis_crystal",
       "title": "Empowered Palis Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky II, Aquatic II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Palis Crystal.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1432 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Aquatic II, Charmed II (head); Lucky I (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Palis Crystal.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_empowered_palis_crystal"
     },
     {
@@ -80,14 +80,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/enori_crystal",
       "title": "Enori Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 809 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Bastion I, Forged I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 853 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Forged I (head); Bastion I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_enori_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/palis_crystal",
       "title": "Palis Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 722 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Aquatic I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 757 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Aquatic I, Charmed I (head); Lucky I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_palis_crystal"
     },
     {

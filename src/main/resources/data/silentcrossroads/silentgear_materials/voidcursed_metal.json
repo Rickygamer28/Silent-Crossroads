@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 12.4
+        "value": 12.9
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -160,15 +160,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.4
+        "value": 3.0
       },
       "durability": {
         "operation": "ADD",
-        "value": 659.0
+        "value": 816.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.6
+        "value": 2.8
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",

@@ -61,11 +61,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:organic"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:fortunate"
         },
         {
@@ -77,11 +72,6 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:renew"
         },
         {
           "conditions": [],
@@ -124,11 +114,6 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:organic"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentgear:fortunate"
         },
@@ -141,11 +126,6 @@
           "conditions": [],
           "level": 4,
           "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:renew"
         },
         {
           "conditions": [],
@@ -194,11 +174,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:replant"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:organic"
         }
       ]
     }
