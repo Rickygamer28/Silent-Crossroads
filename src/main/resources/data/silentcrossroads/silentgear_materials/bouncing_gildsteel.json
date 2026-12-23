@@ -95,7 +95,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:slime_bounce"
+          "trait": "silentgear:bounce"
         }
       ]
     },
@@ -125,12 +125,12 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:slime_bounce"
+          "trait": "silentgear:bounce"
         },
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:bounce"
+          "trait": "silentgear:gold_digger"
         }
       ]
     }

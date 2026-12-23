@@ -75,7 +75,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/emu_feather",
       "title": "Emu Feather",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Dodge I (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Light I (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_emu_feather"
     },
     {
@@ -152,7 +152,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/racoon_tail",
       "title": "Racoon Tail",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Swift Sneak I, Lucky I, Bandit I (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Shade I, Lucky I, Bandit I (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_racoon_tail"
     },
     {

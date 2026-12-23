@@ -899,7 +899,10 @@ give("foresight", 2, "prescient_crystal")
 give("chaotic_overload", 2, "chaos_heart")
 give("chaos_splinter", 1, "chaos_shard", part="coating")
 give("thermocouple", 1, "constantan")
-give("insulated", 1, "treated_wood", "dielectric_rod", part="rod")
+# rods are on tools, where a damage ward does nothing: Immersive Engineering's treated wood rotates blocks like its
+# engineer's tools, Powah's dielectric rod shocks what it hits (trait rework step 1)
+give("wrench", 1, "treated_wood", part="rod")
+give("static_shock", 1, "dielectric_rod", part="rod")
 give("hardy", 1, "hemp_fiber", part="binding")
 give("hardy", 1, "hemp_fabric", part="grip")
 give("polished", 1, "chrome")
@@ -1000,7 +1003,7 @@ give("venomous", 1, "centipede_leg")
 give("death_roll", 1, "crocodile")
 give("ambush", 1, "dropbear_claw")
 give("elastic", 1, "elastic_tendon")
-give("dodge", 1, "emu_feather")
+give("silentgear:light", 1, "emu_feather")  # a fletching is on arrows, where Dodge (worn armor) does nothing
 give("farsight", 1, "farseer_arm")
 give("angler", 1, "fish_bones")
 give("frost_gore", 1, "froststalker_horn")
@@ -1192,6 +1195,18 @@ SG_NOT_TOOL = {"bastion", "turtle", "swift_swim", "moonwalker", "snow_walker", "
                "void_ward", "cure_poison", "cure_wither", "flutter", "floatstoner"}
 
 
+def worn_only(conditions):
+    """Whether a trait's conditions only let it work on armor or curios (an "or" of those gear types)."""
+    kinds = set()
+    for c in conditions:
+        values = c.get("values", []) if c.get("type") == "silentgear:or" else [c]
+        for v in values:
+            if v.get("type") != "silentgear:gear_type":
+                return False
+            kinds.add(v.get("gear_type"))
+    return bool(kinds) and kinds <= {"silentgear:armor", "silentgear:curio"}
+
+
 def works_on_tools(full):
     ns_, tid = full.split(":")
     if tid in ("unbreakable", "indestructible"):   # too strong to put on any gear through a two-ingot part
@@ -1201,10 +1216,14 @@ def works_on_tools(full):
     t = TRAITS.get(tid)
     if not t:
         return True
-    if t["conditions"] == ARMOR:
+    if t["conditions"] == ARMOR or worn_only(t["conditions"]):
         return False
     keys = []
     for e in t["effects"]:
+        # Silent Gear runs incoming-damage effects for worn armor only (GearEvents, ARMOR_SLOTS)
+        if e.get("type") in ("silentgear:negate_damage", f"{NS}:damage_reduction"):
+            keys.append("armor")
+            continue
         keys += list(e.get("attribute_modifiers", {})) + list(e.get("potion_effects", {}))
         if not e.get("attribute_modifiers") and not e.get("potion_effects"):
             keys.append("any")

@@ -85,7 +85,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:skyborn"
+          "trait": "silentcrossroads:swift_casting"
         }
       ]
     },
@@ -115,12 +115,12 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:skyborn"
+          "trait": "silentcrossroads:swift_casting"
         },
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:swift_casting"
+          "trait": "silentcrossroads:mana_well"
         }
       ]
     }

@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/witchcraft_bone",
       "title": "Witchcraft Bone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Chant Ward II, Lich Bane II (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Twilight Lich).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Dread II, Lich Bane II (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Twilight Lich).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_witchcraft_bone"
     }
   ],

@@ -85,7 +85,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:slime_bounce"
+          "trait": "silentcrossroads:chaos_strike"
         }
       ]
     },
@@ -115,12 +115,12 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:slime_bounce"
+          "trait": "silentcrossroads:chaos_strike"
         },
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:chaos_strike"
+          "trait": "silentgear:flexible"
         }
       ]
     }
