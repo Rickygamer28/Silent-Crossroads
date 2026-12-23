@@ -43,6 +43,7 @@ public class SilentCrossroads {
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.register(io.github.rickygamer28.silentcrossroads.bonus.BonusEngine.class);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.bonus.BonusCheck::onServerStarted);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.CraftingCheck::onServerStarted);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(io.github.rickygamer28.silentcrossroads.TraitCheck::onServerStarted);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ProgressCheck::onServerStarted);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(GearCommand::register);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ShowcaseCommand::register);

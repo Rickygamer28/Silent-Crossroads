@@ -212,6 +212,15 @@ jobs:
           craft_ok = any("[crafting check] passed" in l for l in log)
           print(f"Crafting check passed: {craft_ok}")
           progress_ok = any("[progress check] passed" in l for l in log)
+          # the trait mechanics really fire (TraitCheck); with the full test pack every case must run
+          trait_lines = [l for l in log if "[trait check]" in l]
+          for l in trait_lines:
+              print(l[:300])
+          trait_pass = [l for l in trait_lines if "[trait check] passed" in l]
+          trait_ok = bool(trait_pass)
+          if trait_ok and "${{ matrix.setup }}" == "with-test-pack":
+              trait_ok = ", 0 skipped)" in trait_pass[-1]
+          print(f"Trait check passed: {trait_ok}")
           print(f"Progress check passed: {progress_ok}")
           for l in log:
               if "[progress check]" in l:
@@ -262,7 +271,7 @@ jobs:
           cast_problems = [l for l in log if "[casting check]" in l and "casting problems:" in l]
           casting_ok = not cast_problems
           print(f"Casting check without problems: {casting_ok}")
-          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok or not progress_ok or not tech_ok or not casting_ok or not off_ok or not export_ok:
+          if not started or ours or not drill_ok or not bonus_ok or not craft_ok or not ek_ok or not progress_ok or not tech_ok or not casting_ok or not off_ok or not export_ok or not trait_ok:
               sys.exit(1)
           EOF
 
