@@ -1,0 +1,19 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.paralyzing_sting.desc"
+  },
+  "effects": [
+    {
+      "amount": 3,
+      "effect": "minecraft:slowness",
+      "hook": "arrow_effect",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 1.5
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.paralyzing_sting"
+  }
+}

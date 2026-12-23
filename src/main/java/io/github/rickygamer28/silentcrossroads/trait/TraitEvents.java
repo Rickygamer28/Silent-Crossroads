@@ -360,6 +360,29 @@ public final class TraitEvents {
         }
     }
 
+    // ------------------------------------------------------------------ Fletching traits: Silent Gear arrows run no
+    // trait hit effects of their own, so arrow traits read the arrow's stack here
+
+    @SubscribeEvent
+    public static void onArrowTraits(LivingIncomingDamageEvent event) {
+        if (!(event.getSource().getDirectEntity() instanceof net.minecraft.world.entity.projectile.AbstractArrow arrow)) return;
+        if (arrow.level().isClientSide) return;
+        ItemStack stack = arrow.getPickupItemStackOrigin();
+        if (stack.isEmpty()) return;
+        LivingEntity target = event.getEntity();
+        for (TraitScan.Found f : TraitScan.find(stack, Hook.ARROW_EFFECT)) {
+            int ticks = Math.round(f.value() * 20);
+            if (ticks > 0) {
+                f.effect().effect().ifPresent(effect ->
+                        target.addEffect(new MobEffectInstance(effect, ticks, Math.max(0, (int) f.effect().amount()))));
+            }
+        }
+        float bonus = TraitScan.total(TraitScan.find(stack, Hook.ARROW_DAMAGE));
+        if (bonus > 0) {
+            event.setAmount(event.getAmount() * (1 + bonus));
+        }
+    }
+
     // ------------------------------------------------------------------ Trophy Hunter: extra boss drops
 
     @SubscribeEvent

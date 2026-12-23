@@ -36,6 +36,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:reach"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:mana_mend"
         }
       ]
     },

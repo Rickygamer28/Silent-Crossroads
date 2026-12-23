@@ -44,6 +44,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:ignite"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:kindling"
         }
       ]
     }

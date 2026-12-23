@@ -63,6 +63,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:utheric"
         }
       ]
     },

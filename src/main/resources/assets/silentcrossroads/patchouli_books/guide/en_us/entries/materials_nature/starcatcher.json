@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/blue_crystal_fin",
       "title": "Blue Crystal Fin",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): caught by fishing.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Chilling Shot III (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): caught by fishing.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_blue_crystal_fin"
     },
     {

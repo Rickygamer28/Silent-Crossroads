@@ -162,7 +162,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/pixie_wings",
       "title": "Pixie Wings",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Pixie Dust II (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_pixie_wings"
     },
     {

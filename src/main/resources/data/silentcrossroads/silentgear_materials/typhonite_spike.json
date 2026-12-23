@@ -45,6 +45,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:serrated"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:armor_breaker"
         }
       ]
     }

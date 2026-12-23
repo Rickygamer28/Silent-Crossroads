@@ -27,6 +27,11 @@
           "conditions": [],
           "level": 4,
           "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:searing"
         }
       ]
     }

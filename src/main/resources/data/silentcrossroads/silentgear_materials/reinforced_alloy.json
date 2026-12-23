@@ -49,6 +49,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:dense"
         }
       ]
     }

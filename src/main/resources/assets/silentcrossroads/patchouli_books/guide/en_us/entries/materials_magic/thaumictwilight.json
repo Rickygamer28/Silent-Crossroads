@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/furious_pearl",
       "title": "Furious Pearl",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty III, Frenzy III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_furious_pearl"
     },
     {
@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ignis_gem",
       "title": "Ignis Gem",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty IV (setting).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Fiery Blood and Furious Pearl.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty IV, Searing III (setting).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): made from Fiery Blood and Furious Pearl.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ignis_gem"
     },
     {
@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/plague_pearl",
       "title": "Plague Pearl",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Ward Shell III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Ward Shell III, Hazmat Grip III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_plague_pearl"
     },
     {

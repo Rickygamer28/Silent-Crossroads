@@ -44,6 +44,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:moonwalker"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:sky_walker"
         }
       ]
     }

@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/divine_pearl",
       "title": "Divine Pearl",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II, Divinity II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_divine_pearl"
     },
     {

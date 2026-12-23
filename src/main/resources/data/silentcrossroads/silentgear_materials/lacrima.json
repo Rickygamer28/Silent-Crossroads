@@ -32,6 +32,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:swift_swim"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:lunar"
         }
       ]
     }

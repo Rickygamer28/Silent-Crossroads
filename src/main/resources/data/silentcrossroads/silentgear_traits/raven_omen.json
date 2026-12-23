@@ -1,0 +1,19 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.raven_omen.desc"
+  },
+  "effects": [
+    {
+      "amount": 0,
+      "effect": "minecraft:blindness",
+      "hook": "arrow_effect",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 2
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.raven_omen"
+  }
+}

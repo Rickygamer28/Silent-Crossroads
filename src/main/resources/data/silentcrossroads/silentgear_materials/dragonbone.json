@@ -54,6 +54,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:fireproof"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:trophy_hunter"
         }
       ]
     }

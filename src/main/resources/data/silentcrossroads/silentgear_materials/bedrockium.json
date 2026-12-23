@@ -72,6 +72,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:unyielding"
         }
       ]
     },
@@ -126,6 +131,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:unyielding"
         }
       ]
     },

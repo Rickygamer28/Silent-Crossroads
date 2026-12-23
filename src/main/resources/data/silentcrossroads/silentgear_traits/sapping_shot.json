@@ -1,0 +1,19 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.sapping_shot.desc"
+  },
+  "effects": [
+    {
+      "amount": 0,
+      "effect": "minecraft:weakness",
+      "hook": "arrow_effect",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 3
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.sapping_shot"
+  }
+}

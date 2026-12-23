@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/spikey_claws",
       "title": "Spikey Claws",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Dark Spike.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Sharp II, Blood Thirst II (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Dark Spike.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_spikey_claws"
     },
     {

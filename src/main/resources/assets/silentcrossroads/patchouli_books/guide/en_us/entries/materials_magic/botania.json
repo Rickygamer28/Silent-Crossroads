@@ -96,7 +96,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/red_string",
       "title": "Red String",
-      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Reach II (binding).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Pixie Dust.",
+      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Reach II, Mana Mend II (binding).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Pixie Dust.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_red_string"
     },
     {

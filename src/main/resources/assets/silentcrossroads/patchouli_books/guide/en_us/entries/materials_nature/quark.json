@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crab_leg",
       "title": "Crab Leg",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Reach I, Flexible I (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Reach I, Flexible I, Kraken Grip I (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_crab_leg"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crab_shell",
       "title": "Crab Shell",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic I, Sturdy I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic I, Sturdy I, Shell Retreat I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_crab_shell"
     },
     {
@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/glass_shard",
       "title": "Glass Shard",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp I, Brittle II (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp I, Brittle II, Grievous Wounds I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_glass_shard"
     },
     {
@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/moss_paste",
       "title": "Moss Paste",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Organic I, Flexible I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Organic I, Flexible I, Verdant I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_moss_paste"
     },
     {

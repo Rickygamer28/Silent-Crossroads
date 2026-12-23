@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/borer_essence",
       "title": "Borer Essence",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Chipping II, Crushing II (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Chipping II, Crushing II, Conductive II (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_borer_essence"
     },
     {
@@ -101,7 +101,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/maze_slime",
       "title": "Maze Slime",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Bounce I, Slime Bounce II (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Bounce I, Slime Bounce II, Bounding II (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_maze_slime"
     },
     {
@@ -115,7 +115,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/raven_feather",
       "title": "Raven Feather",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Raven Omen II (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_raven_feather"
     },
     {
@@ -141,14 +141,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/tanned_leather",
       "title": "Tanned Leather",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Light I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Treated Leather.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Light I, Dodge I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Treated Leather.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tanned_leather"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/treated_leather",
       "title": "Treated Leather",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Sturdy II (grip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Sturdy II (grip); Kinetic Absorb II (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_treated_leather"
     },
     {

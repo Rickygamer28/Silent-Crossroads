@@ -1,0 +1,19 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.dazing_shot.desc"
+  },
+  "effects": [
+    {
+      "amount": 0,
+      "effect": "minecraft:nausea",
+      "hook": "arrow_effect",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 4
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.dazing_shot"
+  }
+}

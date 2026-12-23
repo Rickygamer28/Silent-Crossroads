@@ -27,6 +27,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:cursed"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:harbingers_bane"
         }
       ]
     }

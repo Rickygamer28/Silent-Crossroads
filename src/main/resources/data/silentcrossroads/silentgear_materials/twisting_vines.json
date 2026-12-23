@@ -35,6 +35,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:racker"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:grasp"
         }
       ]
     }

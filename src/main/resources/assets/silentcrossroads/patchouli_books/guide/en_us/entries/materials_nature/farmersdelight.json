@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/straw",
       "title": "Straw",
-      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Hearty I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): grown on a farm.",
+      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Hearty I, Bountiful Harvest I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): grown on a farm.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_straw"
     }
   ],

@@ -1,7 +1,7 @@
 {
  "abyssal_bedrockium": {
   "difficulty": 3.0,
-  "target": 0.435
+  "target": 0.42
  },
  "ambergild": {
   "difficulty": 3.25,
@@ -73,7 +73,7 @@
  },
  "cinderforged_steel": {
   "difficulty": 2.375,
-  "target": 0.32
+  "target": 0.295
  },
  "collapsar_steel": {
   "difficulty": 3.5,
@@ -329,7 +329,7 @@
  },
  "solar_ember": {
   "difficulty": 2.625,
-  "target": 0.45
+  "target": 0.435
  },
  "soulgilt": {
   "difficulty": 2.75,
