@@ -71,7 +71,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:emeradic"
+          "trait": "silentcrossroads:plunderer"
         }
       ]
     },
@@ -120,7 +120,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:emeradic"
+          "trait": "silentcrossroads:plunderer"
         }
       ]
     },

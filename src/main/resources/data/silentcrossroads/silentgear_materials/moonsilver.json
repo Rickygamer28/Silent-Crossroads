@@ -72,7 +72,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:moonlit"
+          "trait": "silentcrossroads:sky_walker"
         }
       ]
     },
@@ -120,7 +120,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:moonlit"
+          "trait": "silentcrossroads:sky_walker"
         }
       ]
     }

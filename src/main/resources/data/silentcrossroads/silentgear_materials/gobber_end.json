@@ -85,7 +85,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:ender_step"
+          "trait": "silentcrossroads:end_ward"
         },
         {
           "conditions": [],
@@ -149,7 +149,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:ender_step"
+          "trait": "silentcrossroads:end_ward"
         },
         {
           "conditions": [],

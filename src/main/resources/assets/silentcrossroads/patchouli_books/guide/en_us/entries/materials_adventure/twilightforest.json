@@ -45,7 +45,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/emperors_cloth",
       "title": "Emperor's Cloth",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Trophy Hunter II, Brilliant I, Flexible II (grip); Lucky II, Regal II (lining).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Trophy Hunter II, Brilliant I, Flexible II (grip); Lucky II, Charmed II (lining).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_emperors_cloth"
     },
     {

@@ -27,11 +27,6 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:sky_walker"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentcrossroads:moonlit"
         }
       ]
     },

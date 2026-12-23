@@ -125,7 +125,7 @@
  },
  "endbound_alloy": {
   "difficulty": 4.125,
-  "target": 0.645
+  "target": 0.655
  },
  "eternium": {
   "difficulty": 5.0,
@@ -141,7 +141,7 @@
  },
  "frostcircuit_steel": {
   "difficulty": 2.875,
-  "target": 0.48
+  "target": 0.495
  },
  "frostforged_steel": {
   "difficulty": 4.75,
@@ -185,7 +185,7 @@
  },
  "infernal_dawnsteel": {
   "difficulty": 2.875,
-  "target": 0.43
+  "target": 0.46
  },
  "ironclad_composite": {
   "difficulty": 4.375,
@@ -261,7 +261,7 @@
  },
  "quadrivium_gold": {
   "difficulty": 4.5,
-  "target": 0.78
+  "target": 0.79
  },
  "quantum_iridite": {
   "difficulty": 3.375,
@@ -337,7 +337,7 @@
  },
  "sourcesalt": {
   "difficulty": 4.25,
-  "target": 0.78
+  "target": 0.79
  },
  "sovereign_alloy": {
   "difficulty": 5.0,

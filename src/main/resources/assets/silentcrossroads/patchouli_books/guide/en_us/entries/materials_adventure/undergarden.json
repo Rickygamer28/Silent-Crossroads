@@ -38,7 +38,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/froststeel",
       "title": "Froststeel",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1716 durability.$(br)$(metal)$(l)Traits:$() Froststeel Chill I, Chilled I, Snow Walker I (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in a mod's own dimension.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1716 durability.$(br)$(metal)$(l)Traits:$() Crippling I, Chilled I, Snow Walker I (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_c_ingots_froststeel"
     },
     {

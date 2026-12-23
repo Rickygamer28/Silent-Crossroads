@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/celestial_pearl",
       "title": "Celestial Pearl",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Reach III, Wind Rider III (tip); Sky Walker III, Moonlit III (setting).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): made from Ender Pearl and Ichor.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Reach III, Wind Rider III (tip); Sky Walker III (setting).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): made from Ender Pearl and Ichor.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_celestial_pearl"
     },
     {

@@ -33,7 +33,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 10.3
+        "value": 10.5
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -75,12 +75,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:ender_step"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:ender_lock"
+          "trait": "silentcrossroads:end_ward"
         },
         {
           "conditions": [],
@@ -134,12 +129,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:ender_step"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentcrossroads:ender_lock"
+          "trait": "silentcrossroads:end_ward"
         },
         {
           "conditions": [],

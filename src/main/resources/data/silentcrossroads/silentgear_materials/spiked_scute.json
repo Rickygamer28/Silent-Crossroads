@@ -52,11 +52,6 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:thorns"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentcrossroads:spiked"
         }
       ]

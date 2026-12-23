@@ -1,19 +1,19 @@
 {
   "conditions": [],
   "description": {
-    "translate": "trait.silentcrossroads.flock_strike.desc"
+    "translate": "trait.silentcrossroads.charmed.desc"
   },
   "effects": [
     {
       "attribute_modifiers": {
         "all/any": [
           {
-            "attribute": "minecraft:generic.attack_knockback",
+            "attribute": "minecraft:generic.luck",
             "operation": "add_value",
             "values": [
-              0.5,
               1.0,
-              1.5
+              2.0,
+              3.0
             ]
           }
         ]
@@ -23,6 +23,6 @@
   ],
   "max_level": 3,
   "name": {
-    "translate": "trait.silentcrossroads.flock_strike"
+    "translate": "trait.silentcrossroads.charmed"
   }
 }

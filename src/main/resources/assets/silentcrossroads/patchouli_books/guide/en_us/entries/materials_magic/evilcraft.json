@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/corrupted_tear",
       "title": "Corrupted Tear",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Heart III, Bastion III, Cursed I (coating); Shade III, Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Chant Ward III, Bastion III, Cursed I (coating); Shade III, Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_corrupted_tear"
     },
     {

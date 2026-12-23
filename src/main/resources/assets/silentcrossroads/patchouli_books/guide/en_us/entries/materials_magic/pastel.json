@@ -24,7 +24,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/citrine_shard",
       "title": "Citrine Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 752 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Citrine Luck I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 752 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lucky I, Charmed I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_citrine_shard"
     },
     {
@@ -52,7 +52,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/moonstone_shard",
       "title": "Moonstone Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1836 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I, Lustrous I, Moonlit I (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1836 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I, Lustrous I, Sky Walker I (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_moonstone_shard"
     },
     {
@@ -101,7 +101,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/storm_stone",
       "title": "Storm Stone",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Stormborn II, Static Shock II (tip); Frenzy II, Reach II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld (takes time).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Stormborn II, Crippling II (tip); Frenzy II, Reach II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld (takes time).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_storm_stone"
     },
     {

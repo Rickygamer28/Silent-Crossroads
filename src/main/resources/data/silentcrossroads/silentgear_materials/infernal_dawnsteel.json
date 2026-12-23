@@ -77,12 +77,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:infernal"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:magma_heart"
+          "trait": "silentcrossroads:fiery_forge"
         }
       ]
     },
