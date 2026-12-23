@@ -104,11 +104,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:cure_wither"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:harbingers_bane"
         }

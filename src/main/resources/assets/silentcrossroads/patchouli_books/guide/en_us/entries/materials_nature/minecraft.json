@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/echo_shard",
       "title": "Echo Shard",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Ancient II, Flexible II, Kitty Vision I (handle).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): found in chests in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Ancient II, Flexible II, Sculk Silence II (handle).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): found in chests in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_echo_shard"
     },
     {
@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/nether_star",
       "title": "Nether Star",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Withering III, Mighty II (tip); Harbinger's Bane III, Cure Wither I, Starborn III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Withering III, Mighty II (tip); Harbinger's Bane III, Starborn III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_nether_star"
     },
     {

@@ -31,14 +31,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/gronckle_iron",
       "title": "Gronckle Iron",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1970 durability.$(br)$(metal)$(l)Traits:$() Gronckle Forged II, Sturdy II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.$(br)$(metal)$(l)Full set:$() Dragonhide II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2153 durability.$(br)$(metal)$(l)Traits:$() Gronckle Forged II, Malleable II, Steadfast I (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.$(br)$(metal)$(l)Full set:$() Dragonhide II.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_gronckle_iron"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/gronckle_scale",
       "title": "Gronckle Scales",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy II, Heat-Resistant II, Hard II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Heat-Resistant II, Hard II, Gronckle Forged II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_gronckle_scale"
     },
     {

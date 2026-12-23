@@ -225,7 +225,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/witherbone",
       "title": "Witherbone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Withering II, Cure Wither I, Flexible II (handle).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Nether.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Withering II, Flexible II (handle).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_witherbone"
     }
   ],
