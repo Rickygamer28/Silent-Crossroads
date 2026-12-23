@@ -28,7 +28,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 244.0
+        "value": 243.0
       },
       "traits": [
         {
@@ -44,7 +44,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:crushing_claw"
+          "trait": "silentcrossroads:phasing"
         }
       ]
     }

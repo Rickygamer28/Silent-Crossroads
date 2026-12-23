@@ -217,7 +217,7 @@
  },
  "moonsilver": {
   "difficulty": 3.25,
-  "target": 0.6
+  "target": 0.59
  },
  "mossbound_iron": {
   "difficulty": 4.375,
@@ -297,7 +297,7 @@
  },
  "sanctum_silver": {
   "difficulty": 3.375,
-  "target": 0.575
+  "target": 0.565
  },
  "shadow_utherium": {
   "difficulty": 4.0,

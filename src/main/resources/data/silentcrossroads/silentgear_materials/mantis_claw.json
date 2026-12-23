@@ -28,7 +28,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 244.0
+        "value": 243.0
       },
       "traits": [
         {
@@ -49,7 +49,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:mantis_strike"
+          "trait": "silentcrossroads:ambush"
         }
       ]
     }

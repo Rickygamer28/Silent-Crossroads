@@ -156,7 +156,7 @@ P = {
     # Mystical Agradditions
     "agradditions_dragon_scale": ("Dragon Scale", 0xFF3A2A4A, ["organic", "endgame"],
                                   ["mysticalagradditions:dragon_scale"], "L",
-                                  {"coating": ["sc:ender_scale", "bastion", "sc:dragonhide"]}),
+                                  {"coating": ["sc:chant_ward", "bastion", "sc:dragonhide"]}),
     "withering_soul": ("Withering Soul", 0xFF454848, ["organic", "endgame"], ["mysticalagradditions:withering_soul"], "L",
                        {"tip": ["sc:serrated", "sc:wicked"], "setting": ["sc:harbingers_bane"]}),
     # Hybrid Aquatic

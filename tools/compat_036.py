@@ -121,7 +121,7 @@ P = {
     "shed_snake_skin": ("Shed Snake Skin", 0xFFC8D2DC, ["organic", "basic"], ["alexsmobs:shed_snake_skin"], "E",
                         {"binding": ["flexible", "light"], "lining": ["flexible"]}),
     "dragonskin": ("Dragonskin", 0xFF18151A, ["organic", "endgame"], ["irons_spellbooks:dragonskin"], "X",
-                   {"lining": ["sc:dragonhide", "sc:ender_scale"], "coating": ["sc:dragonhide", "sc:ender_scale", "bastion"]}),
+                   {"lining": ["sc:dragonhide", "sc:chant_ward"], "coating": ["sc:dragonhide", "sc:chant_ward", "bastion"]}),
     "divine_pearl": ("Divine Pearl", 0xFFB38B83, ["gem", "intermediate"], ["irons_spellbooks:divine_pearl"], "M",
                      {"setting": ["holy", "lucky"]}),
     "minotaur_horn": ("Minotaur Horn", 0xFF8F6B4A, ["organic", "advanced"], ["thaumictwilight:minotaur_horn"], "L",

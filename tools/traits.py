@@ -251,10 +251,12 @@ trait("adamant_will", "Adamant Will", "Immune to Weakness and Mining Fatigue; Th
       mod="thaumaturge")
 trait("primal_surge", "Primal Surge", "More damage", [cdmg(0.1)], conditions=TOOL)
 trait("frostproof", "Frostproof", "Immune to freezing", [negate("minecraft:is_freezing", 0.34)])
-trait("silver_bane", "Silver Bane", "More damage to undead", [cdmg(0.2, target_tag="minecraft:undead")])
+# banes work both ways, like the boss banes: more damage to their group with tools, less damage from it on armor
+trait("undead_bane", "Undead Bane", "More damage to undead; less damage from them",
+      [cdmg(0.2, target_tag="minecraft:undead"), reduce(0.05, attacker_tag="minecraft:undead")])
 trait("verdant", "Verdant", "Repairs near leaves", [crepair(15, "near_block", "minecraft:leaves")])
-trait("crimson_rite", "Crimson Rite", "More damage to crimson cultists and eldritch mobs",
-      [cdmg(0.2, target_tag=T_("crimson_cult"))])
+trait("crimson_rite", "Crimson Rite", "More damage to crimson cultists and eldritch mobs; less damage from them",
+      [cdmg(0.2, target_tag=T_("crimson_cult")), reduce(0.05, attacker_tag=T_("crimson_cult"))])
 trait("lucid", "Lucid", "Immune to Darkness and Blindness; night vision on helmets",
       [cancel("minecraft:darkness", "minecraft:blindness"), wielder("minecraft:night_vision", [1], "silentgear:helmet")])
 trait("aer_cap", "Aer Cap", "Faster movement and less fall damage",
@@ -275,8 +277,8 @@ trait("starlight_lens", "Starlight Lens", "Haste in daylight under the open sky"
 trait("lunar", "Lunar", "Stronger the fuller the moon; regeneration at full moon",
       [cdmg(0.1, "moonlight"), ceffect("minecraft:regeneration", "full_moon")])
 trait("overgrown", "Overgrown", "Repairs in sunlight", [crepair(30, "sunlight")])
-trait("vengeance_bane", "Vengeance Bane", "More damage to EvilCraft's vengeance spirits",
-      [cdmg(0.3, target_tag=T_("vengeance_spirits"))])
+trait("vengeance_bane", "Vengeance Bane", "More damage to EvilCraft's vengeance spirits; less damage from them",
+      [cdmg(0.3, target_tag=T_("vengeance_spirits")), reduce(0.05, attacker_tag=T_("vengeance_spirits"))])
 trait("lunar_fury", "Lunar Fury", "More damage at full moon", [cdmg(0.1, "full_moon")])
 trait("gilded", "Gilded", "A little luck", [attr("minecraft:generic.luck", [0.5, 1.0, 1.5])])
 trait("topaz_glow", "Topaz Glow", "Night vision on helmets", [wielder("minecraft:night_vision", [1], "silentgear:helmet")])
@@ -305,7 +307,7 @@ trait("budding_growth", "Budding Growth", "Chance of extra gem drops when mining
         "ingredient": {"tag": "c:gems"}, "matched_items_text_for_wiki": "gems"}], conditions=HARVEST)
 trait("crippling", "Crippling", "Hits slow the target", [target("minecraft:slowness", 1, amplifier=1)],
       conditions=TOOL)
-trait("dark_edge", "Dark Edge", "More damage to Nether mobs", [cdmg(0.1, target_tag=T_("nether_mobs"))])
+trait("dark_edge", "Dark Edge", "More damage to Nether mobs; less damage from them", [cdmg(0.1, target_tag=T_("nether_mobs")), reduce(0.05, attacker_tag=T_("nether_mobs"))])
 trait("restonia", "Restonia", "Haste while held", [ceffect("minecraft:haste")], conditions=TOOL)
 trait("void_edge", "Void Edge", "More damage in darkness", [cdmg(0.1, "dark")])
 trait("plunderer", "Plunderer", "Looting on weapons", [enchant("minecraft:looting", [1, 2, 3])])
@@ -326,12 +328,12 @@ trait("prosperous", "Prosperous", "Fortune on tools", [enchant("minecraft:fortun
 trait("hazmat_grip", "Hazmat Grip", "Immune to poison", [cancel("minecraft:poison")])
 
 # Adventure and boss mods
-trait("dragonfire", "Dragonfire", "More damage to ice dragons and other ice creatures", [cdmg(0.2, target_tag=T_("ice_creatures"))])
+trait("dragonfire", "Dragonfire", "More damage to ice dragons and other ice creatures; less damage from them", [cdmg(0.2, target_tag=T_("ice_creatures")), reduce(0.05, attacker_tag=T_("ice_creatures"))])
 trait("frostbite", "Frostbite", "Hits freeze the target in place; more damage to fire creatures",
       [target("iceandfire:frozen", 1), cdmg(0.2, target_tag=T_("fire_creatures"))], mod="iceandfire")
 trait("stormcaller", "Stormcaller", "More damage while it storms; immune to lightning",
       [cdmg(0.2, "storming"), negate("minecraft:is_lightning", 0.34)])
-trait("phasing", "Phasing", "Extra damage against armored targets",
+trait("phasing", "Phasing", "More damage against armored targets",
       [cdmg(0.01, per_armor=True, max_bonus=0.2)], conditions=TOOL)
 trait("troll_hide", "Troll Hide", "Regeneration in darkness; knockback resistance",
       [ceffect("minecraft:regeneration", "dark"),
@@ -358,14 +360,14 @@ trait("void_rift", "Void Rift", "Chance to dodge hits; less damage from the Ende
       [reduce(dodge=0.02), reduce(0.05, attacker_tag=T_("ender_guardian"))], conditions=ARMOR)
 trait("monstrous_charge", "Monstrous Charge", "More knockback; less damage from the Netherite Monstrosity",
       [attr("minecraft:generic.attack_knockback", [1.0, 2.0, 3.0]), reduce(0.05, attacker_tag=T_("netherite_monstrosity"))])
-trait("cataclysm_bone", "Grave Bane", "More damage to Koboletons and the Maledictus", [cdmg(0.1, target_tag=T_("cataclysm_undead"))])
+trait("cataclysm_bone", "Grave Bane", "More damage to Koboletons and the Maledictus; less damage from them", [cdmg(0.1, target_tag=T_("cataclysm_undead")), reduce(0.05, attacker_tag=T_("cataclysm_undead"))])
 trait("rooted", "Rooted", "Repairs on grass or dirt; immune to hunger",
       [crepair(10, "on_block", "minecraft:dirt"), cancel("minecraft:hunger")])
 trait("photosynthesis", "Photosynthesis", "Repairs in sunlight", [crepair(10, "sunlight")])
 trait("armor_breaker", "Armor Breaker", "More damage the more armor the target has; more to Knight Phantoms",
       [cdmg(0.01, per_armor=True, max_bonus=0.25), cdmg(0.2, target_tag=T_("knight_phantoms"))], conditions=TOOL)
 trait("fiery_forge", "Fiery Forge", "Fire resistance while worn", [wielder("minecraft:fire_resistance", [1])])
-trait("ghast_bane", "Ghast Bane", "More damage to ghasts, the Ur-Ghast and Carminite ghasts", [cdmg(0.2, target_tag=T_("ghasts"))])
+trait("ghast_bane", "Ghast Bane", "More damage to ghasts, the Ur-Ghast and Carminite ghasts; less damage from them", [cdmg(0.2, target_tag=T_("ghasts")), reduce(0.05, attacker_tag=T_("ghasts"))])
 trait("serpent_coil", "Serpent Coil", "Knockback resistance",
       [attr("minecraft:generic.knockback_resistance", [0.1, 0.2, 0.3], key="armor/armor")])
 trait("insulated_fur", "Insulated", "Immune to freezing and Twilight Forest's Frosted",
@@ -466,7 +468,7 @@ trait("armor_shredder", "Armor Shredder", "Hits ignore 5% of the target's armor 
 trait("echo_sense", "Echo Sense", "Mobs near you glow while you stand in the dark", [reveal(6, "dark")])
 trait("wardens_resolve", "Warden's Resolve", "Immune to Darkness; less damage from the Warden and the Stalker",
       [cancel("minecraft:darkness"), reduce(0.08, attacker_tag=T_("wardens"))])
-trait("sculk_bane", "Sculk Bane", "More damage to the Warden and sculk creatures", [cdmg(0.2, target_tag=T_("sculk_mobs"))])
+trait("sculk_bane", "Sculk Bane", "More damage to the Warden and sculk creatures; less damage from them", [cdmg(0.2, target_tag=T_("sculk_mobs")), reduce(0.05, attacker_tag=T_("sculk_mobs"))])
 trait("soul_leech", "Soul Leech", "Heals you for 3% of the damage you deal per level",
       [onhit("life_steal", 0.03)], conditions=TOOL)
 trait("soul_harvest", "Soul Harvest", "Kills give a few seconds of Regeneration",
@@ -517,7 +519,6 @@ trait("tidal", "Tidal", "Water breathing", [wielder("minecraft:water_breathing",
 trait("royal_guard", "Royal Guard", "More armor toughness",
       [attr("minecraft:generic.armor_toughness", [1.0, 2.0, 3.0], key="armor/armor")])
 trait("dread", "Dread", "Hits blind the target", [target("minecraft:blindness", 2)])
-trait("mantis_strike", "Mantis Strike", "More damage while falling (critical hits)", [cdmg(0.1, "falling")])
 trait("kraken_grip", "Kraken Grip", "Hits pull the target toward you", [onhit("pull", 0.3)], conditions=TOOL)
 trait("burrower", "Burrower", "Faster mining on dirt and sand", [mining("minecraft:mineable/shovel", 0.1)],
       conditions=HARVEST)
@@ -572,7 +573,7 @@ trait("grasp", "Grasp", "More block and entity reach",
 trait("battering", "Battering", "More knockback", [attr("minecraft:generic.attack_knockback", [0.5, 1.0, 1.5])])
 trait("bandit", "Bandit", "Looting on weapons", [enchant("minecraft:looting", [1, 1, 2])])
 trait("shell_up", "Shell Up", "Resistance while sneaking", [ceffect("minecraft:resistance", "sneaking")])
-trait("magma_bite", "Magma Bite", "More damage to fire-immune mobs", [cdmg(0.15, target_tag=T_("fire_immune"))])
+trait("magma_bite", "Magma Bite", "More damage to fire-immune mobs; less damage from them", [cdmg(0.15, target_tag=T_("fire_immune")), reduce(0.05, attacker_tag=T_("fire_immune"))])
 trait("spiked", "Spiked", "Thorns on armor", [enchant("minecraft:thorns", [1, 2, 3])], conditions=ARMOR)
 trait("hibernate", "Hibernate", "Regeneration while sneaking", [ceffect("minecraft:regeneration", "sneaking")])
 trait("stampede", "Stampede", "Faster sprinting", [ceffect("minecraft:speed", "sprinting")])
@@ -580,16 +581,9 @@ trait("myalite", "Myalite", "More block reach", [attr("minecraft:player.block_in
 trait("ravager", "Ravager", "More knockback and knockback resistance",
       [attr("minecraft:generic.attack_knockback", [0.5, 1.0, 1.5]),
        attr("minecraft:generic.knockback_resistance", [0.05, 0.1, 0.15], key="armor/armor")])
-trait("ender_scale", "Ender Scale", "Less magic damage, including dragon's breath",
-      [negate("minecraft:witch_resistant_to", 0.1)], conditions=ARMOR)
 trait("sand_runner", "Sand Runner", "Faster on sand", [ceffect("minecraft:speed", "on_block", block_tag="minecraft:sand")])
-trait("thrasher_bite", "Thrasher Bite", "More damage to targets in water", [cdmg(0.1, in_water=True)])
-trait("crushing_claw", "Crushing Claw", "More damage against armored targets",
-      [cdmg(0.01, per_armor=True, max_bonus=0.15)])
 trait("elder_guard", "Elder Guard", "Immune to Mining Fatigue", [cancel("minecraft:mining_fatigue")])
 trait("searing", "Searing", "Fire resistance in lava", [ceffect("minecraft:fire_resistance", "in_lava")])
-trait("soul_ward", "Undead Ward", "Less damage from undead", [reduce(0.05, attacker_tag="minecraft:undead")],
-      conditions=ARMOR)
 trait("binding", "Binding", "Hits pull mobs toward you", [onhit("pull", 0.2)], conditions=TOOL)
 trait("sculk_silence", "Sculk Silence", "Immune to Darkness", [cancel("minecraft:darkness")])
 trait("starborn", "Starborn", "Immune to wither; repairs slowly", [cancel("minecraft:wither"), crepair(10, "always")])
@@ -827,7 +821,7 @@ give("ordo_seal", 1, "amber")
 give("tainted", 1, "taint_fibre", part="binding")
 give("vis_weave", 1, "thaumic_fabric", part="lining")
 give("vis_weave", 1, "thaumium", "void_metal")
-give("silver_bane", 1, "dark_metal")  # 0.36: Born in Chaos's dark metal, forged against its undead hordes  # 0.35: Thaumaturge's own metals lower vis costs too
+give("undead_bane", 1, "dark_metal")  # 0.36: Born in Chaos's dark metal, forged against its undead hordes  # 0.35: Thaumaturge's own metals lower vis costs too
 # 0.35: Malum's crafting gems carry Malum's attributes
 give("infernal_spirit", 1, "blazing_quartz")
 give("soul_ward_halo", 1, "refined_soulstone")
@@ -837,7 +831,7 @@ give("mana_weave", 1, "blank_thread", part="binding")
 give("adamant_will", 2, "adaminite")
 give("primal_surge", 2, "mithminite")
 give("frostproof", 1, "zeith_fur", part="lining")
-give("silver_bane", 1, "arcane_silver")
+give("undead_bane", 1, "arcane_silver")
 give("verdant", 1, "silverleaf")
 give("crimson_rite", 2, "crimson_alloy")
 give("lucid", 2, "dream_metal")
@@ -945,7 +939,7 @@ give("chant_ward", 2, "purple_geode")
 give("royal_guard", 1, "monarch_scale", part="coating")
 give("dread", 1, "nightmare_scale", part="coating")
 give("crippling", 1, "basilisk_fang", part="tip")
-give("mantis_strike", 1, "mantis_claw", part="tip")
+give("ambush", 1, "mantis_claw", part="tip")
 give("kraken_grip", 1, "kraken_tooth", part="tip")
 give("burrower", 1, "worm_tooth", part="tip")
 give("scaled", 1, "lizzy_scale", part="coating")
@@ -994,14 +988,14 @@ give("bounding", 1, "kangaroo_hide", part="lining")
 give("myalite", 1, "myalite_crystal")
 give("frenzy", 1, "bonded_leather", part="grip")
 give("ravager", 1, "ravager_hide", part="grip")
-give("ender_scale", 2, "ender_dragon_scale", part="coating")
+give("chant_ward", 2, "ender_dragon_scale", part="coating")
 give("hardy", 1, "silk", part="binding")
 give("sand_runner", 1, "antlion_fur", part="lining")
-give("thrasher_bite", 1, "thrasher_tooth", part="tip")
-give("crushing_claw", 1, "karkinos_claw", part="tip")
+give("death_roll", 1, "thrasher_tooth", part="tip")
+give("phasing", 1, "karkinos_claw", part="tip")
 give("elder_guard", 1, "elderscale", part="coating")
 give("searing", 1, "lava_crab_claw", part="tip")
-give("soul_ward", 1, "soulscale", part="coating")
+give("undead_bane", 1, "soulscale", part="coating")
 give("binding", 1, "chains")
 give("warp_strike", 1, "ender_pearl")
 give("sculk_silence", 1, "echo_shard")
@@ -1304,7 +1298,7 @@ def write(path, obj):
         f.write("\n")
 
 
-# Traits merged into another that did exactly the same (trait rework step 2): retired id -> the trait that replaces
+# Traits merged into another that did the same thing (trait rework steps 2 and 3): retired id -> the trait that replaces
 # it. Their files and names are removed, and every material that still names one gets the replacement instead (the
 # higher level wins where a part ends up with both).
 RETIRED = {
@@ -1324,6 +1318,9 @@ RETIRED = {
     "naga_venom": "venomous",
     "septic_bite": "serrated",
     "thorns": "spiked",
+    # step 3: near duplicates (the more-used trait's numbers stay) and the undead pair, now one two-way bane
+    "mantis_strike": "ambush", "thrasher_bite": "death_roll", "crushing_claw": "phasing", "ender_scale": "chant_ward",
+    "silver_bane": "undead_bane", "soul_ward": "undead_bane",
 }
 
 
