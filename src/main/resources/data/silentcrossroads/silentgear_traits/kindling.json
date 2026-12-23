@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "gear_type": "silentgear:tool",
+      "type": "silentgear:gear_type"
+    }
+  ],
+  "description": {
+    "translate": "trait.silentcrossroads.kindling.desc"
+  },
+  "effects": [
+    {
+      "hook": "kindling",
+      "type": "silentcrossroads:mod_hook"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.kindling"
+  }
+}

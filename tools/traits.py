@@ -496,6 +496,22 @@ trait("shell_retreat", "Shell Retreat", "Dropping below 30% health gives Resista
       [hook("shell_retreat", value=3, interval=60)])
 trait("lucky_catch", "Lucky Catch", "Fishing has a 5% chance per level to also land a treasure",
       [hook("lucky_catch", value=0.05)])
+trait("wisdom", "Wisdom", "10% more experience from everything per level while you wear or hold this",
+      [hook("wisdom", value=0.1)])
+trait("kindred", "Kindred", "Your tamed pets within 16 blocks regenerate while you wear or hold this", [hook("kindred")])
+trait("heat_sink", "Heat Sink", "Fire damage repairs this gear (2 durability per level)", [hook("heat_sink", value=2)])
+trait("static_discharge", "Static Discharge", "Every 8th hit shocks enemies around the target for 2 damage per level",
+      [hook("static_discharge", value=2)], conditions=TOOL)
+trait("meat_grinder", "Meat Grinder", "Mobs you kill have a 10% chance per level to drop one more of their drops",
+      [hook("meat_grinder", value=0.1)], conditions=TOOL)
+trait("tail_drop", "Tail Drop",
+      "Dropping below 25% health gives Speed II and Invisibility for 3 seconds per level, once every 2 minutes",
+      [hook("tail_drop", value=3, interval=120)])
+trait("echo_mark", "Echo Mark", "Arrows make what they hit glow for 5 seconds per level", [hook("echo_mark", value=5)])
+trait("kindling", "Kindling", "Hitting a burning target sets the mobs around it on fire", [hook("kindling")],
+      conditions=TOOL)
+trait("dispel", "Dispel", "Hits have a 15% chance per level to remove one of the target's beneficial effects",
+      [hook("dispel", value=0.15)], conditions=TOOL)
 trait("feeding_frenzy", "Feeding Frenzy", "Each hit on the same target within 3 seconds deals 3% more per level, up to 4 more hits",
       [hook("feeding_frenzy", value=0.03)], conditions=TOOL, mod="hybrid_aquatic")
 # Oritech and Industrial Foregoing
@@ -1008,7 +1024,19 @@ give("riposte", 1, "steel_chainmail", part="lining")
 give("moon_mend", 1, "selenite")
 give("shell_retreat", 1, "snail_shell", "big_snail_shell", part="coating")
 give("lucky_catch", 1, "elderscale", part="coating")
-give("lucky_catch", 1, "lava_crab_claw", part="tip")  # a fletching is on arrows, where Dodge (worn armor) does nothing
+give("lucky_catch", 1, "lava_crab_claw", part="tip")
+# third batch: the last mods without a mechanic of their own
+give("wisdom", 1, "warden_tendril", part="binding")
+give("kindred", 1, "silk", part="binding")
+give("heat_sink", 1, "belzium")
+give("heat_sink", 1, "belzium", part="coating")
+give("static_discharge", 1, "chrome", "nichrome")
+give("meat_grinder", 1, "pink_slime")
+give("tail_drop", 1, "lizzy_scale", part="coating")
+give("echo_mark", 1, "bat_wing", part="fletching")
+give("kindling", 1, "lumisene", part="coating")
+give("kindling", 1, "supplementaries_flax", part="binding")
+give("dispel", 1, "disjunction_cloth", part="grip")  # a fletching is on arrows, where Dodge (worn armor) does nothing
 give("farsight", 1, "farseer_arm")
 give("angler", 1, "fish_bones")
 give("frost_gore", 1, "froststalker_horn")

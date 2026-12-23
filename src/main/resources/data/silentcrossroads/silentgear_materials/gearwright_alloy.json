@@ -40,7 +40,7 @@
       "draw_speed": 0.0,
       "durability": 1300.0,
       "enchantment_value": 14.0,
-      "harvest_speed": 10.5,
+      "harvest_speed": 10.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
@@ -81,6 +81,11 @@
         {
           "conditions": [],
           "level": 1,
+          "trait": "silentcrossroads:static_discharge"
+        },
+        {
+          "conditions": [],
+          "level": 1,
           "trait": "silentcrossroads:kinetic"
         },
         {
@@ -110,7 +115,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 100.0
+        "value": 96.0
       },
       "harvest_speed": {
         "operation": "ADD",

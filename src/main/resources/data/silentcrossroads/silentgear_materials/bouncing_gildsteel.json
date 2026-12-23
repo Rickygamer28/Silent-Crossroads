@@ -77,6 +77,11 @@
         {
           "conditions": [],
           "level": 2,
+          "trait": "silentcrossroads:meat_grinder"
+        },
+        {
+          "conditions": [],
+          "level": 2,
           "trait": "silentcrossroads:emc_condensing"
         },
         {
@@ -102,11 +107,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.1
+        "value": 1.0
       },
       "durability": {
         "operation": "ADD",
-        "value": 259.0
+        "value": 243.0
       },
       "harvest_speed": {
         "operation": "ADD",

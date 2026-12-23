@@ -277,6 +277,89 @@ public final class TraitEvents {
         }
     }
 
+    // ------------------------------------------------------------------ Wisdom: more experience
+
+    @SubscribeEvent
+    public static void onWisdom(net.neoforged.neoforge.event.entity.player.PlayerXpEvent.XpChange event) {
+        if (event.getAmount() <= 0 || !(event.getEntity() instanceof ServerPlayer player)) return;
+        float bonus = TraitScan.total(TraitScan.equipped(player, Hook.WISDOM)) * (float) Config.get(Config.KILL_REWARDS);
+        if (bonus <= 0) return;
+        event.setAmount(event.getAmount() + (int) Math.floor(event.getAmount() * bonus + player.getRandom().nextFloat()));
+    }
+
+    // ------------------------------------------------------------------ Kindred: your pets nearby regenerate
+
+    @SubscribeEvent
+    public static void onKindred(net.neoforged.neoforge.event.tick.PlayerTickEvent.Post event) {
+        if (!(event.getEntity() instanceof ServerPlayer player) || player.tickCount % 100 != 0) return;
+        java.util.List<Found> found = TraitScan.equipped(player, Hook.KINDRED);
+        if (found.isEmpty()) return;
+        int lvl = found.stream().mapToInt(Found::level).max().orElse(1);
+        for (net.minecraft.world.entity.TamableAnimal pet : player.level().getEntitiesOfClass(
+                net.minecraft.world.entity.TamableAnimal.class, player.getBoundingBox().inflate(16), p -> p.isOwnedBy(player))) {
+            pet.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.REGENERATION, 60 + 40 * lvl, 0));
+        }
+    }
+
+    // ------------------------------------------------------------------ Heat Sink: fire damage repairs the gear
+
+    @SubscribeEvent
+    public static void onHeatSink(LivingIncomingDamageEvent event) {
+        if (!(event.getEntity() instanceof ServerPlayer player)
+                || !event.getSource().is(net.minecraft.tags.DamageTypeTags.IS_FIRE)) return;
+        for (net.minecraft.world.entity.EquipmentSlot slot : net.minecraft.world.entity.EquipmentSlot.values()) {
+            ItemStack gear = player.getItemBySlot(slot);
+            if (!gear.isDamaged()) continue;
+            int repair = Math.round(TraitScan.total(TraitScan.find(gear, Hook.HEAT_SINK)));
+            if (repair > 0) gear.setDamageValue(Math.max(0, gear.getDamageValue() - repair));
+        }
+    }
+
+    // ------------------------------------------------------------------ Meat Grinder: kills can drop one more
+
+    @SubscribeEvent
+    public static void onMeatGrinder(net.neoforged.neoforge.event.entity.living.LivingDropsEvent event) {
+        LivingEntity dead = event.getEntity();
+        if (dead instanceof Player || dead.getType().is(net.neoforged.neoforge.common.Tags.EntityTypes.BOSSES)) return;
+        if (!(event.getSource().getEntity() instanceof ServerPlayer player)) return;
+        float chance = TraitScan.total(TraitScan.held(player, Hook.MEAT_GRINDER)) * (float) Config.get(Config.KILL_REWARDS);
+        if (chance <= 0 || event.getDrops().isEmpty() || player.getRandom().nextFloat() >= chance) return;
+        java.util.List<ItemEntity> drops = new java.util.ArrayList<>(event.getDrops());
+        ItemEntity pick = drops.get(player.getRandom().nextInt(drops.size()));
+        event.getDrops().add(new ItemEntity(dead.level(), pick.getX(), pick.getY(), pick.getZ(), pick.getItem().copyWithCount(1)));
+    }
+
+    // ------------------------------------------------------------------ Tail Drop: escape when you drop low
+
+    private static final String TAIL_READY = "silentcrossroads_tail_ready";
+
+    @SubscribeEvent
+    public static void onTailDrop(net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Post event) {
+        if (!(event.getEntity() instanceof ServerPlayer player) || !player.isAlive()) return;
+        if (player.getHealth() > player.getMaxHealth() * 0.25f) return;
+        java.util.List<Found> found = TraitScan.equipped(player, Hook.TAIL_DROP);
+        if (found.isEmpty()) return;
+        long now = player.level().getGameTime();
+        CompoundTag data = player.getPersistentData();
+        if (data.getLong(TAIL_READY) > now) return;
+        int ticks = Math.max(1, Math.round(TraitScan.total(found))) * 20;
+        player.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.MOVEMENT_SPEED, ticks, 1));
+        player.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.INVISIBILITY, ticks, 0));
+        data.putLong(TAIL_READY, now + Math.max(1, found.get(0).effect().interval()) * 20L);
+    }
+
+    // ------------------------------------------------------------------ Echo Mark: arrows make what they hit glow
+
+    @SubscribeEvent
+    public static void onEchoMark(LivingIncomingDamageEvent event) {
+        if (!(event.getSource().getDirectEntity() instanceof net.minecraft.world.entity.projectile.AbstractArrow arrow)) return;
+        if (arrow.level().isClientSide) return;
+        int seconds = Math.round(TraitScan.total(TraitScan.find(arrow.getPickupItemStackOrigin(), Hook.ECHO_MARK)));
+        if (seconds > 0) {
+            event.getEntity().addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.GLOWING, seconds * 20, 0));
+        }
+    }
+
     // ------------------------------------------------------------------ Trophy Hunter: extra boss drops
 
     @SubscribeEvent

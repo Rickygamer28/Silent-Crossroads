@@ -45,6 +45,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/glass_shard",
+      "title": "Glass Shard",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp I, Brittle II (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_glass_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/diamond_heart",
       "title": "Heart of Diamond",
       "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Hard II, Bastion II, Onyx Guard II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",

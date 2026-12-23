@@ -37,6 +37,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:sculk_silence"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:wisdom"
         }
       ]
     },

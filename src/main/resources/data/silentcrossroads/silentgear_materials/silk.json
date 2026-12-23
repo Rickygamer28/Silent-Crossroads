@@ -41,6 +41,11 @@
         {
           "conditions": [],
           "level": 1,
+          "trait": "silentcrossroads:kindred"
+        },
+        {
+          "conditions": [],
+          "level": 1,
           "trait": "silentcrossroads:hardy"
         }
       ]
