@@ -1,0 +1,19 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.starving_shot.desc"
+  },
+  "effects": [
+    {
+      "amount": 1,
+      "effect": "minecraft:hunger",
+      "hook": "arrow_effect",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 5
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.starving_shot"
+  }
+}

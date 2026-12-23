@@ -28,7 +28,12 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:wind_rider"
+          "trait": "silentcrossroads:keen_flight"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:pixie_dust"
         }
       ]
     }

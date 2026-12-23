@@ -9,6 +9,7 @@ Problems it looks for, all on one part of one material:
   - redundant: one of our traits next to a Silent Gear trait that does the same thing (luck twice, armor twice ...)
   - wasted: durability or repair traits on a part that also has Unbreakable, which never loses durability
   - clashing: Heavy (slower) next to a trait that makes you faster, or Light next to Heavy
+  - useless: a trait on a fletching that isn't an arrow trait (Silent Gear arrows run no other trait effects)
   - crowded: more than five traits on one part (set bonuses and Unbreakable not counted)
 """
 import glob
@@ -43,6 +44,20 @@ FASTER = {f"{NS}:{t}" for t in ("swiftness", "wind_rider", "stampede", "aer_cap"
                                 "gronckle_forged", "beenergized", "fleet_footed")} | {f"{SG}:light"}
 
 
+def arrow_traits():
+    """Our traits that do something on an arrow (the hooks TraitEvents reads off an arrow's stack)."""
+    out = set()
+    for f in glob.glob(os.path.join(ROOT, "data", NS, "silentgear_traits", "*.json")) + \
+            glob.glob(os.path.join(ROOT, "compat", "*", "data", NS, "silentgear_traits", "*.json")):
+        effects = json.load(open(f, encoding="utf-8")).get("effects", [])
+        if any(e.get("hook") in ("arrow_effect", "arrow_damage", "echo_mark") for e in effects):
+            out.add(f"{NS}:{os.path.splitext(os.path.basename(f))[0]}")
+    return out
+
+
+ARROW = arrow_traits()
+
+
 def materials():
     out = {}
     for f in sorted(glob.glob(os.path.join(ROOT, "data", NS, "silentgear_materials", "*.json")) +
@@ -59,6 +74,8 @@ def problems(parts):
             for s in sg:
                 if f"{NS}:{ours}" in ids and f"{SG}:{s}" in ids:
                     found.append(("redundant", part, f"{ours} and {SG}:{s} do the same thing"))
+        if part == "fletching" and ids - ARROW:
+            found.append(("useless", part, f"{', '.join(sorted(t.split(':')[1] for t in ids - ARROW))} do nothing on an arrow"))
         if f"{NS}:unbreakable" in ids:
             waste = sorted(ids & DURABILITY)
             if waste:
