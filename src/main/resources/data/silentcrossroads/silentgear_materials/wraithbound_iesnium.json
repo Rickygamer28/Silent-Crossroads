@@ -43,7 +43,7 @@
         "name": "diamond"
       },
       "magic_armor": 15.0,
-      "magic_damage": 8.0,
+      "magic_damage": 7.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 4.3,
@@ -51,32 +51,32 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:soulbound"
-        },
-        {
-          "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:weakening"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:otherworld_sight"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:malignant_conversion"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
+          "trait": "silentcrossroads:soul_binding"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentcrossroads:wraithbind"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:accelerate"
         }
       ]
@@ -94,12 +94,12 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:weakening"
         }
       ]
@@ -107,15 +107,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.2
+        "value": 1.1
       },
       "durability": {
         "operation": "ADD",
-        "value": 295.0
+        "value": 284.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.9
+        "value": 1.8
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -134,22 +134,22 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:weakening"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:sturdy"
         },
         {

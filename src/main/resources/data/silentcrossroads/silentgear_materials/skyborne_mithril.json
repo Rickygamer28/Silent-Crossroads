@@ -51,33 +51,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:skyborn"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:swift_casting"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:mana_well"
-        },
-        {
-          "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:light"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:sky_weave"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:gravitite_pulse"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:arcane_focus"
         }
       ]
     },
@@ -89,7 +89,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:swift_casting"
         },
         {
@@ -124,12 +124,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:swift_casting"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:mana_well"
         },
         {

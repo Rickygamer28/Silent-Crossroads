@@ -28,7 +28,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 5.9
+        "value": 6.0
       },
       "rarity": {
         "operation": "ADD",
@@ -37,17 +37,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:shell_up"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:tidal"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:bastion"
         }
       ]

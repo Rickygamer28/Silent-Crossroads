@@ -5,16 +5,17 @@
   },
   "effects": [
     {
-      "bonus_per_level": 0.1,
+      "bonus_per_level": 0.05,
       "condition": {
         "kind": "always"
       },
       "type": "silentcrossroads:conditional_damage"
     },
     {
-      "dodge_chance_per_level": 0.0,
-      "reduction_per_level": 0.04,
-      "type": "silentcrossroads:damage_reduction"
+      "hook": "ward_shell",
+      "interval_seconds": 10,
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 2
     }
   ],
   "max_level": 3,

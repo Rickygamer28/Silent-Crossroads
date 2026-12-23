@@ -51,33 +51,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:energite_cell"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:spirited"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:spirit_dynamo_rush"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:flutter"
         }
       ]
     },
@@ -89,7 +89,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:energite_cell"
         },
         {
@@ -124,17 +124,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:energite_cell"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:spirited"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:accelerate"
         },
         {

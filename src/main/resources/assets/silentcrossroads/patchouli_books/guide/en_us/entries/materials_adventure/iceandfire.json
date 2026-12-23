@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/amphithere_feather",
       "title": "Amphithere Feather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Keen Flight I, Pixie Dust I (fletching).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Keen Flight II, Pixie Dust II (fletching).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_amphithere_feather"
     },
     {
@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dragonbone",
       "title": "Dragon Bone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible III, Sturdy III, Hard III (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): found in chests in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible III, Sturdy III, Fireproof I (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): found in chests in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dragonbone"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dread_shard",
       "title": "Dread Shard",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Dread III, Cursed I, Jagged III (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Dread II, Cursed I, Jagged II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dread_shard"
     },
     {
@@ -82,7 +82,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ghost",
       "title": "Ghost Ingot",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3068 durability.$(br)$(metal)$(l)Traits:$() Light III, Void Ward I, Moonwalker III (head).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3088 durability.$(br)$(metal)$(l)Traits:$() Light III, Void Ward I, Moonwalker III (head).",
       "flag": "silentcrossroads_tag_c_ingots_ghost"
     },
     {
@@ -169,7 +169,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/sapphire",
       "title": "Sapphire",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Chilled II, Hard II (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Chilled I, Hard I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_sapphire"
     },
     {
@@ -204,7 +204,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/stymphalian_feather",
       "title": "Stymphalian Feather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Barbed Shot I (fletching).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Barbed Shot II (fletching).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_stymphalian_feather"
     },
     {

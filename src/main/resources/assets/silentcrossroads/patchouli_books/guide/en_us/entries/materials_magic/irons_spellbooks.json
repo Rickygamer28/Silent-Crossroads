@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/arcane_ingot",
       "title": "Arcane Ingot",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1780 durability.$(br)$(metal)$(l)Traits:$() Arcane Focus II, Mana Well II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Dead King).$(br)$(metal)$(l)Full set:$() Arcane II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Arcane Focus III, Mana Well III, Lustrous III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Dead King).$(br)$(metal)$(l)Full set:$() Arcane II.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_arcane_ingot"
     },
     {
@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/divine_pearl",
       "title": "Divine Pearl",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II, Divinity II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky I, Divinity I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_divine_pearl"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/energized_core",
       "title": "Energized Core",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Stormcasting III, Swiftness III (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Stormcasting II, Swiftness II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_energized_core"
     },
     {
@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hogskin",
       "title": "Hogskin",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Mana Well I (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Nether.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II (grip); Mana Well II (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hogskin"
     },
     {
@@ -82,21 +82,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/magic_cloth",
       "title": "Magic Cloth",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Arcane Focus II, Flexible II (grip); Mana Well II (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Arcane Essence.",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Arcane Focus I, Flexible I (grip); Mana Well I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Arcane Essence.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_magic_cloth"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/mithril",
       "title": "Mithril",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Swift Casting II, Mana Well II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): uncommon ore in the Overworld.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Swift Casting I, Mana Well I, Light I (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_mithril"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/mithril_weave",
       "title": "Mithril Weave",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Swift Casting III, Flexible III (binding); Arcane Focus III (bowstring).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Chainmail and Mithril.",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Swift Casting II, Flexible II (binding); Arcane Focus II (bowstring).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Chainmail and Mithril.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_mithril_weave"
     },
     {
@@ -117,7 +117,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/pyrium",
       "title": "Pyrium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2458 durability.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery II, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): found in chests in the Nether.$(br)$(metal)$(l)Full set:$() Ember III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2509 durability.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery II, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): found in chests in the Nether.$(br)$(metal)$(l)Full set:$() Ember III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_pyrium"
     }
   ],

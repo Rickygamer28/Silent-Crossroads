@@ -52,27 +52,27 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:gravitite_pulse"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:skyborn"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:sky_walker"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:spirited"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:zephyr"
         },
         {
@@ -90,7 +90,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:gravitite_pulse"
         },
         {
@@ -109,7 +109,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:moonwalker"
         },
         {
@@ -149,12 +149,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:gravitite_pulse"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:light"
         },
         {

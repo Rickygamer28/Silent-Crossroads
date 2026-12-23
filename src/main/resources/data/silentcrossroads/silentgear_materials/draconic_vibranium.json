@@ -89,8 +89,8 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
+          "level": 2,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -153,8 +153,8 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
+          "level": 3,
+          "trait": "silentgear:accelerate"
         }
       ]
     },

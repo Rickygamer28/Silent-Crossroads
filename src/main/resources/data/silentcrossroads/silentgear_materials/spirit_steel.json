@@ -56,11 +56,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:cursed"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:spirit_reaper"
         },
@@ -78,6 +73,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:weakening"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:holy"
         }
       ]
     },

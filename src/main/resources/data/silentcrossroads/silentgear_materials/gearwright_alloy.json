@@ -40,7 +40,7 @@
       "draw_speed": 0.0,
       "durability": 1300.0,
       "enchantment_value": 14.0,
-      "harvest_speed": 10.0,
+      "harvest_speed": 10.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
@@ -60,27 +60,27 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:hard"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:polished"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:static_discharge"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:ferric_pull"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:clockwork"
         }
       ]
@@ -120,7 +120,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 100.0
+        "value": 96.0
       },
       "harvest_speed": {
         "operation": "ADD",

@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/bear_fur",
       "title": "Bear Fur",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Rustic I, Bastion I, Soft II (head); Organic I, Beastmaster I (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Rustic II, Bastion II, Soft I (head); Organic II, Beastmaster II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_bear_fur"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/bison_fur",
       "title": "Bison Fur",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Rustic I, Snow Walker I, Bastion I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Bison Fur Strand.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Rustic II, Snow Walker I, Bastion II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Bison Fur Strand.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_bison_fur"
     },
     {
@@ -47,21 +47,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/cockroach_wing",
       "title": "Cockroach Wing",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Light I, Flutter I (head); Sapping Shot I (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Light II, Flutter II (head); Sapping Shot II (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_cockroach_wing"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crocodile",
       "title": "Crocodile",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Turtle I, Flexible I, Aquatic I (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Turtle I, Flexible II, Aquatic II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_crocodile"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dropbear_claw",
       "title": "Dropbear Claw",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Ambush II (head); Sharp II, Jagged II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Nether (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Ambush II, Jagged I (head); Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Nether (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dropbear_claw"
     },
     {
@@ -75,7 +75,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/emu_feather",
       "title": "Emu Feather",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Starving Shot I (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Starving Shot II (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_emu_feather"
     },
     {
@@ -89,14 +89,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/froststalker_horn",
       "title": "Froststalker Horn",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Crippling II (head); Chilled II, Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Chilled I, Crippling II (head); Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_froststalker_horn"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/gazelle_horn",
       "title": "Gazelle Horn",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Bounding I (head); Swiftness I (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Sharp I, Bounding II (head); Swiftness II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_gazelle_horn"
     },
     {
@@ -110,14 +110,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hemolymph_sac",
       "title": "Hemolymph Sac",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion II, Antivenom II (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Nether.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion III, Antivenom III (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hemolymph_sac"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/kangaroo_hide",
       "title": "Kangaroo Hide",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Light I, Bounding I (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II (grip); Light II, Bounding II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_kangaroo_hide"
     },
     {
@@ -138,63 +138,63 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/mimicream",
       "title": "Mimicream",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Synergistic III, Mimic III (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Synergistic II, Mimic II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_mimicream"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/moose_antler",
       "title": "Moose Antler",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Crude II, Organic I, Knockback I (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Crude I, Organic II, Knockback II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_moose_antler"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/racoon_tail",
       "title": "Racoon Tail",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Shade I, Lucky I, Plunderer I (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Shade II, Lucky II, Plunderer II (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_racoon_tail"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/roadrunner_feather",
       "title": "Roadrunner Feather",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Keen Flight I (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Keen Flight II (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_roadrunner_feather"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/rocky_shell",
       "title": "Rocky Shell",
-      "text": "Stone, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Traits:$() Crushing I, Crude II, Bastion I (head); Chipping I (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Stone, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Traits:$() Crushing II, Crude I, Bastion II (head); Chipping II (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_rocky_shell"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/serpent_tooth",
       "title": "Serpent Tooth",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Magma Bite II (head); Sharp II, Fiery II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Nether (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Magma Bite II (head); Sharp II, Fiery II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Nether (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_serpent_tooth"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/serrated_shark_tooth",
       "title": "Serrated Shark Tooth",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Serrated II (head); Sharp II, Jagged II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Serrated II, Jagged I (head); Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_serrated_shark_tooth"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/shed_snake_skin",
       "title": "Shed Snake Skin",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible I, Light I (binding); Swift Sneak I (lining).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Light II (binding); Swift Sneak I (lining).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_shed_snake_skin"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/fish_bones",
       "title": "Skelewag Bone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Chipping I, Aquatic I, Lucky Catch I (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Chipping II, Aquatic II, Lucky Catch II (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_fish_bones"
     },
     {
@@ -243,14 +243,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/void_worm_beak",
       "title": "Void Worm Beak",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Void Ripper III, Void Edge III, Sharp IV (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Void Worm).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Void Ripper III, Void Edge III, Sharp III (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Void Worm).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_void_worm_beak"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/void_worm_eye",
       "title": "Void Worm Eye",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Void Ripper III, Void Edge III (tip); Farsight III, Shade III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (void_worm).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Void Ripper III, Void Edge III (tip); Farsight III, Shade III, Ward Shell III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (void_worm).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_void_worm_eye"
     },
     {

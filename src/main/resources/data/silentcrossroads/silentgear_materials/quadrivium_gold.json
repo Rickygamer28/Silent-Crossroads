@@ -36,14 +36,14 @@
       "draw_speed": 0.0,
       "durability": 8731.0,
       "enchantment_value": 30.0,
-      "harvest_speed": 23.5,
+      "harvest_speed": 20.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 16.0,
-      "magic_damage": 13.0,
+      "magic_armor": 15.5,
+      "magic_damage": 12.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 7.9,
@@ -51,32 +51,32 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:spellbound"
-        },
-        {
-          "conditions": [],
-          "level": 1,
+          "level": 4,
           "trait": "silentgear:holy"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:soul_reaping"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:aureal_gilding"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:polished"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
+          "trait": "silentcrossroads:source_attuned"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentcrossroads:quadrivium"
         }
       ]
@@ -89,17 +89,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:spellbound"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:holy"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:lucky"
         },
         {
@@ -117,15 +117,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.7
+        "value": 1.7
       },
       "durability": {
         "operation": "ADD",
-        "value": 735.0
+        "value": 419.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.7
+        "value": 2.3
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -139,27 +139,27 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:spellbound"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:mana_regen"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:holy"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:lustrous"
         },
         {

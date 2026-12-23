@@ -25,7 +25,7 @@
     "silentgear:coating": {
       "armor_toughness": {
         "operation": "ADD",
-        "value": 5.9
+        "value": 6.0
       },
       "attack_damage": {
         "operation": "ADD",
@@ -48,12 +48,12 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:heat_resistant"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:searing"
         }
       ]

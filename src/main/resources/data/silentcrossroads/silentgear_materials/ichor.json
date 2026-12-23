@@ -42,7 +42,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:bastion"
         }
       ]
@@ -50,11 +50,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.4
+        "value": 2.2
       },
       "durability": {
         "operation": "ADD",
-        "value": 659.0
+        "value": 611.0
       },
       "traits": [
         {
@@ -64,7 +64,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:sharp"
         }
       ]

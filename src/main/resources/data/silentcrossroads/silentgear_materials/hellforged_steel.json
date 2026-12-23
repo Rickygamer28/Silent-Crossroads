@@ -65,6 +65,11 @@
         },
         {
           "conditions": [],
+          "level": 1,
+          "trait": "silentgear:magmatic"
+        },
+        {
+          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:fiery_forge"
         },
@@ -72,11 +77,6 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:hellfire"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:heat_resistant"
         }
       ]
     },
@@ -93,7 +93,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:dragon_strike_fire"
         },
         {

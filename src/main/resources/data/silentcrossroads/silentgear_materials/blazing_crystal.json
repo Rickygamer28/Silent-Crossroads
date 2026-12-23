@@ -34,19 +34,19 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1441.0,
+      "durability": 1300.0,
       "enchantment_value": 16.0,
-      "harvest_speed": 12.5,
+      "harvest_speed": 12.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
       "magic_armor": 8.5,
-      "magic_damage": 3.0,
+      "magic_damage": 2.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 2.7,
+      "ranged_damage": 2.6,
       "rarity": 35.0,
       "traits": [
         {
@@ -56,17 +56,17 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:heat_resistant"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:fiery"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:blazing_charge"
         }
       ]
@@ -88,12 +88,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:fiery_forge"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:mighty"
         }
       ]
@@ -105,7 +105,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 167.0
+        "value": 154.0
       },
       "harvest_speed": {
         "operation": "ADD",

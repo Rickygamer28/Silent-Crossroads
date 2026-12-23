@@ -15,7 +15,7 @@
           "1": [
             {
               "amplifier": 0,
-              "duration": 10,
+              "duration": 20,
               "id": "minecraft:levitation",
               "show_icon": true
             }
@@ -23,7 +23,7 @@
           "2": [
             {
               "amplifier": 0,
-              "duration": 20,
+              "duration": 40,
               "id": "minecraft:levitation",
               "show_icon": true
             }
@@ -31,7 +31,7 @@
           "3": [
             {
               "amplifier": 0,
-              "duration": 30,
+              "duration": 60,
               "id": "minecraft:levitation",
               "show_icon": true
             }

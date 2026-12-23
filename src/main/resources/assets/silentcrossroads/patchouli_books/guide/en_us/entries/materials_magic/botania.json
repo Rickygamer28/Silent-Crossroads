@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/elementium",
       "title": "Elementium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1191 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Pixie's Grace II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Manasteel.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1217 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Pixie's Grace II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Manasteel.",
       "flag": "silentcrossroads_tag_c_ingots_elementium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/gaia_spirit",
       "title": "Gaia Spirit",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Gaia's Bane III, Mighty III (tip); Ward Shell III (setting).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Gaia Guardian).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Gaia's Bane III, Mighty IV (tip); Ward Shell III (setting).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Gaia Guardian).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_gaia_spirit"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/mana_diamond",
       "title": "Mana Diamond",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1897 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Lustrous II, Brilliant I (head); Ward Shell II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1920 durability.$(br)$(metal)$(l)Traits:$() Mana Mend II, Lustrous II, Brilliant I (head); Ward Shell II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_mana_diamond"
     },
     {
@@ -75,14 +75,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/manasteel",
       "title": "Manasteel",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 790 durability.$(br)$(metal)$(l)Traits:$() Mana Mend I, Malleable I, Lustrous I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 809 durability.$(br)$(metal)$(l)Traits:$() Mana Mend I, Malleable I, Lustrous I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_manasteel"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/manaweave_cloth",
       "title": "Manaweave Cloth",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Mana Mend II, Flexible II (grip); Chant Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Mana String.",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Mana Mend I, Flexible I (grip); Chant Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Mana String.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_manaweave_cloth"
     },
     {

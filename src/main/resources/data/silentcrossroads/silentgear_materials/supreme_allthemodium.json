@@ -65,6 +65,11 @@
         {
           "conditions": [],
           "level": 3,
+          "trait": "silentgear:fortunate"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentgear:crushing"
         },
         {
@@ -81,11 +86,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:organic"
         },
         {
           "conditions": [],
@@ -128,6 +128,11 @@
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentgear:fortunate"
+        },
+        {
+          "conditions": [],
           "level": 4,
           "trait": "silentgear:crushing"
         },
@@ -145,11 +150,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:organic"
         },
         {
           "conditions": [],
@@ -171,7 +171,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:malleable"
         }
       ]
@@ -211,17 +211,17 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:malleable"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:crushing"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:organic"
         }
       ]

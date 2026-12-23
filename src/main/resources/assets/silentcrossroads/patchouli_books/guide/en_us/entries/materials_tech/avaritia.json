@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/diamond_lattice",
       "title": "Diamond Lattice",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Lustrous III, Hard III, Bastion III (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Coating.$(br)$(metal)$(l)Traits:$() Lustrous II, Hard II, Bastion II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_diamond_lattice"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/endest_pearl",
       "title": "Endest Pearl",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Endest Warp III, Reach III, Warp Strike III (tip).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): made from Neutronium.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Endest Warp III, Reach IV, Warp Strike III (tip).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): made from Neutronium.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_endest_pearl"
     },
     {

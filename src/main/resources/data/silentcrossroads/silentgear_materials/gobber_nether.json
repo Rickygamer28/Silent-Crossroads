@@ -59,22 +59,22 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:heat_resistant"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:flexible"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:fiery_forge"
         }
       ]
@@ -85,13 +85,13 @@
       "armor/chestplate": 8.3,
       "armor/helmet": 3.7,
       "armor/leggings": 6.4,
-      "armor_durability": 56.0,
+      "armor_durability": 57.0,
       "armor_toughness": 10.0,
       "attack_damage": 6.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2719.0,
+      "durability": 2792.0,
       "enchantment_value": 17.0,
       "harvest_speed": 15.5,
       "harvest_tier": {
@@ -103,27 +103,27 @@
       "magic_damage": 4.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.4,
+      "ranged_damage": 3.5,
       "rarity": 65.0,
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:heat_resistant"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:flexible"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:fiery_forge"
         }
       ]
@@ -136,7 +136,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:heat_resistant"
         }
       ]
@@ -166,12 +166,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:heat_resistant"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:flexible"
         }
       ]

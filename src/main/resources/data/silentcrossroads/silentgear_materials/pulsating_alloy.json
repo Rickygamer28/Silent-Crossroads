@@ -23,18 +23,18 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 20.0,
-      "armor/boots": 4.0,
-      "armor/chestplate": 6.7,
-      "armor/helmet": 4.0,
-      "armor/leggings": 5.3,
-      "armor_durability": 30.0,
-      "armor_toughness": 6.5,
-      "attack_damage": 3.5,
+      "armor": 19.5,
+      "armor/boots": 3.9,
+      "armor/chestplate": 6.5,
+      "armor/helmet": 3.9,
+      "armor/leggings": 5.2,
+      "armor_durability": 29.0,
+      "armor_toughness": 6.0,
+      "attack_damage": 3.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1254.0,
+      "durability": 1135.0,
       "enchantment_value": 18.0,
       "harvest_speed": 11.0,
       "harvest_tier": {
@@ -42,7 +42,7 @@
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 8.5,
+      "magic_armor": 8.0,
       "magic_damage": 2.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
@@ -56,17 +56,17 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:flexible"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:light"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:travel_link"
         }
       ]
@@ -91,7 +91,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 138.0
+        "value": 125.0
       },
       "harvest_speed": {
         "operation": "ADD",

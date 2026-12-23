@@ -36,14 +36,14 @@
       "draw_speed": 0.0,
       "durability": 1571.0,
       "enchantment_value": 18.0,
-      "harvest_speed": 11.5,
+      "harvest_speed": 11.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
       "magic_armor": 9.0,
-      "magic_damage": 3.0,
+      "magic_damage": 2.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 2.6,
@@ -51,32 +51,32 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:mana_mend"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:zanite_edge"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:light"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:malleable"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:skyborn_mana"
         }
       ]
@@ -106,11 +106,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 157.0
+        "value": 131.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.5
+        "value": 1.4
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

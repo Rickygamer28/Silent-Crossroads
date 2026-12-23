@@ -28,27 +28,27 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 446.0
+        "value": 393.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:aquatic"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:jagged"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:sharp"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:kraken_grip"
         }
       ]

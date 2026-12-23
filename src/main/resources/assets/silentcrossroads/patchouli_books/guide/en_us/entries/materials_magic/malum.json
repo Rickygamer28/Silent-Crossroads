@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/aerial_spirit",
       "title": "Aerial Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aerial Spirit II, Moonwalker II (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld, after Paltaeria.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aerial Spirit III, Moonwalker III (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld, after Paltaeria.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_aerial_spirit"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/aqueous_spirit",
       "title": "Aqueous Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aqueous Spirit II, Swift Swim II (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld, after Mermaid's Gem.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aqueous Spirit III, Swift Swim III (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld, after Mermaid's Gem.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_aqueous_spirit"
     },
     {
@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/blazing_quartz",
       "title": "Blazing Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1173 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Heat-Resistant I, Infernal Spirit I (head); Fiery I (handle).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1046 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Heat-Resistant II, Infernal Spirit II (head); Fiery I (handle).",
       "flag": "silentcrossroads_tag_c_gems_blazing_quartz"
     },
     {
@@ -45,7 +45,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/raw_brilliance",
       "title": "Brilliance",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 676 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I, Experience Mend I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 689 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I, Experience Mend I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_raw_brilliance"
     },
     {
@@ -80,7 +80,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/hallowed_gold",
       "title": "Hallowed Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 979 durability.$(br)$(metal)$(l)Traits:$() Holy II, Brilliant I, Gold Digger I (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 979 durability.$(br)$(metal)$(l)Traits:$() Holy III, Brilliant I, Gold Digger II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_hallowed_gold"
     },
     {
@@ -94,14 +94,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/malignant_pewter",
       "title": "Malignant Pewter",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2912 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Sturdy II, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Bloodthirst III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2548 durability.$(br)$(metal)$(l)Traits:$() Weakening III, Sturdy III, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Bloodthirst III.",
       "flag": "silentcrossroads_tag_c_ingots_malignant_pewter"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/refined_soulstone",
       "title": "Refined Soulstone",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 481 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Weakening I, Holy I (head); Bastion I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 490 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Weakening I, Holy I (head); Bastion I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_refined_soulstone"
     },
     {
@@ -115,21 +115,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/soul_stained_steel",
       "title": "Soul Stained Steel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1647 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Cursed I, Holy II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Refined Soulstone.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1666 durability.$(br)$(metal)$(l)Traits:$() Weakening II, Cursed I, Holy II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Refined Soulstone.",
       "flag": "silentcrossroads_tag_c_ingots_soul_stained_steel"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/soulwoven_silk",
       "title": "Soulwoven Silk",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Holy II, Flexible II, Soul Weave II (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): made from Aerial Spirit.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Holy III, Flexible III, Soul Weave III (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): made from Aerial Spirit.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_soulwoven_silk"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/umbral_spirit",
       "title": "Umbral Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Umbral Spirit II, Kitty Vision I (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Umbral Spirit III, Kitty Vision I (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_umbral_spirit"
     },
     {

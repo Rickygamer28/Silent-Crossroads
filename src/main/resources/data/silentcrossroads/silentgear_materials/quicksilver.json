@@ -22,18 +22,18 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 18.0,
-      "armor/boots": 2.8,
-      "armor/chestplate": 6.9,
-      "armor/helmet": 2.8,
-      "armor/leggings": 5.5,
-      "armor_durability": 22.0,
-      "armor_toughness": 3.0,
+      "armor": 17.5,
+      "armor/boots": 2.7,
+      "armor/chestplate": 6.7,
+      "armor/helmet": 2.7,
+      "armor/leggings": 5.4,
+      "armor_durability": 21.0,
+      "armor_toughness": 2.5,
       "attack_damage": 3.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 701.0,
+      "durability": 675.0,
       "enchantment_value": 26.0,
       "harvest_speed": 11.5,
       "harvest_tier": {
@@ -67,6 +67,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:quicksilver"
         }
       ]
     },
@@ -104,7 +109,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 90.0
+        "value": 86.0
       },
       "harvest_speed": {
         "operation": "ADD",

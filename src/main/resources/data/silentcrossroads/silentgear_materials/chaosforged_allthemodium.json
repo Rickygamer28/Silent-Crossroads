@@ -168,7 +168,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:malleable"
         },
         {
@@ -227,18 +227,18 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:malleable"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:crushing"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:magnetic"
+          "trait": "silentgear:renew"
         },
         {
           "conditions": [],

@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/blazing_crystal",
       "title": "Blazing Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1441 durability.$(br)$(metal)$(l)Traits:$() Flame Ward I, Heat-Resistant I, Fiery I (head); Fiery Forge I, Mighty I (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1300 durability.$(br)$(metal)$(l)Traits:$() Flame Ward I, Heat-Resistant II, Fiery II (head); Fiery Forge II, Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_blazing_crystal"
     },
     {
@@ -33,35 +33,35 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/energized_steel",
       "title": "Energized Steel",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 731 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Sturdy I, Jagged I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 748 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Sturdy I, Jagged I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_energized_steel"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/niotic_crystal",
       "title": "Niotic Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1688 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Lustrous II, Sturdy II (head); Swiftness II, Bounding II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1704 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Lustrous II, Sturdy II (head); Swiftness II, Bounding II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_niotic_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/nitro_crystal",
       "title": "Nitro Crystal",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 3599 durability.$(br)$(metal)$(l)Traits:$() Accelerate III, Magnetic III, Light III (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made from Blazing Crystal.$(br)$(metal)$(l)Full set:$() Storm III.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 3599 durability.$(br)$(metal)$(l)Traits:$() Accelerate IV, Magnetic IV, Light IV (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made from Blazing Crystal.$(br)$(metal)$(l)Full set:$() Storm III.",
       "flag": "silentcrossroads_tag_c_gems_nitro_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/spirited_crystal",
       "title": "Spirited Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1763 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Light II, Flutter II (head); Swiftness II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1774 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Light II, Flutter II (head); Swiftness II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_spirited_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/uraninite",
       "title": "Uraninite",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 632 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Jagged I, Radiation Shield I (head); Magnetic I, Mighty I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 644 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Jagged I, Radiation Shield I (head); Magnetic I, Mighty I (setting).",
       "flag": "silentcrossroads_tag_c_gems_uraninite"
     },
     {

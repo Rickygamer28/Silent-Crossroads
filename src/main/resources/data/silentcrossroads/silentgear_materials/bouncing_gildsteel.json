@@ -51,33 +51,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:slime_bounce"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
+          "trait": "silentgear:bounce"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentcrossroads:meat_grinder"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:emc_condensing"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:earthen_resonance"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:gilded_bounce"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:flexible"
         }
       ]
     },
@@ -94,7 +94,7 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:flexible"
         },
         {
@@ -116,7 +116,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 248.0
+        "value": 238.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -139,12 +139,12 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:gold_digger"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:flexible"
         },
         {

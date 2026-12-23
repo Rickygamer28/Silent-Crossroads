@@ -81,7 +81,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:lustrous"
+          "trait": "silentgear:hard"
         }
       ]
     },
@@ -140,7 +140,7 @@
         {
           "conditions": [],
           "level": 4,
-          "trait": "silentgear:lustrous"
+          "trait": "silentgear:hard"
         }
       ]
     },
@@ -212,7 +212,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:mighty"
         },
         {

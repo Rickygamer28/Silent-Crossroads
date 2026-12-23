@@ -23,18 +23,18 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 19.0,
+      "armor": 19.5,
       "armor/boots": 3.5,
-      "armor/chestplate": 6.9,
+      "armor/chestplate": 7.1,
       "armor/helmet": 3.5,
-      "armor/leggings": 5.2,
+      "armor/leggings": 5.3,
       "armor_durability": 31.0,
       "armor_toughness": 5.0,
       "attack_damage": 3.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1222.0,
+      "durability": 1255.0,
       "enchantment_value": 16.0,
       "harvest_speed": 8.5,
       "harvest_tier": {
@@ -46,7 +46,7 @@
       "magic_damage": 2.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 2.4,
+      "ranged_damage": 2.5,
       "rarity": 30.0,
       "traits": [
         {
@@ -56,17 +56,17 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:organic"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:fortunate"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:bountiful_harvest"
         },
         {

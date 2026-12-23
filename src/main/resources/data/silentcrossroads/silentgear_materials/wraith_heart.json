@@ -27,6 +27,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:shade"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:ward_shell"
         }
       ]
     }

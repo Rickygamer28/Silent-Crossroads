@@ -46,7 +46,7 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 11.0,
+      "magic_armor": 10.0,
       "magic_damage": 5.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
@@ -55,32 +55,32 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:energite_cell"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:radiation_shield"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:hard"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:dense"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:temporal_guard"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:quantum_shift"
         }
       ]
@@ -93,7 +93,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:energite_cell"
         },
         {
@@ -133,12 +133,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:energite_cell"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:accelerate"
         },
         {

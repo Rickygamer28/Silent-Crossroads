@@ -36,14 +36,14 @@
       "draw_speed": 0.0,
       "durability": 2471.0,
       "enchantment_value": 30.0,
-      "harvest_speed": 16.0,
+      "harvest_speed": 15.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 15.0,
-      "magic_damage": 8.5,
+      "magic_armor": 13.0,
+      "magic_damage": 7.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 3.6,
@@ -51,28 +51,28 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:holy"
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:brilliant"
-        },
-        {
-          "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:soul_reaping"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:ordo_seal"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:amber_seal"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:gold_digger"
         },
         {
           "conditions": [],
@@ -89,12 +89,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:soul_reaping"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:holy"
         },
         {
@@ -107,11 +107,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 0.9
       },
       "durability": {
         "operation": "ADD",
-        "value": 253.0
+        "value": 215.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -129,17 +129,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:soul_reaping"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:ordo_seal"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:holy"
         },
         {

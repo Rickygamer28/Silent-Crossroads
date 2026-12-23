@@ -30,7 +30,7 @@
       "armor/leggings": 7.0,
       "armor_durability": 71.0,
       "armor_toughness": 11.5,
-      "attack_damage": 8.0,
+      "attack_damage": 7.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
@@ -61,7 +61,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:jagged"
         },
         {
@@ -84,7 +84,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:jagged"
         }
       ]
@@ -96,7 +96,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 342.0
+        "value": 335.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -114,7 +114,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:jagged"
         }
       ]

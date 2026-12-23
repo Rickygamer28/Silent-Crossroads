@@ -67,7 +67,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ianthium",
       "title": "Ianthium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 940 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Accelerate II, Imperial II (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 986 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Accelerate I, Imperial I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_ingots_ianthium"
     },
     {

@@ -37,7 +37,7 @@
       "draw_speed": 0.2,
       "durability": 1571.0,
       "enchantment_value": 16.0,
-      "harvest_speed": 11.5,
+      "harvest_speed": 11.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "twilightforest:incorrect_for_ironwood_tool",
         "level_hint": "2",
@@ -66,16 +66,16 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:malleable"
+          "trait": "silentgear:renew"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:zanite_edge"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:lustrous"
         }
       ]

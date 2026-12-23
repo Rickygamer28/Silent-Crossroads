@@ -28,7 +28,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 5.9
+        "value": 6.0
       },
       "rarity": {
         "operation": "ADD",
@@ -37,7 +37,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:ignis_vis"
         },
         {
@@ -51,7 +51,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:ignis_vis"
         }
       ]

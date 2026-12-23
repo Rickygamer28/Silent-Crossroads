@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 12.4
+        "value": 12.2
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -55,17 +55,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:ichor_flow"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:lustrous"
         }
       ]
@@ -78,13 +78,13 @@
       "armor/leggings": 9.5,
       "armor_durability": 138.0,
       "armor_toughness": 19.0,
-      "attack_damage": 13.5,
+      "attack_damage": 13.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
       "durability": 7667.0,
       "enchantment_value": 26.0,
-      "harvest_speed": 21.0,
+      "harvest_speed": 20.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",
@@ -94,7 +94,7 @@
       "magic_damage": 8.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 5.6,
+      "ranged_damage": 5.3,
       "rarity": 90.0,
       "traits": [
         {
@@ -104,12 +104,12 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:lustrous"
         }
       ]
@@ -122,7 +122,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:ichor_flow"
         }
       ]
@@ -130,11 +130,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.4
+        "value": 2.2
       },
       "durability": {
         "operation": "ADD",
-        "value": 659.0
+        "value": 611.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -152,12 +152,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:ichor_flow"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:mighty"
         }
       ]

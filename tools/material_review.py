@@ -43,6 +43,9 @@ SAME_AS_SG = {
     # immunities that already cover Silent Gear's cures
     "disjunction": {"cure_poison"}, "hazmat_grip": {"cure_poison"}, "antivenom": {"cure_poison"},
     "harbingers_bane": {"cure_wither"},
+    "emperors_venom": {"venom"},  # strong poison already
+    "quicksilver": {"venom"},  # poisons already
+    "undead_bane": {"holy"},  # Holy is more damage to undead too
 }
 DURABILITY = {f"{SG}:{t}" for t in ("sturdy", "malleable", "flexible", "renew")} | {
     f"{NS}:{t}" for t in ("hardy", "polished", "aura_mend", "ichor_flow", "primal_weave", "vis_attuned", "void_hunger",

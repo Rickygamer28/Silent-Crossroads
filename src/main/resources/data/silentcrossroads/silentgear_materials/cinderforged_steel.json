@@ -51,11 +51,6 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentgear:sturdy"
         },
@@ -68,6 +63,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:emberforged"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:magmatic"
         },
         {
           "conditions": [],

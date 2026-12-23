@@ -23,18 +23,18 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 20.5,
-      "armor/boots": 3.7,
-      "armor/chestplate": 7.5,
-      "armor/helmet": 3.7,
-      "armor/leggings": 5.6,
-      "armor_durability": 34.0,
-      "armor_toughness": 6.0,
+      "armor": 21.0,
+      "armor/boots": 3.8,
+      "armor/chestplate": 7.6,
+      "armor/helmet": 3.8,
+      "armor/leggings": 5.7,
+      "armor_durability": 36.0,
+      "armor_toughness": 6.5,
       "attack_damage": 3.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1480.0,
+      "durability": 1585.0,
       "enchantment_value": 18.0,
       "harvest_speed": 8.5,
       "harvest_tier": {
@@ -51,17 +51,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:fiery"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:heat_resistant"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:fiery_forge"
         }
       ]
@@ -83,12 +83,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:ravager"
         }
       ]

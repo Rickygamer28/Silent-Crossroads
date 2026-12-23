@@ -19,49 +19,49 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/imperium",
       "title": "Imperium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2848 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): grown from Tertium.$(br)$(metal)$(l)Full set:$() Warborn II.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2853 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): grown from Tertium.$(br)$(metal)$(l)Full set:$() Warborn II.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_imperium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/inferium",
       "title": "Inferium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1222 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Fortunate II (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): grown from Prosperity.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1255 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic I, Fortunate I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): grown from Prosperity.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_inferium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/prosperity",
       "title": "Prosperity",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 475 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Gold Digger I, Prosperous I (head); Fortunate I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 485 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Gold Digger I, Prosperous I (head); Fortunate I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_prosperity"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/prudentium",
       "title": "Prudentium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1393 durability.$(br)$(metal)$(l)Traits:$() Replant I, Fortunate II, Lucky II (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): grown from Inferium.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1539 durability.$(br)$(metal)$(l)Traits:$() Replant I, Fortunate I, Bountiful Harvest I (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): grown from Inferium.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_prudentium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/soulium",
       "title": "Soulium",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 685 durability.$(br)$(metal)$(l)Traits:$() Holy I, Organic I, Ancient I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): grown on a farm.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 698 durability.$(br)$(metal)$(l)Traits:$() Holy I, Organic I, Ancient I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): grown on a farm.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_soulium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/supremium",
       "title": "Supremium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5625 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic IV, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): grown from Imperium.$(br)$(metal)$(l)Full set:$() Warborn III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5715 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): grown from Imperium.$(br)$(metal)$(l)Full set:$() Warborn III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_supremium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/tertium",
       "title": "Tertium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2708 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): grown from Prudentium.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2776 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Fortunate II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): grown from Prudentium.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tertium"
     }
   ],

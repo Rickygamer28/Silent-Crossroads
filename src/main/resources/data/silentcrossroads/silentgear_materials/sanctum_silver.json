@@ -42,8 +42,8 @@
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 15.0,
-      "magic_damage": 8.0,
+      "magic_armor": 14.0,
+      "magic_damage": 7.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 3.7,
@@ -51,32 +51,32 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:holy"
+          "level": 3,
+          "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:undead_bane"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:soul_ward_halo"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:vis_weave"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:vis_attuned"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:sanctum"
         }
       ]
@@ -89,7 +89,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:holy"
         },
         {
@@ -106,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 250.0
+        "value": 225.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -124,12 +124,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:holy"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:lustrous"
         },
         {

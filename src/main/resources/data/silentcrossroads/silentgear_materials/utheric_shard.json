@@ -28,17 +28,17 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 242.0
+        "value": 232.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:utheric"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:sharp"
         }
       ]

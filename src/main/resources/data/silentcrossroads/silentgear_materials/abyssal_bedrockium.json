@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 6.0
+        "value": 6.1
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -70,7 +70,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:unyielding"
         },
         {
@@ -114,11 +114,6 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:heavy"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentgear:adamant"
         },
@@ -126,6 +121,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:ancient"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:bastion"
         },
         {
           "conditions": [],

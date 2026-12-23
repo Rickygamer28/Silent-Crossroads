@@ -56,33 +56,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:heat_resistant"
-        },
-        {
-          "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:stellar"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:chant_ward"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:fiery_forge"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:wyrmheart"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentgear:void_ward"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -115,33 +115,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:heat_resistant"
-        },
-        {
-          "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:stellar"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:chant_ward"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:fiery_forge"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:wyrmheart"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentgear:void_ward"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -153,12 +153,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:heat_resistant"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:stellar"
         }
       ]
@@ -167,12 +167,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:fiery_forge"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:bastion"
         }
       ]
@@ -202,17 +202,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:heat_resistant"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:stellar"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:flexible"
         }
       ]

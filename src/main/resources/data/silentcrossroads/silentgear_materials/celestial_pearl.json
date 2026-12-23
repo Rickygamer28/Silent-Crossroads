@@ -27,6 +27,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:sky_walker"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentcrossroads:ambrosial"
         }
       ]
     },
@@ -42,7 +47,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:reach"
         },
         {

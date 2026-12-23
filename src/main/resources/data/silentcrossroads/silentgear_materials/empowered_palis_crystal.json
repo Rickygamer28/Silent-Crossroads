@@ -23,11 +23,11 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 20.0,
-      "armor/boots": 3.0,
-      "armor/chestplate": 7.0,
-      "armor/helmet": 4.0,
-      "armor/leggings": 6.0,
+      "armor": 20.5,
+      "armor/boots": 3.1,
+      "armor/chestplate": 7.2,
+      "armor/helmet": 4.1,
+      "armor/leggings": 6.2,
       "armor_durability": 34.0,
       "armor_toughness": 8.0,
       "attack_damage": 3.5,

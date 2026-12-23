@@ -58,6 +58,11 @@
         {
           "conditions": [],
           "level": 2,
+          "trait": "silentgear:ancient"
+        },
+        {
+          "conditions": [],
+          "level": 2,
           "trait": "silentcrossroads:earthen_resonance"
         },
         {
@@ -69,11 +74,6 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:gilded_spirits"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:malleable"
         },
         {
           "conditions": [],

@@ -14,7 +14,7 @@
         "silentgear:all": {
           "1": [
             {
-              "amplifier": 0,
+              "amplifier": 1,
               "duration": 60,
               "id": "minecraft:hunger",
               "show_icon": true
@@ -22,7 +22,7 @@
           ],
           "2": [
             {
-              "amplifier": 0,
+              "amplifier": 1,
               "duration": 120,
               "id": "minecraft:hunger",
               "show_icon": true
@@ -30,9 +30,40 @@
           ],
           "3": [
             {
-              "amplifier": 0,
+              "amplifier": 1,
               "duration": 180,
               "id": "minecraft:hunger",
+              "show_icon": true
+            }
+          ]
+        }
+      },
+      "type": "silentgear:target_effect"
+    },
+    {
+      "effects_by_level": {
+        "silentgear:all": {
+          "1": [
+            {
+              "amplifier": 0,
+              "duration": 20,
+              "id": "minecraft:weakness",
+              "show_icon": true
+            }
+          ],
+          "2": [
+            {
+              "amplifier": 0,
+              "duration": 40,
+              "id": "minecraft:weakness",
+              "show_icon": true
+            }
+          ],
+          "3": [
+            {
+              "amplifier": 0,
+              "duration": 60,
+              "id": "minecraft:weakness",
               "show_icon": true
             }
           ]

@@ -33,6 +33,11 @@
       "traits": [
         {
           "conditions": [],
+          "level": 1,
+          "trait": "silentgear:chilled"
+        },
+        {
+          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:crippling"
         }

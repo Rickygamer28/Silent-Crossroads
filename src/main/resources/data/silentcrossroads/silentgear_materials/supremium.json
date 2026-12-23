@@ -60,17 +60,17 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:organic"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:fortunate"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:lucky"
         },
         {
@@ -86,13 +86,13 @@
       "armor/chestplate": 10.7,
       "armor/helmet": 4.9,
       "armor/leggings": 8.2,
-      "armor_durability": 104.0,
+      "armor_durability": 106.0,
       "armor_toughness": 16.0,
       "attack_damage": 13.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 5625.0,
+      "durability": 5715.0,
       "enchantment_value": 24.0,
       "harvest_speed": 19.5,
       "harvest_tier": {
@@ -104,7 +104,7 @@
       "magic_damage": 8.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 5.3,
+      "ranged_damage": 5.4,
       "rarity": 85.0,
       "traits": [
         {
@@ -114,7 +114,7 @@
         },
         {
           "conditions": [],
-          "level": 4,
+          "level": 3,
           "trait": "silentgear:organic"
         },
         {
@@ -124,7 +124,7 @@
         },
         {
           "conditions": [],
-          "level": 4,
+          "level": 3,
           "trait": "silentgear:lucky"
         },
         {
@@ -177,7 +177,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:organic"
         }
       ]

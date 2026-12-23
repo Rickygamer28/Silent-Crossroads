@@ -237,7 +237,7 @@ trait("earthen_resonance", "Earthen Resonance", "More Malum Arcane Resonance",
 trait("soul_weave", "Soul Weave", "Malum Soul Ward recovers faster",
       [attr("malum:soul_ward_recovery_rate", [0.1, 0.2, 0.3], op="add_multiplied_base")], mod="malum")
 trait("unyielding", "Unyielding", "Less explosion damage",
-      [negate("minecraft:is_explosion", 0.05)], conditions=ARMOR)
+      [negate("minecraft:is_explosion", 0.15)], conditions=ARMOR)
 trait("dragonhide", "Dragonhide", "Less fire and explosion damage",
       [negate("minecraft:is_fire", 0.05), negate("minecraft:is_explosion", 0.05)], conditions=ARMOR)
 trait("ordo_seal", "Ordo Seal", "Immune to Thaumaturge's Flux Taint and Vis Exhaust",
@@ -249,7 +249,7 @@ trait("vis_weave", "Vis Weave", "Wands and foci cost less vis (Thaumaturge vis d
 trait("adamant_will", "Adamant Will", "Immune to Weakness and Mining Fatigue; Thaumaturge's Warp Ward",
       [cancel("minecraft:weakness", "minecraft:mining_fatigue"), ceffect("thaumaturge:warp_ward")],
       mod="thaumaturge")
-trait("primal_surge", "Primal Surge", "More damage", [cdmg(0.1)], conditions=TOOL)
+trait("primal_surge", "Primal Surge", "More damage", [cdmg(0.07)], conditions=TOOL)
 trait("frostproof", "Frostproof", "Immune to freezing", [negate("minecraft:is_freezing", 0.34)])
 # banes work both ways, like the boss banes: more damage to their group with tools, less damage from it on armor
 trait("undead_bane", "Undead Bane", "More damage to undead; less damage from them",
@@ -269,7 +269,7 @@ trait("tainted_coils", "Tainted Coils", "Knockback resistance; immune to Flux Ta
        cancel("thaumaturge:flux_taint")], mod="thaumaturge")
 trait("otherworld_sight", "Otherworld Sight", "Occultism's Third Eye while held: see otherworld ores",
       [ceffect("occultism:third_eye")], mod="occultism")
-trait("chant_ward", "Chant Ward", "Less magic damage", [negate("minecraft:witch_resistant_to", 0.05)],
+trait("chant_ward", "Chant Ward", "Less magic damage", [negate("minecraft:witch_resistant_to", 0.1)],
       conditions=ARMOR)
 trait("shade", "Shade", "Invisible while sneaking", [ceffect("minecraft:invisibility", "sneaking")])
 trait("starlit", "Starlit", "Haste at night under the open sky", [ceffect("minecraft:haste", "open_sky_night", scale=True)])
@@ -279,7 +279,8 @@ trait("lunar", "Lunar", "Stronger the fuller the moon; regeneration at full moon
 trait("overgrown", "Overgrown", "Repairs in sunlight", [crepair(30, "sunlight")])
 trait("vengeance_bane", "Vengeance Bane", "More damage to EvilCraft's vengeance spirits; less damage from them",
       [cdmg(0.3, target_tag=T_("vengeance_spirits")), reduce(0.05, attacker_tag=T_("vengeance_spirits"))])
-trait("lunar_fury", "Lunar Fury", "More damage at full moon", [cdmg(0.1, "full_moon")])
+trait("lunar_fury", "Lunar Fury", "Much more damage at full moon, a little more on other nights",
+      [cdmg(0.2, "full_moon"), cdmg(0.03, "night")])
 trait("gilded", "Gilded", "A little luck", [attr("minecraft:generic.luck", [0.5, 1.0, 1.5])])
 trait("onyx_guard", "Onyx Guard", "More armor toughness",
       [attr("minecraft:generic.armor_toughness", [0.5, 1.0, 1.5], key="armor/armor")])
@@ -310,13 +311,13 @@ trait("dark_edge", "Dark Edge", "More damage to Nether mobs; less damage from th
 trait("restonia", "Restonia", "Haste while held", [ceffect("minecraft:haste")], conditions=TOOL)
 trait("void_edge", "Void Edge", "More damage in darkness", [cdmg(0.1, "dark")])
 trait("plunderer", "Plunderer", "Looting on weapons", [enchant("minecraft:looting", [1, 2, 3])])
-trait("wicked", "Wicked", "More damage at night; withers targets", [cdmg(0.15, "night"), target("minecraft:wither", 2)],
+trait("wicked", "Wicked", "More damage at night; withers targets", [cdmg(0.12, "night"), target("minecraft:wither", 2)],
       conditions=TOOL)
 trait("chainmail", "Chainmail", "Less damage from arrows and melee hits, like a mail shirt under plate",
       [reduce(0.03, projectiles=True), reduce(0.02, melee=True)], conditions=ARMOR)
 trait("temporal_guard", "Temporal Guard", "Less damage from projectiles", [reduce(0.025, projectiles=True)],
       conditions=ARMOR)
-trait("artron_spark", "Artron Spark", "Faster attacks", [attr("minecraft:generic.attack_speed", [0.1, 0.2, 0.3], op="add_multiplied_base")])
+trait("artron_spark", "Artron Spark", "Faster attacks", [attr("minecraft:generic.attack_speed", [0.07, 0.14, 0.21], op="add_multiplied_base")])
 trait("collapsing_star", "Collapsing Star", "Hits pull nearby mobs toward you", [onhit("gravity_well", 0.3)],
       conditions=TOOL)
 trait("ferric_pull", "Ferric Pull", "Pulls nearby items to you", [magnet(0.04, 4.0)])
@@ -359,7 +360,7 @@ trait("void_rift", "Void Rift", "Chance to dodge hits; less damage from the Ende
       [reduce(dodge=0.02), reduce(0.05, attacker_tag=T_("ender_guardian"))], conditions=ARMOR)
 trait("monstrous_charge", "Monstrous Charge", "More knockback; less damage from the Netherite Monstrosity",
       [attr("minecraft:generic.attack_knockback", [1.0, 2.0, 3.0]), reduce(0.05, attacker_tag=T_("netherite_monstrosity"))])
-trait("cataclysm_bone", "Grave Bane", "More damage to Koboletons and the Maledictus; less damage from them", [cdmg(0.1, target_tag=T_("cataclysm_undead")), reduce(0.05, attacker_tag=T_("cataclysm_undead"))])
+trait("cataclysm_bone", "Grave Bane", "More damage to Koboletons and the Maledictus; less damage from them", [cdmg(0.25, target_tag=T_("cataclysm_undead")), reduce(0.08, attacker_tag=T_("cataclysm_undead"))])
 trait("rooted", "Rooted", "Repairs on grass or dirt; immune to hunger",
       [crepair(10, "on_block", "minecraft:dirt"), cancel("minecraft:hunger")])
 trait("photosynthesis", "Photosynthesis", "Repairs in sunlight", [crepair(10, "sunlight")])
@@ -402,7 +403,7 @@ for _el, _name, _what in (("fire", "Fire", "sets the target ablaze"),
 trait("zanite_edge", "Zanite Edge", "Like Aether zanite tools: the more worn it is, the more damage and mining "
       "speed it has (up to +15% per level at no durability left)", [hook("zanite", value=0.15)], conditions=TOOL)
 trait("gravitite_pulse", "Gravitite Pulse", "Hits lift the target off the ground like gravitite tools",
-      [target("minecraft:levitation", 0.5)], conditions=TOOL)
+      [target("minecraft:levitation", 1)], conditions=TOOL)
 trait("ambrosial", "Ambrosial", "More maximum health", [attr("minecraft:generic.max_health", [1.0, 2.0, 3.0, 4.0])],
       max_level=4)
 trait("skyborn", "Skyborn", "Less fall damage; less damage from the Aether's bosses",
@@ -590,9 +591,9 @@ trait("dense", "Dense", "Knockback resistance and armor toughness",
       [attr("minecraft:generic.knockback_resistance", [0.1, 0.2, 0.3], key="armor/armor"),
        attr("minecraft:generic.armor_toughness", [0.5, 1.0, 1.5], key="armor/armor")])
 trait("quicksilver", "Quicksilver", "Poisons targets; faster attacks",
-      [target("minecraft:poison", 2), attr("minecraft:generic.attack_speed", [0.1, 0.2, 0.3], op="add_multiplied_base")])
+      [target("minecraft:poison", 2), attr("minecraft:generic.attack_speed", [0.05, 0.1, 0.15], op="add_multiplied_base")])
 trait("fluorescent", "Fluorescent", "Mobs you hit glow", [target("minecraft:glowing", 5)])
-trait("end_ward", "End Ward", "Less damage from endermen and End mobs", [reduce(0.05, attacker_tag=T_("end_mobs"))],
+trait("end_ward", "End Ward", "Less damage from endermen and End mobs", [reduce(0.1, attacker_tag=T_("end_mobs"))],
       conditions=ARMOR)
 
 # Creatures, nature and vanilla
@@ -640,7 +641,8 @@ trait("tidecaller", "Tidecaller", "Conduit Power in water", [ceffect("minecraft:
 trait("fireproof_core", "Fireproof Core", "The item can't burn", [fireproof()])
 trait("warp_strike", "Warp Strike", "More damage while sprinting", [cdmg(0.1, "sprinting")])
 trait("wind_rider", "Wind Rider", "Faster movement while held", [attr("minecraft:generic.movement_speed", [0.03, 0.06, 0.09], op="add_multiplied_base")])
-trait("hungering", "Hungering", "Hits make the target hungry", [target("minecraft:hunger", 3)], conditions=TOOL)
+trait("hungering", "Hungering", "Hits make the target hungry and weak", [target("minecraft:hunger", 3, amplifier=1),
+      target("minecraft:weakness", 1)], conditions=TOOL)
 trait("kinetic", "Kinetic", "Faster mining while sprinting", [ceffect("minecraft:haste", "sprinting")])
 
 # Mod API traits: they call the other mod through ModApis.java and do nothing without it
@@ -765,7 +767,7 @@ trait("sacred_spirit", "Sacred Spirit", "More healing received; more damage to u
 trait("wicked_spirit", "Wicked Spirit", "A little more attack damage from the weapon in hand (less from rings); hits "
       "weaken the target",
       [attr("minecraft:generic.attack_damage", [0.5, 1.0, 1.5], key="tool/mainhand"),
-       attr("minecraft:generic.attack_damage", [0.25, 0.5, 0.75], key="curio/any"), target("minecraft:weakness", 2)],
+       attr("minecraft:generic.attack_damage", [0.25, 0.5, 0.75], key="curio/any"), target("minecraft:weakness", 1)],
       mod="malum")
 trait("arcane_spirit", "Arcane Spirit", "More Arcane Resonance and Soul Ward capacity",
       [attr("malum:arcane_resonance", [0.05, 0.1, 0.15], op=MB), attr("malum:soul_ward_capacity", [1.0, 2.0, 3.0])],
@@ -801,13 +803,13 @@ trait("ordo_vis", "Ordo", "Less damage taken; immune to Flux Taint and Vis Exhau
 trait("perditio_vis", "Perditio", "A little more attack damage from the weapon in hand (less from rings); hits "
       "wither the target",
       [attr("minecraft:generic.attack_damage", [0.5, 1.0, 1.5], key="tool/mainhand"),
-       attr("minecraft:generic.attack_damage", [0.25, 0.5, 0.75], key="curio/any"), target("minecraft:wither", 2)],
+       attr("minecraft:generic.attack_damage", [0.25, 0.5, 0.75], key="curio/any"), target("minecraft:wither", 1)],
       mod="thaumaturge")
 trait("terra_vis", "Terra", "A little more health; chance to not use durability",
       [attr("minecraft:generic.max_health", [0.5, 1.0, 1.5]), durability(0.05)], mod="thaumaturge")
 trait("vitium_vis", "Vitium", "More attack damage from the weapon in hand (less from rings), at the cost of luck",
-      [attr("minecraft:generic.attack_damage", [1.0, 2.0, 3.0], key="tool/mainhand"),
-       attr("minecraft:generic.attack_damage", [0.5, 1.0, 1.5], key="curio/any"),
+      [attr("minecraft:generic.attack_damage", [0.75, 1.5, 2.25], key="tool/mainhand"),
+       attr("minecraft:generic.attack_damage", [0.4, 0.75, 1.1], key="curio/any"),
        attr("minecraft:generic.luck", [-1.0, -2.0, -3.0])], mod="thaumaturge")
 
 # 0.36: Vanilla Backport's Creaking Heart keeps its Creaking from harm while night lasts
@@ -1161,6 +1163,30 @@ give("magma_bite", 1, "serpent_tooth", part="tip")
 give("serrated", 1, "serrated_shark_tooth", part="tip")
 give("echolocation", 1, "whale_tooth", part="tip")
 give("collapsing_star", 1, "dwarf_star_alloy", part="tip")
+# trait power pass: hard-to-get ring settings that only had a light utility trait get a strong one that works on rings
+give("ambrosial", 1, "celestial_pearl", "withering_soul", "phylactery_shard", "mermaids_gem", part="setting")
+give("ward_shell", 1, "gelum_gem", "dream_crystal", "void_worm_eye", part="setting")
+give("swiftness", 1, "resonance_shard", part="setting")
+give("troll_hide", 1, "exanimate_essence", part="setting")
+give("ward_shell", 1, "elder_eye", "wraith_heart", part="setting")
+give("ambrosial", 1, "withered_heart", part="setting")
+give("grievous_wounds", 1, "crimson_gem")
+give("void_edge", 1, "shadow_gem")
+give("void_edge", 1, "smokey_quartz", part="tip")
+give("scaled", 1, "nightmare_scale", part="coating")
+# claws, horns and teeth used as a head get the edge their tip has
+give("silentgear:jagged", 1, "dropbear_claw", "serpent_tooth", "serrated_shark_tooth")
+give("silentgear:chilled", 1, "froststalker_horn")
+give("silentgear:sharp", 1, "gazelle_horn")
+# theme and difficulty read-through
+give("quicksilver", 1, "quicksilver")
+give("foresight", 1, "dream_metal")
+give("wisdom", 1, "salis")
+give("frenzy", 1, "fibric")
+give("warp_strike", 1, "rifting")
+give("overcharge", 1, "prometheum")
+give("phasing", 1, "antimatter", part="coating")
+give("phasing", 1, "phantom_bone", part="rod")
 give("antler_charge", 1, "moose_antler")
 give("paralyzing_sting", 1, "tarantula_hawk_wing", part="fletching")
 give("sapping_shot", 1, "cockroach_wing", part="fletching")
@@ -1284,8 +1310,8 @@ FUSION = [
      [target("minecraft:wither", 1), cdmg(0.1, "dark")]),
     ("draconic_matter", "dark_flux", "Dark Flux", "5% more damage per level; kills give 6 seconds of Haste",
      [cdmg(0.05), _kill("minecraft:haste", 6)]),
-    ("awakened_red_matter", "awakened_matter", "Awakened Matter", "10% more damage and 4% less damage taken per level",
-     [cdmg(0.1), reduce(0.04)]),
+    ("awakened_red_matter", "awakened_matter", "Awakened Matter", "5% more damage per level; out of combat for 10 seconds, you regain absorption up to 1 heart per level",
+     [cdmg(0.05), hook("ward_shell", value=2, interval=10)]),
     ("hellforged_steel", "hellfire", "Hellfire", "Hitting a burning target sets the mobs around it on fire; 10% more damage per level to fire-immune mobs",
      [hook("kindling"), cdmg(0.1, target_tag=T_("fire_immune"))]),
     ("stormcharged_steel", "thunderhead", "Thunderhead", "15% more damage per level in a thunderstorm; every 8th hit shocks enemies around the target for 2 damage per level",
@@ -1310,8 +1336,8 @@ FUSION = [
      [_kill("minecraft:invisibility", 4), cdmg(0.1, "dark")]),
     ("dreamstar_zeiton", "dream_haste", "Dream Haste", "Mining 6 blocks in quick succession gives 8 seconds of Haste; immune to Darkness",
      [hook("mine_streak", amount=6, interval=8, effect="minecraft:haste"), cancel("minecraft:darkness")]),
-    ("resonant_conductium", "resonance", "Resonance", "Every 8th hit shocks enemies around the target for 2 damage per level; faster attacks",
-     [hook("static_discharge", value=2), _ATK_SPEED]),
+    ("resonant_conductium", "resonance", "Resonance", "Every 8th hit shocks enemies around the target for 1 damage per level; faster attacks",
+     [hook("static_discharge", value=1), _ATK_SPEED]),
     ("endbound_alloy", "endbound", "Endbound", "15% more damage per level in the End; 6% less damage from End mobs per level",
      [cdmg(0.15, "in_end"), reduce(0.06, attacker_tag=T_("end_mobs"))]),
     ("sovereign_alloy", "sovereign", "Sovereign", "5% more damage and 3% less damage taken per level",
@@ -1393,16 +1419,16 @@ FUSION = [
      [_MAGIC, ceffect("minecraft:fire_resistance", "in_nether")]),
     ("prescient_emerald", "prescience", "Prescience", "2% chance per level to dodge a melee hit; more luck",
      [reduce(dodge=0.02, melee=True), _LUCK]),
-    ("chaotic_violet_matter", "chaotic_matter", "Chaotic Matter", "10% more damage per level; hits give Wither or Weakness at random",
-     [cdmg(0.1), hook("primal_aspects", ids=["minecraft:wither", "minecraft:weakness"])]),
+    ("chaotic_violet_matter", "chaotic_matter", "Chaotic Matter", "5% more damage per level; hits give Wither or Weakness at random",
+     [cdmg(0.05), hook("primal_aspects", ids=["minecraft:wither", "minecraft:weakness"])]),
     ("matrix_unobtainium", "matrix_break", "Matrix Break", "Faster mining on stone; more block reach",
      [mining("minecraft:mineable/pickaxe", 0.15), _REACH]),
     ("gearwright_alloy", "clockwork", "Clockwork", "Faster attacks; faster mining on stone",
      [_ATK_SPEED, _STONE]),
     ("sanctum_silver", "sanctum", "Sanctum", "10% more damage to undead per level; repairs in sunlight",
      [cdmg(0.1, target_tag=_UNDEAD), crepair(15, "sunlight")]),
-    ("solar_ember", "solar_ember_flare", "Solar Ember", "10% more damage per level by day; hitting a burning target sets the mobs around it on fire",
-     [cdmg(0.1, "day"), hook("kindling")]),
+    ("solar_ember", "solar_ember_flare", "Solar Ember", "8% more damage per level by day; hitting a burning target sets the mobs around it on fire",
+     [cdmg(0.08, "day"), hook("kindling")]),
     ("frostcircuit_steel", "frostcircuit", "Frostcircuit", "Hits freeze the target like powder snow; faster attacks",
      [hook("deep_freeze"), _ATK_SPEED]),
     ("mossbound_iron", "mossbound", "Mossbound", "Repairs while you stand on dirt or grass; more luck",
@@ -1456,8 +1482,8 @@ FUSION = [
      [target("minecraft:wither", 2), cdmg(0.1, target_tag=_UNDEAD)]),
     ("starborn_vibranium", "starborn_drift", "Starborn Drift", "Slow falling while sneaking; 10% more damage per level at night under the open sky",
      [ceffect("minecraft:slow_falling", "sneaking"), cdmg(0.1, "open_sky_night")]),
-    ("chaosforged_allthemodium", "chaosforged", "Chaosforged", "10% more damage per level; hits give Wither, Weakness or Slowness at random",
-     [cdmg(0.1), hook("primal_aspects", ids=["minecraft:wither", "minecraft:weakness", "minecraft:slowness"])]),
+    ("chaosforged_allthemodium", "chaosforged", "Chaosforged", "5% more damage per level; hits give Wither, Weakness or Slowness at random",
+     [cdmg(0.05), hook("primal_aspects", ids=["minecraft:wither", "minecraft:weakness", "minecraft:slowness"])]),
     ("templar_steel", "templar", "Templar", "15% more damage to undead per level; 4% less melee damage per level",
      [cdmg(0.15, target_tag=_UNDEAD), reduce(0.04, melee=True)]),
     ("sherwood_steel", "sherwood", "Sherwood", "Repairs near leaves; 10% more damage per level while sneaking",
@@ -1484,10 +1510,10 @@ FUSION = [
      [_TOUGH, reduce(0.04, melee=True)]),
     ("radiant_nitro", "radiant", "Radiant", "Night vision in the dark; kills give 6 seconds of Speed",
      [ceffect("minecraft:night_vision", "dark"), _kill("minecraft:speed", 6)]),
-    ("neutronic_draconium", "neutronic", "Neutronic", "More knockback resistance; 10% more damage per level",
-     [_KB_RES, cdmg(0.1)]),
-    ("eternium", "eternal", "Eternal", "10% more damage and 5% less damage taken per level",
-     [cdmg(0.1), reduce(0.05)]),
+    ("neutronic_draconium", "neutronic", "Neutronic", "More knockback resistance; 6% more damage per level",
+     [_KB_RES, cdmg(0.06)]),
+    ("eternium", "eternal", "Eternal", "6% more damage and 3% less damage taken per level",
+     [cdmg(0.06), reduce(0.03)]),
 ]
 FUSION_IDS = set()
 for _alloy_id, _tid, _name, _desc, _effects in FUSION:
@@ -1562,10 +1588,44 @@ def sg_max_levels():
     return out
 
 
+def difficulty_stage(d):
+    """The game stage a difficulty score belongs to, as the README's tiers have it: early game up to 1.75, mid game
+    up to 2.75, late game up to 3.75, endgame and the very top after that."""
+    return "E" if d <= 1.75 else "M" if d <= 2.75 else "L" if d <= 3.75 else "X"
+
+
+_ALLOY_DIFFICULTY = None
+
+
 def stage_of(mid, mat):
+    """Which stage's trait levels a material gets (trait_sets.STAGE_LEVEL). Set by hand where trait_sets.STAGE says
+    for alloys; otherwise from how hard the material is to get (tools/metal_difficulty.py, tools/alloy_difficulty.json),
+    so a boss drop with a low mining tier still gets strong traits. The older hand-set stages and the mining tier only
+    where there is no score."""
+    global _ALLOY_DIFFICULTY
     import trait_sets
+    import metal_difficulty as md
     from alloy_defs import BY_ID
-    if mid in trait_sets.STAGE:  # set by hand (an alloy whose tier sits below one of its metals' stage)
+    if mid in BY_ID:
+        if mid in trait_sets.STAGE:  # set by hand (an alloy whose tier sits below one of its metals' stage)
+            return trait_sets.STAGE[mid]
+        if _ALLOY_DIFFICULTY is None:
+            try:
+                _ALLOY_DIFFICULTY = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "alloy_difficulty.json")))
+            except OSError:
+                _ALLOY_DIFFICULTY = {}
+        d = _ALLOY_DIFFICULTY.get(mid)
+        d = d.get("difficulty") if isinstance(d, dict) else d
+        if d is None:
+            d = md.alloy_difficulty(BY_ID[mid])
+        return difficulty_stage(d)
+    try:
+        d = md.difficulty(mid)
+    except Exception:
+        d = None
+    if d:
+        return difficulty_stage(d)
+    if mid in trait_sets.STAGE:  # set by hand before the difficulty scores, for what has no score
         return trait_sets.STAGE[mid]
     if mid in BY_ID:  # a Crossroads alloy: its strongest parent's stage
         from alloy_defs import material_file
@@ -1821,7 +1881,8 @@ TRIM = {
     "dragonsteel_fire": {"chilled", "malleable"}, "dragonsteel_ice": {"venom", "malleable"},
     "dragonsteel_lightning": {"swift_swim", "malleable"}, "dwarf_star_alloy": {"hard"}, "gaia": {"renew"},
     "insanium": {"organic", "renew"}, "perfect_buddysteel": {"brilliant"},
-    "true_perfect_buddysteel": {"brilliant", "fortunate"}, "prudentium": {"organic"}, "steeleaf_ingot": {"flexible"},
+    "dragonbone": {"hard"},
+    "true_perfect_buddysteel": {"brilliant", "fortunate"}, "prudentium": {"organic", "lucky"}, "steeleaf_ingot": {"flexible"},
     "unobtainium_vibranium_alloy": {"cure_wither"},
     # theme pass
     "hemolymph_sac": {"cure_poison"},  # Antivenom already gives Poison Resistance
@@ -1867,6 +1928,28 @@ def alloy_inherit(mid, mat):
     return changed
 
 
+_STRENGTH = None
+
+
+def _trait_strength():
+    """trait id -> how strong it is at level 2 (tools/trait_power.py; Silent Gear's from the balance table)."""
+    global _STRENGTH
+    if _STRENGTH is None:
+        import trait_power
+        import metal_difficulty as md
+        ours = trait_power.load_traits()
+        cache = {}
+
+        def strength(tid):
+            if tid not in cache:
+                ns_, name = tid.split(":")
+                cache[tid] = (trait_power.typical(ours[name]) if ns_ == NS and name in ours
+                              else md.TRAIT_VALUE.get(name, 1.0) * trait_power.SG_POINTS_PER_UNIT * 2)
+            return cache[tid]
+        _STRENGTH = strength
+    return _STRENGTH
+
+
 def alloy_trim(mid, part, ids):
     """The traits to drop from one part of an alloy, six slots in all: its fusion trait, then up to four of ours taken
     from each parent in turn (the alloy's own picks first), then generic traits the same way. Set bonuses and
@@ -1876,8 +1959,11 @@ def alloy_trim(mid, part, ids):
     fusion = [t for t in counted if t in FUSION_IDS]
     parents = [[t["trait"] for t in (pp.get(f"silentgear:{part}") or {}).get("traits", [])] for pp in _parent_parts(mid)]
 
+    strength = _trait_strength()
+
     def round_robin(pool, limit):
-        groups = [[t for t in g if t in pool] for g in parents]
+        # each parent's traits strongest first, so an alloy keeps what its metals do best
+        groups = [sorted((t for t in g if t in pool), key=lambda t: -strength(t)) for g in parents]
         from_parents = {t for g in groups for t in g}
         groups.insert(0, [t for t in pool if t not in from_parents])
         kept = []

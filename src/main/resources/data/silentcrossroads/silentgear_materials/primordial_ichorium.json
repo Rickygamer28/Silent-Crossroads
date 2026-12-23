@@ -30,7 +30,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 12.4
+        "value": 12.2
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -180,11 +180,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.4
+        "value": 2.2
       },
       "durability": {
         "operation": "ADD",
-        "value": 659.0
+        "value": 611.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -217,7 +217,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:mighty"
         }
       ]

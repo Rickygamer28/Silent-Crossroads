@@ -19,28 +19,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/large_nautilus_shell",
       "title": "Comically Large Nautilus Shell",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Shell Up III, Tidal III, Bastion III (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Shell Up II, Tidal II, Bastion II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_large_nautilus_shell"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crab_claw",
       "title": "Crab Claw",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing I, Aquatic I, Feeding Frenzy I (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Feeding Frenzy II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_crab_claw"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/cuttlebone",
       "title": "Cuttlebone",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Light I, Aquatic I, Echolocation I (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Light II, Aquatic II, Echolocation II (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_cuttlebone"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/karkinos_claw",
       "title": "Karkinos Claw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Feeding Frenzy II (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (karkinos).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing III, Aquatic III, Feeding Frenzy III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (karkinos).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_karkinos_claw"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/shark_tooth",
       "title": "Shark Tooth",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Aquatic I, Frenzy I (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Aquatic II, Frenzy II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_shark_tooth"
     }
   ],

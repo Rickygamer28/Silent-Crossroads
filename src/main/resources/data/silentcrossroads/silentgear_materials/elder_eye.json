@@ -32,6 +32,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:swift_swim"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:ward_shell"
         }
       ]
     }

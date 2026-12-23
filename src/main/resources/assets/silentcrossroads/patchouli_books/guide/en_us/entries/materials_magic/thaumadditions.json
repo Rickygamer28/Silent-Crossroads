@@ -52,7 +52,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/mithrillium",
       "title": "Mithrillium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Thaumium, Quicksilver and Amber.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1721 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Thaumium, Quicksilver and Amber.",
       "flag": "silentcrossroads_tag_c_ingots_mithrillium"
     },
     {

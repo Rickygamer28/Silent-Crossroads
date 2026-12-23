@@ -28,13 +28,13 @@
       "armor/chestplate": 8.6,
       "armor/helmet": 4.3,
       "armor/leggings": 6.4,
-      "armor_durability": 43.0,
-      "armor_toughness": 8.5,
-      "attack_damage": 5.0,
+      "armor_durability": 41.0,
+      "armor_toughness": 8.0,
+      "attack_damage": 4.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1898.0,
+      "durability": 1820.0,
       "enchantment_value": 22.0,
       "harvest_speed": 12.0,
       "harvest_tier": {
@@ -43,15 +43,15 @@
         "name": "diamond"
       },
       "magic_armor": 9.5,
-      "magic_damage": 4.0,
+      "magic_damage": 3.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.1,
+      "ranged_damage": 2.9,
       "rarity": 75.0,
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:accelerate"
         },
         {
@@ -61,12 +61,12 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:otherworld_sight"
         }
       ]
@@ -79,7 +79,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:accelerate"
         }
       ]
@@ -109,12 +109,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:lustrous"
         }
       ]

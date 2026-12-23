@@ -7,7 +7,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:mossbound_iron_ingot",
-      "text": "Made from Wrought Iron, Manasteel and Prosperity, plus Moss Block in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 8731 durability, 19.5 attack, 24.5 speed, 37 armor."
+      "text": "Made from Wrought Iron, Manasteel and Prosperity, plus Moss Block in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 8731 durability, 19.5 attack, 19.5 speed, 37 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",

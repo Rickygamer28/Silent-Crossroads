@@ -28,17 +28,17 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 190.0
+        "value": 188.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:aquatic"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:venomous"
         }
       ]

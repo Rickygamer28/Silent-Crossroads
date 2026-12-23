@@ -69,11 +69,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:refractive"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:worldbreaker"
         },
@@ -91,6 +86,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:hard"
         }
       ]
     },
@@ -133,11 +133,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:refractive"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:worldbreaker"
         },
@@ -155,6 +150,11 @@
           "conditions": [],
           "level": 4,
           "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:hard"
         }
       ]
     },

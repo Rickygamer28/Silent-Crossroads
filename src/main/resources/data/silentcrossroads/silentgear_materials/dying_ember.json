@@ -28,7 +28,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 232.0
+        "value": 215.0
       },
       "traits": [
         {
@@ -38,12 +38,12 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:heat_resistant"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:magma_bite"
         }
       ]

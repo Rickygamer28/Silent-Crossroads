@@ -32,6 +32,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:shade"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:ward_shell"
         }
       ]
     },
@@ -42,7 +47,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 446.0
+        "value": 393.0
       },
       "traits": [
         {

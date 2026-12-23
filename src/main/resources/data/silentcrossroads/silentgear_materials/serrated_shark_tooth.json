@@ -35,6 +35,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:serrated"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:jagged"
         }
       ]
     },
@@ -45,7 +50,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 190.0
+        "value": 188.0
       },
       "harvest_speed": {
         "operation": "ADD",

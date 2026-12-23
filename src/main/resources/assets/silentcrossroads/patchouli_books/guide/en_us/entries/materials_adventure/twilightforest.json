@@ -12,28 +12,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/alpha_yeti_fur",
       "title": "Alpha Yeti Fur",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 640 durability.$(br)$(metal)$(l)Traits:$() Snow Queen Bane III, Snow Walker I, Chilled III (head); Sturdy III (grip).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Alpha Yeti).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 640 durability.$(br)$(metal)$(l)Traits:$() Snow Queen Bane III, Snow Walker I, Chilled IV (head); Sturdy IV (grip).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Alpha Yeti).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_alpha_yeti_fur"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/arctic_fur",
       "title": "Arctic Fur",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Traits:$() Soft I, Snow Walker I, Bastion II (head); Snow Queen Bane II (lining).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Traits:$() Soft I, Snow Walker I, Bastion III (head); Snow Queen Bane III (lining).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_arctic_fur"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/borer_essence",
       "title": "Borer Essence",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Chipping II, Crushing II, Conductive II (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Chipping III, Crushing III, Conductive III (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_borer_essence"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/carminite",
       "title": "Carminite",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Coating, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 5327 durability.$(br)$(metal)$(l)Traits:$() Jagged II, Fiery II, Refractive I (head); Mighty II, Ward Shell II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Coating, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 5327 durability.$(br)$(metal)$(l)Traits:$() Jagged IV, Fiery II, Refractive I (head); Mighty IV, Ward Shell III (setting).",
       "flag": "silentcrossroads_tag_c_gems_carminite"
     },
     {
@@ -45,21 +45,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/emperors_cloth",
       "title": "Emperor's Cloth",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Trophy Hunter II, Brilliant I, Flexible II (grip); Charmed II (lining).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Brilliant I, Flexible III (grip); Charmed III (lining).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_emperors_cloth"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/exanimate_essence",
       "title": "Exanimate Essence",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Hydra Bane II, Cursed I (tip); Steadfast I (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (lich).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Hydra Bane III, Cursed I (tip); Steadfast I, Troll Hide III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (lich).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_exanimate_essence"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/fiery",
       "title": "Fiery",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Fiery tier, 3703 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Magmatic I (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Hydra).$(br)$(metal)$(l)Full set:$() Ember III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Fiery tier, 3826 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Magmatic I (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Hydra).$(br)$(metal)$(l)Full set:$() Ember III.",
       "flag": "silentcrossroads_tag_c_ingots_fiery"
     },
     {
@@ -87,28 +87,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/knightmetal",
       "title": "Knightmetal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Knightmetal tier, 3703 durability.$(br)$(metal)$(l)Traits:$() Knight's Bulwark I, Adamant II, Sturdy II (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (Knight Phantoms).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Knightmetal tier, 3826 durability.$(br)$(metal)$(l)Traits:$() Knight's Bulwark I, Adamant IV, Sturdy IV (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (Knight Phantoms).",
       "flag": "silentcrossroads_tag_c_ingots_knightmetal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/armor_shard",
       "title": "Knightmetal Shard",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Armor Breaker II, Sturdy II, Bastion II (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Armor Breaker III, Sturdy III, Bastion III (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_armor_shard"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/maze_slime",
       "title": "Maze Slime",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Bounce I, Slime Bounce II, Bounding II (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Bounce I, Slime Bounce III, Bounding III (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_maze_slime"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/naga_scale",
       "title": "Naga Scale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 440 durability.$(br)$(metal)$(l)Traits:$() Lich Bane II, Flexible II, Aquatic II (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): a boss drop (Naga).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 440 durability.$(br)$(metal)$(l)Traits:$() Lich Bane III, Flexible III, Aquatic III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): a boss drop (Naga).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_naga_scale"
     },
     {
@@ -122,14 +122,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/red_thread",
       "title": "Red Thread",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Gilded I (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible III, Gilded III (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_red_thread"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/steeleaf",
       "title": "Steeleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 2027 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic II, Malleable II (head); Keen Flight II (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 1858 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Malleable III (head); Keen Flight III (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
       "flag": "silentcrossroads_tag_c_ingots_steeleaf"
     },
     {
@@ -148,14 +148,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/treated_leather",
       "title": "Treated Leather",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Sturdy II (grip); Kinetic Absorb II (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I, Sturdy I (grip); Kinetic Absorb I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_treated_leather"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/wrought_iron",
       "title": "Wrought Iron",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 5436 durability.$(br)$(metal)$(l)Traits:$() Bonded I, Heavy II, Sturdy I (head).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 3599 durability.$(br)$(metal)$(l)Traits:$() Bonded III, Heavy I, Sturdy IV (head).",
       "flag": "silentcrossroads_tag_c_ingots_wrought_iron"
     },
     {

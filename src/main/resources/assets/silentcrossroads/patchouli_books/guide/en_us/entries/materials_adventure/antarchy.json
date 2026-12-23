@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/basilisk_fang",
       "title": "Basilisk Fang",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom II, Jagged II, Crippling II (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (basilisk).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom III, Jagged III, Crippling III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (basilisk).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_basilisk_fang"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/blood_crystal_shard",
       "title": "Blood Crystal Shard",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Soul Leech II, Sharp II (tip); Lucky II, Ward Shell II (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): rare ore in a mod's own dimension.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Soul Leech III, Sharp III (tip); Lucky III, Ward Shell III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): rare ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_blood_crystal_shard"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/emperor_scorpion_stinger",
       "title": "Emperor Scorpion Stinger",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Emperor's Venom III, Venom III, Grievous Wounds III (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (emperor_scorpion).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Emperor's Venom III, Grievous Wounds III (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (emperor_scorpion).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_emperor_scorpion_stinger"
     },
     {
@@ -82,14 +82,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/insect_chitin",
       "title": "Insect Chitin",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy II, Organic II, Scaled II (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy III, Organic III, Scaled III (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_insect_chitin"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/kraken_tooth",
       "title": "Kraken Tooth",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Aquatic II, Jagged II, Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (kraken).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Aquatic III, Jagged III, Sharp III (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (kraken).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_kraken_tooth"
     },
     {
@@ -117,14 +117,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/mantis_claw",
       "title": "Mantis Claw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Sharp I, Grievous Wounds I (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged III, Sharp III, Grievous Wounds III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_mantis_claw"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/monarch_scale",
       "title": "Monarch Scale",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion II, Hard II, Brilliant I (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (king).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion III, Hard III, Brilliant I (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (king).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_monarch_scale"
     },
     {
@@ -138,7 +138,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/nyxite_spike",
       "title": "Nyxite Spike",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp III, Shade III (tip).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Shade II (tip).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_nyxite_spike"
     },
     {
@@ -152,7 +152,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/tigers_eye",
       "title": "Tiger's Eye",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Ambush II, Sharp II (tip); Lucky II, Farsight II (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): found in chests in a mod's own dimension.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Ambush III, Sharp III (tip); Lucky III, Farsight III (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): found in chests in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tigers_eye"
     },
     {
@@ -166,7 +166,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/worm_tooth",
       "title": "Worm Tooth",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Chipping I, Crushing I, Burrower I (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Chipping III, Crushing III, Burrower III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_worm_tooth"
     }
   ],

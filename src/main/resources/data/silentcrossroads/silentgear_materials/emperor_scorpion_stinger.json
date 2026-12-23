@@ -28,18 +28,13 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 446.0
+        "value": 393.0
       },
       "traits": [
         {
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:emperors_venom"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:venom"
         },
         {
           "conditions": [],

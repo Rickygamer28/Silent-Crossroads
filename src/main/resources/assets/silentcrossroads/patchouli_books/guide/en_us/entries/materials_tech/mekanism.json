@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/atomic_alloy",
       "title": "Atomic Alloy",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Hard III, Adamant III, Sturdy III (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Reinforced Alloy.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Hard II, Adamant II, Sturdy II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Reinforced Alloy.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_atomic_alloy"
     },
     {
@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/plastic",
       "title": "Plastic",
-      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Light I, Hazmat Grip I (handle).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Light II, Hazmat Grip II (handle).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_plastic"
     },
     {
@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/teleportation_core",
       "title": "Teleportation Core",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Overreach III, Sky Walker III (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Atomic Alloy.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Overreach II, Sky Walker II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Atomic Alloy.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_teleportation_core"
     }
   ],
