@@ -479,6 +479,15 @@ trait("hive_ambassador", "Hive Ambassador", "Immune to the Bumblezone's Wrath of
 trait("beenergized", "Beenergized", "The Bumblezone's Beenergized while worn: faster movement",
       [wielder("the_bumblezone:beenergized", [1, 1, 2])], mod="the_bumblezone")
 trait("sticky_honey", "Sticky Honey", "Hits slow the target", [target("minecraft:slowness", 1)], conditions=TOOL)
+# Signature mechanics for mods that had none (trait rework step 4; the hooks are in TraitEvents and ModHookEffect)
+trait("hive_friend", "Hive Friend", "Bees won't target you while you wear or hold this", [hook("hive_friend")],
+      max_level=1, mod="the_bumblezone")
+trait("catch_of_the_day", "Catch of the Day", "Mobs you kill in water can drop a fishing catch (8% per level)",
+      [hook("catch", value=0.08)], conditions=TOOL, mod="aquaculture")
+trait("reel_in", "Reel In", "Fishing has a 10% chance per level to land one more of what you caught",
+      [hook("reel", value=0.1)], mod="tide")
+trait("feeding_frenzy", "Feeding Frenzy", "Each hit on the same target within 3 seconds deals 3% more per level, up to 4 more hits",
+      [hook("feeding_frenzy", value=0.03)], conditions=TOOL, mod="hybrid_aquatic")
 # Oritech and Industrial Foregoing
 trait("energite_cell", "Energite Cell", "Holds 250k FE per level; spends 100 FE instead of durability",
       [energy(250000, 100)])
@@ -970,7 +979,17 @@ give("venomous", 1, "centipede_leg")
 give("death_roll", 1, "crocodile")
 give("ambush", 1, "dropbear_claw")
 give("frenzy", 1, "elastic_tendon")
-give("silentgear:light", 1, "emu_feather")  # a fletching is on arrows, where Dodge (worn armor) does nothing
+give("silentgear:light", 1, "emu_feather")
+# signature mechanics (trait rework step 4): Aquaculture's hooks and metal, Tide's lines, Hybrid Aquatic's predators,
+# the Bumblezone's honey
+give("catch_of_the_day", 1, "diamond_hook", "glowstone_hook", "gold_hook", "heavy_hook", "iron_hook", "nether_star_hook",
+     "obsidian_hook", "quartz_hook", "redstone_hook", "neptunium", part="tip")
+give("catch_of_the_day", 1, "neptunium")
+give("reel_in", 1, "copper_line", "diamond_line", "fishing_line", "golden_line", "iron_line", part="cord")
+give("reel_in", 1, "fish_bone", part="rod")
+give("feeding_frenzy", 1, "shark_tooth", "karkinos_claw", "crab_claw", part="tip")
+give("hive_friend", 1, "honey_crystal", part="coating")
+give("hive_friend", 1, "bee_stinger", part="tip")  # a fletching is on arrows, where Dodge (worn armor) does nothing
 give("farsight", 1, "farseer_arm")
 give("angler", 1, "fish_bones")
 give("frost_gore", 1, "froststalker_horn")

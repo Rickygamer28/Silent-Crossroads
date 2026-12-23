@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crab_claw",
       "title": "Crab Claw",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing I, Aquatic I (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing I, Aquatic I, Feeding Frenzy I (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_crab_claw"
     },
     {
@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/karkinos_claw",
       "title": "Karkinos Claw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Phasing II (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (karkinos).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Feeding Frenzy II (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (karkinos).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_karkinos_claw"
     },
     {

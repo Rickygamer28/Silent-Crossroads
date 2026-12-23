@@ -40,6 +40,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:aquatic"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:feeding_frenzy"
         }
       ]
     }

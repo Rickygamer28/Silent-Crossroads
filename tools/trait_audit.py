@@ -14,6 +14,7 @@ import collections
 import glob
 import json
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -295,7 +296,14 @@ def main():
     if args:
         json.dump(report, open(args[0], "w", encoding="utf-8"), indent=1)
         print(f"  full lists in {args[0]}")
-    if "--check" in sys.argv and (mismatches or undefined):
+    # every compat/<mod> folder must be in CompatPacks.MODS, or its data never loads
+    java = open(os.path.join(HERE, "..", "src", "main", "java", "io", "github", "rickygamer28", NS, "CompatPacks.java"),
+                encoding="utf-8").read()
+    listed = set(re.findall(r'"([a-z0-9_]+)"', java.split("MODS = List.of(", 1)[1].split(");", 1)[0]))
+    unlisted = sorted(d for d in os.listdir(os.path.join(ROOT, "compat")) if d not in listed)
+    if "--check" in sys.argv and (mismatches or undefined or unlisted):
+        for d in unlisted:
+            print(f"  FAIL compat/{d} is not in CompatPacks.MODS, so its data never loads")
         for m in mismatches:
             print(f"  FAIL {m['material']} {m['part']}: {m['trait_name']} only works on {', '.join(m['works_on'])}")
         for m, t in undefined:
