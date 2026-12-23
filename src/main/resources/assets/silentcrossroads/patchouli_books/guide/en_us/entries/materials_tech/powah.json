@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dielectric_rod",
       "title": "Dielectric Rod",
-      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Sturdy I, Flexible I, Insulated I (handle).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Material, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Sturdy I, Flexible I, Static Shock I (handle).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dielectric_rod"
     },
     {

@@ -48,7 +48,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:insulated"
+          "trait": "silentcrossroads:static_shock"
         }
       ]
     }

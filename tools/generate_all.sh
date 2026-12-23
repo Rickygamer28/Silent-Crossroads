@@ -23,3 +23,4 @@ python3 guide_theme.py
 python3 alloy_switch.py   # the alloy condition on each alloy's recipes, loot and advancement (disabled_alloys)
 python3 mod_aliases.py   # last: data for one mod works with the other mod that ships the same materials
 python3 balance_check.py    # every balanced material checked; stops the build on a hard failure
+python3 trait_audit.py --check   # no trait on a part where it can never work (trait rework)

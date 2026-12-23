@@ -71,7 +71,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dying_ember",
       "title": "Dying Ember",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Magma Heart III (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Nether (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Magma Bite III (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Nether (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dying_ember"
     },
     {
