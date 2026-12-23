@@ -131,7 +131,7 @@ HOOKS = {
     "heat_sink": lambda f: 1.0 * f.get("value_per_level", 0),
 }
 HOOKS["energy_effect"] = lambda f: ON_YOU.get(f.get("effect"), ON_YOU_DEFAULT)
-FLAT_HOOKS = {"kill_effect", "energy_effect"}  # the effect is the same at every level
+FLAT_HOOKS = {"kill_effect", "energy_effect"}  # the effect is level I at trait level 1, level II after
 HOOK_DEFAULT = 4  # a mechanic with no numbers to read (Kindling, Deep Freeze, Recall ...)
 SECOND_WIND = 6
 
@@ -226,7 +226,10 @@ def effect_power(e, level):
     if t == "mod_hook":
         fn = HOOKS.get(e.get("hook"))
         value = fn(e) if fn else HOOK_DEFAULT
-        return value if e.get("hook") in FLAT_HOOKS else value * level
+        # kill effects grow from level I to level II (capped there in Java); charged effects stay at level I
+        if e.get("hook") == "energy_effect":
+            return value  # always level I
+        return value * min(level, 2) if e.get("hook") in FLAT_HOOKS else value * level
     if t == "second_wind":
         return SECOND_WIND
     return 2.0  # something we can't read: count it as a small utility
