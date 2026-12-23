@@ -43,7 +43,7 @@
         "name": "iron"
       },
       "magic_armor": 15.0,
-      "magic_damage": 8.5,
+      "magic_damage": 8.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 3.7,
@@ -67,7 +67,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:silver_bane"
+          "trait": "silentcrossroads:undead_bane"
         },
         {
           "conditions": [],
@@ -106,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 253.0
+        "value": 248.0
       },
       "harvest_speed": {
         "operation": "ADD",

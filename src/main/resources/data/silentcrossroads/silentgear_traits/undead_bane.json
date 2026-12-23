@@ -1,7 +1,7 @@
 {
   "conditions": [],
   "description": {
-    "translate": "trait.silentcrossroads.silver_bane.desc"
+    "translate": "trait.silentcrossroads.undead_bane.desc"
   },
   "effects": [
     {
@@ -11,10 +11,16 @@
       },
       "target_tag": "minecraft:undead",
       "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "attacker_tag": "minecraft:undead",
+      "dodge_chance_per_level": 0.0,
+      "reduction_per_level": 0.05,
+      "type": "silentcrossroads:damage_reduction"
     }
   ],
   "max_level": 3,
   "name": {
-    "translate": "trait.silentcrossroads.silver_bane"
+    "translate": "trait.silentcrossroads.undead_bane"
   }
 }

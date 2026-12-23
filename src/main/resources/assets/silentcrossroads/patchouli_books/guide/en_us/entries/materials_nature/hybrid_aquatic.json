@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/karkinos_claw",
       "title": "Karkinos Claw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Crushing Claw II (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (karkinos).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Aquatic II, Phasing II (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (karkinos).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_karkinos_claw"
     },
     {

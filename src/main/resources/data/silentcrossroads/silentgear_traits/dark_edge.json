@@ -11,6 +11,12 @@
       },
       "target_tag": "silentcrossroads:nether_mobs",
       "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "attacker_tag": "silentcrossroads:nether_mobs",
+      "dodge_chance_per_level": 0.0,
+      "reduction_per_level": 0.05,
+      "type": "silentcrossroads:damage_reduction"
     }
   ],
   "max_level": 3,

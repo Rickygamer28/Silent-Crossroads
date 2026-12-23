@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dragonskin",
       "title": "Dragonskin",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Lining.$(br)$(metal)$(l)Traits:$() Dragonhide III, Ender Scale III, Bastion IV (coating).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Ender Dragon).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Lining.$(br)$(metal)$(l)Traits:$() Dragonhide III, Chant Ward III, Bastion IV (coating).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Ender Dragon).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dragonskin"
     },
     {

@@ -11,6 +11,12 @@
       },
       "target_tag": "silentcrossroads:crimson_cult",
       "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "attacker_tag": "silentcrossroads:crimson_cult",
+      "dodge_chance_per_level": 0.0,
+      "reduction_per_level": 0.05,
+      "type": "silentcrossroads:damage_reduction"
     }
   ],
   "max_level": 3,
