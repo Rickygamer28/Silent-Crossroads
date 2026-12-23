@@ -9,7 +9,7 @@ Problems it looks for, all on one part of one material:
   - redundant: one of our traits next to a Silent Gear trait that does the same thing (luck twice, armor twice ...)
   - wasted: durability or repair traits on a part that also has Unbreakable, which never loses durability
   - clashing: Heavy (slower) next to a trait that makes you faster, or Light next to Heavy
-  - useless: a trait on a fletching that isn't an arrow trait (Silent Gear arrows run no other trait effects)
+  - useless: Silent Gear's armor and curio traits on a tool-only part, or a trait on a fletching that isn't an arrow trait (Silent Gear arrows run no other trait effects)
   - borrowed: a trait that only loads with another mod, so without it the material quietly loses the trait
   - crowded: more than five traits on one part (set bonuses and Unbreakable not counted)
 """
@@ -35,6 +35,13 @@ SAME_AS_SG = {
     "swiftness": {"light"},
     "hardy": {"sturdy", "flexible"}, "polished": {"sturdy", "flexible"},
     "fiery_forge": {"flame_ward"},
+    "gronckle_forged": {"light", "sturdy"},  # its own movement speed and durability chance
+    # our self-repair traits next to Silent Gear's own self-repair
+    "ichor_flow": {"renew"}, "primal_weave": {"renew"}, "aura_mend": {"renew"}, "vis_attuned": {"renew"},
+    "void_hunger": {"renew"}, "starborn": {"renew", "cure_wither"},
+    # immunities that already cover Silent Gear's cures
+    "disjunction": {"cure_poison"}, "hazmat_grip": {"cure_poison"}, "antivenom": {"cure_poison"},
+    "harbingers_bane": {"cure_wither"},
 }
 DURABILITY = {f"{SG}:{t}" for t in ("sturdy", "malleable", "flexible", "renew")} | {
     f"{NS}:{t}" for t in ("hardy", "polished", "aura_mend", "ichor_flow", "primal_weave", "vis_attuned", "void_hunger",
@@ -57,6 +64,8 @@ def arrow_traits():
 
 
 ARROW = arrow_traits()
+sys.path.insert(0, HERE)
+from traits import SG_NOT_TOOL, TOOL_ONLY_PARTS  # noqa: E402
 
 
 def trait_folders():
@@ -96,6 +105,10 @@ def problems(parts, mod=None):
             for s in sg:
                 if f"{NS}:{ours}" in ids and f"{SG}:{s}" in ids:
                     found.append(("redundant", part, f"{ours} and {SG}:{s} do the same thing"))
+        if part in TOOL_ONLY_PARTS:
+            worn = sorted(t.split(":")[1] for t in ids if t.startswith(SG + ":") and t.split(":")[1] in SG_NOT_TOOL)
+            if worn:
+                found.append(("useless", part, f"{', '.join(worn)} only work on armor or curios"))
         if part == "fletching" and ids - ARROW:
             found.append(("useless", part, f"{', '.join(sorted(t.split(':')[1] for t in ids - ARROW))} do nothing on an arrow"))
         if f"{NS}:unbreakable" in ids:

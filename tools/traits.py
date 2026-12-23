@@ -1569,6 +1569,8 @@ def _arrow_traits():
             if any(e.get("type") == f"{NS}:mod_hook" and e.get("hook") in ARROW_HOOKS for e in t["effects"])}
 
 
+# parts that only go on tools, bows and fishing rods: Silent Gear's armor and curio traits do nothing there
+TOOL_ONLY_PARTS = {"tip", "rod", "binding", "grip", "cord"}
 # step 7: parts with more than five traits, trimmed by hand (off-theme picks, or a second trait doing the same job)
 TRIM = {
     "alpha_yeti_fur": {"mighty"}, "awakened_draconium": {"sturdy"}, "awakened_supremium": {"organic"},
@@ -1612,6 +1614,9 @@ def tidy():
             if f"{NS}:unbreakable" in by_id:
                 drop |= set(by_id) & DURABILITY
             drop |= {f"silentgear:{t}" for t in TRIM.get(os.path.basename(path)[:-5], ())} & set(by_id)
+            part = next(k for k, v in mat["properties"].items() if v is props).split(":")[1]
+            if part in TOOL_ONLY_PARTS:
+                drop |= {t for t in by_id if t.startswith("silentgear:") and t.split(":")[1] in SG_NOT_TOOL}
             if props is (mat.get("properties") or {}).get("silentgear:fletching"):
                 drop |= set(by_id) - ARROW_TRAITS
             if drop:
@@ -1715,7 +1720,7 @@ def main():
     if empty:
         print("ring settings with no traits:", ", ".join(sorted(empty)))
     print(f"retired {len(RETIRED)} merged traits; {retire()} materials pointed at their replacements")
-    print(f"tidied: {tidy()} traits dropped (covered by another trait on the part, useless next to Unbreakable, or trimmed)")
+    print(f"tidied: {tidy()} traits dropped (covered by another trait on the part, useless where they sit, or trimmed)")
     print(len(TRAITS), "traits,", sum(len(v) for v in ASSIGN.values()), "assignments; compat mods:", sorted(mods))
     return sorted(mods)
 

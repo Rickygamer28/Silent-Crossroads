@@ -82,7 +82,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/farseer_arm",
       "title": "Farseer Arm",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Reach II, Kitty Vision I (handle).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Reach II, Farsight II (handle).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_farseer_arm"
     },
     {

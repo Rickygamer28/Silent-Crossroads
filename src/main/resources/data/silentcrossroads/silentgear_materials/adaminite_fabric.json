@@ -42,11 +42,6 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:primal_weave"
         }

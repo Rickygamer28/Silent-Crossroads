@@ -146,7 +146,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/void_jaw",
       "title": "Void Jaw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Void Edge II, Jagged II, Void Ward I (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the End.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Void Edge II, Jagged II (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the End.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_void_jaw"
     },
     {

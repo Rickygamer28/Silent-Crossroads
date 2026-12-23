@@ -30,7 +30,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 11.9
+        "value": 12.4
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -160,11 +160,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 2.4
       },
       "durability": {
         "operation": "ADD",
-        "value": 524.0
+        "value": 659.0
       },
       "harvest_speed": {
         "operation": "ADD",
