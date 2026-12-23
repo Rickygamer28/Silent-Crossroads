@@ -59,41 +59,41 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:flexible"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:malleable"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:kinetic_absorb"
         }
       ]
     },
     "silentgear:main": {
-      "armor": 22.0,
-      "armor/boots": 4.4,
-      "armor/chestplate": 7.9,
-      "armor/helmet": 3.5,
-      "armor/leggings": 6.2,
-      "armor_durability": 52.0,
+      "armor": 22.5,
+      "armor/boots": 4.5,
+      "armor/chestplate": 8.1,
+      "armor/helmet": 3.6,
+      "armor/leggings": 6.3,
+      "armor_durability": 53.0,
       "armor_toughness": 9.0,
       "attack_damage": 6.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2465.0,
+      "durability": 2585.0,
       "enchantment_value": 15.0,
-      "harvest_speed": 12.5,
+      "harvest_speed": 13.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "silentcrossroads:incorrect_for_gobber_tools",
         "level_hint": "4",
@@ -103,27 +103,27 @@
       "magic_damage": 4.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.3,
+      "ranged_damage": 3.4,
       "rarity": 50.0,
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:flexible"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:malleable"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:kinetic_absorb"
         }
       ]
@@ -136,7 +136,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:lucky"
         }
       ]
@@ -166,12 +166,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:flexible"
         }
       ]

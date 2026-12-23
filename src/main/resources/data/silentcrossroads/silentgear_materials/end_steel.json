@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 5.7
+        "value": 5.9
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -55,7 +55,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:sturdy"
         },
         {
@@ -65,17 +65,17 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:bastion"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:recall"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:end_ward"
         }
       ]
@@ -109,7 +109,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:sturdy"
         },
         {
@@ -119,17 +119,17 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:bastion"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:recall"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:end_ward"
         }
       ]
@@ -142,7 +142,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:sturdy"
         }
       ]
@@ -172,12 +172,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:sturdy"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:recall"
         }
       ]

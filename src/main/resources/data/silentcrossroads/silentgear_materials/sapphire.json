@@ -41,7 +41,7 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 7.0,
+      "magic_armor": 7.5,
       "magic_damage": 2.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
@@ -50,22 +50,22 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:chilled"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:hard"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:frostproof"
         }
       ]

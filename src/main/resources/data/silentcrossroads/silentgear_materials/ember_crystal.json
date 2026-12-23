@@ -25,12 +25,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:fiery_forge"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:searing"
         }
       ]
@@ -42,12 +42,12 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 92.0
+        "value": 94.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:emberforged"
         }
       ]

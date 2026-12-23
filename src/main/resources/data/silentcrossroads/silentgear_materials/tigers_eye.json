@@ -25,12 +25,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:farsight"
         }
       ]
@@ -42,17 +42,17 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 363.0
+        "value": 325.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:ambush"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:sharp"
         }
       ]

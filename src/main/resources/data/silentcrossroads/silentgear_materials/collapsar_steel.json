@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 7.5
+        "value": 7.6
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -120,6 +120,11 @@
         {
           "conditions": [],
           "level": 3,
+          "trait": "silentgear:bastion"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentgear:hard"
         },
         {
@@ -136,11 +141,6 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:radiation_shield"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:heavy"
         }
       ]
     },

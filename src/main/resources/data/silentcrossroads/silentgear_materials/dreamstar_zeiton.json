@@ -36,7 +36,7 @@
       "draw_speed": 0.0,
       "durability": 8731.0,
       "enchantment_value": 26.0,
-      "harvest_speed": 21.5,
+      "harvest_speed": 21.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
         "level_hint": "3",
@@ -51,32 +51,32 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 4,
           "trait": "silentgear:stellar"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:moonwalker"
-        },
-        {
-          "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:starlit"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:lucid"
         },
         {
           "conditions": [],
           "level": 2,
+          "trait": "silentcrossroads:foresight"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentcrossroads:temporal"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:dream_haste"
         }
       ]
@@ -89,12 +89,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:stellar"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:lustrous"
         },
         {
@@ -107,15 +107,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.2
+        "value": 1.9
       },
       "durability": {
         "operation": "ADD",
-        "value": 589.0
+        "value": 464.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.6
+        "value": 2.4
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -129,17 +129,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:stellar"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:lustrous"
         }
       ]

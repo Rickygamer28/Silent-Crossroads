@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/bismuth_crystal",
       "title": "Bismuth Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2404 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Crushing II (head); Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted (takes time).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2311 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous III, Crushing III (head); Gilded III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted (takes time).",
       "flag": "silentcrossroads_tag_c_gems_bismuth_crystal"
     },
     {
@@ -24,7 +24,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/citrine_shard",
       "title": "Citrine Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 789 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Charmed I (head); Lucky I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 809 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Charmed I (head); Lucky I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_citrine_shard"
     },
     {
@@ -45,35 +45,35 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/mermaids_gem",
       "title": "Mermaid's Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Mermaid's Grace II, Aquatic II, Death Roll II (tip); Tidal II (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): found in chests in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Mermaid's Grace III, Aquatic III, Death Roll III (tip); Tidal III, Ambrosial III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): found in chests in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_mermaids_gem"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/moonstone_shard",
       "title": "Moonstone Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1836 durability.$(br)$(metal)$(l)Traits:$() Moonwalker I, Lustrous I, Sky Walker I (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1795 durability.$(br)$(metal)$(l)Traits:$() Moonwalker II, Lustrous II, Sky Walker II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_moonstone_shard"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/onyx_shard",
       "title": "Onyx Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1702 durability.$(br)$(metal)$(l)Traits:$() Hard I, Bastion I, Onyx Guard I (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1598 durability.$(br)$(metal)$(l)Traits:$() Hard II, Bastion II, Onyx Guard II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_onyx_shard"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/paltaeria",
       "title": "Paltaeria",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1866 durability.$(br)$(metal)$(l)Traits:$() Flutter II, Light II, Moonwalker II (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Skyborne II.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1787 durability.$(br)$(metal)$(l)Traits:$() Flutter III, Light III, Moonwalker III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Skyborne II.",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_paltaeria"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/resonance_shard",
       "title": "Resonance Shard",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Overcharge III, Sharp III (tip); Echo Sense III, Farsight III (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): rare ore in a mod's own dimension.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Overcharge III, Sharp III (tip); Echo Sense III, Farsight III, Swiftness I (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): rare ore in a mod's own dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_resonance_shard"
     },
     {
@@ -94,7 +94,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/star_fragment",
       "title": "Star Fragment",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Starborn III, Lucky III (tip); Weightless III (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): uncommon ore in the Overworld (takes time).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Starborn II, Lucky II (tip); Weightless II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): uncommon ore in the Overworld (takes time).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_star_fragment"
     },
     {
@@ -115,7 +115,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/topaz_shard",
       "title": "Topaz Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 770 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Kitty Vision I, Bioluminescent I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 789 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Kitty Vision I, Bioluminescent I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_topaz_shard"
     }
   ],

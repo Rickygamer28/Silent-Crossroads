@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 12.9
+        "value": 13.1
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -56,12 +56,12 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:soulbound"
+          "trait": "silentgear:void_ward"
         },
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:void_ward"
+          "trait": "silentcrossroads:second_wind"
         },
         {
           "conditions": [],
@@ -80,7 +80,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:withering"
         }
       ]
@@ -115,7 +115,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:soulbound"
+          "trait": "silentcrossroads:second_wind"
         },
         {
           "conditions": [],
@@ -157,7 +157,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:jagged"
         }
       ]
@@ -165,11 +165,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 3.0
+        "value": 3.1
       },
       "durability": {
         "operation": "ADD",
-        "value": 816.0
+        "value": 845.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -192,12 +192,12 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:withering"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:jagged"
         }
       ]

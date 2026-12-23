@@ -28,7 +28,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 10.2
+        "value": 10.1
       },
       "rarity": {
         "operation": "ADD",
@@ -47,7 +47,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:hard"
         }
       ]

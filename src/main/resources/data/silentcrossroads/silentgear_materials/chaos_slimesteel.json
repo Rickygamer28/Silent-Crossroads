@@ -51,33 +51,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:slime_bounce"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:chaos_strike"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:flexible"
+          "level": 1,
+          "trait": "silentgear:bounce"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:lucky"
-        },
-        {
-          "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:meat_grinder"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:chaotic_bounce"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:fortunate"
         }
       ]
     },
@@ -89,12 +89,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:chaos_strike"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:flexible"
         },
         {
@@ -111,7 +111,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 243.0
+        "value": 227.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -129,12 +129,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:chaos_strike"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:flexible"
         },
         {

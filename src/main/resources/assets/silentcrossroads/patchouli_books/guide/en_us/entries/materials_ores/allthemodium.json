@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/allthemodium",
       "title": "Allthemodium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 6001 durability.$(br)$(metal)$(l)Traits:$() Crushing IV, Brilliant I, Heat-Resistant IV (head); Malleable III (handle).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Allthemodium tier, 6125 durability.$(br)$(metal)$(l)Traits:$() Crushing III, Brilliant I, Heat-Resistant III (head); Malleable II (handle).",
       "flag": "silentcrossroads_tag_c_ingots_allthemodium"
     },
     {
@@ -24,7 +24,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/piglich_heart",
       "title": "Piglich Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Plunderer III, Worldbreaker III, Mighty IV (coating); Harbinger's Bane III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Piglich).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Plunderer III, Worldbreaker III, Mighty III (coating); Harbinger's Bane III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Piglich).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_piglich_heart"
     },
     {

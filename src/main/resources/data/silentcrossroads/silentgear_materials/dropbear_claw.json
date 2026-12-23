@@ -35,6 +35,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:ambush"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:jagged"
         }
       ]
     },

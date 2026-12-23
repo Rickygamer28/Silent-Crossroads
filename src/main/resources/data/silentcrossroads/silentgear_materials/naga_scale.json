@@ -42,7 +42,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:flexible"
         }
       ]
@@ -59,39 +59,39 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:flexible"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:aquatic"
         }
       ]
     },
     "silentgear:main": {
-      "armor": 22.5,
-      "armor_durability": 43.0,
-      "armor_toughness": 8.5,
+      "armor": 22.0,
+      "armor_durability": 40.0,
+      "armor_toughness": 8.0,
       "charging_value": 1.0,
       "durability": 440.0,
       "enchantment_value": 16.0,
-      "magic_armor": 9.5,
+      "magic_armor": 9.0,
       "rarity": 60.0,
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:lich_bane"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:flexible"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:aquatic"
         },
         {
@@ -101,7 +101,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:dense"
         }
       ]

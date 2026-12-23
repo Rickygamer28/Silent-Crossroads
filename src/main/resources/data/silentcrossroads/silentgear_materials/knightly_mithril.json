@@ -50,33 +50,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 4,
           "trait": "silentcrossroads:swift_casting"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:mana_well"
-        },
-        {
-          "conditions": [],
-          "level": 2,
+          "level": 4,
           "trait": "silentgear:adamant"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:armor_breaker"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:spellknight"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:ghast_bane"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:arcane_focus"
         }
       ]
     },
@@ -93,12 +93,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:swift_casting"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:adamant"
         }
       ]

@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/golden_line",
       "title": "Golden Line",
-      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Brilliant I (binding); Reel In II (bowstring).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Fishing Line.",
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Brilliant I (binding); Reel In I (bowstring).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Fishing Line.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_golden_line"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/soulscale",
       "title": "Soulscale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Holy II, Light II, Undead Bane II (coating).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): caught by fishing.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Light II, Undead Bane II (coating).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): caught by fishing.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_soulscale"
     }
   ],

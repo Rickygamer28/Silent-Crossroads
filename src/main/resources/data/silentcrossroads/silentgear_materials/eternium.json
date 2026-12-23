@@ -61,7 +61,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:collapsing_star"
+          "trait": "silentcrossroads:overreach"
         },
         {
           "conditions": [],
@@ -85,8 +85,8 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:replant"
+          "level": 5,
+          "trait": "silentcrossroads:essence_harvest"
         }
       ]
     },
@@ -125,7 +125,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:collapsing_star"
+          "trait": "silentcrossroads:overreach"
         },
         {
           "conditions": [],
@@ -149,8 +149,8 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:replant"
+          "level": 6,
+          "trait": "silentcrossroads:essence_harvest"
         }
       ]
     },

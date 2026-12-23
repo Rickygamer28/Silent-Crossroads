@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/elder_eye",
       "title": "Elder Eye",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Farsight III, Swift Swim III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Elder Guardian).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Farsight III, Swift Swim III, Ward Shell III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Elder Guardian).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_elder_eye"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:rods/prismarine",
       "title": "Prismarine Rod",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Aquatic I, Tidecaller I (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Aquatic II, Tidecaller II (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_rods_prismarine"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/thrasher_tooth",
       "title": "Thrasher Tooth",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Aquatic I, Death Roll I (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Aquatic II, Death Roll II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_thrasher_tooth"
     }
   ],

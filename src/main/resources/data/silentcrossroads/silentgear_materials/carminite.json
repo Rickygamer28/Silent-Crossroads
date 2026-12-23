@@ -48,7 +48,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 4,
           "trait": "silentgear:jagged"
         },
         {
@@ -62,20 +62,20 @@
       "armor": 27.5,
       "armor_durability": 100.0,
       "armor_toughness": 14.5,
-      "attack_damage": 9.0,
+      "attack_damage": 8.5,
       "attack_speed": 0.0,
       "charging_value": 1.0,
       "draw_speed": -0.1,
       "durability": 5327.0,
       "enchantment_value": 16.0,
-      "harvest_speed": 18.5,
+      "harvest_speed": 18.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 19.0,
-      "magic_damage": 25.5,
+      "magic_armor": 18.0,
+      "magic_damage": 22.0,
       "projectile_accuracy": 0.9,
       "projectile_speed": 1.1,
       "ranged_damage": 4.0,
@@ -84,7 +84,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 4,
           "trait": "silentgear:jagged"
         },
         {
@@ -99,7 +99,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:ghast_bane"
         }
       ]
@@ -108,12 +108,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 4,
           "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:ward_shell"
         }
       ]

@@ -55,12 +55,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:hard"
         },
         {
@@ -80,7 +80,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:sturdy"
         }
       ]
@@ -114,12 +114,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 4,
+          "level": 3,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 4,
+          "level": 3,
           "trait": "silentgear:hard"
         },
         {
@@ -139,7 +139,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:sturdy"
         }
       ]
@@ -152,12 +152,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:hard"
         }
       ]
@@ -187,17 +187,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:hard"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:mighty"
         }
       ]

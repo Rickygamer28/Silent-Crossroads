@@ -42,7 +42,7 @@
           "1": [
             {
               "amplifier": 0,
-              "duration": 40,
+              "duration": 20,
               "id": "minecraft:wither",
               "show_icon": true
             }
@@ -50,7 +50,7 @@
           "2": [
             {
               "amplifier": 0,
-              "duration": 80,
+              "duration": 40,
               "id": "minecraft:wither",
               "show_icon": true
             }
@@ -58,7 +58,7 @@
           "3": [
             {
               "amplifier": 0,
-              "duration": 120,
+              "duration": 60,
               "id": "minecraft:wither",
               "show_icon": true
             }

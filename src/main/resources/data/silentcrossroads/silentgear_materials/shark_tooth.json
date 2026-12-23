@@ -28,27 +28,27 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 157.0
+        "value": 155.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:jagged"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:aquatic"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:frenzy"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:feeding_frenzy"
         }
       ]

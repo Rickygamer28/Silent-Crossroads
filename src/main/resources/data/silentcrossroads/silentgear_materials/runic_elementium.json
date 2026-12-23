@@ -51,23 +51,23 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:runic_pixie"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:arcane_focus"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:mana_well"
+          "level": 3,
+          "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:lustrous"
+          "level": 3,
+          "trait": "silentcrossroads:experience_mend"
         },
         {
           "conditions": [],
@@ -94,7 +94,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 215.0
+        "value": 202.0
       },
       "harvest_speed": {
         "operation": "ADD",

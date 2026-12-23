@@ -35,12 +35,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:sturdy"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:chilled"
         }
       ]
@@ -61,7 +61,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:sturdy"
         },
         {
@@ -71,19 +71,19 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:bastion"
         }
       ]
     },
     "silentgear:main": {
-      "armor": 28.0,
-      "armor/boots": 4.2,
-      "armor/chestplate": 9.8,
-      "armor/helmet": 5.6,
-      "armor/leggings": 8.4,
-      "armor_durability": 67.0,
-      "armor_toughness": 21.0,
+      "armor": 27.0,
+      "armor/boots": 4.0,
+      "armor/chestplate": 9.4,
+      "armor/helmet": 5.4,
+      "armor/leggings": 8.1,
+      "armor_durability": 64.0,
+      "armor_toughness": 19.5,
       "charging_value": 1.0,
       "durability": 640.0,
       "enchantment_value": 16.0,
@@ -102,12 +102,12 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:chilled"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:bastion"
         },
         {

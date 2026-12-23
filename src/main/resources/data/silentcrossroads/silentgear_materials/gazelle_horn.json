@@ -34,6 +34,11 @@
         {
           "conditions": [],
           "level": 1,
+          "trait": "silentgear:sharp"
+        },
+        {
+          "conditions": [],
+          "level": 2,
           "trait": "silentcrossroads:bounding"
         }
       ]
@@ -49,7 +54,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 157.0
+        "value": 156.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -66,7 +71,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:swiftness"
         }
       ]

@@ -56,11 +56,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:refractive"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentgear:lustrous"
         },
@@ -78,6 +73,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:starlit_network"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
         }
       ]
     },

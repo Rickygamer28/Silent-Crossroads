@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/heavy_hook",
       "title": "Heavy Hook",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Heavy I, Catch of the Day II (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Iron Hook.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing I, Heavy II, Catch of the Day I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Iron Hook.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_heavy_hook"
     },
     {
@@ -75,7 +75,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/obsidian_hook",
       "title": "Obsidian Hook",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Sturdy II, Catch of the Day II (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Sturdy I, Catch of the Day I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_obsidian_hook"
     },
     {

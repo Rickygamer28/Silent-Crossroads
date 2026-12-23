@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 10.8
+        "value": 10.4
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -55,17 +55,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:light"
         },
         {
@@ -89,32 +89,32 @@
       "draw_speed": 0.0,
       "durability": 3599.0,
       "enchantment_value": 22.0,
-      "harvest_speed": 18.0,
+      "harvest_speed": 17.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",
         "name": "netherite"
       },
       "magic_armor": 11.0,
-      "magic_damage": 5.5,
+      "magic_damage": 5.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 4.0,
+      "ranged_damage": 3.9,
       "rarity": 85.0,
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:light"
         },
         {
@@ -132,7 +132,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:accelerate"
         }
       ]
@@ -141,7 +141,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:magnetic"
         }
       ]
@@ -171,12 +171,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:magnetic"
         }
       ]

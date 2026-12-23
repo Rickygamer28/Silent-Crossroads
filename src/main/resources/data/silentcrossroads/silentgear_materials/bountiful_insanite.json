@@ -61,7 +61,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:trophy_hunter"
+          "trait": "silentcrossroads:lucky_strike"
         },
         {
           "conditions": [],
@@ -120,7 +120,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:trophy_hunter"
+          "trait": "silentcrossroads:lucky_strike"
         },
         {
           "conditions": [],
@@ -162,7 +162,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:lucky"
         }
       ]
@@ -207,7 +207,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:imperial"
         }
       ]

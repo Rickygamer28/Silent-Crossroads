@@ -28,13 +28,13 @@
       "armor/chestplate": 6.3,
       "armor/helmet": 3.6,
       "armor/leggings": 5.4,
-      "armor_durability": 26.0,
+      "armor_durability": 27.0,
       "armor_toughness": 3.0,
       "attack_damage": 3.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 940.0,
+      "durability": 986.0,
       "enchantment_value": 18.0,
       "harvest_speed": 8.0,
       "harvest_tier": {
@@ -51,22 +51,22 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:imperial"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentcrossroads:emc_condensing"
         }
       ]

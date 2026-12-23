@@ -23,9 +23,9 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 24.0,
+      "armor": 23.5,
       "armor/boots": 4.0,
-      "armor/chestplate": 10.0,
+      "armor/chestplate": 9.0,
       "armor/helmet": 4.0,
       "armor/leggings": 6.0,
       "armor_durability": 57.0,
@@ -42,7 +42,7 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 11.0,
+      "magic_armor": 10.0,
       "magic_damage": 5.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
@@ -51,7 +51,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:mana_mend"
         },
         {
@@ -61,23 +61,23 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:bountiful_harvest"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:flexible"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:photosynthesis"
+          "level": 3,
+          "trait": "silentcrossroads:bloom"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:bloom"
+          "trait": "silentcrossroads:essence_harvest"
         }
       ]
     },
@@ -89,7 +89,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:mana_mend"
         },
         {
@@ -124,7 +124,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:mana_mend"
         },
         {

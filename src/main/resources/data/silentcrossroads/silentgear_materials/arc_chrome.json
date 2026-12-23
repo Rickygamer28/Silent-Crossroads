@@ -55,33 +55,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:hard"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 2,
           "trait": "silentcrossroads:polished"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:static_discharge"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:crippling"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:arc"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:refractive"
         }
       ]
     },
@@ -115,7 +115,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 150.0
+        "value": 122.0
       },
       "harvest_speed": {
         "operation": "ADD",

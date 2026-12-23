@@ -28,15 +28,15 @@
       "armor/chestplate": 10.1,
       "armor/helmet": 4.3,
       "armor/leggings": 7.2,
-      "armor_durability": 103.0,
+      "armor_durability": 100.0,
       "armor_toughness": 14.5,
-      "attack_damage": 14.0,
+      "attack_damage": 8.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 5432.0,
+      "durability": 5327.0,
       "enchantment_value": 24.0,
-      "harvest_speed": 18.5,
+      "harvest_speed": 18.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
         "level_hint": "3",
@@ -46,7 +46,7 @@
       "magic_damage": 9.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 5.8,
+      "ranged_damage": 4.2,
       "rarity": 65.0,
       "traits": [
         {
@@ -56,17 +56,22 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 4,
           "trait": "silentgear:reach"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 4,
           "trait": "silentgear:light"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
+          "trait": "silentcrossroads:warp_strike"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentcrossroads:alienis_cap"
         }
       ]
@@ -79,7 +84,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:reach"
         }
       ]
@@ -87,15 +92,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 1.5
       },
       "durability": {
         "operation": "ADD",
-        "value": 524.0
+        "value": 363.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.5
+        "value": 2.1
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -109,12 +114,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:reach"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:light"
         }
       ]

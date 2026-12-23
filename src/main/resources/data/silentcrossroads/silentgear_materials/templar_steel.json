@@ -36,7 +36,7 @@
       "draw_speed": 0.0,
       "durability": 1571.0,
       "enchantment_value": 26.0,
-      "harvest_speed": 12.5,
+      "harvest_speed": 12.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
@@ -51,27 +51,27 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:armor_breaker"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:holy"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:adamant"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:soul_ward_halo"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:templar"
         },
         {
@@ -94,7 +94,7 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:holy"
         },
         {
@@ -111,7 +111,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 128.0
+        "value": 111.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -134,7 +134,7 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:holy"
         },
         {

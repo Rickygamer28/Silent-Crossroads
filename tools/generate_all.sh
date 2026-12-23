@@ -25,3 +25,4 @@ python3 mod_aliases.py   # last: data for one mod works with the other mod that 
 python3 balance_check.py    # every balanced material checked; stops the build on a hard failure
 python3 trait_audit.py --check   # no trait on a part where it can never work (trait rework)
 python3 material_review.py --check   # no part with a redundant, wasted or crowded trait set (trait rework step 7)
+python3 trait_power.py --check       # every trait within a quarter to three times the median strength

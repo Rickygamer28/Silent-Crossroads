@@ -23,20 +23,20 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 22.0,
-      "armor/boots": 4.9,
-      "armor/chestplate": 7.3,
-      "armor/helmet": 3.7,
-      "armor/leggings": 6.1,
+      "armor": 22.5,
+      "armor/boots": 5.0,
+      "armor/chestplate": 7.5,
+      "armor/helmet": 3.8,
+      "armor/leggings": 6.2,
       "armor_durability": 42.0,
       "armor_toughness": 8.0,
       "attack_damage": 4.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1859.0,
+      "durability": 1876.0,
       "enchantment_value": 12.0,
-      "harvest_speed": 11.5,
+      "harvest_speed": 12.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
         "level_hint": "3",
@@ -91,7 +91,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 210.0
+        "value": 212.0
       },
       "harvest_speed": {
         "operation": "ADD",

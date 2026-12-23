@@ -32,6 +32,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:sky_walker"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:ward_shell"
         }
       ]
     },
@@ -42,12 +47,12 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 524.0
+        "value": 395.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:lustrous"
         },
         {

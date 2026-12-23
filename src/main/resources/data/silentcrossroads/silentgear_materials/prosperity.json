@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 475.0,
+      "durability": 485.0,
       "enchantment_value": 28.0,
       "harvest_speed": 8.5,
       "harvest_tier": {
@@ -43,7 +43,7 @@
         "name": "iron"
       },
       "magic_armor": 6.5,
-      "magic_damage": 1.5,
+      "magic_damage": 2.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 2.3,
@@ -86,7 +86,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 57.0
+        "value": 58.0
       },
       "harvest_speed": {
         "operation": "ADD",

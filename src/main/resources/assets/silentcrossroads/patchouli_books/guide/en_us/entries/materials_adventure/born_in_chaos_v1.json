@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/bone_handle",
       "title": "Bone Handle",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Sturdy I, Undead Bane I (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Dark Rod.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Sturdy II, Undead Bane II (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Dark Rod.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_bone_handle"
     },
     {
@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dark_metal",
       "title": "Dark Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1186 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Weakening II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1207 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Weakening II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_c_ingots_dark_metal"
     },
     {
@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hound_leader_fang",
       "title": "Fang of the Hound Leader",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp III, Frenzy III (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Frenzy II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hound_leader_fang"
     },
     {
@@ -110,7 +110,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/nightmare_claw",
       "title": "Nightmare Claw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged III, Grievous Wounds III (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Grievous Wounds II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_nightmare_claw"
     },
     {
@@ -124,14 +124,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/seed_of_chaos",
       "title": "Seed of Chaos",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty III, Cursed I, Stampede III (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II, Cursed I, Stampede II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_seed_of_chaos"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/infernal_ember",
       "title": "Smoldering Infernal Ember",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Searing III (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Searing II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_infernal_ember"
     },
     {

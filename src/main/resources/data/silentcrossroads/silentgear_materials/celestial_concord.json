@@ -24,10 +24,10 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 25.0,
+      "armor": 24.5,
       "armor/boots": 3.0,
       "armor/chestplate": 9.0,
-      "armor/helmet": 5.0,
+      "armor/helmet": 4.0,
       "armor/leggings": 8.0,
       "armor_durability": 66.0,
       "armor_toughness": 12.0,
@@ -43,7 +43,7 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 11.0,
+      "magic_armor": 10.0,
       "magic_damage": 5.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
@@ -52,12 +52,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:stellar"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:lustrous"
         },
         {
@@ -67,12 +67,12 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:sky_walker"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:concord"
         },
         {
@@ -95,7 +95,7 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:stellar"
         },
         {
@@ -114,17 +114,17 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:sky_walker"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:starlit"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:starlight_lens"
         },
         {
@@ -141,7 +141,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 295.0
+        "value": 282.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -164,17 +164,17 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:sky_walker"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:stellar"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:lustrous"
         },
         {

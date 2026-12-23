@@ -28,7 +28,7 @@
       "armor/chestplate": 9.0,
       "armor/helmet": 3.0,
       "armor/leggings": 7.0,
-      "armor_durability": 43.0,
+      "armor_durability": 44.0,
       "armor_toughness": 9.5,
       "attack_damage": 6.0,
       "attack_speed": 0.0,
@@ -51,17 +51,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:flux_capacitor"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:static_charge"
         },
         {
@@ -71,7 +71,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:resonance"
         },
         {
@@ -89,7 +89,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:flux_capacitor"
         },
         {
@@ -129,12 +129,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:flux_capacitor"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:accelerate"
         },
         {

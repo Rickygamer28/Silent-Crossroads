@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/elderscale",
       "title": "Elderscale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic II, Sturdy II, Turtle I (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): caught by fishing.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic III, Sturdy III, Turtle I (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): caught by fishing.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_elderscale"
     },
     {

@@ -28,15 +28,15 @@
       "armor/chestplate": 8.8,
       "armor/helmet": 4.4,
       "armor/leggings": 6.6,
-      "armor_durability": 48.0,
+      "armor_durability": 46.0,
       "armor_toughness": 9.0,
       "attack_damage": 4.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2153.0,
+      "durability": 2053.0,
       "enchantment_value": 14.0,
-      "harvest_speed": 14.5,
+      "harvest_speed": 14.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
         "level_hint": "3",
@@ -51,12 +51,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:gronckle_forged"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:malleable"
         },
         {
@@ -74,7 +74,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:gronckle_forged"
         }
       ]
@@ -86,7 +86,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 235.0
+        "value": 234.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -104,7 +104,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:gronckle_forged"
         }
       ]

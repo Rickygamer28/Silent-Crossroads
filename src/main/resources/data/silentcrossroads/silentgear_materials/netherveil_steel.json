@@ -57,17 +57,17 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:vis_weave"
+          "trait": "silentcrossroads:void_hunger"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:otherworld_sight"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:shade"
+          "level": 3,
+          "trait": "silentcrossroads:void_edge"
         },
         {
           "conditions": [],
@@ -76,8 +76,8 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:cursed"
+          "level": 2,
+          "trait": "silentgear:holy"
         }
       ]
     },
@@ -94,12 +94,12 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:jagged"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:accelerate"
         }
       ]
@@ -107,15 +107,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.9
+        "value": 1.7
       },
       "durability": {
         "operation": "ADD",
-        "value": 464.0
+        "value": 419.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.4
+        "value": 2.3
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -134,7 +134,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:jagged"
         },
         {
@@ -144,12 +144,12 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:lustrous"
         }
       ]

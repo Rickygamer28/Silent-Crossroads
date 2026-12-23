@@ -139,7 +139,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:ghast_bane"
         }
       ]
@@ -157,7 +157,7 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:adamant"
         }
       ]

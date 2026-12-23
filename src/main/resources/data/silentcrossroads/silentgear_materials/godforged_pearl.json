@@ -25,12 +25,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 4,
+          "level": 3,
           "trait": "silentcrossroads:keen_edge"
         },
         {
           "conditions": [],
-          "level": 4,
+          "level": 3,
           "trait": "silentgear:mighty"
         }
       ]
@@ -47,17 +47,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 4,
+          "level": 3,
           "trait": "silentcrossroads:keen_edge"
         },
         {
           "conditions": [],
-          "level": 4,
+          "level": 3,
           "trait": "silentcrossroads:armor_shredder"
         },
         {
           "conditions": [],
-          "level": 4,
+          "level": 3,
           "trait": "silentcrossroads:vampiric"
         }
       ]

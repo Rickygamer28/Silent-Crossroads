@@ -55,7 +55,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:forgotten_wrath"
         },
         {
@@ -65,7 +65,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:renew"
         },
         {
@@ -80,7 +80,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:mana_mend"
         }
       ]
@@ -124,7 +124,7 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:renew"
         },
         {
@@ -152,7 +152,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:forgotten_wrath"
         },
         {
@@ -187,12 +187,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:forgotten_wrath"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:gaia_bane"
         },
         {
@@ -202,8 +202,8 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:second_wind"
+          "level": 3,
+          "trait": "silentcrossroads:mana_mend"
         }
       ]
     }

@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/blazegold",
       "title": "Blazegold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 986 durability.$(br)$(metal)$(l)Traits:$() Flame Ward I, Heat-Resistant I, Brilliant I (head); Fiery I (handle).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1014 durability.$(br)$(metal)$(l)Traits:$() Flame Ward I, Heat-Resistant I, Brilliant I (head); Fiery I (handle).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_blazegold"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/celestigem",
       "title": "Celestigem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1792 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Light II, Moonwalker II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted (takes time).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1801 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Light II, Moonwalker II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted (takes time).",
       "flag": "silentcrossroads_tag_c_gems_celestigem"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/eclipsealloy",
       "title": "Eclipse Alloy",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5327 durability.$(br)$(metal)$(l)Traits:$() Renew III, Void Ward I, Kitty Vision I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): crafted (takes time).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5327 durability.$(br)$(metal)$(l)Traits:$() Renew IV, Void Ward I, Kitty Vision I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): crafted (takes time).",
       "flag": "silentcrossroads_tag_c_ingots_eclipsealloy"
     },
     {
@@ -38,19 +38,19 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ferricore",
       "title": "Ferricore",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 634 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Sturdy I, Magnetic I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 646 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Sturdy I, Magnetic I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_ferricore"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/time_crystal",
       "title": "Time Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 3924 durability.$(br)$(metal)$(l)Traits:$() Accelerate I, Lustrous I, Time Warp I (head); Frenzy I, Swiftness I (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): crafted (takes time).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 3196 durability.$(br)$(metal)$(l)Traits:$() Accelerate III, Lustrous III, Time Warp III (head); Frenzy III, Swiftness III (setting).",
       "flag": "silentcrossroads_tag_c_gems_time_crystal"
     },
     {
       "type": "patchouli:text",
-      "text": "$(metal)$(l)Full set:$() Chrono III.",
+      "text": "$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): crafted (takes time).$(br)$(metal)$(l)Full set:$() Chrono III.",
       "flag": "silentcrossroads_tag_c_gems_time_crystal"
     }
   ],

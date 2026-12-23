@@ -28,15 +28,15 @@
       "armor/chestplate": 7.9,
       "armor/helmet": 4.7,
       "armor/leggings": 6.3,
-      "armor_durability": 41.0,
-      "armor_toughness": 8.0,
+      "armor_durability": 40.0,
+      "armor_toughness": 7.5,
       "attack_damage": 4.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1836.0,
+      "durability": 1795.0,
       "enchantment_value": 22.0,
-      "harvest_speed": 13.5,
+      "harvest_speed": 13.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
@@ -46,22 +46,22 @@
       "magic_damage": 4.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.0,
+      "ranged_damage": 2.9,
       "rarity": 40.0,
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:moonwalker"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:sky_walker"
         }
       ]
@@ -91,11 +91,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 0.9
       },
       "durability": {
         "operation": "ADD",
-        "value": 222.0
+        "value": 212.0
       },
       "harvest_speed": {
         "operation": "ADD",

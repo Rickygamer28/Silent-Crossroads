@@ -11,7 +11,7 @@
   "effects": [
     {
       "damage_type_tag": "minecraft:is_explosion",
-      "negated_damage_scale": 0.05,
+      "negated_damage_scale": 0.15,
       "type": "silentgear:negate_damage"
     }
   ],

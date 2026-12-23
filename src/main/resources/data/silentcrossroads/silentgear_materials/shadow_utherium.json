@@ -43,8 +43,8 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 15.0,
-      "magic_damage": 8.5,
+      "magic_armor": 13.5,
+      "magic_damage": 8.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 4.8,
@@ -52,33 +52,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:utheric"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 4,
           "trait": "silentgear:sharp"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 4,
+          "trait": "silentgear:jagged"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentcrossroads:shade"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
+          "trait": "silentcrossroads:void_edge"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentcrossroads:shadow_rot"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:lustrous"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:cursed"
         }
       ]
     },
@@ -90,12 +90,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:utheric"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:jagged"
         }
       ]
@@ -104,7 +104,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:shade"
         },
         {
@@ -119,7 +119,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:mighty"
         }
       ]
@@ -127,15 +127,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.4
+        "value": 1.2
       },
       "durability": {
         "operation": "ADD",
-        "value": 342.0
+        "value": 286.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 1.9
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -149,22 +149,22 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:utheric"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:shade"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:sharp"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:jagged"
         }
       ]

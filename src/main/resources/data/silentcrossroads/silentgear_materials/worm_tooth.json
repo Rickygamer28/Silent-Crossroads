@@ -28,22 +28,22 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 242.0
+        "value": 232.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:chipping"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:crushing"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:burrower"
         }
       ]

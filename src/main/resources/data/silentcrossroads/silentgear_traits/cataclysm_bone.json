@@ -5,7 +5,7 @@
   },
   "effects": [
     {
-      "bonus_per_level": 0.1,
+      "bonus_per_level": 0.25,
       "condition": {
         "kind": "always"
       },
@@ -15,7 +15,7 @@
     {
       "attacker_tag": "silentcrossroads:cataclysm_undead",
       "dodge_chance_per_level": 0.0,
-      "reduction_per_level": 0.05,
+      "reduction_per_level": 0.08,
       "type": "silentcrossroads:damage_reduction"
     }
   ],

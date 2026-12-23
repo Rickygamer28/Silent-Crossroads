@@ -51,32 +51,32 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:arcane_focus"
+          "level": 3,
+          "trait": "silentcrossroads:experience_mend"
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:spellbound"
-        },
-        {
-          "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:temporal"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:aura_mend"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
+          "trait": "silentcrossroads:source_attuned"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentcrossroads:spellwoven_time"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:lustrous"
         }
       ]
@@ -89,7 +89,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:arcane_focus"
         },
         {
@@ -125,7 +125,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.7
+        "value": 1.6
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -139,12 +139,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:arcane_focus"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:mana_well"
         },
         {

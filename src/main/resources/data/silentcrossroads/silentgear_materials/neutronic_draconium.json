@@ -124,6 +124,11 @@
         },
         {
           "conditions": [],
+          "level": 4,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:shield_capacitor"
         },
@@ -141,11 +146,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:heavy"
         },
         {
           "conditions": [],

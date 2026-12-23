@@ -10,7 +10,7 @@
   },
   "effects": [
     {
-      "bonus_per_level": 0.15,
+      "bonus_per_level": 0.12,
       "condition": {
         "kind": "night"
       },

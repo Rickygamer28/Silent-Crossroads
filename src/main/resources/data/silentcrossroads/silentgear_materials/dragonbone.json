@@ -47,11 +47,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:hard"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentgear:fireproof"
         },

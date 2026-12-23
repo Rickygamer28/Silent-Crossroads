@@ -28,12 +28,12 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 157.0
+        "value": 155.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:venomous"
         }
       ]

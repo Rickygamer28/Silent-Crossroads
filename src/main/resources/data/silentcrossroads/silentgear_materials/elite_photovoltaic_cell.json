@@ -37,12 +37,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:solar_cell"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:light"
         }
       ]
@@ -54,12 +54,12 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 215.0
+        "value": 212.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:solar_cell"
         }
       ]

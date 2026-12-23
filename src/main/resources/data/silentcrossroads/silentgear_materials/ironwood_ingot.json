@@ -24,11 +24,11 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 19.0,
+      "armor": 19.5,
       "armor/boots": 2.4,
-      "armor/chestplate": 8.3,
+      "armor/chestplate": 8.5,
       "armor/helmet": 2.4,
-      "armor/leggings": 5.9,
+      "armor/leggings": 6.1,
       "armor_durability": 29.0,
       "armor_toughness": 5.5,
       "attack_damage": 3.0,
@@ -45,7 +45,7 @@
       },
       "magic_armor": 8.0,
       "magic_damage": 3.5,
-      "ranged_damage": 2.4,
+      "ranged_damage": 2.5,
       "rarity": 40.0,
       "traits": [
         {

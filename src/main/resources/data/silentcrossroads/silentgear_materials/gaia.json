@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 11.7
+        "value": 11.6
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -60,22 +60,22 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:mana_mend"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:gaia_bane"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:magnetic"
         }
       ]
@@ -94,7 +94,7 @@
       "draw_speed": 0.0,
       "durability": 7667.0,
       "enchantment_value": 25.0,
-      "harvest_speed": 19.0,
+      "harvest_speed": 18.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",
@@ -124,12 +124,12 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:magnetic"
         }
       ]
@@ -177,7 +177,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:mana_mend"
         }
       ]

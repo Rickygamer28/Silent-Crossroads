@@ -40,14 +40,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/heart_of_the_sea",
       "title": "Heart of the Sea",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim III, Tidal III, Conduit III (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): found in chests in the Overworld.",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim II, Tidal II, Conduit II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): found in chests in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_heart_of_the_sea"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/magma_cream",
       "title": "Magma Cream",
-      "text": "Slime, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bounce I, Ignite I, Heat-Resistant I (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Nether.",
+      "text": "Slime, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bounce I, Ignite I, Heat-Resistant II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_magma_cream"
     },
     {

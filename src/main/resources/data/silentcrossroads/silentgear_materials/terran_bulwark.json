@@ -98,17 +98,17 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentcrossroads:gaia_bane"
         },
         {
           "conditions": [],
           "level": 5,
           "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:hard"
         }
       ]
     },

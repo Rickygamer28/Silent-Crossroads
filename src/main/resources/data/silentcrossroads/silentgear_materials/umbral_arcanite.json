@@ -35,7 +35,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 731.0,
+      "durability": 724.0,
       "enchantment_value": 26.0,
       "harvest_speed": 11.0,
       "harvest_tier": {
@@ -53,7 +53,12 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:brilliant"
+          "trait": "silentgear:void_ward"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
@@ -69,11 +74,6 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:umbral_thirst"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:cursed"
         },
         {
           "conditions": [],
@@ -136,7 +136,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 106.0
+        "value": 92.0
       },
       "harvest_speed": {
         "operation": "ADD",

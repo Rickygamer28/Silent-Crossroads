@@ -37,14 +37,14 @@
       "draw_speed": -0.4,
       "durability": 8677.0,
       "enchantment_value": 26.0,
-      "harvest_speed": 19.5,
+      "harvest_speed": 19.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 15.5,
-      "magic_damage": 12.0,
+      "magic_armor": 15.0,
+      "magic_damage": 11.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 0.9,
       "ranged_damage": 6.6,
@@ -52,33 +52,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:mana_regen"
+          "level": 4,
+          "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:source_attuned"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:polished"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
+          "trait": "silentcrossroads:wisdom"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentcrossroads:salted_source"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:spellbound"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:brittle"
         }
       ]
     },
@@ -90,7 +90,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:source_attuned"
         },
         {
@@ -105,7 +105,7 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:lucky"
         }
       ]
@@ -114,12 +114,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:source_attuned"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:mana_regen"
         },
         {
@@ -141,11 +141,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 635.0
+        "value": 349.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.6
+        "value": 2.1
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -163,12 +163,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:source_attuned"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:polished"
         },
         {
@@ -183,12 +183,12 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:lustrous"
         }
       ]

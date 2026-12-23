@@ -7,7 +7,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:skyborn_manasteel_ingot",
-      "text": "Made from Manasteel and Zanite, plus Feather in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 1571 durability, 3.5 attack, 11.5 speed, 22 armor."
+      "text": "Made from Manasteel and Zanite, plus Feather in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 1571 durability, 3.5 attack, 11 speed, 22 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",

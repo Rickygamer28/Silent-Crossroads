@@ -30,7 +30,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 8.1
+        "value": 8.2
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -61,11 +61,6 @@
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:reach"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:foresight"
         },
@@ -83,6 +78,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:fortunate"
         }
       ]
     },
@@ -120,11 +120,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:reach"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:foresight"
         },
@@ -142,6 +137,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:fortunate"
         }
       ]
     },
@@ -163,7 +163,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:lucky"
         }
       ]
@@ -222,7 +222,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 1,
           "trait": "silentgear:imperial"
         }
       ]

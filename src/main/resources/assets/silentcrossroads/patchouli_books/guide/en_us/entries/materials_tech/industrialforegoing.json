@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/pink_slime",
       "title": "Pink Slime",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2052 durability.$(br)$(metal)$(l)Traits:$() Slime Bounce II, Flexible II, Bounce I (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made in a machine.$(br)$(metal)$(l)Full set:$() Bounce II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1893 durability.$(br)$(metal)$(l)Traits:$() Slime Bounce III, Flexible III, Bounce I (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made in a machine.$(br)$(metal)$(l)Full set:$() Bounce II.",
       "flag": "silentcrossroads_tag_c_ingots_pink_slime"
     }
   ],

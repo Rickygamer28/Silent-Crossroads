@@ -28,13 +28,13 @@
       "armor/chestplate": 6.3,
       "armor/helmet": 2.5,
       "armor/leggings": 5.1,
-      "armor_durability": 19.0,
+      "armor_durability": 20.0,
       "armor_toughness": 1.5,
       "attack_damage": 3.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 544.0,
+      "durability": 553.0,
       "enchantment_value": 16.0,
       "harvest_speed": 8.5,
       "harvest_tier": {
@@ -53,11 +53,6 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:brittle"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:venom"
         },
         {
           "conditions": [],
@@ -105,7 +100,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 64.0
+        "value": 65.0
       },
       "harvest_speed": {
         "operation": "ADD",

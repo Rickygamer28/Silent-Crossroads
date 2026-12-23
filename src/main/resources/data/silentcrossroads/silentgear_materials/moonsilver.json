@@ -42,8 +42,8 @@
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 14.0,
-      "magic_damage": 8.0,
+      "magic_armor": 13.0,
+      "magic_damage": 7.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 3.6,
@@ -51,33 +51,33 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:holy"
-        },
-        {
-          "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:moonwalker"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:undead_bane"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:sky_walker"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:moonsilver_bane"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
         }
       ]
     },
@@ -89,13 +89,8 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:undead_bane"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:holy"
         },
         {
           "conditions": [],
@@ -111,11 +106,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 253.0
+        "value": 225.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.7
+        "value": 1.6
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -129,22 +124,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:undead_bane"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:sky_walker"
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:holy"
-        },
-        {
-          "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:lustrous"
         }
       ]

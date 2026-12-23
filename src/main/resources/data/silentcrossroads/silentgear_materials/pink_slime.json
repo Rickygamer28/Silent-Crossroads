@@ -28,13 +28,13 @@
       "armor/chestplate": 8.3,
       "armor/helmet": 3.6,
       "armor/leggings": 5.9,
-      "armor_durability": 45.0,
-      "armor_toughness": 9.0,
-      "attack_damage": 5.5,
+      "armor_durability": 43.0,
+      "armor_toughness": 8.5,
+      "attack_damage": 5.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2052.0,
+      "durability": 1893.0,
       "enchantment_value": 18.0,
       "harvest_speed": 13.0,
       "harvest_tier": {
@@ -43,20 +43,20 @@
         "name": "diamond"
       },
       "magic_armor": 10.0,
-      "magic_damage": 4.5,
+      "magic_damage": 4.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.1,
+      "ranged_damage": 3.0,
       "rarity": 60.0,
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:slime_bounce"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:flexible"
         },
         {
@@ -66,7 +66,7 @@
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:meat_grinder"
         }
       ]
@@ -79,7 +79,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:flexible"
         }
       ]
@@ -91,7 +91,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 243.0
+        "value": 227.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -109,7 +109,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:flexible"
         },
         {

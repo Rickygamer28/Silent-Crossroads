@@ -32,6 +32,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:farsight"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:swiftness"
         }
       ]
     },
@@ -42,7 +47,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 363.0
+        "value": 330.0
       },
       "traits": [
         {

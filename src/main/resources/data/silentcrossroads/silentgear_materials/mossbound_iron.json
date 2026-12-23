@@ -36,7 +36,7 @@
       "draw_speed": 0.0,
       "durability": 8731.0,
       "enchantment_value": 28.0,
-      "harvest_speed": 24.5,
+      "harvest_speed": 19.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
@@ -46,38 +46,38 @@
       "magic_damage": 12.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 8.2,
+      "ranged_damage": 7.4,
       "rarity": 55.0,
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:bonded"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:mana_mend"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 4,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentcrossroads:forged"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:prosperous"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:mossbound"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:heavy"
         }
       ]
     },
@@ -89,7 +89,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:bonded"
         },
         {
@@ -107,15 +107,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.9
+        "value": 1.6
       },
       "durability": {
         "operation": "ADD",
-        "value": 789.0
+        "value": 393.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.7
+        "value": 2.2
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -129,17 +129,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:bonded"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentcrossroads:mana_mend"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 3,
           "trait": "silentgear:sturdy"
         },
         {

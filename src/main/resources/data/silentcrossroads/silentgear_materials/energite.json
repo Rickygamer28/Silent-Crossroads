@@ -27,7 +27,7 @@
       "armor/boots": 4.8,
       "armor/chestplate": 8.5,
       "armor/helmet": 3.7,
-      "armor/leggings": 6.0,
+      "armor/leggings": 6.1,
       "armor_durability": 58.0,
       "armor_toughness": 11.0,
       "attack_damage": 7.5,
@@ -42,7 +42,7 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 10.0,
+      "magic_armor": 9.5,
       "magic_damage": 4.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
@@ -51,17 +51,17 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:energite_cell"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:lustrous"
         }
       ]
@@ -74,7 +74,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:energite_cell"
         }
       ]
@@ -82,11 +82,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 0.9
       },
       "durability": {
         "operation": "ADD",
-        "value": 230.0
+        "value": 217.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -104,12 +104,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:energite_cell"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:accelerate"
         }
       ]

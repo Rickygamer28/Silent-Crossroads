@@ -28,13 +28,13 @@
       "armor/chestplate": 7.1,
       "armor/helmet": 2.8,
       "armor/leggings": 5.7,
-      "armor_durability": 23.0,
+      "armor_durability": 24.0,
       "armor_toughness": 3.0,
       "attack_damage": 3.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 779.0,
+      "durability": 798.0,
       "enchantment_value": 14.0,
       "harvest_speed": 9.5,
       "harvest_tier": {
@@ -105,7 +105,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 94.0
+        "value": 96.0
       },
       "harvest_speed": {
         "operation": "ADD",

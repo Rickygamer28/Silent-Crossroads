@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/cinnabar",
       "title": "Cinnabar",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 544 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Venom I, Lustrous I (head); Cure Poison I (setting).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 553 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Lustrous I, Quicksilver I (head); Venom I (handle).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_cinnabar"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/fluorite",
       "title": "Fluorite",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 745 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Fluorescent I (head); Lucid I, Lucky I (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 763 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Fluorescent I (head); Lucid I, Lucky I (setting).",
       "flag": "silentcrossroads_tag_c_gems_fluorite"
     },
     {
@@ -38,7 +38,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:rods/netherite",
       "title": "Netherite Rod",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Sturdy III, Heat-Resistant III, Fireproof Core III (handle).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Sturdy II, Heat-Resistant II, Fireproof Core II (handle).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_rods_netherite"
     }
   ],
