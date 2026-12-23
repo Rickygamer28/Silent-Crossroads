@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "thaumaturge_tinkerer:black_quartz",
+      "required": false
+    },
+    {
       "id": "thaumaturgetinker:dark_quartz",
       "required": false
     }
