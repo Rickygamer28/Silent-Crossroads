@@ -1,0 +1,26 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.vortex.desc"
+  },
+  "effects": [
+    {
+      "condition": {
+        "kind": "always"
+      },
+      "kind": "gravity_well",
+      "type": "silentcrossroads:on_hit",
+      "value_per_level": 0.2
+    },
+    {
+      "dodge_chance_per_level": 0.0,
+      "projectiles_only": true,
+      "reduction_per_level": 0.04,
+      "type": "silentcrossroads:damage_reduction"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.vortex"
+  }
+}

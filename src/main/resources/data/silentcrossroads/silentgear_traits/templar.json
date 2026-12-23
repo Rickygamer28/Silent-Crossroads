@@ -1,0 +1,26 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.templar.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.15,
+      "condition": {
+        "kind": "always"
+      },
+      "target_tag": "minecraft:undead",
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "dodge_chance_per_level": 0.0,
+      "melee_only": true,
+      "reduction_per_level": 0.04,
+      "type": "silentcrossroads:damage_reduction"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.templar"
+  }
+}

@@ -7,7 +7,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:radiant_nitro_ingot",
-      "text": "Made from Nitro Crystal, Refined Glowstone and Electrum, plus Nether Star in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 8731 durability, 19.5 attack, 24 speed, 37 armor."
+      "text": "Made from Nitro Crystal, Refined Glowstone and Electrum, plus Nether Star in the crafting grid, or mixed in the Gear Forge.$(br2)Netherite tier: 8731 durability, 19.5 attack, 19.5 speed, 37 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",

@@ -62,17 +62,22 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:gold_digger"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:artron_spark"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:time_warp"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:chrono_rush"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -86,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:artron_spark"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -96,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 447.0
+        "value": 428.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -121,6 +131,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:time_warp"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brilliant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

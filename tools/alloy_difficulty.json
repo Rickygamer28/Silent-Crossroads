@@ -5,11 +5,11 @@
  },
  "ambergild": {
   "difficulty": 3.25,
-  "target": 0.59
+  "target": 0.575
  },
  "arc_chrome": {
   "difficulty": 2.25,
-  "target": 0.38
+  "target": 0.375
  },
  "arcane_conduit": {
   "difficulty": 2.0,
@@ -17,11 +17,11 @@
  },
  "arcanists_steel": {
   "difficulty": 1.75,
-  "target": 0.325
+  "target": 0.265
  },
  "aurelian_thaumium": {
   "difficulty": 3.125,
-  "target": 0.46
+  "target": 0.455
  },
  "awakened_red_matter": {
   "difficulty": 5.0,
@@ -29,15 +29,15 @@
  },
  "bastion_knightmetal": {
   "difficulty": 4.25,
-  "target": 0.81
+  "target": 0.695
  },
  "bloomsteel": {
   "difficulty": 3.375,
-  "target": 0.54
+  "target": 0.55
  },
  "bouncing_gildsteel": {
   "difficulty": 3.625,
-  "target": 0.545
+  "target": 0.565
  },
  "bountiful_insanite": {
   "difficulty": 4.875,
@@ -45,19 +45,19 @@
  },
  "bulwark_steel": {
   "difficulty": 4.5,
-  "target": 0.79
+  "target": 0.855
  },
  "celestial_concord": {
   "difficulty": 3.75,
-  "target": 0.645
+  "target": 0.62
  },
  "certus_electrum": {
   "difficulty": 1.75,
-  "target": 0.325
+  "target": 0.285
  },
  "chaos_slimesteel": {
   "difficulty": 3.5,
-  "target": 0.555
+  "target": 0.54
  },
  "chaosforged_allthemodium": {
   "difficulty": 5.0,
@@ -69,19 +69,19 @@
  },
  "chrono_gold": {
   "difficulty": 4.0,
-  "target": 0.735
+  "target": 0.725
  },
  "cinderforged_steel": {
   "difficulty": 2.375,
-  "target": 0.295
+  "target": 0.32
  },
  "collapsar_steel": {
   "difficulty": 3.5,
-  "target": 0.52
+  "target": 0.525
  },
  "crimson_wyrmstone": {
   "difficulty": 2.5,
-  "target": 0.38
+  "target": 0.35
  },
  "doomforged_matter": {
   "difficulty": 4.875,
@@ -101,11 +101,11 @@
  },
  "dreadbastion_alloy": {
   "difficulty": 4.0,
-  "target": 0.62
+  "target": 0.63
  },
  "dreamstar_zeiton": {
   "difficulty": 4.625,
-  "target": 0.76
+  "target": 0.755
  },
  "eclipsed_starmetal": {
   "difficulty": 4.5,
@@ -121,11 +121,11 @@
  },
  "elvenguard_steel": {
   "difficulty": 4.25,
-  "target": 0.675
+  "target": 0.67
  },
  "endbound_alloy": {
   "difficulty": 4.125,
-  "target": 0.655
+  "target": 0.645
  },
  "eternium": {
   "difficulty": 5.0,
@@ -137,11 +137,11 @@
  },
  "fortune_crystal": {
   "difficulty": 3.0,
-  "target": 0.51
+  "target": 0.5
  },
  "frostcircuit_steel": {
   "difficulty": 2.875,
-  "target": 0.495
+  "target": 0.48
  },
  "frostforged_steel": {
   "difficulty": 4.75,
@@ -149,11 +149,11 @@
  },
  "frostpulse_steel": {
   "difficulty": 2.75,
-  "target": 0.487
+  "target": 0.455
  },
  "gearwright_alloy": {
   "difficulty": 1.875,
-  "target": 0.275
+  "target": 0.29
  },
  "glacial_gaiasteel": {
   "difficulty": 4.75,
@@ -161,15 +161,15 @@
  },
  "grimsteel": {
   "difficulty": 2.375,
-  "target": 0.375
+  "target": 0.385
  },
  "hearthfire_cinnabar": {
   "difficulty": 2.5,
-  "target": 0.44
+  "target": 0.455
  },
  "hellbound_obsidian": {
   "difficulty": 2.75,
-  "target": 0.425
+  "target": 0.4
  },
  "hellforged_steel": {
   "difficulty": 4.0,
@@ -181,51 +181,51 @@
  },
  "imperial_perfection": {
   "difficulty": 3.25,
-  "target": 0.47
+  "target": 0.49
  },
  "infernal_dawnsteel": {
   "difficulty": 2.875,
-  "target": 0.46
+  "target": 0.465
  },
  "ironclad_composite": {
   "difficulty": 4.375,
-  "target": 0.785
+  "target": 0.82
  },
  "kinetic_brass": {
   "difficulty": 1.75,
-  "target": 0.33
+  "target": 0.3
  },
  "knightly_mithril": {
   "difficulty": 4.25,
-  "target": 0.72
+  "target": 0.67
  },
  "luminous_fluix": {
   "difficulty": 2.5,
-  "target": 0.475
+  "target": 0.39
  },
  "mana_iridium": {
   "difficulty": 2.75,
-  "target": 0.435
+  "target": 0.4
  },
  "manaforged_draconium": {
   "difficulty": 2.75,
-  "target": 0.375
+  "target": 0.37
  },
  "matrix_unobtainium": {
   "difficulty": 5.0,
-  "target": 0.83
+  "target": 0.82
  },
  "moonsilver": {
   "difficulty": 3.25,
-  "target": 0.59
+  "target": 0.575
  },
  "mossbound_iron": {
   "difficulty": 4.375,
-  "target": 0.785
+  "target": 0.825
  },
  "netherveil_steel": {
   "difficulty": 4.5,
-  "target": 0.72
+  "target": 0.745
  },
  "neutronic_draconium": {
   "difficulty": 5.0,
@@ -253,15 +253,15 @@
  },
  "prismatic_chaos": {
   "difficulty": 3.875,
-  "target": 0.62
+  "target": 0.65
  },
  "pulse_quartz_copper": {
   "difficulty": 4.125,
-  "target": 0.755
+  "target": 0.75
  },
  "quadrivium_gold": {
   "difficulty": 4.5,
-  "target": 0.79
+  "target": 0.815
  },
  "quantum_iridite": {
   "difficulty": 3.375,
@@ -269,75 +269,75 @@
  },
  "quartzsteel": {
   "difficulty": 1.75,
-  "target": 0.28
+  "target": 0.27
  },
  "radiant_nitro": {
   "difficulty": 4.375,
-  "target": 0.82
+  "target": 0.695
  },
  "resonant_conductium": {
   "difficulty": 3.0,
-  "target": 0.45
+  "target": 0.435
  },
  "runeforged_mithril": {
   "difficulty": 3.25,
-  "target": 0.49
+  "target": 0.48
  },
  "runic_elementium": {
   "difficulty": 3.25,
-  "target": 0.63
+  "target": 0.49
  },
  "runic_starsteel": {
   "difficulty": 2.875,
-  "target": 0.405
+  "target": 0.395
  },
  "sanctified_gold": {
   "difficulty": 2.75,
-  "target": 0.47
+  "target": 0.45
  },
  "sanctum_silver": {
   "difficulty": 3.375,
-  "target": 0.565
+  "target": 0.57
  },
  "shadow_utherium": {
   "difficulty": 4.0,
-  "target": 0.675
+  "target": 0.67
  },
  "shadowquartz_copper": {
   "difficulty": 1.75,
-  "target": 0.3
+  "target": 0.285
  },
  "sherwood_steel": {
   "difficulty": 3.25,
-  "target": 0.52
+  "target": 0.505
  },
  "skyborn_manasteel": {
   "difficulty": 2.25,
-  "target": 0.4
+  "target": 0.385
  },
  "skyborne_mithril": {
   "difficulty": 3.0,
-  "target": 0.48
+  "target": 0.43
  },
  "skyglass": {
   "difficulty": 3.125,
-  "target": 0.54
+  "target": 0.535
  },
  "skyleaf_steel": {
   "difficulty": 3.25,
-  "target": 0.61
+  "target": 0.505
  },
  "solar_ember": {
   "difficulty": 2.625,
-  "target": 0.435
+  "target": 0.44
  },
  "soulgilt": {
   "difficulty": 2.75,
-  "target": 0.42
+  "target": 0.41
  },
  "sourcesalt": {
   "difficulty": 4.25,
-  "target": 0.79
+  "target": 0.795
  },
  "sovereign_alloy": {
   "difficulty": 5.0,
@@ -345,15 +345,15 @@
  },
  "spellwoven_zeiton": {
   "difficulty": 3.5,
-  "target": 0.52
+  "target": 0.53
  },
  "spirit_dynamo": {
   "difficulty": 3.25,
-  "target": 0.54
+  "target": 0.51
  },
  "spirit_steel": {
   "difficulty": 2.75,
-  "target": 0.435
+  "target": 0.425
  },
  "starborn_vibranium": {
   "difficulty": 4.625,
@@ -361,7 +361,7 @@
  },
  "starlit_fluix": {
   "difficulty": 2.25,
-  "target": 0.35
+  "target": 0.32
  },
  "stormbloom_dragonsteel": {
   "difficulty": 4.875,
@@ -373,7 +373,7 @@
  },
  "sunforged_pyrium": {
   "difficulty": 3.75,
-  "target": 0.595
+  "target": 0.57
  },
  "supreme_allthemodium": {
   "difficulty": 4.0,
@@ -381,19 +381,19 @@
  },
  "sylvan_zanite": {
   "difficulty": 2.25,
-  "target": 0.41
+  "target": 0.34
  },
  "templar_steel": {
   "difficulty": 2.25,
-  "target": 0.38
+  "target": 0.34
  },
  "terran_bulwark": {
   "difficulty": 3.875,
-  "target": 0.755
+  "target": 0.595
  },
  "umbral_arcanite": {
   "difficulty": 1.75,
-  "target": 0.285
+  "target": 0.3
  },
  "umbral_eclipse": {
   "difficulty": 5.0,
@@ -405,19 +405,19 @@
  },
  "verdant_knightsteel": {
   "difficulty": 4.375,
-  "target": 0.75
+  "target": 0.74
  },
  "voidcursed_metal": {
   "difficulty": 4.75,
-  "target": 0.8
+  "target": 0.77
  },
  "vortex_steel": {
   "difficulty": 2.75,
-  "target": 0.42
+  "target": 0.4
  },
  "wraithbound_iesnium": {
   "difficulty": 3.875,
-  "target": 0.64
+  "target": 0.62
  },
  "wyrmflame_draconium": {
   "difficulty": 4.125,
@@ -429,6 +429,6 @@
  },
  "zephyr_celestium": {
   "difficulty": 3.125,
-  "target": 0.445
+  "target": 0.455
  }
 }

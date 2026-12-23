@@ -52,17 +52,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:holy"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:lustrous"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:brilliant"
         },
         {
           "conditions": [],
@@ -83,6 +73,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:aureal_gilding"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:aurelian_weave"
         }
       ]
     },
@@ -96,6 +91,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
         }
       ]
     },
@@ -131,6 +136,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     }

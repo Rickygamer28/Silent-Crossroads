@@ -1,0 +1,27 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.umbral_thirst.desc"
+  },
+  "effects": [
+    {
+      "condition": {
+        "kind": "always"
+      },
+      "kind": "life_steal",
+      "type": "silentcrossroads:on_hit",
+      "value_per_level": 0.02
+    },
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "night"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.umbral_thirst"
+  }
+}

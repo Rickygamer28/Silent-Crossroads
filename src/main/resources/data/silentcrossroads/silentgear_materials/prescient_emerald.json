@@ -62,11 +62,6 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:imperial"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:reach"
         },
         {
@@ -78,6 +73,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:plunderer"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:prescience"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -116,11 +121,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:imperial"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:reach"
         },
         {
@@ -132,6 +132,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:plunderer"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:prescience"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -145,6 +155,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:plunderer"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -194,6 +214,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:imperial"
         }
       ]
     }

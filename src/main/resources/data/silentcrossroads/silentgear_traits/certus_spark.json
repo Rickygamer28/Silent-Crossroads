@@ -1,0 +1,22 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.certus_spark.desc"
+  },
+  "effects": [
+    {
+      "hook": "static_discharge",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 1
+    },
+    {
+      "block_tag": "minecraft:mineable/pickaxe",
+      "speed_modifier": 0.1,
+      "type": "silentgear:block_mining_speed"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.certus_spark"
+  }
+}

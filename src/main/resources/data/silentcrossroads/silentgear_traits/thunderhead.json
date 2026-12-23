@@ -1,0 +1,24 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.thunderhead.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.15,
+      "condition": {
+        "kind": "storming"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "hook": "static_discharge",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 2
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.thunderhead"
+  }
+}

@@ -62,17 +62,22 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:imperial"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentcrossroads:temporal_guard"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:emc_condensing"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:vortex"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -86,6 +91,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:emc_condensing"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -121,6 +136,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     }

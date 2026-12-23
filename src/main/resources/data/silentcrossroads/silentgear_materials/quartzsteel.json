@@ -63,11 +63,6 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:refractive"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentgear:malleable"
         },
         {
@@ -79,6 +74,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:budding_growth"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:quartz_gearing"
         }
       ]
     },
@@ -103,6 +103,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:wrench"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:crude"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     },
@@ -121,7 +131,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 96.0
+        "value": 94.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -146,6 +156,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:knockback"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:imperial"
         }
       ]
     }

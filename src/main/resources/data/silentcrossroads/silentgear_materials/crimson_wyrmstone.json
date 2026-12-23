@@ -74,6 +74,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:restonia"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:wyrm_rage"
         }
       ]
     },
@@ -87,6 +92,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:restonia"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:fiery"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -96,6 +111,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:fiery_forge"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:ravager"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:frenzy"
         }
       ]
     },
@@ -131,6 +161,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:fiery"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:heat_resistant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     }

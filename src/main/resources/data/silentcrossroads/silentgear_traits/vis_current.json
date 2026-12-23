@@ -1,0 +1,48 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.vis_current.desc"
+  },
+  "effects": [
+    {
+      "hook": "static_discharge",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 1
+    },
+    {
+      "effects_by_level": {
+        "silentgear:all": {
+          "1": [
+            {
+              "amplifier": 0,
+              "duration": 20,
+              "id": "minecraft:slowness",
+              "show_icon": true
+            }
+          ],
+          "2": [
+            {
+              "amplifier": 0,
+              "duration": 40,
+              "id": "minecraft:slowness",
+              "show_icon": true
+            }
+          ],
+          "3": [
+            {
+              "amplifier": 0,
+              "duration": 60,
+              "id": "minecraft:slowness",
+              "show_icon": true
+            }
+          ]
+        }
+      },
+      "type": "silentgear:target_effect"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.vis_current"
+  }
+}

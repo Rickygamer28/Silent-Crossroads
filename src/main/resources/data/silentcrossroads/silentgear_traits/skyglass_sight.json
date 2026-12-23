@@ -1,0 +1,26 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.skyglass_sight.desc"
+  },
+  "effects": [
+    {
+      "amplifier": 0,
+      "condition": {
+        "kind": "open_sky_night"
+      },
+      "effect": "minecraft:night_vision",
+      "scale_amplifier": false,
+      "type": "silentcrossroads:conditional_wielder_effect"
+    },
+    {
+      "damage_type_tag": "minecraft:is_fall",
+      "negated_damage_scale": 0.1,
+      "type": "silentgear:negate_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.skyglass_sight"
+  }
+}

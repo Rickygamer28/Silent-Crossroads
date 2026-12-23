@@ -1,0 +1,27 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.wyrm_rage.desc"
+  },
+  "effects": [
+    {
+      "effect": "minecraft:strength",
+      "hook": "kill_effect",
+      "interval_seconds": 4,
+      "type": "silentcrossroads:mod_hook"
+    },
+    {
+      "amplifier": 0,
+      "condition": {
+        "kind": "in_lava"
+      },
+      "effect": "minecraft:fire_resistance",
+      "scale_amplifier": false,
+      "type": "silentcrossroads:conditional_wielder_effect"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.wyrm_rage"
+  }
+}

@@ -61,16 +61,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:kitty_vision"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:starlit"
         },
@@ -83,6 +73,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:temporal"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:dream_haste"
         }
       ]
     },
@@ -96,6 +91,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -131,6 +136,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

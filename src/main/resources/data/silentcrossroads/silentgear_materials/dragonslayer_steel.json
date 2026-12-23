@@ -60,23 +60,28 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:adamant"
+          "level": 2,
+          "trait": "silentcrossroads:dragonfire"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:dragonfire"
+          "trait": "silentcrossroads:dragonslayer"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dragon_strike_fire"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:fiery"
         }
       ]
     },
@@ -114,23 +119,28 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 4,
           "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:adamant"
+          "level": 3,
+          "trait": "silentcrossroads:dragonfire"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:dragonfire"
+          "trait": "silentcrossroads:dragonslayer"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dragon_strike_fire"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:fiery"
         }
       ]
     },
@@ -144,6 +154,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:armor_breaker"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dragon_strike_fire"
+        },
+        {
+          "conditions": [],
+          "level": 5,
+          "trait": "silentgear:malleable"
         }
       ]
     },
@@ -179,6 +199,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dragon_strike_fire"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:fiery"
         }
       ]
     }

@@ -43,8 +43,8 @@
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 15.0,
-      "magic_damage": 11.5,
+      "magic_armor": 15.5,
+      "magic_damage": 12.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 0.9,
       "ranged_damage": 6.6,
@@ -58,22 +58,27 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:lucky"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:lustrous"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:source_attuned"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:polished"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:salted_source"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:spellbound"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:brittle"
         }
       ]
     },
@@ -87,6 +92,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:source_attuned"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:mana_regen"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -101,6 +121,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:mana_regen"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:spell_damage"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:mana_boost"
         }
       ]
     },
@@ -111,7 +141,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 611.0
+        "value": 635.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -140,6 +170,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:polished"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:spell_damage"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

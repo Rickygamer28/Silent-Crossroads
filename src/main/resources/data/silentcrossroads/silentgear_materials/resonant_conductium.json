@@ -57,26 +57,6 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:lustrous"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:refractive"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:magnetic"
         },
         {
@@ -88,6 +68,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:me_link"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:resonance"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:empowered"
         }
       ]
     },
@@ -101,6 +91,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:flux_capacitor"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     },
@@ -136,6 +136,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

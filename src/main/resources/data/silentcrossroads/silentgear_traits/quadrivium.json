@@ -1,0 +1,33 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.quadrivium.desc"
+  },
+  "effects": [
+    {
+      "hook": "wisdom",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.1
+    },
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.luck",
+            "operation": "add_value",
+            "values": [
+              0.5,
+              1.0,
+              1.5
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.quadrivium"
+  }
+}

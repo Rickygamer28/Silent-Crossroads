@@ -62,11 +62,6 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:vis_weave"
         },
         {
@@ -78,6 +73,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:static_charge"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:vis_current"
         }
       ]
     },
@@ -91,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -126,6 +131,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
         }
       ]
     }

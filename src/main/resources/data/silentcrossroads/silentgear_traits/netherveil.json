@@ -1,0 +1,27 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.netherveil.desc"
+  },
+  "effects": [
+    {
+      "condition": {
+        "kind": "dark"
+      },
+      "range_per_level": 6,
+      "type": "silentcrossroads:reveal"
+    },
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "always"
+      },
+      "target_tag": "silentcrossroads:nether_mobs",
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.netherveil"
+  }
+}

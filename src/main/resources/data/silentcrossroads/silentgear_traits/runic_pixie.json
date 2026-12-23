@@ -1,0 +1,22 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.runic_pixie.desc"
+  },
+  "effects": [
+    {
+      "dodge_chance_per_level": 0.02,
+      "reduction_per_level": 0.0,
+      "type": "silentcrossroads:damage_reduction"
+    },
+    {
+      "damage_type_tag": "minecraft:witch_resistant_to",
+      "negated_damage_scale": 0.05,
+      "type": "silentgear:negate_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.runic_pixie"
+  }
+}

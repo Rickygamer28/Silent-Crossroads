@@ -1,0 +1,24 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.runic_stars.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "open_sky_night"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "damage_type_tag": "minecraft:witch_resistant_to",
+      "negated_damage_scale": 0.05,
+      "type": "silentgear:negate_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.runic_stars"
+  }
+}

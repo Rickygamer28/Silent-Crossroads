@@ -73,6 +73,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:sky_walker"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:moonsilver_bane"
         }
       ]
     },
@@ -86,21 +91,31 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:undead_bane"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.1
+        "value": 1.0
       },
       "durability": {
         "operation": "ADD",
-        "value": 262.0
+        "value": 253.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.8
+        "value": 1.7
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -121,6 +136,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:sky_walker"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

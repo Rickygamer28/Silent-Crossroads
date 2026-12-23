@@ -1,0 +1,23 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.frost_knight.desc"
+  },
+  "effects": [
+    {
+      "dodge_chance_per_level": 0.0,
+      "melee_only": true,
+      "reduction_per_level": 0.05,
+      "type": "silentcrossroads:damage_reduction"
+    },
+    {
+      "damage_type_tag": "minecraft:is_freezing",
+      "negated_damage_scale": 0.34,
+      "type": "silentgear:negate_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.frost_knight"
+  }
+}

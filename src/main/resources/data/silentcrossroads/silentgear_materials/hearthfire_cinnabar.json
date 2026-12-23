@@ -44,7 +44,7 @@
         "name": "iron"
       },
       "magic_armor": 9.0,
-      "magic_damage": 3.5,
+      "magic_damage": 4.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 3.0,
@@ -53,17 +53,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:fiery"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentgear:heat_resistant"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
@@ -74,6 +64,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:quicksilver"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:quickfire"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flame_ward"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:brittle"
         }
       ]
     },
@@ -87,6 +92,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:blazing_charge"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:heat_resistant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:venom"
         }
       ]
     },
@@ -96,6 +111,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:quicksilver"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:fiery_forge"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cure_poison"
         }
       ]
     },
@@ -106,7 +136,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 187.0
+        "value": 194.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -131,6 +161,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:quicksilver"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:heat_resistant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:fiery"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:venom"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

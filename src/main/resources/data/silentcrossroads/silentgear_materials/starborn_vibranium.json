@@ -60,16 +60,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:stellar"
         },
         {
@@ -89,8 +79,18 @@
         },
         {
           "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:starborn_drift"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
         }
       ]
     },
@@ -123,18 +123,8 @@
       "traits": [
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:stellar"
         },
         {
           "conditions": [],
@@ -153,8 +143,18 @@
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:starborn_drift"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:crushing"
         }
       ]
     },
@@ -168,6 +168,21 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:stellar"
         }
       ]
     },
@@ -203,6 +218,26 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lucky"
         }
       ]
     }

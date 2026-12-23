@@ -56,7 +56,7 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:holy"
         },
         {
@@ -67,12 +67,17 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:sturdy"
+          "trait": "silentcrossroads:soul_ward_halo"
         },
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:soul_ward_halo"
+          "trait": "silentcrossroads:templar"
+        },
+        {
+          "conditions": [],
+          "level": 5,
+          "trait": "silentgear:malleable"
         }
       ]
     },
@@ -86,6 +91,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:armor_breaker"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 5,
+          "trait": "silentgear:malleable"
         }
       ]
     },
@@ -96,7 +111,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 154.0
+        "value": 128.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -121,6 +136,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brilliant"
         }
       ]
     }

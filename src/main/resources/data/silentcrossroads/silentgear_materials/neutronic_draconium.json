@@ -61,11 +61,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:crushing"
         },
         {
@@ -80,8 +75,18 @@
         },
         {
           "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:neutronic"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:magnetic"
         }
       ]
     },
@@ -119,16 +124,6 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:shield_capacitor"
         },
@@ -139,8 +134,23 @@
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:neutronic"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:heavy"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:magnetic"
         }
       ]
     },
@@ -154,6 +164,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:magnetic"
         }
       ]
     },
@@ -189,6 +209,26 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:hard"
         }
       ]
     }

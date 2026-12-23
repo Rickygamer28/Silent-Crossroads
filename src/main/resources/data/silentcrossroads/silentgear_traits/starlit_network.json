@@ -1,0 +1,26 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.starlit_network.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "open_sky_night"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "condition": {
+        "kind": "open_sky_night"
+      },
+      "range_per_level": 6,
+      "type": "silentcrossroads:reveal"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.starlit_network"
+  }
+}

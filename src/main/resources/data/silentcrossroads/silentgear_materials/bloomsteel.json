@@ -67,22 +67,17 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:organic"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:flexible"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:photosynthesis"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:bloom"
         }
       ]
     },
@@ -96,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:mana_mend"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:replant"
         }
       ]
     },
@@ -131,6 +131,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:replant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
         }
       ]
     }

@@ -62,11 +62,6 @@
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:constellation"
         },
@@ -74,6 +69,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:sky_walker"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:concord"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     },
@@ -87,6 +92,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:constellation"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -101,21 +116,36 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:sky_walker"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:starlit"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:starlight_lens"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:moonwalker"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.3
+        "value": 1.2
       },
       "durability": {
         "operation": "ADD",
-        "value": 311.0
+        "value": 295.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 1.9
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -136,6 +166,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:sky_walker"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
         }
       ]
     }

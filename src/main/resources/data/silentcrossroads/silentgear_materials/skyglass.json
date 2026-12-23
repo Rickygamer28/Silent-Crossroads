@@ -68,22 +68,17 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:refractive"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:starlight_lens"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:sky_walker"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:skyglass_sight"
         }
       ]
     },
@@ -97,6 +92,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:zanite_edge"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -106,6 +111,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:moonwalker"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:starlit"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:farsight"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:swiftness"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -116,7 +141,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 235.0
+        "value": 232.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -141,6 +166,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

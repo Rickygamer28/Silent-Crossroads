@@ -1,0 +1,28 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.starborn_drift.desc"
+  },
+  "effects": [
+    {
+      "amplifier": 0,
+      "condition": {
+        "kind": "sneaking"
+      },
+      "effect": "minecraft:slow_falling",
+      "scale_amplifier": false,
+      "type": "silentcrossroads:conditional_wielder_effect"
+    },
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "open_sky_night"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.starborn_drift"
+  }
+}

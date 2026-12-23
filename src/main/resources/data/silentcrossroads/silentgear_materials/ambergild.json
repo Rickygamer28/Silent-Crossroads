@@ -62,17 +62,22 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:soul_reaping"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:ordo_seal"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:amber_seal"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:organic"
         }
       ]
     },
@@ -86,21 +91,31 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:soul_reaping"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:organic"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.1
+        "value": 1.0
       },
       "durability": {
         "operation": "ADD",
-        "value": 262.0
+        "value": 253.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.8
+        "value": 1.7
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -121,6 +136,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:ordo_seal"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brilliant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:organic"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
         }
       ]
     }

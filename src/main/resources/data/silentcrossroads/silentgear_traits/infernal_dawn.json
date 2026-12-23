@@ -1,0 +1,24 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.infernal_dawn.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.15,
+      "condition": {
+        "kind": "in_nether"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "damage_type_tag": "minecraft:is_fire",
+      "negated_damage_scale": 0.05,
+      "type": "silentgear:negate_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.infernal_dawn"
+  }
+}

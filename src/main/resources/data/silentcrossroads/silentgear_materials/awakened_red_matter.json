@@ -65,11 +65,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:shield_capacitor"
         },
@@ -77,6 +72,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:matter_collapse"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:awakened_matter"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:renew"
         }
       ]
     },
@@ -119,11 +124,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:shield_capacitor"
         },
@@ -131,6 +131,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:matter_collapse"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:awakened_matter"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:renew"
         }
       ]
     },
@@ -144,6 +154,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:magnetic"
         }
       ]
     },
@@ -179,6 +194,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:hard"
         }
       ]
     }

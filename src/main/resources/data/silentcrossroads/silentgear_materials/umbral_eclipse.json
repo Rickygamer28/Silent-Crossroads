@@ -55,23 +55,8 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:moonwalker"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:kitty_vision"
         },
         {
           "conditions": [],
@@ -92,6 +77,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:chant_ward"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:total_eclipse"
         }
       ]
     },
@@ -124,23 +114,8 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:moonwalker"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:kitty_vision"
         },
         {
           "conditions": [],
@@ -161,6 +136,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:chant_ward"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:total_eclipse"
         }
       ]
     },
@@ -174,6 +154,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:stellar"
         }
       ]
     },
@@ -204,6 +194,21 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:stellar"
         }
       ]
     }

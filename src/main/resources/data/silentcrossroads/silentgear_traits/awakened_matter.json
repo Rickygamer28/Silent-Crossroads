@@ -1,0 +1,24 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.awakened_matter.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "always"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "dodge_chance_per_level": 0.0,
+      "reduction_per_level": 0.04,
+      "type": "silentcrossroads:damage_reduction"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.awakened_matter"
+  }
+}

@@ -58,22 +58,27 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:holy"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:ancient"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentcrossroads:earthen_resonance"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:spirit_bond"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:gilded_spirits"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:void_ward"
         }
       ]
     },
@@ -87,6 +92,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:earthen_resonance"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:gold_digger"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -96,6 +111,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:earthen_resonance"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:gilded"
         }
       ]
     },
@@ -131,6 +151,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:spirit_bond"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:gold_digger"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
         }
       ]
     }

@@ -1,0 +1,35 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.pulse_clock.desc"
+  },
+  "effects": [
+    {
+      "amount": 6,
+      "effect": "minecraft:haste",
+      "hook": "mine_streak",
+      "interval_seconds": 8,
+      "type": "silentcrossroads:mod_hook"
+    },
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.movement_speed",
+            "operation": "add_multiplied_base",
+            "values": [
+              0.03,
+              0.06,
+              0.09
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.pulse_clock"
+  }
+}

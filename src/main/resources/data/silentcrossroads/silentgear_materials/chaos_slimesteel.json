@@ -71,13 +71,13 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:bounce"
+          "level": 2,
+          "trait": "silentcrossroads:meat_grinder"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:meat_grinder"
+          "trait": "silentcrossroads:chaotic_bounce"
         }
       ]
     },
@@ -91,6 +91,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:chaos_strike"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -126,6 +136,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:bounce"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     }

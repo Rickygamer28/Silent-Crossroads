@@ -1,0 +1,27 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.moonsilver_bane.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "always"
+      },
+      "target_tag": "minecraft:undead",
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "bonus_per_level": 0.15,
+      "condition": {
+        "kind": "full_moon"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.moonsilver_bane"
+  }
+}

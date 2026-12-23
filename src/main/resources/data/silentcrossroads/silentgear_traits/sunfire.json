@@ -1,0 +1,28 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.sunfire.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "sunlight"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "amplifier": 0,
+      "condition": {
+        "kind": "sunlight"
+      },
+      "effect": "minecraft:fire_resistance",
+      "scale_amplifier": false,
+      "type": "silentcrossroads:conditional_wielder_effect"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.sunfire"
+  }
+}

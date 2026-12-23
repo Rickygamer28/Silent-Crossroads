@@ -65,18 +65,18 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:magmatic"
+          "level": 3,
+          "trait": "silentcrossroads:fiery_forge"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:fiery_forge"
+          "trait": "silentcrossroads:hellfire"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:heat_resistant"
         }
       ]
     },
@@ -95,6 +95,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:dragon_strike_fire"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:fiery"
         }
       ]
     }

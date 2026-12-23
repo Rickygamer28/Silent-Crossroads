@@ -74,18 +74,23 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:worldbreaker"
         },
         {
           "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:matrix_break"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -133,18 +138,23 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:worldbreaker"
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:matrix_break"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -158,6 +168,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:worldbreaker"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
         }
       ]
     },
@@ -193,6 +213,26 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:overreach"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
         }
       ]
     }

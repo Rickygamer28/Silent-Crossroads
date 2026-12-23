@@ -1,0 +1,33 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.clockwork.desc"
+  },
+  "effects": [
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.attack_speed",
+            "operation": "add_multiplied_base",
+            "values": [
+              0.05,
+              0.1,
+              0.15
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    },
+    {
+      "block_tag": "minecraft:mineable/pickaxe",
+      "speed_modifier": 0.1,
+      "type": "silentgear:block_mining_speed"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.clockwork"
+  }
+}

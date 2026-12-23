@@ -62,11 +62,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:mighty"
         },
         {
@@ -78,6 +73,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:primal_aspects"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:primordial_ichor"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -116,11 +121,6 @@
         {
           "conditions": [],
           "level": 4,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 4,
           "trait": "silentgear:mighty"
         },
         {
@@ -132,6 +132,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:primal_aspects"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:primordial_ichor"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -145,6 +155,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:primal_aspects"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:ichor_flow"
         }
       ]
     },
@@ -154,6 +169,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -189,6 +209,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:ichor_flow"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:mighty"
         }
       ]
     }

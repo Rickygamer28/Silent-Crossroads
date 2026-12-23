@@ -1,0 +1,26 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.spellknight.desc"
+  },
+  "effects": [
+    {
+      "damage_type_tag": "minecraft:witch_resistant_to",
+      "negated_damage_scale": 0.05,
+      "type": "silentgear:negate_damage"
+    },
+    {
+      "bonus_per_level": 0.01,
+      "condition": {
+        "kind": "always"
+      },
+      "max_bonus": 0.15,
+      "per_armor_point": true,
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.spellknight"
+  }
+}

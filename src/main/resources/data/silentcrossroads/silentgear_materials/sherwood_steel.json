@@ -63,17 +63,22 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:sturdy"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentcrossroads:photosynthesis"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:sherwood"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:replant"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:organic"
         }
       ]
     }

@@ -1,0 +1,25 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.hallowed_aura.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.15,
+      "condition": {
+        "kind": "always"
+      },
+      "target_tag": "minecraft:undead",
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "hook": "wisdom",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.05
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.hallowed_aura"
+  }
+}

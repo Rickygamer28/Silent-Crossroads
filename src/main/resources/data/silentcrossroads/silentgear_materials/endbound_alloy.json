@@ -33,7 +33,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 10.5
+        "value": 10.3
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -70,17 +70,22 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:reach"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentcrossroads:end_ward"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:void_rift"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:endbound"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:sturdy"
         }
       ]
     },
@@ -124,17 +129,22 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:reach"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentcrossroads:end_ward"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:void_rift"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:endbound"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:sturdy"
         }
       ]
     },
@@ -148,6 +158,21 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:recall"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -183,6 +208,26 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:reach"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
         }
       ]
     }

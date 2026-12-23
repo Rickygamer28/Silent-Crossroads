@@ -62,18 +62,8 @@
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentgear:refractive"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:stellar"
         },
         {
           "conditions": [],
@@ -84,6 +74,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:constellation"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:prismatic"
         }
       ]
     },
@@ -97,6 +92,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:chaos_strike"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:stellar"
         }
       ]
     },
@@ -106,21 +116,41 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:grasp"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:starlit"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:starlight_lens"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.2
+        "value": 1.3
       },
       "durability": {
         "operation": "ADD",
-        "value": 295.0
+        "value": 317.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.9
+        "value": 2.0
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -141,6 +171,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:stellar"
         }
       ]
     }

@@ -35,7 +35,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 724.0,
+      "durability": 731.0,
       "enchantment_value": 26.0,
       "harvest_speed": 11.0,
       "harvest_tier": {
@@ -53,17 +53,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentgear:brilliant"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
@@ -74,6 +64,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:aureal_focus"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:umbral_thirst"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:cursed"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:withering"
         }
       ]
     },
@@ -87,6 +92,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:blood_thirst"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:withering"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brilliant"
         }
       ]
     },
@@ -101,6 +116,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:shade"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:lucid"
         }
       ]
     },
@@ -111,7 +136,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 98.0
+        "value": 106.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -136,6 +161,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:aureal_focus"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:withering"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brilliant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

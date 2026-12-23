@@ -1,0 +1,27 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.verdant_knight.desc"
+  },
+  "effects": [
+    {
+      "amount": 1,
+      "condition": {
+        "block_tag": "minecraft:leaves",
+        "kind": "near_block"
+      },
+      "interval_ticks": 300,
+      "type": "silentcrossroads:conditional_repair"
+    },
+    {
+      "dodge_chance_per_level": 0.0,
+      "melee_only": true,
+      "reduction_per_level": 0.04,
+      "type": "silentcrossroads:damage_reduction"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.verdant_knight"
+  }
+}

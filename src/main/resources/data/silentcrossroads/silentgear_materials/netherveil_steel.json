@@ -56,28 +56,8 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:jagged"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:spirit_reaper"
-        },
-        {
-          "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:vis_weave"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:void_hunger"
         },
         {
           "conditions": [],
@@ -88,6 +68,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:shade"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:netherveil"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cursed"
         }
       ]
     },
@@ -101,21 +91,31 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:weakening"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:jagged"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.7
+        "value": 1.9
       },
       "durability": {
         "operation": "ADD",
-        "value": 419.0
+        "value": 464.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.3
+        "value": 2.4
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -134,8 +134,23 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:jagged"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

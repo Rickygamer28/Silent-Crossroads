@@ -1,0 +1,23 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.gilded_spirits.desc"
+  },
+  "effects": [
+    {
+      "hook": "wisdom",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.05
+    },
+    {
+      "effect": "minecraft:regeneration",
+      "hook": "kill_effect",
+      "interval_seconds": 4,
+      "type": "silentcrossroads:mod_hook"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.gilded_spirits"
+  }
+}

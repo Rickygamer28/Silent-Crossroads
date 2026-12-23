@@ -69,11 +69,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:kinetic_absorb"
         },
@@ -84,8 +79,18 @@
         },
         {
           "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:sovereign"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 6,
+          "trait": "silentcrossroads:essence_harvest"
         }
       ]
     },
@@ -128,11 +133,6 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:kinetic_absorb"
         },
@@ -143,8 +143,18 @@
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:sovereign"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 7,
+          "trait": "silentcrossroads:essence_harvest"
         }
       ]
     },
@@ -158,6 +168,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:replant"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:magnetic"
         }
       ]
     },
@@ -193,6 +213,26 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:fortunate"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:renew"
         }
       ]
     }

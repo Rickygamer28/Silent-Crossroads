@@ -61,11 +61,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentgear:heat_resistant"
         },
@@ -78,6 +73,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:fiery_forge"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:hellbound"
         }
       ]
     },
@@ -91,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:fiery"
         }
       ]
     },
@@ -105,7 +110,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.6
+        "value": 1.5
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -126,6 +131,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:fiery"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:heat_resistant"
         }
       ]
     }

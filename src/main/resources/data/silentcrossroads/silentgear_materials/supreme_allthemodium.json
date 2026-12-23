@@ -65,16 +65,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:lucky"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:crushing"
         },
         {
@@ -84,8 +74,23 @@
         },
         {
           "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:supreme_harvest"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:organic"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentcrossroads:essence_harvest"
         }
       ]
     },
@@ -123,16 +128,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:lucky"
-        },
-        {
-          "conditions": [],
           "level": 4,
           "trait": "silentgear:crushing"
         },
@@ -143,8 +138,23 @@
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:supreme_harvest"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:organic"
+        },
+        {
+          "conditions": [],
+          "level": 5,
+          "trait": "silentcrossroads:essence_harvest"
         }
       ]
     },
@@ -158,6 +168,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:replant"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
         }
       ]
     },
@@ -193,6 +208,21 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:fortunate"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:organic"
         }
       ]
     }

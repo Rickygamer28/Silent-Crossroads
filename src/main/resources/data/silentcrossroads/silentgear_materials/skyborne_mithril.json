@@ -72,7 +72,12 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:moonwalker"
+          "trait": "silentcrossroads:sky_weave"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:gravitite_pulse"
         }
       ]
     },
@@ -86,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:swift_casting"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:gravitite_pulse"
         }
       ]
     },
@@ -121,6 +131,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:mana_well"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:gravitite_pulse"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
         }
       ]
     }

@@ -50,23 +50,13 @@
       "magic_damage": 2.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 2.7,
+      "ranged_damage": 2.6,
       "rarity": 45.0,
       "traits": [
         {
           "conditions": [],
           "level": 1,
           "trait": "silentgear:hard"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
@@ -82,6 +72,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:crippling"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:arc"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     },
@@ -95,6 +95,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:polished"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     },
@@ -105,11 +115,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 154.0
+        "value": 150.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.5
+        "value": 1.4
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -130,6 +140,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:crippling"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     }

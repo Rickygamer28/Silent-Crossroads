@@ -1,0 +1,28 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.sanctum.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "always"
+      },
+      "target_tag": "minecraft:undead",
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "amount": 1,
+      "condition": {
+        "kind": "sunlight"
+      },
+      "interval_ticks": 300,
+      "type": "silentcrossroads:conditional_repair"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.sanctum"
+  }
+}

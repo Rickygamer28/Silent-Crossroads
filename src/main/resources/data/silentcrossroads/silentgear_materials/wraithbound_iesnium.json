@@ -61,16 +61,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:cursed"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:otherworld_sight"
         },
@@ -82,7 +72,12 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:soul_binding"
+          "trait": "silentcrossroads:wraithbind"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -96,17 +91,27 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:soulbound"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:weakening"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.3
+        "value": 1.2
       },
       "durability": {
         "operation": "ADD",
-        "value": 305.0
+        "value": 295.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -131,6 +136,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:weakening"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:withering"
         }
       ]
     }

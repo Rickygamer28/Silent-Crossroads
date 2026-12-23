@@ -1,0 +1,25 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.dream_haste.desc"
+  },
+  "effects": [
+    {
+      "amount": 6,
+      "effect": "minecraft:haste",
+      "hook": "mine_streak",
+      "interval_seconds": 8,
+      "type": "silentcrossroads:mod_hook"
+    },
+    {
+      "cleared_effects": [
+        "minecraft:darkness"
+      ],
+      "type": "silentgear:cancel_effects"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.dream_haste"
+  }
+}

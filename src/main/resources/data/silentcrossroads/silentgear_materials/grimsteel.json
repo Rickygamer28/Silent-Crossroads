@@ -62,27 +62,22 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:jagged"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:soul_binding"
         },
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:blood_thirst"
+          "trait": "silentcrossroads:dark_edge"
         },
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:dark_edge"
+          "trait": "silentcrossroads:grim_harvest"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:ancient"
         }
       ]
     },
@@ -96,6 +91,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:soulbound"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:withering"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     },
@@ -106,11 +111,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 150.0
+        "value": 157.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.4
+        "value": 1.5
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -131,6 +136,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:withering"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:jagged"
         }
       ]
     }

@@ -1,0 +1,28 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.sherwood.desc"
+  },
+  "effects": [
+    {
+      "amount": 1,
+      "condition": {
+        "block_tag": "minecraft:leaves",
+        "kind": "near_block"
+      },
+      "interval_ticks": 300,
+      "type": "silentcrossroads:conditional_repair"
+    },
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "sneaking"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.sherwood"
+  }
+}

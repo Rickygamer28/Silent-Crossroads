@@ -1,0 +1,25 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.endbound.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.15,
+      "condition": {
+        "kind": "in_end"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "attacker_tag": "silentcrossroads:end_mobs",
+      "dodge_chance_per_level": 0.0,
+      "reduction_per_level": 0.06,
+      "type": "silentcrossroads:damage_reduction"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.endbound"
+  }
+}

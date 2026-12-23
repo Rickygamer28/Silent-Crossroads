@@ -57,17 +57,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:fiery"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:heat_resistant"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
         },
         {
           "conditions": [],
@@ -78,6 +68,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:fiery_forge"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:infernal_dawn"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cursed"
         }
       ]
     },
@@ -125,7 +125,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:fiery"
+          "trait": "silentgear:heat_resistant"
         }
       ]
     }

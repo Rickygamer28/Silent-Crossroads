@@ -1,0 +1,22 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.perfect_harvest.desc"
+  },
+  "effects": [
+    {
+      "hook": "bountiful",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.1
+    },
+    {
+      "hook": "trophy_hunter",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.05
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.perfect_harvest"
+  }
+}

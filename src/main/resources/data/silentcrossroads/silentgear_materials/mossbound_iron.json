@@ -36,7 +36,7 @@
       "draw_speed": 0.0,
       "durability": 8731.0,
       "enchantment_value": 28.0,
-      "harvest_speed": 21.0,
+      "harvest_speed": 24.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
@@ -46,7 +46,7 @@
       "magic_damage": 12.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 7.4,
+      "ranged_damage": 8.2,
       "rarity": 55.0,
       "traits": [
         {
@@ -62,27 +62,22 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:lucky"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:sturdy"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:forged"
         },
         {
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:prosperous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:mossbound"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:heavy"
         }
       ]
     },
@@ -96,21 +91,31 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:bonded"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:mana_mend"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.2
+        "value": 2.9
       },
       "durability": {
         "operation": "ADD",
-        "value": 589.0
+        "value": 789.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.6
+        "value": 2.7
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -131,6 +136,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:mana_mend"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:fortunate"
         }
       ]
     }

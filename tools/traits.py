@@ -1254,6 +1254,247 @@ from trait_sets import SIGNATURE_CAP, STAGE_LEVEL  # noqa: E402
 for _el in ("fire", "ice", "lightning"):
     give(f"{_el}_dragonscale", 3, f"{_el}_dragonscale", part="coating")
 
+
+# ---- step 8: one fusion trait per Crossroads alloy, joining its parents' themes (only effects that already exist)
+def _kill(effect, seconds):
+    return hook("kill_effect", interval=seconds, effect=effect)
+
+
+_TOUGH = attr("minecraft:generic.armor_toughness", [0.5, 1.0, 1.5], key="armor/armor")
+_KB_RES = attr("minecraft:generic.knockback_resistance", [0.1, 0.2, 0.3], key="armor/armor")
+_SPEED = attr("minecraft:generic.movement_speed", [0.03, 0.06, 0.09], op="add_multiplied_base")
+_ATK_SPEED = attr("minecraft:generic.attack_speed", [0.05, 0.1, 0.15], op="add_multiplied_base")
+_LUCK = attr("minecraft:generic.luck", [0.5, 1.0, 1.5])
+_REACH = attr("minecraft:player.block_interaction_range", [0.5, 1.0, 1.5])
+_MAGIC = negate("minecraft:witch_resistant_to", 0.05)
+_STONE = mining("minecraft:mineable/pickaxe", 0.1)
+_UNDEAD = "minecraft:undead"
+FUSION = [
+    ("spirit_steel", "soul_engine", "Soul Engine", "Kills give 4 seconds of Strength; 3% less damage taken per level",
+     [_kill("minecraft:strength", 4), reduce(0.03)]),
+    ("arcane_conduit", "vis_current", "Vis Current", "Every 8th hit shocks enemies around the target for 1 damage per level; hits slow",
+     [hook("static_discharge", value=1), target("minecraft:slowness", 1)]),
+    ("starlit_fluix", "starlit_network", "Starlit Network", "At night under the open sky: 10% more damage per level, and mobs within 6 blocks per level glow",
+     [cdmg(0.1, "open_sky_night"), reveal(6, "open_sky_night")]),
+    ("sanctified_gold", "hallowed_aura", "Hallowed Aura", "15% more damage to undead per level; 5% more experience per level",
+     [cdmg(0.15, target_tag=_UNDEAD), hook("wisdom", value=0.05)]),
+    ("frostforged_steel", "frost_knight", "Frost Knight", "5% less melee damage per level; less freezing damage",
+     [reduce(0.05, melee=True), negate("minecraft:is_freezing", 0.34)]),
+    ("voidcursed_metal", "void_curse", "Void Curse", "Hits wither; 10% more damage per level in darkness",
+     [target("minecraft:wither", 1), cdmg(0.1, "dark")]),
+    ("draconic_matter", "dark_flux", "Dark Flux", "5% more damage per level; kills give 6 seconds of Haste",
+     [cdmg(0.05), _kill("minecraft:haste", 6)]),
+    ("awakened_red_matter", "awakened_matter", "Awakened Matter", "10% more damage and 4% less damage taken per level",
+     [cdmg(0.1), reduce(0.04)]),
+    ("hellforged_steel", "hellfire", "Hellfire", "Hitting a burning target sets the mobs around it on fire; 10% more damage per level to fire-immune mobs",
+     [hook("kindling"), cdmg(0.1, target_tag=T_("fire_immune"))]),
+    ("stormcharged_steel", "thunderhead", "Thunderhead", "15% more damage per level in a thunderstorm; every 8th hit shocks enemies around the target for 2 damage per level",
+     [cdmg(0.15, "storming"), hook("static_discharge", value=2)]),
+    ("eclipsed_starmetal", "eclipse_star", "Eclipse Star", "10% more damage per level at night; night vision under the night sky",
+     [cdmg(0.1, "night"), ceffect("minecraft:night_vision", "open_sky_night")]),
+    ("abyssal_bedrockium", "abyssal_bulwark", "Abyssal Bulwark", "Less explosion damage and more knockback resistance",
+     [negate("minecraft:is_explosion", 0.1), _KB_RES]),
+    ("elvenguard_steel", "elven_guard", "Elven Guard", "2% chance per level to dodge a hit; Regeneration while your health is low",
+     [reduce(dodge=0.02), ceffect("minecraft:regeneration", "low_health")]),
+    ("skyborne_mithril", "sky_weave", "Sky Weave", "Less fall damage; faster movement",
+     [negate("minecraft:is_fall", 0.15), _SPEED]),
+    ("sunforged_pyrium", "sunfire", "Sunfire", "10% more damage per level in sunlight; fire resistance in sunlight",
+     [cdmg(0.1, "sunlight"), ceffect("minecraft:fire_resistance", "sunlight")]),
+    ("manaforged_draconium", "mana_shell", "Mana Shell", "Out of combat for 10 seconds, you regain absorption up to 1 heart per level; 5% more damage per level",
+     [hook("ward_shell", value=2, interval=10), cdmg(0.05)]),
+    ("overcharged_allthemodium", "overdrive", "Overdrive", "Every 4th hit deals 30% more damage per level",
+     [hook("overcharge", value=0.3, amount=4)]),
+    ("ironclad_composite", "ironclad", "Ironclad", "More armor toughness; 4% less projectile damage per level",
+     [_TOUGH, reduce(0.04, projectiles=True)]),
+    ("wraithbound_iesnium", "wraithbind", "Wraithbind", "Kills give 4 seconds of Invisibility; 10% more damage per level in darkness",
+     [_kill("minecraft:invisibility", 4), cdmg(0.1, "dark")]),
+    ("dreamstar_zeiton", "dream_haste", "Dream Haste", "Mining 6 blocks in quick succession gives 8 seconds of Haste; immune to Darkness",
+     [hook("mine_streak", amount=6, interval=8, effect="minecraft:haste"), cancel("minecraft:darkness")]),
+    ("resonant_conductium", "resonance", "Resonance", "Every 8th hit shocks enemies around the target for 2 damage per level; faster attacks",
+     [hook("static_discharge", value=2), _ATK_SPEED]),
+    ("endbound_alloy", "endbound", "Endbound", "15% more damage per level in the End; 6% less damage from End mobs per level",
+     [cdmg(0.15, "in_end"), reduce(0.06, attacker_tag=T_("end_mobs"))]),
+    ("sovereign_alloy", "sovereign", "Sovereign", "5% more damage and 3% less damage taken per level",
+     [cdmg(0.05), reduce(0.03)]),
+    ("bloomsteel", "bloom", "Bloom", "Repairs near flowers; 10% chance per level of an extra drop from grown crops",
+     [crepair(10, "near_block", "minecraft:flowers"), hook("bountiful", value=0.1)]),
+    ("aurelian_thaumium", "aurelian_weave", "Aurelian Weave", "5% more experience per level; repairs under the open sky",
+     [hook("wisdom", value=0.05), crepair(15, "open_sky")]),
+    ("cinderforged_steel", "cinderforge", "Cinderforge", "Hitting a burning target sets the mobs around it on fire; every 8th hit shocks enemies around the target for 1 damage per level",
+     [hook("kindling"), hook("static_discharge", value=1)]),
+    ("phantom_voidmetal", "phantom_edge", "Phantom Edge", "10% more damage per level in darkness; 2% chance per level to dodge a hit",
+     [cdmg(0.1, "dark"), reduce(dodge=0.02)]),
+    ("quartzsteel", "quartz_gearing", "Quartz Gearing", "Faster mining on stone; faster attacks",
+     [_STONE, _ATK_SPEED]),
+    ("skyborn_manasteel", "skyborn_mana", "Skyborn Mana", "Repairs under the open sky; less fall damage",
+     [crepair(15, "open_sky"), negate("minecraft:is_fall", 0.1)]),
+    ("elven_fluix", "elven_network", "Elven Network", "2% chance per level to dodge a hit; more block reach",
+     [reduce(dodge=0.02), _REACH]),
+    ("knightly_mithril", "spellknight", "Spellknight", "Less magic damage; more damage the more armor the target has",
+     [_MAGIC, cdmg(0.01, per_armor=True, max_bonus=0.15)]),
+    ("supreme_allthemodium", "supreme_harvest", "Supreme Harvest", "10% chance per level of an extra drop from grown crops; fire resistance in the Nether",
+     [hook("bountiful", value=0.1), ceffect("minecraft:fire_resistance", "in_nether")]),
+    ("draconic_vibranium", "draconic_momentum", "Draconic Momentum", "More knockback resistance; 10% more damage per level while sprinting",
+     [_KB_RES, cdmg(0.1, "sprinting")]),
+    ("hearthfire_cinnabar", "quickfire", "Quickfire", "Hits poison; hitting a burning target sets the mobs around it on fire",
+     [target("minecraft:poison", 2), hook("kindling")]),
+    ("frostpulse_steel", "frostpulse", "Frostpulse", "Hits freeze the target like powder snow; every 8th hit shocks enemies around the target for 1 damage per level",
+     [hook("deep_freeze"), hook("static_discharge", value=1)]),
+    ("chrono_gold", "chrono_rush", "Chrono Rush", "Kills give 6 seconds of Speed; faster attacks",
+     [_kill("minecraft:speed", 6), _ATK_SPEED]),
+    ("moonsilver", "moonsilver_bane", "Moonsilver", "10% more damage to undead per level; 15% more damage per level at full moon",
+     [cdmg(0.1, target_tag=_UNDEAD), cdmg(0.15, "full_moon")]),
+    ("ambergild", "amber_seal", "Amber Seal", "Immune to poison and wither; 10% more damage to undead per level",
+     [cancel("minecraft:poison", "minecraft:wither"), cdmg(0.1, target_tag=_UNDEAD)]),
+    ("shadowquartz_copper", "shadow_current", "Shadow Current", "10% more damage per level in darkness; faster mining on stone",
+     [cdmg(0.1, "dark"), _STONE]),
+    ("sourcesalt", "salted_source", "Salted Source", "5% more experience per level; more luck",
+     [hook("wisdom", value=0.05), _LUCK]),
+    ("fortune_crystal", "star_fortune", "Star Fortune", "More luck; Haste in daylight under the open sky",
+     [_LUCK, ceffect("minecraft:haste", "sunlight")]),
+    ("arc_chrome", "arc", "Arc", "Every 8th hit shocks enemies around the target for 2 damage per level; hits slow",
+     [hook("static_discharge", value=2), target("minecraft:slowness", 1)]),
+    ("umbral_arcanite", "umbral_thirst", "Umbral Thirst", "Heals you for 2% of the damage you deal per level; 10% more damage per level at night",
+     [onhit("life_steal", 0.02), cdmg(0.1, "night")]),
+    ("crimson_wyrmstone", "wyrm_rage", "Wyrm Rage", "Kills give 4 seconds of Strength; fire resistance in lava",
+     [_kill("minecraft:strength", 4), ceffect("minecraft:fire_resistance", "in_lava")]),
+    ("hellbound_obsidian", "hellbound", "Hellbound", "Less fire and explosion damage",
+     [negate("minecraft:is_fire", 0.1), negate("minecraft:is_explosion", 0.05)]),
+    ("soulgilt", "gilded_spirits", "Gilded Spirits", "5% more experience per level; kills give 4 seconds of Regeneration",
+     [hook("wisdom", value=0.05), _kill("minecraft:regeneration", 4)]),
+    ("celestial_concord", "concord", "Concord", "10% more damage per level under the open sky; slow falling while sneaking",
+     [cdmg(0.1, "open_sky"), ceffect("minecraft:slow_falling", "sneaking")]),
+    ("runeforged_mithril", "runeforged", "Runeforged", "Less fire and magic damage",
+     [negate("minecraft:is_fire", 0.05), _MAGIC]),
+    ("shadow_utherium", "shadow_rot", "Shadow Rot", "15% more damage to Undergarden mobs per level; 10% more damage per level in darkness",
+     [cdmg(0.15, target_tag=T_("undergarden_mobs")), cdmg(0.1, "dark")]),
+    ("chaos_slimesteel", "chaotic_bounce", "Chaotic Bounce", "Hits give a random effect: Levitation, Nausea or Slowness; less fall damage",
+     [hook("primal_aspects", ids=["minecraft:levitation", "minecraft:nausea", "minecraft:slowness"]),
+      negate("minecraft:is_fall", 0.2)]),
+    ("mana_iridium", "dense_mana", "Dense Mana", "More armor toughness; 3% less damage taken per level",
+     [_TOUGH, reduce(0.03)]),
+    ("spirit_dynamo", "spirit_dynamo_rush", "Spirit Dynamo", "Speed and Jump Boost while sprinting",
+     [ceffect("minecraft:speed", "sprinting"), ceffect("minecraft:jump_boost", "sprinting")]),
+    ("vortex_steel", "vortex", "Vortex", "Hits pull the mobs around the target toward you; 4% less projectile damage per level",
+     [onhit("gravity_well", 0.2), reduce(0.04, projectiles=True)]),
+    ("elder_gaiasteel", "elder_growth", "Elder Growth", "4% less damage taken per level; Regeneration while your health is low",
+     [reduce(0.04), ceffect("minecraft:regeneration", "low_health")]),
+    ("primordial_ichorium", "primordial_ichor", "Primordial Ichor", "5% more damage per level; heals you for 2% of the damage you deal per level",
+     [cdmg(0.05), onhit("life_steal", 0.02)]),
+    ("collapsar_steel", "collapsar", "Collapsar", "Hits pull the mobs around the target toward you; more knockback resistance",
+     [onhit("gravity_well", 0.25), _KB_RES]),
+    ("nitroflame_dragonsteel", "nitroflame", "Nitroflame", "Kills give 8 seconds of Speed; hitting a burning target sets the mobs around it on fire",
+     [_kill("minecraft:speed", 8), hook("kindling")]),
+    ("umbral_mithminite", "umbral_surge", "Umbral Surge", "10% more damage per level in darkness; 5% chance per level for a hit to deal 50% more damage",
+     [cdmg(0.1, "dark"), hook("lucky_strike", value=0.05, amount=0.5)]),
+    ("imperial_perfection", "perfect_harvest", "Perfect Harvest", "10% chance per level of an extra drop from grown crops; bosses have a 5% chance per level to drop one extra",
+     [hook("bountiful", value=0.1), hook("trophy_hunter", value=0.05)]),
+    ("wyrmheart_gobber", "wyrmheart", "Wyrmheart", "Less magic damage; fire resistance in the Nether",
+     [_MAGIC, ceffect("minecraft:fire_resistance", "in_nether")]),
+    ("prescient_emerald", "prescience", "Prescience", "2% chance per level to dodge a melee hit; more luck",
+     [reduce(dodge=0.02, melee=True), _LUCK]),
+    ("chaotic_violet_matter", "chaotic_matter", "Chaotic Matter", "10% more damage per level; hits give Wither or Weakness at random",
+     [cdmg(0.1), hook("primal_aspects", ids=["minecraft:wither", "minecraft:weakness"])]),
+    ("matrix_unobtainium", "matrix_break", "Matrix Break", "Faster mining on stone; more block reach",
+     [mining("minecraft:mineable/pickaxe", 0.15), _REACH]),
+    ("gearwright_alloy", "clockwork", "Clockwork", "Faster attacks; faster mining on stone",
+     [_ATK_SPEED, _STONE]),
+    ("sanctum_silver", "sanctum", "Sanctum", "10% more damage to undead per level; repairs in sunlight",
+     [cdmg(0.1, target_tag=_UNDEAD), crepair(15, "sunlight")]),
+    ("solar_ember", "solar_ember_flare", "Solar Ember", "10% more damage per level by day; hitting a burning target sets the mobs around it on fire",
+     [cdmg(0.1, "day"), hook("kindling")]),
+    ("frostcircuit_steel", "frostcircuit", "Frostcircuit", "Hits freeze the target like powder snow; faster attacks",
+     [hook("deep_freeze"), _ATK_SPEED]),
+    ("mossbound_iron", "mossbound", "Mossbound", "Repairs while you stand on dirt or grass; more luck",
+     [crepair(10, "on_block", "minecraft:dirt"), _LUCK]),
+    ("skyglass", "skyglass_sight", "Skyglass", "Night vision under the night sky; less fall damage",
+     [ceffect("minecraft:night_vision", "open_sky_night"), negate("minecraft:is_fall", 0.1)]),
+    ("grimsteel", "grim_harvest", "Grim Harvest", "Kills give 4 seconds of Strength; hits wither",
+     [_kill("minecraft:strength", 4), target("minecraft:wither", 1)]),
+    ("quadrivium_gold", "quadrivium", "Quadrivium", "10% more experience per level; more luck",
+     [hook("wisdom", value=0.1), _LUCK]),
+    ("pulse_quartz_copper", "pulse_clock", "Pulse Clock", "Mining 6 blocks in quick succession gives 8 seconds of Haste; faster movement",
+     [hook("mine_streak", amount=6, interval=8, effect="minecraft:haste"), _SPEED]),
+    ("bulwark_steel", "bulwark", "Bulwark", "4% less damage taken per level; more armor toughness",
+     [reduce(0.04), _TOUGH]),
+    ("runic_starsteel", "runic_stars", "Runic Stars", "10% more damage per level at night under the open sky; less magic damage",
+     [cdmg(0.1, "open_sky_night"), _MAGIC]),
+    ("netherveil_steel", "netherveil", "Netherveil", "Mobs near you glow while you stand in the dark; 10% more damage to Nether mobs per level",
+     [reveal(6, "dark"), cdmg(0.1, target_tag=T_("nether_mobs"))]),
+    ("quantum_iridite", "quantum_shift", "Quantum Shift", "2% chance per level to dodge an arrow; faster movement",
+     [reduce(dodge=0.02, projectiles=True), _SPEED]),
+    ("infernal_dawnsteel", "infernal_dawn", "Infernal Dawn", "15% more damage per level in the Nether; less fire damage",
+     [cdmg(0.15, "in_nether"), negate("minecraft:is_fire", 0.05)]),
+    ("verdant_knightsteel", "verdant_knight", "Verdant Knight", "Repairs near leaves; 4% less melee damage per level",
+     [crepair(15, "near_block", "minecraft:leaves"), reduce(0.04, melee=True)]),
+    ("zephyr_celestium", "zephyr", "Zephyr", "Less fall damage; Speed under the open sky",
+     [negate("minecraft:is_fall", 0.2), ceffect("minecraft:speed", "open_sky")]),
+    ("dreadbastion_alloy", "dread_bastion", "Dread Bastion", "4% less damage taken per level; hits weaken",
+     [reduce(0.04), target("minecraft:weakness", 2)]),
+    ("prismatic_chaos", "prismatic", "Prismatic", "5% more damage per level; hits give a random effect: Glowing, Levitation, Slowness, Weakness or Nausea",
+     [cdmg(0.05), hook("primal_aspects", ids=["minecraft:glowing", "minecraft:levitation", "minecraft:slowness",
+                                             "minecraft:weakness", "minecraft:nausea"])]),
+    ("spellwoven_zeiton", "spellwoven_time", "Spellwoven Time", "Faster attacks; 5% more experience per level",
+     [_ATK_SPEED, hook("wisdom", value=0.05)]),
+    ("bouncing_gildsteel", "gilded_bounce", "Gilded Bounce", "Less fall damage; more luck",
+     [negate("minecraft:is_fall", 0.2), _LUCK]),
+    ("stormbloom_dragonsteel", "stormbloom", "Stormbloom", "10% more damage per level in the rain; repairs in the rain",
+     [cdmg(0.1, "raining"), crepair(15, "raining")]),
+    ("glacial_gaiasteel", "glacial_guard", "Glacial Guard", "Less freezing damage; 4% less damage taken per level",
+     [negate("minecraft:is_freezing", 0.34), reduce(0.04)]),
+    ("umbral_eclipse", "total_eclipse", "Total Eclipse", "10% more damage per level at night; 2% chance per level to dodge a hit",
+     [cdmg(0.1, "night"), reduce(dodge=0.02)]),
+    ("event_horizon_alloy", "event_horizon", "Event Horizon", "Hits pull the mobs around the target toward you; 4% less damage taken per level",
+     [onhit("gravity_well", 0.3), reduce(0.04)]),
+    ("wyrmflame_draconium", "wyrmflame", "Wyrmflame", "Hitting a burning target sets the mobs around it on fire; 10% more damage to ice creatures per level",
+     [hook("kindling"), cdmg(0.1, target_tag=T_("ice_creatures"))]),
+    ("ichorglass_matrix", "ichorglass", "Ichorglass", "More block reach; heals you for 2% of the damage you deal per level",
+     [_REACH, onhit("life_steal", 0.02)]),
+    ("bountiful_insanite", "bountiful", "Bountiful", "10% chance per level of an extra drop from grown crops; mobs you kill have a 5% chance per level to drop one more",
+     [hook("bountiful", value=0.1), hook("meat_grinder", value=0.05)]),
+    ("doomforged_matter", "doomforged", "Doomforged", "Hits wither; 10% more damage to undead per level",
+     [target("minecraft:wither", 2), cdmg(0.1, target_tag=_UNDEAD)]),
+    ("starborn_vibranium", "starborn_drift", "Starborn Drift", "Slow falling while sneaking; 10% more damage per level at night under the open sky",
+     [ceffect("minecraft:slow_falling", "sneaking"), cdmg(0.1, "open_sky_night")]),
+    ("chaosforged_allthemodium", "chaosforged", "Chaosforged", "10% more damage per level; hits give Wither, Weakness or Slowness at random",
+     [cdmg(0.1), hook("primal_aspects", ids=["minecraft:wither", "minecraft:weakness", "minecraft:slowness"])]),
+    ("templar_steel", "templar", "Templar", "15% more damage to undead per level; 4% less melee damage per level",
+     [cdmg(0.15, target_tag=_UNDEAD), reduce(0.04, melee=True)]),
+    ("sherwood_steel", "sherwood", "Sherwood", "Repairs near leaves; 10% more damage per level while sneaking",
+     [crepair(15, "near_block", "minecraft:leaves"), cdmg(0.1, "sneaking")]),
+    ("dragonslayer_steel", "dragonslayer", "Dragonslayer", "20% more damage to dragons per level; less fire damage",
+     [cdmg(0.2, target_tag=T_("dragons")), negate("minecraft:is_fire", 0.05)]),
+    ("kinetic_brass", "kinetic_brass_drive", "Kinetic Drive", "Faster movement; faster mining on stone",
+     [_SPEED, _STONE]),
+    ("arcanists_steel", "arcanist", "Arcanist", "Less magic damage; 5% more experience per level",
+     [_MAGIC, hook("wisdom", value=0.05)]),
+    ("certus_electrum", "certus_spark", "Certus Spark", "Every 8th hit shocks enemies around the target for 1 damage per level; faster mining on stone",
+     [hook("static_discharge", value=1), _STONE]),
+    ("sylvan_zanite", "sylvan_edge", "Sylvan Edge", "Repairs near leaves; 5% more damage per level",
+     [crepair(15, "near_block", "minecraft:leaves"), cdmg(0.05)]),
+    ("luminous_fluix", "luminous", "Luminous", "Night vision in the dark; mobs near you glow while you stand in the dark",
+     [ceffect("minecraft:night_vision", "dark"), reveal(4, "dark")]),
+    ("skyleaf_steel", "skyleaf", "Skyleaf", "Less fall damage; repairs under the open sky",
+     [negate("minecraft:is_fall", 0.15), crepair(15, "open_sky")]),
+    ("runic_elementium", "runic_pixie", "Runic Pixie", "2% chance per level to dodge a hit; less magic damage",
+     [reduce(dodge=0.02), _MAGIC]),
+    ("terran_bulwark", "terran_bulwark_guard", "Terran Guard", "4% less damage taken per level; less explosion damage",
+     [reduce(0.04), negate("minecraft:is_explosion", 0.05)]),
+    ("bastion_knightmetal", "knight_bastion", "Knight's Bastion", "More armor toughness; 4% less melee damage per level",
+     [_TOUGH, reduce(0.04, melee=True)]),
+    ("radiant_nitro", "radiant", "Radiant", "Night vision in the dark; kills give 6 seconds of Speed",
+     [ceffect("minecraft:night_vision", "dark"), _kill("minecraft:speed", 6)]),
+    ("neutronic_draconium", "neutronic", "Neutronic", "More knockback resistance; 10% more damage per level",
+     [_KB_RES, cdmg(0.1)]),
+    ("eternium", "eternal", "Eternal", "10% more damage and 5% less damage taken per level",
+     [cdmg(0.1), reduce(0.05)]),
+]
+FUSION_IDS = set()
+for _alloy_id, _tid, _name, _desc, _effects in FUSION:
+    assert _tid not in TRAITS, _tid
+    trait(_tid, _name, _desc, _effects)
+    FUSION_IDS.add(f"{NS}:{_tid}")
+
 from alloy_defs import ALLOYS as _ALLOYS  # noqa: E402
 
 for _alloy in _ALLOYS:
@@ -1262,6 +1503,8 @@ for _alloy in _ALLOYS:
             # full-set traits stay with their metal: an alloy has its own set bonus (tools/bonuses.py)
             if _part is None and _tid != "unbreakable" and not _tid.startswith("set_") and not _fixed:
                 give(_tid, _lvl, _alloy.id)
+for _alloy_id, _tid, _name, _desc, _effects in FUSION:
+    give(_tid, 1, _alloy_id)
 
 # Ideas not built yet, listed in the doc
 PLANNED = {}
@@ -1585,8 +1828,75 @@ TRIM = {
 }
 
 
+ALLOY_SLOTS = 6        # an alloy joins two or more materials, so one more slot than a plain material
+ALLOY_INHERITED = 4    # of ours it inherits, beside its fusion trait
+
+
+def _parent_parts(mid):
+    """Each parent's material properties (ours, or the copy of another mod's metal), in the alloy's order."""
+    from alloy_defs import BY_ID, material_file
+    out = []
+    for parent in BY_ID[mid].parents:
+        try:
+            out.append((json.load(open(material_file(parent, ROOT))).get("properties") or {}))
+        except OSError:
+            pass
+    return out
+
+
+def alloy_inherit(mid, mat):
+    """An alloy carries its parents' (already cleaned) traits, part by part, at the higher level of the two.
+    Set bonuses and Unbreakable stay with the metal: an alloy has its own set bonus (tools/bonuses.py)."""
+    changed = False
+    for key, props in (mat.get("properties") or {}).items():
+        if not isinstance(props, dict) or "traits" not in props and key != "silentgear:main":
+            continue
+        lst = props.setdefault("traits", [])
+        have = {t["trait"]: t for t in lst}
+        for pp in _parent_parts(mid):
+            for t in (pp.get(key) or {}).get("traits", []):
+                tid = t["trait"]
+                if tid.split(":")[1].startswith("set_") or tid == f"{NS}:unbreakable":
+                    continue
+                if tid in have:
+                    have[tid]["level"] = max(have[tid]["level"], t.get("level", 1))
+                else:
+                    have[tid] = {"conditions": [], "level": t.get("level", 1), "trait": tid}
+                    lst.append(have[tid])
+                    changed = True
+    return changed
+
+
+def alloy_trim(mid, part, ids):
+    """The traits to drop from one part of an alloy, six slots in all: its fusion trait, then up to four of ours taken
+    from each parent in turn (the alloy's own picks first), then generic traits the same way. Set bonuses and
+    Unbreakable cost nothing and always stay."""
+    free = {t for t in ids if t.split(":")[1].startswith("set_") or t == f"{NS}:unbreakable"}
+    counted = [t for t in ids if t not in free]
+    fusion = [t for t in counted if t in FUSION_IDS]
+    parents = [[t["trait"] for t in (pp.get(f"silentgear:{part}") or {}).get("traits", [])] for pp in _parent_parts(mid)]
+
+    def round_robin(pool, limit):
+        groups = [[t for t in g if t in pool] for g in parents]
+        from_parents = {t for g in groups for t in g}
+        groups.insert(0, [t for t in pool if t not in from_parents])
+        kept = []
+        while len(kept) < limit and any(groups):
+            for g in groups:
+                while g and g[0] in kept:
+                    g.pop(0)
+                if g and len(kept) < limit:
+                    kept.append(g.pop(0))
+        return kept
+
+    ours = round_robin([t for t in counted if t.startswith(NS + ":") and t not in FUSION_IDS], ALLOY_INHERITED)
+    generic = round_robin([t for t in counted if not t.startswith(NS + ":")],
+                          max(0, ALLOY_SLOTS - len(fusion) - len(ours)))
+    return set(counted) - set(fusion) - set(ours) - set(generic)
+
+
 def tidy():
-    """Step 7 cleanup on every non-alloy material, after all traits are on: drop a Silent Gear trait that one of ours
+    """Step 7 and 8 cleanup on every material, after all traits are on (alloys also trimmed by alloy_trim): drop a Silent Gear trait that one of ours
     already covers on the same part (ours takes the higher level), and durability or repair traits next to
     Unbreakable, which never loses durability. See material_review.py."""
     from material_review import SAME_AS_SG, DURABILITY
@@ -1594,10 +1904,15 @@ def tidy():
     ARROW_TRAITS = _arrow_traits()
     alloys = {a["id"] for a in json.load(open(os.path.join(ROOT, f"assets/{NS}/alloys.json")))}
     sg_max, dropped = sg_max_levels(), 0
-    for path in glob.glob(os.path.join(ROOT, "**", "silentgear_materials", "*.json"), recursive=True):
-        if f"/{NS}/" not in path.replace(os.sep, "/") or os.path.basename(path)[:-5] in alloys:
-            continue
+    paths = [p for p in glob.glob(os.path.join(ROOT, "**", "silentgear_materials", "*.json"), recursive=True)
+             if f"/{NS}/" in p.replace(os.sep, "/")]
+    # alloys last: their trim looks at their parents' cleaned traits
+    paths.sort(key=lambda p: os.path.basename(p)[:-5] in alloys)
+    for path in paths:
+        mid = os.path.basename(path)[:-5]
         mat, dirty = json.load(open(path)), False
+        if mid in alloys:
+            dirty = alloy_inherit(mid, mat)
         for props in (mat.get("properties") or {}).values():
             if not isinstance(props, dict) or not props.get("traits"):
                 continue
@@ -1619,6 +1934,8 @@ def tidy():
                 drop |= {t for t in by_id if t.startswith("silentgear:") and t.split(":")[1] in SG_NOT_TOOL}
             if props is (mat.get("properties") or {}).get("silentgear:fletching"):
                 drop |= set(by_id) - ARROW_TRAITS
+            if mid in alloys:
+                drop |= alloy_trim(mid, part, [t["trait"] for t in lst if t["trait"] not in drop])
             if drop:
                 lst[:] = [t for t in lst if t["trait"] not in drop]
                 dirty, dropped = True, dropped + len(drop)

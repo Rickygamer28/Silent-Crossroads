@@ -2,6 +2,7 @@
 
     python3 material_review.py              # summary of problems per mod
     python3 material_review.py alexsmobs    # every material of a mod, part by part, with its problems
+    python3 material_review.py alloys       # the Crossroads alloys (six slots each: traits.ALLOY_SLOTS)
     python3 material_review.py --json out.json
     python3 material_review.py --check      # fails the build on any problem (generate_all.sh)
 
@@ -65,7 +66,7 @@ def arrow_traits():
 
 ARROW = arrow_traits()
 sys.path.insert(0, HERE)
-from traits import SG_NOT_TOOL, TOOL_ONLY_PARTS  # noqa: E402
+from traits import ALLOY_SLOTS, SG_NOT_TOOL, TOOL_ONLY_PARTS  # noqa: E402
 
 
 def trait_folders():
@@ -92,7 +93,7 @@ def materials():
     return out
 
 
-def problems(parts, mod=None):
+def problems(parts, mod=None, slots=5):
     found = []
     for part, traits in parts.items():
         for t, _ in traits:
@@ -119,7 +120,7 @@ def problems(parts, mod=None):
             found.append(("clashing", part, f"heavy next to {', '.join(sorted(x.split(':')[1] for x in ids & FASTER))}"))
         # set bonuses and Unbreakable cost the part nothing, so they don't count toward crowding
         counted = {t for t in ids if not t.split(":")[1].startswith("set_") and t != f"{NS}:unbreakable"}
-        if len(counted) > 5:
+        if len(counted) > slots:
             found.append(("crowded", part, f"{len(counted)} traits"))
     return found
 
@@ -129,14 +130,15 @@ def main():
     alloys = {a["id"] for a in json.load(open(os.path.join(ROOT, "assets", NS, "alloys.json"), encoding="utf-8"))}
     by_mod, report = defaultdict(list), {}
     for mid, mat in materials().items():
-        if mid in alloys:
-            continue
         parts = {}
         for p, v in (mat.get("properties") or {}).items():
             if isinstance(v, dict) and v.get("traits"):
                 parts[p.split(":")[1]] = [(t["trait"], t.get("level", 1)) for t in v["traits"]]
-        mod = idx.get(mid, {}).get("mod", "?")
-        entry = {"material": mid, "mod": mod, "parts": parts, "problems": problems(parts, mod)}
+        mod = "alloys" if mid in alloys else idx.get(mid, {}).get("mod", "?")
+        # an alloy may use any of its mods' traits, and has a sixth slot (traits.ALLOY_SLOTS)
+        entry = {"material": mid, "mod": mod, "parts": parts,
+                 "problems": [p for p in problems(parts, mod, ALLOY_SLOTS if mid in alloys else 5)
+                              if not (mid in alloys and p[0] == "borrowed")]}
         by_mod[mod].append(entry)
         report[mid] = entry
     if "--check" in sys.argv:

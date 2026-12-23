@@ -1,0 +1,27 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.shadow_rot.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.15,
+      "condition": {
+        "kind": "always"
+      },
+      "target_tag": "silentcrossroads:undergarden_mobs",
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "dark"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.shadow_rot"
+  }
+}
