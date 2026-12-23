@@ -68,7 +68,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:magma_heart"
+          "trait": "silentcrossroads:fiery_forge"
         },
         {
           "conditions": [],
@@ -95,7 +95,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:magma_heart"
+          "trait": "silentcrossroads:fiery_forge"
         }
       ]
     },

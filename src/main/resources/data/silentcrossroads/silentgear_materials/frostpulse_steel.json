@@ -52,7 +52,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:froststeel_chill"
+          "trait": "silentcrossroads:crippling"
         },
         {
           "conditions": [],
@@ -85,7 +85,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:froststeel_chill"
+          "trait": "silentcrossroads:crippling"
         }
       ]
     },
@@ -115,7 +115,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:froststeel_chill"
+          "trait": "silentcrossroads:crippling"
         },
         {
           "conditions": [],

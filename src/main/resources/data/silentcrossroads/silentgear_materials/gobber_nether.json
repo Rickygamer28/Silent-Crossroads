@@ -80,7 +80,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:lava_wader"
+          "trait": "silentcrossroads:fiery_forge"
         }
       ]
     },
@@ -134,7 +134,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:lava_wader"
+          "trait": "silentcrossroads:fiery_forge"
         }
       ]
     },

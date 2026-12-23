@@ -1,7 +1,7 @@
 {
   "conditions": [],
   "description": {
-    "translate": "trait.silentcrossroads.niotic_charge.desc"
+    "translate": "trait.silentcrossroads.power_core.desc"
   },
   "effects": [
     {
@@ -13,6 +13,6 @@
   ],
   "max_level": 3,
   "name": {
-    "translate": "trait.silentcrossroads.niotic_charge"
+    "translate": "trait.silentcrossroads.power_core"
   }
 }

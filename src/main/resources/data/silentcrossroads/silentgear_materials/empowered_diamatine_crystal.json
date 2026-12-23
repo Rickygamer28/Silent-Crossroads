@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 6.3
+        "value": 6.8
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -71,7 +71,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:diamatine"
+          "trait": "silentcrossroads:polished"
         }
       ]
     },
@@ -120,7 +120,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:diamatine"
+          "trait": "silentcrossroads:polished"
         }
       ]
     },

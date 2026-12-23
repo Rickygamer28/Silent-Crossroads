@@ -37,14 +37,14 @@
       "draw_speed": -0.4,
       "durability": 8677.0,
       "enchantment_value": 26.0,
-      "harvest_speed": 19.0,
+      "harvest_speed": 19.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
         "name": "iron"
       },
       "magic_armor": 15.0,
-      "magic_damage": 11.0,
+      "magic_damage": 11.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 0.9,
       "ranged_damage": 6.6,
@@ -73,7 +73,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:salis_mundus"
+          "trait": "silentcrossroads:polished"
         }
       ]
     },
@@ -111,11 +111,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 567.0
+        "value": 611.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.5
+        "value": 2.6
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -139,7 +139,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:salis_mundus"
+          "trait": "silentcrossroads:polished"
         }
       ]
     }

@@ -52,11 +52,6 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:froststeel_chill"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:deep_freeze"
         },
         {
@@ -82,7 +77,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:static_shock"
+          "trait": "silentcrossroads:crippling"
         }
       ]
     },
@@ -95,7 +90,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:froststeel_chill"
+          "trait": "silentcrossroads:crippling"
         }
       ]
     },
@@ -106,7 +101,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 206.0
+        "value": 212.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -125,7 +120,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:froststeel_chill"
+          "trait": "silentcrossroads:crippling"
         },
         {
           "conditions": [],

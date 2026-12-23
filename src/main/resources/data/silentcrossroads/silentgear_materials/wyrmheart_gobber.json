@@ -77,12 +77,12 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:void_heart"
+          "trait": "silentcrossroads:chant_ward"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:lava_wader"
+          "trait": "silentcrossroads:fiery_forge"
         }
       ]
     },
@@ -136,12 +136,12 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:void_heart"
+          "trait": "silentcrossroads:chant_ward"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:lava_wader"
+          "trait": "silentcrossroads:fiery_forge"
         }
       ]
     },
@@ -163,7 +163,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:lava_wader"
+          "trait": "silentcrossroads:fiery_forge"
         },
         {
           "conditions": [],

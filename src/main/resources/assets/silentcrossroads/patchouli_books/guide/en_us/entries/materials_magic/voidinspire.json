@@ -50,7 +50,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dream_crystal",
       "title": "Dream Crystal",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous III, Void Edge III (tip); Lucid III, Moonlit III (setting).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): crafted (takes time).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous III, Void Edge III (tip); Lucid III, Sky Walker III (setting).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): crafted (takes time).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dream_crystal"
     },
     {
@@ -78,7 +78,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/inspired_void_core",
       "title": "Inspired Void Core",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Ward I, Void Heart III, Hard III (coating); Shade III, Steadfast I (setting).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): crafted.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Ward I, Chant Ward III, Hard III (coating); Shade III, Steadfast I (setting).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_inspired_void_core"
     },
     {

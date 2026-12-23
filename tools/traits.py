@@ -238,7 +238,6 @@ trait("soul_weave", "Soul Weave", "Malum Soul Ward recovers faster",
       [attr("malum:soul_ward_recovery_rate", [0.1, 0.2, 0.3], op="add_multiplied_base")], mod="malum")
 trait("unyielding", "Unyielding", "Less explosion damage",
       [negate("minecraft:is_explosion", 0.05)], conditions=ARMOR)
-trait("arcane_grain", "Arcane Grain", "More luck while held", [attr("minecraft:generic.luck", [1.0, 2.0, 3.0])])
 trait("dragonhide", "Dragonhide", "Less fire and explosion damage",
       [negate("minecraft:is_fire", 0.05), negate("minecraft:is_explosion", 0.05)], conditions=ARMOR)
 trait("ordo_seal", "Ordo Seal", "Immune to Thaumaturge's Flux Taint and Vis Exhaust",
@@ -261,7 +260,6 @@ trait("lucid", "Lucid", "Immune to Darkness and Blindness; night vision on helme
 trait("aer_cap", "Aer Cap", "Faster movement and less fall damage",
       [attr("minecraft:generic.movement_speed", [0.05, 0.1, 0.15], op="add_multiplied_base"),
        negate("minecraft:is_fall", 0.1)])
-trait("salis_mundus", "Salis Mundus", "Chance to not use durability", [durability(0.1)])
 trait("disjunction", "Disjunction", "Immune to poison, hunger and nausea",
       [cancel("minecraft:poison", "minecraft:hunger", "minecraft:nausea")])
 trait("tainted_coils", "Tainted Coils", "Knockback resistance; immune to Flux Taint",
@@ -282,21 +280,15 @@ trait("vengeance_bane", "Vengeance Bane", "More damage to EvilCraft's vengeance 
 trait("lunar_fury", "Lunar Fury", "More damage at full moon", [cdmg(0.1, "full_moon")])
 trait("gilded", "Gilded", "A little luck", [attr("minecraft:generic.luck", [0.5, 1.0, 1.5])])
 trait("topaz_glow", "Topaz Glow", "Night vision on helmets", [wielder("minecraft:night_vision", [1], "silentgear:helmet")])
-trait("citrine_luck", "Citrine Luck", "More luck", [attr("minecraft:generic.luck", [1.0, 2.0, 3.0])])
 trait("onyx_guard", "Onyx Guard", "More armor toughness",
       [attr("minecraft:generic.armor_toughness", [0.5, 1.0, 1.5], key="armor/armor")])
-trait("moonlit", "Moonlit", "Slow falling while sneaking", [ceffect("minecraft:slow_falling", "sneaking")])
 trait("weightless", "Weightless", "Pastel's Lightweight effect while worn", [ceffect("pastel:lightweight")], mod="pastel")
 trait("gravity_well", "Gravity Well", "Pastel's Density effect while worn: heavier, harder to knock back",
       [ceffect("pastel:density")], mod="pastel")
-trait("ancient_bone", "Ancient Bone", "Chance to not use durability", [durability(0.05)])
 
 # Tech mods
 trait("conductive", "Conductive", "Faster mining on stone",
       [mining("minecraft:base_stone_overworld", 0.1)], conditions=HARVEST)
-trait("ender_lock", "Ender Lock", "Less damage from endermen and End mobs", [reduce(0.05, attacker_tag=T_("end_mobs"))],
-      conditions=ARMOR)
-trait("enticing", "Enticing", "Looting on weapons", [enchant("minecraft:looting", [1, 2, 3])])
 trait("stormborn", "Stormborn", "More damage while it rains", [cdmg(0.1, "raining")])
 trait("foresight", "Foresight", "Chance to dodge a melee hit", [reduce(dodge=0.025, melee=True)], conditions=ARMOR)
 trait("chaos_splinter", "Chaos Splinter", "Less damage from the Chaos Guardian; more damage to it",
@@ -308,20 +300,15 @@ trait("thermocouple", "Thermocouple", "Haste in the Nether; immune to freezing",
 trait("insulated", "Insulated", "Less lightning damage", [negate("minecraft:is_lightning", 0.34)])
 trait("hardy", "Hardy", "Chance to not use durability", [durability(0.05)])
 trait("polished", "Polished", "Chance to not use durability", [durability(0.1)])
-trait("tied_fast", "Tied Fast", "Chance to not use durability", [durability(0.05)])
 trait("budding_growth", "Budding Growth", "Chance of extra gem drops when mining",
       [{"type": "silentgear:bonus_drops", "base_chance": 0.5, "bonus_multiplier": 1.0,
         "ingredient": {"tag": "c:gems"}, "matched_items_text_for_wiki": "gems"}], conditions=HARVEST)
-trait("static_shock", "Static Shock", "Hits slow the target", [target("minecraft:slowness", 1, amplifier=1)],
+trait("crippling", "Crippling", "Hits slow the target", [target("minecraft:slowness", 1, amplifier=1)],
       conditions=TOOL)
 trait("dark_edge", "Dark Edge", "More damage to Nether mobs", [cdmg(0.1, target_tag=T_("nether_mobs"))])
 trait("restonia", "Restonia", "Haste while held", [ceffect("minecraft:haste")], conditions=TOOL)
-trait("palis", "Palis", "Luck while held", [attr("minecraft:generic.luck", [1.0, 2.0, 3.0])])
-trait("diamatine", "Diamatine", "Chance to not use durability", [durability(0.1)])
 trait("void_edge", "Void Edge", "More damage in darkness", [cdmg(0.1, "dark")])
-trait("emeradic", "Emeradic", "Looting on weapons", [enchant("minecraft:looting", [1, 2, 3])])
-trait("enori", "Enori", "More armor", [attr("minecraft:generic.armor", [1.0, 2.0, 3.0], key="armor/armor")])
-trait("infernal", "Infernal", "Fire resistance while worn", [wielder("minecraft:fire_resistance", [1])])
+trait("plunderer", "Plunderer", "Looting on weapons", [enchant("minecraft:looting", [1, 2, 3])])
 trait("wicked", "Wicked", "More damage at night; withers targets", [cdmg(0.15, "night"), target("minecraft:wither", 2)],
       conditions=TOOL)
 trait("chainmail", "Chainmail", "Less damage from arrows and melee hits, like a mail shirt under plate",
@@ -429,8 +416,6 @@ trait("utheric", "Utheric", "More damage to the Undergarden's rotspawn and other
 trait("forgotten_wrath", "Forgotten Wrath", "Much more damage to Undergarden mobs, like Forgotten tools; less "
       "damage from the Forgotten Guardian", [cdmg(0.35, target_tag=T_("undergarden_mobs")),
                                              reduce(0.08, attacker_tag=T_("forgotten_guardian"))], conditions=TOOL)
-trait("froststeel_chill", "Froststeel Chill", "Hits slow the target, like froststeel tools",
-      [target("minecraft:slowness", 1, amplifier=1)], conditions=TOOL)
 trait("regal_luster", "Regal Luster", "Luck and Fortune, from the Undergarden's royal gem",
       [attr("minecraft:generic.luck", [1.0, 2.0, 3.0]), enchant("minecraft:fortune", [1, 1, 2])])
 # Botania
@@ -527,15 +512,11 @@ trait("bountiful_harvest", "Bountiful Harvest", "10% chance per level of an extr
 trait("recall", "Recall", "Sneak-right-click to teleport to your bed (or world spawn); 5 minute cooldown, shorter "
       "per level", [hook("recall", interval=300)], max_level=3)
 trait("forged", "Forged", "More armor", [attr("minecraft:generic.armor", [1.0, 2.0, 3.0], key="armor/armor")])
-trait("regal", "Regal", "Luck", [attr("minecraft:generic.luck", [1.0, 2.0, 3.0])])
-trait("naga_venom", "Naga Venom", "Poisons targets", [target("minecraft:poison", 2)])
+trait("charmed", "Charmed", "More luck", [attr("minecraft:generic.luck", [1.0, 2.0, 3.0])])
 trait("tidal", "Tidal", "Water breathing", [wielder("minecraft:water_breathing", [1])])
-trait("magma_heart", "Magma Heart", "Fire resistance", [wielder("minecraft:fire_resistance", [1])])
-trait("void_heart", "Void Heart", "Less magic damage", [negate("minecraft:witch_resistant_to", 0.05)], conditions=ARMOR)
 trait("royal_guard", "Royal Guard", "More armor toughness",
       [attr("minecraft:generic.armor_toughness", [1.0, 2.0, 3.0], key="armor/armor")])
 trait("dread", "Dread", "Hits blind the target", [target("minecraft:blindness", 2)])
-trait("petrify", "Petrify", "Hits slow the target a lot", [target("minecraft:slowness", 1, amplifier=1)])
 trait("mantis_strike", "Mantis Strike", "More damage while falling (critical hits)", [cdmg(0.1, "falling")])
 trait("kraken_grip", "Kraken Grip", "Hits pull the target toward you", [onhit("pull", 0.3)], conditions=TOOL)
 trait("burrower", "Burrower", "Faster mining on dirt and sand", [mining("minecraft:mineable/shovel", 0.1)],
@@ -557,8 +538,7 @@ trait("quicksilver", "Quicksilver", "Poisons targets; faster attacks",
       [target("minecraft:poison", 2), attr("minecraft:generic.attack_speed", [0.1, 0.2, 0.3], op="add_multiplied_base")])
 trait("fluorescent", "Fluorescent", "Mobs you hit glow", [target("minecraft:glowing", 5)])
 trait("gobber_glide", "Gobber Glide", "Less fall damage", [negate("minecraft:is_fall", 0.15)])
-trait("lava_wader", "Lava Wader", "Fire resistance", [wielder("minecraft:fire_resistance", [1])])
-trait("ender_step", "Ender Step", "Less damage from endermen and End mobs", [reduce(0.05, attacker_tag=T_("end_mobs"))],
+trait("end_ward", "End Ward", "Less damage from endermen and End mobs", [reduce(0.05, attacker_tag=T_("end_mobs"))],
       conditions=ARMOR)
 
 # Creatures, nature and vanilla
@@ -581,17 +561,15 @@ trait("serrated", "Serrated", "Targets bleed (wither)", [target("minecraft:withe
 trait("venomous", "Venomous", "Poisons targets", [target("minecraft:poison", 2)], conditions=TOOL)
 trait("death_roll", "Death Roll", "More damage to targets in water", [cdmg(0.15, in_water=True)])
 trait("ambush", "Ambush", "More damage while falling onto a target", [cdmg(0.2, "falling")])
-trait("elastic", "Elastic", "Faster attacks", [attr("minecraft:generic.attack_speed", [0.05, 0.1, 0.15], op="add_multiplied_base")])
 trait("dodge", "Dodge", "Chance to dodge arrows", [reduce(dodge=0.025, projectiles=True)], conditions=ARMOR)
 trait("farsight", "Farsight", "Sneak to make nearby mobs glow", [reveal(8, "sneaking")])
 trait("angler", "Angler", "Luck of the Sea on fishing rods", [enchant("minecraft:luck_of_the_sea", [1, 2, 3])])
 trait("frost_gore", "Frost Gore", "Hits slow the target", [target("minecraft:slowness", 2)], conditions=TOOL)
 trait("bounding", "Bounding", "Jump Boost while worn", [wielder("minecraft:jump_boost", [1, 1, 2])])
-trait("septic_bite", "Septic Bite", "Hits stop the target healing (wither)", [target("minecraft:wither", 1, amplifier=0)])
 trait("grasp", "Grasp", "More block and entity reach",
       [attr("minecraft:player.block_interaction_range", [0.5, 1.0, 1.5]),
        attr("minecraft:player.entity_interaction_range", [0.5, 1.0, 1.5])])
-trait("rut", "Rut", "More knockback", [attr("minecraft:generic.attack_knockback", [0.5, 1.0, 1.5])])
+trait("battering", "Battering", "More knockback", [attr("minecraft:generic.attack_knockback", [0.5, 1.0, 1.5])])
 trait("bandit", "Bandit", "Looting on weapons", [enchant("minecraft:looting", [1, 1, 2])])
 trait("shell_up", "Shell Up", "Resistance while sneaking", [ceffect("minecraft:resistance", "sneaking")])
 trait("magma_bite", "Magma Bite", "More damage to fire-immune mobs", [cdmg(0.15, target_tag=T_("fire_immune"))])
@@ -599,13 +577,11 @@ trait("spiked", "Spiked", "Thorns on armor", [enchant("minecraft:thorns", [1, 2,
 trait("hibernate", "Hibernate", "Regeneration while sneaking", [ceffect("minecraft:regeneration", "sneaking")])
 trait("stampede", "Stampede", "Faster sprinting", [ceffect("minecraft:speed", "sprinting")])
 trait("myalite", "Myalite", "More block reach", [attr("minecraft:player.block_interaction_range", [0.5, 1.0, 1.5])])
-trait("supple", "Supple", "Faster attacks", [attr("minecraft:generic.attack_speed", [0.05, 0.1, 0.15], op="add_multiplied_base")])
 trait("ravager", "Ravager", "More knockback and knockback resistance",
       [attr("minecraft:generic.attack_knockback", [0.5, 1.0, 1.5]),
        attr("minecraft:generic.knockback_resistance", [0.05, 0.1, 0.15], key="armor/armor")])
 trait("ender_scale", "Ender Scale", "Less magic damage, including dragon's breath",
       [negate("minecraft:witch_resistant_to", 0.1)], conditions=ARMOR)
-trait("silken", "Silken", "Chance to not use durability", [durability(0.05)])
 trait("sand_runner", "Sand Runner", "Faster on sand", [ceffect("minecraft:speed", "on_block", block_tag="minecraft:sand")])
 trait("thrasher_bite", "Thrasher Bite", "More damage to targets in water", [cdmg(0.1, in_water=True)])
 trait("crushing_claw", "Crushing Claw", "More damage against armored targets",
@@ -623,7 +599,6 @@ trait("tidecaller", "Tidecaller", "Conduit Power in water", [ceffect("minecraft:
 trait("fireproof_core", "Fireproof Core", "The item can't burn", [fireproof()])
 trait("warp_strike", "Warp Strike", "More damage while sprinting", [cdmg(0.1, "sprinting")])
 trait("wind_rider", "Wind Rider", "Faster movement while held", [attr("minecraft:generic.movement_speed", [0.03, 0.06, 0.09], op="add_multiplied_base")])
-trait("flock_strike", "Flock Strike", "More knockback", [attr("minecraft:generic.attack_knockback", [0.5, 1.0, 1.5])])
 trait("hungering", "Hungering", "Hits make the target hungry", [target("minecraft:hunger", 3)], conditions=TOOL)
 trait("kinetic", "Kinetic", "Faster mining while sprinting", [ceffect("minecraft:haste", "sprinting")])
 
@@ -661,7 +636,7 @@ trait("enchanted_weave", "Enchanted Weave", "More enchantability",
       [property_mod("silentgear:enchantment_value", 0.2)])
 trait("empowered", "Empowered", "Holds 100k FE per level and spends 100 FE instead of each point of durability",
       [energy(100000, 100)])
-trait("dark_steel_core", "Dark Steel Core", "Holds 200k FE per level; spends 50 FE instead of durability",
+trait("power_core", "Power Core", "Holds 200k FE per level; spends 50 FE instead of durability",
       [energy(200000, 50)])
 trait("pulse", "Pulse", "Holds 50k FE per level and recharges 20 FE a second per level", [energy(50000, 100, 20)])
 trait("travel_link", "Travel Link", "Right-click a Travel Anchor up to 32 blocks away per level to teleport onto it",
@@ -676,8 +651,6 @@ trait("static_charge", "Static Charge", "Holds 100k FE per level; each hit spend
       [energy(100000), hook("energy_strike", value=0.1, cost=400)], conditions=TOOL)
 trait("blazing_charge", "Blazing Charge", "Holds 100k FE per level; each hit spends 400 FE to burn the target",
       [energy(100000), hook("energy_strike", cost=400, amount=3)], conditions=TOOL)
-trait("niotic_charge", "Niotic Charge", "Holds 200k FE per level; spends 50 FE instead of durability",
-      [energy(200000, 50)])
 trait("spirited", "Spirited", "Holds 200k FE per level; Jump Boost and Speed while charged (20 FE a second each)",
       [energy(200000), hook("energy_effect", cost=20, effect="minecraft:jump_boost"),
        hook("energy_effect", cost=20, effect="minecraft:speed")])
@@ -848,7 +821,7 @@ give("malignant_conversion", 2, "malignant_pewter")
 give("earthen_resonance", 2, "cthonic_gold")
 give("soul_weave", 1, "soulwoven_silk", part="binding")
 give("unyielding", 2, "obsidiansteel")
-give("arcane_grain", 1, "edelwood", part="rod")
+give("charmed", 1, "edelwood", part="rod")
 give("dragonhide", 1, "arcane_dragon_scale", part="coating")
 give("ordo_seal", 1, "amber")
 give("tainted", 1, "taint_fibre", part="binding")
@@ -870,7 +843,7 @@ give("crimson_rite", 2, "crimson_alloy")
 give("lucid", 2, "dream_metal")
 give(SG["fiery"], 1, "crimson_metal")
 give("aer_cap", 1, "fibric")
-give("salis_mundus", 1, "salis")
+give("polished", 1, "salis")
 give("disjunction", 1, "disjunction_cloth", part="lining")
 give("tainted_coils", 1, "great_naga_scale", part="coating")
 give("otherworld_sight", 1, "iesnium")
@@ -884,16 +857,16 @@ give("vengeance_bane", 1, "dark_stick", part="rod")
 give("lunar_fury", 1, "werewolf_fur", part="grip")
 give("gilded", 1, "golden_string", part="binding")
 give("topaz_glow", 1, "topaz_shard")
-give("citrine_luck", 1, "citrine_shard")
+give("charmed", 1, "citrine_shard")
 give("onyx_guard", 1, "onyx_shard")
-give("moonlit", 1, "moonstone_shard")
+give("sky_walker", 1, "moonstone_shard")
 give("weightless", 1, "paltaeria")
 give("gravity_well", 1, "stratine")
-give("ancient_bone", 1, "ender_dragonbone", part="rod")
+give("hardy", 1, "ender_dragonbone", part="rod")
 # Tech
 give("conductive", 1, "conductive_alloy", "quartz_enriched_copper")
-give("ender_lock", 2, "end_steel")
-give("enticing", 1, "enticing_crystal")
+give("end_ward", 2, "end_steel")
+give("plunderer", 1, "enticing_crystal")
 give("stormborn", 1, "weather_crystal")
 give("foresight", 2, "prescient_crystal")
 give("chaotic_overload", 2, "chaos_heart")
@@ -902,28 +875,28 @@ give("thermocouple", 1, "constantan")
 # rods are on tools, where a damage ward does nothing: Immersive Engineering's treated wood rotates blocks like its
 # engineer's tools, Powah's dielectric rod shocks what it hits (trait rework step 1)
 give("wrench", 1, "treated_wood", part="rod")
-give("static_shock", 1, "dielectric_rod", part="rod")
+give("crippling", 1, "dielectric_rod", part="rod")
 give("hardy", 1, "hemp_fiber", part="binding")
 give("hardy", 1, "hemp_fabric", part="grip")
 give("polished", 1, "chrome")
 give(SG["magmatic"], 1, "nichrome", "blazegold", "fiery_ingot")
-give("tied_fast", 1, "rope", part="binding")
+give("hardy", 1, "rope", part="binding")
 give("budding_growth", 1, "certus_quartz")
-give("static_shock", 1, "charged_certus_quartz")
+give("crippling", 1, "charged_certus_quartz")
 give("dark_edge", 1, "black_quartz")
 give("restonia", 1, "restonia_crystal")
-give("palis", 1, "palis_crystal")
-give("diamatine", 1, "diamatine_crystal")
+give("charmed", 1, "palis_crystal")
+give("polished", 1, "diamatine_crystal")
 give("void_edge", 1, "void_crystal")
-give("emeradic", 1, "emeradic_crystal")
-give("enori", 1, "enori_crystal")
+give("plunderer", 1, "emeradic_crystal")
+give("forged", 1, "enori_crystal")
 give("restonia", 1, "empowered_restonia_crystal")
-give("palis", 1, "empowered_palis_crystal")
-give("diamatine", 1, "empowered_diamatine_crystal")
+give("charmed", 1, "empowered_palis_crystal")
+give("polished", 1, "empowered_diamatine_crystal")
 give("void_edge", 1, "empowered_void_crystal")
-give("emeradic", 1, "empowered_emeradic_crystal")
-give("enori", 1, "empowered_enori_crystal")
-give("infernal", 1, "demon_metal")
+give("plunderer", 1, "empowered_emeradic_crystal")
+give("forged", 1, "empowered_enori_crystal")
+give("fiery_forge", 1, "demon_metal")
 give("wicked", 1, "evil_infused_iron")
 give("temporal_guard", 2, "zeiton_steel")
 give("artron_spark", 1, "artronic_gold")
@@ -935,7 +908,7 @@ give("prosperous", 1, "prosperity")
 give("hazmat_grip", 1, "plastic", part="rod")
 give("kinetic", 1, "andesite_alloy")
 give("wind_rider", 1, "amphithere_feather", part="fletching")
-give("flock_strike", 1, "stymphalian_feather", part="fletching")
+give("battering", 1, "stymphalian_feather", part="fletching")
 give("hungering", 1, "rotten_flesh")
 # Adventure
 give("dragonfire", 2, "dragonsteel_fire")
@@ -964,14 +937,14 @@ give("insulated_fur", 1, "arctic_fur")
 give("yeti_hide", 2, "alpha_yeti_fur")
 give("forged", 1, "wrought_iron")
 give("gilded", 1, "red_thread", part="binding")
-give("regal", 1, "emperors_cloth", part="lining")
-give("naga_venom", 1, "naga_fang", part="tip")
+give("charmed", 1, "emperors_cloth", part="lining")
+give("venomous", 1, "naga_fang", part="tip")
 give("tidal", 1, "blue_geode")
-give("magma_heart", 1, "red_geode")
-give("void_heart", 2, "purple_geode")
+give("fiery_forge", 1, "red_geode")
+give("chant_ward", 2, "purple_geode")
 give("royal_guard", 1, "monarch_scale", part="coating")
 give("dread", 1, "nightmare_scale", part="coating")
-give("petrify", 1, "basilisk_fang", part="tip")
+give("crippling", 1, "basilisk_fang", part="tip")
 give("mantis_strike", 1, "mantis_claw", part="tip")
 give("kraken_grip", 1, "kraken_tooth", part="tip")
 give("burrower", 1, "worm_tooth", part="tip")
@@ -986,8 +959,8 @@ give("dense", 1, "iridium")
 give("quicksilver", 1, "cinnabar")
 give("fluorescent", 1, "fluorite")
 give("gobber_glide", 1, "gobber")
-give("lava_wader", 1, "gobber_nether")
-give("ender_step", 2, "gobber_end")
+give("fiery_forge", 1, "gobber_nether")
+give("end_ward", 2, "gobber_end")
 # Creatures and vanilla
 give("fleet_footed", 1, "roadrunner_feather")
 give("debilitating_sting", 1, "tarantula_hawk_wing")
@@ -1002,15 +975,15 @@ give("serrated", 1, "serrated_shark_tooth")
 give("venomous", 1, "centipede_leg")
 give("death_roll", 1, "crocodile")
 give("ambush", 1, "dropbear_claw")
-give("elastic", 1, "elastic_tendon")
+give("frenzy", 1, "elastic_tendon")
 give("silentgear:light", 1, "emu_feather")  # a fletching is on arrows, where Dodge (worn armor) does nothing
 give("farsight", 1, "farseer_arm")
 give("angler", 1, "fish_bones")
 give("frost_gore", 1, "froststalker_horn")
 give("bounding", 1, "gazelle_horn")
-give("septic_bite", 1, "komodo_spit")
+give("serrated", 1, "komodo_spit")
 give("grasp", 1, "lost_tentacle")
-give("rut", 1, "moose_antler")
+give("battering", 1, "moose_antler")
 give("bandit", 1, "racoon_tail")
 give("shell_up", 1, "rocky_shell")
 give("magma_bite", 1, "serpent_tooth")
@@ -1019,10 +992,10 @@ give("hibernate", 1, "bear_fur")
 give("stampede", 1, "bison_fur")
 give("bounding", 1, "kangaroo_hide", part="lining")
 give("myalite", 1, "myalite_crystal")
-give("supple", 1, "bonded_leather", part="grip")
+give("frenzy", 1, "bonded_leather", part="grip")
 give("ravager", 1, "ravager_hide", part="grip")
 give("ender_scale", 2, "ender_dragon_scale", part="coating")
-give("silken", 1, "silk", part="binding")
+give("hardy", 1, "silk", part="binding")
 give("sand_runner", 1, "antlion_fur", part="lining")
 give("thrasher_bite", 1, "thrasher_tooth", part="tip")
 give("crushing_claw", 1, "karkinos_claw", part="tip")
@@ -1056,7 +1029,7 @@ give("blood_thirst", 1, "dark_gem")
 give("enchanted_weave", 1, "enchanted_string", "enchanted_fabric", "enchanted_metal")
 give("empowered", 1, "energetic_alloy")
 give("empowered", 2, "vibrant_alloy", fixed=True)  # one step above Energetic Alloy
-give("dark_steel_core", 1, "dark_steel")
+give("power_core", 1, "dark_steel")
 give("pulse", 1, "pulsating_crystal")
 give("travel_link", 1, "pulsating_alloy")
 give("soul_binding", 1, "soularium")
@@ -1064,7 +1037,7 @@ give("xp_resonance", 1, "vibrant_crystal")
 give("ender_pocket", 1, "ender_crystal")
 give("static_charge", 1, "energized_steel")
 give("blazing_charge", 1, "blazing_crystal")
-give("niotic_charge", 1, "niotic_crystal")
+give("power_core", 1, "niotic_crystal")
 give("spirited", 1, "spirited_crystal")
 give("nitro", 1, "nitro_crystal")
 give("energy_core", 1, "draconium")
@@ -1142,7 +1115,7 @@ CONFIG_LANG = {
 }
 
 
-OLD_TRAIT_MAX = {"knockback": 5, "swift_sneak": 2, "swiftness": 5, "thorns": 3, "weakening": 3, "withering": 3,
+OLD_TRAIT_MAX = {"knockback": 5, "swift_sneak": 2, "swiftness": 5, "weakening": 3, "withering": 3,
                  "mana_boost": 5, "mana_regen": 5, "spell_damage": 5}
 AUTO_COATING = {}  # materials whose coating copies the main traits, so it also gets the signature
 
@@ -1331,6 +1304,62 @@ def write(path, obj):
         f.write("\n")
 
 
+# Traits merged into another that did exactly the same (trait rework step 2): retired id -> the trait that replaces
+# it. Their files and names are removed, and every material that still names one gets the replacement instead (the
+# higher level wins where a part ends up with both).
+RETIRED = {
+    "ancient_bone": "hardy", "silken": "hardy", "tied_fast": "hardy",
+    "arcane_grain": "charmed", "citrine_luck": "charmed", "palis": "charmed", "regal": "charmed",
+    "void_heart": "chant_ward",
+    "dark_steel_core": "power_core", "niotic_charge": "power_core",
+    "diamatine": "polished", "salis_mundus": "polished",
+    "elastic": "frenzy", "supple": "frenzy",
+    "emeradic": "plunderer", "enticing": "plunderer",
+    "ender_lock": "end_ward", "ender_step": "end_ward",
+    "enori": "forged",
+    "infernal": "fiery_forge", "lava_wader": "fiery_forge", "magma_heart": "fiery_forge",
+    "flock_strike": "battering", "rut": "battering",
+    "froststeel_chill": "crippling", "petrify": "crippling", "static_shock": "crippling",
+    "moonlit": "sky_walker",
+    "naga_venom": "venomous",
+    "septic_bite": "serrated",
+    "thorns": "spiked",
+}
+
+
+def retire():
+    """Removes the retired traits' files and points every material at their replacements."""
+    for old in RETIRED:
+        for path in glob.glob(os.path.join(ROOT, "**", f"data/{NS}/silentgear_traits/{old}.json"), recursive=True):
+            os.remove(path)
+    full = {f"{NS}:{old}": f"{NS}:{new}" for old, new in RETIRED.items()}
+    changed = 0
+    for path in glob.glob(os.path.join(ROOT, "**", "silentgear_materials", "*.json"), recursive=True):
+        if f"/{NS}/" not in path.replace(os.sep, "/"):
+            continue
+        mat = json.load(open(path))
+        dirty = False
+        for props in (mat.get("properties") or {}).values():
+            if not isinstance(props, dict) or not props.get("traits"):
+                continue
+            merged = {}
+            for t in props["traits"]:
+                tid = full.get(t["trait"], t["trait"])
+                dirty |= tid != t["trait"]
+                if tid in merged:
+                    dirty = True
+                    merged[tid]["level"] = max(merged[tid]["level"], t.get("level", 1))
+                else:
+                    merged[tid] = {**t, "trait": tid}
+            props["traits"] = list(merged.values())
+        if dirty:
+            changed += 1
+            with open(path, "w") as f:
+                json.dump(mat, f, indent=2, sort_keys=True)
+                f.write("\n")
+    return changed
+
+
 def main():
     # traits
     lang_path = os.path.join(ROOT, f"assets/{NS}/lang/en_us.json")
@@ -1362,6 +1391,9 @@ def main():
         "material.silentcrossroads.switched_off": "Switched off (Silent Crossroads covers this item)",
         **CONFIG_LANG,
     })
+    for old in RETIRED:
+        lang.pop(f"trait.{NS}.{old}", None)
+        lang.pop(f"trait.{NS}.{old}.desc", None)
     write(f"assets/{NS}/lang/en_us.json", lang)
     # entity tags
     for name, ids in DAMAGE_TAGS.items():
@@ -1418,6 +1450,7 @@ def main():
         print("setting traits left off (no effect on jewelry):", "; ".join(JEWELRY_SKIPPED))
     if empty:
         print("ring settings with no traits:", ", ".join(sorted(empty)))
+    print(f"retired {len(RETIRED)} merged traits; {retire()} materials pointed at their replacements")
     print(len(TRAITS), "traits,", sum(len(v) for v in ASSIGN.values()), "assignments; compat mods:", sorted(mods))
     return sorted(mods)
 

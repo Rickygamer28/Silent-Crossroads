@@ -2,7 +2,8 @@
 traits, lang) and changes nothing.
 
   python3 tools/trait_audit.py [OUT.json]
-  python3 tools/trait_audit.py --check      (generate_all.sh: fails if a trait sits on a part where it can't work)
+  python3 tools/trait_audit.py --check      (generate_all.sh: fails if a trait sits on a part where it can't work,
+                                            or a material names one of our traits that has no file)
 
 It sorts each of our traits by what it really does, then lists what a rework should look at: traits that do the same
 thing, traits used once, traits nothing uses, traits on parts where they can never work, materials whose traits are
@@ -13,7 +14,6 @@ import collections
 import glob
 import json
 import os
-import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -198,6 +198,10 @@ def main():
                                        "works_on": w, "part_goes_on": sorted(PART_GEAR[part]), "alloy": mid in ALLOY_IDS})
         mat_traits[mid] = ts
 
+    # a material naming one of our traits that has no file: Silent Gear can't load it
+    undefined = sorted({(m, t) for t, us in uses.items() if t.startswith(NS + ":") and t not in info
+                        for m, _, _ in us})
+
     base = {m for m in materials if m not in ALLOY_IDS}
 
     def used_by(tid, only_base=True):
@@ -291,9 +295,11 @@ def main():
     if args:
         json.dump(report, open(args[0], "w", encoding="utf-8"), indent=1)
         print(f"  full lists in {args[0]}")
-    if "--check" in sys.argv and mismatches:
+    if "--check" in sys.argv and (mismatches or undefined):
         for m in mismatches:
             print(f"  FAIL {m['material']} {m['part']}: {m['trait_name']} only works on {', '.join(m['works_on'])}")
+        for m, t in undefined:
+            print(f"  FAIL {m}: names {t}, which has no trait file")
         sys.exit(1)
 
 

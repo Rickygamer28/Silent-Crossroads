@@ -6,7 +6,7 @@
     }
   ],
   "description": {
-    "translate": "trait.silentcrossroads.static_shock.desc"
+    "translate": "trait.silentcrossroads.crippling.desc"
   },
   "effects": [
     {
@@ -43,6 +43,6 @@
   ],
   "max_level": 3,
   "name": {
-    "translate": "trait.silentcrossroads.static_shock"
+    "translate": "trait.silentcrossroads.crippling"
   }
 }

@@ -76,7 +76,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:ender_lock"
+          "trait": "silentcrossroads:end_ward"
         }
       ]
     },
@@ -130,7 +130,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:ender_lock"
+          "trait": "silentcrossroads:end_ward"
         }
       ]
     },

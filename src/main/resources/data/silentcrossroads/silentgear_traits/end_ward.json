@@ -6,7 +6,7 @@
     }
   ],
   "description": {
-    "translate": "trait.silentcrossroads.ender_step.desc"
+    "translate": "trait.silentcrossroads.end_ward.desc"
   },
   "effects": [
     {
@@ -18,6 +18,6 @@
   ],
   "max_level": 3,
   "name": {
-    "translate": "trait.silentcrossroads.ender_step"
+    "translate": "trait.silentcrossroads.end_ward"
   }
 }

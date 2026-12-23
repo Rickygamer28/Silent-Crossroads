@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/cockatrice_eye",
       "title": "Cockatrice Eye",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Petrify II, Jagged II (tip); Kitty Vision I, Steadfast I (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Crippling II, Jagged II (tip); Kitty Vision I, Steadfast I (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_cockatrice_eye"
     },
     {
@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/fire_dragon_heart",
       "title": "Fire Dragon Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Magma Heart III, Fiery II (coating).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (fire dragon).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Fiery Forge III, Fiery II (coating).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (fire dragon).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_fire_dragon_heart"
     },
     {
@@ -143,7 +143,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:iceandfire:scales/dragon/lightning",
       "title": "Lightning Dragon Scales",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion III, Light III, Static Shock III (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (lightning dragon).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Bastion III, Light III, Crippling III (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (lightning dragon).",
       "flag": "silentcrossroads_tag_iceandfire_scales_dragon_lightning"
     },
     {
@@ -204,7 +204,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/stymphalian_feather",
       "title": "Stymphalian Feather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Flock Strike I (fletching).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Battering I (fletching).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_stymphalian_feather"
     },
     {

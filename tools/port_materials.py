@@ -103,10 +103,10 @@ TRAIT_MAP = {
     "silentcompat:fire_react": "silentgear:fiery",
     "silentcompat:withering": NS + ":withering",
     "silentcompat:weakening": NS + ":weakening",
-    "silentcompat:thorns": NS + ":thorns",
+    "silentcompat:thorns": NS + ":spiked",
 }
 MAX_LEVEL = {"silentgear:flame_ward": 1, "silentgear:kitty_vision": 1, "silentgear:fortunate": 3, "silentgear:ignite": 1,
-             "silentgear:fiery": 2, NS + ":swift_sneak": 2, NS + ":thorns": 3}
+             "silentgear:fiery": 2, NS + ":swift_sneak": 2, NS + ":spiked": 3}
 
 
 def attribute_trait(attr, values, op="add_value", key="all/any", conditions=None):
@@ -149,8 +149,6 @@ TRAITS = {
                   "Knockback", "Attacks knock enemies further back"),
     "swift_sneak": ({"conditions": ARMOR, "effects": [{"type": "silentgear:enchantment", "enchantments": {"minecraft:swift_sneak": [1, 2]}}],
                      "max_level": 2}, "Swift Sneak", "Move faster while sneaking"),
-    "thorns": ({"conditions": ARMOR, "effects": [{"type": "silentgear:enchantment", "enchantments": {"minecraft:thorns": [1, 2, 3]}}],
-                "max_level": 3}, "Thorny", "Hurts attackers, like Thorns"),
     "withering": (target_effect_trait("minecraft:wither", 2), "Withering", "Hits inflict Wither"),
     "weakening": (target_effect_trait("minecraft:weakness", 3), "Weakening", "Hits inflict Weakness"),
 }

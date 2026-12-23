@@ -45,7 +45,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/moon_stone",
       "title": "Moon Stone",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lunar Fury II (tip); Lunar II, Moonlit II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Unstable Ingot.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lunar Fury II (tip); Lunar II, Sky Walker II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Unstable Ingot.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_moon_stone"
     },
     {
