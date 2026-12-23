@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "gear_type": "silentgear:tool",
+      "type": "silentgear:gear_type"
+    }
+  ],
+  "description": {
+    "translate": "trait.silentcrossroads.meat_grinder.desc"
+  },
+  "effects": [
+    {
+      "hook": "meat_grinder",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.1
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.meat_grinder"
+  }
+}

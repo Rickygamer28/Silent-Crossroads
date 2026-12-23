@@ -1027,6 +1027,10 @@
   "item": "iceandfire:ghost_ingot",
   "mod": "iceandfire"
  },
+ "glass_shard": {
+  "item": "quark:clear_shard",
+  "mod": "quark"
+ },
  "glistering_honey_crystal": {
   "item": "the_bumblezone:glistering_honey_crystal",
   "mod": "the_bumblezone"
@@ -1802,6 +1806,14 @@
  "relic_gold": {
   "item": "companions:relic_gold",
   "mod": "companions"
+ },
+ "resin": {
+  "item": "minecraft:resin_clump",
+  "mod": "vanillabackport"
+ },
+ "resin_brick": {
+  "item": "minecraft:resin_brick",
+  "mod": "vanillabackport"
  },
  "resonance_shard": {
   "item": "pastel:resonance_shard",

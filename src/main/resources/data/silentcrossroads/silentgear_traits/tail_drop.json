@@ -1,0 +1,18 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.tail_drop.desc"
+  },
+  "effects": [
+    {
+      "hook": "tail_drop",
+      "interval_seconds": 120,
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 3
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.tail_drop"
+  }
+}

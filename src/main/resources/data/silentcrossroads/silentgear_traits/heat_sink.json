@@ -1,0 +1,17 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.heat_sink.desc"
+  },
+  "effects": [
+    {
+      "hook": "heat_sink",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 2
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.heat_sink"
+  }
+}

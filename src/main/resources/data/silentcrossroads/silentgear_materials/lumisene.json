@@ -44,6 +44,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:kindling"
         }
       ]
     }

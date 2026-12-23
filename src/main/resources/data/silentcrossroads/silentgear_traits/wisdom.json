@@ -1,0 +1,17 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.wisdom.desc"
+  },
+  "effects": [
+    {
+      "hook": "wisdom",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.1
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.wisdom"
+  }
+}

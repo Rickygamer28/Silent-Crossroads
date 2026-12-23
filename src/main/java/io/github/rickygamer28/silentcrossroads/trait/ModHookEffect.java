@@ -70,6 +70,15 @@ public class ModHookEffect extends TraitEffect {
     public static final String GRIEVOUS_KEY = "silentcrossroads_grievous_until";
     /** Feeding Frenzy: hits on this target so far, and the game time the streak lapses. */
     public static final String FRENZY_STACKS = "silentcrossroads_frenzy_stacks";
+    /** Static Discharge: hits since the last shock. */
+    private static final String DISCHARGE_HITS = "silentcrossroads_discharge_hits";
+    private static final int DISCHARGE_EVERY = 8;
+
+    /** Area effects skip players and the attacker's own pets. */
+    private static boolean spareable(LivingEntity near, Player player) {
+        if (near instanceof Player) return false;
+        return !(near instanceof net.minecraft.world.entity.OwnableEntity pet && player.getUUID().equals(pet.getOwnerUUID()));
+    }
     public static final String FRENZY_UNTIL = "silentcrossroads_frenzy_until";
     private static final int FRENZY_MAX = 5;
     private static final int FRENZY_WINDOW_TICKS = 60;
@@ -287,6 +296,38 @@ public class ModHookEffect extends TraitEffect {
                     ? baseValue * (1f + amount * (float) Config.get(Config.DAMAGE_BONUS)) : baseValue;
             case GRIEVOUS -> {
                 target.getPersistentData().putLong(GRIEVOUS_KEY, player.level().getGameTime() + interval * 20L * lvl);
+                yield baseValue;
+            }
+            case STATIC_DISCHARGE -> {
+                // every 8th hit with the gear shocks the enemies around the target (never players or your pets)
+                CompoundTag data = player.getPersistentData();
+                int hits = data.getInt(DISCHARGE_HITS) + 1;
+                if (hits >= DISCHARGE_EVERY) {
+                    hits = 0;
+                    for (LivingEntity near : player.level().getEntitiesOfClass(LivingEntity.class, target.getBoundingBox().inflate(3))) {
+                        if (near == target || near == player || !spareable(near, player)) continue;
+                        near.hurt(player.level().damageSources().lightningBolt(), value * lvl * damageBonus());
+                    }
+                }
+                data.putInt(DISCHARGE_HITS, hits);
+                yield baseValue;
+            }
+            case KINDLING -> {
+                // a burning target spreads its fire to the mobs around it
+                if (target.isOnFire()) {
+                    for (LivingEntity near : player.level().getEntitiesOfClass(LivingEntity.class, target.getBoundingBox().inflate(2.5))) {
+                        if (near == target || near == player || !spareable(near, player)) continue;
+                        near.igniteForSeconds(3f * lvl);
+                    }
+                }
+                yield baseValue;
+            }
+            case DISPEL -> {
+                if (player.getRandom().nextFloat() < value * lvl) {
+                    List<MobEffectInstance> good = target.getActiveEffects().stream()
+                            .filter(e -> e.getEffect().value().isBeneficial()).toList();
+                    if (!good.isEmpty()) target.removeEffect(good.get(player.getRandom().nextInt(good.size())).getEffect());
+                }
                 yield baseValue;
             }
             case ANTLER_CHARGE -> {
@@ -547,7 +588,12 @@ public class ModHookEffect extends TraitEffect {
         // second batch: Farmer's Delight food restores more, Twilight Delight antlers knock back on a sprint,
         // Epic Knights shield blocks set up a stronger hit, Spawn snail shells give Resistance when you're low,
         // Starcatcher fishing can land a treasure (TraitEvents, except ANTLER_CHARGE here)
-        HEARTY, ANTLER_CHARGE, RIPOSTE, SHELL_RETREAT, LUCKY_CATCH;
+        HEARTY, ANTLER_CHARGE, RIPOSTE, SHELL_RETREAT, LUCKY_CATCH,
+        // third batch: Apothic Enchanting more XP, Critters and Companions pets regenerate, Dragons of Berk fire
+        // repairs, Immersive Mechanical every 8th hit shocks, Industrial Foregoing extra drops, Knight Quest escape
+        // when low, Miner's Delight arrows mark, Supplementaries fire spreads, Thaumaturgic Wonders strips buffs
+        // (TraitEvents, except STATIC_DISCHARGE, KINDLING and DISPEL here)
+        WISDOM, KINDRED, HEAT_SINK, STATIC_DISCHARGE, MEAT_GRINDER, TAIL_DROP, ECHO_MARK, KINDLING, DISPEL;
 
         public static final Codec<Hook> CODEC = StringRepresentable.fromEnum(Hook::values);
 

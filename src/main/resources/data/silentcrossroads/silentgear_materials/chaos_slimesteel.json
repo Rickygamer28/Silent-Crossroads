@@ -73,6 +73,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:bounce"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:meat_grinder"
         }
       ]
     },
@@ -92,15 +97,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.1
+        "value": 1.0
       },
       "durability": {
         "operation": "ADD",
-        "value": 259.0
+        "value": 243.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.8
+        "value": 1.7
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",

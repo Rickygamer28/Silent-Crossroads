@@ -1,0 +1,16 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.kindred.desc"
+  },
+  "effects": [
+    {
+      "hook": "kindred",
+      "type": "silentcrossroads:mod_hook"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.kindred"
+  }
+}

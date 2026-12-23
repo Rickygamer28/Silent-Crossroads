@@ -49,6 +49,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:scaled"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:tail_drop"
         }
       ]
     }
