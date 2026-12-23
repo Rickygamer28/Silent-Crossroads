@@ -89,7 +89,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/froststalker_horn",
       "title": "Froststalker Horn",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Frost Gore II (head); Chilled II, Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Head, Tip.$(br)$(metal)$(l)Traits:$() Crippling II (head); Chilled II, Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_froststalker_horn"
     },
     {
@@ -152,7 +152,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/racoon_tail",
       "title": "Racoon Tail",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Shade I, Lucky I, Bandit I (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Shade I, Lucky I, Plunderer I (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_racoon_tail"
     },
     {
@@ -194,7 +194,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/fish_bones",
       "title": "Skelewag Bone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Chipping I, Aquatic I, Angler I (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Chipping I, Aquatic I, Lucky Catch I (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_fish_bones"
     },
     {

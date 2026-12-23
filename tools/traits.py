@@ -281,7 +281,6 @@ trait("vengeance_bane", "Vengeance Bane", "More damage to EvilCraft's vengeance 
       [cdmg(0.3, target_tag=T_("vengeance_spirits")), reduce(0.05, attacker_tag=T_("vengeance_spirits"))])
 trait("lunar_fury", "Lunar Fury", "More damage at full moon", [cdmg(0.1, "full_moon")])
 trait("gilded", "Gilded", "A little luck", [attr("minecraft:generic.luck", [0.5, 1.0, 1.5])])
-trait("topaz_glow", "Topaz Glow", "Night vision on helmets", [wielder("minecraft:night_vision", [1], "silentgear:helmet")])
 trait("onyx_guard", "Onyx Guard", "More armor toughness",
       [attr("minecraft:generic.armor_toughness", [0.5, 1.0, 1.5], key="armor/armor")])
 trait("weightless", "Weightless", "Pastel's Lightweight effect while worn", [ceffect("pastel:lightweight")], mod="pastel")
@@ -368,10 +367,6 @@ trait("armor_breaker", "Armor Breaker", "More damage the more armor the target h
       [cdmg(0.01, per_armor=True, max_bonus=0.25), cdmg(0.2, target_tag=T_("knight_phantoms"))], conditions=TOOL)
 trait("fiery_forge", "Fiery Forge", "Fire resistance while worn", [wielder("minecraft:fire_resistance", [1])])
 trait("ghast_bane", "Ghast Bane", "More damage to ghasts, the Ur-Ghast and Carminite ghasts; less damage from them", [cdmg(0.2, target_tag=T_("ghasts")), reduce(0.05, attacker_tag=T_("ghasts"))])
-trait("serpent_coil", "Serpent Coil", "Knockback resistance",
-      [attr("minecraft:generic.knockback_resistance", [0.1, 0.2, 0.3], key="armor/armor")])
-trait("insulated_fur", "Insulated", "Immune to freezing and Twilight Forest's Frosted",
-      [negate("minecraft:is_freezing", 0.34), cancel("twilightforest:frosted")], mod="twilightforest")
 trait("yeti_hide", "Yeti Hide", "Immune to freezing and Frosted; less damage from ice creatures",
       [negate("minecraft:is_freezing", 0.34), cancel("twilightforest:frosted"),
        reduce(0.05, attacker_tag=T_("ice_creatures"))], mod="twilightforest")
@@ -573,8 +568,6 @@ trait("recall", "Recall", "Sneak-right-click to teleport to your bed (or world s
 trait("forged", "Forged", "More armor", [attr("minecraft:generic.armor", [1.0, 2.0, 3.0], key="armor/armor")])
 trait("charmed", "Charmed", "More luck", [attr("minecraft:generic.luck", [1.0, 2.0, 3.0])])
 trait("tidal", "Tidal", "Water breathing", [wielder("minecraft:water_breathing", [1])])
-trait("royal_guard", "Royal Guard", "More armor toughness",
-      [attr("minecraft:generic.armor_toughness", [1.0, 2.0, 3.0], key="armor/armor")])
 trait("dread", "Dread", "Hits blind the target", [target("minecraft:blindness", 2)])
 trait("kraken_grip", "Kraken Grip", "Hits pull the target toward you", [onhit("pull", 0.3)], conditions=TOOL)
 trait("burrower", "Burrower", "Faster mining on dirt and sand", [mining("minecraft:mineable/shovel", 0.1)],
@@ -595,7 +588,6 @@ trait("dense", "Dense", "Knockback resistance and armor toughness",
 trait("quicksilver", "Quicksilver", "Poisons targets; faster attacks",
       [target("minecraft:poison", 2), attr("minecraft:generic.attack_speed", [0.1, 0.2, 0.3], op="add_multiplied_base")])
 trait("fluorescent", "Fluorescent", "Mobs you hit glow", [target("minecraft:glowing", 5)])
-trait("gobber_glide", "Gobber Glide", "Less fall damage", [negate("minecraft:is_fall", 0.15)])
 trait("end_ward", "End Ward", "Less damage from endermen and End mobs", [reduce(0.05, attacker_tag=T_("end_mobs"))],
       conditions=ARMOR)
 
@@ -621,25 +613,20 @@ trait("death_roll", "Death Roll", "More damage to targets in water", [cdmg(0.15,
 trait("ambush", "Ambush", "More damage while falling onto a target", [cdmg(0.2, "falling")])
 trait("dodge", "Dodge", "Chance to dodge arrows", [reduce(dodge=0.025, projectiles=True)], conditions=ARMOR)
 trait("farsight", "Farsight", "Sneak to make nearby mobs glow", [reveal(8, "sneaking")])
-trait("angler", "Angler", "Luck of the Sea on fishing rods", [enchant("minecraft:luck_of_the_sea", [1, 2, 3])])
-trait("frost_gore", "Frost Gore", "Hits slow the target", [target("minecraft:slowness", 2)], conditions=TOOL)
 trait("bounding", "Bounding", "Jump Boost while worn", [wielder("minecraft:jump_boost", [1, 1, 2])])
 trait("grasp", "Grasp", "More block and entity reach",
       [attr("minecraft:player.block_interaction_range", [0.5, 1.0, 1.5]),
        attr("minecraft:player.entity_interaction_range", [0.5, 1.0, 1.5])])
 trait("battering", "Battering", "More knockback", [attr("minecraft:generic.attack_knockback", [0.5, 1.0, 1.5])])
-trait("bandit", "Bandit", "Looting on weapons", [enchant("minecraft:looting", [1, 1, 2])])
 trait("shell_up", "Shell Up", "Resistance while sneaking", [ceffect("minecraft:resistance", "sneaking")])
 trait("magma_bite", "Magma Bite", "More damage to fire-immune mobs; less damage from them", [cdmg(0.15, target_tag=T_("fire_immune")), reduce(0.05, attacker_tag=T_("fire_immune"))])
 trait("spiked", "Spiked", "Thorns on armor", [enchant("minecraft:thorns", [1, 2, 3])], conditions=ARMOR)
 trait("hibernate", "Hibernate", "Regeneration while sneaking", [ceffect("minecraft:regeneration", "sneaking")])
 trait("stampede", "Stampede", "Faster sprinting", [ceffect("minecraft:speed", "sprinting")])
-trait("myalite", "Myalite", "More block reach", [attr("minecraft:player.block_interaction_range", [0.5, 1.0, 1.5])])
 trait("ravager", "Ravager", "More knockback and knockback resistance",
       [attr("minecraft:generic.attack_knockback", [0.5, 1.0, 1.5]),
        attr("minecraft:generic.knockback_resistance", [0.05, 0.1, 0.15], key="armor/armor")])
 trait("sand_runner", "Sand Runner", "Faster on sand", [ceffect("minecraft:speed", "on_block", block_tag="minecraft:sand")])
-trait("elder_guard", "Elder Guard", "Immune to Mining Fatigue", [cancel("minecraft:mining_fatigue")])
 trait("searing", "Searing", "Fire resistance in lava", [ceffect("minecraft:fire_resistance", "in_lava")])
 trait("binding", "Binding", "Hits pull mobs toward you", [onhit("pull", 0.2)], conditions=TOOL)
 trait("sculk_silence", "Sculk Silence", "Immune to Darkness", [cancel("minecraft:darkness")])
@@ -726,8 +713,6 @@ trait("dragons_vigor", "Dragon's Vigor", "Regeneration while your health is low"
       "low_health", scale=True)])
 trait("emperors_venom", "Emperor's Venom", "Hits give strong poison and Weakness",
       [target("minecraft:poison", 3, amplifier=1), target("minecraft:weakness", 3)], conditions=TOOL)
-trait("piglich_greed", "Piglich's Greed", "Looting on weapons and a little luck",
-      [enchant("minecraft:looting", [1, 2, 3]), attr("minecraft:generic.luck", [0.5, 1.0, 1.5])])
 trait("solar_flare", "Solar Flare", "More damage in daylight; fire resistance in sunlight",
       [cdmg(0.1, "day"), ceffect("minecraft:fire_resistance", "sunlight")])
 trait("mermaids_grace", "Mermaid's Grace", "Dolphin's Grace in water", [ceffect("minecraft:dolphins_grace", "in_water")])
@@ -907,7 +892,7 @@ give("overgrown", 1, "wild_vines", part="binding")
 give("vengeance_bane", 1, "dark_stick", part="rod")
 give("lunar_fury", 1, "werewolf_fur", part="grip")
 give("gilded", 1, "golden_string", part="binding")
-give("topaz_glow", 1, "topaz_shard")
+give("bioluminescent", 1, "topaz_shard")
 give("charmed", 1, "citrine_shard")
 give("onyx_guard", 1, "onyx_shard")
 give("sky_walker", 1, "moonstone_shard")
@@ -983,8 +968,8 @@ give("photosynthesis", 1, "steeleaf_ingot")
 give("armor_breaker", 2, "knightly_ingot")
 give("fiery_forge", 1, "fiery_ingot")
 give("ghast_bane", 1, "carminite")
-give("serpent_coil", 1, "naga_scale")
-give("insulated_fur", 1, "arctic_fur")
+give("dense", 1, "naga_scale")
+give("yeti_hide", 1, "arctic_fur")
 give("yeti_hide", 2, "alpha_yeti_fur")
 give("forged", 1, "wrought_iron")
 give("gilded", 1, "red_thread", part="binding")
@@ -993,7 +978,7 @@ give("venomous", 1, "naga_fang", part="tip")
 give("tidal", 1, "blue_geode")
 give("fiery_forge", 1, "red_geode")
 give("chant_ward", 2, "purple_geode")
-give("royal_guard", 1, "monarch_scale", part="coating")
+give("dense", 1, "monarch_scale", part="coating")
 give("dread", 1, "nightmare_scale", part="coating")
 give("crippling", 1, "basilisk_fang", part="tip")
 give("ambush", 1, "mantis_claw", part="tip")
@@ -1009,7 +994,7 @@ give("worldbreaker", 2, "unobtainium_vibranium_alloy", "unobtainium")
 give("dense", 1, "iridium")
 give("quicksilver", 1, "cinnabar")
 give("fluorescent", 1, "fluorite")
-give("gobber_glide", 1, "gobber")
+give("kinetic_absorb", 1, "gobber")
 give("fiery_forge", 1, "gobber_nether")
 give("end_ward", 2, "gobber_end")
 # Creatures and vanilla
@@ -1165,20 +1150,20 @@ give("lunar", 1, "lacrima")
 give("tidecaller", 1, "water_essence")
 give("dread", 1, "monster_skin")  # a fletching is on arrows, where Dodge (worn armor) does nothing
 give("farsight", 1, "farseer_arm")
-give("angler", 1, "fish_bones")
-give("frost_gore", 1, "froststalker_horn")
+give("lucky_catch", 1, "fish_bones")
+give("crippling", 1, "froststalker_horn")
 give("bounding", 1, "gazelle_horn")
 give("serrated", 1, "komodo_spit")
 give("grasp", 1, "lost_tentacle")
 give("battering", 1, "moose_antler")
-give("bandit", 1, "racoon_tail")
+give("plunderer", 1, "racoon_tail")
 give("shell_up", 1, "rocky_shell")
 give("magma_bite", 1, "serpent_tooth")
 give("spiked", 1, "spiked_scute")
 give("hibernate", 1, "bear_fur")
 give("stampede", 1, "bison_fur")
 give("bounding", 1, "kangaroo_hide", part="lining")
-give("myalite", 1, "myalite_crystal")
+give("overreach", 1, "myalite_crystal")
 give("frenzy", 1, "bonded_leather", part="grip")
 give("ravager", 1, "ravager_hide", part="grip")
 give("chant_ward", 2, "ender_dragon_scale", part="coating")
@@ -1186,7 +1171,7 @@ give("hardy", 1, "silk", part="binding")
 give("sand_runner", 1, "antlion_fur", part="lining")
 give("death_roll", 1, "thrasher_tooth", part="tip")
 give("phasing", 1, "karkinos_claw", part="tip")
-give("elder_guard", 1, "elderscale", part="coating")
+give("steadfast", 1, "elderscale", part="coating")
 give("searing", 1, "lava_crab_claw", part="tip")
 give("undead_bane", 1, "soulscale", part="coating")
 give("binding", 1, "chains")
@@ -1512,6 +1497,10 @@ RETIRED = {
     "septic_bite": "serrated",
     "thorns": "spiked",
     # step 3: near duplicates (the more-used trait's numbers stay) and the undead pair, now one two-way bane
+    # step 6: one-off traits that did the same as a shared one
+    "bandit": "plunderer", "piglich_greed": "plunderer", "myalite": "overreach", "serpent_coil": "dense",
+    "royal_guard": "dense", "elder_guard": "steadfast", "topaz_glow": "bioluminescent", "frost_gore": "crippling",
+    "insulated_fur": "yeti_hide", "angler": "lucky_catch", "gobber_glide": "kinetic_absorb",
     "mantis_strike": "ambush", "thrasher_bite": "death_roll", "crushing_claw": "phasing", "ender_scale": "chant_ward",
     "silver_bane": "undead_bane", "soul_ward": "undead_bane",
 }

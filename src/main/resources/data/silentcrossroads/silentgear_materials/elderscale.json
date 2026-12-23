@@ -57,8 +57,8 @@
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:elder_guard"
+          "level": 1,
+          "trait": "silentcrossroads:steadfast"
         }
       ]
     }

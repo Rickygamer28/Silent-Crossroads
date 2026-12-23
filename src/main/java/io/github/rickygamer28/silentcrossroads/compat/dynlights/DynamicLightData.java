@@ -86,6 +86,5 @@ final class DynamicLightData {
     static final Map<String, Integer> GLOW_TRAITS = Map.ofEntries(
             Map.entry("silentcrossroads:bioluminescent", 6),
             Map.entry("silentcrossroads:fluorescent", 6),
-            Map.entry("silentcrossroads:starlit", 5),
-            Map.entry("silentcrossroads:topaz_glow", 5));
+            Map.entry("silentcrossroads:starlit", 5));
 }
