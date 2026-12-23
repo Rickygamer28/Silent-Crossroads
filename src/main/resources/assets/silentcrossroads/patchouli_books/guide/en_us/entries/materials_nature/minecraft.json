@@ -33,14 +33,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ender_pearl",
       "title": "Ender Pearl",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Setting.$(br)$(metal)$(l)Traits:$() Brittle I, Moonwalker II, Void Ward I (head); Mana Regen II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Setting.$(br)$(metal)$(l)Traits:$() Brittle I, Moonwalker II, Void Ward I (head); Shade II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ender_pearl"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/heart_of_the_sea",
       "title": "Heart of the Sea",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim III, Mana Regen III, Conduit III (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): found in chests in the Overworld.",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim III, Tidal III, Conduit III (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): found in chests in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_heart_of_the_sea"
     },
     {
@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/nether_star",
       "title": "Nether Star",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Withering III, Mighty II (tip); Spell Damage III, Cure Wither I, Starborn III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Withering III, Mighty II (tip); Harbinger's Bane III, Cure Wither I, Starborn III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_nether_star"
     },
     {

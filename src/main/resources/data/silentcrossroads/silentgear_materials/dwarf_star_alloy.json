@@ -163,6 +163,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:collapsing_star"
         }
       ]
     }

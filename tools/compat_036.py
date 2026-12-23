@@ -19,7 +19,7 @@ P = {
     "fused_bone": ("Fused Bone", 0xFFAAA38B, ["organic", "intermediate"], [f"{BIC}:fused_bone"], "M",
                    {"rod": ["hard", "flexible"]}),
     "lifestealer_bone": ("Lifestealer Bone", 0xFF3A4046, ["organic", "advanced"], [f"{BIC}:lifestealer_bone"], "L",
-                         {"rod": ["sc:vampiric", "flexible"]}),
+                         {"rod": ["sc:soul_leech", "flexible"]}),
     "spider_mandible": ("Spider Mandible", 0xFF3A4246, ["organic", "intermediate"], [f"{BIC}:spider_mandible"], "M",
                         {"tip": ["venom", "sc:venomous"]}),
     "nightmare_claw": ("Nightmare Claw", 0xFF3A2E48, ["organic", "advanced"], [f"{BIC}:nightmare_claw"], "L",

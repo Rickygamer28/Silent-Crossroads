@@ -236,7 +236,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/void_worm",
       "title": "Void Worm",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle, Coating.$(br)$(metal)$(l)Traits:$() Void Ward I, Adamant III, Spell Damage II (coating); Hard III (handle).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (void_worm).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Handle, Coating.$(br)$(metal)$(l)Traits:$() Void Ward I, Adamant III, End Ward II (coating); Hard III (handle).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (void_worm).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_void_worm"
     },
     {

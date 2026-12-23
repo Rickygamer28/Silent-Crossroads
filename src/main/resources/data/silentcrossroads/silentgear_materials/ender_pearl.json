@@ -64,7 +64,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:mana_regen"
+          "trait": "silentcrossroads:shade"
         }
       ]
     }

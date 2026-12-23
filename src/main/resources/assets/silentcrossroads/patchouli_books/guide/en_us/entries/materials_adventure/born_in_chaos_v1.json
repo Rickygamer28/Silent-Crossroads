@@ -96,7 +96,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lifestealer_bone",
       "title": "Lifestealer Bone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Vampiric III, Flexible III (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (lifestealer).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Soul Leech III, Flexible III (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (lifestealer).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lifestealer_bone"
     },
     {
