@@ -74,10 +74,11 @@ public class ModHookEffect extends TraitEffect {
     private static final String DISCHARGE_HITS = "silentcrossroads_discharge_hits";
     private static final int DISCHARGE_EVERY = 8;
 
-    /** Area effects skip players and the attacker's own pets. */
+    /** Whether an area effect may hit this mob: never players, anyone's pets, villagers and other NPCs, or armor stands. */
     private static boolean spareable(LivingEntity near, Player player) {
-        if (near instanceof Player) return false;
-        return !(near instanceof net.minecraft.world.entity.OwnableEntity pet && player.getUUID().equals(pet.getOwnerUUID()));
+        if (near instanceof Player || near instanceof net.minecraft.world.entity.decoration.ArmorStand) return false;
+        if (near instanceof net.minecraft.world.entity.npc.Npc) return false;
+        return !(near instanceof net.minecraft.world.entity.OwnableEntity pet && pet.getOwnerUUID() != null);
     }
     public static final String FRENZY_UNTIL = "silentcrossroads_frenzy_until";
     private static final int FRENZY_MAX = 5;
@@ -159,7 +160,8 @@ public class ModHookEffect extends TraitEffect {
             }
             case ENERGY_EFFECT -> {
                 if (second && equipped && effect.isPresent() && GearEnergy.spend(gear, energyCost(cost))) {
-                    player.addEffect(new MobEffectInstance(effect.get(), 60, lvl - 1, true, false, true));
+                    // always level I: the trait level buys more stored energy, not Speed or Jump Boost IV
+                    player.addEffect(new MobEffectInstance(effect.get(), 60, 0, true, false, true));
                 }
             }
             case AURA_REPAIR -> {

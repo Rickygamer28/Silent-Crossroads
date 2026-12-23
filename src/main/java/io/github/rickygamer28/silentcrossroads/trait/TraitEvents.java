@@ -72,8 +72,9 @@ public final class TraitEvents {
             if (f.effect().effect().isEmpty() || !GearEnergy.spend(weapon, ModHookEffect.energyCost(f.effect().cost()))) {
                 continue;
             }
+            // level II at most: with trait levels up to 4 on endgame gear, Strength or Regeneration IV per kill is too much
             player.addEffect(new MobEffectInstance(f.effect().effect().get(),
-                    Math.max(20, f.effect().interval() * 20), f.level() - 1));
+                    Math.max(20, f.effect().interval() * 20), Math.min(1, f.level() - 1)));
         }
         for (Found f : TraitScan.find(weapon, Hook.AUREAL_KILL)) {
             ModApis.ForbiddenArcanus.addAureal(player, Math.max(1, Math.round(f.value() * reward)));
@@ -323,10 +324,32 @@ public final class TraitEvents {
         if (dead instanceof Player || dead.getType().is(net.neoforged.neoforge.common.Tags.EntityTypes.BOSSES)) return;
         if (!(event.getSource().getEntity() instanceof ServerPlayer player)) return;
         float chance = TraitScan.total(TraitScan.held(player, Hook.MEAT_GRINDER)) * (float) Config.get(Config.KILL_REWARDS);
-        if (chance <= 0 || event.getDrops().isEmpty() || player.getRandom().nextFloat() >= chance) return;
-        java.util.List<ItemEntity> drops = new java.util.ArrayList<>(event.getDrops());
-        ItemEntity pick = drops.get(player.getRandom().nextInt(drops.size()));
-        event.getDrops().add(new ItemEntity(dead.level(), pick.getX(), pick.getY(), pick.getZ(), pick.getItem().copyWithCount(1)));
+        if (chance <= 0 || player.getRandom().nextFloat() >= chance) return;
+        // one more from the mob's own loot table: copying one of its drops could copy an item it had picked up
+        // (a zombie holding your sword, an allay's stack, a donkey's chest), which would duplicate it
+        java.util.List<ItemStack> loot = rollLoot(event, player);
+        if (loot.isEmpty()) return;
+        ItemStack extra = loot.get(player.getRandom().nextInt(loot.size())).copyWithCount(1);
+        event.getDrops().add(new ItemEntity(dead.level(), dead.getX(), dead.getY(), dead.getZ(), extra));
+    }
+
+    /** The dead mob's own loot table rolled again for its killer, or nothing when it has none. */
+    private static java.util.List<ItemStack> rollLoot(net.neoforged.neoforge.event.entity.living.LivingDropsEvent event,
+                                                      ServerPlayer player) {
+        LivingEntity dead = event.getEntity();
+        if (!(dead.level() instanceof ServerLevel level)) return java.util.List.of();
+        net.minecraft.world.level.storage.loot.LootTable table = level.getServer().reloadableRegistries()
+                .getLootTable(dead.getLootTable());
+        net.minecraft.world.level.storage.loot.LootParams params = new net.minecraft.world.level.storage.loot.LootParams.Builder(level)
+                .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.THIS_ENTITY, dead)
+                .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.ORIGIN, dead.position())
+                .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.DAMAGE_SOURCE, event.getSource())
+                .withOptionalParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.ATTACKING_ENTITY, event.getSource().getEntity())
+                .withOptionalParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.DIRECT_ATTACKING_ENTITY, event.getSource().getDirectEntity())
+                .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.LAST_DAMAGE_PLAYER, player)
+                .withLuck(player.getLuck())
+                .create(net.minecraft.world.level.storage.loot.parameters.LootContextParamSets.ENTITY);
+        return table.getRandomItems(params).stream().filter(s -> !s.isEmpty()).toList();
     }
 
     // ------------------------------------------------------------------ Tail Drop: escape when you drop low
@@ -379,7 +402,7 @@ public final class TraitEvents {
         }
         float bonus = TraitScan.total(TraitScan.find(stack, Hook.ARROW_DAMAGE));
         if (bonus > 0) {
-            event.setAmount(event.getAmount() * (1 + bonus));
+            event.setAmount(event.getAmount() * (1 + bonus * (float) Config.get(Config.DAMAGE_BONUS)));
         }
     }
 
@@ -392,10 +415,17 @@ public final class TraitEvents {
         if (!(event.getSource().getEntity() instanceof ServerPlayer player)) return;
         float chance = TraitScan.total(TraitScan.held(player, Hook.TROPHY_HUNTER));
         if (chance <= 0 || event.getDrops().isEmpty() || player.getRandom().nextFloat() >= chance) return;
-        java.util.List<ItemEntity> drops = new java.util.ArrayList<>(event.getDrops());
-        ItemEntity pick = drops.get(player.getRandom().nextInt(drops.size()));
-        ItemStack extra = pick.getItem().copyWithCount(1);
-        event.getDrops().add(new ItemEntity(dead.level(), pick.getX(), pick.getY(), pick.getZ(), extra));
+        // from the boss's loot table; some bosses drop their trophies from code instead, and only for those is one of
+        // its drops copied (a boss doesn't pick up items, so that can't duplicate yours)
+        java.util.List<ItemStack> loot = rollLoot(event, player);
+        ItemStack extra;
+        if (!loot.isEmpty()) {
+            extra = loot.get(player.getRandom().nextInt(loot.size())).copyWithCount(1);
+        } else {
+            java.util.List<ItemEntity> drops = new java.util.ArrayList<>(event.getDrops());
+            extra = drops.get(player.getRandom().nextInt(drops.size())).getItem().copyWithCount(1);
+        }
+        event.getDrops().add(new ItemEntity(dead.level(), dead.getX(), dead.getY(), dead.getZ(), extra));
     }
 
     @SubscribeEvent

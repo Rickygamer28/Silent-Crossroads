@@ -1296,8 +1296,8 @@ _MAGIC = negate("minecraft:witch_resistant_to", 0.05)
 _STONE = mining("minecraft:mineable/pickaxe", 0.1)
 _UNDEAD = "minecraft:undead"
 FUSION = [
-    ("spirit_steel", "soul_engine", "Soul Engine", "Kills give 4 seconds of Strength; 3% less damage taken per level",
-     [_kill("minecraft:strength", 4), reduce(0.03)]),
+    ("spirit_steel", "soul_engine", "Soul Engine", "Kills give 4 seconds of Strength; 2% less damage taken per level",
+     [_kill("minecraft:strength", 4), reduce(0.02)]),
     ("arcane_conduit", "vis_current", "Vis Current", "Every 8th hit shocks enemies around the target for 1 damage per level; hits slow",
      [hook("static_discharge", value=1), target("minecraft:slowness", 1)]),
     ("starlit_fluix", "starlit_network", "Starlit Network", "At night under the open sky: 10% more damage per level, and mobs within 6 blocks per level glow",
