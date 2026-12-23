@@ -66,17 +66,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:gaia_bane"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
@@ -87,6 +77,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:nitro"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:stormbloom"
         }
       ]
     },
@@ -129,18 +124,8 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentcrossroads:gaia_bane"
-        },
-        {
-          "conditions": [],
           "level": 4,
           "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
@@ -151,6 +136,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:nitro"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:stormbloom"
         }
       ]
     },
@@ -164,6 +154,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:dragon_strike_lightning"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:mana_mend"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -199,6 +199,21 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:mana_mend"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:magnetic"
         }
       ]
     }

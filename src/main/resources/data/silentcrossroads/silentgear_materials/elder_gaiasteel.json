@@ -60,18 +60,8 @@
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:gaia_bane"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:second_wind"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
@@ -81,7 +71,17 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:ancient"
+          "trait": "silentcrossroads:elder_growth"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:utheric"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:mana_mend"
         }
       ]
     },
@@ -119,18 +119,8 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentcrossroads:gaia_bane"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:second_wind"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
@@ -140,7 +130,17 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:ancient"
+          "trait": "silentcrossroads:elder_growth"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:utheric"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:mana_mend"
         }
       ]
     },
@@ -154,6 +154,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:forgotten_wrath"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:second_wind"
         }
       ]
     },
@@ -189,6 +194,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:gaia_bane"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:utheric"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:second_wind"
         }
       ]
     }

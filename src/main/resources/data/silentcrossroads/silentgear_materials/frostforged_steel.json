@@ -77,6 +77,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:armor_breaker"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:frost_knight"
         }
       ]
     },
@@ -119,11 +124,6 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:adamant"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:frostbite"
         },
@@ -131,6 +131,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:armor_breaker"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:frost_knight"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:ghast_bane"
         }
       ]
     },
@@ -144,6 +154,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:dragon_strike_ice"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:adamant"
         }
       ]
     },

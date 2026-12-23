@@ -30,14 +30,14 @@
       "armor/leggings": 11.0,
       "armor_durability": 154.0,
       "armor_toughness": 22.5,
-      "attack_damage": 19.5,
+      "attack_damage": 17.0,
       "attack_speed": 0.2,
       "attack_speed/axe": -0.1,
       "charging_value": 1.0,
       "draw_speed": 0.0,
       "durability": 8677.0,
       "enchantment_value": 40.0,
-      "harvest_speed": 23.0,
+      "harvest_speed": 21.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "twilightforest:incorrect_for_knightmetal_tool",
         "level_hint": "3",
@@ -52,6 +52,31 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:armor_breaker"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:knight_bastion"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:adamant"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:ghast_bane"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
         }
       ]
     },

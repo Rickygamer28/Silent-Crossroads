@@ -1,0 +1,25 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.skyleaf.desc"
+  },
+  "effects": [
+    {
+      "damage_type_tag": "minecraft:is_fall",
+      "negated_damage_scale": 0.15,
+      "type": "silentgear:negate_damage"
+    },
+    {
+      "amount": 1,
+      "condition": {
+        "kind": "open_sky"
+      },
+      "interval_ticks": 300,
+      "type": "silentcrossroads:conditional_repair"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.skyleaf"
+  }
+}

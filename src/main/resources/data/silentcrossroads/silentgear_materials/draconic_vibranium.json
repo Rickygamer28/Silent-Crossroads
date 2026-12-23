@@ -79,8 +79,18 @@
         },
         {
           "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:draconic_momentum"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flame_ward"
         }
       ]
     },
@@ -133,8 +143,18 @@
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:draconic_momentum"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flame_ward"
         }
       ]
     },
@@ -148,6 +168,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:magnetic"
         }
       ]
     },
@@ -183,6 +213,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:renew"
         }
       ]
     }

@@ -72,12 +72,12 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:sturdy"
+          "trait": "silentcrossroads:runeforged"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:magnetic"
+          "trait": "silentcrossroads:experience_mend"
         }
       ]
     },
@@ -91,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:arcane_focus"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
         }
       ]
     },
@@ -126,6 +131,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:mana_well"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
         }
       ]
     }

@@ -1,0 +1,35 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.neutronic.desc"
+  },
+  "effects": [
+    {
+      "attribute_modifiers": {
+        "armor/armor": [
+          {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "operation": "add_value",
+            "values": [
+              0.1,
+              0.2,
+              0.3
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    },
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "always"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.neutronic"
+  }
+}

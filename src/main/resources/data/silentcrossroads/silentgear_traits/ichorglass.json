@@ -1,0 +1,36 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.ichorglass.desc"
+  },
+  "effects": [
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:player.block_interaction_range",
+            "operation": "add_value",
+            "values": [
+              0.5,
+              1.0,
+              1.5
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    },
+    {
+      "condition": {
+        "kind": "always"
+      },
+      "kind": "life_steal",
+      "type": "silentcrossroads:on_hit",
+      "value_per_level": 0.02
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.ichorglass"
+  }
+}

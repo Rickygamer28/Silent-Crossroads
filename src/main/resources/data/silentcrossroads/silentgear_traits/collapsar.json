@@ -1,0 +1,36 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.collapsar.desc"
+  },
+  "effects": [
+    {
+      "condition": {
+        "kind": "always"
+      },
+      "kind": "gravity_well",
+      "type": "silentcrossroads:on_hit",
+      "value_per_level": 0.25
+    },
+    {
+      "attribute_modifiers": {
+        "armor/armor": [
+          {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "operation": "add_value",
+            "values": [
+              0.1,
+              0.2,
+              0.3
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.collapsar"
+  }
+}

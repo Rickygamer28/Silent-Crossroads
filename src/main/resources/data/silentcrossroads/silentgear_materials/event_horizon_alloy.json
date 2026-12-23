@@ -71,32 +71,17 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:adamant"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:bastion"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:sturdy"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:unyielding"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:collapsing_star"
+          "trait": "silentcrossroads:event_horizon"
         }
       ]
     },
@@ -145,21 +130,6 @@
         {
           "conditions": [],
           "level": 4,
-          "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:adamant"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:bastion"
-        },
-        {
-          "conditions": [],
-          "level": 4,
           "trait": "silentgear:sturdy"
         },
         {
@@ -170,7 +140,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:collapsing_star"
+          "trait": "silentcrossroads:event_horizon"
         }
       ]
     },
@@ -184,6 +154,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:second_wind"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:adamant"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
         }
       ]
     },
@@ -219,6 +199,21 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:adamant"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:collapsing_star"
         }
       ]
     }

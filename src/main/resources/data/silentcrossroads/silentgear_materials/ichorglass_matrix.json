@@ -70,23 +70,18 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:refractive"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:stellar"
+          "level": 2,
+          "trait": "silentcrossroads:primal_aspects"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:primal_aspects"
+          "trait": "silentcrossroads:ichorglass"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -134,23 +129,18 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:refractive"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:stellar"
+          "level": 3,
+          "trait": "silentcrossroads:primal_aspects"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:primal_aspects"
+          "trait": "silentcrossroads:ichorglass"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -164,6 +154,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:overreach"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:ichor_flow"
         }
       ]
     },
@@ -199,6 +199,26 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:ichor_flow"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:stellar"
         }
       ]
     }

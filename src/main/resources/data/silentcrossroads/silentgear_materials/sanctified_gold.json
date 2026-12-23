@@ -56,13 +56,8 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:holy"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:brilliant"
         },
         {
           "conditions": [],
@@ -78,6 +73,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:aureal_gilding"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:hallowed_aura"
         }
       ]
     },
@@ -91,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:trophy_hunter"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
         }
       ]
     },
@@ -101,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 202.0
+        "value": 192.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -126,6 +131,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brilliant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
         }
       ]
     }

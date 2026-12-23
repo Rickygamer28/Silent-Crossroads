@@ -70,23 +70,23 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:second_wind"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:ghost_ward"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:matter_charge"
         },
         {
           "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:doomforged"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:hard"
         }
       ]
     },
@@ -134,23 +134,23 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:second_wind"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:ghost_ward"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:matter_charge"
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:doomforged"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cursed"
         }
       ]
     },
@@ -164,6 +164,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:soulbound"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:forgotten_wrath"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:hard"
         }
       ]
     },
@@ -199,6 +209,26 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:withering"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:forgotten_wrath"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:utheric"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:mighty"
         }
       ]
     }

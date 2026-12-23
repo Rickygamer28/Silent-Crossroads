@@ -1,0 +1,33 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.sky_weave.desc"
+  },
+  "effects": [
+    {
+      "damage_type_tag": "minecraft:is_fall",
+      "negated_damage_scale": 0.15,
+      "type": "silentgear:negate_damage"
+    },
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.movement_speed",
+            "operation": "add_multiplied_base",
+            "values": [
+              0.03,
+              0.06,
+              0.09
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.sky_weave"
+  }
+}

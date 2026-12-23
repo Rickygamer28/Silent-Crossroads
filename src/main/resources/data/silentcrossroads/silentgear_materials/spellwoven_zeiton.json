@@ -57,22 +57,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:mana_well"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentcrossroads:spellbound"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentcrossroads:experience_mend"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:accelerate"
         },
         {
           "conditions": [],
@@ -87,7 +72,12 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:source_attuned"
+          "trait": "silentcrossroads:spellwoven_time"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -101,6 +91,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:arcane_focus"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:mana_regen"
         }
       ]
     },
@@ -115,7 +125,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.6
+        "value": 1.7
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -136,6 +146,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:mana_well"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:spell_damage"
         }
       ]
     }

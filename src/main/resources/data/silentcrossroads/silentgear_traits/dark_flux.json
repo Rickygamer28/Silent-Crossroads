@@ -1,0 +1,25 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.dark_flux.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.05,
+      "condition": {
+        "kind": "always"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "effect": "minecraft:haste",
+      "hook": "kill_effect",
+      "interval_seconds": 6,
+      "type": "silentcrossroads:mod_hook"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.dark_flux"
+  }
+}

@@ -67,22 +67,22 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:bastion"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentcrossroads:chant_ward"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:fiery_forge"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:wyrmheart"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:void_ward"
         }
       ]
     },
@@ -126,22 +126,22 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:bastion"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentcrossroads:chant_ward"
         },
         {
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:fiery_forge"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:wyrmheart"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:void_ward"
         }
       ]
     },
@@ -155,6 +155,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:heat_resistant"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:stellar"
         }
       ]
     },
@@ -204,6 +209,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:flexible"
         }
       ]
     }

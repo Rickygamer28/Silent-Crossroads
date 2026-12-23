@@ -66,27 +66,22 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:lucky_strike"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:lucky"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:imperial"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:plunderer"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:bountiful"
+        },
+        {
+          "conditions": [],
+          "level": 6,
+          "trait": "silentcrossroads:essence_harvest"
         }
       ]
     },
@@ -130,27 +125,22 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:lucky_strike"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:lucky"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:imperial"
         },
         {
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:plunderer"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:bountiful"
+        },
+        {
+          "conditions": [],
+          "level": 7,
+          "trait": "silentcrossroads:essence_harvest"
         }
       ]
     },
@@ -164,6 +154,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:replant"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:trophy_hunter"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lucky"
         }
       ]
     },
@@ -199,6 +199,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:trophy_hunter"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:imperial"
         }
       ]
     }

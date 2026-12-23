@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 6.2
+        "value": 6.3
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -55,7 +55,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:essence_harvest"
         },
         {
@@ -70,18 +70,18 @@
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:fortunate"
+          "level": 1,
+          "trait": "silentgear:brilliant"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:lucky"
+          "trait": "silentcrossroads:perfect_harvest"
         },
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:brilliant"
+          "trait": "silentcrossroads:replant"
         }
       ]
     },
@@ -114,7 +114,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentcrossroads:essence_harvest"
         },
         {
@@ -129,18 +129,18 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:fortunate"
+          "level": 1,
+          "trait": "silentgear:brilliant"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:lucky"
+          "trait": "silentcrossroads:perfect_harvest"
         },
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:brilliant"
+          "trait": "silentcrossroads:replant"
         }
       ]
     },
@@ -154,6 +154,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:essence_harvest"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:replant"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:trophy_hunter"
         }
       ]
     },
@@ -189,6 +199,21 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:trophy_hunter"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:replant"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:organic"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lucky"
         }
       ]
     }

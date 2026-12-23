@@ -66,11 +66,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentgear:accelerate"
         },
@@ -83,6 +78,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:dragonfire"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:nitroflame"
         }
       ]
     },
@@ -125,11 +125,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 4,
           "trait": "silentgear:accelerate"
         },
@@ -142,6 +137,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:dragonfire"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:nitroflame"
         }
       ]
     },
@@ -155,11 +155,27 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:nitro"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dragon_strike_fire"
         }
       ]
     },
     "silentgear:setting": {
-      "traits": []
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:magnetic"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -193,6 +209,26 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:dragonfire"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dragon_strike_fire"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:fiery"
         }
       ]
     }

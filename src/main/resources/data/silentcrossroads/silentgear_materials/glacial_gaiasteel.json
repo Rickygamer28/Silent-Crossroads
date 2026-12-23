@@ -66,22 +66,22 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:gaia_bane"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:chilled"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:snow_walker"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:frostbite"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:glacial_guard"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:mana_mend"
         }
       ]
     },
@@ -124,23 +124,23 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentcrossroads:gaia_bane"
-        },
-        {
-          "conditions": [],
           "level": 4,
           "trait": "silentgear:chilled"
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:snow_walker"
+          "level": 3,
+          "trait": "silentcrossroads:frostbite"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:frostbite"
+          "trait": "silentcrossroads:glacial_guard"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:mana_mend"
         }
       ]
     },
@@ -154,6 +154,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:dragon_strike_ice"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:second_wind"
         }
       ]
     },
@@ -189,6 +194,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:second_wind"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:chilled"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:mana_mend"
         }
       ]
     }

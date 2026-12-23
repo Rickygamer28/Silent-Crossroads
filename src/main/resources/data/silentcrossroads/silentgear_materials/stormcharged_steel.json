@@ -61,11 +61,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentcrossroads:insulated"
         },
         {
@@ -82,6 +77,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:static_charge"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:thunderhead"
         }
       ]
     },
@@ -129,11 +129,6 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:jagged"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:stormcaller"
         },
@@ -141,6 +136,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:static_charge"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:thunderhead"
         }
       ]
     },
@@ -154,6 +154,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:dragon_strike_lightning"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -189,6 +194,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:stormcaller"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
         }
       ]
     }

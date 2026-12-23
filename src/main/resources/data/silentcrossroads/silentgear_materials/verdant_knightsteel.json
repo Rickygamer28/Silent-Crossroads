@@ -56,27 +56,27 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:pixie_grace"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:adamant"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:organic"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:lucky"
+          "trait": "silentcrossroads:armor_breaker"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:armor_breaker"
+          "trait": "silentcrossroads:verdant_knight"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:ghast_bane"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:mana_mend"
         }
       ]
     },
@@ -95,6 +95,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:replant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:adamant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:mana_mend"
         }
       ]
     }

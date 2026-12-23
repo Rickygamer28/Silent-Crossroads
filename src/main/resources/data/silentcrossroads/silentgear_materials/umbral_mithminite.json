@@ -76,13 +76,13 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:hard"
+          "level": 2,
+          "trait": "silentcrossroads:primal_surge"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:primal_surge"
+          "trait": "silentcrossroads:umbral_surge"
         }
       ]
     },
@@ -135,13 +135,13 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:hard"
+          "level": 3,
+          "trait": "silentcrossroads:primal_surge"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:primal_surge"
+          "trait": "silentcrossroads:umbral_surge"
         }
       ]
     },
@@ -155,11 +155,27 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:void_edge"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:renew"
         }
       ]
     },
     "silentgear:setting": {
-      "traits": []
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:shade"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:aureal_focus"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -193,6 +209,21 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:primal_surge"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:stellar"
         }
       ]
     }

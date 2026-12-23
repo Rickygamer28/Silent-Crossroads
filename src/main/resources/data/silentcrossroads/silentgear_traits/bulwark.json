@@ -1,0 +1,33 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.bulwark.desc"
+  },
+  "effects": [
+    {
+      "dodge_chance_per_level": 0.0,
+      "reduction_per_level": 0.04,
+      "type": "silentcrossroads:damage_reduction"
+    },
+    {
+      "attribute_modifiers": {
+        "armor/armor": [
+          {
+            "attribute": "minecraft:generic.armor_toughness",
+            "operation": "add_value",
+            "values": [
+              0.5,
+              1.0,
+              1.5
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.bulwark"
+  }
+}

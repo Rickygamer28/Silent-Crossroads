@@ -52,6 +52,31 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:rooted"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:sylvan_edge"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:organic"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:zanite_edge"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     },

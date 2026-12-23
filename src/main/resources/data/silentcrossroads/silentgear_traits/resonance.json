@@ -1,0 +1,33 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.resonance.desc"
+  },
+  "effects": [
+    {
+      "hook": "static_discharge",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 2
+    },
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.attack_speed",
+            "operation": "add_multiplied_base",
+            "values": [
+              0.05,
+              0.1,
+              0.15
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.resonance"
+  }
+}

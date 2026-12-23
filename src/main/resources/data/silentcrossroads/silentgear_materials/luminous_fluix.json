@@ -44,7 +44,7 @@
         "name": "diamond"
       },
       "magic_armor": 9.0,
-      "magic_damage": 4.0,
+      "magic_damage": 3.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 3.0,
@@ -54,6 +54,31 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:me_link"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:luminous"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -67,11 +92,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.9
+        "value": 0.8
       },
       "durability": {
         "operation": "ADD",
-        "value": 204.0
+        "value": 160.0
       },
       "harvest_speed": {
         "operation": "ADD",

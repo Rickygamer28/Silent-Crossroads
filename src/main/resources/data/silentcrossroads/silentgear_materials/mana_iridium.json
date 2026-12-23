@@ -50,7 +50,7 @@
       "magic_damage": 4.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 2.7,
+      "ranged_damage": 2.6,
       "rarity": 70.0,
       "traits": [
         {
@@ -70,13 +70,18 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:brilliant"
+          "level": 2,
+          "trait": "silentcrossroads:dense"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:dense"
+          "trait": "silentcrossroads:dense_mana"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -90,6 +95,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:mana_mend"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
         }
       ]
     },
@@ -125,6 +135,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

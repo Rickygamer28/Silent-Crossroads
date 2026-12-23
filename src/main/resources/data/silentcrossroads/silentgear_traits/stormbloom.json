@@ -1,0 +1,27 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.stormbloom.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "raining"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "amount": 1,
+      "condition": {
+        "kind": "raining"
+      },
+      "interval_ticks": 300,
+      "type": "silentcrossroads:conditional_repair"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.stormbloom"
+  }
+}

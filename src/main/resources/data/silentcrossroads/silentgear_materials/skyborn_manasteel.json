@@ -30,7 +30,7 @@
       "armor/leggings": 6.0,
       "armor_durability": 39.0,
       "armor_toughness": 7.5,
-      "attack_damage": 4.0,
+      "attack_damage": 3.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
@@ -73,6 +73,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:skyborn_mana"
         }
       ]
     },
@@ -86,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:mana_mend"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:zanite_edge"
         }
       ]
     },
@@ -96,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 165.0
+        "value": 157.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -121,6 +131,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:zanite_edge"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

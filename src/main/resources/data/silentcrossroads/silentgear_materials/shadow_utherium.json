@@ -63,17 +63,22 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:jagged"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:kitty_vision"
+          "trait": "silentcrossroads:shade"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:shade"
+          "trait": "silentcrossroads:shadow_rot"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cursed"
         }
       ]
     },
@@ -87,6 +92,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:utheric"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:jagged"
         }
       ]
     },
@@ -101,21 +111,31 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:kitty_vision"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:steadfast"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:mighty"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.5
+        "value": 1.4
       },
       "durability": {
         "operation": "ADD",
-        "value": 349.0
+        "value": 342.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.1
+        "value": 2.0
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
@@ -136,6 +156,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:shade"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sharp"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:jagged"
         }
       ]
     }

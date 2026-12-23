@@ -56,18 +56,8 @@
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:sturdy"
-        },
-        {
-          "conditions": [],
           "level": 1,
           "trait": "silentgear:cursed"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:bastion"
         },
         {
           "conditions": [],
@@ -78,6 +68,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:power_core"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:soul_engine"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:weakening"
         }
       ]
     },
@@ -91,6 +91,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:soulbound"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:weakening"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
         }
       ]
     },
@@ -126,6 +136,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:weakening"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
         }
       ]
     }

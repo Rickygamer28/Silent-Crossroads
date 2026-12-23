@@ -61,17 +61,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:knockback"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentgear:hard"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
@@ -86,12 +76,12 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:kinetic"
+          "trait": "silentcrossroads:ferric_pull"
         },
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentcrossroads:ferric_pull"
+          "trait": "silentcrossroads:clockwork"
         }
       ]
     },
@@ -105,6 +95,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:wrench"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:crude"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
         }
       ]
     },
@@ -115,7 +120,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 96.0
+        "value": 100.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -140,6 +145,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:knockback"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
         }
       ]
     }

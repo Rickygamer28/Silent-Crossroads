@@ -71,13 +71,18 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:jagged"
+          "level": 2,
+          "trait": "silentcrossroads:chaotic_overload"
         },
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:chaotic_overload"
+          "trait": "silentcrossroads:chaotic_matter"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:emc_condensing"
         }
       ]
     },
@@ -125,13 +130,18 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:jagged"
+          "level": 3,
+          "trait": "silentcrossroads:chaotic_overload"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:chaotic_overload"
+          "trait": "silentcrossroads:chaotic_matter"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:emc_condensing"
         }
       ]
     },
@@ -145,6 +155,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:chaotic_overload"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:energy_core"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:mighty"
         }
       ]
     },
@@ -194,6 +214,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:energy_core"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:hard"
         }
       ]
     }

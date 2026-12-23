@@ -1,0 +1,37 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.mossbound.desc"
+  },
+  "effects": [
+    {
+      "amount": 1,
+      "condition": {
+        "block_tag": "minecraft:dirt",
+        "kind": "on_block"
+      },
+      "interval_ticks": 200,
+      "type": "silentcrossroads:conditional_repair"
+    },
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "minecraft:generic.luck",
+            "operation": "add_value",
+            "values": [
+              0.5,
+              1.0,
+              1.5
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.mossbound"
+  }
+}

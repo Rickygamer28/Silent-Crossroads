@@ -57,11 +57,6 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:fortunate"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentgear:stellar"
         },
         {
@@ -73,6 +68,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:starlight_lens"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:star_fortune"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:gold_digger"
         }
       ]
     },
@@ -86,17 +91,27 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:prosperous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:stellar"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 0.9
       },
       "durability": {
         "operation": "ADD",
-        "value": 219.0
+        "value": 215.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -121,6 +136,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:starlight_lens"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lucky"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     }

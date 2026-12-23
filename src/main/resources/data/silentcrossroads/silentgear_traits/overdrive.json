@@ -1,0 +1,18 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.overdrive.desc"
+  },
+  "effects": [
+    {
+      "amount": 4,
+      "hook": "overcharge",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.3
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.overdrive"
+  }
+}

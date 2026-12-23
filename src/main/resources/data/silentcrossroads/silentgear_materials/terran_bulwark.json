@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 11.7
+        "value": 8.9
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -61,7 +61,7 @@
       "armor/leggings": 9.0,
       "armor_durability": 117.0,
       "armor_toughness": 16.5,
-      "attack_damage": 12.0,
+      "attack_damage": 10.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
@@ -77,8 +77,40 @@
       "magic_damage": 7.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 5.0,
-      "rarity": 95.0
+      "ranged_damage": 4.5,
+      "rarity": 95.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:terran_bulwark_guard"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:mana_mend"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:gaia_bane"
+        },
+        {
+          "conditions": [],
+          "level": 5,
+          "trait": "silentgear:malleable"
+        }
+      ]
     },
     "silentgear:rod": {
       "durability": {
@@ -89,7 +121,7 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.9
+        "value": 1.8
       },
       "durability": {
         "operation": "ADD",
@@ -97,7 +129,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.4
+        "value": 2.3
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",

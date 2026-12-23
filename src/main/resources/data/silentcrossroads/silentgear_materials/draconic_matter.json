@@ -65,11 +65,6 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:energy_core"
         },
@@ -77,6 +72,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:matter_charge"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:dark_flux"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:sturdy"
         }
       ]
     },
@@ -119,11 +124,6 @@
         },
         {
           "conditions": [],
-          "level": 4,
-          "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:energy_core"
         },
@@ -131,6 +131,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:matter_charge"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dark_flux"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:sturdy"
         }
       ]
     },
@@ -144,6 +154,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:hard"
         }
       ]
     },
@@ -179,6 +194,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:mighty"
         }
       ]
     }

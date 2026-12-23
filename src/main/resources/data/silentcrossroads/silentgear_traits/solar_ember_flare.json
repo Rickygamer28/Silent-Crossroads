@@ -1,0 +1,23 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.solar_ember_flare.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "day"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "hook": "kindling",
+      "type": "silentcrossroads:mod_hook"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.solar_ember_flare"
+  }
+}

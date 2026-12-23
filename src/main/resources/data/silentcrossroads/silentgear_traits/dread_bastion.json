@@ -1,0 +1,48 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.dread_bastion.desc"
+  },
+  "effects": [
+    {
+      "dodge_chance_per_level": 0.0,
+      "reduction_per_level": 0.04,
+      "type": "silentcrossroads:damage_reduction"
+    },
+    {
+      "effects_by_level": {
+        "silentgear:all": {
+          "1": [
+            {
+              "amplifier": 0,
+              "duration": 40,
+              "id": "minecraft:weakness",
+              "show_icon": true
+            }
+          ],
+          "2": [
+            {
+              "amplifier": 0,
+              "duration": 80,
+              "id": "minecraft:weakness",
+              "show_icon": true
+            }
+          ],
+          "3": [
+            {
+              "amplifier": 0,
+              "duration": 120,
+              "id": "minecraft:weakness",
+              "show_icon": true
+            }
+          ]
+        }
+      },
+      "type": "silentgear:target_effect"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.dread_bastion"
+  }
+}

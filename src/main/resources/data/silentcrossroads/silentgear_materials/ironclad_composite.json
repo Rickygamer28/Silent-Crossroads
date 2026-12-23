@@ -46,28 +46,13 @@
       "magic_damage": 12.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 7.4,
+      "ranged_damage": 7.9,
       "rarity": 45.0,
       "traits": [
         {
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:bonded"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:sturdy"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:magnetic"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:bastion"
         },
         {
           "conditions": [],
@@ -83,6 +68,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:rs_link"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:ironclad"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:heavy"
         }
       ]
     },
@@ -96,21 +91,31 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:bonded"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.2
+        "value": 2.8
       },
       "durability": {
         "operation": "ADD",
-        "value": 589.0
+        "value": 762.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.6
+        "value": 2.7
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -131,6 +136,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     }

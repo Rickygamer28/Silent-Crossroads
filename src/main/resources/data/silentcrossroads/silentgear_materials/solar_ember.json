@@ -52,27 +52,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:fiery"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:heat_resistant"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:brilliant"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:magmatic"
         },
         {
           "conditions": [],
@@ -88,6 +68,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:blazing_charge"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:solar_ember_flare"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -101,6 +91,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:blazing_charge"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:fiery"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:heat_resistant"
         }
       ]
     },
@@ -111,7 +116,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 183.0
+        "value": 187.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -136,6 +141,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:fiery"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:heat_resistant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brilliant"
         }
       ]
     }

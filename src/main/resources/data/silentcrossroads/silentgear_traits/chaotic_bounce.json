@@ -1,0 +1,26 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.chaotic_bounce.desc"
+  },
+  "effects": [
+    {
+      "hook": "primal_aspects",
+      "ids": [
+        "minecraft:levitation",
+        "minecraft:nausea",
+        "minecraft:slowness"
+      ],
+      "type": "silentcrossroads:mod_hook"
+    },
+    {
+      "damage_type_tag": "minecraft:is_fall",
+      "negated_damage_scale": 0.2,
+      "type": "silentgear:negate_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.chaotic_bounce"
+  }
+}

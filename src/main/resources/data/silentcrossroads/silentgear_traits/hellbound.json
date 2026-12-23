@@ -1,0 +1,22 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.hellbound.desc"
+  },
+  "effects": [
+    {
+      "damage_type_tag": "minecraft:is_fire",
+      "negated_damage_scale": 0.1,
+      "type": "silentgear:negate_damage"
+    },
+    {
+      "damage_type_tag": "minecraft:is_explosion",
+      "negated_damage_scale": 0.05,
+      "type": "silentgear:negate_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.hellbound"
+  }
+}

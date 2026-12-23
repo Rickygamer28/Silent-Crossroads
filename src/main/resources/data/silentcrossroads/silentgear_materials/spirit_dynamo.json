@@ -73,6 +73,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:spirited"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:spirit_dynamo_rush"
         }
       ]
     },
@@ -86,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:energite_cell"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -121,6 +131,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:spirited"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
         }
       ]
     }

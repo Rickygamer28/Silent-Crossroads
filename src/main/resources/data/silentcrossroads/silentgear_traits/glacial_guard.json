@@ -1,0 +1,22 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.glacial_guard.desc"
+  },
+  "effects": [
+    {
+      "damage_type_tag": "minecraft:is_freezing",
+      "negated_damage_scale": 0.34,
+      "type": "silentgear:negate_damage"
+    },
+    {
+      "dodge_chance_per_level": 0.0,
+      "reduction_per_level": 0.04,
+      "type": "silentcrossroads:damage_reduction"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.glacial_guard"
+  }
+}

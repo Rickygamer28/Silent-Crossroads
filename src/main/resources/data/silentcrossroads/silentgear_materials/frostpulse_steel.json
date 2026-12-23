@@ -62,17 +62,22 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:snow_walker"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:pulse"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:frostpulse"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:frostproof"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:deep_freeze"
         }
       ]
     },
@@ -86,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:crippling"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -96,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 209.0
+        "value": 194.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -121,6 +131,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:pulse"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:chilled"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     }

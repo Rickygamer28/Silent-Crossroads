@@ -70,11 +70,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:eclipse"
         },
@@ -82,6 +77,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:starlit"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:eclipse_star"
         }
       ]
     },
@@ -129,11 +129,6 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:void_ward"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:eclipse"
         },
@@ -141,6 +136,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:starlit"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:eclipse_star"
         }
       ]
     },
@@ -154,6 +154,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:renew"
         }
       ]
     },
@@ -189,6 +194,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:renew"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

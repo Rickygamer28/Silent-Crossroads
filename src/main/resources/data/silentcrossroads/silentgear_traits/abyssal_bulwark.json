@@ -1,0 +1,33 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.abyssal_bulwark.desc"
+  },
+  "effects": [
+    {
+      "damage_type_tag": "minecraft:is_explosion",
+      "negated_damage_scale": 0.1,
+      "type": "silentgear:negate_damage"
+    },
+    {
+      "attribute_modifiers": {
+        "armor/armor": [
+          {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "operation": "add_value",
+            "values": [
+              0.1,
+              0.2,
+              0.3
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.abyssal_bulwark"
+  }
+}

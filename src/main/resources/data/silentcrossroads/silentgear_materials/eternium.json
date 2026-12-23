@@ -66,17 +66,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:overreach"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:crushing"
         },
         {
           "conditions": [],
@@ -85,8 +75,18 @@
         },
         {
           "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:eternal"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:replant"
         }
       ]
     },
@@ -129,18 +129,8 @@
         },
         {
           "conditions": [],
-          "level": 3,
-          "trait": "silentcrossroads:overreach"
-        },
-        {
-          "conditions": [],
           "level": 4,
           "trait": "silentgear:mighty"
-        },
-        {
-          "conditions": [],
-          "level": 4,
-          "trait": "silentgear:crushing"
         },
         {
           "conditions": [],
@@ -149,8 +139,18 @@
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:eternal"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:replant"
         }
       ]
     },
@@ -164,6 +164,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:infinity_edge"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:replant"
         }
       ]
     },
@@ -199,6 +209,26 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:collapsing_star"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:mighty"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:replant"
         }
       ]
     }

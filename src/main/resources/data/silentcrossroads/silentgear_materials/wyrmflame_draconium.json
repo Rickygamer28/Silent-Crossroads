@@ -66,16 +66,6 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:fiery"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentcrossroads:energy_core"
         },
         {
@@ -87,6 +77,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:fiery_forge"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:wyrmflame"
         }
       ]
     },
@@ -134,23 +129,18 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:energy_core"
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:magmatic"
+          "level": 3,
+          "trait": "silentcrossroads:fiery_forge"
         },
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:fiery_forge"
+          "trait": "silentcrossroads:wyrmflame"
         }
       ]
     },
@@ -164,6 +154,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:pyromancy"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:fiery"
         }
       ]
     },
@@ -199,6 +199,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:fiery"
         }
       ]
     }

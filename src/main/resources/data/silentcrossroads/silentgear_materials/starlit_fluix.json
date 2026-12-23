@@ -73,6 +73,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:me_link"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:starlit_network"
         }
       ]
     },
@@ -86,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     },
@@ -121,6 +131,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

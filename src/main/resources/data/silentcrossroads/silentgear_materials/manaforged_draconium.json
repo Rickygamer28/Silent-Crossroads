@@ -66,11 +66,6 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:hard"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:lustrous"
         },
         {
@@ -82,6 +77,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:energy_core"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:mana_shell"
         }
       ]
     },
@@ -125,11 +125,6 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:hard"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentgear:lustrous"
         },
         {
@@ -141,6 +136,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:energy_core"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:mana_shell"
         }
       ]
     },
@@ -154,6 +154,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:mana_mend"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:magnetic"
         }
       ]
     },
@@ -189,6 +194,16 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:hard"
         }
       ]
     }

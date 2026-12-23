@@ -63,27 +63,22 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:light"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:moonwalker"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:flutter"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentcrossroads:sky_walker"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:spirited"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:zephyr"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -97,6 +92,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:gravitite_pulse"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -106,6 +111,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:moonwalker"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:spirited"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:swiftness"
         }
       ]
     },
@@ -141,6 +156,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     }

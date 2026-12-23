@@ -1,0 +1,26 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.elven_guard.desc"
+  },
+  "effects": [
+    {
+      "dodge_chance_per_level": 0.02,
+      "reduction_per_level": 0.0,
+      "type": "silentcrossroads:damage_reduction"
+    },
+    {
+      "amplifier": 0,
+      "condition": {
+        "kind": "low_health"
+      },
+      "effect": "minecraft:regeneration",
+      "scale_amplifier": false,
+      "type": "silentcrossroads:conditional_wielder_effect"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.elven_guard"
+  }
+}

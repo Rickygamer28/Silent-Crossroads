@@ -74,18 +74,23 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:soul_forged"
         },
         {
           "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:overdrive"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brilliant"
         }
       ]
     },
@@ -133,18 +138,23 @@
         },
         {
           "conditions": [],
-          "level": 1,
-          "trait": "silentgear:flame_ward"
-        },
-        {
-          "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:soul_forged"
         },
         {
           "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:overdrive"
+        },
+        {
+          "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:unbreakable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brilliant"
         }
       ]
     },
@@ -158,6 +168,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:flux_capacitor"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
         }
       ]
     },
@@ -193,6 +208,16 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
         }
       ]
     }

@@ -63,16 +63,6 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:malleable"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:lustrous"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:conductive"
         },
         {
@@ -84,6 +74,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:time_warp"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:pulse_clock"
         }
       ]
     },
@@ -97,11 +92,42 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:conductive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
     "silentgear:setting": {
-      "traits": []
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:sky_walker"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:bounding"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:frenzy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:swiftness"
+        }
+      ]
     },
     "silentgear:tip": {
       "attack_damage": {
@@ -110,7 +136,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 479.0
+        "value": 472.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -135,6 +161,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     }

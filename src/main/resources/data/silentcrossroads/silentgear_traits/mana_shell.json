@@ -1,0 +1,25 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.mana_shell.desc"
+  },
+  "effects": [
+    {
+      "hook": "ward_shell",
+      "interval_seconds": 10,
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 2
+    },
+    {
+      "bonus_per_level": 0.05,
+      "condition": {
+        "kind": "always"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.mana_shell"
+  }
+}

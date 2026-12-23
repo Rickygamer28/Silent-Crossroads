@@ -1,0 +1,25 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.wraithbind.desc"
+  },
+  "effects": [
+    {
+      "effect": "minecraft:invisibility",
+      "hook": "kill_effect",
+      "interval_seconds": 4,
+      "type": "silentcrossroads:mod_hook"
+    },
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "dark"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.wraithbind"
+  }
+}

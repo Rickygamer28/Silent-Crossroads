@@ -1,0 +1,23 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.soul_engine.desc"
+  },
+  "effects": [
+    {
+      "effect": "minecraft:strength",
+      "hook": "kill_effect",
+      "interval_seconds": 4,
+      "type": "silentcrossroads:mod_hook"
+    },
+    {
+      "dodge_chance_per_level": 0.0,
+      "reduction_per_level": 0.03,
+      "type": "silentcrossroads:damage_reduction"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.soul_engine"
+  }
+}

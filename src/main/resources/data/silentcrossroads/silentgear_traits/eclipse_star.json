@@ -1,0 +1,28 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.eclipse_star.desc"
+  },
+  "effects": [
+    {
+      "bonus_per_level": 0.1,
+      "condition": {
+        "kind": "night"
+      },
+      "type": "silentcrossroads:conditional_damage"
+    },
+    {
+      "amplifier": 0,
+      "condition": {
+        "kind": "open_sky_night"
+      },
+      "effect": "minecraft:night_vision",
+      "scale_amplifier": false,
+      "type": "silentcrossroads:conditional_wielder_effect"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.eclipse_star"
+  }
+}

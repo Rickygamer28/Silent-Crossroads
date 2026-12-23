@@ -66,17 +66,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentgear:accelerate"
-        },
-        {
-          "conditions": [],
-          "level": 2,
           "trait": "silentgear:hard"
-        },
-        {
-          "conditions": [],
-          "level": 2,
-          "trait": "silentgear:sturdy"
         },
         {
           "conditions": [],
@@ -87,6 +77,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:temporal_guard"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:quantum_shift"
         }
       ]
     },
@@ -100,6 +95,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:energite_cell"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
         }
       ]
     },
@@ -135,6 +140,21 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
         }
       ]
     }

@@ -30,13 +30,13 @@
       "armor/leggings": 8.0,
       "armor_durability": 155.0,
       "armor_toughness": 24.0,
-      "attack_damage": 21.0,
+      "attack_damage": 23.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
       "durability": 8731.0,
       "enchantment_value": 14.0,
-      "harvest_speed": 21.5,
+      "harvest_speed": 29.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
@@ -57,32 +57,7 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:hard"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:sturdy"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:bastion"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:forged"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:polished"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentcrossroads:static_discharge"
         },
         {
           "conditions": [],
@@ -93,6 +68,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:budding_growth"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:bulwark"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:heavy"
         }
       ]
     },
@@ -106,21 +91,36 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:bonded"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     },
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 2.2
+        "value": 3.6
       },
       "durability": {
         "operation": "ADD",
-        "value": 611.0
+        "value": 960.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.6
+        "value": 3.0
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
@@ -141,6 +141,26 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
         }
       ]
     }

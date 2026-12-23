@@ -1,0 +1,26 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.wyrmheart.desc"
+  },
+  "effects": [
+    {
+      "damage_type_tag": "minecraft:witch_resistant_to",
+      "negated_damage_scale": 0.05,
+      "type": "silentgear:negate_damage"
+    },
+    {
+      "amplifier": 0,
+      "condition": {
+        "kind": "in_nether"
+      },
+      "effect": "minecraft:fire_resistance",
+      "scale_amplifier": false,
+      "type": "silentcrossroads:conditional_wielder_effect"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.wyrmheart"
+  }
+}

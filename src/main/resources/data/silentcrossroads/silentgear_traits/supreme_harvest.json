@@ -1,0 +1,26 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.supreme_harvest.desc"
+  },
+  "effects": [
+    {
+      "hook": "bountiful",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.1
+    },
+    {
+      "amplifier": 0,
+      "condition": {
+        "kind": "in_nether"
+      },
+      "effect": "minecraft:fire_resistance",
+      "scale_amplifier": false,
+      "type": "silentcrossroads:conditional_wielder_effect"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.supreme_harvest"
+  }
+}

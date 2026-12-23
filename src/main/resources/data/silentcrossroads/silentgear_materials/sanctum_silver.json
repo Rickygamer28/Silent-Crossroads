@@ -57,16 +57,6 @@
         {
           "conditions": [],
           "level": 1,
-          "trait": "silentgear:lustrous"
-        },
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:renew"
-        },
-        {
-          "conditions": [],
-          "level": 1,
           "trait": "silentcrossroads:undead_bane"
         },
         {
@@ -83,6 +73,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:vis_attuned"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:sanctum"
         }
       ]
     },
@@ -96,6 +91,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:holy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:lustrous"
         }
       ]
     },
@@ -106,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 248.0
+        "value": 250.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -131,6 +131,16 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brilliant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
         }
       ]
     }

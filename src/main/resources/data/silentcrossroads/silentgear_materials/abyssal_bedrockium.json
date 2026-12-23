@@ -70,18 +70,18 @@
         },
         {
           "conditions": [],
-          "level": 2,
-          "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:unyielding"
         },
         {
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:ancient_guard"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:abyssal_bulwark"
         }
       ]
     },
@@ -130,22 +130,17 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentgear:bastion"
-        },
-        {
-          "conditions": [],
-          "level": 3,
-          "trait": "silentgear:crushing"
-        },
-        {
-          "conditions": [],
-          "level": 3,
           "trait": "silentcrossroads:unyielding"
         },
         {
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:ancient_guard"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:abyssal_bulwark"
         }
       ]
     },
@@ -159,6 +154,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:adamant"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:ancient"
         }
       ]
     },
@@ -194,6 +194,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:ancient"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
         }
       ]
     }

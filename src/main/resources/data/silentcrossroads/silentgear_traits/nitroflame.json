@@ -1,0 +1,22 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.nitroflame.desc"
+  },
+  "effects": [
+    {
+      "effect": "minecraft:speed",
+      "hook": "kill_effect",
+      "interval_seconds": 8,
+      "type": "silentcrossroads:mod_hook"
+    },
+    {
+      "hook": "kindling",
+      "type": "silentcrossroads:mod_hook"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.nitroflame"
+  }
+}

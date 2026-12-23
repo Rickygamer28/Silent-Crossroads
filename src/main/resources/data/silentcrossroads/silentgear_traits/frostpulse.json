@@ -1,0 +1,21 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.frostpulse.desc"
+  },
+  "effects": [
+    {
+      "hook": "deep_freeze",
+      "type": "silentcrossroads:mod_hook"
+    },
+    {
+      "hook": "static_discharge",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 1
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.frostpulse"
+  }
+}
