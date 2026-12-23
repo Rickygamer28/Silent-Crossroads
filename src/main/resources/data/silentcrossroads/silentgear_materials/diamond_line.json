@@ -44,7 +44,14 @@
       "draw_speed": {
         "operation": "MULTIPLY_BASE",
         "value": 0.25
-      }
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:reel_in"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

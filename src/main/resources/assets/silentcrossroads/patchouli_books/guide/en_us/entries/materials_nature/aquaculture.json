@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/diamond_hook",
       "title": "Diamond Hook",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Lustrous II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Iron Hook.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Lustrous II, Catch of the Day II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Iron Hook.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_diamond_hook"
     },
     {
@@ -33,28 +33,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/glowstone_hook",
       "title": "Glowstone Hook",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Refractive I (tip).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Refractive I, Catch of the Day I (tip).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_glowstone_hook"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/gold_hook",
       "title": "Gold Hook",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Brilliant I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Iron Hook.",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Brilliant I, Catch of the Day I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Iron Hook.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_gold_hook"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/heavy_hook",
       "title": "Heavy Hook",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Heavy I (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Iron Hook.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Heavy I, Catch of the Day II (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Iron Hook.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_heavy_hook"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/iron_hook",
       "title": "Iron Hook",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Catch of the Day I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_iron_hook"
     },
     {
@@ -68,28 +68,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/nether_star_hook",
       "title": "Nether Star Hook",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged III, Mighty III (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): made from Diamond Hook and Nether Star.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged III, Mighty III, Catch of the Day III (tip).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): made from Diamond Hook and Nether Star.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_nether_star_hook"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/obsidian_hook",
       "title": "Obsidian Hook",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Sturdy II (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Sturdy II, Catch of the Day II (tip).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_obsidian_hook"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/quartz_hook",
       "title": "Quartz Hook",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Sharp I (tip).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Sharp I, Catch of the Day I (tip).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_quartz_hook"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/redstone_hook",
       "title": "Redstone Hook",
-      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Accelerate I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Iron Hook.",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged I, Accelerate I, Catch of the Day I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Iron Hook.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_redstone_hook"
     }
   ],

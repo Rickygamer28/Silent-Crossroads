@@ -12,42 +12,42 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/copper_line",
       "title": "Copper Line",
-      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Malleable I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Fishing Line.",
+      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Malleable I (binding); Reel In I (bowstring).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Fishing Line.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_copper_line"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/diamond_line",
       "title": "Diamond Line",
-      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Lustrous II (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Fishing Line.",
+      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Lustrous II (binding); Reel In II (bowstring).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Fishing Line.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_diamond_line"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/fish_bone",
       "title": "Fish Bone",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Aquatic I (handle).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible I, Aquatic I, Reel In I (handle).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_fish_bone"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/fishing_line",
       "title": "Fishing Line",
-      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I (binding); Reel In I (bowstring).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_fishing_line"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/golden_line",
       "title": "Golden Line",
-      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Brilliant I (binding).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Fishing Line.",
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Brilliant I (binding); Reel In II (bowstring).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Fishing Line.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_golden_line"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/iron_line",
       "title": "Iron Line",
-      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Sturdy I (binding).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Fishing Line.",
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Sturdy I (binding); Reel In I (bowstring).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Fishing Line.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_iron_line"
     },
     {

@@ -68,6 +68,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:catch_of_the_day"
         }
       ]
     },
@@ -116,6 +121,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:catch_of_the_day"
         }
       ]
     }

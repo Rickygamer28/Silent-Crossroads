@@ -149,6 +149,54 @@ public final class TraitEvents {
         }
     }
 
+    // ------------------------------------------------------------------ Catch of the Day: a fishing catch from kills in water
+
+    @SubscribeEvent
+    public static void onCatchDrops(net.neoforged.neoforge.event.entity.living.LivingDropsEvent event) {
+        LivingEntity dead = event.getEntity();
+        if (dead instanceof Player || !dead.isInWaterOrBubble()) return;
+        if (!(event.getSource().getEntity() instanceof ServerPlayer player)) return;
+        float chance = TraitScan.total(TraitScan.held(player, Hook.CATCH)) * (float) Config.get(Config.KILL_REWARDS);
+        if (chance <= 0 || player.getRandom().nextFloat() >= chance) return;
+        ServerLevel level = player.serverLevel();
+        net.minecraft.world.level.storage.loot.LootTable table = level.getServer().reloadableRegistries()
+                .getLootTable(net.minecraft.world.level.storage.loot.BuiltInLootTables.FISHING);
+        net.minecraft.world.level.storage.loot.LootParams params = new net.minecraft.world.level.storage.loot.LootParams.Builder(level)
+                .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.ORIGIN, dead.position())
+                .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.TOOL, player.getMainHandItem())
+                .withLuck(player.getLuck())
+                .create(net.minecraft.world.level.storage.loot.parameters.LootContextParamSets.FISHING);
+        for (ItemStack stack : table.getRandomItems(params)) {
+            event.getDrops().add(new ItemEntity(level, dead.getX(), dead.getY(), dead.getZ(), stack));
+        }
+    }
+
+    // ------------------------------------------------------------------ Reel In: fishing can land one more
+
+    @SubscribeEvent
+    public static void onReelIn(net.neoforged.neoforge.event.entity.player.ItemFishedEvent event) {
+        if (!(event.getEntity() instanceof ServerPlayer player)) return;
+        float chance = TraitScan.total(TraitScan.find(player.getMainHandItem(), Hook.REEL))
+                + TraitScan.total(TraitScan.find(player.getOffhandItem(), Hook.REEL));
+        chance *= (float) Config.get(Config.KILL_REWARDS);
+        if (chance <= 0 || player.getRandom().nextFloat() >= chance) return;
+        java.util.List<ItemStack> caught = event.getDrops().stream().filter(s -> !s.isEmpty()).toList();
+        if (caught.isEmpty()) return;
+        ItemStack extra = caught.get(player.getRandom().nextInt(caught.size())).copyWithCount(1);
+        if (!player.getInventory().add(extra)) player.drop(extra, false);
+    }
+
+    // ------------------------------------------------------------------ Hive Friend: bees leave you alone
+
+    @SubscribeEvent
+    public static void onBeeTarget(net.neoforged.neoforge.event.entity.living.LivingChangeTargetEvent event) {
+        if (!(event.getEntity() instanceof net.minecraft.world.entity.animal.Bee bee)) return;
+        if (!(event.getNewAboutToBeSetTarget() instanceof Player player) || player.level().isClientSide) return;
+        if (TraitScan.equipped(player, Hook.HIVE_FRIEND).isEmpty()) return;
+        event.setCanceled(true);
+        bee.stopBeingAngry();
+    }
+
     // ------------------------------------------------------------------ Trophy Hunter: extra boss drops
 
     @SubscribeEvent

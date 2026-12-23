@@ -90,7 +90,7 @@ public final class Config {
     }
 
     public static final ModConfigSpec.DoubleValue KILL_REWARDS = BUILDER
-            .comment("Multiplies kill and harvest rewards: Aureal, EMC, souls, blood, XP bonus, and the chances for soul vials, soul shards and extra essence.")
+            .comment("Multiplies kill and harvest rewards: Aureal, EMC, souls, blood, XP bonus, and the chances for soul vials, soul shards, extra essence, Catch of the Day and Reel In.")
             .defineInRange("reward_multiplier", 1.0, 0.0, 100.0);
 
     static {

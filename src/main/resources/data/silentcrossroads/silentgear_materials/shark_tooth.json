@@ -45,6 +45,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:frenzy"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:feeding_frenzy"
         }
       ]
     }

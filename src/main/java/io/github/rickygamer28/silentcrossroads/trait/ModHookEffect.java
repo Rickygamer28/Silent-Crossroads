@@ -68,6 +68,11 @@ public class ModHookEffect extends TraitEffect {
     private static final String STRIKE_KEY = "silentcrossroads_dragon_strike";
     private static final String INFLICT_TYPE = "silentcrossroads_inflictor_type";
     public static final String GRIEVOUS_KEY = "silentcrossroads_grievous_until";
+    /** Feeding Frenzy: hits on this target so far, and the game time the streak lapses. */
+    public static final String FRENZY_STACKS = "silentcrossroads_frenzy_stacks";
+    public static final String FRENZY_UNTIL = "silentcrossroads_frenzy_until";
+    private static final int FRENZY_MAX = 5;
+    private static final int FRENZY_WINDOW_TICKS = 60;
     private static final String INFLICT_TIME = "silentcrossroads_inflictor_time";
     public static final String BOND_KEY = "silentcrossroads_bond";
     /** Uses per bond step, and the bonus each step gives. */
@@ -283,6 +288,15 @@ public class ModHookEffect extends TraitEffect {
             case GRIEVOUS -> {
                 target.getPersistentData().putLong(GRIEVOUS_KEY, player.level().getGameTime() + interval * 20L * lvl);
                 yield baseValue;
+            }
+            case FEEDING_FRENZY -> {
+                // each hit on the same target within 3 seconds of the last adds a step, up to 5; the first hit adds none
+                CompoundTag data = target.getPersistentData();
+                long now = player.level().getGameTime();
+                int stacks = data.getLong(FRENZY_UNTIL) >= now ? Math.min(FRENZY_MAX, data.getInt(FRENZY_STACKS) + 1) : 1;
+                data.putInt(FRENZY_STACKS, stacks);
+                data.putLong(FRENZY_UNTIL, now + FRENZY_WINDOW_TICKS);
+                yield baseValue * (1f + value * lvl * (stacks - 1) * damageBonus());
             }
             case BLOOD_PRICE -> {
                 if (player.getFoodData().getFoodLevel() <= 6) yield baseValue;
@@ -517,7 +531,11 @@ public class ModHookEffect extends TraitEffect {
         INFLICTOR,
         // generic versions of mod traits: freeze, absorption shell, XP repair, crits, no-heal, pets, hunger for damage,
         // extra crop drops, teleport home
-        DEEP_FREEZE, WARD_SHELL, XP_MEND, LUCKY_STRIKE, GRIEVOUS, BEASTMASTER, BLOOD_PRICE, BOUNTIFUL, RECALL;
+        DEEP_FREEZE, WARD_SHELL, XP_MEND, LUCKY_STRIKE, GRIEVOUS, BEASTMASTER, BLOOD_PRICE, BOUNTIFUL, RECALL,
+        // signature mechanics of mods that had none (trait rework step 4): Aquaculture kills in water can drop a
+        // fishing catch, Tide fishing can land one more, Hybrid Aquatic hits on one target build up damage,
+        // Bumblezone bees leave you alone (TraitEvents, except FEEDING_FRENZY here)
+        CATCH, REEL, FEEDING_FRENZY, HIVE_FRIEND;
 
         public static final Codec<Hook> CODEC = StringRepresentable.fromEnum(Hook::values);
 

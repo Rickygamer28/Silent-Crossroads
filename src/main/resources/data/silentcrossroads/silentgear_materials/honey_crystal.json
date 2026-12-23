@@ -49,6 +49,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:hive_ambassador"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:hive_friend"
         }
       ]
     }

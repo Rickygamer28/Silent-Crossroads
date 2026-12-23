@@ -40,6 +40,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:sticky_honey"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:hive_friend"
         }
       ]
     }

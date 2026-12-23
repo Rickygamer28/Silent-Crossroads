@@ -40,6 +40,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:catch_of_the_day"
         }
       ]
     }

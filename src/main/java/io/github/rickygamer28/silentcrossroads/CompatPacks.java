@@ -17,9 +17,10 @@ import java.util.List;
  * materials for items Silent Crossroads already makes a material from, so each item has one material.
  */
 public final class CompatPacks {
-    private static final List<String> MODS = List.of("alexsmobs", "apothic_attributes", "ars_nouveau", "cataclysm",
-            "dragons_sgear_compat", "iceandfire", "irons_spellbooks", "malum", "occultism", "pastel", "productivemetalworks", "thaumaturge",
-            "the_bumblezone", "thealestsilentaddons", "twilightforest");
+    private static final List<String> MODS = List.of("alexsmobs", "apothic_attributes", "aquaculture", "ars_nouveau",
+            "cataclysm", "dragons_sgear_compat", "hybrid_aquatic", "iceandfire", "irons_spellbooks", "malum", "occultism",
+            "pastel", "productivemetalworks", "thaumaturge", "the_bumblezone", "thealestsilentaddons", "tide",
+            "twilightforest");
 
     private CompatPacks() {}
 
