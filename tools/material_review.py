@@ -10,6 +10,7 @@ Problems it looks for, all on one part of one material:
   - wasted: durability or repair traits on a part that also has Unbreakable, which never loses durability
   - clashing: Heavy (slower) next to a trait that makes you faster, or Light next to Heavy
   - useless: a trait on a fletching that isn't an arrow trait (Silent Gear arrows run no other trait effects)
+  - borrowed: a trait that only loads with another mod, so without it the material quietly loses the trait
   - crowded: more than five traits on one part (set bonuses and Unbreakable not counted)
 """
 import glob
@@ -58,6 +59,22 @@ def arrow_traits():
 ARROW = arrow_traits()
 
 
+def trait_folders():
+    """Our trait -> the folders it loads from: "" for the base data, else compat/<mod>."""
+    out = defaultdict(set)
+    for f in glob.glob(os.path.join(ROOT, "data", NS, "silentgear_traits", "*.json")):
+        out[f"{NS}:{os.path.splitext(os.path.basename(f))[0]}"].add("")
+    for f in glob.glob(os.path.join(ROOT, "compat", "*", "data", NS, "silentgear_traits", "*.json")):
+        out[f"{NS}:{os.path.splitext(os.path.basename(f))[0]}"].add(f.replace(os.sep, "/").split("/compat/")[1].split("/")[0])
+    return out
+
+
+FOLDERS = trait_folders()
+# mods that always come with another one, so their materials may use that mod's traits
+NEEDS = {"apotheosis": {"apothic_attributes"}, "thaumadditions": {"thaumaturge"}, "thaumictwilight": {"thaumaturge"},
+         "thaumaturge_tinkerer": {"thaumaturge"}, "thaumaturgetechcompats": {"thaumaturge"}}
+
+
 def materials():
     out = {}
     for f in sorted(glob.glob(os.path.join(ROOT, "data", NS, "silentgear_materials", "*.json")) +
@@ -66,8 +83,13 @@ def materials():
     return out
 
 
-def problems(parts):
+def problems(parts, mod=None):
     found = []
+    for part, traits in parts.items():
+        for t, _ in traits:
+            dirs = FOLDERS.get(t)
+            if dirs and "" not in dirs and not dirs & ({mod} | NEEDS.get(mod, set())):
+                found.append(("borrowed", part, f"{t.split(':')[1]} only loads with {', '.join(sorted(dirs))}"))
     for part, traits in parts.items():
         ids = {t for t, _ in traits}
         for ours, sg in SAME_AS_SG.items():
@@ -101,7 +123,7 @@ def main():
             if isinstance(v, dict) and v.get("traits"):
                 parts[p.split(":")[1]] = [(t["trait"], t.get("level", 1)) for t in v["traits"]]
         mod = idx.get(mid, {}).get("mod", "?")
-        entry = {"material": mid, "mod": mod, "parts": parts, "problems": problems(parts)}
+        entry = {"material": mid, "mod": mod, "parts": parts, "problems": problems(parts, mod)}
         by_mod[mod].append(entry)
         report[mid] = entry
     if "--check" in sys.argv:
