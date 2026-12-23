@@ -139,7 +139,7 @@ P = {
                        ["antarchy:manticore_wing", "antarchy:manticore_wings"], "L", {"fletching": []}),
     # Allthemodium
     "piglich_heart": ("Piglich Heart", 0xFFC28B1D, ["organic", "endgame"], ["allthemodium:piglich_heart"], "X",
-                      {"coating": ["sc:piglich_greed", "sc:worldbreaker", "mighty", "bastion"],
+                      {"coating": ["sc:plunderer", "sc:worldbreaker", "mighty", "bastion"],
                        "setting": ["mighty", "sc:harbingers_bane"]}),
     # Deeper and Darker
     "heart_of_the_deep": ("Heart of the Deep", 0xFF2A4C51, ["organic", "endgame"], ["deeperdarker:heart_of_the_deep"], "L",

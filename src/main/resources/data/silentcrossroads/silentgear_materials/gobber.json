@@ -75,7 +75,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:gobber_glide"
+          "trait": "silentcrossroads:kinetic_absorb"
         }
       ]
     },
@@ -124,7 +124,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:gobber_glide"
+          "trait": "silentcrossroads:kinetic_absorb"
         }
       ]
     },

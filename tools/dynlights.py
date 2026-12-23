@@ -37,7 +37,7 @@ GLOW = {
 # traits that make gear glow (fire ones go out under water)
 FIRE_TRAITS = {"silentgear:fiery": 7, "silentgear:magmatic": 9, f"{NS}:emberforged": 7, f"{NS}:infernal_spirit": 8,
                f"{NS}:ignis_vis": 8, f"{NS}:blazing_charge": 8}
-GLOW_TRAITS = {f"{NS}:starlit": 5, f"{NS}:bioluminescent": 6, f"{NS}:fluorescent": 6, f"{NS}:topaz_glow": 5}
+GLOW_TRAITS = {f"{NS}:starlit": 5, f"{NS}:bioluminescent": 6, f"{NS}:fluorescent": 6}
 
 
 def sg_materials():

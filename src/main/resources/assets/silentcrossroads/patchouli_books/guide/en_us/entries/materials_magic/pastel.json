@@ -115,7 +115,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/topaz_shard",
       "title": "Topaz Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 770 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Kitty Vision I, Topaz Glow I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 770 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Kitty Vision I, Bioluminescent I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_topaz_shard"
     }
   ],
