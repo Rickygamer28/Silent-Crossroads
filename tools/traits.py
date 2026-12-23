@@ -527,6 +527,10 @@ trait("dazing_shot", "Dazing Shot", "Arrows make what they hit reel with nausea 
       [arrow_effect("minecraft:nausea", 4)])
 trait("shadow_shot", "Shadow Shot", "Arrows wrap what they hit in darkness for 3 seconds per level",
       [arrow_effect("minecraft:darkness", 3)])
+trait("barbed_shot", "Barbed Shot", "Arrows leave a bleeding wound (Wither) for 2 seconds per level",
+      [arrow_effect("minecraft:wither", 2)])
+trait("starving_shot", "Starving Shot", "Arrows make what they hit hungry for 5 seconds per level",
+      [arrow_effect("minecraft:hunger", 5, 1)])
 trait("chilling_shot", "Chilling Shot", "Arrows slow what they hit for 2 seconds per level",
       [arrow_effect("minecraft:slowness", 2, 1)])
 trait("feeding_frenzy", "Feeding Frenzy", "Each hit on the same target within 3 seconds deals 3% more per level, up to 4 more hits",
@@ -592,7 +596,6 @@ trait("end_ward", "End Ward", "Less damage from endermen and End mobs", [reduce(
       conditions=ARMOR)
 
 # Creatures, nature and vanilla
-trait("fleet_footed", "Fleet Footed", "Alex's Mobs' Fleet Footed while worn", [ceffect("alexsmobs:fleet_footed")], mod="alexsmobs")
 trait("debilitating_sting", "Debilitating Sting", "Hits give Alex's Mobs' Debilitating Sting",
       [target("alexsmobs:debilitating_sting", 2)], mod="alexsmobs", conditions=TOOL)
 trait("survivor", "Survivor", "Chance to ignore a hit; Bug Pheromones keep arthropods neutral",
@@ -944,7 +947,6 @@ give("prosperous", 1, "prosperity")
 give("hazmat_grip", 1, "plastic", part="rod")
 give("kinetic", 1, "andesite_alloy")
 give("wind_rider", 1, "amphithere_feather", part="fletching")
-give("battering", 1, "stymphalian_feather", part="fletching")
 give("hungering", 1, "rotten_flesh")
 # Adventure
 give("dragonfire", 2, "dragonsteel_fire")
@@ -998,7 +1000,7 @@ give("kinetic_absorb", 1, "gobber")
 give("fiery_forge", 1, "gobber_nether")
 give("end_ward", 2, "gobber_end")
 # Creatures and vanilla
-give("fleet_footed", 1, "roadrunner_feather")
+give("keen_flight", 1, "roadrunner_feather", part="fletching")
 give("debilitating_sting", 1, "tarantula_hawk_wing")
 give("survivor", 1, "cockroach_wing")
 give("bloodletting", 1, "blood_sac")
@@ -1047,7 +1049,8 @@ give("dispel", 1, "disjunction_cloth", part="grip")
 
 # ---- step 5: materials that only had Silent Gear's generic traits get one of ours, and identical sets are split
 # fletchings (they had no traits at all, or only Light)
-give("keen_flight", 1, "dragonfly_wing", "emu_feather", part="fletching")
+give("keen_flight", 1, "dragonfly_wing", part="fletching")
+give("starving_shot", 1, "emu_feather", part="fletching")
 give("dazing_shot", 1, "wilden_wing", part="fletching")
 give("keen_flight", 2, "resplendent_feather", part="fletching")
 give("echo_mark", 1, "resplendent_feather", part="fletching")
@@ -1150,14 +1153,26 @@ give("lunar", 1, "lacrima")
 give("tidecaller", 1, "water_essence")
 give("dread", 1, "monster_skin")
 # step 7
-give("kraken_grip", 1, "rope", part="binding")  # a fletching is on arrows, where Dodge (worn armor) does nothing
+give("kraken_grip", 1, "rope", part="binding")
+# theme pass: Alex's Mobs. Claws, horns and teeth carry their signature on the tip too, where they're used
+give("ambush", 1, "dropbear_claw", part="tip")
+give("crippling", 1, "froststalker_horn", part="tip")
+give("magma_bite", 1, "serpent_tooth", part="tip")
+give("serrated", 1, "serrated_shark_tooth", part="tip")
+give("echolocation", 1, "whale_tooth", part="tip")
+give("antler_charge", 1, "moose_antler")
+give("paralyzing_sting", 1, "tarantula_hawk_wing", part="fletching")
+give("sapping_shot", 1, "cockroach_wing", part="fletching")
+# fletchings whose traits did nothing on an arrow
+give("keen_flight", 1, "amphithere_feather", "steeleaf_ingot", part="fletching")
+give("pixie_dust", 1, "amphithere_feather", part="fletching")
+give("barbed_shot", 1, "stymphalian_feather", part="fletching")  # a fletching is on arrows, where Dodge (worn armor) does nothing
 give("farsight", 1, "farseer_arm")
 give("lucky_catch", 1, "fish_bones")
 give("crippling", 1, "froststalker_horn")
 give("bounding", 1, "gazelle_horn")
 give("serrated", 1, "komodo_spit")
 give("grasp", 1, "lost_tentacle")
-give("battering", 1, "moose_antler")
 give("plunderer", 1, "racoon_tail")
 give("shell_up", 1, "rocky_shell")
 give("magma_bite", 1, "serpent_tooth")
@@ -1503,6 +1518,8 @@ RETIRED = {
     "bandit": "plunderer", "piglich_greed": "plunderer", "myalite": "overreach", "serpent_coil": "dense",
     "royal_guard": "dense", "elder_guard": "steadfast", "topaz_glow": "bioluminescent", "frost_gore": "crippling",
     "insulated_fur": "yeti_hide", "angler": "lucky_catch", "gobber_glide": "kinetic_absorb",
+    # step 7: Fleet Footed only ever sat on the Roadrunner Feather fletching, where a worn effect can't work
+    "fleet_footed": "keen_flight",
     "mantis_strike": "ambush", "thrasher_bite": "death_roll", "crushing_claw": "phasing", "ender_scale": "chant_ward",
     "silver_bane": "undead_bane", "soul_ward": "undead_bane",
 }
@@ -1541,6 +1558,16 @@ def retire():
     return changed
 
 
+# traits that do something on an arrow: Silent Gear arrows run no trait effects, only the hooks TraitEvents reads
+# off the arrow's stack, so a fletching keeps these and nothing else
+ARROW_HOOKS = {"arrow_effect", "arrow_damage", "echo_mark"}
+
+
+def _arrow_traits():
+    return {f"{NS}:{tid}" for tid, t in TRAITS.items()
+            if any(e.get("type") == f"{NS}:mod_hook" and e.get("hook") in ARROW_HOOKS for e in t["effects"])}
+
+
 # step 7: parts with more than five traits, trimmed by hand (off-theme picks, or a second trait doing the same job)
 TRIM = {
     "alpha_yeti_fur": {"mighty"}, "awakened_draconium": {"sturdy"}, "awakened_supremium": {"organic"},
@@ -1550,6 +1577,8 @@ TRIM = {
     "insanium": {"organic", "renew"}, "perfect_buddysteel": {"brilliant"},
     "true_perfect_buddysteel": {"brilliant", "fortunate"}, "prudentium": {"organic"}, "steeleaf_ingot": {"flexible"},
     "unobtainium_vibranium_alloy": {"cure_wither"},
+    # theme pass
+    "hemolymph_sac": {"cure_poison"},  # Antivenom already gives Poison Resistance
 }
 
 
@@ -1558,6 +1587,8 @@ def tidy():
     already covers on the same part (ours takes the higher level), and durability or repair traits next to
     Unbreakable, which never loses durability. See material_review.py."""
     from material_review import SAME_AS_SG, DURABILITY
+    global ARROW_TRAITS
+    ARROW_TRAITS = _arrow_traits()
     alloys = {a["id"] for a in json.load(open(os.path.join(ROOT, f"assets/{NS}/alloys.json")))}
     sg_max, dropped = sg_max_levels(), 0
     for path in glob.glob(os.path.join(ROOT, "**", "silentgear_materials", "*.json"), recursive=True):
@@ -1580,6 +1611,8 @@ def tidy():
             if f"{NS}:unbreakable" in by_id:
                 drop |= set(by_id) & DURABILITY
             drop |= {f"silentgear:{t}" for t in TRIM.get(os.path.basename(path)[:-5], ())} & set(by_id)
+            if props is (mat.get("properties") or {}).get("silentgear:fletching"):
+                drop |= set(by_id) - ARROW_TRAITS
             if drop:
                 lst[:] = [t for t in lst if t["trait"] not in drop]
                 dirty, dropped = True, dropped + len(drop)

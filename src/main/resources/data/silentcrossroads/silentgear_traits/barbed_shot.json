@@ -1,0 +1,19 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.barbed_shot.desc"
+  },
+  "effects": [
+    {
+      "amount": 0,
+      "effect": "minecraft:wither",
+      "hook": "arrow_effect",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 2
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.barbed_shot"
+  }
+}

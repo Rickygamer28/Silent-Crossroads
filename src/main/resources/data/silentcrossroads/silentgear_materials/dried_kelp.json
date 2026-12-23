@@ -24,13 +24,7 @@
     "silentgear:fletching": {
       "projectile_accuracy": 1.2,
       "projectile_speed": 0.9,
-      "traits": [
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:light"
-        }
-      ]
+      "traits": []
     },
     "silentgear:grip": {
       "durability": {

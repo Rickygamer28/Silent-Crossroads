@@ -77,6 +77,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:sharp"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:crippling"
         }
       ]
     }

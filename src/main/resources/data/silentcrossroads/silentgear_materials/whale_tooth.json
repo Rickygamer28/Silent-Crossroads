@@ -65,6 +65,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:chipping"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:echolocation"
         }
       ]
     }
