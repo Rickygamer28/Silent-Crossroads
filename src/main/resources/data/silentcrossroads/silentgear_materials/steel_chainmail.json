@@ -35,6 +35,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:chainmail"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:riposte"
         }
       ]
     }

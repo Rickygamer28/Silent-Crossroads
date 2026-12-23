@@ -1,0 +1,17 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.lucky_catch.desc"
+  },
+  "effects": [
+    {
+      "hook": "lucky_catch",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.05
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.lucky_catch"
+  }
+}

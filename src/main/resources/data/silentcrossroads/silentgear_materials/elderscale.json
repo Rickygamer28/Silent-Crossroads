@@ -53,6 +53,11 @@
         {
           "conditions": [],
           "level": 2,
+          "trait": "silentcrossroads:lucky_catch"
+        },
+        {
+          "conditions": [],
+          "level": 2,
           "trait": "silentcrossroads:elder_guard"
         }
       ]

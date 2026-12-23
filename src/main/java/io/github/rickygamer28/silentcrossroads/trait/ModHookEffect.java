@@ -289,6 +289,14 @@ public class ModHookEffect extends TraitEffect {
                 target.getPersistentData().putLong(GRIEVOUS_KEY, player.level().getGameTime() + interval * 20L * lvl);
                 yield baseValue;
             }
+            case ANTLER_CHARGE -> {
+                // a sprinting hit throws the target back, like a charging deer
+                if (player.isSprinting()) {
+                    float yaw = player.getYRot() * ((float) Math.PI / 180F);
+                    target.knockback(value * lvl, net.minecraft.util.Mth.sin(yaw), -net.minecraft.util.Mth.cos(yaw));
+                }
+                yield baseValue;
+            }
             case FEEDING_FRENZY -> {
                 // each hit on the same target within 3 seconds of the last adds a step, up to 5; the first hit adds none
                 CompoundTag data = target.getPersistentData();
@@ -535,7 +543,11 @@ public class ModHookEffect extends TraitEffect {
         // signature mechanics of mods that had none (trait rework step 4): Aquaculture kills in water can drop a
         // fishing catch, Tide fishing can land one more, Hybrid Aquatic hits on one target build up damage,
         // Bumblezone bees leave you alone (TraitEvents, except FEEDING_FRENZY here)
-        CATCH, REEL, FEEDING_FRENZY, HIVE_FRIEND;
+        CATCH, REEL, FEEDING_FRENZY, HIVE_FRIEND,
+        // second batch: Farmer's Delight food restores more, Twilight Delight antlers knock back on a sprint,
+        // Epic Knights shield blocks set up a stronger hit, Spawn snail shells give Resistance when you're low,
+        // Starcatcher fishing can land a treasure (TraitEvents, except ANTLER_CHARGE here)
+        HEARTY, ANTLER_CHARGE, RIPOSTE, SHELL_RETREAT, LUCKY_CATCH;
 
         public static final Codec<Hook> CODEC = StringRepresentable.fromEnum(Hook::values);
 
