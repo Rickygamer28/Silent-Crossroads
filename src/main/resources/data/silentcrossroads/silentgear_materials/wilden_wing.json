@@ -23,7 +23,14 @@
   "properties": {
     "silentgear:fletching": {
       "projectile_accuracy": 1.1,
-      "projectile_speed": 1.15
+      "projectile_speed": 1.15,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:dazing_shot"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

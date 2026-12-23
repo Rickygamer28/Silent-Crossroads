@@ -40,6 +40,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:venom"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:crippling"
         }
       ]
     }

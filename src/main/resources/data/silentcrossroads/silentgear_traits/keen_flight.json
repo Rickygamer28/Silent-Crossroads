@@ -1,0 +1,17 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.keen_flight.desc"
+  },
+  "effects": [
+    {
+      "hook": "arrow_damage",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.05
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.keen_flight"
+  }
+}

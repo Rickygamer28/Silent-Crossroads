@@ -49,6 +49,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:onyx_guard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:second_wind"
         }
       ]
     }

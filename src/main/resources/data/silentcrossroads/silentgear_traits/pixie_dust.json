@@ -1,0 +1,19 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.pixie_dust.desc"
+  },
+  "effects": [
+    {
+      "amount": 0,
+      "effect": "minecraft:levitation",
+      "hook": "arrow_effect",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 1
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.pixie_dust"
+  }
+}

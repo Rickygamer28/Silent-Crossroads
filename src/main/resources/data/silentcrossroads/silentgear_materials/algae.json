@@ -37,6 +37,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:aquatic"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:death_roll"
         }
       ]
     },

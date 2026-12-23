@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/awakened_feather",
       "title": "Awakened Feather",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Shadow Shot III (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_awakened_feather"
     },
     {

@@ -75,7 +75,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/emu_feather",
       "title": "Emu Feather",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Light I (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Light I, Keen Flight I (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_emu_feather"
     },
     {
@@ -187,7 +187,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/shed_snake_skin",
       "title": "Shed Snake Skin",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible I, Light I (binding).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible I, Light I (binding); Swift Sneak I (lining).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_shed_snake_skin"
     },
     {
@@ -264,7 +264,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/whole_tarantula_hawk_wing",
       "title": "Whole Tarantula Hawk Wing",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Tarantula Hawk Wing.",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Paralyzing Sting III (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Tarantula Hawk Wing.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_whole_tarantula_hawk_wing"
     }
   ],

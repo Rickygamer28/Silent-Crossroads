@@ -45,6 +45,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:ambush"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:lucky_strike"
         }
       ]
     }

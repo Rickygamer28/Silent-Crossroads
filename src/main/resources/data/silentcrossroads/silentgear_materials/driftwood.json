@@ -45,6 +45,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:aquatic"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:catch_of_the_day"
         }
       ]
     }

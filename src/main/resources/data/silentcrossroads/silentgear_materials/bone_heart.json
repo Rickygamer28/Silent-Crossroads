@@ -32,6 +32,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:bastion"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:dragons_vigor"
         }
       ]
     }

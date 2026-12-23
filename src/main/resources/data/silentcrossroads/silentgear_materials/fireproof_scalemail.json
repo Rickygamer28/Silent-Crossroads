@@ -50,6 +50,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:heat_resistant"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:ashen_ward"
         }
       ]
     },
@@ -64,6 +69,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:heat_resistant"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:ashen_ward"
         }
       ]
     }

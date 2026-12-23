@@ -36,6 +36,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:hearty"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:bountiful_harvest"
         }
       ]
     },

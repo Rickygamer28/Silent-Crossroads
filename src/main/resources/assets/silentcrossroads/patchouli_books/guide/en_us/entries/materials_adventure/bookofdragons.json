@@ -45,14 +45,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hideous_zippleback_scale",
       "title": "Hideous Zippleback Scales",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Venom II, Ignite I (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Venom II, Ignite I, Kindling II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hideous_zippleback_scale"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hobgobbler_scale",
       "title": "Hobgobbler Scales",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Lucky I, Flexible I, Charmed I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hobgobbler_scale"
     },
     {
@@ -87,7 +87,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/terrible_terror_scale",
       "title": "Terrible Terror Scales",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Light I, Fiery I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Light I, Fiery I, Warp Strike I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_terrible_terror_scale"
     },
     {

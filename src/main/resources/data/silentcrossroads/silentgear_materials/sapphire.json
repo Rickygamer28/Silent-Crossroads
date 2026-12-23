@@ -62,6 +62,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:frostproof"
         }
       ]
     },

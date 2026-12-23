@@ -37,6 +37,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:organic"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:rooted"
         }
       ]
     },

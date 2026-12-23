@@ -77,6 +77,11 @@
         {
           "conditions": [],
           "level": 1,
+          "trait": "silentcrossroads:emberforged"
+        },
+        {
+          "conditions": [],
+          "level": 1,
           "trait": "silentcrossroads:artron_spark"
         },
         {
@@ -106,7 +111,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 192.0
+        "value": 183.0
       },
       "harvest_speed": {
         "operation": "ADD",

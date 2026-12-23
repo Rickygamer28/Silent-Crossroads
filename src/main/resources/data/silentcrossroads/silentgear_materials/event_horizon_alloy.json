@@ -91,6 +91,11 @@
         {
           "conditions": [],
           "level": 2,
+          "trait": "silentcrossroads:unyielding"
+        },
+        {
+          "conditions": [],
+          "level": 2,
           "trait": "silentcrossroads:collapsing_star"
         }
       ]
@@ -156,6 +161,11 @@
           "conditions": [],
           "level": 4,
           "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:unyielding"
         },
         {
           "conditions": [],

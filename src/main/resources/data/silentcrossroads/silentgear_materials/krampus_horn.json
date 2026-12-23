@@ -40,6 +40,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:chilled"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:deep_freeze"
         }
       ]
     }

@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/abjuration_essence",
       "title": "Abjuration Essence",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Bastion II, Cure Poison I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Source Gem.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Bastion II, Cure Poison I, Ward Shell II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Source Gem.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_abjuration_essence"
     },
     {
@@ -75,7 +75,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/water_essence",
       "title": "Water Essence",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim II, Tidal II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Source Gem.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swift Swim II, Tidal II, Tidecaller II (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Source Gem.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_water_essence"
     },
     {
@@ -89,7 +89,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/wilden_wing",
       "title": "Wilden Wing",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Dazing Shot II (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_wilden_wing"
     }
   ],

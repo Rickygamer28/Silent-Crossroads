@@ -27,6 +27,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentcrossroads:ward_shell"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:hazmat_grip"
         }
       ]
     }

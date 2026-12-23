@@ -44,6 +44,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:heavy_blow"
         }
       ]
     }

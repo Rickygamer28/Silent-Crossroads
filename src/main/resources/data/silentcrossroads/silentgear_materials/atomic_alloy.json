@@ -54,6 +54,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:radiation_shield"
         }
       ]
     }

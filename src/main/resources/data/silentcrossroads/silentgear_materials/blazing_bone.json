@@ -49,6 +49,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:kindling"
         }
       ]
     }

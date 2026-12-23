@@ -111,7 +111,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lacrima",
       "title": "Lacrima",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Tidal II, Swift Swim II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): found in chests in the Overworld (somewhere dangerous).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Tidal II, Swift Swim II, Lunar II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): found in chests in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lacrima"
     },
     {
@@ -125,7 +125,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lionfish_spike",
       "title": "Lionfish Spike",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I, Aquatic I (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom I, Aquatic I, Venomous I (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lionfish_spike"
     },
     {

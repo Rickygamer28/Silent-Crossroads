@@ -89,6 +89,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:swift_swim"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:hearty"
         }
       ]
     }

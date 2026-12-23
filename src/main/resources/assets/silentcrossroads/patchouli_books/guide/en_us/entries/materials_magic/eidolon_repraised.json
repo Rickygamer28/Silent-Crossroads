@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lesser_soul_gem",
       "title": "Lesser Soul Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II, Cure Wither I (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Soul Shard.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II, Cure Wither I, Ambrosial II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Soul Shard.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lesser_soul_gem"
     },
     {
@@ -73,7 +73,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/tattered_cloth",
       "title": "Tattered Cloth",
-      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Chant Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I, Shade I (grip); Chant Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tattered_cloth"
     },
     {
@@ -87,7 +87,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/withered_heart",
       "title": "Withered Heart",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed I (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Nether.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed I, Harbinger's Bane II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_withered_heart"
     },
     {
@@ -101,7 +101,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/zombie_heart",
       "title": "Zombie Heart",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed II, Troll Hide I (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_zombie_heart"
     }
   ],

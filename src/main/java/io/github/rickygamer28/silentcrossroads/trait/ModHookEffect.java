@@ -593,7 +593,8 @@ public class ModHookEffect extends TraitEffect {
         // repairs, Immersive Mechanical every 8th hit shocks, Industrial Foregoing extra drops, Knight Quest escape
         // when low, Miner's Delight arrows mark, Supplementaries fire spreads, Thaumaturgic Wonders strips buffs
         // (TraitEvents, except STATIC_DISCHARGE, KINDLING and DISPEL here)
-        WISDOM, KINDRED, HEAT_SINK, STATIC_DISCHARGE, MEAT_GRINDER, TAIL_DROP, ECHO_MARK, KINDLING, DISPEL;
+        WISDOM, KINDRED, HEAT_SINK, STATIC_DISCHARGE, MEAT_GRINDER, TAIL_DROP, ECHO_MARK, KINDLING, DISPEL,
+        ARROW_EFFECT, ARROW_DAMAGE;
 
         public static final Codec<Hook> CODEC = StringRepresentable.fromEnum(Hook::values);
 

@@ -27,6 +27,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:cursed"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:troll_hide"
         }
       ]
     }

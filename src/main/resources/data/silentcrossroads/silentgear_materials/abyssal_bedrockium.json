@@ -76,6 +76,11 @@
         {
           "conditions": [],
           "level": 2,
+          "trait": "silentcrossroads:unyielding"
+        },
+        {
+          "conditions": [],
+          "level": 2,
           "trait": "silentcrossroads:ancient_guard"
         }
       ]
@@ -131,6 +136,11 @@
           "conditions": [],
           "level": 3,
           "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:unyielding"
         },
         {
           "conditions": [],
