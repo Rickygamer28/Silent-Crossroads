@@ -107,11 +107,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.8
+        "value": 0.9
       },
       "durability": {
         "operation": "ADD",
-        "value": 162.0
+        "value": 178.0
       },
       "harvest_speed": {
         "operation": "ADD",

@@ -46,7 +46,7 @@
       "magic_damage": 3.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 2.6,
+      "ranged_damage": 2.5,
       "rarity": 55.0,
       "traits": [
         {
@@ -111,7 +111,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 116.0
+        "value": 117.0
       },
       "harvest_speed": {
         "operation": "ADD",

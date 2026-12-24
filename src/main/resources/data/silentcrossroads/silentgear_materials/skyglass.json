@@ -47,7 +47,7 @@
       "magic_damage": 5.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.4,
+      "ranged_damage": 3.5,
       "rarity": 55.0,
       "traits": [
         {
@@ -137,15 +137,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.9
+        "value": 1.0
       },
       "durability": {
         "operation": "ADD",
-        "value": 212.0
+        "value": 230.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.6
+        "value": 1.7
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

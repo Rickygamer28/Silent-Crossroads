@@ -23,8 +23,8 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 21.5,
-      "armor/boots": 4.0,
+      "armor": 22.0,
+      "armor/boots": 5.0,
       "armor/chestplate": 8.0,
       "armor/helmet": 3.0,
       "armor/leggings": 6.0,
@@ -106,7 +106,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 131.0
+        "value": 140.0
       },
       "harvest_speed": {
         "operation": "ADD",

@@ -30,7 +30,7 @@
       "armor/leggings": 7.2,
       "armor_durability": 100.0,
       "armor_toughness": 14.5,
-      "attack_damage": 8.5,
+      "attack_damage": 9.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
@@ -42,8 +42,8 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 14.0,
-      "magic_damage": 9.0,
+      "magic_armor": 14.5,
+      "magic_damage": 10.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 4.2,
@@ -92,11 +92,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.5
+        "value": 1.6
       },
       "durability": {
         "operation": "ADD",
-        "value": 363.0
+        "value": 373.0
       },
       "harvest_speed": {
         "operation": "ADD",

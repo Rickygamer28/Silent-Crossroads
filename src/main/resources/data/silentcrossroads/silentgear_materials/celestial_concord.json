@@ -43,7 +43,7 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 10.0,
+      "magic_armor": 11.0,
       "magic_damage": 5.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
@@ -141,7 +141,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 282.0
+        "value": 291.0
       },
       "harvest_speed": {
         "operation": "ADD",

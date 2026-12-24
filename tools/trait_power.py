@@ -268,8 +268,8 @@ SKIP = {"unbreakable", "soulbound"}
 
 
 # Silent Gear's own traits use effect types this scale doesn't model well, so they're priced from the hand-made table
-# the balance uses (metal_difficulty.TRAIT_VALUE, "a stat a bit better" units), at 3 points per unit
-SG_POINTS_PER_UNIT = 3
+# the balance uses (metal_difficulty.TRAIT_VALUE, "a stat a bit better" units), at 2 points per unit
+SG_POINTS_PER_UNIT = 2  # the same rate metal_difficulty.trait_value uses the other way round
 
 
 def material_power(traits, lst):

@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 569.0,
+      "durability": 584.0,
       "enchantment_value": 16.0,
       "harvest_speed": 8.0,
       "harvest_tier": {
@@ -82,7 +82,7 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.6
+        "value": 0.7
       },
       "durability": {
         "operation": "ADD",

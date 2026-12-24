@@ -19,14 +19,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/iesnium",
       "title": "Iesnium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1820 durability.$(br)$(metal)$(l)Traits:$() Accelerate III, Void Ward I, Lustrous III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): rare ore in the Nether.$(br)$(metal)$(l)Full set:$() Ender II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1975 durability.$(br)$(metal)$(l)Traits:$() Accelerate III, Void Ward I, Lustrous III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): rare ore in the Nether.$(br)$(metal)$(l)Full set:$() Ender II.",
       "flag": "silentcrossroads_tag_c_ingots_iesnium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/spirit_attuned_gem",
       "title": "Spirit Attuned Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1679 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Lucky II, Holy II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1695 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Lucky II, Holy II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_spirit_attuned_gem"
     }
   ],

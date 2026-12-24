@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 7.6
+        "value": 6.4
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -71,11 +71,11 @@
       ]
     },
     "silentgear:main": {
-      "armor": 22.5,
-      "armor/boots": 4.1,
-      "armor/chestplate": 8.2,
-      "armor/helmet": 4.1,
-      "armor/leggings": 6.1,
+      "armor": 22.0,
+      "armor/boots": 4.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 4.0,
+      "armor/leggings": 6.0,
       "armor_durability": 48.0,
       "armor_toughness": 10.5,
       "attack_damage": 6.5,

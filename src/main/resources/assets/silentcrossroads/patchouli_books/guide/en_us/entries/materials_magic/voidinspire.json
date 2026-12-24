@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/arcane_silver",
       "title": "Arcane Silver",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1721 durability.$(br)$(metal)$(l)Traits:$() Lustrous III, Malleable III, Undead Bane III (head); Holy II (handle).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1708 durability.$(br)$(metal)$(l)Traits:$() Lustrous III, Malleable III, Undead Bane III (head); Holy II (handle).",
       "flag": "silentcrossroads_tag_c_ingots_arcane_silver"
     },
     {
@@ -36,7 +36,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/crimson_alloy",
       "title": "Crimson Alloy",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1866 durability.$(br)$(metal)$(l)Traits:$() Jagged III, Cursed I, Sharp III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Bloodthirst II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1922 durability.$(br)$(metal)$(l)Traits:$() Jagged III, Cursed I, Sharp III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Bloodthirst II.",
       "flag": "silentcrossroads_tag_c_ingots_crimson_alloy"
     },
     {
@@ -57,7 +57,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dream",
       "title": "Dream Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 5327 durability.$(br)$(metal)$(l)Traits:$() Moonwalker IV, Lustrous IV, Kitty Vision I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Silverleaf (takes time).$(br)$(metal)$(l)Full set:$() Starlit III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 5448 durability.$(br)$(metal)$(l)Traits:$() Moonwalker IV, Lustrous IV, Kitty Vision I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Silverleaf (takes time).$(br)$(metal)$(l)Full set:$() Starlit III.",
       "flag": "silentcrossroads_tag_c_ingots_dream"
     },
     {
@@ -85,7 +85,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/silverleaf",
       "title": "Silverleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1555 durability.$(br)$(metal)$(l)Traits:$() Light II, Holy II, Organic II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Thaumium.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1708 durability.$(br)$(metal)$(l)Traits:$() Light II, Holy II, Organic II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Thaumium.",
       "flag": "silentcrossroads_tag_c_ingots_silverleaf"
     }
   ],

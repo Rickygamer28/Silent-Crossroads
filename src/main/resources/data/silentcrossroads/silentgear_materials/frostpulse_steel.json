@@ -42,11 +42,11 @@
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 9.5,
+      "magic_armor": 10.0,
       "magic_damage": 4.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 2.7,
+      "ranged_damage": 3.0,
       "rarity": 50.0,
       "traits": [
         {
@@ -102,11 +102,11 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.8
+        "value": 0.9
       },
       "durability": {
         "operation": "ADD",
-        "value": 155.0
+        "value": 178.0
       },
       "harvest_speed": {
         "operation": "ADD",

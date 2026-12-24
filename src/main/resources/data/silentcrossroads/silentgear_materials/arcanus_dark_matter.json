@@ -87,7 +87,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1786.0,
+      "durability": 1818.0,
       "enchantment_value": 24.0,
       "harvest_speed": 12.5,
       "harvest_tier": {
@@ -95,7 +95,7 @@
         "level_hint": "4",
         "name": "netherite"
       },
-      "magic_armor": 8.0,
+      "magic_armor": 8.5,
       "magic_damage": 3.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
