@@ -13,12 +13,15 @@ progression lock the four don't show (a magic system to set up first, tools of t
   (a crafted material's base is its hardest ingredient's difficulty, and its steps count from that ingredient)
   + TIME (built-in waiting) + DANGER (a dangerous place), and at least a quarter point past what comes before it in
   its own mod (MOD_ORDER)
-  source base: ore common 1, uncommon 1.5, rare 2, plus 0.5 in the Nether and 1 in the End or another dimension;
+  source base: ore common 1, uncommon 1.5, rare 2, plus 0.5 in the Nether, 1.5 in the End, 1 in another mod's dimension;
                mob 2, chest 2.5 (plus the dimension), fishing 2.5; boss tier 1 3, 2 3.75, 3 4.5, 4 5;
                crafted, farmed or machine-made: the difficulty of its hardest ingredient
 """
 
-DIM = {"overworld": 0.0, "nether": 0.5, "end": 1.0, "mod": 1.0}
+# The End counts the Nether trip (blaze rods for the eyes), the stronghold and the Ender Dragon: its ores, mobs and
+# chests are on the outer islands, which open only once the dragon is dead (2026-12: 1.0 left a common End ore level
+# with a rare Overworld one). Boss drops are scored by their boss, not this.
+DIM = {"overworld": 0.0, "nether": 0.5, "end": 1.5, "mod": 1.0}
 ORE = {"common": 1.0, "uncommon": 1.5, "rare": 2.0}
 BOSS = {1: 3.0, 2: 3.75, 3: 4.5, 4: 5.0}
 

@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 5.9
+        "value": 6.1
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -55,32 +55,32 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:mana_mend"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:malleable"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:energy_core"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:mana_shell"
         }
       ]
@@ -92,7 +92,7 @@
       "armor/helmet": 4.0,
       "armor/leggings": 6.0,
       "armor_durability": 54.0,
-      "armor_toughness": 9.5,
+      "armor_toughness": 10.5,
       "attack_damage": 7.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
@@ -105,8 +105,8 @@
         "level_hint": "4",
         "name": "netherite"
       },
-      "magic_armor": 9.5,
-      "magic_damage": 4.5,
+      "magic_armor": 10.0,
+      "magic_damage": 5.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 4.0,
@@ -114,32 +114,32 @@
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:mana_mend"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:lustrous"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:malleable"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:energy_core"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:mana_shell"
         }
       ]
@@ -147,17 +147,17 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.23
+        "value": 0.25
       },
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:mana_mend"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:magnetic"
         }
       ]
@@ -187,12 +187,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:mana_mend"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:magnetic"
         },
         {
@@ -202,7 +202,7 @@
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:hard"
         }
       ]

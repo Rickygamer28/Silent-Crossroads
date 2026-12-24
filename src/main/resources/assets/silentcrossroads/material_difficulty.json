@@ -58,7 +58,7 @@
    "material.silentcrossroads.paltaeria"
   ],
   "band": 3,
-  "d": 3.25,
+  "d": 3.75,
   "dim": "overworld",
   "src": "mob"
  },
@@ -1233,8 +1233,8 @@
   "src": "alloy"
  },
  "draconium": {
-  "band": 2,
-  "d": 2.5,
+  "band": 3,
+  "d": 3.0,
   "dim": "end",
   "rarity": "uncommon",
   "src": "ore"
@@ -2877,8 +2877,8 @@
   "src": "crafted"
  },
  "manaforged_draconium": {
-  "band": 2,
-  "d": 2.75,
+  "band": 3,
+  "d": 3.25,
   "parents": [
    "material.silentcrossroads.manasteel",
    "material.silentcrossroads.draconium"
@@ -3080,7 +3080,7 @@
  },
  "myalite_crystal": {
   "band": 2,
-  "d": 2.0,
+  "d": 2.5,
   "dim": "end",
   "rarity": "common",
   "src": "ore"
@@ -3276,7 +3276,7 @@
  },
  "paltaeria": {
   "band": 3,
-  "d": 3.0,
+  "d": 3.5,
   "dim": "end",
   "rarity": "uncommon",
   "src": "ore"
@@ -3503,7 +3503,7 @@
  },
  "purple_geode": {
   "band": 2,
-  "d": 2.0,
+  "d": 2.5,
   "dim": "end",
   "rarity": "common",
   "src": "ore"
@@ -4128,8 +4128,8 @@
   "src": "fishing"
  },
  "soulwoven_silk": {
-  "band": 3,
-  "d": 3.75,
+  "band": 4,
+  "d": 4.25,
   "from": [
    "material.silentcrossroads.aerial_spirit"
   ],
@@ -4731,7 +4731,7 @@
  },
  "void_core": {
   "band": 3,
-  "d": 3.25,
+  "d": 3.75,
   "danger": true,
   "dim": "end",
   "src": "mob"
@@ -4743,7 +4743,7 @@
  },
  "void_jaw": {
   "band": 3,
-  "d": 3.0,
+  "d": 3.5,
   "dim": "end",
   "src": "mob"
  },

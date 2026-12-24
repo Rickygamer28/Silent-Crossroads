@@ -18,6 +18,10 @@
       "required": false
     },
     {
+      "id": "silentcrossroads:manaforged_draconium_ingot",
+      "required": false
+    },
+    {
       "id": "silentcrossroads:resonant_conductium_ingot",
       "required": false
     },

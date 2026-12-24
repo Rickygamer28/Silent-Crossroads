@@ -7,7 +7,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:gearwright_alloy_ingot",
-      "text": "Made from Chrome, Andesite Alloy and Ferricore, plus Copper Ingot in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 1300 durability, 3 attack, 10 speed, 20 armor."
+      "text": "Made from Chrome, Andesite Alloy and Ferricore, plus Copper Ingot in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 1244 durability, 3 attack, 9.5 speed, 20 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",

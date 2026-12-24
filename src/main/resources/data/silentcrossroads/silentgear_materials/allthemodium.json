@@ -103,7 +103,7 @@
       "draw_speed": 0.0,
       "durability": 6222.0,
       "enchantment_value": 25.0,
-      "harvest_speed": 16.5,
+      "harvest_speed": 17.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "c:incorrect_for_allthemodium_tool",
         "level_hint": "5",

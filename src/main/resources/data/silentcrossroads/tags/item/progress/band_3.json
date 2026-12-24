@@ -54,6 +54,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/draconium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/duratium",
       "required": false
     },
@@ -459,10 +463,6 @@
     },
     {
       "id": "#silentcrossroads:materials/soul_crystal",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/soulwoven_silk",
       "required": false
     },
     {

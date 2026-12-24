@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/aerial_spirit",
       "title": "Aerial Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aerial Spirit III, Moonwalker III (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld, after Paltaeria.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aerial Spirit III, Moonwalker III (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): dropped by mobs in the Overworld, after Paltaeria.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_aerial_spirit"
     },
     {
@@ -80,7 +80,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/hallowed_gold",
       "title": "Hallowed Gold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 979 durability.$(br)$(metal)$(l)Traits:$() Holy III, Brilliant I, Gold Digger II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 950 durability.$(br)$(metal)$(l)Traits:$() Holy III, Brilliant I, Gold Digger II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_hallowed_gold"
     },
     {
@@ -122,7 +122,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/soulwoven_silk",
       "title": "Soulwoven Silk",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Holy III, Flexible III, Soul Weave III (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): made from Aerial Spirit.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Holy IV, Flexible IV, Soul Weave III (binding).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Aerial Spirit.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_soulwoven_silk"
     },
     {

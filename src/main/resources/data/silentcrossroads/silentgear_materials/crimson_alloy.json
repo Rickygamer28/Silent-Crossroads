@@ -36,7 +36,7 @@
       "draw_speed": 0.0,
       "durability": 1922.0,
       "enchantment_value": 18.0,
-      "harvest_speed": 13.0,
+      "harvest_speed": 13.5,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
         "level_hint": "3",

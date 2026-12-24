@@ -150,10 +150,6 @@
       "required": false
     },
     {
-      "id": "#c:ingots/draconium",
-      "required": false
-    },
-    {
       "id": "#c:ingots/dwarven_mithril",
       "required": false
     },
