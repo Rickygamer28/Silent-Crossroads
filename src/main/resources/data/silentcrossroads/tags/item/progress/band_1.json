@@ -86,6 +86,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/cloggrum",
+      "required": false
+    },
+    {
       "id": "#c:ingots/conductive_alloy",
       "required": false
     },
@@ -319,6 +323,10 @@
     },
     {
       "id": "#silentcrossroads:materials/hemp_fiber",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/honey_crystal",
       "required": false
     },
     {

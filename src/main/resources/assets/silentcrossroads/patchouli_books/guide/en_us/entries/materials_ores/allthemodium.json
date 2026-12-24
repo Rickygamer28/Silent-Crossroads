@@ -17,7 +17,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): rare ore in a mod's own dimension (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Bulwark III.",
+      "text": "$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): rare ore in the Mining dimension (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Bulwark III.",
       "flag": "silentcrossroads_tag_c_ingots_allthemodium"
     },
     {

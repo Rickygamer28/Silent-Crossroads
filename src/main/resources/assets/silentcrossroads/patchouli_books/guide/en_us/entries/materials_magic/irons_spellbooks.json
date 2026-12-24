@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/arcane_ingot",
       "title": "Arcane Ingot",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1718 durability.$(br)$(metal)$(l)Traits:$() Arcane Focus III, Mana Well III, Lustrous III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Dead King).$(br)$(metal)$(l)Full set:$() Arcane II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1746 durability.$(br)$(metal)$(l)Traits:$() Arcane Focus III, Mana Well III, Lustrous III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Dead King).$(br)$(metal)$(l)Full set:$() Arcane II.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_arcane_ingot"
     },
     {

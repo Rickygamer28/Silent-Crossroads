@@ -7,7 +7,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:arcanists_steel_ingot",
-      "text": "Made from Manasteel and Source Gem, plus Lapis Lazuli in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 852 durability, 4 attack, 10.5 speed, 20 armor."
+      "text": "Made from Manasteel and Source Gem, plus Lapis Lazuli in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 852 durability, 3.5 attack, 10.5 speed, 20 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",

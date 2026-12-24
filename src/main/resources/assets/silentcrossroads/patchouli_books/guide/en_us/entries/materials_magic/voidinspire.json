@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/arcane_silver",
       "title": "Arcane Silver",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1708 durability.$(br)$(metal)$(l)Traits:$() Lustrous III, Malleable III, Undead Bane III (head); Holy II (handle).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1746 durability.$(br)$(metal)$(l)Traits:$() Lustrous III, Malleable III, Undead Bane III (head); Holy II (handle).",
       "flag": "silentcrossroads_tag_c_ingots_arcane_silver"
     },
     {
@@ -36,7 +36,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/crimson_alloy",
       "title": "Crimson Alloy",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1922 durability.$(br)$(metal)$(l)Traits:$() Jagged III, Cursed I, Sharp III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Bloodthirst II.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1963 durability.$(br)$(metal)$(l)Traits:$() Jagged III, Cursed I, Sharp III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Bloodthirst II.",
       "flag": "silentcrossroads_tag_c_ingots_crimson_alloy"
     },
     {

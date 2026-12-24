@@ -26,28 +26,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/resonarium",
       "title": "Resonarium",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Echo Sense II, Bastion II, Sculk Bane II (coating).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): common ore in a mod's own dimension.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Echo Sense II, Bastion II, Sculk Bane II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): common ore in the Otherside.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_resonarium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/sculk_bone",
       "title": "Sculk Bone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Echo Sense III, Flexible III (handle).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Echo Sense III, Flexible III (handle).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): dropped by mobs in the Otherside (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_sculk_bone"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/sculk_jaw",
       "title": "Sculk Jaw",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sculk Bane II, Jagged II, Soul Harvest II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sculk Bane III, Jagged III, Soul Harvest III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the Otherside (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_sculk_jaw"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/soul_crystal",
       "title": "Soul Crystal",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Soul Leech III, Soul Harvest III (tip); Kitty Vision I, Ward Shell III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Soul Leech III, Soul Harvest III (tip); Kitty Vision I, Ward Shell III (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): dropped by mobs in the Otherside (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_soul_crystal"
     },
     {

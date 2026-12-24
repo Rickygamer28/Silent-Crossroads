@@ -360,12 +360,6 @@
   "level": 3
  },
  {
-  "id": "rogdorium",
-  "difficulty": 3.0,
-  "half": "bulwark",
-  "level": 2
- },
- {
   "id": "forgotten_metal",
   "difficulty": 3.75,
   "half": "time",
@@ -475,7 +469,7 @@
  },
  {
   "id": "utherium",
-  "difficulty": 3.25,
+  "difficulty": 3.0,
   "half": "shadow",
   "level": 2
  }
