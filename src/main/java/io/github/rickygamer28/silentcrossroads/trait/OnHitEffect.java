@@ -21,7 +21,8 @@ import java.util.Locale;
 
 /**
  * Something extra when you hit: heal by a share of the damage (life_steal), pull the target toward you (pull),
- * or pull every mob near the target (gravity_well). value is the amount per level.
+ * or pull every mob near the target (gravity_well; like the other area effects it leaves players, pets, villagers and
+ * armor stands alone). value is the amount per level.
  */
 public class OnHitEffect extends TraitEffect {
     public static final MapCodec<OnHitEffect> CODEC = RecordCodecBuilder.mapCodec(i -> i.group(
@@ -59,7 +60,8 @@ public class OnHitEffect extends TraitEffect {
             case PULL -> pull(target, player.position(), amount);
             case GRAVITY_WELL -> {
                 for (LivingEntity near : target.level().getEntitiesOfClass(LivingEntity.class,
-                        target.getBoundingBox().inflate(3), e -> e != player && e.isAlive())) {
+                        target.getBoundingBox().inflate(3), e -> e != player && e.isAlive()
+                                && (e == target || ModHookEffect.spareable(e, player)))) {
                     pull(near, player.position(), amount);
                 }
             }

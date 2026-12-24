@@ -158,6 +158,20 @@ jobs:
           echo '{"pack": {"pack_format": 48, "description": "Silent Crossroads test: a datapack Gear Forge alloy"}}' > world/datapacks/sc_test/pack.mcmeta
           echo '{"type": "silentcrossroads:gear_forge_alloy", "inputs": ["c:molten_copper", "c:molten_iron"], "output": "minecraft:lava", "ingot": "minecraft:copper_ingot"}' > world/datapacks/sc_test/data/sc_test/recipe/test_alloy.json
           printf "\n-Dsilentcrossroads.selftest=true\n" >> user_jvm_args.txt   # on its own line, not after a comment
+          # the Silent Gear-only run scores five of Silent Gear's own materials with a modpack difficulty file
+          # (DifficultyData.java); the export must show the scores, and Silent Gear's iron an estimate from its tier
+          if [ "${{ matrix.setup }}" = "silentgear-only" ]; then
+            mkdir -p config/silentcrossroads
+            cat > config/silentcrossroads/difficulty.json <<'JSON'
+          {"dimensions": {"sc_test:void": {"name": "the Test Void", "entry": 1.25, "danger": 0.25}},
+           "materials": {
+            "silentgear:crimson_iron": {"source": "ore", "rarity": "uncommon", "dimension": "nether"},
+            "silentgear:azure_silver": {"source": "ore", "rarity": "rare", "dimension": "sc_test:void", "danger": true},
+            "silentgear:crimson_steel": {"source": "crafted", "from": ["silentgear:crimson_iron"], "steps": 3},
+            "silentgear:azure_electrum": {"source": "crafted", "from": ["silentgear:azure_silver"], "after": ["silentgear:crimson_steel"]},
+            "silentgear:tyrian_steel": {"difficulty": 4.25}}}
+          JSON
+          fi
           # the tech setup leaves Quartzsteel out with the startup config: its data must switch off without errors
           if [ "${{ matrix.setup }}" = "with-tech" ]; then
             mkdir -p config
@@ -266,6 +280,17 @@ jobs:
                       export_ok &= ingame.get("silentcrossroads:quartzsteel") == "no" and ingame.get("silentcrossroads:kinetic_brass") == "yes"
               else:
                   export_ok &= len(rows) > 0 and all(r["durability"] != "" for r in rows[:20])
+              if scope == "usable" and "${{ matrix.setup }}" == "silentgear-only":
+                  # the modpack difficulty file's scores (ore 1.5 + Nether 0.5; ore 2 + 1.25 + 0.25 + 0.25 danger;
+                  # crafted from 2 plus two steps; at least its ingredient; set outright) and an estimate
+                  want = {"silentgear:crimson_iron": ("2", "difficulty.json"), "silentgear:azure_silver": ("3.75", "difficulty.json"),
+                          "silentgear:crimson_steel": ("2.5", "difficulty.json"), "silentgear:azure_electrum": ("3.75", "difficulty.json"),
+                          "silentgear:tyrian_steel": ("4.25", "difficulty.json"), "silentgear:iron": ("1.5", "estimate (iron tier)")}
+                  got = {r["id"]: (r["difficulty"], r["difficulty from"]) for r in rows}
+                  for k, v in want.items():
+                      if got.get(k) != v:
+                          print(f"difficulty of {k}: {got.get(k)}, expected {v}"); export_ok = False
+                  print(f"Modpack difficulty file scores: {all(got.get(k) == v for k, v in want.items())}")
           print(f"Export written: {export_ok}")
           # any problem the casting check lists (CastingCheck) fails the run
           cast_problems = [l for l in log if "[casting check]" in l and "casting problems:" in l]
