@@ -96,6 +96,13 @@ public final class TraitEvents {
         for (Found f : TraitScan.find(weapon, Hook.EMC_KILL)) {
             ModApis.ProjectE.addEmc(player, (long) (f.value() * killed.getMaxHealth() * reward));
         }
+        for (Found f : TraitScan.find(weapon, Hook.CAPTURING)) {
+            // like Apotheosis' Capturing: a chance for the mob's spawn egg, never from bosses
+            if (killed instanceof Player || ModHookEffect.isChampion(killed)) continue;
+            if (random.nextFloat() >= f.value() * reward) continue;
+            net.minecraft.world.item.SpawnEggItem egg = net.minecraft.world.item.SpawnEggItem.byId(killed.getType());
+            if (egg != null) killed.spawnAtLocation(new ItemStack(egg));
+        }
     }
 
     @SubscribeEvent

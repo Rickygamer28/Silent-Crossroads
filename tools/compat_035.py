@@ -180,6 +180,6 @@ MAIN_SETS = [
     ("resonating_gem", {"main": ["stellar", "refractive", "lustrous", "lucky"], "setting": ["sc:starlit", "sc:farsight"]}),
     ("soul_shard", {"main": ["sc:soulbound", "sc:weakening", "cursed", "jagged"], "setting": ["cursed", "mighty"]}),
     ("bismuth_crystal", {"main": ["refractive", "lustrous", "crushing", "brilliant"], "setting": ["lucky", "sc:gilded"]}),
-    ("luminous_crystal", {"main": ["lustrous", "lucky", "sc:experience_mend", "brilliant"]}),
+    ("luminous_crystal", {"main": ["lustrous", "lucky", "sc:experience_mend", "sc:champion_bane"]}),
     ("uraninite", {"main": ["accelerate", "jagged", "sc:radiation_shield", "hard"], "setting": ["magnetic", "mighty"]}),
 ] + _c36.MAIN_SETS + _c38.MAIN_SETS

@@ -421,7 +421,7 @@ t("divine_soulshard", setting=["sc:divinity", "cure_wither"], stage="L")
 t("phylactery_shard", setting=["sc:blood_pact", "sc:evoker", "cursed"], stage="L")
 # --- Apotheosis
 t("gem_dust", setting=["sc:keen_edge", "lucky"], stage="M")
-t("timeworn_fabric", grip=["sc:keen_edge", "flexible", "sc:lucky_strike"], lining=["sc:evasive", "flexible"], stage="M")
+t("timeworn_fabric", grip=["sc:quickdraw", "flexible", "sc:capturing"], lining=["sc:evasive", "flexible"], stage="M")
 # --- Deeper and Darker
 t("sculk_bone", rod=["sc:echo_sense", "flexible", "kitty_vision"], stage="M")
 t("resonarium", coating=["sc:echo_sense", "bastion", "sc:sculk_bane"], stage="M")

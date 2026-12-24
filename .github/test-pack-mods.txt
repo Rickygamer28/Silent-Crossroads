@@ -93,3 +93,8 @@ modern-industrialization 405388 9878258
 extreme-reactors 250277 7344744
 zerocore 247921 7344742
 biggerreactors-rework 1760630 9882210
+apotheosis 313970 10463756
+apothic-attributes 898963 9006294
+apothic-enchanting 1063926 9095862
+apothic-spawners 986583 8469405
+placebo 283644 9153039

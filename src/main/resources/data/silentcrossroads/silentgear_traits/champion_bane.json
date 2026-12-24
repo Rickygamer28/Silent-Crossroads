@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "gear_type": "silentgear:tool",
+      "type": "silentgear:gear_type"
+    }
+  ],
+  "description": {
+    "translate": "trait.silentcrossroads.champion_bane.desc"
+  },
+  "effects": [
+    {
+      "hook": "champion_bane",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.15
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.champion_bane"
+  }
+}

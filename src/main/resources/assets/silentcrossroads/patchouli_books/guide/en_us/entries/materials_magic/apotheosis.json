@@ -6,7 +6,14 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Silent Gear materials from Apotheosis: Gem Dust, Godforged Pearl, Luminous Crystal and Timeworn Fabric.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Apotheosis, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/arcane_sands",
+      "title": "Arcane Sands",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Rime Strike III, Cinder Strike III (tip); Overflow III, Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_arcane_sands"
     },
     {
       "type": "patchouli:spotlight",
@@ -19,21 +26,28 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/godforged_pearl",
       "title": "Godforged Pearl",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Keen Edge III, Armor Shredder III, Vampiric III (tip); Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Keen Edge IV, Giant Slayer IV, Vampiric IV (tip); Mighty IV (setting).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_godforged_pearl"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/luminous_crystal",
       "title": "Luminous Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1568 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Lucky II, Experience Mend II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1725 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Lucky II, Experience Mend II (head); Armor Shredder II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_luminous_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/mysterious_scrap_metal",
+      "title": "Mysterious Scrap Metal",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Coating, Binding.$(br)$(metal)$(l)Traits:$() Armor Piercer I, Sturdy I (coating); Malleable I (binding).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_mysterious_scrap_metal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/timeworn_fabric",
       "title": "Timeworn Fabric",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Keen Edge II, Flexible II, Lucky Strike II (grip); Evasive II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Quickdraw II, Flexible II, Capturing II (grip); Evasive II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_timeworn_fabric"
     }
   ],

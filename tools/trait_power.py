@@ -85,6 +85,8 @@ ATTRIBUTES.update({
     "apothic_attributes:crit_damage": 30, "apothic_attributes:armor_pierce": 2, "apothic_attributes:armor_shred": 60,
     "apothic_attributes:overheal": 20, "apothic_attributes:prot_pierce": 2, "apothic_attributes:prot_shred": 60,
     "apothic_attributes:arrow_damage": 60, "apothic_attributes:arrow_velocity": 20, "apothic_attributes:draw_speed": 30,
+    "apothic_attributes:cold_damage": 8, "apothic_attributes:fire_damage": 8,  # magic damage per hit, plus slow or fire
+    "apothic_attributes:current_hp_damage": 250,
     "apothic_attributes:healing_received": 40, "apothic_attributes:mining_speed": 40, "apothic_attributes:experience_gained": 30,
     "ars_nouveau:ars_nouveau.perk.max_mana": 0.25, "ars_nouveau:ars_nouveau.perk.mana_regen": 2,
     "ars_nouveau:ars_nouveau.perk.spell_damage": 3, "thaumaturge:vis_discount": 40,
@@ -129,6 +131,8 @@ HOOKS = {
     "tail_drop": lambda f: 1.0 * f.get("value_per_level", 0),
     "shell_retreat": lambda f: 1.0 * f.get("value_per_level", 0),
     "heat_sink": lambda f: 1.0 * f.get("value_per_level", 0),
+    "champion_bane": lambda f: 40 * f.get("value_per_level", 0),  # bosses and elites only
+    "capturing": lambda f: 400 * f.get("value_per_level", 0),
     "cannon_blast": lambda f: 3 * f.get("value_per_level", 0) * 8 / max(2, f.get("amount", 6)),  # Static Discharge's scale
 }
 HOOKS["energy_effect"] = lambda f: ON_YOU.get(f.get("effect"), ON_YOU_DEFAULT)

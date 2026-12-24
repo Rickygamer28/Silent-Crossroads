@@ -245,6 +245,18 @@
   }
  },
  "arcane_essence": {},
+ "arcane_sands": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
  "arcane_spirit": {
   "silentgear:coating": {
    "armor_durability": [
@@ -3920,6 +3932,28 @@
    "repair_efficiency": [
     0.05,
     "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "mysterious_scrap_metal": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
    ]
   }
  },

@@ -43,6 +43,9 @@ DIM = {"overworld": 0.0, "nether": 0.5, "end": 1.5, "mod": 1.0,
 DIM_DANGER = {"undergarden": 0.25, "otherside": 0.25}
 ORE = {"common": 1.0, "uncommon": 1.5, "rare": 2.0}
 BOSS = {1: 3.0, 2: 3.75, 3: 4.5, 4: 5.0}
+# Apotheosis world tiers (Haven, then Frontier for common affix gear, Ascent for an invader kill, Summit for the Wither,
+# Pinnacle for the dragon): where each rarity's salvage material comes in for real
+APOTH_TIER = {"haven": 1.25, "frontier": 2.0, "ascent": 2.75, "summit": 3.5, "pinnacle": 4.5}
 
 # id: (source, details, depth, gate, note)
 #   ore: (dimension, rarity)   mob / chest: dimension   boss: (dimension, tier, boss)
@@ -260,7 +263,8 @@ GEMS = {
     "fluix": ('crafted', 1.5, 1, 0.0, 'charged certus, redstone and quartz in water'),
     "fluorite": ("ore", ("overworld", "uncommon"), 1, 0.0, "Mekanism ore"),
     "fluxite": ("crafted", 2.0, 1, 0.5, "charged amethyst, or from platinum ore processing"),
-    "luminous_crystal": ("mob", "overworld", 2, 0.0, "salvaged from rare affix gear"),
+    "luminous_crystal": ("crafted", APOTH_TIER["ascent"], 1, 0.0, "salvaged from rare affix gear, common from the "
+                                                                    "Ascent world tier"),
     "mana_diamond": ("crafted", 2.0, 1, 0.5, "diamond in a mana pool"),
     "moonstone_shard": ("ore", ("overworld", "uncommon"), 1, 1.0, "Pastel ore, hidden until late in the Pastel progression"),
     "myalite_crystal": ("ore", ("end", "common"), 1, 0.0, "crystals in the End highlands"),
@@ -586,7 +590,8 @@ PARTS = {
     "glistering_honey_crystal": ('ore', ("bumblezone", 'uncommon'), 1, 0.25, 'Bumblezone crystals, taken with a gentle touch'),
     "glowstone_hook": ('crafted', 1.25, 1, 0.0, 'glowstone and an iron hook'),
     "glutton_fish_eye": ('mob', 'overworld', 1, 0.0, 'dropped by glutton_fish'),
-    "godforged_pearl": ('mob', 'overworld', 1, 1.0, 'salvaged from mythic affix gear'),
+    "godforged_pearl": ("crafted", APOTH_TIER["pinnacle"], 1, 0.0, "salvaged from mythic affix gear, which only drops "
+                                                                    "from the Summit world tier and mostly in Pinnacle"),
     "gold_hook": ('crafted', 1.0, 1, 0.0, 'crafting_shaped: nuggets/gold, iron_hook'),
     "golden_line": ('crafted', 1.5, 1, 0.0, 'crafting_shaped: ingots/gold, fishing_line'),
     "golden_string": ('crafted', 1.5, 1, 0.0, 'crafting_shapeless: strings, nuggets/gold'),
@@ -757,7 +762,8 @@ PARTS = {
     "thaumic_fabric": ('crafted', 1.5, 1, 0.25, 'wool and string at the arcane workbench'),
     "thrasher_tooth": ('mob', 'overworld', 1, 0.0, 'dropped by great_thrasher, thrasher'),
     "tigers_eye": ('chest', "antarchy", 1, 0.0, 'chests: generic, treasure'),
-    "timeworn_fabric": ('crafted', 2.0, 1, 0.0, 'salvaging: affix, uncommon'),
+    "timeworn_fabric": ("crafted", APOTH_TIER["frontier"], 1, 0.0, "salvaged from uncommon affix gear (Frontier world "
+                                                                   "tier)"),
     "treated_leather": ('crafted', 1.5, 1, 0.0, 'crafting_shapeless: tannin, leathers'),
     "treated_wood": ('crafted', 1.0, 1, 0.0, 'crafting_shaped: treated_wood'),
     "troll_leather": ('mob', 'overworld', 1, 0.5, 'trolls'),

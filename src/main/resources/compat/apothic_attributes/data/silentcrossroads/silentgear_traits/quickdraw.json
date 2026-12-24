@@ -1,0 +1,29 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.quickdraw.desc"
+  },
+  "effects": [
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "apothic_attributes:draw_speed",
+            "operation": "add_value",
+            "values": [
+              0.1,
+              0.2,
+              0.3,
+              0.4
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 4,
+  "name": {
+    "translate": "trait.silentcrossroads.quickdraw"
+  }
+}

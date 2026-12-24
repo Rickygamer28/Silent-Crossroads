@@ -454,6 +454,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/mysterious_scrap_metal",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/obsidian_hook",
       "required": false
     },

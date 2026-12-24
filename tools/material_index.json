@@ -131,6 +131,10 @@
   "item": "irons_spellbooks:arcane_ingot",
   "mod": "irons_spellbooks"
  },
+ "arcane_sands": {
+  "item": "apotheosis:arcane_sands",
+  "mod": "apotheosis"
+ },
  "arcane_silver": {
   "item": "voidinspire:arcane_silver_ingot",
   "mod": "voidinspire"
@@ -1630,6 +1634,10 @@
  "myalite_crystal": {
   "item": "quark:myalite_crystal",
   "mod": "quark"
+ },
+ "mysterious_scrap_metal": {
+  "item": "apotheosis:mysterious_scrap_metal",
+  "mod": "apotheosis"
  },
  "naga_fang": {
   "item": "mowziesmobs:naga_fang",

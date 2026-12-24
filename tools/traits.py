@@ -849,7 +849,7 @@ ASSIGN = {}
 # 0.38: the twelve new mods' traits (tools/compat_038.py)
 import compat_038 as _c38  # noqa: E402
 
-_c38.define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL)
+_c38.define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=attr)
 
 
 def give(trait_id, level, *materials, part=None, fixed=False):

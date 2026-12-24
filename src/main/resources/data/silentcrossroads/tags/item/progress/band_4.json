@@ -198,6 +198,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/godforged_pearl",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/ice_dragon_heart",
       "required": false
     },
