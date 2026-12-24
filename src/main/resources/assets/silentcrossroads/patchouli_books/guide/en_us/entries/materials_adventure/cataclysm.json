@@ -139,7 +139,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/void_core",
       "title": "Void Core",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Rift I, Void Ward I, Chant Ward III (coating); Shade III, Steadfast I (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): dropped by mobs in the End (somewhere dangerous).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Void Rift I, Void Ward I, Chant Ward III (coating); Shade III, Steadfast I (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): dropped by mobs in the End.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_void_core"
     },
     {

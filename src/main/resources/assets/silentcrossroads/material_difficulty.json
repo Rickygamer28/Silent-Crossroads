@@ -4731,8 +4731,7 @@
  },
  "void_core": {
   "band": 3,
-  "d": 3.75,
-  "danger": true,
+  "d": 3.5,
   "dim": "end",
   "src": "mob"
  },

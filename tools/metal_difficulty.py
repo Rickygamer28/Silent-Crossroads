@@ -896,7 +896,6 @@ DANGER.update({
     "speed_stinger_scale": (0.25, 'a Book of Dragons dragon'),
     "stymphalian_feather": (0.25, 'stymphalian birds'),
     "thrasher_tooth": (0.25, 'deep ocean'),
-    "void_core": (0.25, 'the End'),
     "werewolf_bone": (0.25, 'werewolves'),
     "werewolf_fur": (0.25, 'werewolves'),
     "whispering_death_scale": (0.5, 'a Book of Dragons dragon'),
