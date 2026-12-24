@@ -106,11 +106,19 @@
       "required": false
     },
     {
+      "id": "#c:ingots/nethersteel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/perfect_buddysteel",
       "required": false
     },
     {
       "id": "#c:ingots/pink_slime",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/quantum_alloy",
       "required": false
     },
     {

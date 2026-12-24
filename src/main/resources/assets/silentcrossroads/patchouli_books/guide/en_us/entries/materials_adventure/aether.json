@@ -2,7 +2,7 @@
   "name": "The Aether",
   "icon": "aether:textures/block/construction/aerogel.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 199,
+  "sortnum": 203,
   "pages": [
     {
       "type": "patchouli:text",

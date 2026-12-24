@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "gear_type": "silentgear:tool",
+      "type": "silentgear:gear_type"
+    }
+  ],
+  "description": {
+    "translate": "trait.silentcrossroads.energised.desc"
+  },
+  "effects": [
+    {
+      "cost": 0,
+      "hook": "energy_storage",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 60000
+    },
+    {
+      "cost": 250,
+      "hook": "energy_strike",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.06
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.energised"
+  }
+}

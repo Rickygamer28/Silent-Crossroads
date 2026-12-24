@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createbigcannons:spring_wire",
+      "required": false
+    }
+  ]
+}

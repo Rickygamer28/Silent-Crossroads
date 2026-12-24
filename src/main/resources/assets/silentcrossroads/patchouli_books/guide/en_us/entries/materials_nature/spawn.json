@@ -2,7 +2,7 @@
   "name": "Spawn",
   "icon": "minecraft:turtle_scute",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 190,
+  "sortnum": 194,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,7 +2,7 @@
   "name": "Hybrid Aquatic",
   "icon": "hybrid_aquatic:textures/item/black_pearl.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 163,
+  "sortnum": 167,
   "pages": [
     {
       "type": "patchouli:text",

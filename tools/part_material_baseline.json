@@ -1008,6 +1008,20 @@
    ]
   }
  },
+ "copper_wire": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
  "corrupted_tear": {
   "silentgear:coating": {
    "armor_durability": [
@@ -4098,6 +4112,20 @@
   }
  },
  "overcharged_crystal": {},
+ "overcharged_wire": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
  "perditio_vis_crystal": {
   "silentgear:coating": {
    "armor_durability": [
@@ -5167,6 +5195,14 @@
    "rarity": [
     15.0,
     "ADD"
+   ]
+  }
+ },
+ "spring_wire": {
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
    ]
   }
  },

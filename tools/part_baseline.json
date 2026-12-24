@@ -540,6 +540,17 @@
    "repair_efficiency": -0.3
   }
  },
+ "cast_iron": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 70.0,
+   "harvest_speed": 0.9,
+   "rarity": 9.0
+  }
+ },
  "celestial_concord": {
   "silentgear:rod": {
    "durability": 0.2
@@ -1638,6 +1649,28 @@
    "rarity": 12.0
   }
  },
+ "entro_crystal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 139.0,
+   "harvest_speed": 1.5,
+   "rarity": 14.0
+  }
+ },
+ "entro_ingot": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 179.0,
+   "harvest_speed": 1.6,
+   "rarity": 15.0
+  }
+ },
  "eternium": {
   "silentgear:coating": {
    "armor_durability": 0.7,
@@ -2552,6 +2585,25 @@
    "rarity": 16.0
   }
  },
+ "nethersteel": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.5,
+   "durability": 316.0,
+   "harvest_speed": 1.9,
+   "rarity": 16.0
+  }
+ },
  "netherveil_steel": {
   "silentgear:rod": {
    "durability": 0.2
@@ -2719,6 +2771,39 @@
    "durability": 1350.0,
    "harvest_speed": 2.7,
    "rarity": 22.0
+  }
+ },
+ "overcharged_diamond": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 250.0,
+   "harvest_speed": 1.5,
+   "rarity": 15.0
+  }
+ },
+ "overcharged_gold": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.2,
+   "durability": 30.0,
+   "harvest_speed": 0.9,
+   "rarity": 10.0
+  }
+ },
+ "overcharged_iron": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 84.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
   }
  },
  "palis_crystal": {
@@ -3060,6 +3145,25 @@
    "durability": 52.0,
    "harvest_speed": 1.7,
    "rarity": 14.0
+  }
+ },
+ "quantum_alloy": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.5,
+   "durability": 300.0,
+   "harvest_speed": 2.0,
+   "rarity": 18.0
   }
  },
  "quantum_iridite": {

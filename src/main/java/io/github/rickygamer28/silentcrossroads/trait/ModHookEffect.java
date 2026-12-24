@@ -73,6 +73,7 @@ public class ModHookEffect extends TraitEffect {
     /** Static Discharge: hits since the last shock. */
     private static final String DISCHARGE_HITS = "silentcrossroads_discharge_hits";
     private static final int DISCHARGE_EVERY = 8;
+    private static final String BLAST_HITS = "silentcrossroads_blast_hits";
 
     /** Whether an area effect may hit this mob: never players, anyone's pets, villagers and other NPCs, or armor stands. */
     /** Whether an area effect may touch this entity: never players, armor stands, villagers and other NPCs, or pets. */
@@ -328,6 +329,32 @@ public class ModHookEffect extends TraitEffect {
                     }
                 }
                 data.putInt(DISCHARGE_HITS, hits);
+                yield baseValue;
+            }
+            case CANNON_BLAST -> {
+                // Create Big Cannons: every Nth hit with the gear bursts like a shell round the target (enemies only,
+                // no block damage)
+                CompoundTag data = player.getPersistentData();
+                int hits = data.getInt(BLAST_HITS) + 1;
+                int every = Math.max(2, Math.round(amount));
+                if (hits >= every) {
+                    hits = 0;
+                    if (player.level() instanceof net.minecraft.server.level.ServerLevel server) {
+                        server.sendParticles(net.minecraft.core.particles.ParticleTypes.EXPLOSION, target.getX(),
+                                target.getY(0.5), target.getZ(), 1, 0, 0, 0, 0);
+                        server.playSound(null, target.blockPosition(), net.minecraft.sounds.SoundEvents.GENERIC_EXPLODE.value(),
+                                net.minecraft.sounds.SoundSource.PLAYERS, 0.6f, 1.2f);
+                    }
+                    for (LivingEntity near : player.level().getEntitiesOfClass(LivingEntity.class, target.getBoundingBox().inflate(3))) {
+                        if (near == target || near == player || !spareable(near, player)) continue;
+                        near.hurt(player.level().damageSources().explosion(null, null), value * lvl * damageBonus());  // no attacker: no hit traits again
+                        double dx = near.getX() - target.getX(), dz = near.getZ() - target.getZ();
+                        double len = Math.max(0.1, Math.sqrt(dx * dx + dz * dz));
+                        near.push(dx / len * 0.6, 0.25, dz / len * 0.6);
+                        near.hurtMarked = true;
+                    }
+                }
+                data.putInt(BLAST_HITS, hits);
                 yield baseValue;
             }
             case KINDLING -> {
@@ -615,7 +642,9 @@ public class ModHookEffect extends TraitEffect {
         ARROW_EFFECT, ARROW_DAMAGE,
         // 0.38's new mods: Deep Aether skyjade (stronger the newer it is), Nature's Aura repair from aura, Neo Vitae
         // health for damage
-        SKYJADE, NATURES_AURA, LIFE_TITHE;
+        SKYJADE, NATURES_AURA, LIFE_TITHE,
+        // Create Big Cannons: every Nth hit bursts round the target
+        CANNON_BLAST;
 
         public static final Codec<Hook> CODEC = StringRepresentable.fromEnum(Hook::values);
 

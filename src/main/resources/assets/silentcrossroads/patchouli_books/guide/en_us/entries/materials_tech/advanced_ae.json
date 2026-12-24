@@ -1,0 +1,25 @@
+{
+  "name": "AdvancedAE",
+  "icon": "minecraft:redstone",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 127,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from AdvancedAE: Quantum Alloy.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/quantum_alloy",
+      "title": "Quantum Alloy",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2000 durability.$(br)$(metal)$(l)Traits:$() Light III, Accelerate III, Quantum Tunnel III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made in a machine.",
+      "flag": "silentcrossroads_tag_c_ingots_quantum_alloy"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Overclock II.",
+      "flag": "silentcrossroads_tag_c_ingots_quantum_alloy"
+    }
+  ],
+  "flag": "mod:advanced_ae"
+}

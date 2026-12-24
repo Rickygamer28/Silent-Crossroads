@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "gear_type": "silentgear:tool",
+      "type": "silentgear:gear_type"
+    }
+  ],
+  "description": {
+    "translate": "trait.silentcrossroads.cannon_blast.desc"
+  },
+  "effects": [
+    {
+      "amount": 6,
+      "hook": "cannon_blast",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 2
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.cannon_blast"
+  }
+}

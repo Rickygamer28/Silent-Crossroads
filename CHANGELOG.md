@@ -16,6 +16,12 @@ new traits and stats the next time you log in.
 - **Neo Vitae:** Hellforged (Life Tithe: half a heart per hit for more damage while above half health) and its
   demons' fangs, marrow, hearts, cores, plates and spiritus gems.
 
+- **Create: New Age:** Overcharged Iron, Gold and Diamond (Energised: holds Forge Energy and spends a little per hit
+  for more damage), Copper Wire and Overcharged Golden Wire.
+- **Create Big Cannons:** Cast Iron and Nethersteel (Cannon Blast: every 6th hit bursts round the target), Spring Wire.
+- **AdvancedAE:** Quantum Alloy (Quantum Tunnel: blink ahead).
+- **ExtendedAE:** Entro Crystal and Entro Infused Ingot (ME Link).
+
 ### Traits
 
 - **Fewer copies, each one does something.** 47 traits that did the same thing as another were folded into it. Your

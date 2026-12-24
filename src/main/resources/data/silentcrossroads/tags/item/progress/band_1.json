@@ -94,6 +94,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/cast_iron",
+      "required": false
+    },
+    {
       "id": "#c:ingots/chrome",
       "required": false
     },
@@ -139,6 +143,14 @@
     },
     {
       "id": "#c:ingots/nichrome",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/overcharged_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/overcharged_iron",
       "required": false
     },
     {
@@ -251,6 +263,10 @@
     },
     {
       "id": "#silentcrossroads:materials/copper_line",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/copper_wire",
       "required": false
     },
     {
@@ -491,6 +507,10 @@
     },
     {
       "id": "#silentcrossroads:materials/spikey_claws",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/spring_wire",
       "required": false
     },
     {

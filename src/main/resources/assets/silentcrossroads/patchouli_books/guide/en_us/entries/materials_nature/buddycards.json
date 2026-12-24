@@ -2,7 +2,7 @@
   "name": "Buddycards",
   "icon": "buddycards:textures/item/buddysteel_ingot.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 142,
+  "sortnum": 143,
   "pages": [
     {
       "type": "patchouli:text",

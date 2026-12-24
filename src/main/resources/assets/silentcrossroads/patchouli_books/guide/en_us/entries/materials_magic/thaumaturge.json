@@ -2,7 +2,7 @@
   "name": "Thaumaturge",
   "icon": "thaumaturge:textures/item/crystal_planter.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 193,
+  "sortnum": 197,
   "pages": [
     {
       "type": "patchouli:text",

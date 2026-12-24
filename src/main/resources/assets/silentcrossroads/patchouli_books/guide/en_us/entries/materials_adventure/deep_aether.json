@@ -2,7 +2,7 @@
   "name": "Deep Aether",
   "icon": "minecraft:wither_skeleton_skull",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 146,
+  "sortnum": 149,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,7 +2,7 @@
   "name": "Deeper and Darker",
   "icon": "deeperdarker:textures/item/heart_of_the_deep.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 147,
+  "sortnum": 150,
   "pages": [
     {
       "type": "patchouli:text",

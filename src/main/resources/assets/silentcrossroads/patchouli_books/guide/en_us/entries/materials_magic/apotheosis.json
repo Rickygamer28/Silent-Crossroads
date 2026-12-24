@@ -2,7 +2,7 @@
   "name": "Apotheosis",
   "icon": "apotheosis:textures/items/luminous_crystal_shard.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 131,
+  "sortnum": 132,
   "pages": [
     {
       "type": "patchouli:text",

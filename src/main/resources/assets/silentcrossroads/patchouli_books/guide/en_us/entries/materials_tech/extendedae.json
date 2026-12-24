@@ -1,0 +1,27 @@
+{
+  "name": "ExtendedAE",
+  "icon": "minecraft:redstone",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 160,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from ExtendedAE: Entro Crystal and Entro Infused Ingot.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/entro",
+      "title": "Entro Crystal",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1818 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, ME Link I (head); Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted (takes time).",
+      "flag": "silentcrossroads_tag_c_gems_entro"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/infused_entro",
+      "title": "Entro Infused Ingot",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1818 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Refractive I, ME Link I (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_infused_entro"
+    }
+  ],
+  "flag": "mod:extendedae"
+}

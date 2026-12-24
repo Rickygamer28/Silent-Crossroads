@@ -2,11 +2,11 @@
   "name": "Hot Metals",
   "icon": "productivemetalworks:textures/block/high_powered_heating_coil_side_off.png",
   "category": "silentcrossroads:foundry",
-  "sortnum": 212,
+  "sortnum": 216,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "These melt above 1500, out of reach of lava and powered coils: use soul lava or high-powered heating coils (3000). Only the ones your pack has can be made.$(br)$(li)$(hot)$(l)1550:$() Ingot of the Depths",
+      "text": "These melt above 1500, out of reach of lava and powered coils: use soul lava or high-powered heating coils (3000). Only the ones your pack has can be made.$(br)$(li)$(hot)$(l)1550:$() Ingot of the Depths and Nethersteel",
       "title": "Hot Metals"
     },
     {

@@ -2,7 +2,7 @@
   "name": "Ars Nouveau",
   "icon": "ars_nouveau:textures/item/abjuration_essence.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 135,
+  "sortnum": 136,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,7 +2,7 @@
   "name": "Embers",
   "icon": "embers:textures/item/ashen_fabric.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 152,
+  "sortnum": 155,
   "pages": [
     {
       "type": "patchouli:text",

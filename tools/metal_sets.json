@@ -402,6 +402,18 @@
   "level": 2
  },
  {
+  "id": "nethersteel",
+  "difficulty": 3.0,
+  "half": "ember",
+  "level": 2
+ },
+ {
+  "id": "quantum_alloy",
+  "difficulty": 3.0,
+  "half": "tech",
+  "level": 2
+ },
+ {
   "id": "crimson_gem",
   "difficulty": 3.0,
   "half": "blood",

@@ -2,7 +2,7 @@
   "name": "Dragons of Berk",
   "icon": "minecraft:wither_skeleton_skull",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 150,
+  "sortnum": 153,
   "pages": [
     {
       "type": "patchouli:text",

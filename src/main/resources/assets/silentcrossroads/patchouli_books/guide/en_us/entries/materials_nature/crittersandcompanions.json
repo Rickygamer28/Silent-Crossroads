@@ -2,7 +2,7 @@
   "name": "Critters and Companions",
   "icon": "crittersandcompanions:textures/item/dragonfly_wing.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 145,
+  "sortnum": 148,
   "pages": [
     {
       "type": "patchouli:text",

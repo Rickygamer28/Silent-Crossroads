@@ -2,7 +2,7 @@
   "name": "Antarchy",
   "icon": "antarchy:textures/item/basilisk_fang.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 130,
+  "sortnum": 131,
   "pages": [
     {
       "type": "patchouli:text",
