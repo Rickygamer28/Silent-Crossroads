@@ -29,6 +29,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:keen_flight"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:dazing_shot"
         }
       ]
     }

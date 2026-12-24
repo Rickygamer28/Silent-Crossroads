@@ -62,6 +62,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:sculk_whisper"
         }
       ]
     }
