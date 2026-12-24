@@ -60,8 +60,7 @@ import java.util.Set;
  *   villager); these use alloys, so they run with the full test pack and are skipped with fewer mods</li>
  *   <li>0.38's hooks: Skyjade Edge (a new skyjade sword beats a worn one) and Life Tithe (a hellforged hit costs life
  *   above half health and deals more, and never takes you below half), Cannon Blast (the 6th cast iron hit hurts the
- *   husk beside the target, never a villager), Polarity (a scarlet neodymium hit pulls the husk towards you, an azure
- *   one throws it away)</li>
+ *   husk beside the target, never a villager)</li>
  *   <li>performance: how long hits with trait-heavy swords take in a crowd of 40 mobs and how long their inventory
  *   ticks take, logged, with a generous limit (against a plain sword's hit, which in a big pack is mostly other mods'
  *   handlers) that only a runaway trait would pass</li>
@@ -115,7 +114,6 @@ public final class TraitCheck {
         cases.put("Skyjade Edge", () -> skyjadeEdge(level, player, at, problems));
         cases.put("Life Tithe", () -> lifeTithe(level, player, at, problems));
         cases.put("Cannon Blast", () -> cannonBlast(level, player, at, problems));
-        cases.put("Polarity", () -> polarity(level, player, at, problems));
         cases.put("performance", () -> performance(level, player, at, problems));
         for (Map.Entry<String, Case> c : cases.entrySet()) {
             try {
@@ -463,31 +461,6 @@ public final class TraitCheck {
             target.discard();
             near.discard();
             villager.discard();
-        }
-        return null;
-    }
-
-    /** Polarity (Alex's Caves neodymium): a scarlet hit pulls the target towards you, an azure hit throws it away. */
-    private static String polarity(ServerLevel level, Player player, BlockPos at, List<String> problems) {
-        ItemStack scarlet = build(SWORD, Map.of("main", "scarlet_neodymium"), problems);
-        ItemStack azure = build(SWORD, Map.of("main", "azure_neodymium"), problems);
-        if (scarlet.isEmpty() || azure.isEmpty()) return "no neodymium swords";
-        Mob target = mob(level, EntityType.HUSK, at, 0);
-        if (target == null) return "couldn't make a husk";
-        try {
-            // the player stands 4 blocks north (-z) of the husk: towards the player is -z
-            double[] moved = new double[2];
-            ItemStack[] swords = {scarlet, azure};
-            for (int i = 0; i < 2; i++) {
-                player.setItemInHand(InteractionHand.MAIN_HAND, swords[i]);
-                target.setDeltaMovement(net.minecraft.world.phys.Vec3.ZERO);
-                hit(level, player, target, 1f);
-                moved[i] = target.getDeltaMovement().z;
-            }
-            if (!(moved[0] < 0)) problems.add("Scarlet Pull didn't pull the husk towards the player (z " + moved[0] + ")");
-            if (!(moved[1] > 0.5)) problems.add("Azure Push didn't throw the husk away (z " + moved[1] + ")");
-        } finally {
-            target.discard();
         }
         return null;
     }

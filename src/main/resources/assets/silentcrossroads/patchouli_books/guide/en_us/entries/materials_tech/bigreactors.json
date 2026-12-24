@@ -2,7 +2,7 @@
   "name": "Extreme Reactors",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 163,
+  "sortnum": 162,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,7 +2,7 @@
   "name": "Twilight Delight",
   "icon": "minecraft:turtle_scute",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 212,
+  "sortnum": 211,
   "pages": [
     {
       "type": "patchouli:text",

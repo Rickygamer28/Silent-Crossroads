@@ -2,7 +2,7 @@
   "name": "L_Ender's Cataclysm",
   "icon": "cataclysm:textures/item/amethyst_crab_shell.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 178,
+  "sortnum": 177,
   "pages": [
     {
       "type": "patchouli:text",

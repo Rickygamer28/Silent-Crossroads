@@ -2,7 +2,7 @@
   "name": "Auroral",
   "icon": "minecraft:wither_skeleton_skull",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 139,
+  "sortnum": 138,
   "pages": [
     {
       "type": "patchouli:text",

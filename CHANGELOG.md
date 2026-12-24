@@ -27,8 +27,6 @@ new traits and stats the next time you log in.
 - **Extreme Reactors and Bigger Reactors Rework:** Yellorium, Cyanite, Blutonium, Magentite, Ludicrite, Ridiculite,
   Inanite and Insanite (Fission Core: makes its own Forge Energy and spends it on hits), Anglesite, Benitoite and
   Graphite.
-- **Alex's Caves:** Scarlet and Azure Neodymium (hits pull the target in, or throw it away), Tectonic Shard, Occult
-  Gem, Heavy Bone, Tough Hide, Corrodent Teeth, Sweet Tooth and Sea Glass.
 
 ### Traits
 

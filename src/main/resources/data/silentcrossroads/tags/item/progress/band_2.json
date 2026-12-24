@@ -82,10 +82,6 @@
       "required": false
     },
     {
-      "id": "#c:gems/occult_gem",
-      "required": false
-    },
-    {
       "id": "#c:gems/overcharged_diamond",
       "required": false
     },
@@ -454,10 +450,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/corrodent_teeth",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/crab_claw",
       "required": false
     },
@@ -675,10 +667,6 @@
     },
     {
       "id": "#silentcrossroads:materials/heart_of_the_sea",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/heavy_bone",
       "required": false
     },
     {
@@ -1030,10 +1018,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/sweet_tooth",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/taint_fibre",
       "required": false
     },
@@ -1067,10 +1051,6 @@
     },
     {
       "id": "#silentcrossroads:materials/timeworn_fabric",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/tough_hide",
       "required": false
     },
     {

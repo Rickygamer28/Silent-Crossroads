@@ -2,7 +2,7 @@
   "name": "Mekanism",
   "icon": "mekanism:textures/item/alloy_infused.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 180,
+  "sortnum": 179,
   "pages": [
     {
       "type": "patchouli:text",

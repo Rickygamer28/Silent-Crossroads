@@ -2,7 +2,7 @@
   "name": "ProjectExpansion",
   "icon": "projectexpansion:textures/item/matter/blue.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 193,
+  "sortnum": 192,
   "pages": [
     {
       "type": "patchouli:text",

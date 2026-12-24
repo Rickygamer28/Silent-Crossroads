@@ -388,7 +388,7 @@ MOD_ORDER = {
     "eidolon": [["pewter"], ["arcane_gold"], ["shadow_gem"]],
     "astralsorcery": [["starmetal"], ["rock_crystal"], ["celestial_crystal"]],
 }
-import compat_038 as _c38  # noqa: E402  (0.38: the thirteen new mods)
+import compat_038 as _c38  # noqa: E402  (0.38: the twelve new mods)
 MOD_ORDER.update(_c38.DIFF_MOD_ORDER)
 AFTER = {}
 for _steps in MOD_ORDER.values():
@@ -930,7 +930,7 @@ TIME.update({
     "sun_crystal": (0.25, 'charging in sunlight'),
 })
 
-# 0.38: the thirteen new mods (tools/compat_038.py)
+# 0.38: the twelve new mods (tools/compat_038.py)
 for _table, _new in ((METALS, _c38.DIFF_METALS), (GEMS, _c38.DIFF_GEMS), (PARTS, _c38.DIFF_PARTS)):
     assert not set(_table) & set(_new), set(_table) & set(_new)
     _table.update(_new)

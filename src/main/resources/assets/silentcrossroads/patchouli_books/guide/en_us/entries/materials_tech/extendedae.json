@@ -2,7 +2,7 @@
   "name": "ExtendedAE",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 162,
+  "sortnum": 161,
   "pages": [
     {
       "type": "patchouli:text",

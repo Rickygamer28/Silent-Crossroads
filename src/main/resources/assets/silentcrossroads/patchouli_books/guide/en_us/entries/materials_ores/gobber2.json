@@ -2,7 +2,7 @@
   "name": "Gobber",
   "icon": "gobber2:textures/item/gobber2_ingot.png",
   "category": "silentcrossroads:materials_ores",
-  "sortnum": 168,
+  "sortnum": 167,
   "pages": [
     {
       "type": "patchouli:text",

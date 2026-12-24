@@ -386,14 +386,6 @@
   ],
   "src": "farmed"
  },
- "azure_neodymium": {
-  "band": 1,
-  "d": 1.75,
-  "danger": true,
-  "dim": "overworld",
-  "rarity": "uncommon",
-  "src": "ore"
- },
  "basic_photovoltaic_cell": {
   "band": 1,
   "d": 1.25,
@@ -983,12 +975,6 @@
   "band": 1,
   "d": 1.25,
   "src": "crafted"
- },
- "corrodent_teeth": {
-  "band": 2,
-  "d": 2.0,
-  "dim": "overworld",
-  "src": "mob"
  },
  "corrupted_arcane_crystal": {
   "band": 2,
@@ -2417,12 +2403,6 @@
   ],
   "src": "alloy"
  },
- "heavy_bone": {
-  "band": 2,
-  "d": 2.0,
-  "dim": "overworld",
-  "src": "mob"
- },
  "heavy_hook": {
   "band": 1,
   "d": 1.5,
@@ -3437,13 +3417,6 @@
   "d": 2.5,
   "src": "crafted"
  },
- "occult_gem": {
-  "band": 2,
-  "d": 2.25,
-  "danger": true,
-  "dim": "overworld",
-  "src": "mob"
- },
  "old_cloth": {
   "band": 3,
   "boss": "Sacred Pontiff",
@@ -4161,14 +4134,6 @@
   "rarity": "uncommon",
   "src": "ore"
  },
- "scarlet_neodymium": {
-  "band": 1,
-  "d": 1.75,
-  "danger": true,
-  "dim": "overworld",
-  "rarity": "uncommon",
-  "src": "ore"
- },
  "sculk_bone": {
   "band": 3,
   "d": 3.5,
@@ -4181,13 +4146,6 @@
   "d": 3.0,
   "danger": true,
   "dim": "otherside",
-  "rarity": "uncommon",
-  "src": "ore"
- },
- "sea_glass": {
-  "band": 1,
-  "d": 1.5,
-  "dim": "overworld",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -4737,12 +4695,6 @@
   ],
   "src": "farmed"
  },
- "sweet_tooth": {
-  "band": 2,
-  "d": 2.25,
-  "dim": "overworld",
-  "src": "mob"
- },
  "sylvan_zanite": {
   "band": 2,
   "d": 2.25,
@@ -4783,13 +4735,6 @@
   "d": 2.0,
   "dim": "overworld",
   "src": "mob"
- },
- "tectonic_shard": {
-  "band": 4,
-  "boss": "Luxtructosaurus",
-  "d": 4.5,
-  "dim": "overworld",
-  "src": "boss"
  },
  "teleportation_core": {
   "band": 2,
@@ -4894,12 +4839,6 @@
   "dim": "overworld",
   "rarity": "common",
   "src": "ore"
- },
- "tough_hide": {
-  "band": 2,
-  "d": 2.0,
-  "dim": "overworld",
-  "src": "mob"
  },
  "treated_leather": {
   "band": 1,

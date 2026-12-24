@@ -111,7 +111,7 @@ P.update(_c36.P)
 for _mid, _items in _c36.EXTRA_ITEMS.items():
     P[_mid] = P[_mid][:3] + (P[_mid][3] + _items,) + P[_mid][4:]
 
-# 0.38: the thirteen new mods' parts (tools/compat_038.py)
+# 0.38: the twelve new mods' parts (tools/compat_038.py)
 import compat_038 as _c38  # noqa: E402
 
 assert not set(_c38.P) & set(P), set(_c38.P) & set(P)

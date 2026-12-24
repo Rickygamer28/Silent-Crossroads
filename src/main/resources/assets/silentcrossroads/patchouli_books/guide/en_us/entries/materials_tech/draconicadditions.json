@@ -2,7 +2,7 @@
   "name": "Draconic Additions",
   "icon": "draconicadditions:textures/item/crafting/chaos_heart.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 153,
+  "sortnum": 152,
   "pages": [
     {
       "type": "patchouli:text",

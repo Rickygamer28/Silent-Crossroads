@@ -118,8 +118,6 @@ final class MoltenMetalsData {
             new Spec("ridiculite", 0xFFC5A1CA, 8, 1600),
             new Spec("inanite", 0xFFD90E50, 8, 1700),
             new Spec("insanite", 0xFF39A986, 8, 1700),
-            new Spec("scarlet_neodymium", 0xFFB8323C, 8, 1400),
-            new Spec("azure_neodymium", 0xFF3550B8, 8, 1400),
             new Spec("bedrockium", 0xFF4A4A4A, 4, 3000),
             new Spec("fluix", 0xFF8A4FD8, 10, 1200),
             new Spec("terrasteel", 0xFF4CB84C, 9, 1300),

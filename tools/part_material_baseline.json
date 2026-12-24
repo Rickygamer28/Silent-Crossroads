@@ -1022,18 +1022,6 @@
    ]
   }
  },
- "corrodent_teeth": {
-  "silentgear:tip": {
-   "attack_damage": [
-    1.5,
-    "ADD"
-   ],
-   "durability": [
-    120.0,
-    "ADD"
-   ]
-  }
- },
  "corrupted_tear": {
   "silentgear:coating": {
    "armor_durability": [
@@ -2705,22 +2693,6 @@
    "attack_damage": [
     1.0,
     "ADD"
-   ]
-  }
- },
- "heavy_bone": {
-  "silentgear:rod": {
-   "attack_damage": [
-    0.15,
-    "MULTIPLY_TOTAL"
-   ],
-   "durability": [
-    0.15,
-    "MULTIPLY_TOTAL"
-   ],
-   "harvest_speed": [
-    0.05,
-    "MULTIPLY_TOTAL"
    ]
   }
  },
@@ -4807,7 +4779,6 @@
    ]
   }
  },
- "sea_glass": {},
  "sea_serpent_fang": {
   "silentgear:tip": {
    "attack_damage": [
@@ -5386,18 +5357,6 @@
    ]
   }
  },
- "sweet_tooth": {
-  "silentgear:tip": {
-   "attack_damage": [
-    1.5,
-    "ADD"
-   ],
-   "durability": [
-    120.0,
-    "ADD"
-   ]
-  }
- },
  "taint_fibre": {
   "silentgear:binding": {
    "magic_armor": [
@@ -5593,28 +5552,6 @@
   "silentgear:lining": {
    "magic_armor": [
     2.0,
-    "ADD"
-   ]
-  }
- },
- "tough_hide": {
-  "silentgear:grip": {
-   "attack_speed": [
-    0.2,
-    "ADD"
-   ],
-   "harvest_speed": [
-    0.15,
-    "MULTIPLY_BASE"
-   ],
-   "repair_efficiency": [
-    0.1,
-    "MULTIPLY_BASE"
-   ]
-  },
-  "silentgear:lining": {
-   "magic_armor": [
-    1.0,
     "ADD"
    ]
   }

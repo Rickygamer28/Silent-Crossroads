@@ -538,11 +538,5 @@
   "difficulty": 3.0,
   "half": "ender",
   "level": 2
- },
- {
-  "id": "tectonic_shard",
-  "difficulty": 4.5,
-  "half": "ember",
-  "level": 4
  }
 ]

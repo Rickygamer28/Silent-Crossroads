@@ -90,10 +90,6 @@
       "required": false
     },
     {
-      "id": "#c:ingots/azure_neodymium",
-      "required": false
-    },
-    {
       "id": "#c:ingots/battery_alloy",
       "required": false
     },
@@ -183,10 +179,6 @@
     },
     {
       "id": "#c:ingots/quartz_enriched_iron",
-      "required": false
-    },
-    {
-      "id": "#c:ingots/scarlet_neodymium",
       "required": false
     },
     {
@@ -519,10 +511,6 @@
     },
     {
       "id": "#silentcrossroads:materials/rubber_sheet",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/sea_glass",
       "required": false
     },
     {

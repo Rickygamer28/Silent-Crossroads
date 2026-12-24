@@ -2,7 +2,7 @@
   "name": "Companions",
   "icon": "companions:textures/item/antlion_fur.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 146,
+  "sortnum": 145,
   "pages": [
     {
       "type": "patchouli:text",

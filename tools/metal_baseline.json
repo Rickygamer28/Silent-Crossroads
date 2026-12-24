@@ -384,21 +384,6 @@
   "magic_damage": 15.0,
   "ranged_damage": 9.0
  },
- "azure_neodymium": {
-  "armor": 18.0,
-  "armor/boots": 4.0,
-  "armor/chestplate": 6.0,
-  "armor/helmet": 3.0,
-  "armor/leggings": 5.0,
-  "armor_durability": 27.0,
-  "armor_toughness": 4.0,
-  "attack_damage": 3.0,
-  "durability": 1032.0,
-  "harvest_speed": 8.5,
-  "magic_armor": 7.0,
-  "magic_damage": 1.8,
-  "ranged_damage": 2.4
- },
  "bastion_knightmetal": {
   "armor": 32.0,
   "armor/boots": 5.0,
@@ -3192,21 +3177,6 @@
   "magic_damage": 2.4,
   "ranged_damage": 2.7
  },
- "occult_gem": {
-  "armor": 18.0,
-  "armor/boots": 4.0,
-  "armor/chestplate": 6.0,
-  "armor/helmet": 3.0,
-  "armor/leggings": 5.0,
-  "armor_durability": 25.0,
-  "armor_toughness": 4.0,
-  "attack_damage": 3.0,
-  "durability": 926.0,
-  "harvest_speed": 10.0,
-  "magic_armor": 7.0,
-  "magic_damage": 1.8,
-  "ranged_damage": 2.4
- },
  "onyx_shard": {
   "armor": 14.0,
   "armor/boots": 2.0,
@@ -4061,21 +4031,6 @@
   "magic_damage": 1.8,
   "ranged_damage": 2.4
  },
- "scarlet_neodymium": {
-  "armor": 18.0,
-  "armor/boots": 4.0,
-  "armor/chestplate": 6.0,
-  "armor/helmet": 3.0,
-  "armor/leggings": 5.0,
-  "armor_durability": 27.0,
-  "armor_toughness": 4.0,
-  "attack_damage": 3.0,
-  "durability": 1032.0,
-  "harvest_speed": 8.5,
-  "magic_armor": 7.0,
-  "magic_damage": 1.8,
-  "ranged_damage": 2.4
- },
  "selenite": {
   "armor": 13.0,
   "armor/boots": 2.0,
@@ -4693,21 +4648,6 @@
   "magic_armor": 4.0,
   "magic_damage": 0.6,
   "ranged_damage": 1.8
- },
- "tectonic_shard": {
-  "armor": 22.0,
-  "armor/boots": 4.0,
-  "armor/chestplate": 8.0,
-  "armor/helmet": 4.0,
-  "armor/leggings": 6.0,
-  "armor_durability": 44.0,
-  "armor_toughness": 8.0,
-  "attack_damage": 6.0,
-  "durability": 2059.0,
-  "harvest_speed": 13.0,
-  "magic_armor": 9.0,
-  "magic_damage": 3.6,
-  "ranged_damage": 3.3
  },
  "templar_steel": {
   "armor": 20.0,

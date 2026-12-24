@@ -2,7 +2,7 @@
   "name": "Bigger Reactors Rework",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 141,
+  "sortnum": 140,
   "pages": [
     {
       "type": "patchouli:text",

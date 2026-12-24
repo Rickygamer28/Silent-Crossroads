@@ -418,9 +418,7 @@ public final class BonusData {
             Map.entry("utherium", new SetBonus(List.of(new Half("shadow", 3)),
                     List.of(new Bonus(Bonus.Kind.DAMAGE, 0.24f, 0.0f, 0, "", 0, "night")))),
             Map.entry("anglesite", new SetBonus(List.of(new Half("ender", 2)),
-                    List.of(new Bonus(Bonus.Kind.DODGE, 0.0f, 0.3f, 0, "", 0, "projectile")))),
-            Map.entry("tectonic_shard", new SetBonus(List.of(new Half("ember", 4)),
-                    List.of(new Bonus(Bonus.Kind.IGNITE_ATTACKER, 0.0f, 0.0f, 6, "", 0, "")))));
+                    List.of(new Bonus(Bonus.Kind.DODGE, 0.0f, 0.3f, 0, "", 0, "projectile")))));
 
     public static final List<Combo> COMBOS = List.of(
             new Combo("thermal_shock", ResourceLocation.parse("silentgear:fiery"), ResourceLocation.parse("silentgear:chilled"), false,

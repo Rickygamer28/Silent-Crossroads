@@ -187,10 +187,6 @@
   "item": "mysticalagriculture:awakened_supremium_ingot",
   "mod": "mysticalagriculture"
  },
- "azure_neodymium": {
-  "item": "alexscaves:azure_neodymium_ingot",
-  "mod": "alexscaves"
- },
  "basic_photovoltaic_cell": {
   "item": "solarflux:photovoltaic_cell_1",
   "mod": "solarflux"
@@ -470,10 +466,6 @@
  "copper_wire": {
   "item": "create_new_age:copper_wire",
   "mod": "create_new_age"
- },
- "corrodent_teeth": {
-  "item": "alexscaves:corrodent_teeth",
-  "mod": "alexscaves"
  },
  "corrupted_arcane_crystal": {
   "item": "forbidden_arcanus:corrupted_arcane_crystal",
@@ -1207,10 +1199,6 @@
   "item": "minecraft:heart_of_the_sea",
   "mod": "minecraft"
  },
- "heavy_bone": {
-  "item": "alexscaves:heavy_bone",
-  "mod": "alexscaves"
- },
  "heavy_hook": {
   "item": "aquaculture:heavy_hook",
   "mod": "aquaculture"
@@ -1715,10 +1703,6 @@
   "item": "forbidden_arcanus:obsidiansteel_ingot",
   "mod": "forbidden_arcanus"
  },
- "occult_gem": {
-  "item": "alexscaves:occult_gem",
-  "mod": "alexscaves"
- },
  "old_cloth": {
   "item": "companions:old_cloth",
   "mod": "companions"
@@ -2063,10 +2047,6 @@
   "item": "iceandfire:sapphire_gem",
   "mod": "iceandfire"
  },
- "scarlet_neodymium": {
-  "item": "alexscaves:scarlet_neodymium_ingot",
-  "mod": "alexscaves"
- },
  "sculk_bone": {
   "item": "deeperdarker:sculk_bone",
   "mod": "deeperdarker"
@@ -2074,10 +2054,6 @@
  "sculk_jaw": {
   "item": "deeperdarker:sculk_jaw",
   "mod": "deeperdarker"
- },
- "sea_glass": {
-  "item": "alexscaves:sea_glass_shards",
-  "mod": "alexscaves"
  },
  "sea_serpent_fang": {
   "item": "iceandfire:sea_serpent_fang",
@@ -2311,10 +2287,6 @@
   "item": "mysticalagriculture:supremium_ingot",
   "mod": "mysticalagriculture"
  },
- "sweet_tooth": {
-  "item": "alexscaves:sweet_tooth",
-  "mod": "alexscaves"
- },
  "taint_fibre": {
   "item": "thaumaturge:taint_fibre",
   "mod": "thaumaturge"
@@ -2334,10 +2306,6 @@
  "tattered_cloth": {
   "item": "eidolon_repraised:tattered_cloth",
   "mod": "eidolon_repraised"
- },
- "tectonic_shard": {
-  "item": "alexscaves:tectonic_shard",
-  "mod": "alexscaves"
  },
  "teleportation_core": {
   "item": "mekanism:teleportation_core",
@@ -2390,10 +2358,6 @@
  "topaz_shard": {
   "item": "pastel:topaz_shard",
   "mod": "pastel"
- },
- "tough_hide": {
-  "item": "alexscaves:tough_hide",
-  "mod": "alexscaves"
  },
  "treated_leather": {
   "item": "twilightforest:treated_leather",

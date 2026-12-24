@@ -2,7 +2,7 @@
   "name": "Immersive Mechanical",
   "icon": "immersive_mechanical:textures/item/ingot_chrome.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 173,
+  "sortnum": 172,
   "pages": [
     {
       "type": "patchouli:text",

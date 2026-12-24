@@ -2,7 +2,7 @@
   "name": "Create: New Age",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 149,
+  "sortnum": 148,
   "pages": [
     {
       "type": "patchouli:text",

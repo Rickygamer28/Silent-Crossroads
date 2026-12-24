@@ -129,7 +129,6 @@ HOOKS = {
     "tail_drop": lambda f: 1.0 * f.get("value_per_level", 0),
     "shell_retreat": lambda f: 1.0 * f.get("value_per_level", 0),
     "heat_sink": lambda f: 1.0 * f.get("value_per_level", 0),
-    "polarity": lambda f: 10 * abs(f.get("value_per_level", 0)),  # a pull or push on hit, like Antler Charge
     "cannon_blast": lambda f: 3 * f.get("value_per_level", 0) * 8 / max(2, f.get("amount", 6)),  # Static Discharge's scale
 }
 HOOKS["energy_effect"] = lambda f: ON_YOU.get(f.get("effect"), ON_YOU_DEFAULT)

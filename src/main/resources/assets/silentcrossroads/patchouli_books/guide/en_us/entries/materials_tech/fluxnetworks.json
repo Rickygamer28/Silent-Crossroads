@@ -2,7 +2,7 @@
   "name": "Flux Networks",
   "icon": "fluxnetworks:textures/item/flux_dust.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 165,
+  "sortnum": 164,
   "pages": [
     {
       "type": "patchouli:text",

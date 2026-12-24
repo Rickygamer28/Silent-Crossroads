@@ -2,7 +2,7 @@
   "name": "Avaritia",
   "icon": "avaritia:textures/item/resource/crystal/crystal_matrix_ingot.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 140,
+  "sortnum": 139,
   "pages": [
     {
       "type": "patchouli:text",

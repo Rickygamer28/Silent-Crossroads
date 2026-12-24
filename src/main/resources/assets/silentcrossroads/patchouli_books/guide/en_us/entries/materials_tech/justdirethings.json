@@ -2,7 +2,7 @@
   "name": "Just Dire Things",
   "icon": "justdirethings:textures/item/blazegold_ingot.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 176,
+  "sortnum": 175,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,7 +2,7 @@
   "name": "Thaumaturge Tinkerer",
   "icon": "thaumaturge_tinkerer:textures/items/sky_pearl.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 203,
+  "sortnum": 202,
   "pages": [
     {
       "type": "patchouli:text",
