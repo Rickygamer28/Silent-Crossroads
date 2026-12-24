@@ -137,7 +137,7 @@ public final class ProgressCheck {
             else estimated++;
             if (info != null && (info.d() < 1 || info.d() > 5)) problems.add(e.getKey() + ": difficulty " + info.d() + " is outside 1 to 5");
         }
-        SilentCrossroads.LOGGER.info("[progress check] other mods' materials: {} scored by difficulty.json ({} entries), {} estimated from their mining tier, {} without a tier",
+        SilentCrossroads.LOGGER.info("[progress check] other mods' materials: {} scored by difficulty.json ({} entries), {} metals and gems estimated from their mining tier, {} without a score",
                 fromPack, DifficultyData.packEntries(), estimated, none);
 
         // ---- progression advancements

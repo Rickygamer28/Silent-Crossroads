@@ -39,7 +39,7 @@ import java.util.Set;
  * (difficulty_rules.json, which tools/difficulty_info.py writes from tools/metal_difficulty.py), or a score set
  * outright. It can also add dimensions, and re-score one of ours;</li>
  * <li>Silent Crossroads' own scores (material_difficulty.json, from the same tools);</li>
- * <li>for any other material with a mining tier, an estimate from that tier (the file can turn this off).</li>
+ * <li>for any other metal or gem, an estimate from its mining tier (the file can turn this off).</li>
  * </ol>
  * Only the scores are shown: balancing a material's stats by its score happens when the mod is built, so it only
  * applies to Silent Crossroads' own materials. The file is read again when it changes.
@@ -154,7 +154,7 @@ public final class DifficultyData {
                 "mod: a quarter point past the hardest). Or set \"difficulty\" outright. Dimensions Silent Crossroads knows:",
                 "overworld, nether, end, bumblezone, undergarden, antarchy, twilight, aether, mining, otherside, pastel;",
                 "add others under dimensions (entry: what getting in costs, danger: monsters there, name: shown in JEI).",
-                "Materials without a score are estimated from their mining tier unless estimate_from_mining_tier is false.",
+                "Metals and gems without a score are estimated from their mining tier unless estimate_from_mining_tier is false.",
                 "Only the score is shown: stats are balanced for Silent Crossroads' own materials when the mod is built."}) {
             help.add(line);
         }
@@ -359,11 +359,17 @@ public final class DifficultyData {
         return new String[]{null, dim};
     }
 
-    /** An estimate from the material's mining tier, or null when it has none. */
+    /**
+     * An estimate from the material's mining tier, for metals and gems only (wood, stone, bone and the like would put a
+     * difficulty page on every plank and cobblestone), or null.
+     */
     @Nullable
     private static Info estimate(Material material) {
         HarvestTier tier;
         try {
+            boolean metalOrGem = material.getCategories().stream()
+                    .anyMatch(c -> c.getName().equals("metal") || c.getName().equals("gem"));
+            if (!metalOrGem) return null;
             tier = material.getProperty(MaterialInstance.of(material), PartTypes.MAIN.get(),
                     PropertyKey.of(GearProperties.HARVEST_TIER, GearTypes.ALL));
         } catch (RuntimeException e) {

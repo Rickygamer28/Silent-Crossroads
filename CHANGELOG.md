@@ -3,8 +3,8 @@
 ## Next release (since 0.36.4, not released yet)
 
 The biggest update so far: every trait was reworked, every material rebalanced by how hard it is to get, and alloys now
-inherit their metals' traits. Gear you already have keeps working. Its traits come from its materials, so it simply
-shows the new traits and stats.
+inherit their metals' traits. Gear you already have keeps working. Its traits come from its materials, so it shows the
+new traits and stats the next time you log in.
 
 ### Traits
 
@@ -60,7 +60,7 @@ shows the new traits and stats.
 - Data condition `silentcrossroads:alloy` for datapacks.
 - `config/silentcrossroads/difficulty.json`: give other mods' materials a difficulty score (where they come from, which
   dimension, a boss, what they're made from), scored with the same rules as Silent Crossroads' own, and add your
-  pack's dimensions. Everything else with a mining tier gets an estimate. The scores show in JEI/EMI and the export.
+  pack's dimensions. Every other metal and gem gets an estimate from its mining tier. The scores show in JEI/EMI and the export.
 
 ### Fixes
 
