@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "galosphere:raw_palladium",
+      "required": false
+    }
+  ]
+}

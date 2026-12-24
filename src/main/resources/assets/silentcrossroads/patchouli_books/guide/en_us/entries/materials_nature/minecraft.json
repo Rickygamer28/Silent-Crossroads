@@ -2,7 +2,7 @@
   "name": "Vanilla",
   "icon": "minecraft:chain",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 202,
+  "sortnum": 207,
   "pages": [
     {
       "type": "patchouli:text",

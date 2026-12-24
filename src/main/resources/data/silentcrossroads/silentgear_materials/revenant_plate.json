@@ -1,0 +1,57 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/revenant_plate"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF444148",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.revenant_plate"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.3
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 8.0
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 25.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:life_tithe"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:dread"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

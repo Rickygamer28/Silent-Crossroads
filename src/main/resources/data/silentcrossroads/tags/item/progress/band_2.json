@@ -90,6 +90,10 @@
       "required": false
     },
     {
+      "id": "#c:gems/skyjade",
+      "required": false
+    },
+    {
       "id": "#c:gems/soul_shard",
       "required": false
     },
@@ -147,6 +151,10 @@
     },
     {
       "id": "#c:ingots/deorum",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/depth_ingot",
       "required": false
     },
     {
@@ -222,11 +230,19 @@
       "required": false
     },
     {
+      "id": "#c:ingots/sky_ingot",
+      "required": false
+    },
+    {
       "id": "#c:ingots/soul_stained_steel",
       "required": false
     },
     {
       "id": "#c:ingots/soularium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/stratus",
       "required": false
     },
     {

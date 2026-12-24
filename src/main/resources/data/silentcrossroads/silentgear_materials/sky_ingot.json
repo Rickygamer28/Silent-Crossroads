@@ -1,0 +1,124 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "advanced",
+      "casting"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/sky_ingot"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF86D7FC",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.sky_ingot"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:main": {
+      "armor": 20.5,
+      "armor/boots": 3.1,
+      "armor/chestplate": 7.2,
+      "armor/helmet": 4.1,
+      "armor/leggings": 6.2,
+      "armor_durability": 35.0,
+      "armor_toughness": 6.5,
+      "attack_damage": 3.5,
+      "attack_speed": 0.0,
+      "charging_value": 0.8,
+      "draw_speed": 0.0,
+      "durability": 1511.0,
+      "enchantment_value": 22.0,
+      "harvest_speed": 11.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_armor": 8.5,
+      "magic_damage": 2.5,
+      "projectile_accuracy": 1.0,
+      "projectile_speed": 1.0,
+      "ranged_damage": 2.6,
+      "rarity": 60.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:stellar"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:aura_bloom"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:sky_walker"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.21
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 0.9
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 217.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 1.6
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 15.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:stellar"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

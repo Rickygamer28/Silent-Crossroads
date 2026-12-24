@@ -120,6 +120,22 @@
   }
  },
  "amphithere_feather": {},
+ "ancient_rod": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
  "antimatter": {
   "silentgear:coating": {
    "armor_durability": [
@@ -583,6 +599,22 @@
    ]
   }
  },
+ "blight_marrow": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
  "blood_crystal_shard": {
   "silentgear:tip": {
    "attack_damage": [
@@ -674,6 +706,20 @@
   }
  },
  "bottled_cloud": {},
+ "brilliant_fiber": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
  "brutalfly_wing": {},
  "brute_tusk": {
   "silentgear:tip": {
@@ -898,6 +944,7 @@
   }
  },
  "cinder_essence": {},
+ "cinder_heart": {},
  "cockatrice_eye": {
   "silentgear:tip": {
    "attack_damage": [
@@ -2358,6 +2405,18 @@
    ]
   }
  },
+ "frozen_marrow": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
  "furious_pearl": {},
  "fused_bone": {
   "silentgear:rod": {
@@ -2482,6 +2541,14 @@
    ]
   }
  },
+ "gold_leaf": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
  "golden_line": {
   "silentgear:binding": {
    "repair_efficiency": [
@@ -2514,6 +2581,18 @@
   "silentgear:lining": {
    "armor_toughness": [
     0.5,
+    "ADD"
+   ]
+  }
+ },
+ "gore_clotted_fang": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
     "ADD"
    ]
   }
@@ -4035,6 +4114,7 @@
    ]
   }
  },
+ "permafrost_core": {},
  "permafrost_shard": {
   "silentgear:coating": {
    "armor_durability": [
@@ -4142,6 +4222,18 @@
    ]
   }
  },
+ "pink_salt": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.0,
+    "ADD"
+   ],
+   "durability": [
+    70.0,
+    "ADD"
+   ]
+  }
+ },
  "pixie_dust": {
   "silentgear:coating": {
    "armor_durability": [
@@ -4216,6 +4308,7 @@
    ]
   }
  },
+ "prismatic_spiritus": {},
  "quartz_fiber": {
   "silentgear:binding": {
    "repair_efficiency": [
@@ -4387,6 +4480,22 @@
   }
  },
  "resplendent_feather": {},
+ "revenant_plate": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
  "roadrunner_feather": {},
  "rocky_shell": {
   "silentgear:main": {
@@ -4645,6 +4754,22 @@
   }
  },
  "seed_of_chaos": {},
+ "sentient_plate": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
  "serpent_tooth": {
   "silentgear:main": {
    "projectile_accuracy": [
@@ -4749,6 +4874,28 @@
    ],
    "durability": [
     120.0,
+    "ADD"
+   ]
+  }
+ },
+ "shimmerweave": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    1.0,
     "ADD"
    ]
   }

@@ -1,0 +1,21 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.stratus_glide.desc"
+  },
+  "effects": [
+    {
+      "amplifier": 0,
+      "condition": {
+        "kind": "falling"
+      },
+      "effect": "minecraft:slow_falling",
+      "scale_amplifier": false,
+      "type": "silentcrossroads:conditional_wielder_effect"
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.stratus_glide"
+  }
+}

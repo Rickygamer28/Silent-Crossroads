@@ -396,6 +396,12 @@
   "level": 4
  },
  {
+  "id": "hellforged",
+  "difficulty": 3.25,
+  "half": "blood",
+  "level": 2
+ },
+ {
   "id": "crimson_gem",
   "difficulty": 3.0,
   "half": "blood",

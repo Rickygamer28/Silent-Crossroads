@@ -351,6 +351,10 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
     GEM_TAGS["c:ingots/platinum"] = ["wyrmroost:platinum_ingot"]
     GEM_TAGS["c:storage_blocks/platinum"] = ["wyrmroost:platinum_block"]
 
+    # 0.38: thirteen new mods (tools/compat_038.py)
+    import compat_038
+    compat_038.mains(metal, gem, T, GEM_TAGS)
+
     for mid, spec in A:
         assert mid not in MATERIALS, mid
         MATERIALS[mid] = spec

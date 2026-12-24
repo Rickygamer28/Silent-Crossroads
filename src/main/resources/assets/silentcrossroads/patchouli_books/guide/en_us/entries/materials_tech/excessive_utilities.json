@@ -2,7 +2,7 @@
   "name": "Excessive Utilities",
   "icon": "excessive_utilities:textures/item/bedrockium_ingot.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 154,
+  "sortnum": 156,
   "pages": [
     {
       "type": "patchouli:text",

@@ -1,0 +1,34 @@
+{
+  "name": "Auroral",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 137,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Auroral: Aurora Shard, Shimmersteel and Shimmerweave Fabric.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/aurora_shard",
+      "title": "Aurora Shard",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1125 durability.$(br)$(metal)$(l)Traits:$() Stellar I, Refractive I, Aurora Mend I (head); Starlit I (setting).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted (takes time).",
+      "flag": "silentcrossroads_tag_c_gems_aurora_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/shimmersteel",
+      "title": "Shimmersteel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1232 durability.$(br)$(metal)$(l)Traits:$() Chilled I, Lustrous I, Aurora Mend I (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted (takes time).",
+      "flag": "silentcrossroads_tag_c_ingots_shimmersteel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/shimmerweave",
+      "title": "Shimmerweave Fabric",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible I, Chilled I (grip); Frostproof I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_shimmerweave"
+    }
+  ],
+  "flag": "mod:auroral"
+}

@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "gear_type": "silentgear:tool",
+      "type": "silentgear:gear_type"
+    }
+  ],
+  "description": {
+    "translate": "trait.silentcrossroads.life_tithe.desc"
+  },
+  "effects": [
+    {
+      "amount": 1.0,
+      "hook": "life_tithe",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.12
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.life_tithe"
+  }
+}

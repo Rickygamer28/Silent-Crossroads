@@ -1,0 +1,51 @@
+{
+  "name": "Galosphere",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 160,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Galosphere: Allurite, Lumiere, Palladium and Pink Salt Shard.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/allurite",
+      "title": "Allurite",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 801 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Farsight I (head); Lucky I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_allurite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_gems_allurite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/lumiere",
+      "title": "Lumiere",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 801 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Lumiere Glow I (head); Lucky I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_lumiere"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_gems_lumiere"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/palladium",
+      "title": "Palladium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 854 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Lustrous I, Undead Bane I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_palladium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/pink_salt",
+      "title": "Pink Salt Shard",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp I, Chipping I (tip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_pink_salt"
+    }
+  ],
+  "flag": "mod:galosphere"
+}

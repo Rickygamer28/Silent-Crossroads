@@ -58,6 +58,8 @@ import java.util.Set;
  *   Kinetic (Haste while sprinting, not while walking), Skyleaf (mends under the open sky), Netherveil (mobs nearby
  *   glow in the dark), Ichorglass (life steal) and Collapsar (Gravity Well pulls the mobs near the target, but not a
  *   villager); these use alloys, so they run with the full test pack and are skipped with fewer mods</li>
+ *   <li>0.38's hooks: Skyjade Edge (a new skyjade sword beats a worn one) and Life Tithe (a hellforged hit costs life
+ *   above half health and deals more, and never takes you below half)</li>
  *   <li>performance: how long hits with trait-heavy swords take in a crowd of 40 mobs and how long their inventory
  *   ticks take, logged, with a generous limit (against a plain sword's hit, which in a big pack is mostly other mods'
  *   handlers) that only a runaway trait would pass</li>
@@ -108,6 +110,8 @@ public final class TraitCheck {
         cases.put("reveal", () -> reveal(level, player, at, problems));
         cases.put("life steal", () -> lifeSteal(level, player, at, problems));
         cases.put("Gravity Well", () -> gravityWell(level, player, at, problems));
+        cases.put("Skyjade Edge", () -> skyjadeEdge(level, player, at, problems));
+        cases.put("Life Tithe", () -> lifeTithe(level, player, at, problems));
         cases.put("performance", () -> performance(level, player, at, problems));
         for (Map.Entry<String, Case> c : cases.entrySet()) {
             try {
@@ -413,6 +417,49 @@ public final class TraitCheck {
             target.discard();
             near.discard();
             villager.discard();
+        }
+        return null;
+    }
+
+    /** Skyjade Edge (Deep Aether skyjade): a new sword hits harder than a worn one. */
+    private static String skyjadeEdge(ServerLevel level, Player player, BlockPos at, List<String> problems) {
+        ItemStack sword = build(SWORD, Map.of("main", "skyjade"), problems);
+        if (sword.isEmpty()) return "no Skyjade sword";
+        Mob target = mob(level, EntityType.HUSK, at, 0);
+        if (target == null) return "couldn't make a husk";
+        try {
+            player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+            float fresh = hit(level, player, target, 4f);
+            sword.setDamageValue(sword.getMaxDamage() - 1);
+            float worn = hit(level, player, target, 4f);
+            if (!(fresh > worn + 0.01f)) problems.add("Skyjade Edge dealt " + fresh + " new and " + worn + " worn");
+            else SilentCrossroads.LOGGER.info("[trait check] Skyjade Edge: {} new against {} worn", fresh, worn);
+        } finally {
+            target.discard();
+        }
+        return null;
+    }
+
+    /** Life Tithe (Neo Vitae hellforged): above half health a hit costs life and deals more; below, neither. */
+    private static String lifeTithe(ServerLevel level, Player player, BlockPos at, List<String> problems) {
+        ItemStack sword = build(SWORD, Map.of("main", "hellforged"), problems);
+        if (sword.isEmpty()) return "no Hellforged sword";
+        Mob target = mob(level, EntityType.HUSK, at, 0);
+        if (target == null) return "couldn't make a husk";
+        try {
+            player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+            player.setHealth(player.getMaxHealth());
+            float paid = hit(level, player, target, 4f);
+            float after = player.getHealth();
+            player.setHealth(player.getMaxHealth() / 2f);
+            float low = hit(level, player, target, 4f);
+            float lowAfter = player.getHealth();
+            if (!(after < player.getMaxHealth())) problems.add("Life Tithe cost no health at full health");
+            if (lowAfter < player.getMaxHealth() / 2f) problems.add("Life Tithe took health below half");
+            if (!(paid > low + 0.01f)) problems.add("Life Tithe dealt " + paid + " when paid, " + low + " when not");
+        } finally {
+            target.discard();
+            player.setHealth(player.getMaxHealth());
         }
         return null;
     }

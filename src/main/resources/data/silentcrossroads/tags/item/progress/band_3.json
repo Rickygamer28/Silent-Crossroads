@@ -90,6 +90,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/hellforged",
+      "required": false
+    },
+    {
       "id": "#c:ingots/iesnium",
       "required": false
     },
@@ -174,6 +178,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/blight_marrow",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/blue_crystal_fin",
       "required": false
     },
@@ -195,6 +203,10 @@
     },
     {
       "id": "#silentcrossroads:materials/cinder_essence",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/cinder_heart",
       "required": false
     },
     {
@@ -282,6 +294,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/frozen_marrow",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/furious_pearl",
       "required": false
     },
@@ -291,6 +307,10 @@
     },
     {
       "id": "#silentcrossroads:materials/goo",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/gore_clotted_fang",
       "required": false
     },
     {
@@ -394,6 +414,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/permafrost_core",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/phantom_bone",
       "required": false
     },
@@ -414,6 +438,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/prismatic_spiritus",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/pyrium",
       "required": false
     },
@@ -427,6 +455,10 @@
     },
     {
       "id": "#silentcrossroads:materials/resplendent_feather",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/revenant_plate",
       "required": false
     },
     {

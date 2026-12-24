@@ -146,6 +146,18 @@ Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handle
 - **Steel Chainmail lining:** Epic Knights' Steel Chainmail is a Silent Gear armor **lining**: +0.5 armor toughness, +5 armor durability and **Chainmail** II (6% less damage from arrows and other projectiles, 4% less from melee hits).
 - **Steel alloys:** Templar Steel (with Malum's Hallowed Gold), Sherwood Steel (with Twilight Forest's Steeleaf) and Dragonslayer Steel (with Ice and Fire's Fire Dragonsteel). They carry **Armor Breaker** (more damage to well-armored targets, like Epic Knights' armor-piercing weapons) and steel brings the **Bulwark** half to their set bonuses. They're in the alloy table below.
 
+### 0.38: thirteen new mods
+
+Everything for these mods is in `tools/compat_038.py`; ids, tags, recipes and colours come from their jars.
+
+- **Galosphere:** **Palladium** (its silver; Undead Bane and Unyielding, melts and casts), and the Crystal Canyons' **Allurite** (Farsight) and **Lumiere** (**Lumiere Glow**: in the dark, mobs nearby glow) as gems, plus Pink Salt Shard tips.
+- **Deep Aether:** **Skyjade** (**Skyjade Edge**: like Deep Aether's own skyjade tools, the newer it is the more damage and mining speed it has, the opposite of Zanite Edge) and **Stratus** (Stratus Glide: slow falling while falling; Sky Walker).
+- **Auroral:** **Shimmersteel** and **Aurora Shard** (**Aurora Mend**: repairs at night under the open sky), and Shimmerweave Fabric linings and grips (Frostproof).
+- **Nature's Aura:** **Infused Iron**, **Tainted Gold**, **Ingot of the Skies** and **Ingot of the Depths** with **Aura Bloom** (repairs by drawing Aura from the area through Nature's Aura itself), Gold Leaf bindings, Brilliant Fiber strings and Ancient Wood Rod handles.
+- **Neo Vitae:** **Hellforged** (from the demonite its demons drop; **Life Tithe**: each hit costs half a heart for more damage while you're above half health), and its demons' parts: Gore-Clotted Fang and Frozen Marrow Shard tips, Cinder Heart Fragment, Permafrost Core and Prismatic Spiritus Gem settings, Blight Marrow handles, and Revenant and Sentient Plate coatings. Neo Vitae's dungeons count as a mod dimension with monsters everywhere (+1 to get in, +0.25 danger).
+
+**The balance population is frozen (0.38).** The percentiles every material is measured against (`tools/balance.py`, `tools/alloys.py --restat`) come from the materials of 0.37, listed in `tools/balance_population.json`. New materials are balanced against that population but don't join it, so adding a mod no longer moves every other material's stats (the first try at these mods lowered 1,172 stats on 349 existing materials; with the frozen population none go down). Add ids to the file only for a deliberate rebalance.
+
 ### 0.36: Born in Chaos, Aquaculture 2, Quark, Supplementaries, Vanilla Backport and dynamic lights
 
 - **Born in Chaos:** **Dark Metal** (diamond tier, Undead Bane against its undead hordes; melts and casts with Productive Metalworks), and its monsters' parts: Bone Handle, Dark Rod, Fused Bone and Lifestealer Bone (Vampiric) handles; Spider Mandible, Nightmare Claw, Fang of the Hound Leader, Krampus Horn, Diamond Termite Shard and Smoldering Infernal Ember tips; Spiny Shell (Spiked), Dark Metal Armor Plate and Phantom Powder coatings; Monster Skin grips and linings; and Seed of Chaos, Bone Heart, Ethereal Spirit, Bloody Gadfly Eye and Glutton Fish Eye ring settings.

@@ -77,3 +77,9 @@ uranus 1010827 10400162
 valhelsia-core 416935 9616554
 void-inspire-thaumaturge-addon 1811959 10009570
 wyrmroost 340333 8563366
+# 0.38: new mods (from the "silent foundry test" pack's minecraftinstance.json)
+galosphere 631098 8242886
+deep-aether 852465 7843283
+auroral 1422678 9769454
+natures-aura 306626 8809415
+neovitae 1404763 10480038

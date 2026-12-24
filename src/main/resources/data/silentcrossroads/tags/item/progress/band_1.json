@@ -2,11 +2,19 @@
   "replace": false,
   "values": [
     {
+      "id": "#c:gems/allurite",
+      "required": false
+    },
+    {
       "id": "#c:gems/amber",
       "required": false
     },
     {
       "id": "#c:gems/arcane_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/aurora_shard",
       "required": false
     },
     {
@@ -27,6 +35,10 @@
     },
     {
       "id": "#c:gems/fluorite",
+      "required": false
+    },
+    {
+      "id": "#c:gems/lumiere",
       "required": false
     },
     {
@@ -118,11 +130,19 @@
       "required": false
     },
     {
+      "id": "#c:ingots/infused_iron",
+      "required": false
+    },
+    {
       "id": "#c:ingots/manasteel",
       "required": false
     },
     {
       "id": "#c:ingots/nichrome",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/palladium",
       "required": false
     },
     {
@@ -138,7 +158,15 @@
       "required": false
     },
     {
+      "id": "#c:ingots/shimmersteel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/starmetal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/tainted_gold",
       "required": false
     },
     {
@@ -167,6 +195,10 @@
     },
     {
       "id": "#silentcrossroads:materials/algae",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ancient_rod",
       "required": false
     },
     {
@@ -199,6 +231,10 @@
     },
     {
       "id": "#silentcrossroads:materials/bottled_cloud",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/brilliant_fiber",
       "required": false
     },
     {
@@ -295,6 +331,10 @@
     },
     {
       "id": "#silentcrossroads:materials/gold_hook",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/gold_leaf",
       "required": false
     },
     {
@@ -398,6 +438,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/pink_salt",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/prosperity",
       "required": false
     },
@@ -431,6 +475,14 @@
     },
     {
       "id": "#silentcrossroads:materials/rotten_flesh",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/sentient_plate",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/shimmerweave",
       "required": false
     },
     {

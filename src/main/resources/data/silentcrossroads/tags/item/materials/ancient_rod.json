@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "naturesaura:ancient_stick",
+      "required": false
+    }
+  ]
+}

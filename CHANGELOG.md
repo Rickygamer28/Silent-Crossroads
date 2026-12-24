@@ -6,6 +6,16 @@ The biggest update so far: every trait was reworked, every material rebalanced b
 inherit their metals' traits. Gear you already have keeps working. Its traits come from its materials, so it shows the
 new traits and stats the next time you log in.
 
+### New mods
+
+- **Galosphere:** Palladium, Allurite and Lumiere (Lumiere Glow lights up mobs near you in the dark), Pink Salt tips.
+- **Deep Aether:** Skyjade (Skyjade Edge: strongest when new, the opposite of Zanite) and Stratus (slow falling).
+- **Auroral:** Shimmersteel and Aurora Shards (Aurora Mend: repairs at night under the open sky), Shimmerweave linings.
+- **Nature's Aura:** Infused Iron, Tainted Gold, Ingot of the Skies and Ingot of the Depths (Aura Bloom: repairs from
+  the area's Aura), Gold Leaf, Brilliant Fiber and Ancient Wood Rod parts.
+- **Neo Vitae:** Hellforged (Life Tithe: half a heart per hit for more damage while above half health) and its
+  demons' fangs, marrow, hearts, cores, plates and spiritus gems.
+
 ### Traits
 
 - **Fewer copies, each one does something.** 47 traits that did the same thing as another were folded into it. Your

@@ -1,0 +1,27 @@
+{
+  "name": "Deep Aether",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 146,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Deep Aether: Skyjade and Stratus.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/skyjade",
+      "title": "Skyjade",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1305 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Light II, Skyjade Edge II (head); Sky Walker II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in the Aether.",
+      "flag": "silentcrossroads_tag_c_gems_skyjade"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/stratus",
+      "title": "Stratus",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1928 durability.$(br)$(metal)$(l)Traits:$() Light II, Stellar II, Stratus Glide II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_stratus"
+    }
+  ],
+  "flag": "mod:deep_aether"
+}

@@ -96,6 +96,15 @@ def middle_set(md, base, population):
             out.add(mid)
     return out
 BASELINE = os.path.join(HERE, "metal_baseline.json")
+# The materials the percentiles are measured among: every material of 0.37 (2026-12). Frozen, so adding a mod doesn't
+# move every other material's targets (new materials are balanced against this population, not part of it); add ids
+# only for a deliberate rebalance.
+POPULATION_FILE = os.path.join(HERE, "balance_population.json")
+POPULATION = set(json.load(open(POPULATION_FILE))) if os.path.exists(POPULATION_FILE) else set()
+
+
+def in_population(mid):
+    return not POPULATION or mid in POPULATION
 
 
 def quantile(values, q):
@@ -238,14 +247,15 @@ def difficulty_targets(rebaseline=False):
         main = every[mid][1]["properties"]["silentgear:main"]
         # a stat the material didn't have before balancing counts as 0 (balancing or the alloy restat may add it)
         return base[mid].get(stat, 0.0) if mid in base else main.get(stat, 0)
-    population = {s: [before(mid, s) for mid in metals if isinstance(before(mid, s), (int, float))] for s in FLOOR_STATS}
+    population = {s: [before(mid, s) for mid in metals if in_population(mid) and isinstance(before(mid, s), (int, float))]
+                  for s in FLOOR_STATS}
     values = {mid: md.trait_value(m["properties"]["silentgear:main"].get("traits", [])) for mid, (_, m) in every.items()
               if mid in md.METALS or mid in md.GEMS or mid in md.CLOTH}
     # gems are measured against the metals: the same population and the same middle trait value
-    median_traits = quantile([v for k, v in values.items() if k in md.METALS], 0.5)
+    median_traits = quantile([v for k, v in values.items() if k in md.METALS and in_population(k)], 0.5)
     MIDDLE.clear()
     MIDDLE.update(middle_set(md, base, population))
-    pairs = tier_pairs(md, base, metals)
+    pairs = tier_pairs(md, base, [m for m in metals if in_population(m)])
 
     def level(m, seen=()):
         return 1 + max([level(x, seen + (m,)) for x in md.FROM.get(m, []) if x not in seen and x in every] or [0])
@@ -411,11 +421,11 @@ def part_targets(rebaseline=False):
     with open(PART_BASELINE, "w") as out:
         json.dump(base, out, indent=1, sort_keys=True)
         out.write("\n")
-    population = {(part, s): [base[m][part][s] for m in base if s in base[m].get(part, {})]
+    population = {(part, s): [base[m][part][s] for m in base if in_population(m) and s in base[m].get(part, {})]
                   for part, stats in PART_STATS.items() for s in stats}
     values = {mid: md.trait_value(m["properties"]["silentgear:main"].get("traits", [])) for mid, (_, m) in mats.items()
               if mid in md.METALS or mid in md.GEMS}
-    median_traits = quantile([v for k, v in values.items() if k in md.METALS], 0.5)
+    median_traits = quantile([v for k, v in values.items() if k in md.METALS and in_population(k)], 0.5)
     changed = []
     for mid, (f, mat) in mats.items():
         d = md.difficulty(mid)
@@ -550,7 +560,7 @@ def part_material_targets(rebaseline=False):
     # carry their own rods and coatings, so measuring a fishing-junk rod against them would lift it to metal level
     population = {}
     for mid, mat in mats.items():
-        if mid not in md.PARTS:
+        if mid not in md.PARTS or not in_population(mid):
             continue
         for part, props in mat["properties"].items():
             if part == "silentgear:main":
@@ -566,6 +576,8 @@ def part_material_targets(rebaseline=False):
                             for k in base.get(mid, {}).get("silentgear:main", {}))}
     heads = {}
     for mid in md.PARTS:
+        if not in_population(mid):
+            continue
         for stat in PART_HEAD_STATS:
             if stat != "ranged_damage" and mid not in armor_wearers:
                 continue  # armor measured among armor makers; arrowhead damage among every arrowhead
@@ -583,7 +595,8 @@ def part_material_targets(rebaseline=False):
     from alloy_defs import ALLOYS
     alloy_ids = {a.id for a in ALLOYS}  # alloys are restatted later, so the floor is measured against metals and gems
     for mid, mat in mats.items():
-        if mid in md.PARTS or mid in alloy_ids or "silentgear:main" not in mat["properties"] or mid not in known:
+        if (mid in md.PARTS or mid in alloy_ids or "silentgear:main" not in mat["properties"] or mid not in known
+                or not in_population(mid)):
             continue
         for part in hard_parts:
             for stat, v in mat["properties"].get(part, {}).items():

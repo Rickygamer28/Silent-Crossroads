@@ -75,6 +75,11 @@
    "danger": 0.25,
    "entry": 0.75,
    "lang": "jei.silentcrossroads.difficulty.dim.undergarden"
+  },
+  "vitae": {
+   "danger": 0.25,
+   "entry": 1.0,
+   "lang": "jei.silentcrossroads.difficulty.dim.vitae"
   }
  },
  "fishing": 2.5,

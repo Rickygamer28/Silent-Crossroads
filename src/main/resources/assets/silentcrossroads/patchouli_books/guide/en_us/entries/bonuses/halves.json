@@ -2,7 +2,7 @@
   "name": "Bonus Halves",
   "icon": "minecraft:gold_ingot",
   "category": "silentcrossroads:bonuses",
-  "sortnum": 211,
+  "sortnum": 216,
   "pages": [
     {
       "type": "patchouli:text",

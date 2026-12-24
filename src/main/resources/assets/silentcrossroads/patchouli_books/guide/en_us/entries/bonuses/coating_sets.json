@@ -2,7 +2,7 @@
   "name": "Coating Sets",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:bonuses",
-  "sortnum": 214,
+  "sortnum": 219,
   "pages": [
     {
       "type": "patchouli:text",

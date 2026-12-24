@@ -1,0 +1,62 @@
+{
+  "name": "Nature's Aura",
+  "icon": "minecraft:enchanted_book",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 178,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Nature's Aura, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ancient_rod",
+      "title": "Ancient Wood Rod",
+      "text": "Wood, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Aura Bloom I, Flexible I (handle).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ancient_rod"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/brilliant_fiber",
+      "title": "Brilliant Fiber",
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Brilliant I (binding).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_brilliant_fiber"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/gold_leaf",
+      "title": "Gold Leaf",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Organic I, Brilliant I (binding).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_gold_leaf"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/infused_iron",
+      "title": "Infused Iron",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 956 durability.$(br)$(metal)$(l)Traits:$() Organic I, Renew I, Aura Bloom I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_infused_iron"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/depth_ingot",
+      "title": "Ingot of the Depths",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2057 durability.$(br)$(metal)$(l)Traits:$() Hard II, Fireproof I, Aura Bloom II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_depth_ingot"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/sky_ingot",
+      "title": "Ingot of the Skies",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1511 durability.$(br)$(metal)$(l)Traits:$() Light II, Stellar II, Aura Bloom II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_sky_ingot"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/tainted_gold",
+      "title": "Tainted Gold",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Stone tier, 831 durability.$(br)$(metal)$(l)Traits:$() Soft II, Cursed II, Aura Bloom I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_tainted_gold"
+    }
+  ],
+  "flag": "mod:naturesaura"
+}

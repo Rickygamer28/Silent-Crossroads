@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "neovitae:gore_clotted_fang",
+      "required": false
+    }
+  ]
+}

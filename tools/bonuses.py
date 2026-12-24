@@ -268,6 +268,9 @@ SET_THEME = {
     "weather_crystal": "storm",
 }
 
+import compat_038 as _c38  # noqa: E402  (0.38: the thirteen new mods)
+SET_THEME.update(_c38.SET_THEME)
+
 
 def metal_level(d):
     return max(1, min(4, int(d + 0.5) - 1))

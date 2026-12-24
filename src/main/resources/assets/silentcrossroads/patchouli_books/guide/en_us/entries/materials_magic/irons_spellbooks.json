@@ -2,7 +2,7 @@
   "name": "Iron's Spells",
   "icon": "irons_spellbooks:textures/item/arcane_essence.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 165,
+  "sortnum": 168,
   "pages": [
     {
       "type": "patchouli:text",

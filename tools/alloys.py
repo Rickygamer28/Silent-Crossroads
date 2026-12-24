@@ -346,16 +346,19 @@ def restat_context():
     def before(mid, st):
         main = metals[mid][1]["properties"]["silentgear:main"]
         return base[mid].get(st, 0.0) if mid in base else main.get(st, 0)
-    population = {st: [before(m, st) for m in metals if isinstance(before(m, st), (int, float))] for st in balance.FLOOR_STATS}
-    values = [md.trait_value(metals[m][1]["properties"]["silentgear:main"].get("traits", [])) for m in metals if m in md.METALS]
+    # the same frozen population as balance.py (balance_population.json)
+    population = {st: [before(m, st) for m in metals if balance.in_population(m) and isinstance(before(m, st), (int, float))]
+                  for st in balance.FLOOR_STATS}
+    values = [md.trait_value(metals[m][1]["properties"]["silentgear:main"].get("traits", [])) for m in metals
+              if m in md.METALS and balance.in_population(m)]
     balance.MIDDLE.clear()
     balance.MIDDLE.update(balance.middle_set(md, base, population))
     part_base = json.load(open(balance.PART_BASELINE))
-    part_pop = {(part, st): [part_base[m][part][st] for m in part_base if st in part_base[m].get(part, {})]
+    part_pop = {(part, st): [part_base[m][part][st] for m in part_base if balance.in_population(m) and st in part_base[m].get(part, {})]
                 for part, sts in balance.PART_STATS.items() for st in sts}
     return {"base": base, "population": population, "median_traits": balance.quantile(values, 0.5),
             "top": load(TOP)["properties"]["silentgear:main"], "part_pop": part_pop,
-            "pairs": balance.tier_pairs(md, base, metals)}
+            "pairs": balance.tier_pairs(md, base, [m for m in metals if balance.in_population(m)])}
 
 
 def restat():

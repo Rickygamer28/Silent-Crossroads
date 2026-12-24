@@ -46,3 +46,10 @@ SECTIONS = {
                                       "farmersdelight", "minersdelight", "mynethersdelight", "twilightdelight",
                                       "minecraft", "c", "silentcrossroads"},
 }
+
+# 0.38: the thirteen new mods (tools/compat_038.py)
+import compat_038 as _c38  # noqa: E402
+
+MOD_NAMES.update(_c38.MOD_NAMES)
+for _section, _mods in _c38.SECTIONS.items():
+    SECTIONS[_section] |= _mods
