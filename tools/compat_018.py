@@ -180,7 +180,7 @@ P = {
                   {"setting": ["sc:lucid", "sc:sculk_silence"]}),
     # Apotheosis
     "godforged_pearl": ("Godforged Pearl", 0xFFE8A040, ["gem", "endgame"], ["apotheosis:godforged_pearl"], "X",
-                        {"setting": ["sc:keen_edge", "mighty"], "tip": ["sc:keen_edge", "sc:armor_shredder", "sc:vampiric"]}),
+                        {"setting": ["sc:keen_edge", "mighty"], "tip": ["sc:keen_edge", "sc:giant_slayer", "sc:vampiric"]}),
     # ProjectExpansion
     "final_star_shard": ("Final Star Shard", 0xFF8A7AC8, ["gem", "endgame"], ["projectexpansion:final_star_shard"], "X",
                          {"coating": ["mighty", "renew", "sc:emc_condensing"], "setting": ["lucky", "mighty"]}),

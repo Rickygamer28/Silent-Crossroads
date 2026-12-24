@@ -1,0 +1,34 @@
+{
+  "conditions": [
+    {
+      "gear_type": "silentgear:tool",
+      "type": "silentgear:gear_type"
+    }
+  ],
+  "description": {
+    "translate": "trait.silentcrossroads.rime_strike.desc"
+  },
+  "effects": [
+    {
+      "attribute_modifiers": {
+        "all/any": [
+          {
+            "attribute": "apothic_attributes:cold_damage",
+            "operation": "add_value",
+            "values": [
+              0.75,
+              1.5,
+              2.25,
+              3.0
+            ]
+          }
+        ]
+      },
+      "type": "silentgear:attribute"
+    }
+  ],
+  "max_level": 4,
+  "name": {
+    "translate": "trait.silentcrossroads.rime_strike"
+  }
+}

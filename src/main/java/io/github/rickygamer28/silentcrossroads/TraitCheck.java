@@ -60,7 +60,8 @@ import java.util.Set;
  *   villager); these use alloys, so they run with the full test pack and are skipped with fewer mods</li>
  *   <li>0.38's hooks: Skyjade Edge (a new skyjade sword beats a worn one) and Life Tithe (a hellforged hit costs life
  *   above half health and deals more, and never takes you below half), Cannon Blast (the 6th cast iron hit hurts the
- *   husk beside the target, never a villager)</li>
+ *   husk beside the target, never a villager), Apotheosis (Silent Gear swords, pickaxes, axes, bows, chestplates
+ *   and shields get a loot category, so sockets and affixes work on them; Champion's Bane hits an elite harder)</li>
  *   <li>performance: how long hits with trait-heavy swords take in a crowd of 40 mobs and how long their inventory
  *   ticks take, logged, with a generous limit (against a plain sword's hit, which in a big pack is mostly other mods'
  *   handlers) that only a runaway trait would pass</li>
@@ -98,6 +99,10 @@ public final class TraitCheck {
                 java.util.UUID.fromString("5c0ffee0-7e57-4a11-b0b5-c5055c0ad5c0"), "[SilentCrossroadsTest]"));
         BlockPos at = level.getHeightmapPos(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, level.getSharedSpawnPos()).above(2);
         player.moveTo(at.getX() + 0.5, at.getY(), at.getZ() - 3.5, 0f, 0f);
+        // Apothic Attributes gives players a 5% base crit chance: random crits would make damage comparisons flaky
+        net.minecraft.core.registries.BuiltInRegistries.ATTRIBUTE
+                .getHolder(ResourceLocation.fromNamespaceAndPath("apothic_attributes", "crit_chance"))
+                .map(player::getAttribute).ifPresent(crit -> crit.setBaseValue(0.0));
         Map<String, Case> cases = new LinkedHashMap<>();
         cases.put("arrows", () -> arrows(level, player, at, problems));
         cases.put("area effects", () -> areaEffects(level, player, at, problems));
@@ -114,6 +119,7 @@ public final class TraitCheck {
         cases.put("Skyjade Edge", () -> skyjadeEdge(level, player, at, problems));
         cases.put("Life Tithe", () -> lifeTithe(level, player, at, problems));
         cases.put("Cannon Blast", () -> cannonBlast(level, player, at, problems));
+        cases.put("Apotheosis", () -> apotheosis(level, player, at, problems));
         cases.put("performance", () -> performance(level, player, at, problems));
         for (Map.Entry<String, Case> c : cases.entrySet()) {
             try {
@@ -461,6 +467,49 @@ public final class TraitCheck {
             target.discard();
             near.discard();
             villager.discard();
+        }
+        return null;
+    }
+
+    /**
+     * Apotheosis: Silent Gear gear has a loot category (so it takes sockets, affixes and reforging), and Champion's Bane
+     * (luminous crystal) hits one of its elites harder than a plain mob.
+     */
+    private static String apotheosis(ServerLevel level, Player player, BlockPos at, List<String> problems) {
+        if (!net.neoforged.fml.ModList.get().isLoaded("apotheosis")) return "no Apotheosis";
+        List<String> categories = new ArrayList<>();
+        try {
+            Class<?> cat = Class.forName("dev.shadowsoffire.apotheosis.loot.LootCategory");
+            java.lang.reflect.Method forItem = cat.getMethod("forItem", ItemStack.class);
+            java.lang.reflect.Method isNone = cat.getMethod("isNone");
+            for (String type : List.of("sword", "pickaxe", "axe", "bow", "chestplate", "shield")) {
+                ItemStack gear = build(ResourceLocation.fromNamespaceAndPath("silentgear", type), Map.of(), problems);
+                if (gear.isEmpty()) continue;  // build said why
+                Object category = forItem.invoke(null, gear);
+                if ((boolean) isNone.invoke(category)) {
+                    problems.add("Apotheosis gives a Silent Gear " + type + " no loot category (no sockets or affixes)");
+                } else {
+                    categories.add(type + " " + category);
+                }
+            }
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            problems.add("Apotheosis' loot categories couldn't be read: " + e);
+        }
+        SilentCrossroads.LOGGER.info("[trait check] Apotheosis loot categories: {}", categories);
+
+        ItemStack sword = build(SWORD, Map.of("main", "luminous_crystal"), problems);
+        if (sword.isEmpty()) return "no Luminous Crystal sword";
+        Mob target = mob(level, EntityType.HUSK, at, 0);
+        if (target == null) return "couldn't make a husk";
+        try {
+            player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+            float plain = hit(level, player, target, 4f);
+            target.getPersistentData().putBoolean("apoth.miniboss", true);
+            float elite = hit(level, player, target, 4f);
+            if (!(elite > plain + 0.01f)) problems.add("Champion's Bane dealt " + elite + " to an elite, " + plain + " to a plain husk");
+            else SilentCrossroads.LOGGER.info("[trait check] Champion's Bane: {} to an elite against {}", elite, plain);
+        } finally {
+            target.discard();
         }
         return null;
     }

@@ -1,6 +1,6 @@
 """0.38: twelve new mods. Batch A: Galosphere, Deep Aether, Auroral, Nature's Aura and Neo Vitae. Batch B: Create: New
 Age, Create Big Cannons, AdvancedAE and ExtendedAE. Batch C: Modern Industrialization, Extreme Reactors and Bigger Reactors
-Rework.
+Rework. Apotheosis: its two missing salvage materials, traits on its stats, Champion's Bane and Capturing.
 
 Item ids, tags, recipes, loot and colours come from the mods' jars (the "silent foundry test" pack, 2026-12). Every
 material only loads where its mod is installed: metals and gems go through a c: tag (filled here when the mod
@@ -226,6 +226,12 @@ P = {
     # ---- Create Big Cannons: the spring wire its breeches use
     "spring_wire": ("Spring Wire", 0xFFA08861, ["metal", "fiber", "intermediate"], [f"{CBC}:spring_wire"], "M",
                     {"cord": []}),
+    # ---- Apotheosis: the two salvage materials that weren't materials yet (common and epic rarity)
+    "mysterious_scrap_metal": ("Mysterious Scrap Metal", 0xFF564D4B, ["metal", "basic"],
+                               ["apotheosis:mysterious_scrap_metal"], "E",
+                               {"binding": ["malleable"], "coating": ["sc:armor_piercer", "sturdy"]}),
+    "arcane_sands": ("Arcane Sands", 0xFF862F86, ["gem", "advanced"], ["apotheosis:arcane_sands"], "L",
+                     {"tip": ["sc:rime_strike", "sc:cinder_strike"], "setting": ["sc:overflow", "mighty"]}),
     # ---- Modern Industrialization: rubber sheets from rubber tree sap
     "rubber_sheet": ("Rubber Sheet", 0xFF312C2C, ["organic", "basic"], [f"{MI}:rubber_sheet"], "E",
                      {"grip": ["flexible", "sc:hazmat_grip"], "binding": ["flexible", "bounce"]}),
@@ -304,6 +310,10 @@ DIFF_PARTS = {
     "copper_wire": ("crafted", 1.0, 2, 0.0, "copper plates cut on a mechanical saw (Create)"),
     "overcharged_wire": ("machine", 1.0, 3, 0.5, "overcharged gold pressed into sheets and cut"),
     "spring_wire": ("crafted", 1.0, 2, 0.0, "iron worked in Create (Create Big Cannons)"),
+    "mysterious_scrap_metal": ("crafted", 1.25, 1, 0.0, "salvaged from common affix gear (Apotheosis, Haven world "
+                                                        "tier)"),
+    "arcane_sands": ("crafted", 3.5, 1, 0.0, "salvaged from epic affix gear, common from the Summit world tier "
+                                             "(after the Wither)"),
     "rubber_sheet": ("crafted", 1.0, 2, 0.0, "rubber tree sap pressed into sheets (Modern Industrialization)"),
     "graphite": ("crafted", 1.0, 1, 0.0, "coal or charcoal smelted with gravel (the reactor mods)"),
 }
@@ -347,7 +357,7 @@ SET_THEME = {"stratus": "sky", "sky_ingot": "sky", "depth_ingot": "shadow", "hel
              "insanite": "energy", "anglesite": "ender", "benitoite": "ember"}
 
 
-def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL):
+def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=None):
     """New traits, defined with traits.py's helpers."""
     trait("lumiere_glow", "Lumiere Glow", "In the dark, mobs nearby glow (6 blocks per level)", [reveal(6, "dark")])
     trait("skyjade_edge", "Skyjade Edge", "Like Deep Aether skyjade tools: the newer it is, the more damage and "
@@ -368,9 +378,30 @@ def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL):
     trait("fission_core", "Fission Core", "Like a small reactor: holds 80k FE per level and makes 40 FE a second per "
           "level on its own; each hit spends 200 FE for 5% more damage per level",
           [energy(80000, 0, 40), hook("energy_strike", value=0.05, cost=200)], conditions=TOOL)
+    # Apotheosis: its stats (Apothic Attributes), and two mechanics of our own that also work on its bosses
+    AA = "apothic_attributes"
+    trait("rime_strike", "Rime Strike", "Hits deal 0.75 extra cold damage per level and slow the target (Apotheosis "
+          "cold damage)", [attr(f"{AA}:cold_damage", [0.75, 1.5, 2.25, 3.0])], max_level=4, mod=AA, conditions=TOOL)
+    trait("cinder_strike", "Cinder Strike", "Hits deal 0.75 extra fire damage per level and set the target alight "
+          "(Apotheosis fire damage)", [attr(f"{AA}:fire_damage", [0.75, 1.5, 2.25, 3.0])], max_level=4, mod=AA,
+          conditions=TOOL)
+    trait("giant_slayer", "Giant Slayer", "Hits deal 1% of the target's current health per level as extra damage "
+          "(Apotheosis)", [attr(f"{AA}:current_hp_damage", [0.01, 0.02, 0.03, 0.04])], max_level=4, mod=AA,
+          conditions=TOOL)
+    trait("overflow", "Overflow", "5% of the damage you deal per level becomes an absorption shield (Apotheosis "
+          "overheal)", [attr(f"{AA}:overheal", [0.05, 0.1, 0.15, 0.2])], max_level=4, mod=AA)
+    trait("armor_piercer", "Armor Piercer", "Hits ignore 1 point of the target's armor per level (Apotheosis armor "
+          "pierce)", [attr(f"{AA}:armor_pierce", [1.0, 2.0, 3.0, 4.0])], max_level=4, mod=AA, conditions=TOOL)
+    trait("quickdraw", "Quickdraw", "Draw bows, crossbows and tridents 10% faster per level (Apotheosis draw speed)",
+          [attr(f"{AA}:draw_speed", [0.1, 0.2, 0.3, 0.4])], max_level=4, mod=AA)
+    trait("champion_bane", "Champion's Bane", "15% more damage per level to Apotheosis bosses and elites, and to "
+          "any other boss", [hook("champion_bane", value=0.15)], conditions=TOOL)
+    trait("capturing", "Capturing", "Kills have a 1% chance per level to drop the mob's spawn egg, like Apotheosis' "
+          "Capturing (never from bosses)", [hook("capturing", value=0.01)], conditions=TOOL)
     trait("quantum_tunnel", "Quantum Tunnel", "Sneak and jump to blink 6 blocks ahead per level (4 s cooldown)",
           [hook("blink", value=6, interval=4)])
 
 
 def gives(give):
     """Who gets which trait beyond the trait sets above (the mechanic of each mod is in its sets)."""
+    give("armor_shredder", 2, "luminous_crystal", part="tip")  # moved from the godforged pearl's tip

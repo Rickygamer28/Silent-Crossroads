@@ -190,6 +190,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/arcane_sands",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/arctic_fur",
       "required": false
     },
@@ -327,10 +331,6 @@
     },
     {
       "id": "#silentcrossroads:materials/furious_pearl",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/godforged_pearl",
       "required": false
     },
     {

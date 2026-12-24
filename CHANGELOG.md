@@ -28,6 +28,12 @@ new traits and stats the next time you log in.
   Inanite and Insanite (Fission Core: makes its own Forge Energy and spends it on hits), Anglesite, Benitoite and
   Graphite.
 
+- **Apotheosis:** Mysterious Scrap Metal and Arcane Sands (every salvage rarity is now a material); the salvage
+  materials' difficulty follows Apotheosis' world tiers. New traits on its stats: Rime Strike, Cinder Strike, Giant
+  Slayer, Overflow, Armor Piercer and Quickdraw; and Champion's Bane (more damage to its bosses and elites) and
+  Capturing (kills can drop spawn eggs). Silent Gear gear already takes its sockets and affixes; the trait check
+  now tests that.
+
 ### Traits
 
 - **Fewer copies, each one does something.** 47 traits that did the same thing as another were folded into it. Your

@@ -38,7 +38,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:keen_edge"
+          "trait": "silentcrossroads:quickdraw"
         },
         {
           "conditions": [],
@@ -48,7 +48,7 @@
         {
           "conditions": [],
           "level": 2,
-          "trait": "silentcrossroads:lucky_strike"
+          "trait": "silentcrossroads:capturing"
         }
       ]
     },

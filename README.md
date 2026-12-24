@@ -164,6 +164,14 @@ Everything for these mods is in `tools/compat_038.py`; ids, tags, recipes and co
 - **Modern Industrialization:** **Cupronickel**, **Battery Alloy** (Power Core), **Stainless Steel** (Hazmat Grip), **Kanthal** (Thermocouple), **Tungsten** and **Superconductor** (Flux Capacitor, Insulated), and Rubber Sheet grips and bindings.
 - **Extreme Reactors and Bigger Reactors Rework:** **Yellorium**, **Cyanite**, **Blutonium**, **Magentite**, **Ludicrite**, **Ridiculite**, **Inanite** and **Insanite** (**Fission Core**: holds Forge Energy, makes its own like a small reactor, and spends a little per hit for more damage), the **Anglesite** (End) and **Benitoite** (Nether) crystals, and Graphite rods. The two mods share their tags, so the same materials work with either.
 
+**Apotheosis (0.38).**
+- **Sockets and affixes:** Apotheosis already gives Silent Gear swords, tools, bows, armor and shields their loot category, so gems, affixes, reforging and salvaging work on them. The in-game trait check now confirms this.
+- **Every salvage rarity is a material:** **Mysterious Scrap Metal** (common; bindings, and coatings with Armor Piercer) and **Arcane Sands** (epic; Rime Strike and Cinder Strike tips, Overflow ring settings) join Timeworn Fabric, Luminous Crystal and Godforged Pearl.
+- **World tiers:** the salvage materials' difficulty follows the world tier where their rarity really starts: Haven, Frontier, Ascent (an invader kill), Summit (the Wither) and Pinnacle (the dragon).
+- **Traits on Apotheosis' own stats:** Rime Strike (cold damage), Cinder Strike (fire damage), Giant Slayer (damage from the target's current health), Overflow (overheal), Armor Piercer (armor pierce) and Quickdraw (draw speed).
+- **Champion's Bane** (luminous crystal): more damage to Apotheosis bosses and elites, and to any other boss.
+- **Capturing** (timeworn fabric grips): kills can drop the mob's spawn egg, never from a boss.
+
 **The balance population is frozen (0.38).** The percentiles every material is measured against (`tools/balance.py`, `tools/alloys.py --restat`) come from the materials of 0.37, listed in `tools/balance_population.json`. New materials are balanced against that population but don't join it, so adding a mod no longer moves every other material's stats (the first try at these mods lowered 1,172 stats on 349 existing materials; with the frozen population none go down). The tier ladder in `tools/add_metals.py` ranks against the same population, so a new metal takes its place on the ladder without moving the others. Add ids to the file only for a deliberate rebalance.
 
 ### 0.36: Born in Chaos, Aquaculture 2, Quark, Supplementaries, Vanilla Backport and dynamic lights

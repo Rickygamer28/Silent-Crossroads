@@ -357,6 +357,7 @@ public class ModHookEffect extends TraitEffect {
                 data.putInt(BLAST_HITS, hits);
                 yield baseValue;
             }
+            case CHAMPION_BANE -> isChampion(target) ? baseValue * (1f + value * lvl * damageBonus()) : baseValue;
             case KINDLING -> {
                 // a burning target spreads its fire to the mobs around it
                 if (target.isOnFire()) {
@@ -593,6 +594,16 @@ public class ModHookEffect extends TraitEffect {
                 + ", cost " + cost + ", every " + interval + "s");
     }
 
+    /**
+     * Apotheosis marks its invader bosses with "apoth.boss" and its elites with "apoth.miniboss" in their persistent
+     * data; any mob in the c:bosses tag counts too.
+     */
+    public static boolean isChampion(LivingEntity target) {
+        CompoundTag data = target.getPersistentData();
+        return data.contains("apoth.boss") || data.contains("apoth.miniboss")
+                || target.getType().is(net.neoforged.neoforge.common.Tags.EntityTypes.BOSSES);
+    }
+
     public enum Hook implements StringRepresentable {
         // energy (Forge Energy stored on the gear, see GearEnergy)
         ENERGY_STORAGE, ENERGY_STRIKE, ENERGY_EFFECT, ENERGY_SHIELD, SOLAR_CHARGE,
@@ -644,7 +655,10 @@ public class ModHookEffect extends TraitEffect {
         // health for damage
         SKYJADE, NATURES_AURA, LIFE_TITHE,
         // Create Big Cannons: every Nth hit bursts round the target
-        CANNON_BLAST;
+        CANNON_BLAST,
+        // Apotheosis: more damage to its bosses and elites (and any boss), kills can drop the mob's spawn egg
+        // (TraitEvents)
+        CHAMPION_BANE, CAPTURING;
 
         public static final Codec<Hook> CODEC = StringRepresentable.fromEnum(Hook::values);
 
