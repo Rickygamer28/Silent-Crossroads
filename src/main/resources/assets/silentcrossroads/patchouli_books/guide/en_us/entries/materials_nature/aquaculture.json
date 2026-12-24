@@ -2,7 +2,7 @@
   "name": "Aquaculture 2",
   "icon": "aquaculture:textures/item/algae.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 134,
+  "sortnum": 135,
   "pages": [
     {
       "type": "patchouli:text",

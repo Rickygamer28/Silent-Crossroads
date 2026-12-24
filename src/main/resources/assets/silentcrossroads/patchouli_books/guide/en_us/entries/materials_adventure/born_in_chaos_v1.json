@@ -2,7 +2,7 @@
   "name": "Born in Chaos",
   "icon": "born_in_chaos_v1:textures/item/bloodygadflyeye.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 140,
+  "sortnum": 141,
   "pages": [
     {
       "type": "patchouli:text",

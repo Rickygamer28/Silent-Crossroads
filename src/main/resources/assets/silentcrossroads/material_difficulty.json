@@ -677,6 +677,11 @@
   "danger": true,
   "src": "crafted"
  },
+ "cast_iron": {
+  "band": 1,
+  "d": 1.25,
+  "src": "crafted"
+ },
  "celestial_concord": {
   "band": 3,
   "d": 3.75,
@@ -937,6 +942,11 @@
   "from": [
    "material.silentcrossroads.fishing_line"
   ],
+  "src": "crafted"
+ },
+ "copper_wire": {
+  "band": 1,
+  "d": 1.25,
   "src": "crafted"
  },
  "corrupted_arcane_crystal": {
@@ -1793,6 +1803,17 @@
  "enticing_crystal": {
   "band": 2,
   "d": 2.5,
+  "src": "crafted"
+ },
+ "entro_crystal": {
+  "band": 2,
+  "d": 2.5,
+  "src": "crafted",
+  "time": true
+ },
+ "entro_ingot": {
+  "band": 2,
+  "d": 2.75,
   "src": "crafted"
  },
  "esoteric_spool": {
@@ -3214,6 +3235,11 @@
   "d": 2.75,
   "src": "crafted"
  },
+ "nethersteel": {
+  "band": 3,
+  "d": 3.0,
+  "src": "crafted"
+ },
  "netherveil_steel": {
   "band": 4,
   "d": 4.5,
@@ -3352,6 +3378,26 @@
    "material.silentcrossroads.fluxite"
   ],
   "src": "crafted"
+ },
+ "overcharged_diamond": {
+  "band": 2,
+  "d": 2.5,
+  "src": "machine"
+ },
+ "overcharged_gold": {
+  "band": 1,
+  "d": 1.5,
+  "src": "machine"
+ },
+ "overcharged_iron": {
+  "band": 1,
+  "d": 1.5,
+  "src": "machine"
+ },
+ "overcharged_wire": {
+  "band": 2,
+  "d": 2.0,
+  "src": "machine"
  },
  "palis_crystal": {
   "band": 1,
@@ -3642,6 +3688,11 @@
    "material.silentcrossroads.source_gem"
   ],
   "src": "alloy"
+ },
+ "quantum_alloy": {
+  "band": 3,
+  "d": 3.0,
+  "src": "machine"
  },
  "quantum_iridite": {
   "band": 3,
@@ -4392,6 +4443,11 @@
  "spirited_crystal": {
   "band": 2,
   "d": 2.75,
+  "src": "crafted"
+ },
+ "spring_wire": {
+  "band": 1,
+  "d": 1.25,
   "src": "crafted"
  },
  "star_fragment": {

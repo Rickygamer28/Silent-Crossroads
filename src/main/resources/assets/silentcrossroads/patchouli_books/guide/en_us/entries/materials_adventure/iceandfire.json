@@ -2,7 +2,7 @@
   "name": "Ice and Fire",
   "icon": "iceandfire:textures/item/amphithere_feather.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 164,
+  "sortnum": 168,
   "pages": [
     {
       "type": "patchouli:text",

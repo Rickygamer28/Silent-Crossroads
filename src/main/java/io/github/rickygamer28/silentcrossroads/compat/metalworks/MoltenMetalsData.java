@@ -102,6 +102,8 @@ final class MoltenMetalsData {
             new Spec("sky_ingot", 0xFF86D7FC, 8, 1350),
             new Spec("depth_ingot", 0xFF564360, 8, 1550),
             new Spec("hellforged", 0xFF80C2C6, 8, 1400),
+            new Spec("cast_iron", 0xFF505058, 8, 1150),
+            new Spec("nethersteel", 0xFF5D4F4F, 8, 1550),
             new Spec("bedrockium", 0xFF4A4A4A, 4, 3000),
             new Spec("fluix", 0xFF8A4FD8, 10, 1200),
             new Spec("terrasteel", 0xFF4CB84C, 9, 1300),

@@ -2,7 +2,7 @@
   "name": "Occultism",
   "icon": "occultism:textures/item/spirit_attuned_gem.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 180,
+  "sortnum": 184,
   "pages": [
     {
       "type": "patchouli:text",

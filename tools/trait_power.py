@@ -129,6 +129,7 @@ HOOKS = {
     "tail_drop": lambda f: 1.0 * f.get("value_per_level", 0),
     "shell_retreat": lambda f: 1.0 * f.get("value_per_level", 0),
     "heat_sink": lambda f: 1.0 * f.get("value_per_level", 0),
+    "cannon_blast": lambda f: 3 * f.get("value_per_level", 0) * 8 / max(2, f.get("amount", 6)),  # Static Discharge's scale
 }
 HOOKS["energy_effect"] = lambda f: ON_YOU.get(f.get("effect"), ON_YOU_DEFAULT)
 FLAT_HOOKS = {"kill_effect", "energy_effect"}  # the effect is level I at trait level 1, level II after

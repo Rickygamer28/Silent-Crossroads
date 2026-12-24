@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createbigcannons"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/cast_iron"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:ingots/cast_iron"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1150,
+  "result": [
+    {
+      "amount": 90,
+      "id": "silentcrossroads:molten_cast_iron"
+    }
+  ]
+}

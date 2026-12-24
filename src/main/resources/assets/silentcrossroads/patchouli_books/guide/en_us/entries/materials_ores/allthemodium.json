@@ -2,7 +2,7 @@
   "name": "Allthemodium",
   "icon": "allthemodium:textures/item/allthemodium_ingot.png",
   "category": "silentcrossroads:materials_ores",
-  "sortnum": 129,
+  "sortnum": 130,
   "pages": [
     {
       "type": "patchouli:text",

@@ -50,6 +50,10 @@
       "required": false
     },
     {
+      "id": "#c:gems/entro",
+      "required": false
+    },
+    {
       "id": "#c:gems/fluix",
       "required": false
     },
@@ -71,6 +75,10 @@
     },
     {
       "id": "#c:gems/niotic_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/overcharged_diamond",
       "required": false
     },
     {
@@ -199,6 +207,10 @@
     },
     {
       "id": "#c:ingots/hop_graphite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/infused_entro",
       "required": false
     },
     {
@@ -783,6 +795,10 @@
     },
     {
       "id": "#silentcrossroads:materials/nyxite_spike",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/overcharged_wire",
       "required": false
     },
     {

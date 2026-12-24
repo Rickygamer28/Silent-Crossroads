@@ -339,6 +339,10 @@
   "item": "twilightforest:carminite",
   "mod": "twilightforest"
  },
+ "cast_iron": {
+  "item": "createbigcannons:cast_iron_ingot",
+  "mod": "createbigcannons"
+ },
  "celestial_crystal": {
   "item": "astralsorcery:celestial_crystal",
   "mod": "astralsorcery"
@@ -442,6 +446,10 @@
  "copper_line": {
   "item": "tide:copper_line",
   "mod": "tide"
+ },
+ "copper_wire": {
+  "item": "create_new_age:copper_wire",
+  "mod": "create_new_age"
  },
  "corrupted_arcane_crystal": {
   "item": "forbidden_arcanus:corrupted_arcane_crystal",
@@ -886,6 +894,14 @@
  "enticing_crystal": {
   "item": "enderio:enticing_crystal",
   "mod": "enderio"
+ },
+ "entro_crystal": {
+  "item": "extendedae:entro_crystal",
+  "mod": "extendedae"
+ },
+ "entro_ingot": {
+  "item": "extendedae:entro_ingot",
+  "mod": "extendedae"
  },
  "esoteric_spool": {
   "item": "malum:esoteric_spool",
@@ -1595,6 +1611,10 @@
   "item": "alltheores:netherite_rod",
   "mod": "alltheores"
  },
+ "nethersteel": {
+  "item": "createbigcannons:nethersteel_ingot",
+  "mod": "createbigcannons"
+ },
  "neutronium": {
   "item": "avaritia:neutron_ingot",
   "mod": "avaritia"
@@ -1654,6 +1674,22 @@
  "overcharged_crystal": {
   "item": "oritech:overcharged_crystal",
   "mod": "oritech"
+ },
+ "overcharged_diamond": {
+  "item": "create_new_age:overcharged_diamond",
+  "mod": "create_new_age"
+ },
+ "overcharged_gold": {
+  "item": "create_new_age:overcharged_gold",
+  "mod": "create_new_age"
+ },
+ "overcharged_iron": {
+  "item": "create_new_age:overcharged_iron",
+  "mod": "create_new_age"
+ },
+ "overcharged_wire": {
+  "item": "create_new_age:overcharged_golden_wire",
+  "mod": "create_new_age"
  },
  "palis_crystal": {
   "item": "actuallyadditions:palis_crystal",
@@ -1794,6 +1830,10 @@
  "pyrium": {
   "item": "irons_spellbooks:pyrium_ingot",
   "mod": "irons_spellbooks"
+ },
+ "quantum_alloy": {
+  "item": "advanced_ae:quantum_alloy",
+  "mod": "advanced_ae"
  },
  "quartz_enriched_copper": {
   "item": "refinedstorage:quartz_enriched_copper",
@@ -2126,6 +2166,10 @@
  "spirited_crystal": {
   "item": "powah:crystal_spirited",
   "mod": "powah"
+ },
+ "spring_wire": {
+  "item": "createbigcannons:spring_wire",
+  "mod": "createbigcannons"
  },
  "star_fragment": {
   "item": "pastel:star_fragment",

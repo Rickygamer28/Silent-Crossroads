@@ -2,7 +2,7 @@
   "name": "Metal Sets",
   "icon": "minecraft:netherite_ingot",
   "category": "silentcrossroads:bonuses",
-  "sortnum": 217,
+  "sortnum": 221,
   "pages": [
     {
       "type": "patchouli:text",
@@ -51,7 +51,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Energite:$() Charged II$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II$(li)$(l)Imperium:$() Warborn II$(li)$(l)Perfect Buddysteel:$() Fortune II$(li)$(l)Rogdorium:$() Bulwark II$(li)$(l)Steeleaf:$() Verdant II"
+      "text": "$(li)$(l)Energite:$() Charged II$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II$(li)$(l)Imperium:$() Warborn II$(li)$(l)Nethersteel:$() Ember II$(li)$(l)Perfect Buddysteel:$() Fortune II$(li)$(l)Quantum Alloy:$() Overclock II$(li)$(l)Rogdorium:$() Bulwark II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Steeleaf:$() Verdant II"
     }
   ]
 }

@@ -620,6 +620,21 @@
   "magic_damage": 5.0,
   "ranged_damage": 1.0
  },
+ "cast_iron": {
+  "armor": 16.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 18.0,
+  "armor_toughness": 1.5,
+  "attack_damage": 3.0,
+  "durability": 467.0,
+  "harvest_speed": 6.0,
+  "magic_armor": 6.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
+ },
  "celestial_concord": {
   "armor": 22.0,
   "armor/boots": 3.0,
@@ -1790,6 +1805,36 @@
   "magic_damage": 1.2,
   "ranged_damage": 2.1
  },
+ "entro_crystal": {
+  "armor": 18.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 25.0,
+  "armor_toughness": 4.0,
+  "attack_damage": 3.0,
+  "durability": 924.0,
+  "harvest_speed": 10.0,
+  "magic_armor": 7.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
+ },
+ "entro_ingot": {
+  "armor": 19.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 30.0,
+  "armor_toughness": 4.5,
+  "attack_damage": 3.5,
+  "durability": 1192.0,
+  "harvest_speed": 10.5,
+  "magic_armor": 8.0,
+  "magic_damage": 2.1,
+  "ranged_damage": 2.5
+ },
  "eternium": {
   "armor": 59.0,
   "armor/boots": 11.0,
@@ -2832,6 +2877,21 @@
   "magic_damage": 2.4,
   "ranged_damage": 2.7
  },
+ "nethersteel": {
+  "armor": 22.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 8.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 45.0,
+  "armor_toughness": 8.0,
+  "attack_damage": 6.0,
+  "durability": 2106.0,
+  "harvest_speed": 13.0,
+  "magic_armor": 9.0,
+  "magic_damage": 3.6,
+  "ranged_damage": 3.3
+ },
  "netherveil_steel": {
   "armor": 23.0,
   "armor/boots": 3.0,
@@ -2996,6 +3056,51 @@
   "magic_armor": 13.0,
   "magic_damage": 7.5,
   "ranged_damage": 5.5
+ },
+ "overcharged_diamond": {
+  "armor": 20.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 38.0,
+  "armor_toughness": 6.0,
+  "attack_damage": 3.5,
+  "durability": 1666.0,
+  "harvest_speed": 10.0,
+  "magic_armor": 8.0,
+  "magic_damage": 2.1,
+  "ranged_damage": 2.5
+ },
+ "overcharged_gold": {
+  "armor": 10.0,
+  "armor/boots": 1.0,
+  "armor/chestplate": 4.0,
+  "armor/helmet": 2.0,
+  "armor/leggings": 3.0,
+  "armor_durability": 13.0,
+  "armor_toughness": 0.0,
+  "attack_damage": 1.0,
+  "durability": 200.0,
+  "harvest_speed": 6.0,
+  "magic_armor": 4.0,
+  "magic_damage": 0.6,
+  "ranged_damage": 1.8
+ },
+ "overcharged_iron": {
+  "armor": 16.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 19.0,
+  "armor_toughness": 0.5,
+  "attack_damage": 2.0,
+  "durability": 559.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 6.0,
+  "magic_damage": 1.2,
+  "ranged_damage": 2.1
  },
  "palis_crystal": {
   "armor": 15.0,
@@ -3341,6 +3446,21 @@
   "magic_armor": 13.0,
   "magic_damage": 6.5,
   "ranged_damage": 2.5
+ },
+ "quantum_alloy": {
+  "armor": 22.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 8.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 43.0,
+  "armor_toughness": 8.0,
+  "attack_damage": 6.0,
+  "durability": 2000.0,
+  "harvest_speed": 13.5,
+  "magic_armor": 9.0,
+  "magic_damage": 3.6,
+  "ranged_damage": 3.3
  },
  "quantum_iridite": {
   "armor": 23.0,

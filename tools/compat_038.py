@@ -1,4 +1,5 @@
-"""0.38: thirteen new mods. Batch A: Galosphere, Deep Aether, Auroral, Nature's Aura and Neo Vitae.
+"""0.38: thirteen new mods. Batch A: Galosphere, Deep Aether, Auroral, Nature's Aura and Neo Vitae. Batch B: Create: New
+Age, Create Big Cannons, AdvancedAE and ExtendedAE.
 
 Item ids, tags, recipes, loot and colours come from the mods' jars (the "silent foundry test" pack, 2026-12). Every
 material only loads where its mod is installed: metals and gems go through a c: tag (filled here when the mod
@@ -10,6 +11,7 @@ which), mod_names.py, bonuses.py (set themes) and difficulty_info.py (dimension 
 """
 
 GAL, DA, AUR, NA, NV = "galosphere", "deep_aether", "auroral", "naturesaura", "neovitae"
+CNA, CBC, AAE, EAE = "create_new_age", "createbigcannons", "advanced_ae", "extendedae"
 
 
 # ---------------------------------------------------------------------------------------------- metals and gems
@@ -60,6 +62,35 @@ def mains(metal, gem, T, GEM_TAGS):
           T(("silentgear:jagged", 1), ("silentgear:hard", 1)), 1400, block=f"{NV}:hellforged_block",
           raw=f"{NV}:raw_demonite")
 
+    # ---------------------------------------------------------------- batch B
+    # Create: New Age: iron, gold and diamond charged in its energiser (machine-made, no molten form)
+    gem("overcharged_iron", "Overcharged Iron", CNA, 0xFF96B1AD, "iron", 700, 2.5, 8.0, 16, 0.5, 16, 40,
+        T(("silentgear:malleable", 1), ("silentgear:accelerate", 1)), [f"{CNA}:overcharged_iron"],
+        tag="c:ingots/overcharged_iron", cats=("metal",))
+    gem("overcharged_gold", "Overcharged Gold", CNA, 0xFFD0CC61, "stone", 300, 2.0, 12.0, 12, 0.0, 26, 40,
+        T(("silentgear:soft", 1), ("silentgear:accelerate", 1)), [f"{CNA}:overcharged_gold"],
+        tag="c:ingots/overcharged_gold", cats=("metal",))
+    gem("overcharged_diamond", "Overcharged Diamond", CNA, 0xFF49CCC1, "diamond", 1700, 4.0, 9.5, 20, 2.5, 14, 60,
+        T(("silentgear:lustrous", 1), ("silentgear:accelerate", 1)), [f"{CNA}:overcharged_diamond"])
+    # Create Big Cannons: cast iron (iron and coal compacted in a heated basin) and nethersteel (netherite scrap and
+    # cast iron or steel, superheated); both tagged by the mod
+    metal("cast_iron", "Cast Iron", CBC, 0xFF505058, "iron", 600, 3.0, 6.5, 16, 1.0, 10, 35,
+          T(("silentgear:heavy", 1), ("silentgear:brittle", 1)), 1150, nugget=f"{CBC}:cast_iron_nugget",
+          block=f"{CBC}:cast_iron_block")
+    metal("nethersteel", "Nethersteel", CBC, 0xFF5D4F4F, "netherite", 2100, 5.0, 9.5, 21, 3.5, 12, 65,
+          T(("silentgear:hard", 2), ("silentgear:fireproof", 1)), 1550, nugget=f"{CBC}:nethersteel_nugget",
+          block=f"{CBC}:nethersteel_block")
+    # AdvancedAE: quantum alloy from its reaction chamber (copper, ender pearls, singularity dust in quantum infusion)
+    gem("quantum_alloy", "Quantum Alloy", AAE, 0xFF9762CD, "netherite", 2000, 5.0, 11.0, 21, 3.0, 20, 70,
+        T(("silentgear:light", 1), ("silentgear:accelerate", 2)), [f"{AAE}:quantum_alloy"],
+        tag="c:ingots/quantum_alloy", cats=("metal",))
+    # ExtendedAE: entro crystals (grown from entro seeds, made from fluix) and entro infused ingots (tagged by the mod)
+    gem("entro_crystal", "Entro Crystal", EAE, 0xFF118F82, "diamond", 1000, 3.5, 9.5, 18, 1.5, 20, 55,
+        T(("silentgear:refractive", 2), ("silentgear:lustrous", 1)), [], tag="c:gems/entro")
+    gem("entro_ingot", "Entro Infused Ingot", EAE, 0xFF35BC8E, "diamond", 1300, 4.0, 10.0, 19, 2.0, 20, 60,
+        T(("silentgear:malleable", 1), ("silentgear:refractive", 1)), [], tag="c:ingots/infused_entro",
+        cats=("metal",))
+
 
 # main materials and their trait lists ("sc:" are Silent Crossroads traits)
 MAIN_SETS = [
@@ -75,6 +106,15 @@ MAIN_SETS = [
     ("sky_ingot", {"main": ["light", "stellar", "sc:aura_bloom", "sc:sky_walker"]}),
     ("depth_ingot", {"main": ["hard", "fireproof", "sc:aura_bloom", "sc:dense"]}),
     ("hellforged", {"main": ["jagged", "hard", "sc:life_tithe", "sc:soul_leech"]}),
+    ("overcharged_iron", {"main": ["malleable", "accelerate", "sc:energised"]}),
+    ("overcharged_gold", {"main": ["soft", "accelerate", "sc:energised"]}),
+    ("overcharged_diamond", {"main": ["lustrous", "accelerate", "sc:energised", "sc:static_charge"],
+                             "setting": ["sc:static_charge", "mighty"]}),
+    ("cast_iron", {"main": ["heavy", "brittle", "sc:cannon_blast"]}),
+    ("nethersteel", {"main": ["hard", "fireproof", "sc:cannon_blast", "sc:heavy_blow"]}),
+    ("quantum_alloy", {"main": ["light", "accelerate", "sc:quantum_tunnel", "sc:energised"]}),
+    ("entro_crystal", {"main": ["refractive", "lustrous", "sc:me_link"], "setting": ["lucky", "lustrous"]}),
+    ("entro_ingot", {"main": ["malleable", "refractive", "sc:me_link", "sc:certus_spark"]}),
 ]
 
 
@@ -111,6 +151,14 @@ P = {
                        {"coating": ["sturdy", "sc:soul_leech"]}),
     "prismatic_spiritus": ("Prismatic Spiritus Gem", 0xFF6E7DA5, ["gem", "advanced"], [f"{NV}:prismatic_spiritus_gem"],
                            "L", {"setting": ["lucky", "lustrous"]}),
+    # ---- Create: New Age wires
+    "copper_wire": ("Copper Wire", 0xFFB06A3C, ["metal", "fiber", "basic"], [f"{CNA}:copper_wire"], "E",
+                    {"cord": [], "binding": ["flexible", "sc:conductive"]}),
+    "overcharged_wire": ("Overcharged Golden Wire", 0xFFD8B54A, ["metal", "fiber", "intermediate"],
+                         [f"{CNA}:overcharged_golden_wire"], "M", {"cord": [], "binding": ["sc:energised", "flexible"]}),
+    # ---- Create Big Cannons: the spring wire its breeches use
+    "spring_wire": ("Spring Wire", 0xFFA08861, ["metal", "fiber", "intermediate"], [f"{CBC}:spring_wire"], "M",
+                    {"cord": []}),
 }
 EXTRA_ITEMS = {}
 
@@ -128,12 +176,21 @@ DIFF_METALS = {
                                            "(a Calling Spirit)"),
     "depth_ingot": ("crafted", 2.5, 1, 0.0, "ingots of the skies with netherite scrap and gold"),
     "hellforged": ("mob", "vitae", 1, 0.0, "raw demonite from the demons of Neo Vitae's dungeons, also in their chests"),
+    "overcharged_iron": ("machine", 1.0, 1, 0.5, "iron in Create: New Age's energiser (an electric network first)"),
+    "overcharged_gold": ("machine", 1.0, 1, 0.5, "gold in the energiser"),
+    "cast_iron": ("crafted", 1.0, 1, 0.25, "iron and coal compacted in a heated basin (Create)"),
+    "nethersteel": ("crafted", 2.5, 2, 0.25, "netherite scrap with cast iron or steel, mixed superheated (a blaze cake)"),
+    "quantum_alloy": ("machine", 2.0, 3, 0.5, "AdvancedAE's reaction chamber: copper, ender pearls and singularity "
+                                              "dust in quantum infusion, 200k AE"),
+    "entro_ingot": ("crafted", 2.25, 1, 0.0, "entro dust, gold and lapis transformed in water (ExtendedAE)"),
 }
 DIFF_GEMS = {
     "allurite": ("ore", ("overworld", "uncommon"), 1, 0.0, "crystal clusters in Galosphere's Crystal Canyons"),
     "lumiere": ("ore", ("overworld", "uncommon"), 1, 0.0, "crystal clusters in Galosphere's Crystal Canyons"),
     "skyjade": ("ore", ("aether", "common"), 1, 0.0, "Aether ore in holystone (Deep Aether)"),
     "aurora_shard": ("crafted", 1.0, 2, 0.25, "frozen petals from aurora blooms, infused in a glacial basin"),
+    "overcharged_diamond": ("machine", 2.0, 1, 0.5, "a diamond in the energiser (10,000 energy)"),
+    "entro_crystal": ("crafted", 2.0, 2, 0.0, "entro seeds grown from fluix and entro dust (ExtendedAE)"),
 }
 DIFF_PARTS = {
     "pink_salt": ("ore", ("overworld", "common"), 1, 0.0, "pink salt in Galosphere's caves"),
@@ -149,28 +206,37 @@ DIFF_PARTS = {
     "revenant_plate": ("crafted", 2.75, 2, 0.5, "a gore-clotted fang on a tier 3 blood altar"),
     "sentient_plate": ("crafted", 1.0, 2, 0.5, "an iron chestplate bound in an alchemy array"),
     "prismatic_spiritus": ("crafted", 2.75, 2, 0.5, "spiritus crystals refined (Neo Vitae)"),
+    "copper_wire": ("crafted", 1.0, 2, 0.0, "copper plates cut on a mechanical saw (Create)"),
+    "overcharged_wire": ("machine", 1.0, 3, 0.5, "overcharged gold pressed into sheets and cut"),
+    "spring_wire": ("crafted", 1.0, 2, 0.0, "iron worked in Create (Create Big Cannons)"),
 }
 DIFF_MOD_ORDER = {
     "galosphere": [["palladium", "allurite", "lumiere"]],
     "deep_aether": [["skyjade"], ["stratus"]],
     "naturesaura": [["infused_iron", "tainted_gold"], ["sky_ingot"], ["depth_ingot"]],
+    "create_new_age": [["overcharged_iron", "overcharged_gold"], ["overcharged_diamond"]],
+    "createbigcannons": [["cast_iron"], ["nethersteel"]],
+    "extendedae": [["entro_crystal"], ["entro_ingot"]],
 }
 # Neo Vitae's dungeons: entered through its own portal once its altar is going (a mod's mid-game), and full of demons
 DIM = {"vitae": 1.0}
 DIM_DANGER = {"vitae": 0.25}
 DIM_NAMES = {"vitae": "Neo Vitae's dungeons"}
-TIME = {"shimmersteel": (0.25, "auroras come every few nights"), "aurora_shard": (0.25, "auroras come every few nights")}
+TIME = {"shimmersteel": (0.25, "auroras come every few nights"), "aurora_shard": (0.25, "auroras come every few nights"),
+        "entro_crystal": (0.25, "entro seeds grow slowly")}
 DANGER = {}
 
 
 # ---------------------------------------------------------------------------------------------- the rest
-MOD_NAMES = {GAL: "Galosphere", DA: "Deep Aether", AUR: "Auroral", NA: "Nature's Aura", NV: "Neo Vitae"}
-SECTIONS = {"Magic mods": {NA, NV}, "Adventure and boss mods": {GAL, DA, AUR}}
+MOD_NAMES = {GAL: "Galosphere", DA: "Deep Aether", AUR: "Auroral", NA: "Nature's Aura", NV: "Neo Vitae",
+             CNA: "Create: New Age", CBC: "Create Big Cannons", AAE: "AdvancedAE", EAE: "ExtendedAE"}
+SECTIONS = {"Magic mods": {NA, NV}, "Adventure and boss mods": {GAL, DA, AUR}, "Tech mods": {CNA, CBC, AAE, EAE}}
 SET_THEME = {"stratus": "sky", "sky_ingot": "sky", "depth_ingot": "shadow", "hellforged": "blood",
-             "shimmersteel": "frost", "aurora_shard": "star"}
+             "shimmersteel": "frost", "aurora_shard": "star", "nethersteel": "ember", "quantum_alloy": "tech",
+             "entro_ingot": "tech", "entro_crystal": "tech", "overcharged_diamond": "energy"}
 
 
-def define_traits(trait, hook, reveal, crepair, ceffect, TOOL):
+def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL):
     """New traits, defined with traits.py's helpers."""
     trait("lumiere_glow", "Lumiere Glow", "In the dark, mobs nearby glow (6 blocks per level)", [reveal(6, "dark")])
     trait("skyjade_edge", "Skyjade Edge", "Like Deep Aether skyjade tools: the newer it is, the more damage and "
@@ -182,6 +248,14 @@ def define_traits(trait, hook, reveal, crepair, ceffect, TOOL):
           "level every 6 seconds", [hook("natures_aura", value=2, cost=500, interval=6)])
     trait("life_tithe", "Life Tithe", "Each hit costs half a heart for 12% more damage per level, while you're above "
           "half health", [hook("life_tithe", value=0.12, amount=1.0)], conditions=TOOL)
+    trait("energised", "Energised", "Holds 60k FE per level (charge it like any energy item); each hit spends 250 FE "
+          "for 6% more damage per level", [energy(60000), hook("energy_strike", value=0.06, cost=250)],
+          conditions=TOOL)
+    trait("cannon_blast", "Cannon Blast", "Every 6th hit goes off like a shell: 2 damage per level to the enemies "
+          "around the target, and knocks them back (never players, pets or villagers; no block damage)",
+          [hook("cannon_blast", value=2, amount=6)], conditions=TOOL)
+    trait("quantum_tunnel", "Quantum Tunnel", "Sneak and jump to blink 6 blocks ahead per level (4 s cooldown)",
+          [hook("blink", value=6, interval=4)])
 
 
 def gives(give):
