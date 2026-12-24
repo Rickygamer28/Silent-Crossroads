@@ -82,7 +82,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/magic_cloth",
       "title": "Magic Cloth",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Arcane Focus I, Flexible I (grip); Mana Well I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Arcane Essence.",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Arcane Focus I, Flexible I (grip); Mana Well I, Eldritch Whisper I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Arcane Essence.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_magic_cloth"
     },
     {
