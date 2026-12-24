@@ -342,6 +342,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/gore_clotted_fang",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/great_naga_scale",
       "required": false
     },
