@@ -82,7 +82,8 @@ def info(mid):
     ings = [material_key(f) for f in md.FROM.get(mid, [])]
     if ings:
         out["from" if source in CRAFTED else "after"] = ings
-    if mid in md.DANGER:
+    dim = out.get("dim")
+    if mid in md.DANGER or (source != "boss" and md.DIM_DANGER.get(dim)):
         out["danger"] = True
     if mid in md.TIME:
         out["time"] = True

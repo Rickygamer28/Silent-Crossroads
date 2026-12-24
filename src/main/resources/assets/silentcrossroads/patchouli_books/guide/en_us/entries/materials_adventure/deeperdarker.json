@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/resonarium",
       "title": "Resonarium",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Echo Sense II, Bastion II, Sculk Bane II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): common ore in the Otherside.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Echo Sense II, Bastion II, Sculk Bane II (coating).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): common ore in the Otherside (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_resonarium"
     },
     {

@@ -86,10 +86,6 @@
       "required": false
     },
     {
-      "id": "#c:ingots/cloggrum",
-      "required": false
-    },
-    {
       "id": "#c:ingots/conductive_alloy",
       "required": false
     },

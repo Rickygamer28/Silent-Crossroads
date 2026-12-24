@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/evil_infused_iron",
       "title": "Evil Infused Iron",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2611 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Mighty III, Withering III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither (nether star)).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2502 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Mighty III, Withering III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Wither (nether star)).",
       "flag": "silentcrossroads_tag_c_ingots_evil_infused_iron"
     },
     {

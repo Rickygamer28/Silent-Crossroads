@@ -134,6 +134,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/cloggrum",
+      "required": false
+    },
+    {
       "id": "#c:ingots/dark_metal",
       "required": false
     },
@@ -211,10 +215,6 @@
     },
     {
       "id": "#c:ingots/pulsating_alloy",
-      "required": false
-    },
-    {
-      "id": "#c:ingots/rogdorium",
       "required": false
     },
     {
@@ -363,10 +363,6 @@
     },
     {
       "id": "#silentcrossroads:materials/bone_heart",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/brute_tusk",
       "required": false
     },
     {
@@ -607,10 +603,6 @@
     },
     {
       "id": "#silentcrossroads:materials/glutton_fish_eye",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/goo",
       "required": false
     },
     {
@@ -1023,10 +1015,6 @@
     },
     {
       "id": "#silentcrossroads:materials/typhonite_spike",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/utheric_shard",
       "required": false
     },
     {

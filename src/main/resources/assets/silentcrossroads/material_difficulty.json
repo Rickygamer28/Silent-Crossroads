@@ -606,8 +606,9 @@
   "src": "mob"
  },
  "brute_tusk": {
-  "band": 2,
-  "d": 2.75,
+  "band": 3,
+  "d": 3.0,
+  "danger": true,
   "dim": "undergarden",
   "src": "mob"
  },
@@ -845,8 +846,9 @@
   "src": "ore"
  },
  "cloggrum": {
-  "band": 1,
-  "d": 1.75,
+  "band": 2,
+  "d": 2.0,
+  "danger": true,
   "dim": "undergarden",
   "rarity": "common",
   "src": "ore"
@@ -1990,8 +1992,8 @@
   "src": "mob"
  },
  "frostcircuit_steel": {
-  "band": 2,
-  "d": 2.625,
+  "band": 3,
+  "d": 2.875,
   "parents": [
    "material.silentcrossroads.froststeel",
    "material.silentcrossroads.energized_steel",
@@ -2010,7 +2012,7 @@
  },
  "frostpulse_steel": {
   "band": 2,
-  "d": 2.5,
+  "d": 2.75,
   "parents": [
    "material.silentcrossroads.froststeel",
    "material.silentcrossroads.pulsating_crystal"
@@ -2025,7 +2027,8 @@
  },
  "froststeel": {
   "band": 2,
-  "d": 2.25,
+  "d": 2.5,
+  "danger": true,
   "dim": "undergarden",
   "rarity": "uncommon",
   "src": "ore"
@@ -2186,8 +2189,9 @@
   "src": "crafted"
  },
  "goo": {
-  "band": 2,
-  "d": 2.75,
+  "band": 3,
+  "d": 3.0,
+  "danger": true,
   "dim": "undergarden",
   "src": "mob"
  },
@@ -3669,7 +3673,8 @@
  },
  "regalium": {
   "band": 2,
-  "d": 2.5,
+  "d": 2.75,
+  "danger": true,
   "dim": "undergarden",
   "rarity": "uncommon",
   "src": "ore"
@@ -3729,7 +3734,8 @@
  },
  "resonarium": {
   "band": 2,
-  "d": 2.5,
+  "d": 2.75,
+  "danger": true,
   "dim": "otherside",
   "rarity": "common",
   "src": "ore"
@@ -3778,8 +3784,9 @@
   "src": "mob"
  },
  "rogdorium": {
-  "band": 2,
-  "d": 2.75,
+  "band": 3,
+  "d": 3.0,
+  "danger": true,
   "dim": "undergarden",
   "rarity": "rare",
   "src": "ore"
@@ -4651,14 +4658,16 @@
   "src": "ore"
  },
  "utheric_shard": {
-  "band": 2,
-  "d": 2.75,
+  "band": 3,
+  "d": 3.0,
+  "danger": true,
   "dim": "undergarden",
   "src": "mob"
  },
  "utherium": {
   "band": 3,
-  "d": 3.0,
+  "d": 3.5,
+  "danger": true,
   "dim": "undergarden",
   "rarity": "uncommon",
   "src": "ore"

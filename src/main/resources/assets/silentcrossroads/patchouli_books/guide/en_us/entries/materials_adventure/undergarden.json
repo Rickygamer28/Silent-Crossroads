@@ -12,14 +12,19 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/brute_tusk",
       "title": "Brute Tusk",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Utheric II, Sharp II, Heavy Blow II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Undergarden.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Utheric III, Sharp III, Heavy Blow III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Undergarden (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_brute_tusk"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/cloggrum",
       "title": "Cloggrum",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 976 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Heavy II, Malleable I (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): common ore in the Undergarden.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1261 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Heavy I, Malleable II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_cloggrum"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in the Undergarden (somewhere dangerous).",
       "flag": "silentcrossroads_tag_c_ingots_cloggrum"
     },
     {
@@ -38,28 +43,43 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/froststeel",
       "title": "Froststeel",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1499 durability.$(br)$(metal)$(l)Traits:$() Crippling II, Chilled II, Snow Walker I (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): uncommon ore in the Undergarden.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1691 durability.$(br)$(metal)$(l)Traits:$() Crippling II, Chilled II, Snow Walker I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_froststeel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in the Undergarden (somewhere dangerous).",
       "flag": "silentcrossroads_tag_c_ingots_froststeel"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/goo",
       "title": "Goo",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Bounce I, Slime Bounce II (lining).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Undergarden.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Bounce I, Slime Bounce III (lining).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Undergarden (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_goo"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/regalium",
       "title": "Regalium",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1499 durability.$(br)$(metal)$(l)Traits:$() Regal Luster II, Brilliant I, Gold Digger II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in the Undergarden.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1691 durability.$(br)$(metal)$(l)Traits:$() Regal Luster II, Brilliant I, Gold Digger II (head).",
+      "flag": "silentcrossroads_tag_c_gems_regalium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in the Undergarden (somewhere dangerous).",
       "flag": "silentcrossroads_tag_c_gems_regalium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/rogdorium",
       "title": "Rogdorium",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1780 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Malleable II, Hard II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): rare ore in the Undergarden.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1807 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Malleable III, Hard III (head).",
+      "flag": "silentcrossroads_tag_c_ingots_rogdorium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3 of 5 (late game): rare ore in the Undergarden (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Bulwark II.",
       "flag": "silentcrossroads_tag_c_ingots_rogdorium"
     },
     {
@@ -73,19 +93,19 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/utheric_shard",
       "title": "Utheric Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Utheric II, Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Undergarden.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Utheric III, Sharp III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Undergarden (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_utheric_shard"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/utherium",
       "title": "Utherium",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2000 durability.$(br)$(metal)$(l)Traits:$() Utheric III, Sharp III, Lustrous III (head); Steadfast I, Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the Undergarden.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2932 durability.$(br)$(metal)$(l)Traits:$() Utheric III, Sharp III, Lustrous III (head); Steadfast I, Mighty III (setting).",
       "flag": "silentcrossroads_tag_c_gems_utherium"
     },
     {
       "type": "patchouli:text",
-      "text": "$(metal)$(l)Full set:$() Nightstalker II.",
+      "text": "$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): uncommon ore in the Undergarden (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Nightstalker III.",
       "flag": "silentcrossroads_tag_c_gems_utherium"
     }
   ],
