@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bigreactors"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "biggerreactorsrework"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/blutonium"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "item": "productivemetalworks:ingot_cast"
+  },
+  "consume_cast": false,
+  "fluid": {
+    "amount": 90,
+    "tag": "c:molten_blutonium"
+  },
+  "result": {
+    "count": 1,
+    "id": "biggerreactorsrework:blutonium_ingot"
+  }
+}

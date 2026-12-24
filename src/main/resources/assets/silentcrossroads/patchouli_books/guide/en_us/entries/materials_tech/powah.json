@@ -2,7 +2,7 @@
   "name": "Powah",
   "icon": "powah:textures/item/aerial_pearl.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 187,
+  "sortnum": 191,
   "pages": [
     {
       "type": "patchouli:text",

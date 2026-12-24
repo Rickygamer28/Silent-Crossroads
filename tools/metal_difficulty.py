@@ -935,6 +935,8 @@ for _table, _new in ((METALS, _c38.DIFF_METALS), (GEMS, _c38.DIFF_GEMS), (PARTS,
     assert not set(_table) & set(_new), set(_table) & set(_new)
     _table.update(_new)
 DIM.update(_c38.DIM)
+assert not set(FROM) & set(_c38.DIFF_FROM)
+FROM.update(_c38.DIFF_FROM)
 DIM_DANGER.update(_c38.DIM_DANGER)
 TIME.update(_c38.TIME)
 DANGER.update(_c38.DANGER)

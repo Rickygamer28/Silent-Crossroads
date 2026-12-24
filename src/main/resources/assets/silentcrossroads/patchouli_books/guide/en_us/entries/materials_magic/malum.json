@@ -2,7 +2,7 @@
   "name": "Malum",
   "icon": "malum:textures/item/spirit_shard.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 176,
+  "sortnum": 179,
   "pages": [
     {
       "type": "patchouli:text",

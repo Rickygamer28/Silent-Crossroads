@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bigreactors:blutonium_block",
+      "required": false
+    }
+  ]
+}

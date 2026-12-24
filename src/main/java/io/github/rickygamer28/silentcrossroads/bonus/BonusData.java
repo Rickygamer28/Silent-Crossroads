@@ -377,6 +377,18 @@ public final class BonusData {
                     List.of(new Bonus(Bonus.Kind.IGNITE_ATTACKER, 0.0f, 0.0f, 4, "", 0, "")))),
             Map.entry("quantum_alloy", new SetBonus(List.of(new Half("tech", 2)),
                     List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:haste", 0, "")))),
+            Map.entry("superconductor", new SetBonus(List.of(new Half("energy", 3)),
+                    List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:speed", 1, "")))),
+            Map.entry("magentite", new SetBonus(List.of(new Half("energy", 2)),
+                    List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:speed", 0, "")))),
+            Map.entry("ludicrite", new SetBonus(List.of(new Half("energy", 2)),
+                    List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:speed", 0, "")))),
+            Map.entry("ridiculite", new SetBonus(List.of(new Half("bounce", 3)),
+                    List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:jump_boost", 1, ""), new Bonus(Bonus.Kind.REDUCE, 0.44999999999999996f, 0.0f, 0, "", 0, "fall")))),
+            Map.entry("inanite", new SetBonus(List.of(new Half("energy", 3)),
+                    List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:speed", 1, "")))),
+            Map.entry("insanite", new SetBonus(List.of(new Half("energy", 3)),
+                    List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:speed", 1, "")))),
             Map.entry("crimson_gem", new SetBonus(List.of(new Half("blood", 2)),
                     List.of(new Bonus(Bonus.Kind.LIFESTEAL, 0.06f, 0.0f, 0, "", 0, "")))),
             Map.entry("bismuth_crystal", new SetBonus(List.of(new Half("chaos", 2)),
@@ -404,7 +416,11 @@ public final class BonusData {
             Map.entry("time_crystal", new SetBonus(List.of(new Half("time", 3)),
                     List.of(new Bonus(Bonus.Kind.DODGE, 0.0f, 0.12f, 0, "", 0, "")))),
             Map.entry("utherium", new SetBonus(List.of(new Half("shadow", 3)),
-                    List.of(new Bonus(Bonus.Kind.DAMAGE, 0.24f, 0.0f, 0, "", 0, "night")))));
+                    List.of(new Bonus(Bonus.Kind.DAMAGE, 0.24f, 0.0f, 0, "", 0, "night")))),
+            Map.entry("anglesite", new SetBonus(List.of(new Half("ender", 2)),
+                    List.of(new Bonus(Bonus.Kind.DODGE, 0.0f, 0.3f, 0, "", 0, "projectile")))),
+            Map.entry("tectonic_shard", new SetBonus(List.of(new Half("ember", 4)),
+                    List.of(new Bonus(Bonus.Kind.IGNITE_ATTACKER, 0.0f, 0.0f, 6, "", 0, "")))));
 
     public static final List<Combo> COMBOS = List.of(
             new Combo("thermal_shock", ResourceLocation.parse("silentgear:fiery"), ResourceLocation.parse("silentgear:chilled"), false,

@@ -1,5 +1,6 @@
 """0.38: thirteen new mods. Batch A: Galosphere, Deep Aether, Auroral, Nature's Aura and Neo Vitae. Batch B: Create: New
-Age, Create Big Cannons, AdvancedAE and ExtendedAE.
+Age, Create Big Cannons, AdvancedAE and ExtendedAE. Batch C: Modern Industrialization, Extreme Reactors, Bigger Reactors
+Rework and Alex's Caves.
 
 Item ids, tags, recipes, loot and colours come from the mods' jars (the "silent foundry test" pack, 2026-12). Every
 material only loads where its mod is installed: metals and gems go through a c: tag (filled here when the mod
@@ -12,6 +13,7 @@ which), mod_names.py, bonuses.py (set themes) and difficulty_info.py (dimension 
 
 GAL, DA, AUR, NA, NV = "galosphere", "deep_aether", "auroral", "naturesaura", "neovitae"
 CNA, CBC, AAE, EAE = "create_new_age", "createbigcannons", "advanced_ae", "extendedae"
+MI, ER, BRR, AC = "modern_industrialization", "bigreactors", "biggerreactorsrework", "alexscaves"
 
 
 # ---------------------------------------------------------------------------------------------- metals and gems
@@ -91,6 +93,65 @@ def mains(metal, gem, T, GEM_TAGS):
         T(("silentgear:malleable", 1), ("silentgear:refractive", 1)), [], tag="c:ingots/infused_entro",
         cats=("metal",))
 
+    # ---------------------------------------------------------------- batch C
+    # Modern Industrialization: its alloys (mixer dusts, then the blast furnace for the later ones) and tungsten ore;
+    # all tagged by the mod
+    metal("cupronickel", "Cupronickel", MI, 0xFFB36C4E, "iron", 500, 2.0, 8.0, 14, 0.5, 18, 35,
+          T(("silentgear:malleable", 1), ("silentgear:aquatic", 1)), 1250, nugget=f"{MI}:cupronickel_nugget",
+          block=f"{MI}:cupronickel_block")
+    metal("battery_alloy", "Battery Alloy", MI, 0xFF7A607D, "iron", 450, 2.0, 7.5, 13, 0.0, 16, 35,
+          T(("silentgear:soft", 1), ("silentgear:heavy", 1)), 600, nugget=f"{MI}:battery_alloy_nugget",
+          block=f"{MI}:battery_alloy_block")
+    metal("stainless_steel", "Stainless Steel", MI, 0xFFA1A8C2, "diamond", 1300, 3.5, 8.5, 19, 2.0, 14, 50,
+          T(("silentgear:sturdy", 2), ("silentgear:malleable", 1)), 1500, nugget=f"{MI}:stainless_steel_nugget",
+          block=f"{MI}:stainless_steel_block")
+    metal("kanthal", "Kanthal", MI, 0xFFB69F18, "diamond", 1200, 3.5, 8.5, 18, 1.5, 14, 50,
+          T(("silentgear:heat_resistant", 1), ("silentgear:fiery", 1)), 1500, nugget=f"{MI}:kanthal_nugget",
+          block=f"{MI}:kanthal_block")
+    metal("tungsten", "Tungsten", MI, 0xFF634F87, "diamond", 1700, 4.0, 7.0, 20, 2.5, 10, 55,
+          T(("silentgear:heavy", 2), ("silentgear:hard", 1)), 1800, nugget=f"{MI}:tungsten_nugget",
+          block=f"{MI}:tungsten_block", raw=f"{MI}:raw_tungsten")
+    metal("superconductor", "Superconductor", MI, 0xFF5BC8DA, "netherite", 2000, 4.5, 11.0, 21, 3.0, 20, 70,
+          T(("silentgear:accelerate", 2), ("silentgear:light", 1)), 1700, nugget=f"{MI}:superconductor_nugget")
+
+    # Extreme Reactors (bigreactors) and Bigger Reactors Rework: yellorite ore, the reactor's waste and what the
+    # reprocessor makes of it. Both mods share the c: tags; Bigger Reactors' blutonium isn't tagged, so it's added.
+    metal("yellorium", "Yellorium", ER, 0xFFB4A941, "iron", 600, 2.5, 7.5, 15, 0.5, 14, 40,
+          T(("silentgear:heavy", 1), ("silentgear:malleable", 1)), 1300, block=f"{ER}:yellorium_block",
+          raw=f"{ER}:raw_yellorium")
+    metal("cyanite", "Cyanite", ER, 0xFF7BAED9, "iron", 800, 3.0, 7.5, 16, 1.0, 12, 45,
+          T(("silentgear:eroded", 1), ("silentgear:heavy", 1)), 1300, block=f"{ER}:cyanite_block")
+    metal("blutonium", "Blutonium", ER, 0xFF2A2AB8, "diamond", 1300, 3.5, 8.5, 18, 2.0, 16, 55,
+          T(("silentgear:hard", 1), ("silentgear:heavy", 1)), 1400, ingot=f"{BRR}:blutonium_ingot",
+          block=f"{ER}:blutonium_block")
+    metal("magentite", "Magentite", ER, 0xFFD73DD7, "diamond", 1300, 3.5, 9.0, 18, 1.5, 20, 55,
+          T(("silentgear:refractive", 1), ("silentgear:malleable", 1)), 1400, block=f"{ER}:magentite_block")
+    metal("ludicrite", "Ludicrite", ER, 0xFF8528B5, "netherite", 1900, 4.5, 9.5, 20, 3.0, 20, 65,
+          T(("silentgear:mighty", 1), ("silentgear:lustrous", 1)), 1600, block=f"{ER}:ludicrite_block")
+    metal("ridiculite", "Ridiculite", ER, 0xFFC5A1CA, "netherite", 2100, 4.5, 10.0, 21, 3.0, 24, 70,
+          T(("silentgear:bounce", 1), ("silentgear:lucky", 1)), 1600, block=f"{ER}:ridiculite_block")
+    metal("inanite", "Inanite", ER, 0xFFD90E50, "netherite", 2400, 5.0, 10.0, 22, 3.5, 20, 75,
+          T(("silentgear:mighty", 2), ("silentgear:hard", 1)), 1700, block=f"{ER}:inanite_block")
+    metal("insanite", "Insanite", ER, 0xFF39A986, "netherite", 2600, 5.5, 11.0, 23, 4.0, 22, 80,
+          T(("silentgear:mighty", 2), ("silentgear:accelerate", 1)), 1700, block=f"{ER}:insanite_block")
+    gem("anglesite", "Anglesite", ER, 0xFFF1BB23, "diamond", 1100, 3.5, 9.0, 18, 1.5, 22, 55,
+        T(("silentgear:refractive", 1), ("silentgear:lustrous", 1)), [f"{ER}:anglesite_crystal"])
+    gem("benitoite", "Benitoite", ER, 0xFF6DD4F6, "diamond", 900, 3.0, 9.0, 17, 1.0, 22, 50,
+        T(("silentgear:refractive", 1), ("silentgear:heat_resistant", 1)), [f"{ER}:benitoite_crystal"])
+
+    # Alex's Caves: neodymium from the Magnetic Caves' nodes (no c: tags, so the ingots are added), and the tectonic
+    # shard the Luxtructosaurus drops in the Primordial Caves; the occult gem from Forlorn Hollows' watchers
+    metal("scarlet_neodymium", "Scarlet Neodymium", AC, 0xFFB8323C, "diamond", 1100, 3.5, 8.5, 18, 1.5, 16, 50,
+          T(("silentgear:magnetic", 1), ("silentgear:hard", 1)), 1400, ingot=f"{AC}:scarlet_neodymium_ingot",
+          block=f"{AC}:block_of_scarlet_neodymium", raw=f"{AC}:raw_scarlet_neodymium")
+    metal("azure_neodymium", "Azure Neodymium", AC, 0xFF3550B8, "diamond", 1100, 3.5, 8.5, 18, 1.5, 16, 50,
+          T(("silentgear:magnetic", 1), ("silentgear:hard", 1)), 1400, ingot=f"{AC}:azure_neodymium_ingot",
+          block=f"{AC}:block_of_azure_neodymium", raw=f"{AC}:raw_azure_neodymium")
+    gem("tectonic_shard", "Tectonic Shard", AC, 0xFF9A2A14, "netherite", 2200, 5.0, 9.0, 21, 3.5, 16, 75,
+        T(("silentgear:fiery", 2), ("silentgear:hard", 1)), [f"{AC}:tectonic_shard"])
+    gem("occult_gem", "Occult Gem", AC, 0xFFA30506, "diamond", 1000, 3.5, 9.5, 17, 1.5, 24, 55,
+        T(("silentgear:cursed", 1), ("silentgear:refractive", 1)), [f"{AC}:occult_gem"])
+
 
 # main materials and their trait lists ("sc:" are Silent Crossroads traits)
 MAIN_SETS = [
@@ -115,6 +176,28 @@ MAIN_SETS = [
     ("quantum_alloy", {"main": ["light", "accelerate", "sc:quantum_tunnel", "sc:energised"]}),
     ("entro_crystal", {"main": ["refractive", "lustrous", "sc:me_link"], "setting": ["lucky", "lustrous"]}),
     ("entro_ingot", {"main": ["malleable", "refractive", "sc:me_link", "sc:certus_spark"]}),
+    # batch C
+    ("cupronickel", {"main": ["malleable", "aquatic", "sc:conductive"]}),
+    ("battery_alloy", {"main": ["soft", "heavy", "sc:power_core"]}),
+    ("stainless_steel", {"main": ["sturdy", "malleable", "sc:hazmat_grip"]}),
+    ("kanthal", {"main": ["heat_resistant", "fiery", "sc:thermocouple"]}),
+    ("tungsten", {"main": ["heavy", "hard", "sc:dense"]}),
+    ("superconductor", {"main": ["accelerate", "light", "sc:flux_capacitor", "sc:insulated"]}),
+    ("yellorium", {"main": ["heavy", "malleable", "sc:fission_core"]}),
+    ("cyanite", {"main": ["eroded", "heavy", "sc:dense"]}),
+    ("blutonium", {"main": ["hard", "heavy", "sc:fission_core"]}),
+    ("magentite", {"main": ["refractive", "malleable", "sc:fission_core"]}),
+    ("ludicrite", {"main": ["mighty", "lustrous", "sc:fission_core"]}),
+    ("ridiculite", {"main": ["bounce", "lucky", "sc:fission_core"]}),
+    ("inanite", {"main": ["mighty", "hard", "sc:fission_core", "sc:power_core"]}),
+    ("insanite", {"main": ["mighty", "accelerate", "sc:fission_core", "sc:overclocked"]}),
+    ("anglesite", {"main": ["refractive", "lustrous", "sc:end_ward"], "setting": ["sc:starlit", "lucky"]}),
+    ("benitoite", {"main": ["refractive", "heat_resistant", "sc:static_charge"],
+                   "setting": ["sc:thermocouple", "mighty"]}),
+    ("scarlet_neodymium", {"main": ["magnetic", "hard", "sc:scarlet_pull"]}),
+    ("azure_neodymium", {"main": ["magnetic", "hard", "sc:azure_push"]}),
+    ("tectonic_shard", {"main": ["fiery", "hard", "sc:heavy_blow"], "setting": ["fiery", "mighty"]}),
+    ("occult_gem", {"main": ["cursed", "refractive", "sc:farsight"], "setting": ["sc:farsight", "cursed"]}),
 ]
 
 
@@ -159,6 +242,23 @@ P = {
     # ---- Create Big Cannons: the spring wire its breeches use
     "spring_wire": ("Spring Wire", 0xFFA08861, ["metal", "fiber", "intermediate"], [f"{CBC}:spring_wire"], "M",
                     {"cord": []}),
+    # ---- Modern Industrialization: rubber sheets from rubber tree sap
+    "rubber_sheet": ("Rubber Sheet", 0xFF312C2C, ["organic", "basic"], [f"{MI}:rubber_sheet"], "E",
+                     {"grip": ["flexible", "sc:hazmat_grip"], "binding": ["flexible", "bounce"]}),
+    # ---- Extreme Reactors and Bigger Reactors Rework: graphite bars
+    "graphite": ("Graphite", 0xFF747476, ["gem", "basic"], "#c:ingots/graphite", "E",
+                 {"rod": ["light", "brittle"]}),
+    # ---- Alex's Caves: what its cave creatures drop
+    "heavy_bone": ("Heavy Bone", 0xFFE1DDC7, ["organic", "intermediate"], [f"{AC}:heavy_bone"], "M",
+                   {"rod": ["heavy", "sc:battering"]}),
+    "tough_hide": ("Tough Hide", 0xFF8E2C0A, ["organic", "intermediate"], [f"{AC}:tough_hide"], "M",
+                   {"grip": ["flexible", "sturdy"], "lining": ["sturdy", "sc:shell_up"]}),
+    "corrodent_teeth": ("Corrodent Teeth", 0xFFCA853A, ["organic", "intermediate"], [f"{AC}:corrodent_teeth"], "M",
+                        {"tip": ["jagged", "sc:armor_breaker"]}),
+    "sweet_tooth": ("Sweet Tooth", 0xFFD7D492, ["organic", "intermediate"], [f"{AC}:sweet_tooth"], "M",
+                    {"tip": ["sharp", "yummy"]}),
+    "sea_glass": ("Sea Glass Shards", 0xFF3A9EB9, ["gem", "intermediate"], [f"{AC}:sea_glass_shards"], "M",
+                  {"setting": ["sc:mermaids_grace", "lucky"]}),
 }
 EXTRA_ITEMS = {}
 
@@ -183,6 +283,29 @@ DIFF_METALS = {
     "quantum_alloy": ("machine", 2.0, 3, 0.5, "AdvancedAE's reaction chamber: copper, ender pearls and singularity "
                                               "dust in quantum infusion, 200k AE"),
     "entro_ingot": ("crafted", 2.25, 1, 0.0, "entro dust, gold and lapis transformed in water (ExtendedAE)"),
+    # batch C
+    "cupronickel": ("machine", 1.0, 2, 0.25, "copper and nickel dusts in Modern Industrialization's mixer, smelted"),
+    "battery_alloy": ("machine", 1.0, 2, 0.25, "lead and antimony dusts in the mixer, smelted"),
+    "stainless_steel": ("machine", 1.5, 3, 0.5, "iron, chromium, nickel and manganese dusts mixed, then the electric "
+                                                "blast furnace (32 EU/t)"),
+    "kanthal": ("machine", 1.5, 1, 0.25, "stainless steel, chromium and aluminum dusts mixed, then the blast furnace"),
+    "tungsten": ("ore", ("overworld", "uncommon"), 3, 0.75, "deep tungsten ore, smelted in the electric blast "
+                                                             "furnace (Modern Industrialization)"),
+    "superconductor": ("machine", 3.0, 3, 0.5, "iridium, annealed copper, yttrium and neodymium dusts, then the "
+                                               "blast furnace at 128 EU/t (late Modern Industrialization)"),
+    "yellorium": ("ore", ("overworld", "common"), 1, 0.0, "yellorite ore (Extreme Reactors; uranium in Bigger "
+                                                          "Reactors)"),
+    "cyanite": ("machine", 1.5, 2, 0.5, "the waste of a running reactor burning yellorium"),
+    "blutonium": ("machine", 1.5, 2, 0.25, "cyanite reprocessed (Extreme Reactors) or bred in the reactor (Bigger "
+                                           "Reactors)"),
+    "magentite": ("machine", 1.5, 1, 0.25, "the waste of a reactor burning blutonium"),
+    "ludicrite": ("machine", 2.0, 1, 0.5, "blutonium reprocessed with cyanite"),
+    "ridiculite": ("machine", 2.0, 1, 0.25, "ludicrite reprocessed with magentite"),
+    "inanite": ("machine", 2.0, 1, 0.25, "ridiculite reprocessed with rossinite"),
+    "insanite": ("machine", 2.0, 1, 0.5, "16 benitoite reprocessed with rossinite"),
+    "scarlet_neodymium": ("ore", ("overworld", "uncommon"), 1, 0.0, "neodymium nodes in Alex's Caves' Magnetic "
+                                                                    "Caves (also teletors and ruin chests)"),
+    "azure_neodymium": ("ore", ("overworld", "uncommon"), 1, 0.0, "neodymium nodes in the Magnetic Caves"),
 }
 DIFF_GEMS = {
     "allurite": ("ore", ("overworld", "uncommon"), 1, 0.0, "crystal clusters in Galosphere's Crystal Canyons"),
@@ -191,6 +314,11 @@ DIFF_GEMS = {
     "aurora_shard": ("crafted", 1.0, 2, 0.25, "frozen petals from aurora blooms, infused in a glacial basin"),
     "overcharged_diamond": ("machine", 2.0, 1, 0.5, "a diamond in the energiser (10,000 energy)"),
     "entro_crystal": ("crafted", 2.0, 2, 0.0, "entro seeds grown from fluix and entro dust (ExtendedAE)"),
+    "anglesite": ("ore", ("end", "uncommon"), 1, 0.0, "anglesite ore in the End (Extreme Reactors)"),
+    "benitoite": ("ore", ("nether", "uncommon"), 1, 0.0, "benitoite ore in the Nether (Extreme Reactors)"),
+    "tectonic_shard": ("boss", ("overworld", 3, "Luxtructosaurus"), 1, 0.0, "dropped by the Luxtructosaurus, the "
+                                                                          "Primordial Caves' volcanic titan"),
+    "occult_gem": ("mob", "overworld", 1, 0.0, "watchers in Alex's Caves' Forlorn Hollows, and its ruins' chests"),
 }
 DIFF_PARTS = {
     "pink_salt": ("ore", ("overworld", "common"), 1, 0.0, "pink salt in Galosphere's caves"),
@@ -209,7 +337,18 @@ DIFF_PARTS = {
     "copper_wire": ("crafted", 1.0, 2, 0.0, "copper plates cut on a mechanical saw (Create)"),
     "overcharged_wire": ("machine", 1.0, 3, 0.5, "overcharged gold pressed into sheets and cut"),
     "spring_wire": ("crafted", 1.0, 2, 0.0, "iron worked in Create (Create Big Cannons)"),
+    "rubber_sheet": ("crafted", 1.0, 2, 0.0, "rubber tree sap pressed into sheets (Modern Industrialization)"),
+    "graphite": ("crafted", 1.0, 1, 0.0, "coal or charcoal smelted with gravel (the reactor mods)"),
+    "heavy_bone": ("mob", "overworld", 1, 0.0, "the big dinosaurs of Alex's Caves' Primordial Caves"),
+    "tough_hide": ("mob", "overworld", 1, 0.0, "grottoceratops in the Primordial Caves, and caveman houses"),
+    "corrodent_teeth": ("mob", "overworld", 1, 0.0, "corrodents in the Forlorn Hollows"),
+    "sweet_tooth": ("mob", "overworld", 1, 0.25, "gum worms in the Candy Cavity"),
+    "sea_glass": ("ore", ("overworld", "uncommon"), 1, 0.0, "muck in the Abyssal Chasm, and the deep ones' barter"),
 }
+# materials each is made from, as in metal_difficulty.FROM
+DIFF_FROM = {"kanthal": ["stainless_steel"], "blutonium": ["cyanite"], "magentite": ["blutonium"],
+             "ludicrite": ["blutonium", "cyanite"], "ridiculite": ["ludicrite", "magentite"],
+             "inanite": ["ridiculite"], "insanite": ["benitoite", "inanite"]}
 DIFF_MOD_ORDER = {
     "galosphere": [["palladium", "allurite", "lumiere"]],
     "deep_aether": [["skyjade"], ["stratus"]],
@@ -217,6 +356,11 @@ DIFF_MOD_ORDER = {
     "create_new_age": [["overcharged_iron", "overcharged_gold"], ["overcharged_diamond"]],
     "createbigcannons": [["cast_iron"], ["nethersteel"]],
     "extendedae": [["entro_crystal"], ["entro_ingot"]],
+    "modern_industrialization": [["cupronickel", "battery_alloy"], ["stainless_steel"], ["kanthal", "tungsten"],
+                                 ["superconductor"]],
+    "bigreactors": [["yellorium"], ["cyanite"], ["blutonium"], ["magentite"], ["ludicrite"], ["ridiculite"],
+                    ["inanite"], ["insanite"]],
+    "alexscaves": [["scarlet_neodymium", "azure_neodymium", "occult_gem"], ["tectonic_shard"]],
 }
 # Neo Vitae's dungeons: entered through its own portal once its altar is going (a mod's mid-game), and full of demons
 DIM = {"vitae": 1.0}
@@ -224,16 +368,25 @@ DIM_DANGER = {"vitae": 0.25}
 DIM_NAMES = {"vitae": "Neo Vitae's dungeons"}
 TIME = {"shimmersteel": (0.25, "auroras come every few nights"), "aurora_shard": (0.25, "auroras come every few nights"),
         "entro_crystal": (0.25, "entro seeds grow slowly")}
-DANGER = {}
+DANGER = {"scarlet_neodymium": (0.25, "the Magnetic Caves (teletors, magnetrons)"),
+          "azure_neodymium": (0.25, "the Magnetic Caves (teletors, magnetrons)"),
+          "occult_gem": (0.25, "the Forlorn Hollows in the dark (watchers, corrodents)")}
 
 
 # ---------------------------------------------------------------------------------------------- the rest
 MOD_NAMES = {GAL: "Galosphere", DA: "Deep Aether", AUR: "Auroral", NA: "Nature's Aura", NV: "Neo Vitae",
-             CNA: "Create: New Age", CBC: "Create Big Cannons", AAE: "AdvancedAE", EAE: "ExtendedAE"}
-SECTIONS = {"Magic mods": {NA, NV}, "Adventure and boss mods": {GAL, DA, AUR}, "Tech mods": {CNA, CBC, AAE, EAE}}
+             CNA: "Create: New Age", CBC: "Create Big Cannons", AAE: "AdvancedAE", EAE: "ExtendedAE",
+             MI: "Modern Industrialization", ER: "Extreme Reactors", BRR: "Bigger Reactors Rework",
+             AC: "Alex's Caves"}
+SECTIONS = {"Magic mods": {NA, NV}, "Adventure and boss mods": {GAL, DA, AUR, AC},
+            "Tech mods": {CNA, CBC, AAE, EAE, MI, ER, BRR}}
 SET_THEME = {"stratus": "sky", "sky_ingot": "sky", "depth_ingot": "shadow", "hellforged": "blood",
              "shimmersteel": "frost", "aurora_shard": "star", "nethersteel": "ember", "quantum_alloy": "tech",
-             "entro_ingot": "tech", "entro_crystal": "tech", "overcharged_diamond": "energy"}
+             "entro_ingot": "tech", "entro_crystal": "tech", "overcharged_diamond": "energy",
+             "superconductor": "energy", "battery_alloy": "energy", "stainless_steel": "tech", "kanthal": "ember",
+             "tungsten": "bulwark", "cupronickel": "tech", "yellorium": "energy", "blutonium": "energy",
+             "magentite": "energy", "ludicrite": "energy", "ridiculite": "bounce", "inanite": "energy",
+             "insanite": "energy", "tectonic_shard": "ember", "occult_gem": "shadow", "anglesite": "ender", "benitoite": "ember"}
 
 
 def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL):
@@ -254,6 +407,13 @@ def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL):
     trait("cannon_blast", "Cannon Blast", "Every 6th hit goes off like a shell: 2 damage per level to the enemies "
           "around the target, and knocks them back (never players, pets or villagers; no block damage)",
           [hook("cannon_blast", value=2, amount=6)], conditions=TOOL)
+    trait("fission_core", "Fission Core", "Like a small reactor: holds 80k FE per level and makes 40 FE a second per "
+          "level on its own; each hit spends 200 FE for 5% more damage per level",
+          [energy(80000, 0, 40), hook("energy_strike", value=0.05, cost=200)], conditions=TOOL)
+    trait("scarlet_pull", "Scarlet Pull", "Like scarlet neodymium: hits pull the target towards you",
+          [hook("polarity", value=0.45)], conditions=TOOL)
+    trait("azure_push", "Azure Push", "Like azure neodymium: hits throw the target away from you",
+          [hook("polarity", value=-0.45)], conditions=TOOL)
     trait("quantum_tunnel", "Quantum Tunnel", "Sneak and jump to blink 6 blocks ahead per level (4 s cooldown)",
           [hook("blink", value=6, interval=4)])
 

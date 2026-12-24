@@ -414,6 +414,42 @@
   "level": 2
  },
  {
+  "id": "superconductor",
+  "difficulty": 4.0,
+  "half": "energy",
+  "level": 3
+ },
+ {
+  "id": "magentite",
+  "difficulty": 3.0,
+  "half": "energy",
+  "level": 2
+ },
+ {
+  "id": "ludicrite",
+  "difficulty": 3.25,
+  "half": "energy",
+  "level": 2
+ },
+ {
+  "id": "ridiculite",
+  "difficulty": 3.5,
+  "half": "bounce",
+  "level": 3
+ },
+ {
+  "id": "inanite",
+  "difficulty": 3.75,
+  "half": "energy",
+  "level": 3
+ },
+ {
+  "id": "insanite",
+  "difficulty": 4.25,
+  "half": "energy",
+  "level": 3
+ },
+ {
   "id": "crimson_gem",
   "difficulty": 3.0,
   "half": "blood",
@@ -496,5 +532,17 @@
   "difficulty": 3.5,
   "half": "shadow",
   "level": 3
+ },
+ {
+  "id": "anglesite",
+  "difficulty": 3.0,
+  "half": "ender",
+  "level": 2
+ },
+ {
+  "id": "tectonic_shard",
+  "difficulty": 4.5,
+  "half": "ember",
+  "level": 4
  }
 ]

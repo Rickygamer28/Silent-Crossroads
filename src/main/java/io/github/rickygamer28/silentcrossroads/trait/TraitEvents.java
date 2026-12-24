@@ -98,6 +98,27 @@ public final class TraitEvents {
         }
     }
 
+    /** Polarity (ModHookEffect): the knockback of a neodymium hit pulls the target in (scarlet) or goes further (azure). */
+    @SubscribeEvent
+    public static void onKnockback(net.neoforged.neoforge.event.entity.living.LivingKnockBackEvent event) {
+        LivingEntity target = event.getEntity();
+        CompoundTag data = target.getPersistentData();
+        if (!data.contains(ModHookEffect.POLARITY_KEY)) return;
+        double pull = data.getDouble(ModHookEffect.POLARITY_KEY);
+        long at = data.getLong(ModHookEffect.POLARITY_AT);
+        data.remove(ModHookEffect.POLARITY_KEY);
+        data.remove(ModHookEffect.POLARITY_AT);
+        if (at != target.level().getGameTime() || pull == 0) return;
+        if (pull > 0) {
+            // the ratio points from the target to the attacker and knockback goes the other way: flip it
+            event.setRatioX(-event.getRatioX());
+            event.setRatioZ(-event.getRatioZ());
+            event.setStrength((float) pull);
+        } else {
+            event.setStrength(event.getStrength() + (float) -pull);
+        }
+    }
+
     @SubscribeEvent
     public static void onExperience(LivingExperienceDropEvent event) {
         Player player = event.getAttackingPlayer();

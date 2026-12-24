@@ -2,7 +2,7 @@
   "name": "Hexerei",
   "icon": "hexerei:textures/item/selenite_shard.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 166,
+  "sortnum": 169,
   "pages": [
     {
       "type": "patchouli:text",

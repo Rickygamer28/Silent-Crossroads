@@ -164,6 +164,13 @@
   "d": 1.0,
   "src": "crafted"
  },
+ "anglesite": {
+  "band": 3,
+  "d": 3.0,
+  "dim": "end",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
  "antimatter": {
   "band": 4,
   "d": 4.5,
@@ -379,6 +386,14 @@
   ],
   "src": "farmed"
  },
+ "azure_neodymium": {
+  "band": 1,
+  "d": 1.75,
+  "danger": true,
+  "dim": "overworld",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
  "basic_photovoltaic_cell": {
   "band": 1,
   "d": 1.25,
@@ -406,6 +421,11 @@
   "dim": "overworld",
   "src": "mob"
  },
+ "battery_alloy": {
+  "band": 1,
+  "d": 1.5,
+  "src": "machine"
+ },
  "bear_fur": {
   "band": 2,
   "d": 2.0,
@@ -427,6 +447,13 @@
   "band": 3,
   "d": 3.25,
   "dim": "end",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
+ "benitoite": {
+  "band": 2,
+  "d": 2.0,
+  "dim": "nether",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -570,6 +597,14 @@
   "d": 2.0,
   "dim": "overworld",
   "src": "mob"
+ },
+ "blutonium": {
+  "band": 2,
+  "d": 2.75,
+  "from": [
+   "material.silentcrossroads.cyanite"
+  ],
+  "src": "machine"
  },
  "bonded_leather": {
   "band": 1,
@@ -949,6 +984,12 @@
   "d": 1.25,
   "src": "crafted"
  },
+ "corrodent_teeth": {
+  "band": 2,
+  "d": 2.0,
+  "dim": "overworld",
+  "src": "mob"
+ },
  "corrupted_arcane_crystal": {
   "band": 2,
   "d": 2.5,
@@ -1068,6 +1109,11 @@
   "rarity": "rare",
   "src": "ore"
  },
+ "cupronickel": {
+  "band": 1,
+  "d": 1.5,
+  "src": "machine"
+ },
  "cursium": {
   "band": 4,
   "boss": "Maledictus",
@@ -1088,6 +1134,11 @@
    "material.silentcrossroads.blue_matter"
   ],
   "src": "crafted"
+ },
+ "cyanite": {
+  "band": 2,
+  "d": 2.25,
+  "src": "machine"
  },
  "cyclops_eye": {
   "band": 3,
@@ -2277,6 +2328,11 @@
   "dim": "vitae",
   "src": "mob"
  },
+ "graphite": {
+  "band": 1,
+  "d": 1.0,
+  "src": "crafted"
+ },
  "gravitite": {
   "band": 2,
   "d": 2.75,
@@ -2360,6 +2416,12 @@
    "material.silentcrossroads.cinnabar"
   ],
   "src": "alloy"
+ },
+ "heavy_bone": {
+  "band": 2,
+  "d": 2.0,
+  "dim": "overworld",
+  "src": "mob"
  },
  "heavy_hook": {
   "band": 1,
@@ -2607,6 +2669,14 @@
   ],
   "src": "farmed"
  },
+ "inanite": {
+  "band": 3,
+  "d": 3.75,
+  "from": [
+   "material.silentcrossroads.ridiculite"
+  ],
+  "src": "machine"
+ },
  "inferium": {
   "band": 1,
   "d": 1.0,
@@ -2670,6 +2740,15 @@
   "d": 1.5,
   "src": "crafted"
  },
+ "insanite": {
+  "band": 4,
+  "d": 4.25,
+  "from": [
+   "material.silentcrossroads.benitoite",
+   "material.silentcrossroads.inanite"
+  ],
+  "src": "machine"
+ },
  "insanium": {
   "band": 4,
   "d": 4.5,
@@ -2729,6 +2808,14 @@
   "d": 2.0,
   "dim": "overworld",
   "src": "mob"
+ },
+ "kanthal": {
+  "band": 2,
+  "d": 2.75,
+  "from": [
+   "material.silentcrossroads.stainless_steel"
+  ],
+  "src": "machine"
  },
  "karkinos_claw": {
   "band": 3,
@@ -2889,6 +2976,15 @@
   ],
   "src": "crafted"
  },
+ "ludicrite": {
+  "band": 3,
+  "d": 3.25,
+  "from": [
+   "material.silentcrossroads.blutonium",
+   "material.silentcrossroads.cyanite"
+  ],
+  "src": "machine"
+ },
  "lumiere": {
   "band": 1,
   "d": 1.5,
@@ -2934,6 +3030,14 @@
    "material.silentcrossroads.red_matter"
   ],
   "src": "crafted"
+ },
+ "magentite": {
+  "band": 3,
+  "d": 3.0,
+  "from": [
+   "material.silentcrossroads.blutonium"
+  ],
+  "src": "machine"
  },
  "magic_cloth": {
   "band": 1,
@@ -3332,6 +3436,13 @@
   "band": 2,
   "d": 2.5,
   "src": "crafted"
+ },
+ "occult_gem": {
+  "band": 2,
+  "d": 2.25,
+  "danger": true,
+  "dim": "overworld",
+  "src": "mob"
  },
  "old_cloth": {
   "band": 3,
@@ -3918,6 +4029,15 @@
   "d": 3.5,
   "src": "crafted"
  },
+ "ridiculite": {
+  "band": 3,
+  "d": 3.5,
+  "from": [
+   "material.silentcrossroads.ludicrite",
+   "material.silentcrossroads.magentite"
+  ],
+  "src": "machine"
+ },
  "rifting": {
   "band": 4,
   "d": 4.25,
@@ -3966,6 +4086,11 @@
  "rotten_flesh": {
   "band": 1,
   "d": 1.0,
+  "src": "crafted"
+ },
+ "rubber_sheet": {
+  "band": 1,
+  "d": 1.25,
   "src": "crafted"
  },
  "runeforged_mithril": {
@@ -4036,6 +4161,14 @@
   "rarity": "uncommon",
   "src": "ore"
  },
+ "scarlet_neodymium": {
+  "band": 1,
+  "d": 1.75,
+  "danger": true,
+  "dim": "overworld",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
  "sculk_bone": {
   "band": 3,
   "d": 3.5,
@@ -4048,6 +4181,13 @@
   "d": 3.0,
   "danger": true,
   "dim": "otherside",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
+ "sea_glass": {
+  "band": 1,
+  "d": 1.5,
+  "dim": "overworld",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -4450,6 +4590,11 @@
   "d": 1.25,
   "src": "crafted"
  },
+ "stainless_steel": {
+  "band": 2,
+  "d": 2.5,
+  "src": "machine"
+ },
  "star_fragment": {
   "band": 2,
   "d": 2.25,
@@ -4565,6 +4710,11 @@
   ],
   "src": "alloy"
  },
+ "superconductor": {
+  "band": 4,
+  "d": 4.0,
+  "src": "machine"
+ },
  "supplementaries_flax": {
   "band": 1,
   "d": 1.0,
@@ -4586,6 +4736,12 @@
    "material.silentcrossroads.imperium"
   ],
   "src": "farmed"
+ },
+ "sweet_tooth": {
+  "band": 2,
+  "d": 2.25,
+  "dim": "overworld",
+  "src": "mob"
  },
  "sylvan_zanite": {
   "band": 2,
@@ -4627,6 +4783,13 @@
   "d": 2.0,
   "dim": "overworld",
   "src": "mob"
+ },
+ "tectonic_shard": {
+  "band": 4,
+  "boss": "Luxtructosaurus",
+  "d": 4.5,
+  "dim": "overworld",
+  "src": "boss"
  },
  "teleportation_core": {
   "band": 2,
@@ -4732,6 +4895,12 @@
   "rarity": "common",
   "src": "ore"
  },
+ "tough_hide": {
+  "band": 2,
+  "d": 2.0,
+  "dim": "overworld",
+  "src": "mob"
+ },
  "treated_leather": {
   "band": 1,
   "d": 1.5,
@@ -4761,6 +4930,13 @@
    "material.silentcrossroads.perfect_buddysteel"
   ],
   "src": "crafted"
+ },
+ "tungsten": {
+  "band": 2,
+  "d": 2.75,
+  "dim": "overworld",
+  "rarity": "uncommon",
+  "src": "ore"
  },
  "twilight_crystal": {
   "band": 2,
@@ -5204,6 +5380,13 @@
   "band": 3,
   "d": 3.0,
   "src": "crafted"
+ },
+ "yellorium": {
+  "band": 1,
+  "d": 1.0,
+  "dim": "overworld",
+  "rarity": "common",
+  "src": "ore"
  },
  "yellow_matter": {
   "band": 5,

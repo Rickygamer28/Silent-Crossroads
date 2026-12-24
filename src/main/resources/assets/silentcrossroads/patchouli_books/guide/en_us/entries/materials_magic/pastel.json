@@ -2,7 +2,7 @@
   "name": "Pastel",
   "icon": "pastel:textures/item/bismuth_crystal.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 186,
+  "sortnum": 190,
   "pages": [
     {
       "type": "patchouli:text",

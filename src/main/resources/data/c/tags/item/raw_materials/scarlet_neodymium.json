@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:raw_scarlet_neodymium",
+      "required": false
+    }
+  ]
+}

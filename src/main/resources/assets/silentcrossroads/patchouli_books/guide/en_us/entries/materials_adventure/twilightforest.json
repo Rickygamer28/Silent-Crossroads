@@ -2,7 +2,7 @@
   "name": "Twilight Forest",
   "icon": "twilightforest:textures/item/alpha_yeti_fur.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 209,
+  "sortnum": 213,
   "pages": [
     {
       "type": "patchouli:text",

@@ -357,6 +357,14 @@ public class ModHookEffect extends TraitEffect {
                 data.putInt(BLAST_HITS, hits);
                 yield baseValue;
             }
+            case POLARITY -> {
+                // Alex's Caves neodymium: scarlet (value > 0) pulls the target towards you, azure (< 0) throws it
+                // further away. The hit's own knockback comes after this, so TraitEvents.onKnockback turns it round.
+                CompoundTag data = target.getPersistentData();
+                data.putDouble(POLARITY_KEY, value * lvl);
+                data.putLong(POLARITY_AT, player.level().getGameTime());
+                yield baseValue;
+            }
             case KINDLING -> {
                 // a burning target spreads its fire to the mobs around it
                 if (target.isOnFire()) {
@@ -593,6 +601,9 @@ public class ModHookEffect extends TraitEffect {
                 + ", cost " + cost + ", every " + interval + "s");
     }
 
+    public static final String POLARITY_KEY = "silentcrossroads_polarity";
+    public static final String POLARITY_AT = "silentcrossroads_polarity_at";
+
     public enum Hook implements StringRepresentable {
         // energy (Forge Energy stored on the gear, see GearEnergy)
         ENERGY_STORAGE, ENERGY_STRIKE, ENERGY_EFFECT, ENERGY_SHIELD, SOLAR_CHARGE,
@@ -644,7 +655,9 @@ public class ModHookEffect extends TraitEffect {
         // health for damage
         SKYJADE, NATURES_AURA, LIFE_TITHE,
         // Create Big Cannons: every Nth hit bursts round the target
-        CANNON_BLAST;
+        CANNON_BLAST,
+        // Alex's Caves neodymium: hits pull (scarlet) or push (azure) the target
+        POLARITY;
 
         public static final Codec<Hook> CODEC = StringRepresentable.fromEnum(Hook::values);
 

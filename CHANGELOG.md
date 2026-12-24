@@ -22,6 +22,14 @@ new traits and stats the next time you log in.
 - **AdvancedAE:** Quantum Alloy (Quantum Tunnel: blink ahead).
 - **ExtendedAE:** Entro Crystal and Entro Infused Ingot (ME Link).
 
+- **Modern Industrialization:** Cupronickel, Battery Alloy, Stainless Steel, Kanthal, Tungsten, Superconductor and
+  Rubber Sheet.
+- **Extreme Reactors and Bigger Reactors Rework:** Yellorium, Cyanite, Blutonium, Magentite, Ludicrite, Ridiculite,
+  Inanite and Insanite (Fission Core: makes its own Forge Energy and spends it on hits), Anglesite, Benitoite and
+  Graphite.
+- **Alex's Caves:** Scarlet and Azure Neodymium (hits pull the target in, or throw it away), Tectonic Shard, Occult
+  Gem, Heavy Bone, Tough Hide, Corrodent Teeth, Sweet Tooth and Sea Glass.
+
 ### Traits
 
 - **Fewer copies, each one does something.** 47 traits that did the same thing as another were folded into it. Your

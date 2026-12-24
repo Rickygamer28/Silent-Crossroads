@@ -1,0 +1,67 @@
+{
+  "name": "Modern Industrialization",
+  "icon": "minecraft:redstone",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 182,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Modern Industrialization, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/battery_alloy",
+      "title": "Battery Alloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 876 durability.$(br)$(metal)$(l)Traits:$() Soft II, Heavy II, Power Core I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made in a machine.",
+      "flag": "silentcrossroads_tag_c_ingots_battery_alloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/cupronickel",
+      "title": "Cupronickel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 869 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Aquatic I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made in a machine.",
+      "flag": "silentcrossroads_tag_c_ingots_cupronickel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/kanthal",
+      "title": "Kanthal",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2104 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant II, Fiery II, Thermocouple II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_kanthal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made in a machine from Stainless Steel.",
+      "flag": "silentcrossroads_tag_c_ingots_kanthal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rubber_sheet",
+      "title": "Rubber Sheet",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding.$(br)$(metal)$(l)Traits:$() Flexible I, Hazmat Grip I (grip); Bounce I (binding).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rubber_sheet"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/stainless_steel",
+      "title": "Stainless Steel",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1825 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Malleable II, Hazmat Grip II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made in a machine.",
+      "flag": "silentcrossroads_tag_c_ingots_stainless_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/superconductor",
+      "title": "Superconductor",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3599 durability.$(br)$(metal)$(l)Traits:$() Accelerate IV, Light IV, Flux Capacitor III (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made in a machine.$(br)$(metal)$(l)Full set:$() Charged III.",
+      "flag": "silentcrossroads_tag_c_ingots_superconductor"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/tungsten",
+      "title": "Tungsten",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2142 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Hard II, Dense II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_tungsten"
+    }
+  ],
+  "flag": "mod:modern_industrialization"
+}

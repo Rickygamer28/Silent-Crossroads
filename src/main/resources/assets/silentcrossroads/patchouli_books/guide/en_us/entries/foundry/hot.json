@@ -2,7 +2,7 @@
   "name": "Hot Metals",
   "icon": "productivemetalworks:textures/block/high_powered_heating_coil_side_off.png",
   "category": "silentcrossroads:foundry",
-  "sortnum": 216,
+  "sortnum": 220,
   "pages": [
     {
       "type": "patchouli:text",
@@ -11,11 +11,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(hot)$(l)1600:$() Iesnium, Netherveil Steel, Supremium and Wraithbound Iesnium$(li)$(hot)$(l)1800:$() Adaminite, Charged Void Metal, Cursium, Endbound Alloy, Enderite, Phantom Voidmetal, Umbral Eclipse and Voidcursed Metal"
+      "text": "$(li)$(hot)$(l)1600:$() Iesnium, Ludicrite, Netherveil Steel, Ridiculite, Supremium and Wraithbound Iesnium$(li)$(hot)$(l)1700:$() Inanite, Insanite and Superconductor$(li)$(hot)$(l)1800:$() Adaminite, Charged Void Metal, Cursium, Endbound Alloy, Enderite, Phantom Voidmetal, Tungsten and Umbral Eclipse"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(hot)$(l)2000:$() Awakened Supremium, Dragonslayer Steel, Fire Dragonsteel, Frostforged Steel, Glacial Gaiasteel, Ice Dragonsteel, Lightning Dragonsteel and Nitroflame Dragonsteel$(li)$(hot)$(l)2000:$() Stormbloom Dragonsteel and Stormcharged Steel"
+      "text": "$(li)$(hot)$(l)1800:$() Voidcursed Metal$(li)$(hot)$(l)2000:$() Awakened Supremium, Dragonslayer Steel, Fire Dragonsteel, Frostforged Steel, Glacial Gaiasteel, Ice Dragonsteel, Lightning Dragonsteel and Nitroflame Dragonsteel$(li)$(hot)$(l)2000:$() Stormbloom Dragonsteel and Stormcharged Steel"
     },
     {
       "type": "patchouli:text",

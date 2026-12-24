@@ -2,7 +2,7 @@
   "name": "The Bumblezone",
   "icon": "the_bumblezone:textures/item/bee_stinger.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 204,
+  "sortnum": 208,
   "pages": [
     {
       "type": "patchouli:text",

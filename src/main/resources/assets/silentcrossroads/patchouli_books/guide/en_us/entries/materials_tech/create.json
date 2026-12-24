@@ -2,7 +2,7 @@
   "name": "Create",
   "icon": "create:textures/item/andesite_alloy.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 145,
+  "sortnum": 147,
   "pages": [
     {
       "type": "patchouli:text",
