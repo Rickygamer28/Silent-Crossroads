@@ -96,7 +96,8 @@ def middle_set(md, base, population):
             out.add(mid)
     return out
 BASELINE = os.path.join(HERE, "metal_baseline.json")
-# The materials the percentiles are measured among: every material of 0.37 (2026-12). Frozen, so adding a mod doesn't
+# The materials the percentiles (and add_metals.py's tier ladder ranks) are measured among: every material of 0.37
+# (2026-12). Frozen, so adding a mod doesn't
 # move every other material's targets (new materials are balanced against this population, not part of it); add ids
 # only for a deliberate rebalance.
 POPULATION_FILE = os.path.join(HERE, "balance_population.json")

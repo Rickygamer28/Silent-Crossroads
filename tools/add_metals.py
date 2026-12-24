@@ -525,18 +525,22 @@ def rebalance(materials):
         band = rank_bands.get(s.get("rank_tier", s["tier"]))
         if band and mid not in TOP and mid not in RANKED_APART:
             bands.setdefault(band, []).append(mid)
+    # Ranks are counted among the balance population only (0.37's materials, balance.py's balance_population.json):
+    # a material added later takes the place its stat would have among them, without moving anyone else's
+    import balance
     for band, mids in bands.items():
         ranges = LADDER[band]
         for i, stat in enumerate(STATS):
             lo, hi = ranges[i]
             original = {m: materials[m][stat] for m in mids}
-            ordered = sorted(mids, key=lambda m: (original[m], m))
+            ordered = sorted((m for m in mids if balance.in_population(m)), key=lambda m: (original[m], m))
             n = len(ordered)
-            for rank, mid in enumerate(ordered):
+            for mid in mids:
                 # ties share a value: use the rank of the first material with that value (read from the values
-                # before this pass, so a material already moved doesn't break the tie)
-                first = next(r for r, m in enumerate(ordered) if original[m] == original[mid])
-                frac = first / (n - 1) if n > 1 else 0.5
+                # before this pass, so a material already moved doesn't break the tie); a newcomer counts the
+                # population's materials below its value
+                first = sum(1 for m in ordered if original[m] < original[mid])
+                frac = min(1.0, first / (n - 1)) if n > 1 else 0.5
                 value = lo + (hi - lo) * frac
                 materials[mid][stat] = round(value) if stat in ("dur", "armor") else round(value * 2) / 2
     # materials with gear of their own in their mod: that gear on Silent Gear's scale (native_gear.py), with armor
