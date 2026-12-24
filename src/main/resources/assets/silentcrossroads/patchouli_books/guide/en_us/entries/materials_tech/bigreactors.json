@@ -1,0 +1,113 @@
+{
+  "name": "Extreme Reactors",
+  "icon": "minecraft:redstone",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 162,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Extreme Reactors, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/anglesite",
+      "title": "Anglesite",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2528 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous III, End Ward III (head); Starlit III, Lucky III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.",
+      "flag": "silentcrossroads_tag_c_gems_anglesite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Ender II.",
+      "flag": "silentcrossroads_tag_c_gems_anglesite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/benitoite",
+      "title": "Benitoite",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1231 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Heat-Resistant II, Static Charge II (head); Thermocouple II, Mighty II (setting).",
+      "flag": "silentcrossroads_tag_c_gems_benitoite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_gems_benitoite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/cyanite",
+      "title": "Cyanite",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1699 durability.$(br)$(metal)$(l)Traits:$() Eroded I, Heavy I, Dense II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made in a machine.",
+      "flag": "silentcrossroads_tag_c_ingots_cyanite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/graphite",
+      "title": "Graphite",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Light I, Brittle II (handle).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_graphite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/inanite",
+      "title": "Inanite",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2502 durability.$(br)$(metal)$(l)Traits:$() Mighty III, Hard III, Fission Core III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): made in a machine from Ridiculite.$(br)$(metal)$(l)Full set:$() Charged III.",
+      "flag": "silentcrossroads_tag_c_ingots_inanite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/insanite",
+      "title": "Insanite",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5327 durability.$(br)$(metal)$(l)Traits:$() Mighty IV, Accelerate IV, Fission Core III (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made in a machine from Benitoite and Inanite.",
+      "flag": "silentcrossroads_tag_c_ingots_insanite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Charged III.",
+      "flag": "silentcrossroads_tag_c_ingots_insanite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ludicrite",
+      "title": "Ludicrite",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2000 durability.$(br)$(metal)$(l)Traits:$() Mighty III, Lustrous III, Fission Core III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made in a machine from Blutonium and Cyanite.",
+      "flag": "silentcrossroads_tag_c_ingots_ludicrite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Charged II.",
+      "flag": "silentcrossroads_tag_c_ingots_ludicrite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/magentite",
+      "title": "Magentite",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1870 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Malleable III, Fission Core III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made in a machine from Blutonium.",
+      "flag": "silentcrossroads_tag_c_ingots_magentite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Charged II.",
+      "flag": "silentcrossroads_tag_c_ingots_magentite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ridiculite",
+      "title": "Ridiculite",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2164 durability.$(br)$(metal)$(l)Traits:$() Bounce I, Lucky III, Fission Core III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): made in a machine from Ludicrite and Magentite.",
+      "flag": "silentcrossroads_tag_c_ingots_ridiculite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Bounce III.",
+      "flag": "silentcrossroads_tag_c_ingots_ridiculite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/yellorium",
+      "title": "Yellorium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 589 durability.$(br)$(metal)$(l)Traits:$() Heavy II, Malleable I, Fission Core I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): common ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_yellorium"
+    }
+  ],
+  "flag": "mod:bigreactors"
+}

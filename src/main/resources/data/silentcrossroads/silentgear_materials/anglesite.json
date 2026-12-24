@@ -1,0 +1,132 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:gems/anglesite"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFF1BB23",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.anglesite"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:main": {
+      "armor": 23.0,
+      "armor/boots": 5.1,
+      "armor/chestplate": 7.7,
+      "armor/helmet": 3.8,
+      "armor/leggings": 6.4,
+      "armor_durability": 54.0,
+      "armor_toughness": 9.5,
+      "attack_damage": 5.5,
+      "attack_speed": 0.0,
+      "charging_value": 0.8,
+      "draw_speed": 0.0,
+      "durability": 2528.0,
+      "enchantment_value": 22.0,
+      "harvest_speed": 13.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_armor": 10.0,
+      "magic_damage": 4.5,
+      "projectile_accuracy": 1.0,
+      "projectile_speed": 1.0,
+      "ranged_damage": 3.1,
+      "rarity": 55.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:lustrous"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:end_ward"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.24
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:starlit"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:lucky"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.0
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 253.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 1.7
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 14.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:refractive"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lustrous"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bigreactors:insanite_block",
+      "required": false
+    }
+  ]
+}

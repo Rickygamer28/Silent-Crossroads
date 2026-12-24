@@ -2,7 +2,7 @@
   "name": "Farmer's Delight",
   "icon": "minecraft:turtle_scute",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 161,
+  "sortnum": 163,
   "pages": [
     {
       "type": "patchouli:text",

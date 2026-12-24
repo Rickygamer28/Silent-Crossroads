@@ -2,7 +2,7 @@
   "name": "Oritech",
   "icon": "oritech:textures/item/adamant_ingot.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 185,
+  "sortnum": 188,
   "pages": [
     {
       "type": "patchouli:text",

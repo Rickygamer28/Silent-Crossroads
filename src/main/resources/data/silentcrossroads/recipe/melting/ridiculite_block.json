@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bigreactors"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/ridiculite"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/ridiculite"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1600,
+  "result": [
+    {
+      "amount": 810,
+      "id": "silentcrossroads:molten_ridiculite"
+    }
+  ]
+}

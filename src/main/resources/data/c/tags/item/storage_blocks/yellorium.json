@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bigreactors:yellorium_block",
+      "required": false
+    }
+  ]
+}

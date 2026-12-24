@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "#c:gems/anglesite",
+      "required": false
+    },
+    {
       "id": "#c:gems/bismuth_crystal",
       "required": false
     },
@@ -102,6 +106,18 @@
       "required": false
     },
     {
+      "id": "#c:ingots/inanite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ludicrite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/magentite",
+      "required": false
+    },
+    {
       "id": "#c:ingots/malignant_pewter",
       "required": false
     },
@@ -123,6 +139,10 @@
     },
     {
       "id": "#c:ingots/relic_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ridiculite",
       "required": false
     },
     {

@@ -2,7 +2,7 @@
   "name": "Galosphere",
   "icon": "minecraft:wither_skeleton_skull",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 164,
+  "sortnum": 166,
   "pages": [
     {
       "type": "patchouli:text",

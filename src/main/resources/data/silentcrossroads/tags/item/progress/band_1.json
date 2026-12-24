@@ -90,6 +90,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/battery_alloy",
+      "required": false
+    },
+    {
       "id": "#c:ingots/blazegold",
       "required": false
     },
@@ -110,6 +114,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/cupronickel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/dawnstone",
       "required": false
     },
@@ -127,6 +135,10 @@
     },
     {
       "id": "#c:ingots/ferricore",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/graphite",
       "required": false
     },
     {
@@ -183,6 +195,10 @@
     },
     {
       "id": "#c:ingots/thaumium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/yellorium",
       "required": false
     },
     {
@@ -491,6 +507,10 @@
     },
     {
       "id": "#silentcrossroads:materials/rotten_flesh",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rubber_sheet",
       "required": false
     },
     {

@@ -2,7 +2,7 @@
   "name": "Create Big Cannons",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 146,
+  "sortnum": 147,
   "pages": [
     {
       "type": "patchouli:text",

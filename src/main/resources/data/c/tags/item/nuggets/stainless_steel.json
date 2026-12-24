@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "modern_industrialization:stainless_steel_nugget",
+      "required": false
+    }
+  ]
+}

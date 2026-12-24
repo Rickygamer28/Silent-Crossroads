@@ -2,7 +2,7 @@
   "name": "Quark",
   "icon": "quark:textures/block/bonded_leather.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 190,
+  "sortnum": 193,
   "pages": [
     {
       "type": "patchouli:text",

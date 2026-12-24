@@ -58,6 +58,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/insanite",
+      "required": false
+    },
+    {
       "id": "#c:ingots/knightmetal",
       "required": false
     },
@@ -75,6 +79,10 @@
     },
     {
       "id": "#c:ingots/salis",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/superconductor",
       "required": false
     },
     {

@@ -83,6 +83,10 @@
   "item": "create:andesite_alloy",
   "mod": "create"
  },
+ "anglesite": {
+  "item": "bigreactors:anglesite_crystal",
+  "mod": "bigreactors"
+ },
  "antimatter": {
   "item": "mekanism:pellet_antimatter",
   "mod": "mekanism"
@@ -195,6 +199,10 @@
   "item": "minersdelight:bat_wing",
   "mod": "minersdelight"
  },
+ "battery_alloy": {
+  "item": "modern_industrialization:battery_alloy_ingot",
+  "mod": "modern_industrialization"
+ },
  "bear_fur": {
   "item": "alexsmobs:bear_fur",
   "mod": "alexsmobs"
@@ -210,6 +218,10 @@
  "belzium": {
   "item": "dragonsofberk:belzium",
   "mod": "dragonsofberk"
+ },
+ "benitoite": {
+  "item": "bigreactors:benitoite_crystal",
+  "mod": "bigreactors"
  },
  "big_snail_shell": {
   "item": "spawn:big_snail_shell",
@@ -290,6 +302,10 @@
  "bluff_rod": {
   "item": "mowziesmobs:bluff_rod",
   "mod": "mowziesmobs"
+ },
+ "blutonium": {
+  "item": "biggerreactorsrework:blutonium_ingot",
+  "mod": "biggerreactorsrework"
  },
  "bonded_leather": {
   "item": "quark:bonded_leather",
@@ -519,6 +535,10 @@
   "item": "malum:cthonic_gold",
   "mod": "malum"
  },
+ "cupronickel": {
+  "item": "modern_industrialization:cupronickel_ingot",
+  "mod": "modern_industrialization"
+ },
  "cursium": {
   "item": "cataclysm:cursium_ingot",
   "mod": "cataclysm"
@@ -530,6 +550,10 @@
  "cyan_matter": {
   "item": "projectexpansion:cyan_matter",
   "mod": "projectexpansion"
+ },
+ "cyanite": {
+  "item": "bigreactors:cyanite_ingot",
+  "mod": "bigreactors"
  },
  "cyclops_eye": {
   "item": "iceandfire:cyclops_eye",
@@ -1131,6 +1155,10 @@
   "item": "neovitae:gore_clotted_fang",
   "mod": "neovitae"
  },
+ "graphite": {
+  "item": "bigreactors:graphite_ingot",
+  "mod": "bigreactors"
+ },
  "gravitite": {
   "item": "aether:enchanted_gravitite",
   "mod": "aether"
@@ -1291,6 +1319,10 @@
   "item": "mysticalagriculture:imperium_ingot",
   "mod": "mysticalagriculture"
  },
+ "inanite": {
+  "item": "bigreactors:inanite_ingot",
+  "mod": "bigreactors"
+ },
  "inferium": {
   "item": "mysticalagriculture:inferium_ingot",
   "mod": "mysticalagriculture"
@@ -1323,6 +1355,10 @@
   "item": "naturesaura:infused_iron",
   "mod": "naturesaura"
  },
+ "insanite": {
+  "item": "bigreactors:insanite_ingot",
+  "mod": "bigreactors"
+ },
  "insanium": {
   "item": "mysticalagradditions:insanium_ingot",
   "mod": "mysticalagradditions"
@@ -1354,6 +1390,10 @@
  "kangaroo_hide": {
   "item": "alexsmobs:kangaroo_hide",
   "mod": "alexsmobs"
+ },
+ "kanthal": {
+  "item": "modern_industrialization:kanthal_ingot",
+  "mod": "modern_industrialization"
  },
  "karkinos_claw": {
   "item": "hybrid_aquatic:karkinos_claw",
@@ -1439,6 +1479,10 @@
   "item": "antarchy:lucid_pearl",
   "mod": "antarchy"
  },
+ "ludicrite": {
+  "item": "bigreactors:ludicrite_ingot",
+  "mod": "bigreactors"
+ },
  "lumiere": {
   "item": "galosphere:lumiere_shard",
   "mod": "galosphere"
@@ -1462,6 +1506,10 @@
  "magenta_matter": {
   "item": "projectexpansion:magenta_matter",
   "mod": "projectexpansion"
+ },
+ "magentite": {
+  "item": "bigreactors:magentite_ingot",
+  "mod": "bigreactors"
  },
  "magic_cloth": {
   "item": "irons_spellbooks:magic_cloth",
@@ -1947,6 +1995,10 @@
   "item": "neovitae:revenant_plate",
   "mod": "neovitae"
  },
+ "ridiculite": {
+  "item": "bigreactors:ridiculite_ingot",
+  "mod": "bigreactors"
+ },
  "rifting": {
   "item": "thaumaturgetechcompats:rifting_ingot",
   "mod": "thaumaturgetechcompats"
@@ -1978,6 +2030,10 @@
  "rotten_flesh": {
   "item": "minecraft:rotten_flesh",
   "mod": "minecraft"
+ },
+ "rubber_sheet": {
+  "item": "modern_industrialization:rubber_sheet",
+  "mod": "modern_industrialization"
  },
  "sacred_spirit": {
   "item": "malum:sacred_spirit",
@@ -2171,6 +2227,10 @@
   "item": "createbigcannons:spring_wire",
   "mod": "createbigcannons"
  },
+ "stainless_steel": {
+  "item": "modern_industrialization:stainless_steel_ingot",
+  "mod": "modern_industrialization"
+ },
  "star_fragment": {
   "item": "pastel:star_fragment",
   "mod": "pastel"
@@ -2214,6 +2274,10 @@
  "sun_crystal": {
   "item": "excessive_utilities:sun_crystal",
   "mod": "excessive_utilities"
+ },
+ "superconductor": {
+  "item": "modern_industrialization:superconductor_ingot",
+  "mod": "modern_industrialization"
  },
  "supplementaries_flax": {
   "item": "supplementaries:flax",
@@ -2314,6 +2378,10 @@
  "true_perfect_buddysteel": {
   "item": "buddycards:true_perfect_buddysteel_ingot",
   "mod": "buddycards"
+ },
+ "tungsten": {
+  "item": "modern_industrialization:tungsten_ingot",
+  "mod": "modern_industrialization"
  },
  "twilight_crystal": {
   "item": "thaumictwilight:twilight_crystal",
@@ -2518,6 +2586,10 @@
  "xpetrified_orb": {
   "item": "forbidden_arcanus:xpetrified_orb",
   "mod": "forbidden_arcanus"
+ },
+ "yellorium": {
+  "item": "bigreactors:yellorium_ingot",
+  "mod": "bigreactors"
  },
  "yellow_matter": {
   "item": "projectexpansion:yellow_matter",

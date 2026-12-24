@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "biggerreactorsrework:blutonium_ingot",
+      "required": false
+    }
+  ]
+}

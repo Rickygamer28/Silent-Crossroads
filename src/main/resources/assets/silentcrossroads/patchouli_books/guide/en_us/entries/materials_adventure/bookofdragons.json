@@ -2,7 +2,7 @@
   "name": "Book of Dragons",
   "icon": "minecraft:wither_skeleton_skull",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 140,
+  "sortnum": 141,
   "pages": [
     {
       "type": "patchouli:text",

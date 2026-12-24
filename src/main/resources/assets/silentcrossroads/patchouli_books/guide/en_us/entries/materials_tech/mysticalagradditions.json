@@ -2,7 +2,7 @@
   "name": "Mystical Agradditions",
   "icon": "mysticalagradditions:textures/item/dragon_scale.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 180,
+  "sortnum": 183,
   "pages": [
     {
       "type": "patchouli:text",

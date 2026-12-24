@@ -2611,6 +2611,22 @@
    ]
   }
  },
+ "graphite": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
  "great_naga_scale": {
   "silentgear:coating": {
    "armor_durability": [
@@ -4694,6 +4710,28 @@
    "repair_value": [
     0.1,
     "VALUE"
+   ]
+  }
+ },
+ "rubber_sheet": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
    ]
   }
  },

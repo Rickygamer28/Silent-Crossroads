@@ -6,6 +6,10 @@
       "required": false
     },
     {
+      "id": "#c:gems/benitoite",
+      "required": false
+    },
+    {
       "id": "#c:gems/blazing_crystal",
       "required": false
     },
@@ -142,11 +146,19 @@
       "required": false
     },
     {
+      "id": "#c:ingots/blutonium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/buddysteel",
       "required": false
     },
     {
       "id": "#c:ingots/cloggrum",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/cyanite",
       "required": false
     },
     {
@@ -222,6 +234,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/kanthal",
+      "required": false
+    },
+    {
       "id": "#c:ingots/mithrillium",
       "required": false
     },
@@ -254,7 +270,15 @@
       "required": false
     },
     {
+      "id": "#c:ingots/stainless_steel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/stratus",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/tungsten",
       "required": false
     },
     {

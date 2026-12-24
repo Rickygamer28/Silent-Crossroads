@@ -2,7 +2,7 @@
   "name": "Thaumic Additions",
   "icon": "thaumadditions:textures/item/adaminite_fabric.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 200,
+  "sortnum": 203,
   "pages": [
     {
       "type": "patchouli:text",

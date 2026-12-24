@@ -2,7 +2,7 @@
   "name": "Upgrade Aquatic",
   "icon": "upgrade_aquatic:textures/item/prismarine_rod.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 210,
+  "sortnum": 213,
   "pages": [
     {
       "type": "patchouli:text",

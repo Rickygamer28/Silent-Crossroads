@@ -89,3 +89,7 @@ advancedae 1084104 8564177
 ex-pattern-provider 892005 9884657
 glodium 957920 5821676
 create-new-age 905861 8215216
+modern-industrialization 405388 9878258
+extreme-reactors 250277 7344744
+zerocore 247921 7344742
+biggerreactors-rework 1760630 9882210
