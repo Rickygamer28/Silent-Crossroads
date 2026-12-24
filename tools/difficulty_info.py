@@ -17,6 +17,13 @@ import metal_difficulty as md  # noqa: E402
 ROOT = os.path.join(HERE, "..", "src", "main", "resources")
 NS = "silentcrossroads"
 OUT = os.path.join(ROOT, f"assets/{NS}/material_difficulty.json")
+# The scoring rules, for scoring other packs' materials in game (DifficultyData.java reads it): the same numbers as
+# metal_difficulty.py, so a pack's material scores like one of ours from the same facts.
+RULES_OUT = os.path.join(ROOT, f"assets/{NS}/difficulty_rules.json")
+# A material nobody scored, estimated from its mining tier: roughly where our materials of that tier sit (iron tier
+# early game, diamond mid game, netherite late game); a modded tier goes by its level hint (5 and up: endgame).
+TIER_ESTIMATE = {"wood": 1.0, "stone": 1.0, "gold": 1.0, "iron": 1.5, "diamond": 2.5, "netherite": 3.5}
+LEVEL_ESTIMATE = {"0": 1.0, "1": 1.0, "2": 1.5, "3": 2.5, "4": 3.5, "5": 4.5}
 
 BANDS = [(1.75, "early game"), (2.75, "mid game"), (3.75, "late game"), (4.75, "endgame"), (5.0, "the very top")]
 DIMS = {"overworld": "the Overworld", "nether": "the Nether", "end": "the End", "mod": "a mod's own dimension",
@@ -40,6 +47,10 @@ LANG = {
     "jei.silentcrossroads.difficulty.danger": "Getting it means going somewhere dangerous",
     "jei.silentcrossroads.difficulty.time": "Takes time to gather",
     "jei.silentcrossroads.difficulty.more": "Its stats grow with how hard it is to get.",
+    "jei.silentcrossroads.difficulty.source.custom": "Set by this modpack",
+    "jei.silentcrossroads.difficulty.pack": "Scored by this modpack's difficulty file",
+    "jei.silentcrossroads.difficulty.estimate": "Estimated from its mining tier (%s)",
+    "jei.silentcrossroads.difficulty.more.other": "Silent Crossroads doesn't change this material's stats: the score only shows how hard it is to get.",
 }
 LANG.update({f"jei.silentcrossroads.difficulty.band.{i}": name for i, (_, name) in enumerate(BANDS, 1)})
 LANG.update({f"jei.silentcrossroads.difficulty.dim.{k}": v for k, v in DIMS.items()})
@@ -144,6 +155,16 @@ def main():
     lang.update(LANG)
     with open(lang_path, "w") as f:
         json.dump(lang, f, indent=2, sort_keys=True)
+        f.write("\n")
+    rules = {
+        "ore": md.ORE, "boss": {str(k): v for k, v in md.BOSS.items()}, "mob": 2.0, "chest": 2.5, "fishing": 2.5,
+        "dimensions": {k: {"entry": v, "danger": md.DIM_DANGER.get(k, 0.0), "lang": f"jei.{NS}.difficulty.dim.{k}"}
+                       for k, v in md.DIM.items()},
+        "step": 0.25, "steps_max": 1.0, "danger": 0.25, "time": 0.25, "after": 0.25,
+        "bands": [top for top, _ in BANDS], "tiers": TIER_ESTIMATE, "level_hints": LEVEL_ESTIMATE,
+    }
+    with open(RULES_OUT, "w") as f:
+        json.dump(rules, f, indent=1, sort_keys=True)
         f.write("\n")
     print(f"{len(data)} materials with a difficulty page")
 

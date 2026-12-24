@@ -93,13 +93,22 @@ public final class ExportCommand {
             new Column("in game", r -> r.usable() ? "yes" : "no"),
             new Column("categories", r -> String.join(" ", r.material().getCategories().stream().map(IMaterialCategory::getName).sorted().toList())),
             new Column("stage", r -> {
-                JsonObject d = difficulty(r.id());
-                int band = d == null || !d.has("band") ? 0 : d.get("band").getAsInt();
+                DifficultyData.Info d = DifficultyData.get(r.id(), r.material());
+                int band = d == null ? 0 : d.band();
                 return band > 0 && band < STAGES.length ? STAGES[band] : "";
             }),
             new Column("difficulty", r -> {
-                JsonObject d = difficulty(r.id());
-                return d == null || !d.has("d") ? "" : format(d.get("d").getAsFloat());
+                DifficultyData.Info d = DifficultyData.get(r.id(), r.material());
+                return d == null ? "" : format((float) d.d());
+            }),
+            new Column("difficulty from", r -> {
+                DifficultyData.Info d = DifficultyData.get(r.id(), r.material());
+                if (d == null) return "";
+                return switch (d.origin()) {
+                    case CROSSROADS -> "crossroads";
+                    case PACK -> "difficulty.json";
+                    case ESTIMATE -> "estimate (" + d.tier() + " tier)";
+                };
             }),
             new Column("alloy of", r -> {
                 AlloyData.Entry a = alloy(r.id());
@@ -255,7 +264,6 @@ public final class ExportCommand {
     // ------------------------------------------------------------------------------------------ lookups
 
     private static Map<String, AlloyData.Entry> alloys;
-    private static Map<String, JsonObject> difficulties;
     private static Map<String, String> ourNames;
 
     private static AlloyData.Entry alloy(ResourceLocation id) {
@@ -266,19 +274,6 @@ public final class ExportCommand {
             alloys = map;
         }
         return alloys.get(id.getPath());
-    }
-
-    /** How hard a Crossroads material is to get (material_difficulty.json): band 1-5 and difficulty d. */
-    private static JsonObject difficulty(ResourceLocation id) {
-        if (!id.getNamespace().equals(SilentCrossroads.MOD_ID)) return null;
-        if (difficulties == null) {
-            Map<String, JsonObject> map = new HashMap<>();
-            for (Map.Entry<String, JsonElement> e : json("/assets/" + SilentCrossroads.MOD_ID + "/material_difficulty.json").entrySet()) {
-                if (e.getValue().isJsonObject()) map.put(e.getKey(), e.getValue().getAsJsonObject());
-            }
-            difficulties = map;
-        }
-        return difficulties.get(id.getPath());
     }
 
     /**

@@ -75,7 +75,8 @@ public class ModHookEffect extends TraitEffect {
     private static final int DISCHARGE_EVERY = 8;
 
     /** Whether an area effect may hit this mob: never players, anyone's pets, villagers and other NPCs, or armor stands. */
-    private static boolean spareable(LivingEntity near, Player player) {
+    /** Whether an area effect may touch this entity: never players, armor stands, villagers and other NPCs, or pets. */
+    public static boolean spareable(LivingEntity near, Player player) {
         if (near instanceof Player || near instanceof net.minecraft.world.entity.decoration.ArmorStand) return false;
         if (near instanceof net.minecraft.world.entity.npc.Npc) return false;
         return !(near instanceof net.minecraft.world.entity.OwnableEntity pet && pet.getOwnerUUID() != null);

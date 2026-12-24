@@ -35,6 +35,7 @@ import java.util.Set;
  * <ul>
  * <li>the difficulty data (material_difficulty.json, tools/difficulty_info.py) has an entry for every Silent
  * Crossroads material that loaded and none for one that didn't, with a score from 1 to 5 in the right band;</li>
+ * <li>the modpack's difficulty file (config/silentcrossroads/difficulty.json, DifficultyData) reads without problems;</li>
  * <li>every progression advancement loaded (tools/guide.py, progress_advancements);</li>
  * <li>a full set of one hard metal's armor and one of an alloy's are told apart, so the right one of the two full-set
  * advancements is awarded (BonusEngine.awardFullSet), and three pieces give none;</li>
@@ -123,6 +124,21 @@ public final class ProgressCheck {
         }
         SilentCrossroads.LOGGER.info("[progress check] difficulty data for {} materials matches the {} that loaded",
                 checked, loaded.size());
+
+        // ---- the modpack's difficulty file (DifficultyData): no problems, and every other material with a mining
+        // tier gets an estimate (the CI's Silent Gear-only run ships a file that scores five of Silent Gear's own)
+        for (String p : DifficultyData.problems()) problems.add("difficulty.json: " + p);
+        int fromPack = 0, estimated = 0, none = 0;
+        for (Map.Entry<ResourceLocation, Material> e : SgRegistries.MATERIAL.entrySet()) {
+            if (SilentCrossroads.MOD_ID.equals(e.getKey().getNamespace())) continue;
+            DifficultyData.Info info = DifficultyData.get(e.getKey(), e.getValue());
+            if (info == null) none++;
+            else if (info.origin() == DifficultyData.Origin.PACK) fromPack++;
+            else estimated++;
+            if (info != null && (info.d() < 1 || info.d() > 5)) problems.add(e.getKey() + ": difficulty " + info.d() + " is outside 1 to 5");
+        }
+        SilentCrossroads.LOGGER.info("[progress check] other mods' materials: {} scored by difficulty.json ({} entries), {} metals and gems estimated from their mining tier, {} without a score",
+                fromPack, DifficultyData.packEntries(), estimated, none);
 
         // ---- progression advancements
         for (String p : PROGRESS) {

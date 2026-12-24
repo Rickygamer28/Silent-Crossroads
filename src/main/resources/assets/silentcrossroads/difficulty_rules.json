@@ -1,0 +1,106 @@
+{
+ "after": 0.25,
+ "bands": [
+  1.75,
+  2.75,
+  3.75,
+  4.75,
+  5.0
+ ],
+ "boss": {
+  "1": 3.0,
+  "2": 3.75,
+  "3": 4.5,
+  "4": 5.0
+ },
+ "chest": 2.5,
+ "danger": 0.25,
+ "dimensions": {
+  "aether": {
+   "danger": 0.0,
+   "entry": 1.0,
+   "lang": "jei.silentcrossroads.difficulty.dim.aether"
+  },
+  "antarchy": {
+   "danger": 0.0,
+   "entry": 0.75,
+   "lang": "jei.silentcrossroads.difficulty.dim.antarchy"
+  },
+  "bumblezone": {
+   "danger": 0.0,
+   "entry": 0.75,
+   "lang": "jei.silentcrossroads.difficulty.dim.bumblezone"
+  },
+  "end": {
+   "danger": 0.0,
+   "entry": 1.5,
+   "lang": "jei.silentcrossroads.difficulty.dim.end"
+  },
+  "mining": {
+   "danger": 0.0,
+   "entry": 1.0,
+   "lang": "jei.silentcrossroads.difficulty.dim.mining"
+  },
+  "mod": {
+   "danger": 0.0,
+   "entry": 1.0,
+   "lang": "jei.silentcrossroads.difficulty.dim.mod"
+  },
+  "nether": {
+   "danger": 0.0,
+   "entry": 0.5,
+   "lang": "jei.silentcrossroads.difficulty.dim.nether"
+  },
+  "otherside": {
+   "danger": 0.25,
+   "entry": 1.25,
+   "lang": "jei.silentcrossroads.difficulty.dim.otherside"
+  },
+  "overworld": {
+   "danger": 0.0,
+   "entry": 0.0,
+   "lang": "jei.silentcrossroads.difficulty.dim.overworld"
+  },
+  "pastel": {
+   "danger": 0.0,
+   "entry": 1.5,
+   "lang": "jei.silentcrossroads.difficulty.dim.pastel"
+  },
+  "twilight": {
+   "danger": 0.0,
+   "entry": 1.0,
+   "lang": "jei.silentcrossroads.difficulty.dim.twilight"
+  },
+  "undergarden": {
+   "danger": 0.25,
+   "entry": 0.75,
+   "lang": "jei.silentcrossroads.difficulty.dim.undergarden"
+  }
+ },
+ "fishing": 2.5,
+ "level_hints": {
+  "0": 1.0,
+  "1": 1.0,
+  "2": 1.5,
+  "3": 2.5,
+  "4": 3.5,
+  "5": 4.5
+ },
+ "mob": 2.0,
+ "ore": {
+  "common": 1.0,
+  "rare": 2.0,
+  "uncommon": 1.5
+ },
+ "step": 0.25,
+ "steps_max": 1.0,
+ "tiers": {
+  "diamond": 2.5,
+  "gold": 1.0,
+  "iron": 1.5,
+  "netherite": 3.5,
+  "stone": 1.0,
+  "wood": 1.0
+ },
+ "time": 0.25
+}

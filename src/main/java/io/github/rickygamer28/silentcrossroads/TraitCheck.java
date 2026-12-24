@@ -54,6 +54,13 @@ import java.util.Set;
  *   <li>Meat Grinder (Pink Slime): over many kills it adds drops, and never copies an item the mob was holding</li>
  *   <li>kill effects (Chronal, Artron Crystal): a kill gives Haste, at level II at most</li>
  *   <li>Wisdom (Warden Tendril binding): picking up experience gives more</li>
+ *   <li>the conditional effects: Sherwood (more damage while sneaking), Bulwark (an armor piece takes less from a hit),
+ *   Kinetic (Haste while sprinting, not while walking), Skyleaf (mends under the open sky), Netherveil (mobs nearby
+ *   glow in the dark), Ichorglass (life steal) and Collapsar (Gravity Well pulls the mobs near the target, but not a
+ *   villager); these use alloys, so they run with the full test pack and are skipped with fewer mods</li>
+ *   <li>performance: how long hits with trait-heavy swords take in a crowd of 40 mobs and how long their inventory
+ *   ticks take, logged, with a generous limit (against a plain sword's hit, which in a big pack is mostly other mods'
+ *   handlers) that only a runaway trait would pass</li>
  * </ul>
  * Each case is skipped, not failed, when its material didn't load. Anything wrong is logged as an error, which fails
  * the CI run.
@@ -61,6 +68,7 @@ import java.util.Set;
 public final class TraitCheck {
     private static final ResourceLocation SWORD = ResourceLocation.fromNamespaceAndPath("silentgear", "sword");
     private static final ResourceLocation ARROW = ResourceLocation.fromNamespaceAndPath("silentgear", "arrow");
+    private static final ResourceLocation CHESTPLATE = ResourceLocation.fromNamespaceAndPath("silentgear", "chestplate");
     private static final int KILLS = 120;
 
     /** Damage the watched mob is about to take, read after every other handler. */
@@ -93,6 +101,14 @@ public final class TraitCheck {
         cases.put("Meat Grinder", () -> meatGrinder(level, player, at, problems));
         cases.put("kill effects", () -> killEffects(level, player, at, problems));
         cases.put("Wisdom", () -> wisdom(player, problems));
+        cases.put("conditional damage", () -> conditionalDamage(level, player, at, problems));
+        cases.put("damage reduction", () -> damageReduction(level, at, problems));
+        cases.put("wielder effect", () -> wielderEffect(level, player, problems));
+        cases.put("repair", () -> repair(level, player, problems));
+        cases.put("reveal", () -> reveal(level, player, at, problems));
+        cases.put("life steal", () -> lifeSteal(level, player, at, problems));
+        cases.put("Gravity Well", () -> gravityWell(level, player, at, problems));
+        cases.put("performance", () -> performance(level, player, at, problems));
         for (Map.Entry<String, Case> c : cases.entrySet()) {
             try {
                 String skip = c.getValue().run();
@@ -105,6 +121,9 @@ public final class TraitCheck {
                 counting = false;
                 player.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY);
                 player.removeAllEffects();
+                player.setShiftKeyDown(false);
+                player.setSprinting(false);
+                player.moveTo(at.getX() + 0.5, at.getY(), at.getZ() - 3.5, 0f, 0f);
             }
         }
         if (problems.isEmpty()) {
@@ -268,7 +287,273 @@ public final class TraitCheck {
         return null;
     }
 
+    /** Sherwood (Sherwood Steel): more damage while sneaking than standing. */
+    private static String conditionalDamage(ServerLevel level, Player player, BlockPos at, List<String> problems) {
+        ItemStack sword = build(SWORD, Map.of("main", "sherwood_steel"), problems);
+        if (sword.isEmpty()) return "no Sherwood Steel sword";
+        Mob target = mob(level, EntityType.HUSK, at, 0);
+        if (target == null) return "couldn't make a husk";
+        try {
+            player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+            float standing = hit(level, player, target, 4f);
+            player.setShiftKeyDown(true);
+            float sneaking = hit(level, player, target, 4f);
+            if (!(sneaking > standing + 0.01f)) problems.add("Sherwood dealt " + sneaking + " sneaking, " + standing + " standing");
+            else SilentCrossroads.LOGGER.info("[trait check] Sherwood: {} sneaking against {} standing", sneaking, standing);
+        } finally {
+            target.discard();
+        }
+        return null;
+    }
+
+    /** Bulwark (Bulwark Steel chestplate): a husk wearing it takes less from the same hit than one without. */
+    private static String damageReduction(ServerLevel level, BlockPos at, List<String> problems) {
+        ItemStack chest = build(CHESTPLATE, Map.of("main", "bulwark_steel"), problems);
+        if (chest.isEmpty()) return "no Bulwark Steel chestplate";
+        Mob bare = mob(level, EntityType.HUSK, at, 0);
+        Mob armored = mob(level, EntityType.HUSK, at, 3);
+        Mob attacker = mob(level, EntityType.ZOMBIE, at, -3);
+        if (bare == null || armored == null || attacker == null) return "couldn't make the test mobs";
+        try {
+            armored.setItemSlot(EquipmentSlot.CHEST, chest);
+            float without = mobHit(level, attacker, bare);
+            float with = mobHit(level, attacker, armored);
+            if (!(with < without - 0.01f)) problems.add("Bulwark let " + with + " through, against " + without + " without it");
+            else SilentCrossroads.LOGGER.info("[trait check] Bulwark: {} against {} without it", with, without);
+        } finally {
+            bare.discard();
+            armored.discard();
+            attacker.discard();
+        }
+        return null;
+    }
+
+    /** Kinetic (Quartzsteel): Haste while sprinting with it in hand, none while walking. */
+    private static String wielderEffect(ServerLevel level, Player player, List<String> problems) {
+        ItemStack sword = build(SWORD, Map.of("main", "quartzsteel"), problems);
+        if (sword.isEmpty()) return "no Quartzsteel sword";
+        player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+        tick(level, player, sword, 6600);
+        boolean walking = player.hasEffect(MobEffects.DIG_SPEED);
+        player.setSprinting(true);
+        tick(level, player, sword, 6600);
+        boolean sprinting = player.hasEffect(MobEffects.DIG_SPEED);
+        if (walking) problems.add("Kinetic gave Haste without sprinting");
+        if (!sprinting) problems.add("Kinetic gave no Haste while sprinting");
+        return null;
+    }
+
+    /** Skyleaf (Skyleaf Steel): a worn sword mends under the open sky. */
+    private static String repair(ServerLevel level, Player player, List<String> problems) {
+        ItemStack sword = build(SWORD, Map.of("main", "skyleaf_steel"), problems);
+        if (sword.isEmpty()) return "no Skyleaf Steel sword";
+        player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+        sword.setDamageValue(50);
+        if (!level.canSeeSky(player.blockPosition().above())) return "the test spot can't see the sky";
+        tick(level, player, sword, 6600);
+        if (sword.getDamageValue() >= 50) problems.add("Skyleaf didn't mend a sword under the open sky");
+        return null;
+    }
+
+    /** Netherveil (Netherveil Steel): in the dark, mobs nearby glow; in daylight on the surface, the trait waits. */
+    private static String reveal(ServerLevel level, Player player, BlockPos at, List<String> problems) {
+        ItemStack sword = build(SWORD, Map.of("main", "netherveil_steel"), problems);
+        if (sword.isEmpty()) return "no Netherveil Steel sword";
+        // inside the ground under the test spot: no sky light, no block light
+        BlockPos dark = new BlockPos(at.getX(), level.getMinBuildHeight() + 2, at.getZ());
+        if (level.getMaxLocalRawBrightness(dark) >= 7) return "no dark spot under the test spot";
+        Mob husk = mob(level, EntityType.HUSK, dark, 2);
+        if (husk == null) return "couldn't make a husk";
+        try {
+            husk.moveTo(dark.getX() + 2.5, dark.getY(), dark.getZ() + 0.5, 0f, 0f);
+            player.moveTo(dark.getX() + 0.5, dark.getY(), dark.getZ() + 0.5, 0f, 0f);
+            player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+            tick(level, player, sword, 6600);
+            if (!husk.hasEffect(MobEffects.GLOWING)) problems.add("Netherveil didn't make a husk next to the player glow in the dark");
+        } finally {
+            husk.discard();
+        }
+        return null;
+    }
+
+    /** Ichorglass (Ichorglass Matrix): a hit heals the attacker by a share of the damage. */
+    private static String lifeSteal(ServerLevel level, Player player, BlockPos at, List<String> problems) {
+        ItemStack sword = build(SWORD, Map.of("main", "ichorglass_matrix"), problems);
+        if (sword.isEmpty()) return "no Ichorglass Matrix sword";
+        Mob target = mob(level, EntityType.HUSK, at, 0);
+        if (target == null) return "couldn't make a husk";
+        try {
+            player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+            player.setHealth(4f);
+            hit(level, player, target, 20f);
+            if (!(player.getHealth() > 4f)) problems.add("Ichorglass healed nothing from a 20 damage hit");
+        } finally {
+            target.discard();
+            player.setHealth(player.getMaxHealth());
+        }
+        return null;
+    }
+
+    /** Collapsar (Collapsar Steel): a hit pulls the mobs near the target, but not a villager standing as close. */
+    private static String gravityWell(ServerLevel level, Player player, BlockPos at, List<String> problems) {
+        ItemStack sword = build(SWORD, Map.of("main", "collapsar_steel"), problems);
+        if (sword.isEmpty()) return "no Collapsar Steel sword";
+        Mob target = mob(level, EntityType.HUSK, at, 0);
+        Mob near = mob(level, EntityType.HUSK, at, 1.5);
+        Mob villager = mob(level, EntityType.VILLAGER, at, -1.5);
+        if (target == null || near == null || villager == null) return "couldn't make the test mobs";
+        try {
+            near.setDeltaMovement(net.minecraft.world.phys.Vec3.ZERO);
+            villager.setDeltaMovement(net.minecraft.world.phys.Vec3.ZERO);
+            player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+            hit(level, player, target, 1f);
+            if (near.getDeltaMovement().lengthSqr() < 1e-6) problems.add("Gravity Well didn't pull the husk next to the target");
+            if (villager.getDeltaMovement().lengthSqr() > 1e-6) problems.add("Gravity Well pulled a villager next to the target");
+        } finally {
+            target.discard();
+            near.discard();
+            villager.discard();
+        }
+        return null;
+    }
+
+    /**
+     * How much slower than a plain sword's hit a hit with trait-heavy gear may be, on average, in a crowd of mobs: a
+     * fixed allowance, plus up to HIT_TIMES plain hits, since an area effect really does hurt several mobs at once
+     * and each of those costs a whole hit (in a big pack, mostly other mods' damage handlers). Generous: the CI runner
+     * is slow and noisy, and only a runaway trait should fail.
+     */
+    private static final double MAX_HIT_MICROS = 2000;
+    private static final double HIT_TIMES = 8;
+    /** Slowest one inventory tick of a trait-heavy item may be, on average. */
+    private static final double MAX_TICK_MICROS = 200;
+    private static final int CROWD = 40;
+    private static final int HITS = 400;
+    private static final int TICKS = 4000;
+
+    /**
+     * How long the trait code takes: hits with trait-heavy swords (area effects, Gravity Well, conditional damage,
+     * life steal) on one mob of a crowd of 40, against a plain iron sword, and inventory ticks of those swords and of
+     * a Bulwark Steel chestplate (the timers of wielder effects, reveal and repair). Logs the times, and fails only
+     * when one is far beyond what a server can carry.
+     */
+    private static String performance(ServerLevel level, Player player, BlockPos at, List<String> problems) {
+        ItemStack plain = build(SWORD, Map.of("main", "silentgear:iron"), problems);
+        Map<String, ItemStack> heavy = new LinkedHashMap<>();
+        heavy.put("Chrome + Lumisene", build(SWORD, Map.of("main", "chrome", "coating", "lumisene"), problems));
+        heavy.put("Collapsar Steel", build(SWORD, Map.of("main", "collapsar_steel"), problems));
+        heavy.put("Sherwood Steel", build(SWORD, Map.of("main", "sherwood_steel"), problems));
+        heavy.put("Ichorglass Matrix", build(SWORD, Map.of("main", "ichorglass_matrix"), problems));
+        heavy.put("Quartzsteel", build(SWORD, Map.of("main", "quartzsteel"), problems));
+        heavy.put("Netherveil Steel", build(SWORD, Map.of("main", "netherveil_steel"), problems));
+        heavy.put("Bulwark Steel chestplate", build(CHESTPLATE, Map.of("main", "bulwark_steel"), problems));
+        if (plain.isEmpty() || heavy.values().stream().anyMatch(ItemStack::isEmpty)) return "not every test alloy loaded";
+        List<Mob> crowd = new ArrayList<>();
+        try {
+            for (int i = 0; i < CROWD; i++) {
+                Mob m = mob(level, EntityType.HUSK, at, 0);
+                if (m == null) return "couldn't make the crowd";
+                m.moveTo(at.getX() + 0.5 + (i % 8) * 0.7 - 2.5, at.getY(), at.getZ() + 0.5 + (i / 8) * 0.7 - 1.5, 0f, 0f);
+                crowd.add(m);
+            }
+            crowd.get(0).igniteForSeconds(100f);  // so Kindling has something to spread
+            // warm everything up first (the first gear timed would otherwise pay for loading classes), and time the
+            // plain sword before and after the rest, keeping the faster
+            for (ItemStack gear : heavy.values()) hits(level, player, gear, crowd);
+            double base = hits(level, player, plain, crowd);
+            List<String> report = new ArrayList<>();
+            report.add(String.format(java.util.Locale.ROOT, "plain iron sword %.1f us a hit", base));
+            Map<String, Double> times = new LinkedHashMap<>();
+            for (Map.Entry<String, ItemStack> e : heavy.entrySet()) {
+                if (e.getValue().getItem() instanceof net.silentchaos512.gear.item.gear.GearArmorItem) continue;
+                times.put(e.getKey(), hits(level, player, e.getValue(), crowd));
+            }
+            base = Math.min(base, hits(level, player, plain, crowd));
+            report.set(0, String.format(java.util.Locale.ROOT, "plain iron sword %.1f us a hit", base));
+            double limit = MAX_HIT_MICROS + HIT_TIMES * base;
+            for (Map.Entry<String, Double> e : times.entrySet()) {
+                report.add(String.format(java.util.Locale.ROOT, "%s %.1f", e.getKey(), e.getValue()));
+                if (e.getValue() > limit) problems.add(String.format(java.util.Locale.ROOT,
+                        "a hit with a %s sword took %.0f us on average (limit %.0f)", e.getKey(), e.getValue(), limit));
+            }
+            SilentCrossroads.LOGGER.info("[trait check] performance, hits in a crowd of {}: {}", CROWD, String.join(", ", report));
+            report.clear();
+            BlockPos dark = new BlockPos(at.getX(), level.getMinBuildHeight() + 2, at.getZ());
+            for (Map.Entry<String, ItemStack> e : heavy.entrySet()) {
+                ItemStack gear = e.getValue();
+                boolean armor = gear.getItem() instanceof net.silentchaos512.gear.item.gear.GearArmorItem;
+                if (armor) player.setItemSlot(EquipmentSlot.CHEST, gear);
+                else player.setItemInHand(InteractionHand.MAIN_HAND, gear);
+                player.setSprinting(true);
+                // under the crowd's spot in the dark for Netherveil's reveal, which then finds the whole crowd
+                if (e.getKey().startsWith("Netherveil")) player.moveTo(dark.getX() + 0.5, dark.getY(), dark.getZ() + 0.5, 0f, 0f);
+                gear.setDamageValue(Math.min(gear.getMaxDamage() - 1, 100));
+                for (int i = 0; i < 200; i++) tick(level, player, gear, i);  // warm up
+                long start = System.nanoTime();
+                for (int i = 0; i < TICKS; i++) tick(level, player, gear, 200 + i);
+                double t = (System.nanoTime() - start) / 1000.0 / TICKS;
+                report.add(String.format(java.util.Locale.ROOT, "%s %.2f", e.getKey(), t));
+                if (t > MAX_TICK_MICROS) problems.add(String.format(java.util.Locale.ROOT,
+                        "an inventory tick of a %s took %.0f us on average (limit %.0f)", e.getKey(), t, MAX_TICK_MICROS));
+                if (armor) player.setItemSlot(EquipmentSlot.CHEST, ItemStack.EMPTY);
+                player.setSprinting(false);
+                player.removeAllEffects();
+                player.moveTo(at.getX() + 0.5, at.getY(), at.getZ() - 3.5, 0f, 0f);
+            }
+            SilentCrossroads.LOGGER.info("[trait check] performance, us per inventory tick: {}", String.join(", ", report));
+        } finally {
+            for (Mob m : crowd) m.discard();
+        }
+        return null;
+    }
+
+    /** Average microseconds of one hit with this gear on mobs of the crowd (after a warm-up). */
+    private static double hits(ServerLevel level, Player player, ItemStack gear, List<Mob> crowd) {
+        player.setItemInHand(InteractionHand.MAIN_HAND, gear);
+        for (int i = 0; i < 50; i++) crowdHit(level, player, crowd.get(i % crowd.size()), crowd);
+        long start = System.nanoTime();
+        for (int i = 0; i < HITS; i++) crowdHit(level, player, crowd.get((i * 7) % crowd.size()), crowd);
+        return (System.nanoTime() - start) / 1000.0 / HITS;
+    }
+
+    private static void crowdHit(ServerLevel level, Player player, Mob target, List<Mob> crowd) {
+        target.invulnerableTime = 0;
+        target.hurt(level.damageSources().playerAttack(player), 2f);
+        for (Mob m : crowd) {
+            if (m.getHealth() < 100f) m.setHealth(m.getMaxHealth());
+            m.invulnerableTime = 0;
+        }
+    }
+
     // ------------------------------------------------------------------------------------------ helpers
+
+    /** A player melee hit on the target; returns the damage after the trait handlers (before armor). */
+    private static float hit(ServerLevel level, Player player, Mob target, float amount) {
+        target.invulnerableTime = 0;
+        watched = target;
+        seen = -1f;
+        target.hurt(level.damageSources().playerAttack(player), amount);
+        watched = null;
+        target.setHealth(target.getMaxHealth());
+        return seen;
+    }
+
+    /** A mob's melee hit of 10 on the target; returns the damage after the trait handlers (before armor). */
+    private static float mobHit(ServerLevel level, Mob attacker, Mob target) {
+        target.invulnerableTime = 0;
+        watched = target;
+        seen = -1f;
+        target.hurt(level.damageSources().mobAttack(attacker), 10f);
+        watched = null;
+        target.setHealth(target.getMaxHealth());
+        return seen;
+    }
+
+    /** One inventory tick of the held gear on a tick count that every trait timer divides (20, 40, 66, 100...). */
+    private static void tick(ServerLevel level, Player player, ItemStack gear, int tickCount) {
+        player.tickCount = tickCount;
+        gear.inventoryTick(level, player, player.getInventory().selected, true);
+    }
 
     /** A test mob at the spot (offset along x), with no AI and plenty of health, already in the world. */
     private static Mob mob(ServerLevel level, EntityType<? extends Mob> type, BlockPos at, double dx) {
