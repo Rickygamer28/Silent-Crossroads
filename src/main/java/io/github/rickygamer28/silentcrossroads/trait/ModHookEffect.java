@@ -173,6 +173,14 @@ public class ModHookEffect extends TraitEffect {
                     if (amount > 0) ModApis.Thaumaturge.addFlux(level, pos, amount);
                 }
             }
+            case NATURES_AURA -> {
+                // Nature's Aura: repairs by drawing aura from the area (one cost's worth per repair)
+                if (!gear.isDamaged() || player.tickCount % every(lvl) != 0) return;
+                int want = Math.max(1, Math.round(cost));
+                if (ModApis.NaturesAura.drainAura(level, player.blockPosition(), want) >= want) {
+                    repair(gear, Math.max(1, Math.round(value)));
+                }
+            }
             case EMC_REPAIR -> {
                 if (!gear.isDamaged() || player.tickCount % every(1) != 0) return;
                 if (ModApis.ProjectE.drainKleinStars(player, (long) cost * lvl) >= (long) cost * lvl) {
@@ -291,6 +299,13 @@ public class ModHookEffect extends TraitEffect {
             }
             case BONDED -> baseValue * (1f + BOND_STEP * bondSteps(gear, lvl) * damageBonus());
             case ZANITE -> baseValue * (1f + value * lvl * wornFraction(gear) * damageBonus());
+            case SKYJADE -> baseValue * (1f + value * lvl * (1f - wornFraction(gear)) * damageBonus());
+            case LIFE_TITHE -> {
+                // Neo Vitae: pay a little life for the hit, only while above half health
+                if (player.getHealth() - amount < player.getMaxHealth() / 2f || player.isCreative()) yield baseValue;
+                player.setHealth(player.getHealth() - amount);
+                yield baseValue * (1f + value * lvl * damageBonus());
+            }
             case DEEP_FREEZE -> {
                 target.setTicksFrozen(Math.max(target.getTicksFrozen(), target.getTicksRequiredToFreeze() + 40 * lvl));
                 yield baseValue;
@@ -597,7 +612,10 @@ public class ModHookEffect extends TraitEffect {
         // when low, Miner's Delight arrows mark, Supplementaries fire spreads, Thaumaturgic Wonders strips buffs
         // (TraitEvents, except STATIC_DISCHARGE, KINDLING and DISPEL here)
         WISDOM, KINDRED, HEAT_SINK, STATIC_DISCHARGE, MEAT_GRINDER, TAIL_DROP, ECHO_MARK, KINDLING, DISPEL,
-        ARROW_EFFECT, ARROW_DAMAGE;
+        ARROW_EFFECT, ARROW_DAMAGE,
+        // 0.38's new mods: Deep Aether skyjade (stronger the newer it is), Nature's Aura repair from aura, Neo Vitae
+        // health for damage
+        SKYJADE, NATURES_AURA, LIFE_TITHE;
 
         public static final Codec<Hook> CODEC = StringRepresentable.fromEnum(Hook::values);
 

@@ -59,6 +59,21 @@
   "magic_damage": 7.2,
   "ranged_damage": 5.1
  },
+ "allurite": {
+  "armor": 14.0,
+  "armor/boots": 2.0,
+  "armor/chestplate": 5.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 16.0,
+  "armor_toughness": 0.5,
+  "attack_damage": 2.0,
+  "durability": 338.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 6.0,
+  "magic_damage": 1.2,
+  "ranged_damage": 2.1
+ },
  "alpha_yeti_fur": {
   "armor": 20.0,
   "armor/boots": 3.0,
@@ -293,6 +308,21 @@
   "magic_armor": 17.0,
   "magic_damage": 8.5,
   "ranged_damage": 3.0
+ },
+ "aurora_shard": {
+  "armor": 14.0,
+  "armor/boots": 2.0,
+  "armor/chestplate": 5.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 17.0,
+  "armor_toughness": 0.5,
+  "attack_damage": 2.0,
+  "durability": 415.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 6.0,
+  "magic_damage": 1.2,
+  "ranged_damage": 2.1
  },
  "awakened_draconium": {
   "armor": 33.0,
@@ -1159,6 +1189,21 @@
   "magic_armor": 6.0,
   "magic_damage": 3.0,
   "ranged_damage": 2.4
+ },
+ "depth_ingot": {
+  "armor": 22.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 8.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 44.0,
+  "armor_toughness": 8.0,
+  "attack_damage": 6.0,
+  "durability": 2057.0,
+  "harvest_speed": 13.0,
+  "magic_armor": 9.0,
+  "magic_damage": 3.6,
+  "ranged_damage": 3.3
  },
  "diamatine_crystal": {
   "armor": 20.0,
@@ -2195,6 +2240,21 @@
   "magic_damage": 3.0,
   "ranged_damage": 3.0
  },
+ "hellforged": {
+  "armor": 20.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 32.0,
+  "armor_toughness": 4.5,
+  "attack_damage": 4.0,
+  "durability": 1331.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 8.0,
+  "magic_damage": 2.4,
+  "ranged_damage": 2.7
+ },
  "hellforged_steel": {
   "armor": 23.0,
   "armor/boots": 4.0,
@@ -2360,6 +2420,21 @@
   "magic_damage": 60.0,
   "ranged_damage": 31.5
  },
+ "infused_iron": {
+  "armor": 16.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 19.0,
+  "armor_toughness": 0.5,
+  "attack_damage": 2.0,
+  "durability": 562.0,
+  "harvest_speed": 7.5,
+  "magic_armor": 6.0,
+  "magic_damage": 1.2,
+  "ranged_damage": 2.1
+ },
  "insanium": {
   "armor": 37.0,
   "armor/boots": 7.0,
@@ -2479,6 +2554,21 @@
   "magic_armor": 16.0,
   "magic_damage": 17.4,
   "ranged_damage": 10.2
+ },
+ "lumiere": {
+  "armor": 14.0,
+  "armor/boots": 2.0,
+  "armor/chestplate": 5.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 16.0,
+  "armor_toughness": 0.5,
+  "attack_damage": 2.0,
+  "durability": 338.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 6.0,
+  "magic_damage": 1.2,
+  "ranged_damage": 2.1
  },
  "luminous_crystal": {
   "armor": 18.0,
@@ -2917,6 +3007,21 @@
   "armor_toughness": 0.5,
   "attack_damage": 2.0,
   "durability": 420.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 6.0,
+  "magic_damage": 1.2,
+  "ranged_damage": 2.1
+ },
+ "palladium": {
+  "armor": 15.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 5.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 19.0,
+  "armor_toughness": 0.5,
+  "attack_damage": 2.0,
+  "durability": 544.0,
   "harvest_speed": 8.5,
   "magic_armor": 6.0,
   "magic_damage": 1.2,
@@ -3697,6 +3802,21 @@
   "magic_damage": 2.0,
   "ranged_damage": 2.0
  },
+ "shimmersteel": {
+  "armor": 16.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 21.0,
+  "armor_toughness": 1.5,
+  "attack_damage": 3.0,
+  "durability": 638.0,
+  "harvest_speed": 10.0,
+  "magic_armor": 6.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
+ },
  "silverleaf": {
   "armor": 15.0,
   "armor/boots": 3.0,
@@ -3711,6 +3831,21 @@
   "magic_armor": 6.0,
   "magic_damage": 1.2,
   "ranged_damage": 2.1
+ },
+ "sky_ingot": {
+  "armor": 20.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 34.0,
+  "armor_toughness": 6.0,
+  "attack_damage": 3.5,
+  "durability": 1445.0,
+  "harvest_speed": 10.5,
+  "magic_armor": 8.0,
+  "magic_damage": 2.1,
+  "ranged_damage": 2.5
  },
  "skyborn_manasteel": {
   "armor": 15.0,
@@ -3756,6 +3891,21 @@
   "magic_armor": 6.0,
   "magic_damage": 2.0,
   "ranged_damage": 2.5
+ },
+ "skyjade": {
+  "armor": 15.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 5.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 18.0,
+  "armor_toughness": 0.5,
+  "attack_damage": 2.0,
+  "durability": 468.0,
+  "harvest_speed": 7.5,
+  "magic_armor": 6.0,
+  "magic_damage": 1.2,
+  "ranged_damage": 2.1
  },
  "skyleaf_steel": {
   "armor": 22.0,
@@ -4079,6 +4229,21 @@
   "magic_damage": 2.4,
   "ranged_damage": 2.7
  },
+ "stratus": {
+  "armor": 20.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 34.0,
+  "armor_toughness": 6.0,
+  "attack_damage": 3.5,
+  "durability": 1420.0,
+  "harvest_speed": 10.0,
+  "magic_armor": 8.0,
+  "magic_damage": 2.1,
+  "ranged_damage": 2.5
+ },
  "sunforged_pyrium": {
   "armor": 23.0,
   "armor/boots": 4.0,
@@ -4138,6 +4303,21 @@
   "magic_armor": 6.0,
   "magic_damage": 3.0,
   "ranged_damage": 2.1
+ },
+ "tainted_gold": {
+  "armor": 9.0,
+  "armor/boots": 1.0,
+  "armor/chestplate": 3.0,
+  "armor/helmet": 2.0,
+  "armor/leggings": 3.0,
+  "armor_durability": 13.0,
+  "armor_toughness": 0.0,
+  "attack_damage": 1.0,
+  "durability": 167.0,
+  "harvest_speed": 6.0,
+  "magic_armor": 4.0,
+  "magic_damage": 0.6,
+  "ranged_damage": 1.8
  },
  "templar_steel": {
   "armor": 20.0,

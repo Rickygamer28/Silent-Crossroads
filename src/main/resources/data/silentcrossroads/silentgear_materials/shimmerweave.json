@@ -1,0 +1,70 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "cloth",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/shimmerweave"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF19B3D9",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.shimmerweave"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:grip": {
+      "attack_speed": {
+        "operation": "ADD",
+        "value": 0.2
+      },
+      "harvest_speed": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.15
+      },
+      "repair_efficiency": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.1
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:chilled"
+        }
+      ]
+    },
+    "silentgear:lining": {
+      "magic_armor": {
+        "operation": "ADD",
+        "value": 1.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:frostproof"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flexible"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

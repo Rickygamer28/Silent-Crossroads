@@ -2,7 +2,7 @@
   "name": "Knight Quest",
   "icon": "knightquest:textures/item/lizzy_scale.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 167,
+  "sortnum": 170,
   "pages": [
     {
       "type": "patchouli:text",

@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "auroral"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/shimmersteel"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/shimmersteel"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1150,
+  "result": [
+    {
+      "amount": 810,
+      "id": "silentcrossroads:molten_shimmersteel"
+    }
+  ]
+}

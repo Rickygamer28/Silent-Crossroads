@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "naturesaura:tainted_gold",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "neovitae:frozen_marrow_shard",
+      "required": false
+    }
+  ]
+}

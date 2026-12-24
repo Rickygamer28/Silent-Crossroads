@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "galosphere:pink_salt_shard",
+      "required": false
+    }
+  ]
+}

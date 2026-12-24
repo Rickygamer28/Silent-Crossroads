@@ -846,6 +846,12 @@ SG = {"magmatic": "silentgear:magmatic", "fiery": "silentgear:fiery"}
 ASSIGN = {}
 
 
+# 0.38: the thirteen new mods' traits (tools/compat_038.py)
+import compat_038 as _c38  # noqa: E402
+
+_c38.define_traits(trait, hook, reveal, crepair, ceffect, TOOL)
+
+
 def give(trait_id, level, *materials, part=None, fixed=False):
     """Gives the trait to the materials. The level comes from the material's stage (trait_sets.py) unless fixed is
     True, as for Essence Harvest, which climbs one level per Mystical Agriculture tier."""
@@ -1048,6 +1054,8 @@ give("echo_mark", 1, "bat_wing", part="fletching")
 give("kindling", 1, "lumisene", part="coating")
 give("kindling", 1, "supplementaries_flax", part="binding")
 give("dispel", 1, "disjunction_cloth", part="grip")
+
+_c38.gives(give)
 
 # ---- step 5: materials that only had Silent Gear's generic traits get one of ours, and identical sets are split
 # fletchings (they had no traits at all, or only Light)

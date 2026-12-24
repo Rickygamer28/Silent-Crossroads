@@ -1,0 +1,19 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.aura_bloom.desc"
+  },
+  "effects": [
+    {
+      "cost": 500,
+      "hook": "natures_aura",
+      "interval_seconds": 6,
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 2
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.aura_bloom"
+  }
+}

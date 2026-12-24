@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "neovitae:prismatic_spiritus_gem",
+      "required": false
+    }
+  ]
+}

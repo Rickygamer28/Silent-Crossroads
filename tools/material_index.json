@@ -47,6 +47,10 @@
   "item": "allthemodium:allthemodium_ingot",
   "mod": "allthemodium"
  },
+ "allurite": {
+  "item": "galosphere:allurite_shard",
+  "mod": "galosphere"
+ },
  "alpha_yeti_fur": {
   "item": "twilightforest:alpha_yeti_fur",
   "mod": "twilightforest"
@@ -70,6 +74,10 @@
  "ancient_metal": {
   "item": "cataclysm:ancient_metal_ingot",
   "mod": "cataclysm"
+ },
+ "ancient_rod": {
+  "item": "naturesaura:ancient_stick",
+  "mod": "naturesaura"
  },
  "andesite_alloy": {
   "item": "create:andesite_alloy",
@@ -158,6 +166,10 @@
  "atomic_alloy": {
   "item": "mekanism:alloy_atomic",
   "mod": "mekanism"
+ },
+ "aurora_shard": {
+  "item": "auroral:aurora_shard",
+  "mod": "auroral"
  },
  "awakened_draconium": {
   "item": "draconicevolution:awakened_draconium_ingot",
@@ -251,6 +263,10 @@
   "item": "malum:blazing_quartz",
   "mod": "malum"
  },
+ "blight_marrow": {
+  "item": "neovitae:blight_marrow",
+  "mod": "neovitae"
+ },
  "blood_crystal_shard": {
   "item": "antarchy:blood_crystal_shard",
   "mod": "antarchy"
@@ -294,6 +310,10 @@
  "bottled_cloud": {
   "item": "quark:bottled_cloud",
   "mod": "quark"
+ },
+ "brilliant_fiber": {
+  "item": "naturesaura:gold_fiber",
+  "mod": "naturesaura"
  },
  "brutalfly_wing": {
   "item": "antarchy:brutalfly_wing",
@@ -382,6 +402,10 @@
  "cinder_essence": {
   "item": "irons_spellbooks:cinder_essence",
   "mod": "irons_spellbooks"
+ },
+ "cinder_heart": {
+  "item": "neovitae:cinder_heart_fragment",
+  "mod": "neovitae"
  },
  "cinnabar": {
   "item": "alltheores:cinnabar",
@@ -562,6 +586,10 @@
  "deorum": {
   "item": "forbidden_arcanus:deorum_ingot",
   "mod": "forbidden_arcanus"
+ },
+ "depth_ingot": {
+  "item": "naturesaura:depth_ingot",
+  "mod": "naturesaura"
  },
  "diamatine_crystal": {
   "item": "actuallyadditions:diamatine_crystal",
@@ -991,6 +1019,10 @@
   "item": "irons_spellbooks:frozen_bone",
   "mod": "irons_spellbooks"
  },
+ "frozen_marrow": {
+  "item": "neovitae:frozen_marrow_shard",
+  "mod": "neovitae"
+ },
  "furious_pearl": {
   "item": "thaumictwilight:furious_pearl",
   "mod": "thaumictwilight"
@@ -1063,6 +1095,10 @@
   "item": "aquaculture:gold_hook",
   "mod": "aquaculture"
  },
+ "gold_leaf": {
+  "item": "naturesaura:gold_leaf",
+  "mod": "naturesaura"
+ },
  "golden_line": {
   "item": "tide:golden_line",
   "mod": "tide"
@@ -1074,6 +1110,10 @@
  "goo": {
   "item": "undergarden:goo_ball",
   "mod": "undergarden"
+ },
+ "gore_clotted_fang": {
+  "item": "neovitae:gore_clotted_fang",
+  "mod": "neovitae"
  },
  "gravitite": {
   "item": "aether:enchanted_gravitite",
@@ -1118,6 +1158,10 @@
  "heavy_hook": {
   "item": "aquaculture:heavy_hook",
   "mod": "aquaculture"
+ },
+ "hellforged": {
+  "item": "neovitae:ingot_hellforged",
+  "mod": "neovitae"
  },
  "hemolymph_sac": {
   "item": "alexsmobs:hemolymph_sac",
@@ -1259,6 +1303,10 @@
   "item": "mekanism:alloy_infused",
   "mod": "mekanism"
  },
+ "infused_iron": {
+  "item": "naturesaura:infused_iron",
+  "mod": "naturesaura"
+ },
  "insanium": {
   "item": "mysticalagradditions:insanium_ingot",
   "mod": "mysticalagradditions"
@@ -1374,6 +1422,10 @@
  "lucid_pearl": {
   "item": "antarchy:lucid_pearl",
   "mod": "antarchy"
+ },
+ "lumiere": {
+  "item": "galosphere:lumiere_shard",
+  "mod": "galosphere"
  },
  "luminous_crystal": {
   "item": "apotheosis:luminous_crystal_shard",
@@ -1607,6 +1659,10 @@
   "item": "actuallyadditions:palis_crystal",
   "mod": "actuallyadditions"
  },
+ "palladium": {
+  "item": "galosphere:palladium_ingot",
+  "mod": "galosphere"
+ },
  "paltaeria": {
   "item": "pastel:paltaeria_gem",
   "mod": "pastel"
@@ -1618,6 +1674,10 @@
  "perfect_buddysteel": {
   "item": "buddycards:perfect_buddysteel_ingot",
   "mod": "buddycards"
+ },
+ "permafrost_core": {
+  "item": "neovitae:permafrost_core",
+  "mod": "neovitae"
  },
  "permafrost_shard": {
   "item": "irons_spellbooks:permafrost_shard",
@@ -1654,6 +1714,10 @@
  "pink_matter": {
   "item": "projectexpansion:pink_matter",
   "mod": "projectexpansion"
+ },
+ "pink_salt": {
+  "item": "galosphere:pink_salt_shard",
+  "mod": "galosphere"
  },
  "pink_slime": {
   "item": "industrialforegoing:pink_slime_ingot",
@@ -1694,6 +1758,10 @@
  "prismarine_rod": {
   "item": "upgrade_aquatic:prismarine_rod",
   "mod": "upgrade_aquatic"
+ },
+ "prismatic_spiritus": {
+  "item": "neovitae:prismatic_spiritus_gem",
+  "mod": "neovitae"
  },
  "prometheum": {
   "item": "oritech:prometheum_ingot",
@@ -1835,6 +1903,10 @@
   "item": "actuallyadditions:restonia_crystal",
   "mod": "actuallyadditions"
  },
+ "revenant_plate": {
+  "item": "neovitae:revenant_plate",
+  "mod": "neovitae"
+ },
  "rifting": {
   "item": "thaumaturgetechcompats:rifting_ingot",
   "mod": "thaumaturgetechcompats"
@@ -1907,6 +1979,10 @@
   "item": "hexerei:selenite_shard",
   "mod": "hexerei"
  },
+ "sentient_plate": {
+  "item": "neovitae:sentient_plate",
+  "mod": "neovitae"
+ },
  "serpent_tooth": {
   "item": "alexsmobs:bone_serpent_tooth",
   "mod": "alexsmobs"
@@ -1927,9 +2003,17 @@
   "item": "alexsmobs:shed_snake_skin",
   "mod": "alexsmobs"
  },
+ "shimmersteel": {
+  "item": "auroral:shimmersteel_ingot",
+  "mod": "auroral"
+ },
  "shimmerstone_gem": {
   "item": "pastel:shimmerstone_gem",
   "mod": "pastel"
+ },
+ "shimmerweave": {
+  "item": "auroral:shimmerweave_fabric",
+  "mod": "auroral"
  },
  "shiny_scale": {
   "item": "iceandfire:shiny_scales",
@@ -1950,6 +2034,14 @@
  "skrill_scale": {
   "item": "bookofdragons:skrill_scales",
   "mod": "bookofdragons"
+ },
+ "sky_ingot": {
+  "item": "naturesaura:sky_ingot",
+  "mod": "naturesaura"
+ },
+ "skyjade": {
+  "item": "deep_aether:skyjade",
+  "mod": "deep_aether"
  },
  "smokey_quartz": {
   "item": "thaumaturge_tinkerer:black_quartz",
@@ -2063,6 +2155,10 @@
   "item": "pastel:stratine_gem",
   "mod": "pastel"
  },
+ "stratus": {
+  "item": "deep_aether:stratus_ingot",
+  "mod": "deep_aether"
+ },
  "straw": {
   "item": "farmersdelight:straw",
   "mod": "farmersdelight"
@@ -2086,6 +2182,10 @@
  "taint_fibre": {
   "item": "thaumaturge:taint_fibre",
   "mod": "thaumaturge"
+ },
+ "tainted_gold": {
+  "item": "naturesaura:tainted_gold",
+  "mod": "naturesaura"
  },
  "tanned_leather": {
   "item": "twilightforest:tanned_leather",

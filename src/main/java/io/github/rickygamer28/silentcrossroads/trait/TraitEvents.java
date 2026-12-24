@@ -139,7 +139,7 @@ public final class TraitEvents {
         return millibuckets - remaining;
     }
 
-    // ------------------------------------------------------------------ Zanite Edge: faster the more worn
+    // ------------------------------------------------------------------ Zanite Edge: faster the more worn (Skyjade Edge: the newer)
 
     @SubscribeEvent
     public static void onBreakSpeed(net.neoforged.neoforge.event.entity.player.PlayerEvent.BreakSpeed event) {
@@ -147,6 +147,10 @@ public final class TraitEvents {
         float bonus = TraitScan.total(TraitScan.find(tool, Hook.ZANITE));
         if (bonus > 0) {
             event.setNewSpeed(event.getNewSpeed() * (1f + bonus * ModHookEffect.wornFraction(tool)));
+        }
+        float fresh = TraitScan.total(TraitScan.find(tool, Hook.SKYJADE));
+        if (fresh > 0) {
+            event.setNewSpeed(event.getNewSpeed() * (1f + fresh * (1f - ModHookEffect.wornFraction(tool))));
         }
     }
 

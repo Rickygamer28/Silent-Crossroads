@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "galosphere:palladium_block",
+      "required": false
+    }
+  ]
+}

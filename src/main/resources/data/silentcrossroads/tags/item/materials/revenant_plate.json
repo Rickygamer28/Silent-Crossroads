@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "neovitae:revenant_plate",
+      "required": false
+    }
+  ]
+}

@@ -371,6 +371,8 @@ public final class BonusData {
                     List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:night_vision", 0, ""), new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:luck", 1, "")))),
             Map.entry("charged_void_metal", new SetBonus(List.of(new Half("void", 4)),
                     List.of(new Bonus(Bonus.Kind.ATTACKER_EFFECT, 0.0f, 1.0f, 3, "minecraft:wither", 1, "")))),
+            Map.entry("hellforged", new SetBonus(List.of(new Half("blood", 2)),
+                    List.of(new Bonus(Bonus.Kind.LIFESTEAL, 0.06f, 0.0f, 0, "", 0, "")))),
             Map.entry("crimson_gem", new SetBonus(List.of(new Half("blood", 2)),
                     List.of(new Bonus(Bonus.Kind.LIFESTEAL, 0.06f, 0.0f, 0, "", 0, "")))),
             Map.entry("bismuth_crystal", new SetBonus(List.of(new Half("chaos", 2)),

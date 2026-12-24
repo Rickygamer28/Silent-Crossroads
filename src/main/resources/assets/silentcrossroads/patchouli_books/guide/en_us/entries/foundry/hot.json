@@ -2,16 +2,16 @@
   "name": "Hot Metals",
   "icon": "productivemetalworks:textures/block/high_powered_heating_coil_side_off.png",
   "category": "silentcrossroads:foundry",
-  "sortnum": 207,
+  "sortnum": 212,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "These melt above 1500, out of reach of lava and powered coils: use soul lava or high-powered heating coils (3000). Only the ones your pack has can be made.$(br)$(li)$(hot)$(l)1600:$() Iesnium, Netherveil Steel, Supremium and Wraithbound Iesnium",
+      "text": "These melt above 1500, out of reach of lava and powered coils: use soul lava or high-powered heating coils (3000). Only the ones your pack has can be made.$(br)$(li)$(hot)$(l)1550:$() Ingot of the Depths",
       "title": "Hot Metals"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(hot)$(l)1800:$() Adaminite, Charged Void Metal, Cursium, Endbound Alloy, Enderite, Phantom Voidmetal, Umbral Eclipse and Voidcursed Metal"
+      "text": "$(li)$(hot)$(l)1600:$() Iesnium, Netherveil Steel, Supremium and Wraithbound Iesnium$(li)$(hot)$(l)1800:$() Adaminite, Charged Void Metal, Cursium, Endbound Alloy, Enderite, Phantom Voidmetal, Umbral Eclipse and Voidcursed Metal"
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "neovitae:cinder_heart_fragment",
+      "required": false
+    }
+  ]
+}

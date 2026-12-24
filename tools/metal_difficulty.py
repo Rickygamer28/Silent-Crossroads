@@ -388,6 +388,8 @@ MOD_ORDER = {
     "eidolon": [["pewter"], ["arcane_gold"], ["shadow_gem"]],
     "astralsorcery": [["starmetal"], ["rock_crystal"], ["celestial_crystal"]],
 }
+import compat_038 as _c38  # noqa: E402  (0.38: the thirteen new mods)
+MOD_ORDER.update(_c38.DIFF_MOD_ORDER)
 AFTER = {}
 for _steps in MOD_ORDER.values():
     for _i in range(1, len(_steps)):
@@ -927,6 +929,15 @@ TIME.update({
     "star_fragment": (0.25, 'shooting stars only at night'),
     "sun_crystal": (0.25, 'charging in sunlight'),
 })
+
+# 0.38: the thirteen new mods (tools/compat_038.py)
+for _table, _new in ((METALS, _c38.DIFF_METALS), (GEMS, _c38.DIFF_GEMS), (PARTS, _c38.DIFF_PARTS)):
+    assert not set(_table) & set(_new), set(_table) & set(_new)
+    _table.update(_new)
+DIM.update(_c38.DIM)
+DIM_DANGER.update(_c38.DIM_DANGER)
+TIME.update(_c38.TIME)
+DANGER.update(_c38.DANGER)
 
 
 def difficulty(mid, _seen=None):

@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "naturesaura"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/raw_depth_ingot"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/raw_depth_ingot"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1550,
+  "result": [
+    {
+      "amount": 1620,
+      "id": "silentcrossroads:molten_depth_ingot"
+    }
+  ]
+}

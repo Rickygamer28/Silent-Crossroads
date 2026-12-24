@@ -262,7 +262,8 @@ BAND = (1.5, 18.0)  # a quarter of the median to three times it
 # utility traits whose worth isn't in points (seeing, breathing, sneaking unseen, small repairs): no lower bound
 UTILITY = {"shade", "sky_walker", "mermaids_grace", "searing", "lava_strider", "tidecaller", "bioluminescent",
            "hibernate", "farsight", "echolocation", "echo_sense", "insulated", "frostproof", "verdant", "overgrown",
-           "moon_mend", "photosynthesis", "rooted", "kinetic", "stampede", "knockback"}
+           "moon_mend", "photosynthesis", "rooted", "kinetic", "stampede", "knockback",
+           "aurora_mend", "stratus_glide"}
 SKIP_PREFIX = ("set_",)
 SKIP = {"unbreakable", "soulbound"}
 
