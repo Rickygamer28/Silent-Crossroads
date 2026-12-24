@@ -59,7 +59,8 @@ import java.util.Set;
  *   glow in the dark), Ichorglass (life steal) and Collapsar (Gravity Well pulls the mobs near the target, but not a
  *   villager); these use alloys, so they run with the full test pack and are skipped with fewer mods</li>
  *   <li>performance: how long hits with trait-heavy swords take in a crowd of 40 mobs and how long their inventory
- *   ticks take, logged, with a generous limit that only a runaway trait would pass</li>
+ *   ticks take, logged, with a generous limit (against a plain sword's hit, which in a big pack is mostly other mods'
+ *   handlers) that only a runaway trait would pass</li>
  * </ul>
  * Each case is skipped, not failed, when its material didn't load. Anything wrong is logged as an error, which fails
  * the CI run.
@@ -416,8 +417,14 @@ public final class TraitCheck {
         return null;
     }
 
-    /** Slowest a hit with trait-heavy gear may be, on average, in a crowd of mobs (the CI runner is slow: generous). */
+    /**
+     * How much slower than a plain sword's hit a hit with trait-heavy gear may be, on average, in a crowd of mobs: a
+     * fixed allowance, plus up to HIT_TIMES plain hits, since an area effect really does hurt several mobs at once
+     * and each of those costs a whole hit (in a big pack, mostly other mods' damage handlers). Generous: the CI runner
+     * is slow and noisy, and only a runaway trait should fail.
+     */
     private static final double MAX_HIT_MICROS = 2000;
+    private static final double HIT_TIMES = 8;
     /** Slowest one inventory tick of a trait-heavy item may be, on average. */
     private static final double MAX_TICK_MICROS = 200;
     private static final int CROWD = 40;
@@ -450,15 +457,24 @@ public final class TraitCheck {
                 crowd.add(m);
             }
             crowd.get(0).igniteForSeconds(100f);  // so Kindling has something to spread
+            // warm everything up first (the first gear timed would otherwise pay for loading classes), and time the
+            // plain sword before and after the rest, keeping the faster
+            for (ItemStack gear : heavy.values()) hits(level, player, gear, crowd);
             double base = hits(level, player, plain, crowd);
             List<String> report = new ArrayList<>();
             report.add(String.format(java.util.Locale.ROOT, "plain iron sword %.1f us a hit", base));
+            Map<String, Double> times = new LinkedHashMap<>();
             for (Map.Entry<String, ItemStack> e : heavy.entrySet()) {
                 if (e.getValue().getItem() instanceof net.silentchaos512.gear.item.gear.GearArmorItem) continue;
-                double t = hits(level, player, e.getValue(), crowd);
-                report.add(String.format(java.util.Locale.ROOT, "%s %.1f", e.getKey(), t));
-                if (t > MAX_HIT_MICROS) problems.add(String.format(java.util.Locale.ROOT,
-                        "a hit with a %s sword took %.0f us on average (limit %.0f)", e.getKey(), t, MAX_HIT_MICROS));
+                times.put(e.getKey(), hits(level, player, e.getValue(), crowd));
+            }
+            base = Math.min(base, hits(level, player, plain, crowd));
+            report.set(0, String.format(java.util.Locale.ROOT, "plain iron sword %.1f us a hit", base));
+            double limit = MAX_HIT_MICROS + HIT_TIMES * base;
+            for (Map.Entry<String, Double> e : times.entrySet()) {
+                report.add(String.format(java.util.Locale.ROOT, "%s %.1f", e.getKey(), e.getValue()));
+                if (e.getValue() > limit) problems.add(String.format(java.util.Locale.ROOT,
+                        "a hit with a %s sword took %.0f us on average (limit %.0f)", e.getKey(), e.getValue(), limit));
             }
             SilentCrossroads.LOGGER.info("[trait check] performance, hits in a crowd of {}: {}", CROWD, String.join(", ", report));
             report.clear();
