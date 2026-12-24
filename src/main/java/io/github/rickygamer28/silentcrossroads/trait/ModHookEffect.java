@@ -308,7 +308,7 @@ public class ModHookEffect extends TraitEffect {
                 // the same tick: the price is paid once and every mob it hits gets the bonus
                 CompoundTag data = player.getPersistentData();
                 long now = player.level().getGameTime();
-                if (data.getLong(TITHE_PAID) != now) {
+                if (!data.contains(TITHE_PAID) || data.getLong(TITHE_PAID) != now) {  // game time can be 0
                     if (player.getHealth() - amount < player.getMaxHealth() / 2f || player.isCreative()) yield baseValue;
                     player.setHealth(player.getHealth() - amount);
                     data.putLong(TITHE_PAID, now);
