@@ -385,7 +385,7 @@
  },
  {
   "id": "dream_metal",
-  "difficulty": 4.25,
+  "difficulty": 4.0,
   "half": "star",
   "level": 3
  },
@@ -537,6 +537,12 @@
   "id": "anglesite",
   "difficulty": 3.0,
   "half": "ender",
+  "level": 2
+ },
+ {
+  "id": "nebula_steel",
+  "difficulty": 3.25,
+  "half": "star",
   "level": 2
  }
 ]

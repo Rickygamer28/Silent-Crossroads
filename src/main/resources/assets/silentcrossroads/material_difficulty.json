@@ -1453,7 +1453,7 @@
  },
  "dream_metal": {
   "band": 4,
-  "d": 4.25,
+  "d": 4.0,
   "from": [
    "material.silentcrossroads.silverleaf"
   ],
@@ -1462,7 +1462,7 @@
  },
  "dreamstar_zeiton": {
   "band": 4,
-  "d": 4.625,
+  "d": 4.375,
   "parents": [
    "material.silentcrossroads.starmetal",
    "material.silentcrossroads.dream_metal",
@@ -2629,6 +2629,13 @@
   "dim": "nether",
   "src": "boss"
  },
+ "illusorite": {
+  "band": 1,
+  "d": 1.75,
+  "dim": "overworld",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
  "imbued_bones": {
   "band": 2,
   "d": 2.75,
@@ -3300,6 +3307,11 @@
   "d": 2.0,
   "dim": "overworld",
   "src": "mob"
+ },
+ "nebula_steel": {
+  "band": 3,
+  "d": 3.25,
+  "src": "machine"
  },
  "neptunium": {
   "band": 2,
@@ -4302,6 +4314,11 @@
   "dim": "overworld",
   "src": "mob"
  },
+ "sky_crystal": {
+  "band": 1,
+  "d": 1.25,
+  "src": "crafted"
+ },
  "sky_ingot": {
   "band": 2,
   "d": 2.25,
@@ -4568,6 +4585,11 @@
   "rarity": "uncommon",
   "src": "ore",
   "time": true
+ },
+ "star_gold": {
+  "band": 2,
+  "d": 2.75,
+  "src": "machine"
  },
  "starborn_vibranium": {
   "band": 4,

@@ -1315,6 +1315,10 @@
   "item": "cataclysm:ignitium_ingot",
   "mod": "cataclysm"
  },
+ "illusorite": {
+  "item": "shadered:illusorite",
+  "mod": "shadered"
+ },
  "imbued_bones": {
   "item": "eidolon_repraised:imbued_bones",
   "mod": "eidolon_repraised"
@@ -1650,6 +1654,10 @@
  "nautilus_shell": {
   "item": "minecraft:nautilus_shell",
   "mod": "minecraft"
+ },
+ "nebula_steel": {
+  "item": "skyblocks:nebula_steel_ingot",
+  "mod": "skyblocks"
  },
  "neptunium": {
   "item": "aquaculture:neptunium_ingot",
@@ -2139,6 +2147,10 @@
   "item": "bookofdragons:skrill_scales",
   "mod": "bookofdragons"
  },
+ "sky_crystal": {
+  "item": "skyblocks:sky_crystal",
+  "mod": "skyblocks"
+ },
  "sky_ingot": {
   "item": "naturesaura:sky_ingot",
   "mod": "naturesaura"
@@ -2242,6 +2254,10 @@
  "star_fragment": {
   "item": "pastel:star_fragment",
   "mod": "pastel"
+ },
+ "star_gold": {
+  "item": "skyblocks:star_gold_ingot",
+  "mod": "skyblocks"
  },
  "starmetal": {
   "item": "astralsorcery:starmetal_ingot",

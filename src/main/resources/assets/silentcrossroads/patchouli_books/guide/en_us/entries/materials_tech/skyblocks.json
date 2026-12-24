@@ -1,0 +1,34 @@
+{
+  "name": "Shadered+",
+  "icon": "minecraft:redstone",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 197,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Shadered+: Nebula Steel, Sky Crystal and Star Gold.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nebula_steel",
+      "title": "Nebula Steel",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2059 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Stellar III, Time Warp III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made in a machine.$(br)$(metal)$(l)Full set:$() Starlit II.",
+      "flag": "silentcrossroads_tag_c_ingots_nebula_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/sky_crystal",
+      "title": "Sky Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Sky Walker I, Lucky I (setting).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_sky_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/star_gold",
+      "title": "Star Gold",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1829 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Stellar II, Starlit II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made in a machine.",
+      "flag": "silentcrossroads_tag_c_ingots_star_gold"
+    }
+  ],
+  "flag": "mod:skyblocks"
+}

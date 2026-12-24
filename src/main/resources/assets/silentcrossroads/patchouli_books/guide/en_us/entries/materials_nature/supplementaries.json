@@ -2,7 +2,7 @@
   "name": "Supplementaries",
   "icon": "supplementaries:textures/item/ash.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 199,
+  "sortnum": 201,
   "pages": [
     {
       "type": "patchouli:text",

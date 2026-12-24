@@ -274,6 +274,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/star_gold",
+      "required": false
+    },
+    {
       "id": "#c:ingots/stratus",
       "required": false
     },

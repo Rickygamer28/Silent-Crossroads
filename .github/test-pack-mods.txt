@@ -12,11 +12,11 @@ ato-all-the-ores 405593 7825464
 botania-revived 1725641 10478168
 brandon-s-core 231382 7130990
 cloth-config-api-fabric-forge-neoforge 348521 10271212
-codechicken-lib-1-8 242818 8491811
+codechicken-lib-1-8 242818 10539768
 create 328085 7963363
 cucumber-library 272335 8035802
 curios-api 309927 9806453
-cyclops-core 232758 10471955
+cyclops-core 232758 10571540
 databank 1181408 9402867
 draconic-additions 314515 8771137
 draconic-evolution 223565 8797042
@@ -46,8 +46,8 @@ lithostitched 936015 9170709
 lodestone 616457 7264731
 malum 484064 7307339
 mekanism 268560 10477457
-modonomicon 538392 10412313
-moonlight-lib 499980 10270295
+modonomicon 538392 10570522
+moonlight-lib 499980 10546788
 mystical-agradditions 256247 10129656
 mystical-agriculture 246640 10120346
 observerlib 316833 8726128
@@ -61,8 +61,8 @@ powah-rearchitected 633483 8011715
 project-expansion 579177 10406916
 projecte 226410 6611984
 randomium-ore 523013 9198305
-re-avaritia-forge-fabric-neoforge 623969 10105989
-refined-storage 243076 8211701
+re-avaritia-forge-fabric-neoforge 623969 10551930
+refined-storage 243076 10555279
 smartbrainlib-forge-fabric-quilt 661293 7055149
 thaumaturge 1628024 9815157
 thaumaturge-tech-compats 1801758 10344885
@@ -75,7 +75,7 @@ the-undergarden 379849 9627936
 titanium 287342 9627555
 uranus 1010827 10400162
 valhelsia-core 416935 9616554
-void-inspire-thaumaturge-addon 1811959 10009570
+void-inspire-thaumaturge-addon 1811959 10559052
 wyrmroost 340333 8563366
 # 0.38: new mods (from the "silent foundry test" pack's minecraftinstance.json)
 galosphere 631098 8242886
@@ -98,3 +98,5 @@ apothic-attributes 898963 9006294
 apothic-enchanting 1063926 9095862
 apothic-spawners 986583 8469405
 placebo 283644 9153039
+shadered 1158056 8558468
+shadered-plus 1744084 10315220

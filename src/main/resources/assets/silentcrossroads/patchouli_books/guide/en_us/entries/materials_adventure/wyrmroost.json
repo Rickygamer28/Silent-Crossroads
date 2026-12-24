@@ -2,7 +2,7 @@
   "name": "Wyrmroost",
   "icon": "wyrmroost:textures/item/blue_geode.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 217,
+  "sortnum": 219,
   "pages": [
     {
       "type": "patchouli:text",

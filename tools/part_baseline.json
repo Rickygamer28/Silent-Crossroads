@@ -2246,6 +2246,17 @@
    "rarity": 19.0
   }
  },
+ "illusorite": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 155.0,
+   "harvest_speed": 1.5,
+   "rarity": 14.0
+  }
+ },
  "imperial_perfection": {
   "silentgear:coating": {
    "armor_durability": 0.3,
@@ -2717,6 +2728,17 @@
    "durability": 52.0,
    "harvest_speed": 1.3,
    "rarity": 10.0
+  }
+ },
+ "nebula_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 216.0,
+   "harvest_speed": 1.3,
+   "rarity": 15.0
   }
  },
  "neptunium": {
@@ -3929,6 +3951,17 @@
    "attack_damage": 0.8,
    "durability": 181.0,
    "harvest_speed": 1.3,
+   "rarity": 12.0
+  }
+ },
+ "star_gold": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 85.0,
+   "harvest_speed": 1.7,
    "rarity": 12.0
   }
  },

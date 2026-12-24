@@ -2,7 +2,7 @@
   "name": "Void Inspire",
   "icon": "voidinspire:textures/item/arcane_silver_ingot.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 216,
+  "sortnum": 218,
   "pages": [
     {
       "type": "patchouli:text",
@@ -57,7 +57,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dream",
       "title": "Dream Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 5448 durability.$(br)$(metal)$(l)Traits:$() Moonwalker IV, Lustrous IV, Kitty Vision I (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Silverleaf (takes time).$(br)$(metal)$(l)Full set:$() Starlit III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3985 durability.$(br)$(metal)$(l)Traits:$() Moonwalker IV, Lustrous IV, Kitty Vision I (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made from Silverleaf (takes time).$(br)$(metal)$(l)Full set:$() Starlit III.",
       "flag": "silentcrossroads_tag_c_ingots_dream"
     },
     {

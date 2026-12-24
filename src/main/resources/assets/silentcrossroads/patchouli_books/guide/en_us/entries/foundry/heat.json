@@ -2,7 +2,7 @@
   "name": "Heat and Fuel",
   "icon": "minecraft:lava_bucket",
   "category": "silentcrossroads:foundry",
-  "sortnum": 218,
+  "sortnum": 220,
   "pages": [
     {
       "type": "patchouli:text",

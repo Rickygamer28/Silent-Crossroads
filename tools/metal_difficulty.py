@@ -217,7 +217,8 @@ METALS = {
     "silverleaf": ('crafted', 1.5, 1, 0.75, 'thaumium infused with brass, rare earth and shimmerleaf'),
     "arcane_silver": ('crafted', 2.0, 1, 0.5, 'silverleaf infused with brass, thaumium and quicksilver'),
     "crimson_alloy": ('crafted', 2.5, 1, 0.5, 'a crimson shard (Crimson Cult) infused with rare earth and gold and cinnabar clusters'),
-    "dream_metal": ('crafted', 3.0, 2, 0.5, 'dream crystal (three dream shards, one per solved Dream Workshop puzzle; needs Warp research and 30 personal warp) and silverleaf plates'),
+    "dream_metal": ('crafted', 3.0, 2, 0.5, "a dream crystal (one per solved Dream Workshop dream, after Warp research; Void Inspire 1.0.6 dropped the three "
+                                             "dream shards) and silverleaf plates"),
     "charged_void_metal": ('crafted', 4.0, 1, 0.25, 'void metal infused with a primordial pearl and an Eldritch Guardian void shard'),
 }
 
@@ -354,7 +355,7 @@ FROM = {
 # Built-in waiting (3): time a material makes you wait on top of its steps.
 TIME = {
     "neutronium": (0.5, "the neutron collector makes one pile every few minutes"),
-    "dream_metal": (0.5, "one dream shard a night, three a crystal"),
+    "dream_metal": (0.25, "one dream crystal per solved dream, a night's sleep each"),
     "celestigem": (0.25, "goo spreads slowly"), "eclipse_alloy": (0.25, "goo spreads slowly"),
     "time_crystal": (0.25, "budding time crystal grows slowly"),
     "bismuth_crystal": (0.25, "bismuth clusters grow slowly"),

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "skyblocks:nebula_steel_ingot",
+      "required": false
+    }
+  ]
+}

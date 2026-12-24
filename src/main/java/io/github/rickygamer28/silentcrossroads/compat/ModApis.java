@@ -132,7 +132,11 @@ public final class ModApis {
     public static final class NaturesAura {
         private static final String CHUNK = "de.ellpeck.naturesaura.api.aura.chunk.IAuraChunk";
 
-        /** Takes up to amount aura from the richest spot within 15 blocks of pos; returns how much it took. */
+        /**
+         * Takes amount aura from the richest spot within 15 blocks of pos, only out of a surplus (Nature's Aura lets aura
+         * go below its normal level, which harms the area, so a spot without that much to spare gives nothing); returns
+         * how much it took.
+         */
         public static int drainAura(Level level, BlockPos pos, int amount) {
             if (!loaded("naturesaura") || amount <= 0) return 0;
             try {
@@ -140,7 +144,10 @@ public final class ModApis {
                         BlockPos.class).invoke(null, level, pos, 15, pos);
                 Object chunk = method(CHUNK, "getAuraChunk", Level.class, BlockPos.class).invoke(null, level, spot);
                 if (chunk == null) return 0;
-                return (int) method(CHUNK, "drainAura", BlockPos.class, int.class).invoke(chunk, spot, amount);
+                int spare = (int) method(CHUNK, "getDrainSpot", BlockPos.class).invoke(chunk, spot);
+                if (spare < amount) return 0;
+                return (int) method(CHUNK, "drainAura", BlockPos.class, int.class, boolean.class, boolean.class)
+                        .invoke(chunk, spot, amount, true, false);
             } catch (Throwable t) {
                 fail("Nature's Aura aura", t);
                 return 0;

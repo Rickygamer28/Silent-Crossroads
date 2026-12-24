@@ -7,12 +7,12 @@
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:dreamstar_zeiton_ingot",
-      "text": "Made from Starmetal, Dream Metal and Zeiton, plus Amethyst Shard in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 8731 durability, 22 attack, 21 speed, 40 armor."
+      "text": "Made from Starmetal, Dream Metal and Zeiton, plus Amethyst Shard in the crafting grid, or mixed in the Gear Forge.$(br2)Diamond tier: 8731 durability, 19.5 attack, 19.5 speed, 37 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",
       "material": "silentcrossroads:dreamstar_zeiton",
-      "text": "Dreamstar Zeiton gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 4.625 of 5 (endgame).$(br2)Melts at $(hot)$(l)1500$() in the Foundry."
+      "text": "Dreamstar Zeiton gear, shaded in its metals' colours. Hover over a piece to see its name.$(br2)$(l)Difficulty:$() 4.375 of 5 (endgame).$(br2)Melts at $(hot)$(l)1500$() in the Foundry."
     },
     {
       "type": "patchouli:text",
