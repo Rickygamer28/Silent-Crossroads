@@ -228,6 +228,10 @@
     {
       "id": "#silentcrossroads:materials/overcharged_crystal",
       "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/soulwoven_silk",
+      "required": false
     }
   ]
 }

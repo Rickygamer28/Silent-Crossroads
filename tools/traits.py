@@ -1597,31 +1597,20 @@ def difficulty_stage(d):
     return "E" if d <= 1.75 else "M" if d <= 2.75 else "L" if d <= 3.75 else "X"
 
 
-_ALLOY_DIFFICULTY = None
-
-
 def stage_of(mid, mat):
     """Which stage's trait levels a material gets (trait_sets.STAGE_LEVEL). Set by hand where trait_sets.STAGE says
-    for alloys; otherwise from how hard the material is to get (tools/metal_difficulty.py, tools/alloy_difficulty.json),
+    for alloys; otherwise from how hard the material is to get (tools/metal_difficulty.py, alloy_difficulty for alloys),
     so a boss drop with a low mining tier still gets strong traits. The older hand-set stages and the mining tier only
     where there is no score."""
-    global _ALLOY_DIFFICULTY
     import trait_sets
     import metal_difficulty as md
     from alloy_defs import BY_ID
     if mid in BY_ID:
         if mid in trait_sets.STAGE:  # set by hand (an alloy whose tier sits below one of its metals' stage)
             return trait_sets.STAGE[mid]
-        if _ALLOY_DIFFICULTY is None:
-            try:
-                _ALLOY_DIFFICULTY = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "alloy_difficulty.json")))
-            except OSError:
-                _ALLOY_DIFFICULTY = {}
-        d = _ALLOY_DIFFICULTY.get(mid)
-        d = d.get("difficulty") if isinstance(d, dict) else d
-        if d is None:
-            d = md.alloy_difficulty(BY_ID[mid])
-        return difficulty_stage(d)
+        # worked out here, not read from tools/alloy_difficulty.json: alloys.py writes that later in the build, so a
+        # change to a metal's score would only reach its alloys' traits on the second run
+        return difficulty_stage(md.alloy_difficulty(BY_ID[mid]))
     try:
         d = md.difficulty(mid)
     except Exception:

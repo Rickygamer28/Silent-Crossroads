@@ -29,7 +29,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 5.9
+        "value": 6.0
       },
       "attack_damage": {
         "operation": "MULTIPLY_TOTAL",
@@ -55,71 +55,71 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:hard"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:sturdy"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentcrossroads:energy_core"
         }
       ]
     },
     "silentgear:main": {
-      "armor": 22.0,
-      "armor/boots": 4.8,
-      "armor/chestplate": 7.7,
-      "armor/helmet": 3.8,
-      "armor/leggings": 5.7,
-      "armor_durability": 44.0,
-      "armor_toughness": 8.0,
-      "attack_damage": 5.5,
+      "armor": 23.0,
+      "armor/boots": 5.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 4.0,
+      "armor/leggings": 6.0,
+      "armor_durability": 51.0,
+      "armor_toughness": 9.0,
+      "attack_damage": 7.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2036.0,
+      "durability": 2486.0,
       "enchantment_value": 18.0,
-      "harvest_speed": 14.5,
+      "harvest_speed": 17.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",
         "name": "netherite"
       },
       "magic_armor": 9.0,
-      "magic_damage": 3.5,
+      "magic_damage": 4.2,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.1,
+      "ranged_damage": 3.6,
       "rarity": 85.0,
       "traits": [
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:hard"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentgear:sturdy"
         },
         {
           "conditions": [],
-          "level": 2,
+          "level": 3,
           "trait": "silentcrossroads:energy_core"
         }
       ]
@@ -127,12 +127,12 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.22
+        "value": 0.24
       },
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:magnetic"
         }
       ]
@@ -162,12 +162,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:magnetic"
         },
         {
           "conditions": [],
-          "level": 1,
+          "level": 2,
           "trait": "silentgear:hard"
         }
       ]

@@ -42,11 +42,11 @@
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 14.0,
-      "magic_damage": 9.0,
+      "magic_armor": 14.5,
+      "magic_damage": 10.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 4.1,
+      "ranged_damage": 4.0,
       "rarity": 45.0,
       "traits": [
         {
@@ -96,11 +96,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 385.0
+        "value": 372.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.2
+        "value": 2.1
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",

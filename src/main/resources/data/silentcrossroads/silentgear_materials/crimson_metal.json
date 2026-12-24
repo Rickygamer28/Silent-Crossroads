@@ -42,8 +42,8 @@
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 14.0,
-      "magic_damage": 9.0,
+      "magic_armor": 14.5,
+      "magic_damage": 10.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
       "ranged_damage": 7.0,

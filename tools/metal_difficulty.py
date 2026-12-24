@@ -13,12 +13,15 @@ progression lock the four don't show (a magic system to set up first, tools of t
   (a crafted material's base is its hardest ingredient's difficulty, and its steps count from that ingredient)
   + TIME (built-in waiting) + DANGER (a dangerous place), and at least a quarter point past what comes before it in
   its own mod (MOD_ORDER)
-  source base: ore common 1, uncommon 1.5, rare 2, plus 0.5 in the Nether and 1 in the End or another dimension;
+  source base: ore common 1, uncommon 1.5, rare 2, plus 0.5 in the Nether, 1.5 in the End, 1 in another mod's dimension;
                mob 2, chest 2.5 (plus the dimension), fishing 2.5; boss tier 1 3, 2 3.75, 3 4.5, 4 5;
                crafted, farmed or machine-made: the difficulty of its hardest ingredient
 """
 
-DIM = {"overworld": 0.0, "nether": 0.5, "end": 1.0, "mod": 1.0}
+# The End counts the Nether trip (blaze rods for the eyes), the stronghold and the Ender Dragon: its ores, mobs and
+# chests are on the outer islands, which open only once the dragon is dead (2026-12: 1.0 left a common End ore level
+# with a rare Overworld one). Boss drops are scored by their boss, not this.
+DIM = {"overworld": 0.0, "nether": 0.5, "end": 1.5, "mod": 1.0}
 ORE = {"common": 1.0, "uncommon": 1.5, "rare": 2.0}
 BOSS = {1: 3.0, 2: 3.75, 3: 4.5, 4: 5.0}
 
@@ -893,7 +896,6 @@ DANGER.update({
     "speed_stinger_scale": (0.25, 'a Book of Dragons dragon'),
     "stymphalian_feather": (0.25, 'stymphalian birds'),
     "thrasher_tooth": (0.25, 'deep ocean'),
-    "void_core": (0.25, 'the End'),
     "werewolf_bone": (0.25, 'werewolves'),
     "werewolf_fur": (0.25, 'werewolves'),
     "whispering_death_scale": (0.5, 'a Book of Dragons dragon'),
@@ -950,12 +952,38 @@ TRAIT_VALUE = {
 }
 
 
+# Our traits are priced by what they do (tools/trait_power.py), at POINTS_PER_UNIT points to one unit of TRAIT_VALUE.
+# At 2 points a unit the median trait (6 points at level 2) counts the 1.5 a level every one of ours used to, so the
+# switch only redistributes: a strong trait counts more than before and a weak one less. Set bonuses, Unbreakable and
+# Soulbound keep the table's price.
+POINTS_PER_UNIT = 2.0
+_OUR_TRAITS = None
+
+
+def _our_traits():
+    global _OUR_TRAITS
+    if _OUR_TRAITS is None:
+        try:
+            import trait_power
+            _OUR_TRAITS = trait_power.load_traits()
+        except Exception:
+            _OUR_TRAITS = {}
+    return _OUR_TRAITS
+
+
 def trait_value(traits):
     """traits: the head's [{"trait": id, "level": n}] -> total value."""
+    import trait_power
     total = 0.0
+    ours = _our_traits()
     for t in traits:
-        path = t["trait"].split(":")[-1]
-        total += TRAIT_VALUE.get(path, 1.5) * t.get("level", 1)
+        ns, _, path = t["trait"].rpartition(":")
+        level = t.get("level", 1)
+        if (ns == "silentcrossroads" and path in ours and not path.startswith("set_")
+                and path not in ("unbreakable", "soulbound")):
+            total += trait_power.power(ours[path], level) / POINTS_PER_UNIT
+        else:
+            total += TRAIT_VALUE.get(path, 1.5) * level
     return total
 
 

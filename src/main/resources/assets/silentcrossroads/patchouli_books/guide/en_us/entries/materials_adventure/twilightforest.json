@@ -59,7 +59,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/fiery",
       "title": "Fiery",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Fiery tier, 3826 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Magmatic I (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Hydra).$(br)$(metal)$(l)Full set:$() Ember III.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Fiery tier, 4348 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Magmatic I (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Hydra).$(br)$(metal)$(l)Full set:$() Ember III.",
       "flag": "silentcrossroads_tag_c_ingots_fiery"
     },
     {
@@ -80,14 +80,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ironwood",
       "title": "Ironwood",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Ironwood tier, 979 durability.$(br)$(metal)$(l)Traits:$() Organic II, Malleable II, Renew II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Ironwood tier, 1067 durability.$(br)$(metal)$(l)Traits:$() Organic II, Malleable II, Renew II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_ironwood"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/knightmetal",
       "title": "Knightmetal",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Knightmetal tier, 3826 durability.$(br)$(metal)$(l)Traits:$() Knight's Bulwark I, Adamant IV, Sturdy IV (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (Knight Phantoms).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle.$(br)$(metal)$(l)Head:$() Knightmetal tier, 4348 durability.$(br)$(metal)$(l)Traits:$() Knight's Bulwark I, Adamant IV, Sturdy IV (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (Knight Phantoms).",
       "flag": "silentcrossroads_tag_c_ingots_knightmetal"
     },
     {
@@ -129,7 +129,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/steeleaf",
       "title": "Steeleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 1858 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Malleable III (head); Keen Flight III (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 2024 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Malleable III (head); Keen Flight III (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
       "flag": "silentcrossroads_tag_c_ingots_steeleaf"
     },
     {

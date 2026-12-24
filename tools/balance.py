@@ -51,6 +51,7 @@ def limit_parts():
 # rarity, boss tier, recipe depth), how much its traits already give, and what it's good at:
 #   target percentile = 0.10 + 0.20 x (difficulty - 1)        (1: 10th percentile of all metals ... 5: 90th)
 #                       - 0.01 x (trait value - median), within +-0.08   (strong traits need less from stats)
+#                         trait value: metal_difficulty.trait_value (ours priced by tools/trait_power.py)
 #   per stat: + half the gap between that stat's percentile and the metal's average one (keeps its profile:
 #             its best stats stay above its weakest)
 # Each head stat below its target value (that percentile among all metals, alloys included, read off a smoothed

@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/celestial_crystal",
       "title": "Celestial Crystal",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2596 durability.$(br)$(metal)$(l)Traits:$() Stellar III, Lustrous III, Refractive I (head); Starlit III, Starlight Lens III (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2712 durability.$(br)$(metal)$(l)Traits:$() Stellar III, Lustrous III, Refractive I (head); Starlit III, Starlight Lens III (setting).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_celestial_crystal"
     },
     {
@@ -24,14 +24,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/resonating_gem",
       "title": "Resonating Gem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1765 durability.$(br)$(metal)$(l)Traits:$() Stellar II, Refractive I, Lustrous II (head); Starlit II, Farsight II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1796 durability.$(br)$(metal)$(l)Traits:$() Stellar II, Refractive I, Lustrous II (head); Starlit II, Farsight II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_gems_resonating_gem"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/rock_crystal",
       "title": "Rock Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1717 durability.$(br)$(metal)$(l)Traits:$() Stellar II, Refractive I, Lustrous II (head); Starlit II, Farsight II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): rare ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1792 durability.$(br)$(metal)$(l)Traits:$() Stellar II, Refractive I, Lustrous II (head); Starlit II, Farsight II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): rare ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_rock_crystal"
     },
     {

@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 811.0,
+      "durability": 833.0,
       "enchantment_value": 14.0,
       "harvest_speed": 9.5,
       "harvest_tier": {
@@ -42,7 +42,7 @@
         "level_hint": "1",
         "name": "stone"
       },
-      "magic_armor": 7.5,
+      "magic_armor": 8.0,
       "magic_damage": 2.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
@@ -86,7 +86,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 94.0
+        "value": 96.0
       },
       "harvest_speed": {
         "operation": "ADD",

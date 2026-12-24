@@ -33,14 +33,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/purple_geode",
       "title": "Purple Geode",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2598 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Stellar II, Bastion II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in the End.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 2847 durability.$(br)$(metal)$(l)Traits:$() Void Ward I, Stellar II, Bastion II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): common ore in the End.",
       "flag": "silentcrossroads_tag_c_gems_purple_geode"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/red_geode",
       "title": "Red Geode",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1585 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Heat-Resistant I, Fiery Forge I (head); Mighty I, Ravager I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Nether.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1557 durability.$(br)$(metal)$(l)Traits:$() Fiery I, Heat-Resistant I, Fiery Forge I (head); Mighty I, Ravager I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Nether.",
       "flag": "silentcrossroads_tag_c_gems_red_geode"
     }
   ],

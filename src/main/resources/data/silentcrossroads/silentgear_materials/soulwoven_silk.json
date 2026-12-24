@@ -25,7 +25,7 @@
     "silentgear:binding": {
       "magic_armor": {
         "operation": "ADD",
-        "value": 2.2
+        "value": 2.5
       },
       "repair_efficiency": {
         "operation": "MULTIPLY_BASE",
@@ -34,12 +34,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:holy"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:flexible"
         },
         {

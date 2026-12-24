@@ -24,7 +24,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/charged_certus_quartz",
       "title": "Charged Certus Quartz",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 979 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Accelerate II (head); Grasp II, Frenzy II (setting).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1081 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Accelerate II (head); Grasp II, Frenzy II (setting).",
       "flag": "silentcrossroads_tag_c_gems_charged_certus_quartz"
     },
     {
@@ -36,7 +36,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/fluix",
       "title": "Fluix",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1385 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Accelerate II (head); Grasp II, Magnetic II (setting).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1442 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Accelerate II (head); Grasp II, Magnetic II (setting).",
       "flag": "silentcrossroads_tag_c_gems_fluix"
     },
     {

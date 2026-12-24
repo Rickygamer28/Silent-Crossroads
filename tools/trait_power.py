@@ -268,8 +268,8 @@ SKIP = {"unbreakable", "soulbound"}
 
 
 # Silent Gear's own traits use effect types this scale doesn't model well, so they're priced from the hand-made table
-# the balance uses (metal_difficulty.TRAIT_VALUE, "a stat a bit better" units), at 3 points per unit
-SG_POINTS_PER_UNIT = 3
+# the balance uses (metal_difficulty.TRAIT_VALUE, "a stat a bit better" units), at 2 points per unit
+SG_POINTS_PER_UNIT = 2  # the same rate metal_difficulty.trait_value uses the other way round
 
 
 def material_power(traits, lst):
@@ -296,12 +296,12 @@ def materials_report(traits):
     import material_review as mr
     from traits import difficulty_stage
     alloys = {a["id"] for a in json.load(open(os.path.join(ROOT, "assets", NS, "alloys.json")))}
-    alloy_d = json.load(open(os.path.join(HERE, "alloy_difficulty.json")))
+    from alloy_defs import BY_ID
     idx = json.load(open(os.path.join(HERE, "material_index.json")))
     rows = []
     for mid, mat in mr.materials().items():
         props = {k.split(":")[1]: v.get("traits", []) for k, v in (mat.get("properties") or {}).items() if isinstance(v, dict)}
-        d = alloy_d.get(mid, {}).get("difficulty") if mid in alloys else md.difficulty(mid)
+        d = md.alloy_difficulty(BY_ID[mid]) if mid in BY_ID else md.difficulty(mid)
         if not d or not props:
             continue
         if "main" in props:

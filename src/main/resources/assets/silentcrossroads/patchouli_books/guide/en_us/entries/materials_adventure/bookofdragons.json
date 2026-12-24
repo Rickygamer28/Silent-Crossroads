@@ -31,7 +31,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/gronckle_iron",
       "title": "Gronckle Iron",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2053 durability.$(br)$(metal)$(l)Traits:$() Gronckle Forged III, Malleable III, Steadfast I (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1899 durability.$(br)$(metal)$(l)Traits:$() Gronckle Forged III, Malleable III, Steadfast I (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_gronckle_iron"
     },
     {

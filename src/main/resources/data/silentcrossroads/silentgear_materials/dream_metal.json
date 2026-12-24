@@ -28,25 +28,25 @@
       "armor/chestplate": 9.6,
       "armor/helmet": 5.5,
       "armor/leggings": 8.2,
-      "armor_durability": 100.0,
+      "armor_durability": 102.0,
       "armor_toughness": 14.5,
-      "attack_damage": 9.5,
+      "attack_damage": 12.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 5327.0,
+      "durability": 5448.0,
       "enchantment_value": 26.0,
-      "harvest_speed": 18.5,
+      "harvest_speed": 20.0,
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
         "level_hint": "3",
         "name": "diamond"
       },
-      "magic_armor": 12.5,
-      "magic_damage": 6.5,
+      "magic_armor": 13.0,
+      "magic_damage": 7.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 4.4,
+      "ranged_damage": 5.2,
       "rarity": 75.0,
       "traits": [
         {
@@ -92,15 +92,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.8
+        "value": 2.0
       },
       "durability": {
         "operation": "ADD",
-        "value": 428.0
+        "value": 504.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.3
+        "value": 2.5
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",

@@ -19,14 +19,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dawnstone",
       "title": "Dawnstone",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 922 durability.$(br)$(metal)$(l)Traits:$() Emberforged I, Heat-Resistant I, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 910 durability.$(br)$(metal)$(l)Traits:$() Emberforged I, Heat-Resistant I, Flame Ward I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_dawnstone"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/dwarven_mithril",
       "title": "Dwarven Mithril",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1637 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Ashen Ward II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1690 durability.$(br)$(metal)$(l)Traits:$() Hard II, Sturdy II, Ashen Ward II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_dwarven_mithril"
     },
     {

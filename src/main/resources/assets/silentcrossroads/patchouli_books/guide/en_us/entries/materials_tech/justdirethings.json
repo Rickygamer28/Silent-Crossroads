@@ -12,14 +12,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/blazegold",
       "title": "Blazegold",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1014 durability.$(br)$(metal)$(l)Traits:$() Flame Ward I, Heat-Resistant I, Brilliant I (head); Fiery I (handle).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1000 durability.$(br)$(metal)$(l)Traits:$() Flame Ward I, Heat-Resistant I, Brilliant I (head); Fiery I (handle).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_blazegold"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/celestigem",
       "title": "Celestigem",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1801 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Light II, Moonwalker II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted (takes time).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1941 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Light II, Moonwalker II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted (takes time).",
       "flag": "silentcrossroads_tag_c_gems_celestigem"
     },
     {
@@ -38,7 +38,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ferricore",
       "title": "Ferricore",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 646 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Sturdy I, Magnetic I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 698 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Sturdy I, Magnetic I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_c_ingots_ferricore"
     },
     {

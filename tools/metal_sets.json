@@ -108,6 +108,12 @@
   "level": 3
  },
  {
+  "id": "draconium",
+  "difficulty": 3.0,
+  "half": "dragon",
+  "level": 2
+ },
+ {
   "id": "arcane_gold",
   "difficulty": 3.0,
   "half": "arcane",
@@ -439,9 +445,9 @@
  },
  {
   "id": "paltaeria",
-  "difficulty": 3.0,
+  "difficulty": 3.5,
   "half": "sky",
-  "level": 2
+  "level": 3
  },
  {
   "id": "prescient_crystal",
