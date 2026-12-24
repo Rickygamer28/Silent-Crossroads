@@ -33,22 +33,22 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:sharp"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:jagged"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:serrated"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:armor_breaker"
         }
       ]

@@ -19,14 +19,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/arctic_fur",
       "title": "Arctic Fur",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Traits:$() Soft I, Snow Walker I, Bastion III (head); Snow Queen Bane III (lining).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Traits:$() Soft I, Snow Walker I, Bastion III (head); Snow Queen Bane III (lining).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Twilight Forest.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_arctic_fur"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/borer_essence",
       "title": "Borer Essence",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Chipping III, Crushing III, Conductive III (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Chipping III, Crushing III, Conductive III (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Twilight Forest (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_borer_essence"
     },
     {
@@ -45,7 +45,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/emperors_cloth",
       "title": "Emperor's Cloth",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Brilliant I, Flexible III (grip); Charmed III (lining).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Brilliant I, Flexible III (grip); Charmed III (lining).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in the Twilight Forest (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_emperors_cloth"
     },
     {
@@ -94,14 +94,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/armor_shard",
       "title": "Knightmetal Shard",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Armor Breaker III, Sturdy III, Bastion III (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Armor Breaker III, Sturdy III, Bastion III (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Twilight Forest (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_armor_shard"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/maze_slime",
       "title": "Maze Slime",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Bounce I, Slime Bounce III, Bounding III (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Lining.$(br)$(metal)$(l)Traits:$() Bounce I, Slime Bounce III, Bounding III (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Twilight Forest (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_maze_slime"
     },
     {
@@ -122,14 +122,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/red_thread",
       "title": "Red Thread",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible III, Gilded III (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in a mod's own dimension (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible III, Gilded III (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in the Twilight Forest (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_red_thread"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/steeleaf",
       "title": "Steeleaf",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 2024 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Malleable III (head); Keen Flight III (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Fletching.$(br)$(metal)$(l)Head:$() Steeleaf tier, 2024 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Malleable III (head); Keen Flight III (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Twilight Forest.",
       "flag": "silentcrossroads_tag_c_ingots_steeleaf"
     },
     {
@@ -160,7 +160,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(metal)$(l)Difficulty:$() 4 of 5 (endgame): found in chests in a mod's own dimension (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Bulwark III.",
+      "text": "$(metal)$(l)Difficulty:$() 4 of 5 (endgame): found in chests in the Twilight Forest (somewhere dangerous).$(br)$(metal)$(l)Full set:$() Bulwark III.",
       "flag": "silentcrossroads_tag_c_ingots_wrought_iron"
     }
   ],

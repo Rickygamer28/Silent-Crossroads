@@ -26,14 +26,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/glistering_honey_crystal",
       "title": "Glistering Honey Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Hive Ambassador I, Beenergized II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in a mod's own dimension.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Hive Ambassador I, Beenergized II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): uncommon ore in the Bumblezone.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_glistering_honey_crystal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/honey_crystal",
       "title": "Honey Crystal",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sticky Honey II, Organic II, Hive Ambassador I (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in a mod's own dimension.",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sticky Honey I, Organic I, Hive Ambassador I (coating).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): common ore in the Bumblezone.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_honey_crystal"
     }
   ],

@@ -25,12 +25,12 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:lucky"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:ward_shell"
         }
       ]
@@ -42,17 +42,17 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 234.0
+        "value": 217.0
       },
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentcrossroads:soul_leech"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 2,
           "trait": "silentgear:sharp"
         }
       ]

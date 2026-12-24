@@ -54,7 +54,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.6
+        "value": 1.7
       },
       "ranged_damage": {
         "operation": "ADD",

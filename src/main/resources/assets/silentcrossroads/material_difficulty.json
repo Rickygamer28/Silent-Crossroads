@@ -92,7 +92,7 @@
   "band": 3,
   "d": 3.75,
   "danger": true,
-  "dim": "mod",
+  "dim": "mining",
   "rarity": "rare",
   "src": "ore"
  },
@@ -100,7 +100,7 @@
   "band": 4,
   "boss": "Alpha Yeti",
   "d": 4.5,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "boss"
  },
  "amber": {
@@ -122,7 +122,7 @@
  "ambrosium": {
   "band": 2,
   "d": 2.0,
-  "dim": "mod",
+  "dim": "aether",
   "rarity": "common",
   "src": "ore"
  },
@@ -167,14 +167,14 @@
   "band": 4,
   "boss": "Antzilla",
   "d": 4.5,
-  "dim": "mod",
+  "dim": "antarchy",
   "src": "boss"
  },
  "antzilla_scale": {
   "band": 4,
   "boss": "Antzilla",
   "d": 4.5,
-  "dim": "mod",
+  "dim": "antarchy",
   "src": "boss"
  },
  "aqua_vis_crystal": {
@@ -278,14 +278,14 @@
  "arctic_fur": {
   "band": 3,
   "d": 3.0,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "mob"
  },
  "armor_shard": {
   "band": 3,
   "d": 3.25,
   "danger": true,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "mob"
  },
  "artron_crystal": {
@@ -498,9 +498,9 @@
   "src": "ore"
  },
  "blood_crystal_shard": {
-  "band": 3,
-  "d": 3.0,
-  "dim": "mod",
+  "band": 2,
+  "d": 2.75,
+  "dim": "antarchy",
   "rarity": "rare",
   "src": "ore"
  },
@@ -571,7 +571,7 @@
   "band": 3,
   "d": 3.25,
   "danger": true,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "mob"
  },
  "bottled_cloud": {
@@ -601,14 +601,14 @@
  },
  "brutalfly_wing": {
   "band": 3,
-  "d": 3.25,
-  "dim": "mod",
+  "d": 3.0,
+  "dim": "antarchy",
   "src": "mob"
  },
  "brute_tusk": {
-  "band": 3,
-  "d": 3.0,
-  "dim": "mod",
+  "band": 2,
+  "d": 2.75,
+  "dim": "undergarden",
   "src": "mob"
  },
  "buddysteel": {
@@ -792,8 +792,8 @@
  },
  "chitin_spike": {
   "band": 2,
-  "d": 2.5,
-  "dim": "mod",
+  "d": 2.25,
+  "dim": "antarchy",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -845,9 +845,9 @@
   "src": "ore"
  },
  "cloggrum": {
-  "band": 2,
-  "d": 2.0,
-  "dim": "mod",
+  "band": 1,
+  "d": 1.75,
+  "dim": "undergarden",
   "rarity": "common",
   "src": "ore"
  },
@@ -1131,7 +1131,7 @@
  "deer_antler": {
   "band": 3,
   "d": 3.0,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "mob"
  },
  "demon_metal": {
@@ -1571,7 +1571,7 @@
   "band": 3,
   "d": 3.75,
   "danger": true,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "chest"
  },
  "empowered_diamatine_crystal": {
@@ -1688,9 +1688,9 @@
   "src": "boss"
  },
  "ender_dragonbone": {
-  "band": 3,
-  "d": 3.5,
-  "dim": "mod",
+  "band": 4,
+  "d": 4.0,
+  "dim": "pastel",
   "rarity": "rare",
   "src": "ore"
  },
@@ -1807,7 +1807,7 @@
   "band": 3,
   "boss": "lich",
   "d": 3.0,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "boss"
  },
  "eye_of_the_storm": {
@@ -1846,21 +1846,21 @@
   "band": 3,
   "boss": "hydra",
   "d": 3.75,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "boss"
  },
  "fiery_ingot": {
   "band": 3,
   "boss": "Hydra",
   "d": 3.75,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "boss"
  },
  "fiery_tears": {
   "band": 3,
   "boss": "ur_ghast",
   "d": 3.75,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "boss"
  },
  "final_star_shard": {
@@ -1931,7 +1931,7 @@
   "band": 4,
   "boss": "Antzilla",
   "d": 4.75,
-  "dim": "mod",
+  "dim": "antarchy",
   "src": "boss"
  },
  "fluix": {
@@ -1971,7 +1971,7 @@
   "band": 3,
   "boss": "Forgotten Guardian",
   "d": 3.75,
-  "dim": "mod",
+  "dim": "undergarden",
   "src": "boss"
  },
  "fortune_crystal": {
@@ -1986,12 +1986,12 @@
  "frost_pearl": {
   "band": 3,
   "d": 3.25,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "mob"
  },
  "frostcircuit_steel": {
-  "band": 3,
-  "d": 2.875,
+  "band": 2,
+  "d": 2.625,
   "parents": [
    "material.silentcrossroads.froststeel",
    "material.silentcrossroads.energized_steel",
@@ -2010,7 +2010,7 @@
  },
  "frostpulse_steel": {
   "band": 2,
-  "d": 2.75,
+  "d": 2.5,
   "parents": [
    "material.silentcrossroads.froststeel",
    "material.silentcrossroads.pulsating_crystal"
@@ -2025,8 +2025,8 @@
  },
  "froststeel": {
   "band": 2,
-  "d": 2.5,
-  "dim": "mod",
+  "d": 2.25,
+  "dim": "undergarden",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -2039,7 +2039,7 @@
  "furious_pearl": {
   "band": 3,
   "d": 3.25,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "mob"
  },
  "fused_bone": {
@@ -2121,8 +2121,8 @@
  },
  "glistering_honey_crystal": {
   "band": 2,
-  "d": 2.75,
-  "dim": "mod",
+  "d": 2.5,
+  "dim": "bumblezone",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -2186,15 +2186,15 @@
   "src": "crafted"
  },
  "goo": {
-  "band": 3,
-  "d": 3.0,
-  "dim": "mod",
+  "band": 2,
+  "d": 2.75,
+  "dim": "undergarden",
   "src": "mob"
  },
  "gravitite": {
   "band": 2,
   "d": 2.75,
-  "dim": "mod",
+  "dim": "aether",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -2322,9 +2322,9 @@
   "src": "crafted"
  },
  "hercules_horn": {
-  "band": 3,
-  "d": 3.0,
-  "dim": "mod",
+  "band": 2,
+  "d": 2.75,
+  "dim": "antarchy",
   "src": "mob"
  },
  "hideous_zippleback_scale": {
@@ -2354,9 +2354,9 @@
   "src": "mob"
  },
  "honey_crystal": {
-  "band": 2,
-  "d": 2.0,
-  "dim": "mod",
+  "band": 1,
+  "d": 1.75,
+  "dim": "bumblezone",
   "rarity": "common",
   "src": "ore"
  },
@@ -2581,9 +2581,9 @@
   "src": "farmed"
  },
  "insect_chitin": {
-  "band": 3,
-  "d": 3.0,
-  "dim": "mod",
+  "band": 2,
+  "d": 2.75,
+  "dim": "antarchy",
   "src": "mob"
  },
  "inspired_void_core": {
@@ -2652,7 +2652,7 @@
   "band": 4,
   "boss": "Knight Phantoms",
   "d": 4.0,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "boss"
  },
  "knightly_mithril": {
@@ -2681,7 +2681,7 @@
   "band": 3,
   "boss": "kraken",
   "d": 3.75,
-  "dim": "mod",
+  "dim": "antarchy",
   "src": "boss"
  },
  "krampus_horn": {
@@ -2778,9 +2778,9 @@
   "src": "mob"
  },
  "lucid_eye": {
-  "band": 3,
-  "d": 3.0,
-  "dim": "mod",
+  "band": 2,
+  "d": 2.75,
+  "dim": "antarchy",
   "src": "mob"
  },
  "lucid_pearl": {
@@ -2908,15 +2908,15 @@
  },
  "manticore_wing": {
   "band": 3,
-  "d": 3.25,
+  "d": 3.0,
   "danger": true,
-  "dim": "mod",
+  "dim": "antarchy",
   "src": "mob"
  },
  "mantis_claw": {
-  "band": 3,
-  "d": 3.0,
-  "dim": "mod",
+  "band": 2,
+  "d": 2.75,
+  "dim": "antarchy",
   "src": "mob"
  },
  "matrix_unobtainium": {
@@ -2932,7 +2932,7 @@
   "band": 3,
   "d": 3.25,
   "danger": true,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "mob"
  },
  "mermaids_gem": {
@@ -2951,7 +2951,7 @@
   "band": 3,
   "boss": "Minoshroom",
   "d": 3.25,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "boss"
  },
  "mithminite": {
@@ -3010,7 +3010,7 @@
   "band": 3,
   "boss": "king",
   "d": 3.75,
-  "dim": "mod",
+  "dim": "antarchy",
   "src": "boss"
  },
  "monster_skin": {
@@ -3095,7 +3095,7 @@
   "band": 3,
   "boss": "Naga",
   "d": 3.25,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "boss"
  },
  "nautilus_shell": {
@@ -3181,9 +3181,9 @@
  },
  "nightmare_scale": {
   "band": 3,
-  "d": 3.25,
+  "d": 3.0,
   "danger": true,
-  "dim": "mod",
+  "dim": "antarchy",
   "src": "mob"
  },
  "niotic_crystal": {
@@ -3319,7 +3319,7 @@
   "band": 3,
   "boss": "Knight Phantom",
   "d": 3.75,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "boss"
  },
  "phantom_powder": {
@@ -3390,7 +3390,7 @@
  "plague_pearl": {
   "band": 3,
   "d": 3.25,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "mob"
  },
  "plastic": {
@@ -3440,7 +3440,7 @@
   "band": 3,
   "boss": "toreterror",
   "d": 3.75,
-  "dim": "mod",
+  "dim": "antarchy",
   "src": "boss"
  },
  "prismarine_rod": {
@@ -3649,7 +3649,7 @@
   "band": 3,
   "d": 3.75,
   "danger": true,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "chest"
  },
  "redstone_hook": {
@@ -3669,8 +3669,8 @@
  },
  "regalium": {
   "band": 2,
-  "d": 2.75,
-  "dim": "mod",
+  "d": 2.5,
+  "dim": "undergarden",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -3710,9 +3710,9 @@
   "src": "crafted"
  },
  "resonance_shard": {
-  "band": 3,
-  "d": 3.5,
-  "dim": "mod",
+  "band": 4,
+  "d": 4.0,
+  "dim": "pastel",
   "rarity": "rare",
   "src": "ore"
  },
@@ -3729,8 +3729,8 @@
  },
  "resonarium": {
   "band": 2,
-  "d": 2.25,
-  "dim": "mod",
+  "d": 2.5,
+  "dim": "otherside",
   "rarity": "common",
   "src": "ore"
  },
@@ -3741,8 +3741,8 @@
  },
  "resplendent_feather": {
   "band": 3,
-  "d": 3.25,
-  "dim": "mod",
+  "d": 3.75,
+  "dim": "pastel",
   "src": "mob"
  },
  "restonia_crystal": {
@@ -3778,9 +3778,9 @@
   "src": "mob"
  },
  "rogdorium": {
-  "band": 3,
-  "d": 3.0,
-  "dim": "mod",
+  "band": 2,
+  "d": 2.75,
+  "dim": "undergarden",
   "rarity": "rare",
   "src": "ore"
  },
@@ -3869,16 +3869,16 @@
  },
  "sculk_bone": {
   "band": 3,
-  "d": 3.25,
+  "d": 3.5,
   "danger": true,
-  "dim": "mod",
+  "dim": "otherside",
   "src": "mob"
  },
  "sculk_jaw": {
-  "band": 2,
-  "d": 2.75,
+  "band": 3,
+  "d": 3.0,
   "danger": true,
-  "dim": "mod",
+  "dim": "otherside",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -4077,9 +4077,9 @@
  },
  "soul_crystal": {
   "band": 3,
-  "d": 3.25,
+  "d": 3.5,
   "danger": true,
-  "dim": "mod",
+  "dim": "otherside",
   "src": "mob"
  },
  "soul_heart": {
@@ -4288,7 +4288,7 @@
  "steeleaf_ingot": {
   "band": 3,
   "d": 3.0,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "mob"
  },
  "storm_stone": {
@@ -4498,8 +4498,8 @@
  },
  "tigers_eye": {
   "band": 3,
-  "d": 3.5,
-  "dim": "mod",
+  "d": 3.25,
+  "dim": "antarchy",
   "src": "chest"
  },
  "time_crystal": {
@@ -4568,10 +4568,10 @@
   "src": "crafted"
  },
  "typhonite_spike": {
-  "band": 3,
-  "d": 3.0,
+  "band": 2,
+  "d": 2.75,
   "danger": true,
-  "dim": "mod",
+  "dim": "antarchy",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -4651,15 +4651,15 @@
   "src": "ore"
  },
  "utheric_shard": {
-  "band": 3,
-  "d": 3.0,
-  "dim": "mod",
+  "band": 2,
+  "d": 2.75,
+  "dim": "undergarden",
   "src": "mob"
  },
  "utherium": {
   "band": 3,
-  "d": 3.25,
-  "dim": "mod",
+  "d": 3.0,
+  "dim": "undergarden",
   "rarity": "uncommon",
   "src": "ore"
  },
@@ -4909,7 +4909,7 @@
   "band": 3,
   "boss": "Twilight Lich",
   "d": 3.0,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "boss"
  },
  "witherbone": {
@@ -4939,9 +4939,9 @@
   "src": "boss"
  },
  "worm_tooth": {
-  "band": 3,
-  "d": 3.0,
-  "dim": "mod",
+  "band": 2,
+  "d": 2.75,
+  "dim": "antarchy",
   "src": "mob"
  },
  "wraith_heart": {
@@ -4964,7 +4964,7 @@
   "band": 4,
   "d": 4.0,
   "danger": true,
-  "dim": "mod",
+  "dim": "twilight",
   "src": "chest"
  },
  "wyrmflame_draconium": {
@@ -5002,7 +5002,7 @@
  "zanite": {
   "band": 2,
   "d": 2.0,
-  "dim": "mod",
+  "dim": "aether",
   "rarity": "common",
   "src": "ore"
  },

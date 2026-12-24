@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/imperium",
       "title": "Imperium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2784 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): grown from Tertium.$(br)$(metal)$(l)Full set:$() Warborn II.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2816 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): grown from Tertium.$(br)$(metal)$(l)Full set:$() Warborn II.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_imperium"
     },
     {
@@ -54,7 +54,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/supremium",
       "title": "Supremium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5558 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): grown from Imperium.$(br)$(metal)$(l)Full set:$() Warborn III.",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5592 durability.$(br)$(metal)$(l)Traits:$() Replant I, Organic III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): grown from Imperium.$(br)$(metal)$(l)Full set:$() Warborn III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_supremium"
     },
     {

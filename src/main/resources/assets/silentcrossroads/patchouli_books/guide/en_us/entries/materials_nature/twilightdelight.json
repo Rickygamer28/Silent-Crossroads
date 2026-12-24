@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/deer_antler",
       "title": "Deer Antler",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sturdy III, Sharp III, Antler Charge III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sturdy III, Sharp III, Antler Charge III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Twilight Forest.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_deer_antler"
     },
     {

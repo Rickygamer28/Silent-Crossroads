@@ -7,7 +7,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "silentcrossroads:shadowquartz_copper_ingot",
-      "text": "Made from Quartz Enriched Copper and Black Quartz, plus Tinted Glass in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 752 durability, 4 attack, 10.5 speed, 20 armor."
+      "text": "Made from Quartz Enriched Copper and Black Quartz, plus Tinted Glass in the crafting grid, or mixed in the Gear Forge.$(br2)Iron tier: 752 durability, 3.5 attack, 10.5 speed, 20 armor."
     },
     {
       "type": "silentcrossroads:gear_preview",

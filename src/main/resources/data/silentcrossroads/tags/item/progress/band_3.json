@@ -114,10 +114,6 @@
       "required": false
     },
     {
-      "id": "#c:ingots/rogdorium",
-      "required": false
-    },
-    {
       "id": "#c:ingots/steeleaf",
       "required": false
     },
@@ -174,10 +170,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/blood_crystal_shard",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/blue_crystal_fin",
       "required": false
     },
@@ -187,10 +179,6 @@
     },
     {
       "id": "#silentcrossroads:materials/brutalfly_wing",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/brute_tusk",
       "required": false
     },
     {
@@ -262,10 +250,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/ender_dragonbone",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/essence_of_the_bees",
       "required": false
     },
@@ -298,10 +282,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/goo",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/great_naga_scale",
       "required": false
     },
@@ -318,10 +298,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/hercules_horn",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/hydra_fang",
       "required": false
     },
@@ -335,10 +311,6 @@
     },
     {
       "id": "#silentcrossroads:materials/imperium",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/insect_chitin",
       "required": false
     },
     {
@@ -362,19 +334,11 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/lucid_eye",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/lucid_pearl",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/manticore_wing",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/mantis_claw",
       "required": false
     },
     {
@@ -450,15 +414,15 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/resonance_shard",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/resplendent_feather",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/sculk_bone",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/sculk_jaw",
       "required": false
     },
     {
@@ -478,15 +442,7 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/typhonite_spike",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/umbral_spirit",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/utheric_shard",
       "required": false
     },
     {
@@ -531,10 +487,6 @@
     },
     {
       "id": "#silentcrossroads:materials/withering_soul",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/worm_tooth",
       "required": false
     },
     {

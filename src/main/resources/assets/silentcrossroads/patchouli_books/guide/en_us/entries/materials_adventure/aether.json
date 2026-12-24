@@ -19,21 +19,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ambrosium",
       "title": "Ambrosium",
-      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Ambrosial II, Hibernate II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in a mod's own dimension.",
+      "text": "Gem, early game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Ambrosial II, Hibernate II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in the Aether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ambrosium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/gravitite",
       "title": "Gravitite",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2079 durability.$(br)$(metal)$(l)Traits:$() Gravitite Pulse II, Skyborn II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in a mod's own dimension.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2079 durability.$(br)$(metal)$(l)Traits:$() Gravitite Pulse II, Skyborn II, Light II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in the Aether.",
       "flag": "silentcrossroads_tag_c_ingots_gravitite"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/zanite",
       "title": "Zanite",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1177 durability.$(br)$(metal)$(l)Traits:$() Zanite Edge II, Lustrous II, Light II (head); Swiftness II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in a mod's own dimension.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1177 durability.$(br)$(metal)$(l)Traits:$() Zanite Edge II, Lustrous II, Light II (head); Swiftness II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): common ore in the Aether.",
       "flag": "silentcrossroads_tag_c_gems_zanite"
     }
   ],

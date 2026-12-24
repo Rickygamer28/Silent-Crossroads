@@ -43,15 +43,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Crimson Alloy:$() Bloodthirst II$(li)$(l)Duratium:$() Bulwark II$(li)$(l)Dwarf Star Alloy:$() Dense Matter II$(li)$(l)Empowered Diamatine Crystal:$() Bulwark II$(li)$(l)Ghost Ingot:$() Nightstalker II$(li)$(l)Pink Slime:$() Bounce II$(li)$(l)Shadow Gem:$() Nightstalker II$(li)$(l)Utherium:$() Nightstalker II"
+      "text": "$(li)$(l)Crimson Alloy:$() Bloodthirst II$(li)$(l)Duratium:$() Bulwark II$(li)$(l)Dwarf Star Alloy:$() Dense Matter II$(li)$(l)Empowered Diamatine Crystal:$() Bulwark II$(li)$(l)Ghost Ingot:$() Nightstalker II$(li)$(l)Pink Slime:$() Bounce II$(li)$(l)Shadow Gem:$() Nightstalker II$(li)$(l)Arcane Gold:$() Arcane II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Arcane Gold:$() Arcane II$(li)$(l)Arcane Ingot:$() Arcane II$(li)$(l)Arcane Silver:$() Hallowed II$(li)$(l)Crimson Gem:$() Bloodthirst II$(li)$(l)Draconium:$() Dragonhide II$(li)$(l)Dragonstone:$() Dragonhide II$(li)$(l)Energite:$() Charged II"
+      "text": "$(li)$(l)Arcane Ingot:$() Arcane II$(li)$(l)Arcane Silver:$() Hallowed II$(li)$(l)Crimson Gem:$() Bloodthirst II$(li)$(l)Draconium:$() Dragonhide II$(li)$(l)Dragonstone:$() Dragonhide II$(li)$(l)Energite:$() Charged II$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II$(li)$(l)Imperium:$() Warborn II$(li)$(l)Perfect Buddysteel:$() Fortune II$(li)$(l)Rogdorium:$() Bulwark II$(li)$(l)Steeleaf:$() Verdant II"
+      "text": "$(li)$(l)Imperium:$() Warborn II$(li)$(l)Perfect Buddysteel:$() Fortune II$(li)$(l)Steeleaf:$() Verdant II$(li)$(l)Utherium:$() Nightstalker II"
     }
   ]
 }

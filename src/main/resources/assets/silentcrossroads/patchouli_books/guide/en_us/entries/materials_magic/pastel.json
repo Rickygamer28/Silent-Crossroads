@@ -38,7 +38,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ender_dragonbone",
       "title": "Dragonbone",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Fireproof I, Hardy III (handle).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): rare ore in a mod's own dimension.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Fireproof I, Hardy III (handle).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): rare ore in Pastel's dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ender_dragonbone"
     },
     {
@@ -73,14 +73,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/resonance_shard",
       "title": "Resonance Shard",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Overcharge III, Sharp III (tip); Echo Sense III, Farsight III, Swiftness I (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): rare ore in a mod's own dimension.",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Overcharge III, Sharp IV (tip); Echo Sense III, Farsight III, Swiftness I (setting).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): rare ore in Pastel's dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_resonance_shard"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/resplendent_feather",
       "title": "Resplendent Feather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Keen Flight III, Echo Mark III (fletching).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in a mod's own dimension.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Keen Flight III, Echo Mark III (fletching).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): dropped by mobs in Pastel's dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_resplendent_feather"
     },
     {

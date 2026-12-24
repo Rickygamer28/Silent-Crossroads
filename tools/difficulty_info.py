@@ -19,7 +19,10 @@ NS = "silentcrossroads"
 OUT = os.path.join(ROOT, f"assets/{NS}/material_difficulty.json")
 
 BANDS = [(1.75, "early game"), (2.75, "mid game"), (3.75, "late game"), (4.75, "endgame"), (5.0, "the very top")]
-DIMS = {"overworld": "the Overworld", "nether": "the Nether", "end": "the End", "mod": "a mod's own dimension"}
+DIMS = {"overworld": "the Overworld", "nether": "the Nether", "end": "the End", "mod": "a mod's own dimension",
+        "bumblezone": "the Bumblezone", "undergarden": "the Undergarden", "antarchy": "Antarchy's dimensions",
+        "twilight": "the Twilight Forest", "aether": "the Aether", "mining": "the Mining dimension",
+        "otherside": "the Otherside", "pastel": "Pastel's dimension"}
 RARITY = {"common": "common", "uncommon": "uncommon", "rare": "rare"}
 LANG = {
     "jei.silentcrossroads.difficulty": "Difficulty: %s of 5 (%s)",

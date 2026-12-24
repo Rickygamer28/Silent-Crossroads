@@ -166,6 +166,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/ender_dragonbone",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/endest_pearl",
       "required": false
     },
@@ -227,6 +231,10 @@
     },
     {
       "id": "#silentcrossroads:materials/overcharged_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/resonance_shard",
       "required": false
     },
     {
