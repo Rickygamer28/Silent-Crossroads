@@ -88,4 +88,4 @@ ritchies-projectile-library 1279407 7587771
 advancedae 1084104 8564177
 ex-pattern-provider 892005 9884657
 glodium 957920 5821676
-# Create: New Age 1.2.0 needs the esl library, which isn't in the test pack yet: its materials load from tags only
+create-new-age 905861 8215216
