@@ -359,6 +359,8 @@ public final class BonusData {
                     List.of(new Bonus(Bonus.Kind.IGNITE_ATTACKER, 0.0f, 0.0f, 5, "", 0, "")))),
             Map.entry("wrought_iron", new SetBonus(List.of(new Half("bulwark", 3)),
                     List.of(new Bonus(Bonus.Kind.REDUCE, 0.09f, 0.0f, 0, "", 0, "")))),
+            Map.entry("rogdorium", new SetBonus(List.of(new Half("bulwark", 2)),
+                    List.of(new Bonus(Bonus.Kind.REDUCE, 0.06f, 0.0f, 0, "", 0, "")))),
             Map.entry("forgotten_metal", new SetBonus(List.of(new Half("time", 3)),
                     List.of(new Bonus(Bonus.Kind.DODGE, 0.0f, 0.12f, 0, "", 0, "")))),
             Map.entry("arcane_silver", new SetBonus(List.of(new Half("holy", 2)),
@@ -395,8 +397,8 @@ public final class BonusData {
                     List.of(new Bonus(Bonus.Kind.DAMAGE, 0.16f, 0.0f, 0, "", 0, "night")))),
             Map.entry("time_crystal", new SetBonus(List.of(new Half("time", 3)),
                     List.of(new Bonus(Bonus.Kind.DODGE, 0.0f, 0.12f, 0, "", 0, "")))),
-            Map.entry("utherium", new SetBonus(List.of(new Half("shadow", 2)),
-                    List.of(new Bonus(Bonus.Kind.DAMAGE, 0.16f, 0.0f, 0, "", 0, "night")))));
+            Map.entry("utherium", new SetBonus(List.of(new Half("shadow", 3)),
+                    List.of(new Bonus(Bonus.Kind.DAMAGE, 0.24f, 0.0f, 0, "", 0, "night")))));
 
     public static final List<Combo> COMBOS = List.of(
             new Combo("thermal_shock", ResourceLocation.parse("silentgear:fiery"), ResourceLocation.parse("silentgear:chilled"), false,

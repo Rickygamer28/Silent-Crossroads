@@ -140,16 +140,16 @@
   "target": 0.42
  },
  "frostcircuit_steel": {
-  "difficulty": 2.625,
-  "target": 0.345
+  "difficulty": 2.875,
+  "target": 0.395
  },
  "frostforged_steel": {
   "difficulty": 4.75,
   "target": 0.77
  },
  "frostpulse_steel": {
-  "difficulty": 2.5,
-  "target": 0.32
+  "difficulty": 2.75,
+  "target": 0.37
  },
  "gearwright_alloy": {
   "difficulty": 1.875,

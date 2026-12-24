@@ -114,6 +114,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/rogdorium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/steeleaf",
       "required": false
     },
@@ -179,6 +183,10 @@
     },
     {
       "id": "#silentcrossroads:materials/brutalfly_wing",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/brute_tusk",
       "required": false
     },
     {
@@ -279,6 +287,10 @@
     },
     {
       "id": "#silentcrossroads:materials/godforged_pearl",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/goo",
       "required": false
     },
     {
@@ -443,6 +455,10 @@
     },
     {
       "id": "#silentcrossroads:materials/umbral_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/utheric_shard",
       "required": false
     },
     {

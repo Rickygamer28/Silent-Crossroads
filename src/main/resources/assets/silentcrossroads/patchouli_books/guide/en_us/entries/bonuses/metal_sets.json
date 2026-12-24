@@ -39,19 +39,19 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Prescient Crystal:$() Chrono III$(li)$(l)Pyrium:$() Ember III$(li)$(l)Supremium:$() Warborn III$(li)$(l)Terrasteel:$() Verdant III$(li)$(l)True Perfect Buddysteel:$() Fortune III$(li)$(l)Belzium:$() Dragonhide II$(li)$(l)Bismuth Crystal:$() Chaos II"
+      "text": "$(li)$(l)Prescient Crystal:$() Chrono III$(li)$(l)Pyrium:$() Ember III$(li)$(l)Supremium:$() Warborn III$(li)$(l)Terrasteel:$() Verdant III$(li)$(l)True Perfect Buddysteel:$() Fortune III$(li)$(l)Utherium:$() Nightstalker III$(li)$(l)Belzium:$() Dragonhide II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Crimson Alloy:$() Bloodthirst II$(li)$(l)Duratium:$() Bulwark II$(li)$(l)Dwarf Star Alloy:$() Dense Matter II$(li)$(l)Empowered Diamatine Crystal:$() Bulwark II$(li)$(l)Ghost Ingot:$() Nightstalker II$(li)$(l)Pink Slime:$() Bounce II$(li)$(l)Shadow Gem:$() Nightstalker II$(li)$(l)Arcane Gold:$() Arcane II"
+      "text": "$(li)$(l)Bismuth Crystal:$() Chaos II$(li)$(l)Crimson Alloy:$() Bloodthirst II$(li)$(l)Duratium:$() Bulwark II$(li)$(l)Dwarf Star Alloy:$() Dense Matter II$(li)$(l)Empowered Diamatine Crystal:$() Bulwark II$(li)$(l)Ghost Ingot:$() Nightstalker II$(li)$(l)Pink Slime:$() Bounce II$(li)$(l)Shadow Gem:$() Nightstalker II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Arcane Ingot:$() Arcane II$(li)$(l)Arcane Silver:$() Hallowed II$(li)$(l)Crimson Gem:$() Bloodthirst II$(li)$(l)Draconium:$() Dragonhide II$(li)$(l)Dragonstone:$() Dragonhide II$(li)$(l)Energite:$() Charged II$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II"
+      "text": "$(li)$(l)Arcane Gold:$() Arcane II$(li)$(l)Arcane Ingot:$() Arcane II$(li)$(l)Arcane Silver:$() Hallowed II$(li)$(l)Crimson Gem:$() Bloodthirst II$(li)$(l)Draconium:$() Dragonhide II$(li)$(l)Dragonstone:$() Dragonhide II$(li)$(l)Energite:$() Charged II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Imperium:$() Warborn II$(li)$(l)Perfect Buddysteel:$() Fortune II$(li)$(l)Steeleaf:$() Verdant II$(li)$(l)Utherium:$() Nightstalker II"
+      "text": "$(li)$(l)Gronckle Iron:$() Dragonhide II$(li)$(l)Iesnium:$() Ender II$(li)$(l)Imperium:$() Warborn II$(li)$(l)Perfect Buddysteel:$() Fortune II$(li)$(l)Rogdorium:$() Bulwark II$(li)$(l)Steeleaf:$() Verdant II"
     }
   ]
 }

@@ -35,6 +35,12 @@ progression lock the four don't show (a magic system to set up first, tools of t
 DIM = {"overworld": 0.0, "nether": 0.5, "end": 1.5, "mod": 1.0,
        "bumblezone": 0.75, "undergarden": 0.75, "antarchy": 0.75, "twilight": 1.0, "aether": 1.0, "mining": 1.0,
        "otherside": 1.25, "pastel": 1.5}
+# Dimensions whose own monsters spawn nearly everywhere, from their biome spawn lists (2026-12): the Undergarden (rot
+# monsters and nargoyles in 19 of 20 biomes) and the Otherside (sculk monsters in 3 of 4). Getting anything there
+# means fighting through them, so their ores, mob drops and chests add this; the Bumblezone and Pastel's dimension
+# spawn mostly vanilla monsters, no worse than the Overworld at night, and the rest only in some biomes (whose
+# dangerous places are in DANGER).
+DIM_DANGER = {"undergarden": 0.25, "otherside": 0.25}
 ORE = {"common": 1.0, "uncommon": 1.5, "rare": 2.0}
 BOSS = {1: 3.0, 2: 3.75, 3: 4.5, 4: 5.0}
 
@@ -865,6 +871,7 @@ FROM.update({
     "wicked_weave": ['shadow_gem'],
 })
 DANGER.update({
+    "utherium": (0.25, "the Depths, which the Undergarden marks as lethal: utheric clusters grow only there"),
     "imbued_bones": (0.25, 'the catacombs'),
     "typhonite_spike": (0.25, 'Thoraxis'),
     "amethyst_crab_shell": (0.25, 'the amethyst nest'),
@@ -900,12 +907,12 @@ DANGER.update({
     "nightmare_claw": (0.25, 'nightmare stalkers'),
     "nightmare_scale": (0.25, 'nightmares'),
     "red_thread": (0.25, 'the labyrinth'),
-    "sculk_bone": (0.25, 'the Otherside'),
-    "sculk_jaw": (0.25, 'the Otherside'),
+    
+    
     "serpent_tooth": (0.25, 'lava'),
     "siren_tear": (0.25, 'sirens'),
     "skrill_scale": (0.5, 'a Book of Dragons dragon'),
-    "soul_crystal": (0.25, 'the Otherside'),
+    
     "speed_stinger_scale": (0.25, 'a Book of Dragons dragon'),
     "stymphalian_feather": (0.25, 'stymphalian birds'),
     "thrasher_tooth": (0.25, 'deep ocean'),
@@ -929,9 +936,9 @@ def difficulty(mid, _seen=None):
         return None
     source, detail, depth, gate, _note = entry
     if source == "ore":
-        base = ORE[detail[1]] + DIM[detail[0]]
+        base = ORE[detail[1]] + DIM[detail[0]] + DIM_DANGER.get(detail[0], 0.0)
     elif source in ("mob", "chest"):
-        base = (2.0 if source == "mob" else 2.5) + DIM[detail]
+        base = (2.0 if source == "mob" else 2.5) + DIM[detail] + DIM_DANGER.get(detail, 0.0)
     elif source == "boss":
         base = BOSS[detail[1]]
     elif source == "fishing":

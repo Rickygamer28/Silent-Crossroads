@@ -78,6 +78,10 @@
       "required": false
     },
     {
+      "id": "silentcrossroads:frostcircuit_steel_ingot",
+      "required": false
+    },
+    {
       "id": "silentcrossroads:skyglass_ingot",
       "required": false
     },

@@ -28,13 +28,13 @@
       "armor/chestplate": 9.0,
       "armor/helmet": 3.0,
       "armor/leggings": 7.0,
-      "armor_durability": 46.0,
+      "armor_durability": 45.0,
       "armor_toughness": 9.5,
       "attack_damage": 6.5,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 2182.0,
+      "durability": 2116.0,
       "enchantment_value": 22.0,
       "harvest_speed": 14.5,
       "harvest_tier": {
@@ -43,10 +43,10 @@
         "name": "diamond"
       },
       "magic_armor": 10.0,
-      "magic_damage": 5.0,
+      "magic_damage": 4.5,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
-      "ranged_damage": 3.4,
+      "ranged_damage": 3.3,
       "rarity": 80.0,
       "traits": [
         {
