@@ -772,7 +772,7 @@ def fit_pages(pages):
 # item that isn't in the game. So an icon from another mod (or one of our items that only exists with other mods)
 # is given as a texture instead: tools/guide_icons.json maps those items to their textures (from the mods' jars).
 ICON_TEXTURES = None
-VANILLA_MISSING = {"minecraft:creaking_heart"}  # 1.21.4 items a backport mod adds under the minecraft namespace
+VANILLA_MISSING = {"minecraft:creaking_heart", "minecraft:resin_clump", "minecraft:resin_brick", "minecraft:pale_oak_log"}  # 1.21.4 items a backport mod adds under the minecraft namespace
 
 
 def safe_icon(icon, fallback="minecraft:book"):
