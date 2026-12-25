@@ -1,0 +1,48 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/space_ice"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF98B0CF",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.space_ice"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.7
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 296.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:brittle"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:deep_freeze"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

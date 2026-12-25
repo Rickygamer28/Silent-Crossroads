@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:nuggets/thermal_springstone"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:nuggets/thermal_springstone"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1500,
+  "result": [
+    {
+      "amount": 10,
+      "id": "silentcrossroads:molten_thermal_springstone"
+    }
+  ]
+}

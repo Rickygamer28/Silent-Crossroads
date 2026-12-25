@@ -131,6 +131,7 @@ HOOKS = {
     "tail_drop": lambda f: 1.0 * f.get("value_per_level", 0),
     "shell_retreat": lambda f: 1.0 * f.get("value_per_level", 0),
     "heat_sink": lambda f: 1.0 * f.get("value_per_level", 0),
+    "zero_g": lambda f: 8 * f.get("value_per_level", 0),  # a second of Levitation at level 2, like an on-hit effect
     "deadeye": lambda f: 100 * f.get("value_per_level", 0) * 0.8,  # up to three steps, two on a typical shot
     "point_blank": lambda f: 100 * f.get("value_per_level", 0) * 0.5,  # close shots only
     "steady_aim": lambda f: 100 * f.get("value_per_level", 0) * 0.5,  # while sneaking

@@ -31,6 +31,10 @@
   "item": "aether:aerogel",
   "mod": "aether"
  },
+ "aethersent": {
+  "item": "eternal_starlight:aethersent_ingot",
+  "mod": "eternal_starlight"
+ },
  "agradditions_dragon_scale": {
   "item": "mysticalagradditions:dragon_scale",
   "mod": "mysticalagradditions"
@@ -54,6 +58,10 @@
  "alpha_yeti_fur": {
   "item": "twilightforest:alpha_yeti_fur",
   "mod": "twilightforest"
+ },
+ "amaramber": {
+  "item": "eternal_starlight:amaramber_ingot",
+  "mod": "eternal_starlight"
  },
  "amber": {
   "item": "thaumaturge:amber",
@@ -347,6 +355,10 @@
   "item": "buddycards:buddysteel_ingot",
   "mod": "buddycards"
  },
+ "calorite": {
+  "item": "ad_astra:calorite_ingot",
+  "mod": "ad_astra"
+ },
  "canvas": {
   "item": "farmersdelight:canvas",
   "mod": "farmersdelight"
@@ -451,6 +463,10 @@
   "item": "alexsmobs:cockroach_wing",
   "mod": "alexsmobs"
  },
+ "compressed_iron": {
+  "item": "pneumaticcraft:ingot_iron_compressed",
+  "mod": "pneumaticcraft"
+ },
  "conductive_alloy": {
   "item": "enderio:conductive_alloy_ingot",
   "mod": "enderio"
@@ -526,6 +542,14 @@
  "crystal_matrix": {
   "item": "avaritia:crystal_matrix_ingot",
   "mod": "avaritia"
+ },
+ "crystalized_chorus": {
+  "item": "integrateddynamics:crystalized_chorus_chunk",
+  "mod": "integrateddynamics"
+ },
+ "crystalized_menril": {
+  "item": "integrateddynamics:crystalized_menril_chunk",
+  "mod": "integrateddynamics"
  },
  "crystallized_blood": {
   "item": "companions:crystallized_blood",
@@ -611,6 +635,10 @@
   "item": "iceandfire:deathworm_chitin_yellow",
   "mod": "iceandfire"
  },
+ "deepsilver": {
+  "item": "eternal_starlight:deepsilver_ingot",
+  "mod": "eternal_starlight"
+ },
  "deer_antler": {
   "item": "twilightdelight:antler",
   "mod": "twilightdelight"
@@ -626,6 +654,10 @@
  "depth_ingot": {
   "item": "naturesaura:depth_ingot",
   "mod": "naturesaura"
+ },
+ "desh": {
+  "item": "ad_astra:desh_ingot",
+  "mod": "ad_astra"
  },
  "diamatine_crystal": {
   "item": "actuallyadditions:diamatine_crystal",
@@ -891,6 +923,10 @@
   "item": "minecraft:ender_pearl",
   "mod": "minecraft"
  },
+ "ender_rod": {
+  "item": "enigmaticlegacyplus:ender_rod",
+  "mod": "enigmaticlegacyplus"
+ },
  "enderite": {
   "item": "cataclysm:enderite_ingot",
   "mod": "cataclysm"
@@ -946,6 +982,10 @@
  "ethereal_spirit": {
   "item": "born_in_chaos_v1:ethereal_spirit",
   "mod": "born_in_chaos_v1"
+ },
+ "etherium": {
+  "item": "enigmaticlegacyplus:etherium_ingot",
+  "mod": "enigmaticlegacyplus"
  },
  "evil_infused_iron": {
   "item": "excessive_utilities:evil_infused_iron_ingot",
@@ -1103,6 +1143,10 @@
   "item": "iceandfire:ghost_ingot",
   "mod": "iceandfire"
  },
+ "glacite": {
+  "item": "eternal_starlight:glacite_shard",
+  "mod": "eternal_starlight"
+ },
  "glass_shard": {
   "item": "quark:clear_shard",
   "mod": "quark"
@@ -1150,6 +1194,10 @@
  "golden_string": {
   "item": "evilcraft:golden_string",
   "mod": "evilcraft"
+ },
+ "golem_steel": {
+  "item": "eternal_starlight:golem_steel_ingot",
+  "mod": "eternal_starlight"
  },
  "goo": {
   "item": "undergarden:goo_ball",
@@ -1523,6 +1571,10 @@
   "item": "minecraft:magma_cream",
   "mod": "minecraft"
  },
+ "malarite": {
+  "item": "eternal_starlight:malarite",
+  "mod": "eternal_starlight"
+ },
  "malignant_pewter": {
   "item": "malum:malignant_pewter_ingot",
   "mod": "malum"
@@ -1655,6 +1707,10 @@
   "item": "skyblocks:nebula_steel_ingot",
   "mod": "skyblocks"
  },
+ "nefarious": {
+  "item": "enigmaticlegacyplus:evil_ingot",
+  "mod": "enigmaticlegacyplus"
+ },
  "neptunium": {
   "item": "aquaculture:neptunium_ingot",
   "mod": "aquaculture"
@@ -1730,6 +1786,10 @@
  "ordo_vis_crystal": {
   "item": "thaumaturge:crystal_ordo",
   "mod": "thaumaturge"
+ },
+ "ostrum": {
+  "item": "ad_astra:ostrum_ingot",
+  "mod": "ad_astra"
  },
  "overcharged_crystal": {
   "item": "oritech:overcharged_crystal",
@@ -2203,6 +2263,10 @@
   "item": "ars_nouveau:source_gem",
   "mod": "ars_nouveau"
  },
+ "space_ice": {
+  "item": "ad_astra:ice_shard",
+  "mod": "ad_astra"
+ },
  "speed_stinger_scale": {
   "item": "bookofdragons:speed_stinger_scales",
   "mod": "bookofdragons"
@@ -2254,6 +2318,14 @@
  "star_gold": {
   "item": "skyblocks:star_gold_ingot",
   "mod": "skyblocks"
+ },
+ "starcore": {
+  "item": "eternal_starlight:starcore",
+  "mod": "eternal_starlight"
+ },
+ "starlight_crystal": {
+  "item": "eternal_starlight:red_starlight_crystal_shard",
+  "mod": "eternal_starlight"
  },
  "starmetal": {
   "item": "astralsorcery:starmetal_ingot",
@@ -2331,6 +2403,10 @@
   "item": "mekanism:teleportation_core",
   "mod": "mekanism"
  },
+ "tenacious_petal": {
+  "item": "eternal_starlight:tenacious_petal",
+  "mod": "eternal_starlight"
+ },
  "termite_shard": {
   "item": "born_in_chaos_v1:diamond_termite_shard",
   "mod": "born_in_chaos_v1"
@@ -2359,6 +2435,14 @@
   "item": "thaumaturge:ingot_thaumium",
   "mod": "thaumaturge"
  },
+ "thermal_springstone": {
+  "item": "eternal_starlight:thermal_springstone_ingot",
+  "mod": "eternal_starlight"
+ },
+ "thioquartz": {
+  "item": "eternal_starlight:thioquartz_shard",
+  "mod": "eternal_starlight"
+ },
  "thrasher_tooth": {
   "item": "upgrade_aquatic:thrasher_tooth",
   "mod": "upgrade_aquatic"
@@ -2374,6 +2458,10 @@
  "timeworn_fabric": {
   "item": "apotheosis:timeworn_fabric",
   "mod": "apotheosis"
+ },
+ "tooth_of_hunger": {
+  "item": "eternal_starlight:tooth_of_hunger",
+  "mod": "eternal_starlight"
  },
  "topaz_shard": {
   "item": "pastel:topaz_shard",
@@ -2614,6 +2702,10 @@
  "yellow_matter": {
   "item": "projectexpansion:yellow_matter",
   "mod": "projectexpansion"
+ },
+ "yeti_fur": {
+  "item": "eternal_starlight:white_yeti_fur",
+  "mod": "eternal_starlight"
  },
  "zanite": {
   "item": "aether:zanite_gemstone",

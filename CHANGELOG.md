@@ -35,6 +35,12 @@ new traits and stats the next time you log in.
   now tests that.
 
 - **Shadered+:** Star Gold, Nebula Steel and Sky Crystal.
+- **Eternal Starlight:** Deepsilver, Amaramber, Thermal Springstone, Aethersent, Starcore, Malarite, Glacite, Golem
+  Steel, Starlight Crystal, Thioquartz, Tooth of Hunger, Yeti Fur and Tenacious Petal.
+- **Ad Astra:** Desh, Ostrum (Zero-G: hits lift the target), Calorite and Ice Shard.
+- **PneumaticCraft: Repressurized:** Compressed Iron (Air Burst).
+- **Integrated Dynamics:** Crystallized Menril and Crystallized Chorus (Chorus Hop).
+- **Enigmatic Legacy Plus:** Etherium, Nefarious and the Ender Rod.
 
 ### Traits
 

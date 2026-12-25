@@ -2087,6 +2087,22 @@
    ]
   }
  },
+ "ender_rod": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
  "endest_pearl": {
   "silentgear:tip": {
    "attack_damage": [
@@ -5135,6 +5151,18 @@
    ]
   }
  },
+ "space_ice": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
  "speed_stinger_scale": {
   "silentgear:coating": {
    "armor_durability": [
@@ -5291,6 +5319,7 @@
    ]
   }
  },
+ "starlight_crystal": {},
  "steel_chainmail": {
   "silentgear:lining": {
    "armor_durability": [
@@ -5479,6 +5508,14 @@
   }
  },
  "teleportation_core": {},
+ "tenacious_petal": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
  "termite_shard": {
   "silentgear:tip": {
    "attack_damage": [
@@ -5545,6 +5582,18 @@
    ]
   }
  },
+ "thioquartz": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
  "thrasher_tooth": {
   "silentgear:tip": {
    "attack_damage": [
@@ -5587,6 +5636,18 @@
   "silentgear:lining": {
    "magic_armor": [
     2.0,
+    "ADD"
+   ]
+  }
+ },
+ "tooth_of_hunger": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
     "ADD"
    ]
   }
@@ -6162,6 +6223,28 @@
    ],
    "rarity": [
     15.0,
+    "ADD"
+   ]
+  }
+ },
+ "yeti_fur": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:lining": {
+   "magic_armor": [
+    1.0,
     "ADD"
    ]
   }

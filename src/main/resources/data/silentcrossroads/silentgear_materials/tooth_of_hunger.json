@@ -1,0 +1,48 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/tooth_of_hunger"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF5A2E33",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.tooth_of_hunger"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.7
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 296.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:jagged"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:blood_price"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

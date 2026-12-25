@@ -1,0 +1,18 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.chorus_hop.desc"
+  },
+  "effects": [
+    {
+      "hook": "blink",
+      "interval_seconds": 4,
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 3
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.chorus_hop"
+  }
+}

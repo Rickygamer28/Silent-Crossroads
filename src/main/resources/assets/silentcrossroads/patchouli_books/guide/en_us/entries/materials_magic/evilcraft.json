@@ -2,7 +2,7 @@
   "name": "EvilCraft",
   "icon": "evilcraft:textures/item/dark_gem.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 159,
+  "sortnum": 162,
   "pages": [
     {
       "type": "patchouli:text",

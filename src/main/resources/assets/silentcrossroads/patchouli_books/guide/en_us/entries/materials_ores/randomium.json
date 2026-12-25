@@ -2,7 +2,7 @@
   "name": "Randomium",
   "icon": "randomium:textures/item/randomium.png",
   "category": "silentcrossroads:materials_ores",
-  "sortnum": 194,
+  "sortnum": 199,
   "pages": [
     {
       "type": "patchouli:text",

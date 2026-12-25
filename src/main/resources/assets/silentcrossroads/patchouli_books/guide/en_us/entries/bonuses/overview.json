@@ -2,7 +2,7 @@
   "name": "How Set Bonuses Work",
   "icon": "minecraft:netherite_chestplate",
   "category": "silentcrossroads:bonuses",
-  "sortnum": 223,
+  "sortnum": 228,
   "pages": [
     {
       "type": "patchouli:text",

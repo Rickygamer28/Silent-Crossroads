@@ -26,6 +26,10 @@
       "required": false
     },
     {
+      "id": "#c:gems/crystalized_menril",
+      "required": false
+    },
+    {
       "id": "#c:gems/dark_gem",
       "required": false
     },
@@ -103,6 +107,10 @@
     },
     {
       "id": "#c:ingots/chrome",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/compressed_iron",
       "required": false
     },
     {

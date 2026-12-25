@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "gear_type": "silentgear:tool",
+      "type": "silentgear:gear_type"
+    }
+  ],
+  "description": {
+    "translate": "trait.silentcrossroads.air_burst.desc"
+  },
+  "effects": [
+    {
+      "amount": 5,
+      "hook": "cannon_blast",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.5
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.air_burst"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "eternal_starlight:red_starlight_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:blue_starlight_crystal_shard",
+      "required": false
+    }
+  ]
+}
