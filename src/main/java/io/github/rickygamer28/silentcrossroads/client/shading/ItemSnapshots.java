@@ -69,14 +69,17 @@ public final class ItemSnapshots {
     private static void tick() {
         boolean any = false;
         for (int n = 0; n < PER_TICK; n++) {
-            Map.Entry<String, ItemStack> next;
+            String key;
+            ItemStack stack;
             synchronized (QUEUE) {
                 Iterator<Map.Entry<String, ItemStack>> it = QUEUE.entrySet().iterator();
                 if (!it.hasNext()) break;
-                next = it.next();
+                Map.Entry<String, ItemStack> next = it.next();
+                key = next.getKey();
+                stack = next.getValue();
                 it.remove();
             }
-            DONE.put(next.getKey(), safeDraw(next.getValue()));
+            DONE.put(key, safeDraw(stack));
             any = true;
         }
         // the materials waiting on these items weren't kept: the renderers make their gear again with the new colours
