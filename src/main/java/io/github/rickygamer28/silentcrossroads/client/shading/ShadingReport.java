@@ -30,7 +30,8 @@ import java.util.TreeMap;
 
 /**
  * /crossroads_shading report (client side, anyone): where gear shading took each material's colours from (its item's
- * texture, an off-screen drawing of its item, its alloy colours, or the display colour, and why), written to
+ * texture, an off-screen drawing of its item, its alloy colours, an override, or the display colour, and why), and the
+ * colours and outline it picked, written to
  * silentcrossroads/shading_report.txt in the game folder. Materials that fell back to the display colour come first.
  * Its own command name: a client command under /silentcrossroads would hide the server's /silentcrossroads commands.
  */
@@ -68,6 +69,7 @@ public final class ShadingReport {
                 source = r.source();
                 fellBack = r.fellBack();
                 colours = hex(r.palette().frames[0]);
+                if (r.palette().outline >= 0) colours += String.format(" (outline #%06X)", r.palette().outline & 0xFFFFFF);
             } catch (Throwable t) {
                 source = "display colour: error (" + t + ")";
                 fellBack = true;

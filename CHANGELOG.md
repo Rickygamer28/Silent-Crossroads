@@ -131,6 +131,11 @@ new traits and stats the next time you log in.
 - Gear shading finds more materials' colours: it reads item textures as the game loaded them (so textures a mod builds
   while loading work), draws items rendered by code off-screen to read them, picks the material's own item from a tag
   over blocks and other mods' versions, and tries again when tags arrive instead of keeping the flat colour.
+- Gear shading picks colours by how much of the item they cover, not just how colourful they are, so small specks
+  and glows no longer tint the whole tool; it keeps more of an item's colours along the part, and gives the gear the
+  item's own outline colour when its rim has one (Overcharged gold and iron get their teal edge).
+- `assets/silentcrossroads/gear_shading/overrides.json`: set a material's shading colours, outline, item or picker by
+  hand; resource packs can add entries.
 
 ### Traits that were folded into another
 

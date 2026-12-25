@@ -1,0 +1,5 @@
+{
+  "_comment": "Gear shading set by hand, per material id. Keys: colors [\"#RRGGBB\", ...], outline \"#RRGGBB\" or \"none\", item \"mod:item\", picker \"colourful\" or \"main\". Resource packs can add or replace entries.",
+  "silentcrossroads:true_perfect_buddysteel": {"picker": "colourful"},
+  "silentcrossroads:raw_brilliance": {"picker": "colourful"}
+}

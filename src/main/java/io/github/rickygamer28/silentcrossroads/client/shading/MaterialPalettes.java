@@ -53,6 +53,8 @@ public final class MaterialPalettes {
         final int[] times;
         final int total;
         final boolean interpolate;
+        /** The item's own outline colour (GearShading.pickOutline), or -1. */
+        int outline = -1;
 
         Palette(int[][] frames, int[] order, int[] times, boolean interpolate) {
             this.frames = frames;
@@ -74,7 +76,7 @@ public final class MaterialPalettes {
 
         /** The colours now: {current frame's, next frame's} and how far towards the next (0 when not blending). */
         public Sample sample() {
-            if (order.length == 1) return new Sample(frames[0], frames[0], 0f);
+            if (order.length == 1) return new Sample(frames[0], frames[0], 0f, outline);
             long tick = (Util.getMillis() / 50) % total;
             int i = 0;
             while (tick >= Math.max(1, times[i])) {
@@ -83,11 +85,16 @@ public final class MaterialPalettes {
             }
             int[] now = frames[order[i]], next = frames[order[(i + 1) % order.length]];
             float f = interpolate ? (float) tick / Math.max(1, times[i]) : 0f;
-            return new Sample(now, next, f);
+            return new Sample(now, next, f, outline);
         }
     }
 
-    public record Sample(int[] now, int[] next, float f) {}
+    /** Colours to draw with now; outline: the material's own outline colour for the part's edge, or -1 for none. */
+    public record Sample(int[] now, int[] next, float f, int outline) {
+        public Sample(int[] now, int[] next, float f) {
+            this(now, next, f, -1);
+        }
+    }
 
     private static final Map<String, Palette> CACHE = new ConcurrentHashMap<>();
     /** Where each cached palette came from, for /crossroads_shading report. */
@@ -98,6 +105,7 @@ public final class MaterialPalettes {
     public static void clear() {
         forgetPalettes();
         ItemSnapshots.clear();
+        ShadingOverrides.clear();
     }
 
     /** Only the palettes (when tags change, a material's item can change). */
@@ -156,6 +164,11 @@ public final class MaterialPalettes {
      * a tag shows before the server has sent it never counts. Otherwise the ingredient's own order.
      */
     public static ItemStack pickItem(MaterialInstance mat) {
+        ShadingOverrides.Entry ov = ShadingOverrides.get(mat.getId());
+        if (ov != null && ov.item() != null) {
+            var forced = BuiltInRegistries.ITEM.getOptional(ov.item());
+            if (forced.isPresent()) return new ItemStack(forced.get());
+        }
         ItemStack own = mat.getItem();
         if (!own.isEmpty() && !own.is(Items.BARRIER)) return own;
         ItemStack[] stacks;
@@ -192,12 +205,22 @@ public final class MaterialPalettes {
     }
 
     private static Result build(ResourceLocation materialId, ItemStack item, int display, boolean drawNow) {
+        ShadingOverrides.Entry ov = ShadingOverrides.get(materialId);
+        if (ov != null && ov.colours() != null) {
+            Palette p = Palette.still(ov.colours());
+            p.outline = ov.outline() != null ? ov.outline() : -1;
+            return new Result(p, "override colours", true);
+        }
         int[] alloy = alloys().get(materialId.toString());
-        if (alloy != null) return new Result(Palette.still(alloy), "alloy colours", true);
+        if (alloy != null) {
+            Palette p = Palette.still(alloy);
+            if (ov != null && ov.outline() != null) p.outline = ov.outline();
+            return new Result(p, "alloy colours", true);
+        }
         Palette flat = Palette.still(new int[]{display});
         // no item yet (the material's tag hasn't arrived): the display colour for now, and tried again later
         if (item.isEmpty()) return new Result(flat, "display colour: no item to read (the material's tag is empty)", false);
-        Read read = fromItem(item, drawNow);
+        Read read = fromItem(item, drawNow, ov != null ? ov.picker() : null);
         if (read.waiting()) {
             return new Result(flat, "display colour for now: the item is drawn by code and waits to be drawn off-screen", false);
         }
@@ -208,7 +231,8 @@ public final class MaterialPalettes {
         if (maxChroma < 0.03 && GearShading.chroma(display) > 0.08) {
             return new Result(flat, "display colour: the item reads as plain grey but the material is coloured", true);
         }
-        return new Result(read.palette(), read.how(), true);
+        if (ov != null && ov.outline() != null) read.palette().outline = ov.outline();
+        return new Result(read.palette(), read.how() + (ov != null ? " (with an override)" : ""), true);
     }
 
     /** What reading an item gave: its palette and how it was read, or why it couldn't be, or that it waits to be drawn. */
@@ -240,7 +264,7 @@ public final class MaterialPalettes {
      * textures are read from the loaded atlases, so ones a mod builds while the game loads work too (their files, when
      * that can't be done). An item drawn by code (no flat texture) is drawn off-screen and read from that.
      */
-    private static Read fromItem(ItemStack stack, boolean drawNow) {
+    private static Read fromItem(ItemStack stack, boolean drawNow, String picker) {
         Minecraft mc = Minecraft.getInstance();
         BakedModel model = mc.getItemRenderer().getModel(stack, null, null, 0);
         if (model.isCustomRenderer()) return snapshot(stack, drawNow, "drawn off-screen (the item is drawn by code)");
@@ -278,14 +302,24 @@ public final class MaterialPalettes {
         for (Frames f : read) if (f.order.length > base.order.length) base = f;
         int size = base.size;
         int[][] colours = new int[base.images.length][];
+        int outline = -1;
         for (int i = 0; i < base.images.length; i++) {
             int[] composed = new int[size * size];
             for (Frames f : read) f.over(composed, size, f == base ? i : 0);
-            colours[i] = GearShading.pickBases(composed, size, size);
+            colours[i] = pick(composed, size, picker);
             if (colours[i].length == 0) return Read.failed("the item's texture is empty");
+            if (i == 0) outline = GearShading.pickOutline(composed, size, size);
         }
-        return Read.ok(new Palette(colours, base.order, base.times, base.interpolate),
-                fromFile ? "item texture (read from its file)" : "item texture");
+        Palette palette = new Palette(colours, base.order, base.times, base.interpolate);
+        palette.outline = outline;
+        return Read.ok(palette, fromFile ? "item texture (read from its file)" : "item texture");
+    }
+
+    /** The colours of one frame, by the default picker or the one an override names. */
+    private static int[] pick(int[] argb, int size, String picker) {
+        if ("colourful".equals(picker)) return GearShading.pickBasesColourful(argb, size, size);
+        if ("main".equals(picker)) return GearShading.pickBases(argb, size, size, 2.0);
+        return GearShading.pickBases(argb, size, size);
     }
 
     private static Read snapshot(ItemStack stack, boolean drawNow, String how) {

@@ -55,7 +55,8 @@ public final class GearBandSource implements SpriteSource {
     public static final String SHURIKEN = "sg_addon_shuriken";
 
     /** A band sprite: its shade (0 darkest .. 1 brightest), section and place along the part, and atlas name. */
-    public record BandRef(double q, int segment, double t, ResourceLocation sprite) {}
+    /** One band of a part: its shade, section along the part, whether it is on the part's outline, and its sprite. */
+    public record BandRef(double q, int segment, double t, ResourceLocation sprite, boolean edge) {}
 
     /** All the bands of one texture (compared by identity: the renderer caches colours per band set). */
     public static final class BandSet {
@@ -223,7 +224,8 @@ public final class GearBandSource implements SpriteSource {
         int[][] pixels = new int[bands.size()][];
         for (int i = 0; i < bands.size(); i++) {
             GearShading.Band band = bands.get(i);
-            ResourceLocation sprite = SilentCrossroads.id("gearband/" + name + "/" + band.level() + "_" + band.segment());
+            ResourceLocation sprite = SilentCrossroads.id("gearband/" + name + "/" + band.level() + "_" + band.segment()
+                    + (band.edge() ? "_e" : ""));
             int[] px = band.pixels();
             pixels[i] = px;
             output.add(sprite, loader -> {
@@ -231,7 +233,7 @@ public final class GearBandSource implements SpriteSource {
                 for (int p : px) image.setPixelRGBA(p % w, p / w, 0xFFFFFFFF);
                 return new SpriteContents(sprite, new FrameSize(w, w), image, ResourceMetadata.EMPTY);
             });
-            refs.add(new BandRef(band.q(), band.segment(), band.t(segments), sprite));
+            refs.add(new BandRef(band.q(), band.segment(), band.t(segments), sprite, band.edge()));
         }
         made.put(key, new BandSet(made.size(), segments, w, List.copyOf(refs), pixels));
         return refs.size();
