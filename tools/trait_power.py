@@ -131,6 +131,10 @@ HOOKS = {
     "tail_drop": lambda f: 1.0 * f.get("value_per_level", 0),
     "shell_retreat": lambda f: 1.0 * f.get("value_per_level", 0),
     "heat_sink": lambda f: 1.0 * f.get("value_per_level", 0),
+    "deadeye": lambda f: 100 * f.get("value_per_level", 0) * 0.8,  # up to three steps, two on a typical shot
+    "point_blank": lambda f: 100 * f.get("value_per_level", 0) * 0.5,  # close shots only
+    "steady_aim": lambda f: 100 * f.get("value_per_level", 0) * 0.5,  # while sneaking
+    "fletcher": lambda f: 30 * f.get("value_per_level", 0),
     "champion_bane": lambda f: 40 * f.get("value_per_level", 0),  # bosses and elites only
     "capturing": lambda f: 400 * f.get("value_per_level", 0),
     "cannon_blast": lambda f: 3 * f.get("value_per_level", 0) * 8 / max(2, f.get("amount", 6)),  # Static Discharge's scale

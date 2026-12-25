@@ -496,7 +496,7 @@ trait("wisdom", "Wisdom", "10% more experience from everything per level while y
       [hook("wisdom", value=0.1)])
 trait("kindred", "Kindred", "Your tamed pets within 16 blocks regenerate while you wear or hold this", [hook("kindred")])
 trait("heat_sink", "Heat Sink", "Fire damage repairs this gear (2 durability per level)", [hook("heat_sink", value=2)])
-trait("static_discharge", "Static Discharge", "Every 8th hit shocks enemies around the target for 2 damage per level",
+trait("static_discharge", "Static Discharge", "Every 8th swing shocks enemies around the target for 2 damage per level",
       [hook("static_discharge", value=2)], conditions=TOOL)
 trait("meat_grinder", "Meat Grinder", "Mobs you kill have a 10% chance per level to drop one more of their drops",
       [hook("meat_grinder", value=0.1)], conditions=TOOL)
@@ -663,7 +663,7 @@ trait("ichor_flow", "Ichor Flow", "Repairs from the aura", [hook("aura_repair", 
 trait("primal_aspects", "Primal Aspects", "Each hit applies a random primal aspect: Aer, Terra, Aqua, Ordo or Perditio",
       [hook("primal_aspects", ids=["minecraft:levitation", "minecraft:slowness", "minecraft:weakness",
                                    "minecraft:glowing", "minecraft:wither"])], conditions=TOOL)
-trait("overcharge", "Overcharge", "Every 5th hit deals +50% damage per level",
+trait("overcharge", "Overcharge", "Every 5th swing deals +50% damage per level",
       [hook("overcharge", value=0.5, amount=5)], conditions=TOOL)
 trait("alienis_cap", "Alienis Cap", "Sneak and jump to blink 4 blocks ahead per level (3 s cooldown)",
       [hook("blink", value=4, interval=3)])
@@ -1309,7 +1309,7 @@ _UNDEAD = "minecraft:undead"
 FUSION = [
     ("spirit_steel", "soul_engine", "Soul Engine", "Kills give 4 seconds of Strength; 2% less damage taken per level",
      [_kill("minecraft:strength", 4), reduce(0.02)]),
-    ("arcane_conduit", "vis_current", "Vis Current", "Every 8th hit shocks enemies around the target for 1 damage per level; hits slow",
+    ("arcane_conduit", "vis_current", "Vis Current", "Every 8th swing shocks enemies around the target for 1 damage per level; hits slow",
      [hook("static_discharge", value=1), target("minecraft:slowness", 1)]),
     ("starlit_fluix", "starlit_network", "Starlit Network", "At night under the open sky: 10% more damage per level, and mobs within 6 blocks per level glow",
      [cdmg(0.1, "open_sky_night"), reveal(6, "open_sky_night")]),
@@ -1325,7 +1325,7 @@ FUSION = [
      [cdmg(0.05), hook("ward_shell", value=2, interval=10)]),
     ("hellforged_steel", "hellfire", "Hellfire", "Hitting a burning target sets the mobs around it on fire; 10% more damage per level to fire-immune mobs",
      [hook("kindling"), cdmg(0.1, target_tag=T_("fire_immune"))]),
-    ("stormcharged_steel", "thunderhead", "Thunderhead", "15% more damage per level in a thunderstorm; every 8th hit shocks enemies around the target for 2 damage per level",
+    ("stormcharged_steel", "thunderhead", "Thunderhead", "15% more damage per level in a thunderstorm; every 8th swing shocks enemies around the target for 2 damage per level",
      [cdmg(0.15, "storming"), hook("static_discharge", value=2)]),
     ("eclipsed_starmetal", "eclipse_star", "Eclipse Star", "10% more damage per level at night; night vision under the night sky",
      [cdmg(0.1, "night"), ceffect("minecraft:night_vision", "open_sky_night")]),
@@ -1339,7 +1339,7 @@ FUSION = [
      [cdmg(0.1, "sunlight"), ceffect("minecraft:fire_resistance", "sunlight")]),
     ("manaforged_draconium", "mana_shell", "Mana Shell", "Out of combat for 10 seconds, you regain absorption up to 1 heart per level; 5% more damage per level",
      [hook("ward_shell", value=2, interval=10), cdmg(0.05)]),
-    ("overcharged_allthemodium", "overdrive", "Overdrive", "Every 4th hit deals 30% more damage per level",
+    ("overcharged_allthemodium", "overdrive", "Overdrive", "Every 4th swing deals 30% more damage per level",
      [hook("overcharge", value=0.3, amount=4)]),
     ("ironclad_composite", "ironclad", "Ironclad", "More armor toughness; 4% less projectile damage per level",
      [_TOUGH, reduce(0.04, projectiles=True)]),
@@ -1347,7 +1347,7 @@ FUSION = [
      [_kill("minecraft:invisibility", 4), cdmg(0.1, "dark")]),
     ("dreamstar_zeiton", "dream_haste", "Dream Haste", "Mining 6 blocks in quick succession gives 8 seconds of Haste; immune to Darkness",
      [hook("mine_streak", amount=6, interval=8, effect="minecraft:haste"), cancel("minecraft:darkness")]),
-    ("resonant_conductium", "resonance", "Resonance", "Every 8th hit shocks enemies around the target for 1 damage per level; faster attacks",
+    ("resonant_conductium", "resonance", "Resonance", "Every 8th swing shocks enemies around the target for 1 damage per level; faster attacks",
      [hook("static_discharge", value=1), _ATK_SPEED]),
     ("endbound_alloy", "endbound", "Endbound", "15% more damage per level in the End; 6% less damage from End mobs per level",
      [cdmg(0.15, "in_end"), reduce(0.06, attacker_tag=T_("end_mobs"))]),
@@ -1357,7 +1357,7 @@ FUSION = [
      [crepair(10, "near_block", "minecraft:flowers"), hook("bountiful", value=0.1)]),
     ("aurelian_thaumium", "aurelian_weave", "Aurelian Weave", "5% more experience per level; repairs under the open sky",
      [hook("wisdom", value=0.05), crepair(15, "open_sky")]),
-    ("cinderforged_steel", "cinderforge", "Cinderforge", "Hitting a burning target sets the mobs around it on fire; every 8th hit shocks enemies around the target for 1 damage per level",
+    ("cinderforged_steel", "cinderforge", "Cinderforge", "Hitting a burning target sets the mobs around it on fire; every 8th swing shocks enemies around the target for 1 damage per level",
      [hook("kindling"), hook("static_discharge", value=1)]),
     ("phantom_voidmetal", "phantom_edge", "Phantom Edge", "10% more damage per level in darkness; 2% chance per level to dodge a hit",
      [cdmg(0.1, "dark"), reduce(dodge=0.02)]),
@@ -1375,7 +1375,7 @@ FUSION = [
      [_KB_RES, cdmg(0.1, "sprinting")]),
     ("hearthfire_cinnabar", "quickfire", "Quickfire", "Hits poison; hitting a burning target sets the mobs around it on fire",
      [target("minecraft:poison", 2), hook("kindling")]),
-    ("frostpulse_steel", "frostpulse", "Frostpulse", "Hits freeze the target like powder snow; every 8th hit shocks enemies around the target for 1 damage per level",
+    ("frostpulse_steel", "frostpulse", "Frostpulse", "Hits freeze the target like powder snow; every 8th swing shocks enemies around the target for 1 damage per level",
      [hook("deep_freeze"), hook("static_discharge", value=1)]),
     ("chrono_gold", "chrono_rush", "Chrono Rush", "Kills give 6 seconds of Speed; faster attacks",
      [_kill("minecraft:speed", 6), _ATK_SPEED]),
@@ -1389,7 +1389,7 @@ FUSION = [
      [hook("wisdom", value=0.05), _LUCK]),
     ("fortune_crystal", "star_fortune", "Star Fortune", "More luck; Haste in daylight under the open sky",
      [_LUCK, ceffect("minecraft:haste", "sunlight")]),
-    ("arc_chrome", "arc", "Arc", "Every 8th hit shocks enemies around the target for 2 damage per level; hits slow",
+    ("arc_chrome", "arc", "Arc", "Every 8th swing shocks enemies around the target for 2 damage per level; hits slow",
      [hook("static_discharge", value=2), target("minecraft:slowness", 1)]),
     ("umbral_arcanite", "umbral_thirst", "Umbral Thirst", "Heals you for 2% of the damage you deal per level; 10% more damage per level at night",
      [onhit("life_steal", 0.02), cdmg(0.1, "night")]),
@@ -1505,7 +1505,7 @@ FUSION = [
      [_SPEED, _STONE]),
     ("arcanists_steel", "arcanist", "Arcanist", "Less magic damage; 5% more experience per level",
      [_MAGIC, hook("wisdom", value=0.05)]),
-    ("certus_electrum", "certus_spark", "Certus Spark", "Every 8th hit shocks enemies around the target for 1 damage per level; faster mining on stone",
+    ("certus_electrum", "certus_spark", "Certus Spark", "Every 8th swing shocks enemies around the target for 1 damage per level; faster mining on stone",
      [hook("static_discharge", value=1), _STONE]),
     ("sylvan_zanite", "sylvan_edge", "Sylvan Edge", "Repairs near leaves; 5% more damage per level",
      [crepair(15, "near_block", "minecraft:leaves"), cdmg(0.05)]),

@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/blank_thread",
       "title": "Blank Thread",
-      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Mana Weave I (binding).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magebloom Fiber.",
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Mana Weave I (binding); Steady Aim I (bowstring).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magebloom Fiber.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_blank_thread"
     },
     {

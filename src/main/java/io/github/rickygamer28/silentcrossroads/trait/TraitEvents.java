@@ -99,11 +99,15 @@ public final class TraitEvents {
         for (Found f : TraitScan.find(weapon, Hook.CAPTURING)) {
             // like Apotheosis' Capturing: a chance for the mob's spawn egg, never from bosses
             if (killed instanceof Player || ModHookEffect.isChampion(killed)) continue;
-            if (random.nextFloat() >= f.value() * reward) continue;
+            float roll = captureRoll >= 0f ? captureRoll : random.nextFloat();
+            if (roll >= f.value() * reward) continue;
             net.minecraft.world.item.SpawnEggItem egg = net.minecraft.world.item.SpawnEggItem.byId(killed.getType());
             if (egg != null) killed.spawnAtLocation(new ItemStack(egg));
         }
     }
+
+    /** TraitCheck sets this to 0 so every Capturing roll succeeds; below 0 (always, in play) the roll is random. */
+    public static float captureRoll = -1f;
 
     @SubscribeEvent
     public static void onExperience(LivingExperienceDropEvent event) {
@@ -401,6 +405,7 @@ public final class TraitEvents {
     public static void onArrowTraits(LivingIncomingDamageEvent event) {
         if (!(event.getSource().getDirectEntity() instanceof net.minecraft.world.entity.projectile.AbstractArrow arrow)) return;
         if (arrow.level().isClientSide) return;
+        bowTraits(event, arrow);
         ItemStack stack = arrow.getPickupItemStackOrigin();
         if (stack.isEmpty()) return;
         LivingEntity target = event.getEntity();
@@ -414,6 +419,32 @@ public final class TraitEvents {
         float bonus = TraitScan.total(TraitScan.find(stack, Hook.ARROW_DAMAGE));
         if (bonus > 0) {
             event.setAmount(event.getAmount() * (1 + bonus * (float) Config.get(Config.DAMAGE_BONUS)));
+        }
+    }
+
+    /** Bow traits: arrows remember the bow or crossbow that fired them, so its traits are read off that. */
+    private static void bowTraits(LivingIncomingDamageEvent event, net.minecraft.world.entity.projectile.AbstractArrow arrow) {
+        ItemStack bow = arrow.getWeaponItem();
+        if (bow == null || bow.isEmpty() || !(arrow.getOwner() instanceof Player shooter)) return;
+        LivingEntity target = event.getEntity();
+        double distance = shooter.distanceTo(target);
+        float more = 0f;
+        float deadeye = TraitScan.total(TraitScan.find(bow, Hook.DEADEYE));
+        if (deadeye > 0) more += deadeye * (float) Math.min(3, Math.floor(distance / 10.0));  // per 10 blocks, up to 30
+        float close = TraitScan.total(TraitScan.find(bow, Hook.POINT_BLANK));
+        if (close > 0 && distance <= 6) more += close;
+        float steady = TraitScan.total(TraitScan.find(bow, Hook.STEADY_AIM));
+        if (steady > 0 && shooter.isCrouching()) more += steady;
+        if (more > 0) event.setAmount(event.getAmount() * (1 + more * (float) Config.get(Config.DAMAGE_BONUS)));
+        float back = TraitScan.total(TraitScan.find(bow, Hook.FLETCHER));
+        if (back > 0 && arrow.pickup == net.minecraft.world.entity.projectile.AbstractArrow.Pickup.ALLOWED
+                && shooter.getRandom().nextFloat() < back) {
+            ItemStack ammo = arrow.getPickupItemStackOrigin().copyWithCount(1);
+            if (!ammo.isEmpty()) {
+                if (!shooter.getInventory().add(ammo)) shooter.drop(ammo, false);
+                // a piercing arrow goes on to hit more: it can come back once, and isn't picked up again later
+                arrow.pickup = net.minecraft.world.entity.projectile.AbstractArrow.Pickup.DISALLOWED;
+            }
         }
     }
 

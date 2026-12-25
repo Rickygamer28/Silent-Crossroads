@@ -86,7 +86,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/twistytwig",
       "title": "Twistytwig",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Organic II, Rooted II (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Organic II, Rooted II (binding); Point Blank I (bowstring).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_twistytwig"
     },
     {

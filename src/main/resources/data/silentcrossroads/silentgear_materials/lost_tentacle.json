@@ -63,6 +63,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentgear:aquatic"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:point_blank"
         }
       ]
     }

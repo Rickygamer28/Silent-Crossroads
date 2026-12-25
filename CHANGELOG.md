@@ -55,6 +55,11 @@ new traits and stats the next time you log in.
   III, endgame and the very top IV.
 - **Potion effects are capped:** kill effects give at most level II, energy effects level I.
 
+- **Bow traits** on bowstrings, read off the bow or crossbow that fired the arrow: **Deadeye** (more damage the
+  farther the target, on cannon springs, carbon fibre, red thread and soulwoven silk), **Point Blank** (more damage up
+  close, on tendons, tentacles and twistytwig), **Steady Aim** (more damage while sneaking, on quartz fibre, magic
+  threads and the warden tendril) and **Fletcher** (arrows that hit can come back, on silks and enchanted strings).
+
 ### Alloys
 
 - **Alloys inherit their metals' traits.** Each alloy has 6 trait slots: its own **fusion trait** (108 of them, one per
@@ -104,6 +109,8 @@ new traits and stats the next time you log in.
 - Aura Bloom (Nature's Aura metals) only draws on spare aura. It no longer pushes the area's aura below normal, which
   harms the area.
 - Life Tithe (Neo Vitae's hellforged) costs health once per swing. A sweep used to charge it again for every mob it hit.
+- Static Discharge, Cannon Blast and Overcharge (and the traits built on them) count swings, not mobs: a sweep that hit
+  several mobs used to count as several hits and set them off sooner.
 - Dream Metal follows Void Inspire 1.0.6: one Dream Crystal per solved dream instead of three dream shards, so it's a
   little easier to get.
 - Correcting one material's difficulty no longer shifts the stats of others: the balance keeps 0.37's difficulties

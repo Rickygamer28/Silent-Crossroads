@@ -1,0 +1,17 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.point_blank.desc"
+  },
+  "effects": [
+    {
+      "hook": "point_blank",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.08
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.point_blank"
+  }
+}

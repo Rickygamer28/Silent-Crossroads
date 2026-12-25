@@ -1,0 +1,17 @@
+{
+  "conditions": [],
+  "description": {
+    "translate": "trait.silentcrossroads.steady_aim.desc"
+  },
+  "effects": [
+    {
+      "hook": "steady_aim",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.08
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.steady_aim"
+  }
+}
