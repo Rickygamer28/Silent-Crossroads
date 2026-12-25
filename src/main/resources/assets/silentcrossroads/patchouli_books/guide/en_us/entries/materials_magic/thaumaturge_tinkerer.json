@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ichor_cloth",
       "title": "Ichor Cloth",
-      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Unbreakable I (grip); Light IV (lining).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Ichor and Thaumic Fabric.",
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Unbreakable I (grip); Light IV (lining).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Ichor and Thaumic Fabric.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ichor_cloth"
     },
     {

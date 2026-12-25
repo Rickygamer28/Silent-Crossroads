@@ -286,10 +286,10 @@ P = {
                   {"tip": ["sharp", "chipping"]}),
     # ---- Auroral: woven leather and wool infused into shimmerweave
     "shimmerweave": ("Shimmerweave Fabric", 0xFF19B3D9, ["cloth", "intermediate"], [f"{AUR}:shimmerweave_fabric"], "M",
-                     {"lining": ["sc:frostproof", "flexible"], "grip": ["flexible", "chilled"]}),
+                     {"binding": ["flexible", "chilled"], "lining": ["sc:frostproof", "flexible"], "grip": ["flexible", "chilled"]}),
     # ---- Nature's Aura
     "gold_leaf": ("Gold Leaf", 0xFFCAB926, ["organic", "basic"], [f"{NA}:gold_leaf"], "E",
-                  {"binding": ["organic", "brilliant"]}),
+                  {"fletching": ["sc:keen_flight"], "binding": ["organic", "brilliant"]}),
     "brilliant_fiber": ("Brilliant Fiber", 0xFFACACAC, ["fiber", "intermediate"], [f"{NA}:gold_fiber"], "M",
                         {"cord": [], "binding": ["flexible", "brilliant"]}),
     "ancient_rod": ("Ancient Wood Rod", 0xFF8A4A66, ["wood", "intermediate"], [f"{NA}:ancient_stick"], "M",
@@ -333,7 +333,7 @@ P = {
     "yeti_fur": ("Yeti Fur", 0xFFE6E1D6, ["organic", "intermediate"], "#eternal_starlight:yeti_fur", "M",
                  {"lining": ["sc:frostproof", "flexible"], "grip": ["flexible"]}),
     "tenacious_petal": ("Tenacious Petal", 0xFF473E8C, ["organic", "advanced"], [f"{ES}:tenacious_petal"], "L",
-                        {"binding": ["flexible", "renew"]}),
+                        {"fletching": ["sc:sapping_shot"], "binding": ["flexible", "renew"]}),
     # ---- Ad Astra: ice shards from the Moon, Mars and Glacio
     "space_ice": ("Ice Shard", 0xFF98B0CF, ["gem", "intermediate"], [f"{AA_}:ice_shard"], "M",
                   {"tip": ["brittle", "sc:deep_freeze"]}),
@@ -348,7 +348,7 @@ P = {
                      {"tip": ["sc:rime_strike", "sc:cinder_strike"], "setting": ["sc:overflow", "mighty"]}),
     # ---- Modern Industrialization: rubber sheets from rubber tree sap
     "rubber_sheet": ("Rubber Sheet", 0xFF312C2C, ["organic", "basic"], [f"{MI}:rubber_sheet"], "E",
-                     {"grip": ["flexible", "sc:hazmat_grip"], "binding": ["flexible", "bounce"]}),
+                     {"lining": ["flexible", "sc:insulated"], "grip": ["flexible", "sc:hazmat_grip"], "binding": ["flexible", "bounce"]}),
     # ---- Extreme Reactors and Bigger Reactors Rework: graphite bars
     "graphite": ("Graphite", 0xFF9A9A9C, ["gem", "basic"], "#c:ingots/graphite", "E",
                  {"rod": ["light", "brittle"]}),

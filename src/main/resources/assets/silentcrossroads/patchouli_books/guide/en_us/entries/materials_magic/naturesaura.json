@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/gold_leaf",
       "title": "Gold Leaf",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Organic I, Brilliant I (binding).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Fletching.$(br)$(metal)$(l)Traits:$() Organic I, Brilliant I (binding); Keen Flight I (fletching).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_gold_leaf"
     },
     {

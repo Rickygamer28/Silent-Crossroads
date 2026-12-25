@@ -64,7 +64,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/enchanted_fabric",
       "title": "Enchanted Fabric",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Lucky II, Enchanted Weave II (grip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Enchanted String, Thaumic Fabric and Thaumium.",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Lucky II, Enchanted Weave II (grip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Enchanted String, Thaumic Fabric and Thaumium.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_enchanted_fabric"
     },
     {

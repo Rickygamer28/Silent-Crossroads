@@ -64,6 +64,20 @@
           "trait": "silentcrossroads:hazmat_grip"
         }
       ]
+    },
+    "silentgear:lining": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:insulated"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

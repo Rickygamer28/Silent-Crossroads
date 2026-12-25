@@ -93,7 +93,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/tenacious_petal",
       "title": "Tenacious Petal",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Flexible III, Renew III (binding).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Lunar Monstrosity).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding, Fletching.$(br)$(metal)$(l)Traits:$() Flexible III, Renew III (binding); Sapping Shot III (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Lunar Monstrosity).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tenacious_petal"
     },
     {

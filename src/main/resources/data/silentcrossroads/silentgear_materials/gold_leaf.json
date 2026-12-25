@@ -38,6 +38,17 @@
           "trait": "silentgear:brilliant"
         }
       ]
+    },
+    "silentgear:fletching": {
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.1,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:keen_flight"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

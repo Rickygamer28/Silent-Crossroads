@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ashen_fabric",
       "title": "Ashen Fabric",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Heat-Resistant II, Flexible II (grip); Ashen Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Ash and Dawnstone.",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Heat-Resistant II, Flexible II (grip); Ashen Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Ash and Dawnstone.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ashen_fabric"
     },
     {

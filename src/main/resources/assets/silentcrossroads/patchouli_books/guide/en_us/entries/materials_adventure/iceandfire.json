@@ -183,7 +183,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/sea_serpent_scale",
       "title": "Sea Serpent Scale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Swift Swim II, Aquatic II, Turtle I (coating).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating, Grip.$(br)$(metal)$(l)Traits:$() Swift Swim II, Aquatic II, Turtle I (coating); Sturdy II (grip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_sea_serpent_scale"
     },
     {
@@ -211,7 +211,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/troll_leather",
       "title": "Troll Leather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Hard II (grip); Sturdy II, Bastion II, Troll Hide II (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Hard II (grip); Sturdy II, Bastion II, Troll Hide II (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_troll_leather"
     },
     {

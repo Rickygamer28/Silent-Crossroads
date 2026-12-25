@@ -21,6 +21,19 @@
   },
   "parent": "silentgear:empty",
   "properties": {
+    "silentgear:binding": {
+      "repair_efficiency": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.15
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:unbreakable"
+        }
+      ]
+    },
     "silentgear:grip": {
       "attack_speed": {
         "operation": "ADD",

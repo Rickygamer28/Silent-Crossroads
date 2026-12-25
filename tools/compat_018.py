@@ -20,7 +20,7 @@ P = {
     "red_string": ("Red String", 0xFFA10A0A, ["fiber", "advanced"], ["botania:red_string"], "M",
                    {"binding": ["flexible", "reach"], "cord": []}),
     "spell_cloth": ("Spellbinding Cloth", 0xFF848484, ["cloth", "advanced"], ["botania:spell_cloth"], "M",
-                    {"lining": ["sc:chant_ward", "sc:enchanted_weave"], "binding": ["sc:enchanted_weave"]}),
+                    {"grip": ["sc:enchanted_weave"], "lining": ["sc:chant_ward", "sc:enchanted_weave"], "binding": ["sc:enchanted_weave"]}),
     # Forbidden Arcanus
     "enchanted_soul": ("Enchanted Soul", 0xFF944871, ["organic", "advanced"], ["forbidden_arcanus:enchanted_soul"], "M",
                        {"setting": ["sc:aureal_focus", "lucky"], "tip": ["sc:soul_leech", "sc:aureal_gilding"]}),
@@ -111,7 +111,7 @@ P = {
                     {"fletching": []}),
     # Alex's Mobs
     "bison_fur_strand": ("Bison Fur Strand", 0xFF5A4030, ["organic", "intermediate"], ["alexsmobs:bison_fur"], "M",
-                  {"grip": ["flexible", "sc:stampede"], "lining": ["sc:frostproof", "flexible"]}),
+                  {"binding": ["flexible", "sc:stampede"], "cord": ["flexible"], "grip": ["flexible", "sc:stampede"], "lining": ["sc:frostproof", "flexible"]}),
     "spiked_turtle_shell": ("Spiked Turtle Shell", 0xFF5C4535, ["organic", "advanced"],
                             ["alexsmobs:spiked_turtle_shell"], "M",
                             {"coating": ["sc:spiked", "sc:shell_up", "bastion"]}),
@@ -172,7 +172,7 @@ P = {
     "crystallized_blood": ("Crystallized Blood", 0xFF711F24, ["gem", "advanced"], ["companions:crystallized_blood"], "M",
                            {"tip": ["sc:blood_thirst", "sc:soul_leech"], "setting": ["sc:ward_shell"]}),
     "old_cloth": ("Old Cloth", 0xFF3D4E3F, ["cloth", "basic"], ["companions:old_cloth"], "E",
-                  {"lining": ["flexible", "sc:chant_ward"], "binding": ["flexible"]}),
+                  {"grip": ["flexible"], "lining": ["flexible", "sc:chant_ward"], "binding": ["flexible"]}),
     # Quark
     "diamond_heart": ("Heart of Diamond", 0xFF6AC8D0, ["gem", "advanced"], ["quark:diamond_heart"], "M",
                       {"coating": ["hard", "bastion", "sc:onyx_guard"]}),

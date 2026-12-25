@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hemp_fabric",
       "title": "Hemp Fabric",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Bonded I, Hardy I (grip); Flexible I, Light I (lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Hemp Fiber and Treated Wood.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Bonded I, Hardy I (grip); Flexible I, Light I (lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Hemp Fiber and Treated Wood.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hemp_fabric"
     },
     {

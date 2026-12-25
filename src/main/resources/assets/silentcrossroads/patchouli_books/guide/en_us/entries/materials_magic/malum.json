@@ -122,7 +122,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/soulwoven_silk",
       "title": "Soulwoven Silk",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Holy IV, Flexible IV, Soul Weave III (binding); Deadeye III (bowstring).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Aerial Spirit.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible IV, Holy IV (grip); Soul Weave III (binding).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Aerial Spirit.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_soulwoven_silk"
     },
     {

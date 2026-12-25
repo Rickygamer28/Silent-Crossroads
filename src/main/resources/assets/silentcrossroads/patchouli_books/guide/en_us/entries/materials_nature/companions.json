@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/old_cloth",
       "title": "Old Cloth",
-      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible III (binding); Chant Ward III (lining).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Sacred Pontiff).",
+      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible III (grip); Chant Ward III (lining).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Sacred Pontiff).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_old_cloth"
     },
     {

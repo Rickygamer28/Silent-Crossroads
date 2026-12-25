@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/adaminite_fabric",
       "title": "Adaminite Fabric",
-      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible IV, Primal Weave III (grip); Renew IV, Adamant III (lining).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Adaminite.",
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible IV, Primal Weave III (grip); Renew IV (binding).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Adaminite.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_adaminite_fabric"
     },
     {
@@ -38,7 +38,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/mithminite_fabric",
       "title": "Mithminite Fabric",
-      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible IV, Primal Weave III (grip); Stellar III (lining).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Mithminite.",
+      "text": "Cloth, endgame.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible IV, Primal Weave III (grip); Renew III (binding).$(br)$(metal)$(l)Difficulty:$() 5 of 5 (the very top): made from Mithminite.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_mithminite_fabric"
     },
     {

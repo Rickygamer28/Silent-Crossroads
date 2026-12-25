@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dried_kelp",
       "title": "Dried Kelp",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Soft II, Swift Swim I, Hearty I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Binding, Lining, Bowstring, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Soft II, Swift Swim I, Hearty I (head); Flexible I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dried_kelp"
     },
     {
@@ -75,14 +75,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/twisting_vines",
       "title": "Twisting Vines",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Racker I, Grasp I (binding).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Nether.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Racker I, Grasp I (binding); Flexible I (bowstring).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_twisting_vines"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/weeping_vines",
       "title": "Weeping Vines",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Racker I, Binding I (binding).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Nether.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Racker I, Binding I (binding); Flexible I (bowstring).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_weeping_vines"
     }
   ]

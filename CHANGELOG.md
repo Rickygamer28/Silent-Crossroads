@@ -137,6 +137,12 @@ new traits and stats the next time you log in.
 - The shading override list now holds 191 materials, from a review of every material: 173 keep the old picker and
   no outline, 2 keep their flat colour, 3 have colours set by hand (Dragon Heart, and the Hellforged Steel and
   Overcharged Allthemodium alloys, from their ingots), and 13 more from before.
+- 49 new parts on 46 materials, each where the material makes sense and with its own traits: 27 bindings (leathers
+  and hides as lashing, cloths as wraps, Maze Slime and Goo as glue that pulls mobs in), 12 grips (canvas and
+  cloths, snakeskin, Dragonskin, Racoon Tail, cord-wrapped Rope and silks, Sea Serpent and Great Naga scales),
+  4 bowstrings (Twisting and Weeping Vines, Bison Fur Strand, Dried Kelp), 2 fletchings (Gold Leaf: keener flight,
+  Tenacious Petal: sapping shots) and 4 armor linings (Rubber Sheet: insulated, Bison Fur: frostproof, Racoon Tail,
+  Luminous Jelly). Lower-tier materials stay useful on late-game gear for their traits.
 - Gear shading also reads rod-only materials (Blaze Rod, End Rod: from their rod item) and see-through items
   (Aerogel, glassy crystals), which fell back to the flat colour before.
 - `assets/silentcrossroads/gear_shading/overrides.json`: set a material's shading colours, outline, item or picker by
