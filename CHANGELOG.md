@@ -1,10 +1,25 @@
 # Changelog
 
-## Next release (since 0.36.4, not released yet)
+## 0.38.0
 
-The biggest update so far: every trait was reworked, every material rebalanced by how hard it is to get, and alloys now
-inherit their metals' traits. Gear you already have keeps working. Its traits come from its materials, so it shows the
-new traits and stats the next time you log in.
+The first release since 0.36.4 (0.37 was never released, so everything from it is here too), and the biggest update so
+far: gear shading draws Silent Gear tools, armor and bows in the colours of what they're made of, every trait was
+reworked, every material rebalanced by how hard it is to get, alloys inherit their metals' traits, and 18 more mods are
+supported. Gear you already have keeps working. Its traits come from its materials, so it shows the new traits and stats
+the next time you log in.
+
+### Gear shading (new)
+
+- Silent Gear draws each part as one grey texture tinted one flat colour. With Silent Crossroads every part is shaded
+  in the colours of the item it was made from: iron looks like the iron ingot, an item with several colours keeps
+  them, animated materials animate, alloys show their metals along the part, and a head made of several materials
+  shows each one.
+- Everywhere: tools, bows, crossbows and slingshots (every pull state), armor icons and worn armor, elytra, curios,
+  shields, part items, arrows in flight, the trident, broken gear, the drill, ReverieGear's weapons and armor and the
+  Shuriken add-on.
+- Swords, pickaxes, axes, shovels and hoes can take vanilla's shapes (from the loaded textures, so resource packs
+  carry over).
+- Client options in `config/silentcrossroads-client.toml`: turn it off, change its strength, or turn off each kind.
 
 ### New mods
 
@@ -42,12 +57,24 @@ new traits and stats the next time you log in.
 - **Integrated Dynamics:** Crystallized Menril and Crystallized Chorus (Chorus Hop).
 - **Enigmatic Legacy Plus:** Etherium, Nefarious and the Ender Rod.
 
+- **From packs we play:** Farmer's Delight and its add-ons (Miner's, My Nether's and Twilight Delight), Spawn,
+  Thaumaturge Tinkerer, Dragons of Berk's Belzium and Antarchy's Antzilla.
+
+### New parts
+
+- 49 new parts on 46 materials, each where the material makes sense and with its own traits: 27 bindings (leathers
+  and hides as lashing, cloths as wraps, Maze Slime and Goo as glue that pulls mobs in), 12 grips (canvas and
+  cloths, snakeskin, Dragonskin, Racoon Tail, cord-wrapped Rope and silks, Sea Serpent and Great Naga scales),
+  4 bowstrings (Twisting and Weeping Vines, Bison Fur Strand, Dried Kelp), 2 fletchings (Gold Leaf: keener flight,
+  Tenacious Petal: sapping shots) and 4 armor linings (Rubber Sheet: insulated, Bison Fur: frostproof, Racoon Tail,
+  Luminous Jelly). Lower-tier materials stay useful on late-game gear for their traits.
+
 ### Traits
 
 - **Fewer copies, each one does something.** 47 traits that did the same thing as another were folded into it. Your
   gear gets the trait they became. For example, Silver Bane and Undead Ward became **Undead Bane**, which now works both
   ways (more damage to undead and less damage from them). The full list is below.
-- **Every supported mod has a mechanic of its own,** all 80 of them. Examples: Meat Grinder (Industrial Foregoing's Pink
+- **Every supported mod has a mechanic of its own,** all 98 of them. Examples: Meat Grinder (Industrial Foregoing's Pink
   Slime) and Trophy Hunter roll the mob's own loot again; Lucky Catch for the fishing mods; Wisdom (more experience) on the Warden's
   tendril; area effects that hit the mobs around your target but never players, pets, villagers or armor stands.
 - **Every material carries at least one Silent Crossroads trait,** chosen to fit its mod and how hard it is to get.
@@ -89,10 +116,17 @@ new traits and stats the next time you log in.
   worth about the same overall.
 - **See it in game:** every material and alloy has a Difficulty line in the guide and a difficulty page in JEI or EMI
   (the score, the stage, and where it comes from).
-- **Part Finder** in the guide: pick a part (grip, binding, bowstring, lining, tip, coating...) and see which
-  materials give each trait on it, easiest first. Long lists are split by the traits' first letters.
 - Almost nothing went below its 0.36.4 stats. The exceptions were far stronger than their effort, such as the
   Gobbers and the Mystical Agriculture essences; they are listed below.
+
+### Guide and advancements
+
+- **Part Finder:** pick a part (grip, binding, bowstring, lining, tip, coating...) and see which materials give each
+  trait on it, easiest first. Long lists are split by the traits' first letters.
+- New sections: Materials by Mod (every material with its parts, stats and traits), Set Bonuses (alloy sets, metal
+  sets, coating sets and trait combos) and The Foundry, and a Gear Shading page. Alloy pages show their gear as the game draws it
+  and their melting temperature.
+- A Progression advancement line, from your first material to the very top, and a Trait Combos tab.
 
 ### For pack makers
 
@@ -101,6 +135,8 @@ new traits and stats the next time you log in.
 - `/silentcrossroads export materials [usable|crossroads|alloys|all]` writes every material's stats, traits, stage and
   difficulty to a spreadsheet.
 - Data condition `silentcrossroads:alloy` for datapacks.
+- `/silentcrossroads gear <type>` (operators) gives Silent Gear gear made from random materials it can use, or from a
+  material you name.
 - `/crossroads_shading report` (client side) writes `silentcrossroads/shading_report.txt`: where gear shading took each
   material's colours from, and why any fell back to the flat display colour.
 - `config/silentcrossroads/difficulty.json`: give other mods' materials a difficulty score (where they come from, which
@@ -109,6 +145,7 @@ new traits and stats the next time you log in.
 
 ### Fixes
 
+- Vanilla sticks work as tool rods again (Treated Wood had taken them over; fixed in 0.36.5, which wasn't released).
 - Meat Grinder could copy the item in your hand. It now rolls the mob's loot table.
 - The arrow damage setting in the config now applies to arrow traits.
 - The Gear Forge's blocks dropped nothing when broken. They now drop with a pickaxe.
@@ -123,13 +160,11 @@ new traits and stats the next time you log in.
   several mobs used to count as several hits and set them off sooner.
 - Dream Metal follows Void Inspire 1.0.6: one Dream Crystal per solved dream instead of three dream shards, so it's a
   little easier to get.
-- Correcting one material's difficulty no longer shifts the stats of others: the balance keeps 0.37's difficulties
-  for the materials it measures against.
+- Correcting one material's difficulty no longer shifts the stats of others: the materials the balance measures
+  against keep fixed difficulties.
 
-### Looks
+### Shading details
 
-- Bows, crossbows and slingshots are drawn with gear shading in every pull state, and worn Silent Gear armor is shaded
-  from its coating's colours.
 - Gear shading finds more materials' colours: it reads item textures as the game loaded them (so textures a mod builds
   while loading work), draws items rendered by code off-screen to read them, picks the material's own item from a tag
   over blocks and other mods' versions, and tries again when tags arrive instead of keeping the flat colour.
@@ -142,12 +177,6 @@ new traits and stats the next time you log in.
 - The shading override list now holds 191 materials, from a review of every material: 173 keep the old picker and
   no outline, 2 keep their flat colour, 3 have colours set by hand (Dragon Heart, and the Hellforged Steel and
   Overcharged Allthemodium alloys, from their ingots), and 13 more from before.
-- 49 new parts on 46 materials, each where the material makes sense and with its own traits: 27 bindings (leathers
-  and hides as lashing, cloths as wraps, Maze Slime and Goo as glue that pulls mobs in), 12 grips (canvas and
-  cloths, snakeskin, Dragonskin, Racoon Tail, cord-wrapped Rope and silks, Sea Serpent and Great Naga scales),
-  4 bowstrings (Twisting and Weeping Vines, Bison Fur Strand, Dried Kelp), 2 fletchings (Gold Leaf: keener flight,
-  Tenacious Petal: sapping shots) and 4 armor linings (Rubber Sheet: insulated, Bison Fur: frostproof, Racoon Tail,
-  Luminous Jelly). Lower-tier materials stay useful on late-game gear for their traits.
 - Gear shading also reads rod-only materials (Blaze Rod, End Rod: from their rod item) and see-through items
   (Aerogel, glassy crystals), which fell back to the flat colour before.
 - `assets/silentcrossroads/gear_shading/overrides.json`: set a material's shading colours, outline, item or picker by
@@ -193,7 +222,7 @@ new traits and stats the next time you log in.
 
 ### Balance changes since 0.36.4
 
-**Buffed (499):** Abyssal Bedrockium, Adamant, Adaminite, Adaminite Fabric, Aer Vis Crystal, Aerial Spirit, Aerogel, Alpha Yeti Fur, Amber, Ambergild, Amethyst Crab Shell, Ancient Metal, Andesite Alloy, Antimatter, Antlion Fur, Aqua Vis Crystal, Aqueous Spirit, Arc Chrome, Arcane Conduit, Arcane Crystal, Arcane Dragon Scale, Arcane Gold, Arcane Ingot, Arcane Silver, Arcane Spirit, Arctic Fur, Artron Crystal, Artronic Gold, Ashen Fabric, Atomic Alloy, Aurelian Thaumium, Awakened Draconium, Awakened Red Matter, Basic Photovoltaic Cell, Basilisk Fang, Bear Fur, Bedrockium, Bee Stinger, Bismuth Crystal, Bison Fur, Black Quartz, Black Steel, Blazegold, Blazing Crystal, Blazing Quartz, Blood Crystal Shard, Blood Sac, Bloomsteel, Blue Geode, Blue Matter, Bone Handle, Borer Essence, Bouncing Gildsteel, Bountiful Insanite, Brilliance, Brute Tusk, Buddysteel, Bulwark Steel, Carminite, Celestial Concord, Celestial Crystal, Celestial Pearl, Celestigem, Centipede, Certus Quartz, Chaos Fragment, Chaos Heart, Chaos Shard, Chaos Slimesteel, Chaosforged Allthemodium, Chaotic Violet Matter, Charged Buddysteel, Charged Certus Quartz, Charged Void Metal, Chitin Claw, Chrome, Chrono Gold, Cinderforged Steel, Cinnabar, Citrine Shard, Cloggrum, Cockatrice Eye, Cockroach Wing, Collapsar Steel, Conductive Alloy, Constantan, Corrupted Arcane Crystal, Corrupted Tear, Crab Claw, Crab Leg, Crab Shell, Creaking Heart, Crepusculum Shard, Crimson Alloy, Crimson Metal, Crimson Wyrmstone, Crystal Matrix, Crystallized Blood, Crystallized Coral, Cursium, Cuttlebone, Cyan Matter, Dark Gem, Dark Metal, Dark Metal Armor Plate, Dark Rod, Dark Spike, Dark Steel, Dark Stick, Dawnstone, Deadly Nadder Scales, Deathworm Chitin, Deorum, Diamatine Crystal, Diamond Hook, Diamond Lattice, Diamond Termite Shard, Dielectric Rod, Doomforged Matter, Draconic Matter, Draconic Vibranium, Draconium, Dragon Heart, Dragon Scale, Dragonslayer Steel, Dragonstone, Drake Backplate, Dread Shard, Dreadbastion Alloy, Dream Crystal, Dream Metal, Dreamstar Zeiton, Dried Kelp, Driftwood, Dropbear Claw, Duratium, Dwarf Star Alloy, Dwarven Mithril, Dying Ember, Earthen Spirit, Echo Shard, Eclipse Alloy, Eclipsed Starmetal, Elder Gaiasteel, Elderscale, Eldritch Spirit, Elementium, Elite Photovoltaic Cell, Elokosa Paw, Elven Fluix, Elvenguard Steel, Ember Crystal, Ember Shard, Emeradic Crystal, Emperor Scorpion Stinger, Emperor's Cloth, Empowered Diamatine Crystal, Empowered Emeradic Crystal, Empowered Enori Crystal, Empowered Palis Crystal, Empowered Restonia Crystal, Empowered Void Crystal, Enchanted Metal, Enchanted Soul, Enchanted String, End Steel, Endbound Alloy, Ender Crystal, Ender Dragon Scale, Enderite, Endest Pearl, Energetic Alloy, Energite, Energized Steel, Enori Crystal, Enticing Crystal, Essence of the Storm, Eternium, Event Horizon Alloy, Evil Infused Iron, Exanimate Essence, Fading Matter, Ferricore, Fibric, Fiery, Fiery Blood, Fiery Tears, Final Star Shard, Fire Dragon Heart, Fire Dragon Scales, Fire Dragonsteel, Fireproof Scalemail, Fish Bone, Fluix, Fluorite, Flux Dust, Fluxite, Forgotten Metal, Fortune Crystal, Frostcircuit Steel, Frostforged Steel, Frostpulse Steel, Froststalker Horn, Froststeel, Frozen Bone, Fused Bone, Gaia Spirit, Gaia Spirit Ingot, Gearwright Alloy, Glacial Gaiasteel, Glowstone Hook, Goo, Gravitite, Great Naga Scale, Green Matter, Grimsteel, Gronckle Iron, Gronckle Scales, Hallowed Gold, Heart of Diamond, Heart of the Deep, Hearthfire Cinnabar, Hellbound Obsidian, Hellforged Steel, Hercules Horn, Hideous Zippleback Scales, Hippogryph Talon, Hobgobbler Scales, Hogskin, Honey Crystal, HOP Graphite, Hydra Fang, Hydra Heart, Ice Crystal, Ice Dragon Heart, Ice Dragon Scales, Ice Dragonsteel, Ichor, Ichorcloth Rod, Ichorglass Matrix, Ichorium, Icy Fang, Iesnium, Ignis Vis Crystal, Ignitium, Imperial Perfection, Infernal Dawnsteel, Infernal Spirit, Infinity, Infinity Catalyst, Inflictor Gem, Infused Alloy, Insanium, Insect Chitin, Inspired Void Core, Iridium, Ironclad Composite, Ironwood, Kangaroo Hide, Karkinos Claw, Knightly Mithril, Knightmetal, Knightmetal Shard, Kraken Tooth, Lava Crab Claw, Lightning Dragon Heart, Lightning Dragon Scales, Lightning Dragonsteel, Lime Matter, Lionfish Spike, Lizzy Scale, Luminous Crystal, Magebloom Fiber, Magenta Matter, Magma Cream, Malignant Pewter, Mana Diamond, Mana Iridium, Mana Pearl, Mana String, Manaforged Draconium, Manasteel, Mantis Claw, Matrix Unobtainium, Maze Slime, Mermaid's Gem, Mimicream, Mithminite, Mithrillium, Monarch Scale, Monster Skin, Monstrous Nightmare Scales, Moon Stone, Moonsilver, Moonstone Shard, Mossbound Iron, Myalite Crystal, Naga Fang, Naga Scale, Neptunium, Nether Star Hook, Netherveil Steel, Neutronic Draconium, Neutronium, Nichrome, Night Fury Scales, Nightmare Scale, Niotic Crystal, Nitro Crystal, Nitroflame Dragonsteel, Obsidiansteel, Old Cloth, Onyx Shard, Orange Matter, Ordo Vis Crystal, Overcharged Allthemodium, Palis Crystal, Paltaeria, Perditio Vis Crystal, Permafrost Shard, Pewter, Pewter Inlay, Phantom Powder, Phantom Voidmetal, Photovoltaic Cell, Piglich Heart, Pink Matter, Pink Slime, Pixie Dust, Plastic, Poison Sac, Prescient Crystal, Prescient Emerald, Primordial Ichorium, Primordial Pearl, Primordial Scute, Prismarine Rod, Prismatic Chaos, Prometheum, Prosperity, Pulsating Alloy, Pulsating Crystal, Pulse Quartz Copper, Purple Matter, Pyrium, Quadrivium Gold, Quantum Iridite, Quartz Enriched Copper, Quartz Enriched Iron, Quartz Hook, Quartzsteel, Quicksilver, Randomium, Red Matter, Red Thread, Refined Soulstone, Regalium, Reinforced Alloy, Reinforced Echo Shard, Relic Gold, Resin, Resin Brick, Resonance Shard, Resonant Conductium, Resonarium, Resonating Gem, Restonia Crystal, Rifting Metal, Rock Crystal, Rogdorium, Rope, Rose Quartz, Rotten Flesh, Runeforged Mithril, Runic Starsteel, Sacred Spirit, Salis Metal, Sanctified Gold, Sanctum Silver, Sculk Bone, Sculk Jaw, Sea Serpent Fang, Sea Serpent Scale, Sea Urchin Spine, Selenite, Serpent Tooth, Serrated Shark Tooth, Shadow Gem, Shadow Utherium, Shadowquartz Copper, Shark Tooth, Sherwood Steel, Shimmerstone, Shiny Scale, Silverleaf, Skrill Scales, Skyborn Manasteel, Skyborne Mithril, Skyglass, Solar Ember, Soul Crystal, Soul Heart, Soul Shard, Soul Stained Steel, Soularium, Soulgilt, Soulium, Soulscale, Soulwoven Silk, Source Gem, Sourcesalt, Sovereign Alloy, Speed Stinger Scales, Spellwoven Zeiton, Spider Mandible, Spiked Turtle Shell, Spiny Shell, Spirit Attuned Gem, Spirit Dynamo, Spirit Steel, Spirited Crystal, Starborn Vibranium, Starlit Fluix, Starmetal, Steeleaf, Storm Stone, Stormbloom Dragonsteel, Stormcharged Steel, Straddlite, Stratine, Sun Crystal, Sunforged Pyrium, Supreme Allthemodium, Taint Fibre, Tanned Leather, Tarantula Hawk Wing, Tattered Cloth, Templar Steel, Terra Vis Crystal, Terrasteel, Terrible Terror Scales, Thaumic Fabric, Thaumium, Thrasher Tooth, Tiger's Eye, Time Crystal, Topaz Shard, Troll Tusk, True Perfect Buddysteel, Twilight Crystal, Twisting Vines, Twistytwig, Umbral Arcanite, Umbral Eclipse, Umbral Mithminite, Umbral Spirit, Unobtainium, Unobtainium-Allthemodium Alloy, Unobtainium-Vibranium Alloy, Unstable Ingot, Uraninite, Utherium, Vengeance Essence, Verdant Knightsteel, Vibrant Alloy, Vibrant Crystal, Violet Matter, Vitium Vis Crystal, Void Core, Void Crystal, Void Jaw, Void Metal, Void Worm, Void Worm Eye, Voidcursed Metal, Vortex Steel, Warden Carapace, Weather Crystal, Weeping Vines, Whale Tooth, Whispering Death Scales, White Matter, Wicked Spirit, Wicked Weave, Wild Vines, Wilden Horn, Withering Soul, Witherite, Worm Tooth, Wraithbound Iesnium, Wrought Iron, Wyrmflame Draconium, Wyrmheart Gobber, Xpetrified Orb, Yellow Matter, Zanite, Zeiton, Zeiton Steel, Zephyr Celestium
+**Buffed (518):** Abyssal Bedrockium, Adamant, Adaminite, Adaminite Fabric, Aer Vis Crystal, Aerial Spirit, Aerogel, Alpha Yeti Fur, Amber, Ambergild, Amethyst Crab Shell, Ancient Metal, Andesite Alloy, Antimatter, Antlion Fur, Aqua Vis Crystal, Aqueous Spirit, Arc Chrome, Arcane Conduit, Arcane Crystal, Arcane Dragon Scale, Arcane Gold, Arcane Ingot, Arcane Silver, Arcane Spirit, Arctic Fur, Artron Crystal, Artronic Gold, Ashen Fabric, Atomic Alloy, Aurelian Thaumium, Awakened Draconium, Awakened Red Matter, Basic Photovoltaic Cell, Basilisk Fang, Bear Fur, Bedrockium, Bee Stinger, Bismuth Crystal, Bison Fur, Bison Fur Strand, Black Quartz, Black Steel, Blazegold, Blazing Crystal, Blazing Quartz, Blood Crystal Shard, Blood Sac, Bloomsteel, Blue Geode, Blue Matter, Bonded Leather, Bone Handle, Borer Essence, Bouncing Gildsteel, Bountiful Insanite, Brilliance, Brute Tusk, Buddysteel, Bulwark Steel, Carminite, Celestial Concord, Celestial Crystal, Celestial Pearl, Celestigem, Centipede, Certus Quartz, Chaos Fragment, Chaos Heart, Chaos Shard, Chaos Slimesteel, Chaosforged Allthemodium, Chaotic Violet Matter, Charged Buddysteel, Charged Certus Quartz, Charged Void Metal, Chitin Claw, Chrome, Chrono Gold, Cinderforged Steel, Cinnabar, Citrine Shard, Cloggrum, Cockatrice Eye, Cockroach Wing, Collapsar Steel, Conductive Alloy, Constantan, Corrupted Arcane Crystal, Corrupted Tear, Crab Claw, Crab Leg, Crab Shell, Creaking Heart, Crepusculum Shard, Crimson Alloy, Crimson Metal, Crimson Wyrmstone, Crystal Matrix, Crystallized Blood, Crystallized Coral, Cursium, Cuttlebone, Cyan Matter, Dark Gem, Dark Metal, Dark Metal Armor Plate, Dark Rod, Dark Spike, Dark Steel, Dark Stick, Dawnstone, Deadly Nadder Scales, Deathworm Chitin, Deorum, Diamatine Crystal, Diamond Hook, Diamond Lattice, Diamond Termite Shard, Dielectric Rod, Disjunction Cloth, Doomforged Matter, Draconic Matter, Draconic Vibranium, Draconium, Dragon Heart, Dragon Scale, Dragonslayer Steel, Dragonstone, Drake Backplate, Dread Shard, Dreadbastion Alloy, Dream Crystal, Dream Metal, Dreamstar Zeiton, Dried Kelp, Driftwood, Dropbear Claw, Duratium, Dwarf Star Alloy, Dwarven Mithril, Dying Ember, Earthen Spirit, Echo Shard, Eclipse Alloy, Eclipsed Starmetal, Elder Gaiasteel, Elderscale, Eldritch Spirit, Elementium, Elite Photovoltaic Cell, Elokosa Paw, Elven Fluix, Elvenguard Steel, Ember Crystal, Ember Shard, Emeradic Crystal, Emperor Scorpion Stinger, Emperor's Cloth, Empowered Diamatine Crystal, Empowered Emeradic Crystal, Empowered Enori Crystal, Empowered Palis Crystal, Empowered Restonia Crystal, Empowered Void Crystal, Enchanted Fabric, Enchanted Metal, Enchanted Soul, Enchanted String, End Steel, Endbound Alloy, Ender Crystal, Ender Dragon Scale, Enderite, Endest Pearl, Energetic Alloy, Energite, Energized Steel, Enori Crystal, Enticing Crystal, Essence of the Storm, Eternium, Event Horizon Alloy, Evil Infused Iron, Exanimate Essence, Fading Matter, Ferricore, Fibric, Fiery, Fiery Blood, Fiery Tears, Final Star Shard, Fire Dragon Heart, Fire Dragon Scales, Fire Dragonsteel, Fireproof Scalemail, Fish Bone, Fluix, Fluorite, Flux Dust, Fluxite, Forgotten Metal, Fortune Crystal, Frostcircuit Steel, Frostforged Steel, Frostpulse Steel, Froststalker Horn, Froststeel, Frozen Bone, Fused Bone, Gaia Spirit, Gaia Spirit Ingot, Gearwright Alloy, Glacial Gaiasteel, Glowstone Hook, Godforged Pearl, Goo, Gravitite, Great Naga Scale, Green Matter, Grimsteel, Gronckle Iron, Gronckle Scales, Hallowed Gold, Heart of Diamond, Heart of the Deep, Hearthfire Cinnabar, Hellbound Obsidian, Hellforged Steel, Hemp Fabric, Hercules Horn, Hideous Zippleback Scales, Hippogryph Talon, Hobgobbler Scales, Hogskin, Honey Crystal, HOP Graphite, Hydra Fang, Hydra Heart, Ice Crystal, Ice Dragon Heart, Ice Dragon Scales, Ice Dragonsteel, Ichor, Ichor Cloth, Ichorcloth Rod, Ichorglass Matrix, Ichorium, Icy Fang, Iesnium, Ignis Vis Crystal, Ignitium, Imperial Perfection, Infernal Dawnsteel, Infernal Spirit, Infinity, Infinity Catalyst, Inflictor Gem, Infused Alloy, Insanium, Insect Chitin, Inspired Void Core, Iridium, Ironclad Composite, Ironwood, Kangaroo Hide, Karkinos Claw, Knightly Mithril, Knightmetal, Knightmetal Shard, Kraken Tooth, Lava Crab Claw, Lightning Dragon Heart, Lightning Dragon Scales, Lightning Dragonsteel, Lime Matter, Lionfish Spike, Lizzy Scale, Luminous Crystal, Luminous Jelly, Magebloom Fiber, Magenta Matter, Magic Cloth, Magma Cream, Malignant Pewter, Mana Diamond, Mana Iridium, Mana Pearl, Mana String, Manaforged Draconium, Manasteel, Manaweave Cloth, Mantis Claw, Matrix Unobtainium, Maze Slime, Mermaid's Gem, Mimicream, Mithminite, Mithminite Fabric, Mithril Weave, Mithrillium, Monarch Scale, Monster Skin, Monstrous Nightmare Scales, Moon Stone, Moonsilver, Moonstone Shard, Mossbound Iron, Myalite Crystal, Naga Fang, Naga Scale, Neptunium, Nether Star Hook, Netherveil Steel, Neutronic Draconium, Neutronium, Nichrome, Night Fury Scales, Nightmare Scale, Niotic Crystal, Nitro Crystal, Nitroflame Dragonsteel, Obsidiansteel, Old Cloth, Onyx Shard, Orange Matter, Ordo Vis Crystal, Overcharged Allthemodium, Palis Crystal, Paltaeria, Perditio Vis Crystal, Permafrost Shard, Pewter, Pewter Inlay, Phantom Powder, Phantom Voidmetal, Photovoltaic Cell, Piglich Heart, Pink Matter, Pink Slime, Pixie Dust, Plastic, Poison Sac, Prescient Crystal, Prescient Emerald, Primordial Ichorium, Primordial Pearl, Primordial Scute, Prismarine Rod, Prismatic Chaos, Prometheum, Prosperity, Pulsating Alloy, Pulsating Crystal, Pulse Quartz Copper, Purple Matter, Pyrium, Quadrivium Gold, Quantum Iridite, Quartz Enriched Copper, Quartz Enriched Iron, Quartz Hook, Quartzsteel, Quicksilver, Racoon Tail, Randomium, Ravager Hide, Red Matter, Red Thread, Refined Soulstone, Regalium, Reinforced Alloy, Reinforced Echo Shard, Relic Gold, Resin, Resin Brick, Resonance Shard, Resonant Conductium, Resonarium, Resonating Gem, Restonia Crystal, Rifting Metal, Rock Crystal, Rogdorium, Rope, Rose Quartz, Rotten Flesh, Runeforged Mithril, Runic Starsteel, Sacred Spirit, Salis Metal, Sanctified Gold, Sanctum Silver, Sculk Bone, Sculk Jaw, Sea Serpent Fang, Sea Serpent Scale, Sea Urchin Spine, Selenite, Serpent Tooth, Serrated Shark Tooth, Shadow Gem, Shadow Utherium, Shadowquartz Copper, Shark Tooth, Sherwood Steel, Shimmerstone, Shiny Scale, Silk, Silverleaf, Skrill Scales, Skyborn Manasteel, Skyborne Mithril, Skyglass, Solar Ember, Soul Crystal, Soul Heart, Soul Shard, Soul Stained Steel, Soularium, Soulgilt, Soulium, Soulscale, Soulwoven Silk, Source Gem, Sourcesalt, Sovereign Alloy, Speed Stinger Scales, Spellbinding Cloth, Spellwoven Zeiton, Spider Mandible, Spiked Turtle Shell, Spiny Shell, Spirit Attuned Gem, Spirit Dynamo, Spirit Steel, Spirited Crystal, Starborn Vibranium, Starlit Fluix, Starmetal, Steeleaf, Storm Stone, Stormbloom Dragonsteel, Stormcharged Steel, Straddlite, Stratine, Sun Crystal, Sunforged Pyrium, Supreme Allthemodium, Taint Fibre, Tanned Leather, Tarantula Hawk Wing, Tattered Cloth, Templar Steel, Terra Vis Crystal, Terrasteel, Terrible Terror Scales, Thaumic Fabric, Thaumium, Thrasher Tooth, Tiger's Eye, Time Crystal, Timeworn Fabric, Topaz Shard, Treated Leather, Troll Leather, Troll Tusk, True Perfect Buddysteel, Twilight Crystal, Twisting Vines, Twistytwig, Umbral Arcanite, Umbral Eclipse, Umbral Mithminite, Umbral Spirit, Unobtainium, Unobtainium-Allthemodium Alloy, Unobtainium-Vibranium Alloy, Unstable Ingot, Uraninite, Utherium, Vengeance Essence, Verdant Knightsteel, Vibrant Alloy, Vibrant Crystal, Violet Matter, Vitium Vis Crystal, Void Core, Void Crystal, Void Jaw, Void Metal, Void Worm, Void Worm Eye, Voidcursed Metal, Vortex Steel, Warden Carapace, Weather Crystal, Weeping Vines, Whale Tooth, Whispering Death Scales, White Matter, Wicked Spirit, Wicked Weave, Wild Vines, Wilden Horn, Withering Soul, Witherite, Worm Tooth, Wraithbound Iesnium, Wrought Iron, Wyrmflame Draconium, Wyrmheart Gobber, Xpetrified Orb, Yellow Matter, Zanite, Zeiton, Zeiton Steel, Zephyr Celestium
 
 **Nerfed (4):** Gobber, Ianthium, Inferium, Prudentium
 
