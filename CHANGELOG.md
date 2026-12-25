@@ -135,7 +135,10 @@ new traits and stats the next time you log in.
   over blocks and other mods' versions, and tries again when tags arrive instead of keeping the flat colour.
 - Gear shading picks colours by how much of the item they cover, not just how colourful they are, so small specks
   and glows no longer tint the whole tool; it keeps more of an item's colours along the part, and gives the gear the
-  item's own outline colour when its rim has one (Overcharged gold and iron get their teal edge).
+  item's own outline colour when its rim has one (Overcharged gold and iron get their teal edge). The outline goes
+  round the gear's head and tip only, at the edge of the whole tool, not where the head meets the handle; handles,
+  grips, bindings and bowstrings keep the material's own colours.
+- Worn armor and elytra use the gentler shading too when a material asks for it (Dragon Heart).
 - The shading override list now holds 191 materials, from a review of every material: 173 keep the old picker and
   no outline, 2 keep their flat colour, 3 have colours set by hand (Dragon Heart, and the Hellforged Steel and
   Overcharged Allthemodium alloys, from their ingots), and 13 more from before.
