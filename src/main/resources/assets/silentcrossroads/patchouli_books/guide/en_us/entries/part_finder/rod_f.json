@@ -1,0 +1,56 @@
+{
+  "name": "Handles F-P",
+  "icon": "minecraft:stick",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 244,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Handles, traits F to P.$(br)$(li)$(l)Farsight:$() Farseer Arm II$(li)$(l)Fiery:$() Demon Metal, Red Geode, Blazegold, Blazing Quartz, Cinderforged Steel and 7 more$(li)$(l)Fireproof:$() Blazing Bone, Dragon Bone, Dragonbone$(li)$(l)Fireproof Core:$() Netherite Rod II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Flexible:$() Driftwood, Fish Bone, Treated Wood, Livingwood Twig, Dark Stick and 26 more$(li)$(l)Flux Capacitor:$() Fluxite, Resonant Conductium II, Overcharged Allthemodium III$(li)$(l)Forgotten Wrath:$() Forgotten Metal II, Elder Gaiasteel III, Doomforged Matter II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Gold Digger:$() Cthonic Gold, Soulgilt, Bouncing Gildsteel, Relic Gold II$(li)$(l)Grave Bane:$() Koboleton Bone II$(li)$(l)Gravitite Pulse:$() Gravitite, Skyborne Mithril, Zephyr Celestium II$(li)$(l)Gronckle Forged:$() Gronckle Iron II$(li)$(l)Hard:$() Chrome, Gearwright Alloy, Iridium, Stratine, Arc Chrome and 20 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Hardy:$() Dragonbone III$(li)$(l)Hazmat Grip:$() Plastic II$(li)$(l)Heat-Resistant:$() Nichrome, Blazing Crystal, Cinderforged Steel, Hearthfire Cinnabar, Nether Gobber and 6 more$(li)$(l)Heavy Blow:$() Fused Bone II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Holy:$() Pewter, Selenite, Soulium, Hallowed Gold II, Koboleton Bone and 9 more$(li)$(l)Ichor Flow:$() Ichorium III, Primordial Ichorium III, Ichorglass Matrix III$(li)$(l)Infinity Edge:$() Eternium III, Infinity III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Jagged:$() Void Crystal, Empowered Void Crystal, Werewolf Bone, Unstable Ingot, Crimson Alloy II and 8 more$(li)$(l)Kindling:$() Blazing Bone II$(li)$(l)Kraken Grip:$() Crab Leg II$(li)$(l)Lich Bane:$() Witchcraft Bone III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Light:$() Graphite, Crystallized Menril, Cuttlebone II, Dreamwood Twig II, HOP Graphite and 18 more$(li)$(l)Lucky:$() Ianthium, Prosperity, Brilliance, Emeradic Crystal, Gobber and 18 more$(li)$(l)Lucky Catch:$() Skelewag Bone II$(li)$(l)Lunar Fury:$() Werewolf Bone II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Lustrous:$() Refined Soulstone, Sapphire, Source Gem, Topaz Shard, Thaumium and 21 more$(li)$(l)Magnetic:$() Draconium II, Manaforged Draconium II, Draconic Matter II, Wyrmflame Draconium II, Awakened Draconium III and 5 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Malleable:$() Yellorium, Ferricore, Conductive Alloy, Cupronickel, Overcharged Iron and 23 more$(li)$(l)Mana Mend:$() Livingwood Twig, Manasteel, Dreamwood Twig II, Elementium, Elven Fluix and 12 more$(li)$(l)Mana Regen:$() Source Gem, Spellwoven Zeiton, Sourcesalt, Quadrivium Gold"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Mighty:$() Ludicrite II, Evil Infused Iron II, Inanite II, Red Matter III, Insanite III and 17 more$(li)$(l)Nitro:$() Nitroflame Dragonsteel III$(li)$(l)Organic:$() Amber, Livingwood Twig, Edelwood, Infused Iron, Ironwood II and 1 more$(li)$(l)Overclocked:$() Prometheum III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Overreach:$() Ichorglass Matrix III$(li)$(l)Phasing:$() Phantom Bone III$(li)$(l)Plunderer:$() Prescient Emerald II$(li)$(l)Polished:$() Arc Chrome$(li)$(l)Power Core:$() Battery Alloy$(li)$(l)Primal Aspects:$() Primordial Ichorium III$(li)$(l)Primal Weave:$() Mithminite Handle III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Prosperous:$() Fortune Crystal II$(li)$(l)Pyromancy:$() Pyrium II, Sunforged Pyrium II, Wyrmflame Draconium III"
+    }
+  ]
+}

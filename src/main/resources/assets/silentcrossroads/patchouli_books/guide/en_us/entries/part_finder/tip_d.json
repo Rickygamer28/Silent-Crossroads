@@ -1,0 +1,56 @@
+{
+  "name": "Tips D-H",
+  "icon": "minecraft:diamond",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 240,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tips, traits D to H.$(br)$(li)$(l)Dark Edge:$() Shadowquartz Copper$(li)$(l)Death Roll:$() Thrasher Tooth II, Mermaid's Gem III$(li)$(l)Deep Freeze:$() Icy Fang II, Glacite, Frostcircuit Steel II, Krampus Horn III, Ice Shard III and 1 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Dragon Strike: Fire:$() Fire Dragonsteel III, Dragonslayer Steel III, Nitroflame Dragonsteel III$(li)$(l)Dragon Strike: Ice:$() Ice Dragonsteel III, Frostforged Steel III, Glacial Gaiasteel III$(li)$(l)Dragon Strike: Lightning:$() Lightning Dragonsteel III, Stormcharged Steel III, Stormbloom Dragonsteel III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Dragonfire:$() Dragon Talon III, Nitroflame Dragonsteel III$(li)$(l)Dread:$() Dread Shard II, Cyclops Eye III$(li)$(l)Earthen Resonance:$() Soulgilt$(li)$(l)Echolocation:$() Whale Tooth II$(li)$(l)Elokosa Hunt:$() Elokosa Paw II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Emberforged:$() Dawnstone, Ember Crystal, Ember Shard, Infernal Dawnsteel II, Sunforged Pyrium II$(li)$(l)EMC Condensing:$() Vortex Steel$(li)$(l)Emperor's Venom:$() Emperor Scorpion Stinger III$(li)$(l)Endest Warp:$() Endest Pearl III$(li)$(l)Energised:$() Overcharged Gold"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Energite Cell:$() Adamant, Energite II, Spirit Dynamo II, Quantum Iridite II$(li)$(l)Energy Core:$() Chaos Heart III, Chaosforged Allthemodium III, Chaotic Violet Matter III$(li)$(l)Essence Harvest:$() Imperial Perfection II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Feeding Frenzy:$() Crab Claw II, Shark Tooth II, Karkinos Claw III$(li)$(l)Fiery:$() Demon Metal, Red Geode, Restonia Crystal, Blazegold, Blazing Quartz and 21 more$(li)$(l)Fireproof:$() Ingot of the Depths, Nethersteel$(li)$(l)Fission Core:$() Yellorium, Blutonium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Flexible:$() Crystallized Menril, Gobber, HOP Graphite, Pulsating Alloy, Nether Gobber and 5 more$(li)$(l)Flux Capacitor:$() Fluxite, Resonant Conductium II, Overcharged Allthemodium III$(li)$(l)Forgotten Wrath:$() Forgotten Metal II, Elder Gaiasteel III, Doomforged Matter II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Fortunate:$() Prosperity, Supreme Allthemodium III, Mossbound Iron, Sovereign Alloy III$(li)$(l)Frenzy:$() Shark Tooth II, Fang of the Hound Leader II$(li)$(l)Frostmaw's Wrath:$() Ice Crystal III$(li)$(l)Gaia's Bane:$() Gaia Spirit III, Elder Gaiasteel III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Ghast Bane:$() Fiery Tears III, Crepusculum Shard III$(li)$(l)Giant Slayer:$() Godforged Pearl IV$(li)$(l)Gold Digger:$() Cthonic Gold, Soulgilt, Bouncing Gildsteel II, Relic Gold II$(li)$(l)Gravitite Pulse:$() Gravitite, Skyborne Mithril, Zephyr Celestium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Grievous Wounds:$() Glass Shard, Dark Spike, Nightmare Claw II, Mantis Claw II, Emperor Scorpion Stinger III and 1 more$(li)$(l)Gronckle Forged:$() Gronckle Iron II$(li)$(l)Hard:$() Chrome, Gearwright Alloy, Arcanus Dark Matter, Dark Steel, Iridium and 52 more$(li)$(l)Heartwood:$() Creaking Heart II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Heat-Resistant:$() Dawnstone, Demon Metal, Nichrome, Red Geode, Blazegold and 19 more$(li)$(l)Heavy:$() Heavy Hook II$(li)$(l)Heavy Blow:$() Troll Tusk II, Hercules Horn II, Brute Tusk III, Minotaur Horn III, Antzilla Pincer III$(li)$(l)Hive Friend:$() Bee Stinger"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Holy:$() Pewter, Selenite, Soulium, Source Gem, Hallowed Gold II and 17 more$(li)$(l)Hydra Bane:$() Exanimate Essence III"
+    }
+  ]
+}

@@ -52,6 +52,8 @@ CATEGORIES = {
                None, None),
     "drill": ("The Drill", "A battery-powered Silent Gear drill, its parts, batteries and modules.",
               f"{NS}:drill_head", 7, None, None),
+    "part_finder": ("Part Finder", "Looking for a trait? Which materials give it on each part: grips, bindings, "
+                    "bowstrings, linings, tips and the rest.", "minecraft:spyglass", 8, None, None),
 }
 # Materials by Mod is split like the docs (tools/mod_names.py)
 MATERIAL_SECTIONS = {
@@ -328,6 +330,77 @@ def material_entries():
                           "text": material_card(mid), "flag": tag_flag(tag)})
         flag = None if mod == "minecraft" else f"mod:{mod}"
         out[f"{cat}/{mod}"] = (mod_name, icon, flag, pages)
+    return out
+
+
+# ---------------------------------------------------------------- Part Finder
+
+FINDER_PARTS = [  # part, icon, what the part is for, the most names a trait lists before "and N more"
+    ("binding", "minecraft:string", "Bindings tie a tool's head to its handle.", 0),
+    ("grip", "minecraft:leather", "Grips wrap a tool's handle.", 0),
+    ("cord", "minecraft:bow", "Bowstrings go on bows and crossbows.", 0),
+    ("fletching", "minecraft:feather", "Fletchings go on arrows; their traits work on the arrow when it hits.", 0),
+    ("lining", "minecraft:leather_chestplate", "Linings go inside armor.", 0),
+    ("tip", "minecraft:diamond", "Tips go on the end of a tool's head.", 5),
+    ("rod", "minecraft:stick", "Handles (rods) hold a tool together.", 5),
+    ("coating", "minecraft:amethyst_shard", "Coatings cover a tool's or armor piece's head.", 5),
+    ("setting", "minecraft:emerald", "Settings are the gem set into a ring or bracelet (Silent Gear's curios).", 5),
+]
+
+
+def part_finder_entries():
+    """Which Crossroads materials give each trait, part by part: the reverse of Silent Gear's material book."""
+    diff = json.load(open(os.path.join(ROOT, f"assets/{NS}/material_difficulty.json")))
+    by_part = {}
+    for f in sorted(os.listdir(os.path.join(ROOT, f"data/{NS}/silentgear_materials"))):
+        mid = f[:-5]
+        for key, prop in material_json(mid).get("properties", {}).items():
+            part = key.split(":", 1)[-1]
+            for t in prop.get("traits", []):
+                by_part.setdefault(part, {}).setdefault(t["trait"], {})[mid] = t.get("level", 1)
+    out = {"part_finder/overview": ("Using the Part Finder", "minecraft:spyglass", None, text(
+        "Silent Gear's material book goes material by material. The Part Finder goes the other way: pick a part, "
+        "find the trait you want, and see which materials give it on that part.",
+        "Materials are listed easiest to get first (their difficulty, as on their pages under Materials by Mod). A "
+        "level after a name (II, III) means that material gives the trait stronger; no number means level I.$(br2)"
+        "The lists cover every Silent Crossroads material, so a few may come from mods your pack doesn't have. "
+        "Silent Gear's own book only shows the ones you can make."))}
+    for part, icon, what, cap in FINDER_PARTS:
+        traits = by_part.get(part, {})
+        if not traits:
+            continue
+        lines = []
+        for tid in sorted(traits, key=lambda t: trait_name(t).lower()):
+            mats = sorted(traits[tid].items(), key=lambda x: (diff.get(x[0], {}).get("d", 9), name_of(x[0]).lower()))
+            names = [name_of(m) + (f" {ROMAN_LV[lv]}" if lv > 1 else "") for m, lv in mats]
+            more = len(names) - cap if cap and len(names) > cap else 0
+            shown = names[:cap] if more else names
+            lines.append(f"$(l){trait_name(tid)}:$() " + ", ".join(shown) + (f" and {more} more" if more else ""))
+        n = len({m for v in traits.values() for m in v})
+        intro = (f"{what} {n} Silent Crossroads materials make {PARTS[part].lower()}s, with {len(traits)} traits "
+                 "between them." + (" Each trait lists its easiest materials first." if cap else ""))
+        # a long list goes in a few entries by the traits' first letters (Tips A-D, Tips E-K...), so a trait is a
+        # couple of page turns away rather than forty
+        letters = {}
+        for line in lines:
+            letters.setdefault(re.sub(r"^\$\(l\)", "", line)[0].upper(), []).append(line)
+        groups, cur = [], []
+        for letter in sorted(letters):
+            trial = cur + [letter]
+            if cur and len(fit_pages(paged(None, [l for x in trial for l in letters[x]], intro=intro))) > 12:
+                groups.append(cur)
+                trial = [letter]
+            cur = trial
+        if groups and len(fit_pages(paged(None, [l for x in cur for l in letters[x]]))) <= 3:
+            groups[-1] += cur  # a short tail joins the entry before it
+        else:
+            groups.append(cur)
+        for i, g in enumerate(groups):
+            name = PARTS[part] + "s" + (f" {g[0]}-{g[-1]}" if len(groups) > 1 and len(g) > 1 else
+                                         f" {g[0]}" if len(groups) > 1 else "")
+            path = f"part_finder/{part}" + (f"_{g[0].lower()}" if len(groups) > 1 else "")
+            out[path] = (name, icon, None, paged(None, [l for x in g for l in letters[x]],
+                                                 intro=intro if i == 0 else f"{PARTS[part]}s, traits {g[0]} to {g[-1]}."))
     return out
 
 
@@ -610,6 +683,7 @@ def entries():
         **material_entries(),
         **foundry_entries(),
         **bonus_entries(),
+        **part_finder_entries(),
     }
 
 
@@ -698,7 +772,7 @@ def fit_pages(pages):
 # item that isn't in the game. So an icon from another mod (or one of our items that only exists with other mods)
 # is given as a texture instead: tools/guide_icons.json maps those items to their textures (from the mods' jars).
 ICON_TEXTURES = None
-VANILLA_MISSING = {"minecraft:creaking_heart"}  # 1.21.4 items a backport mod adds under the minecraft namespace
+VANILLA_MISSING = {"minecraft:creaking_heart", "minecraft:resin_clump", "minecraft:resin_brick", "minecraft:pale_oak_log"}  # 1.21.4 items a backport mod adds under the minecraft namespace
 
 
 def safe_icon(icon, fallback="minecraft:book"):

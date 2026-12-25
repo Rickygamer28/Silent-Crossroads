@@ -1,0 +1,40 @@
+{
+  "name": "Coatings O-R",
+  "icon": "minecraft:amethyst_shard",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 250,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coatings, traits O to R.$(br)$(li)$(l)Onyx Guard:$() Heart of Diamond II$(li)$(l)Ordo:$() Ordo Vis Crystal$(li)$(l)Organic:$() Honey Crystal, Komodo Spit II, Straddlite II, Tertium, Insect Chitin II and 2 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Overcharge:$() Charged Void Metal II, Phantom Voidmetal II, Prometheum II, Umbral Eclipse II$(li)$(l)Overclocked:$() Insanite III, Prometheum III$(li)$(l)Overdrive:$() Overcharged Allthemodium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Overreach:$() Vibranium-Allthemodium Alloy II, Crystal Matrix III, Unobtainium-Allthemodium Alloy II, Ichorglass Matrix III, Eternium III and 2 more$(li)$(l)Paralytic Venom:$() Speed Stinger Scales II$(li)$(l)Perditio:$() Perditio Vis Crystal$(li)$(l)Perfect Harvest:$() Imperial Perfection II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Phantom Edge:$() Phantom Voidmetal II$(li)$(l)Phasing:$() Ghost Ingot II, Antimatter III, Phantom Voidmetal II, Umbral Eclipse II$(li)$(l)Pixie's Grace:$() Pixie Dust II$(li)$(l)Plunderer:$() Empowered Emeradic Crystal, Piglich Heart III, Prescient Emerald II, Bountiful Insanite II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Polished:$() Diamond Lattice II, Empowered Diamatine Crystal II$(li)$(l)Power Core:$() Inanite II$(li)$(l)Prescience:$() Prescient Emerald II$(li)$(l)Primal Aspects:$() Primordial Pearl II, Primordial Ichorium II, Ichorglass Matrix II$(li)$(l)Primal Surge:$() Mithminite II, Umbral Mithminite II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Primordial Ichor:$() Primordial Ichorium II$(li)$(l)Pyromancy:$() Pyrium II, Sunforged Pyrium II, Wyrmflame Draconium III$(li)$(l)Quantum Tunnel:$() Quantum Alloy II$(li)$(l)Radiation Shield:$() Atomic Alloy II, Dwarf Star Alloy II, Collapsar Steel II, Antimatter IV, Antzilla Scale IV and 2 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Reach:$() Prescient Crystal II, Enderite II$(li)$(l)Recall:$() End Steel, Enderite II, Endbound Alloy III$(li)$(l)Red Matter Plate:$() Red Matter$(li)$(l)Refractive:$() Rose Quartz, Amethyst Crab Shell, Dragonstone, Crystal Matrix"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Renew:$() Blood Sac II, Terrasteel II, Fiery Blood III, Awakened Supremium II, Primordial Pearl III and 14 more$(li)$(l)Replant:$() Tertium, Imperium, Imperial Perfection, Supremium, Awakened Supremium and 4 more$(li)$(l)Rustic:$() Bison Fur II"
+    }
+  ]
+}

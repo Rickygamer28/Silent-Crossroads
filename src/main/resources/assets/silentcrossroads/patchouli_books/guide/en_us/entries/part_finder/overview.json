@@ -1,0 +1,20 @@
+{
+  "name": "Using the Part Finder",
+  "icon": "minecraft:spyglass",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 233,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear's material book goes material by material. The Part Finder goes the other way: pick a part, find the trait you want, and see which materials give it on that part."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Materials are listed easiest to get first (their difficulty, as on their pages under Materials by Mod). A level after a name (II, III) means that material gives the trait stronger; no number means level I.$(br2)The lists cover every Silent Crossroads material, so a few may come from mods your pack doesn't have."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear's own book only shows the ones you can make."
+    }
+  ]
+}

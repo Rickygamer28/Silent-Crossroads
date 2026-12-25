@@ -1,0 +1,36 @@
+{
+  "name": "Grips",
+  "icon": "minecraft:leather",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 235,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grips wrap a tool's handle. 48 Silent Crossroads materials make grips, with 37 traits between them.$(br)$(li)$(l)Arcane Focus:$() Magic Cloth$(li)$(l)Bonded:$() Hemp Fabric$(li)$(l)Brilliant:$() Emperor's Cloth$(li)$(l)Capturing:$() Timeworn Fabric II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Chilled:$() Shimmerweave Fabric, Alpha Yeti Fur IV$(li)$(l)Cursed:$() Wicked Weave$(li)$(l)Dispel:$() Disjunction Cloth III$(li)$(l)Dragon's Vigor:$() Dragonskin III$(li)$(l)Dread:$() Monster Skin II$(li)$(l)Enchanted Weave:$() Enchanted Fabric II, Spellbinding Cloth II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Rubber Sheet, Magic Cloth, Manaweave Cloth, Shimmerweave Fabric, Tanned Leather, Treated Leather, Thaumic Fabric, Antlion Fur II, Ashen Fabric II, Bison Fur Strand II, Enchanted Fabric II, Kangaroo Hide II, Mithril Weave II, Monster Skin II, Silk II, Tattered Cloth II, Timeworn Fabric II, Ravager Hide II, Shed Snake Skin II, Werewolf Fur II, Hogskin II, Troll Leather II, Zeith Fur II, Disjunction Cloth III, Naga Scale III, Wicked Weave III, Yeti Fur III, Emperor's Cloth III, Old Cloth III, Soulwoven Silk IV, Dragonskin IV, Adaminite Fabric IV, Mithminite Fabric IV"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Frenzy:$() Bonded Leather, Monster Skin II$(li)$(l)Hard:$() Troll Leather II$(li)$(l)Hardy:$() Hemp Fabric$(li)$(l)Hazmat Grip:$() Rubber Sheet$(li)$(l)Heat-Resistant:$() Ashen Fabric II$(li)$(l)Holy:$() Soulwoven Silk IV$(li)$(l)Jagged:$() Werewolf Fur II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Knockback:$() Ravager Hide II$(li)$(l)Lich Bane:$() Great Naga Scale III$(li)$(l)Light:$() Silk II, Shed Snake Skin II$(li)$(l)Lucky:$() Enchanted Fabric II, Racoon Tail II$(li)$(l)Lunar Fury:$() Werewolf Fur II$(li)$(l)Mana Mend:$() Manaweave Cloth$(li)$(l)Plunderer:$() Racoon Tail II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Primal Weave:$() Adaminite Fabric III, Mithminite Fabric III$(li)$(l)Quickdraw:$() Timeworn Fabric II$(li)$(l)Ravager:$() Ravager Hide II$(li)$(l)Serpent Skin:$() Sea Serpent Scale II$(li)$(l)Shade:$() Tattered Cloth II$(li)$(l)Soft:$() Dried Kelp II, Rotten Flesh II, Bear Fur, Arctic Fur"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Spell Damage:$() Magebloom Fiber$(li)$(l)Stampede:$() Bison Fur Strand II$(li)$(l)Sturdy:$() Rope, Treated Leather, Sea Serpent Scale II, Great Naga Scale III, Alpha Yeti Fur IV$(li)$(l)Swift Casting:$() Mithril Weave II$(li)$(l)Trophy Hunter:$() Emperor's Cloth III$(li)$(l)Unbreakable:$() Ichor Cloth"
+    }
+  ]
+}

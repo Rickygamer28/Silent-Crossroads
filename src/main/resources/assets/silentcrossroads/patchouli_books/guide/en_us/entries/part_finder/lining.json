@@ -1,0 +1,48 @@
+{
+  "name": "Linings",
+  "icon": "minecraft:leather_chestplate",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 238,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Linings go inside armor. 50 Silent Crossroads materials make linings, with 47 traits between them.$(br)$(li)$(l)Adamant:$() Adaminite Fabric III$(li)$(l)Aquatic:$() Naga Scale III$(li)$(l)Ashen Ward:$() Ash, Ashen Fabric II, Fireproof Scalemail II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Bastion:$() Bonded Leather, Bear Fur II, Monster Skin II, Ravager Hide II, Troll Leather II, Zeith Fur II, Arctic Fur III, Alpha Yeti Fur IV$(li)$(l)Beastmaster:$() Bear Fur II, Werewolf Fur II$(li)$(l)Bioluminescent:$() Luminous Jelly II$(li)$(l)Bounce:$() Goo, Maze Slime$(li)$(l)Bounding:$() Kangaroo Hide II, Maze Slime III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Chainmail:$() Steel Chainmail II$(li)$(l)Chant Ward:$() Manaweave Cloth, Tattered Cloth II, Spellbinding Cloth II, Wicked Weave III, Old Cloth III, Dragonskin III$(li)$(l)Charmed:$() Emperor's Cloth III$(li)$(l)Disjunction:$() Disjunction Cloth III$(li)$(l)Dodge:$() Tanned Leather"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Dragonhide:$() Dragonskin III$(li)$(l)Eldritch Whisper:$() Magic Cloth$(li)$(l)Enchanted Weave:$() Spellbinding Cloth II$(li)$(l)Evasive:$() Timeworn Fabric II$(li)$(l)Flame Ward:$() Ash, Fireproof Scalemail"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Hemp Fabric, Rubber Sheet, Magic Cloth, Manaweave Cloth, Shimmerweave Fabric, Tanned Leather, Treated Leather, Thaumic Fabric, Antlion Fur II, Bison Fur II, Bison Fur Strand II, Enchanted Fabric II, Kangaroo Hide II, Luminous Jelly II, Monster Skin II, Tattered Cloth II, Timeworn Fabric II, Centipede II, Ravager Hide II, Shed Snake Skin II, Werewolf Fur II, Hogskin II, Zeith Fur II, Disjunction Cloth III, Naga Scale III, Yeti Fur III, Emperor's Cloth III, Old Cloth III, Adaminite Fabric IV, Mithminite Fabric IV"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Frostproof:$() Shimmerweave Fabric, Bison Fur II, Bison Fur Strand II, Zeith Fur II, Yeti Fur III$(li)$(l)Hearty:$() Canvas$(li)$(l)Heat-Resistant:$() Ash, Antlion Fur II, Ashen Fabric II, Fireproof Scalemail II$(li)$(l)Insulated:$() Rubber Sheet$(li)$(l)Kinetic Absorb:$() Treated Leather"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Light:$() Hemp Fabric, Tanned Leather, Thaumic Fabric, Kangaroo Hide II, Racoon Tail II, Ichor Cloth IV$(li)$(l)Lucky:$() Enchanted Fabric II$(li)$(l)Mana Mend:$() Manaweave Cloth$(li)$(l)Mana Regen:$() Magebloom Fiber$(li)$(l)Mana Well:$() Magic Cloth, Hogskin II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Moonwalker:$() Werewolf Fur II$(li)$(l)Organic:$() Bear Fur II$(li)$(l)Renew:$() Adaminite Fabric IV$(li)$(l)Riposte:$() Steel Chainmail$(li)$(l)Sand Runner:$() Antlion Fur II$(li)$(l)Shade:$() Racoon Tail II$(li)$(l)Slime Bounce:$() Goo III, Maze Slime III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Snow Queen Bane:$() Arctic Fur III$(li)$(l)Snow Walker:$() Zeith Fur, Arctic Fur, Alpha Yeti Fur$(li)$(l)Soft:$() Rotten Flesh II$(li)$(l)Stellar:$() Mithminite Fabric III$(li)$(l)Sturdy:$() Treated Leather, Troll Leather II, Alpha Yeti Fur IV$(li)$(l)Swift Sneak:$() Shed Snake Skin"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Swift Swim:$() Dried Kelp$(li)$(l)Troll Hide:$() Troll Leather II$(li)$(l)Unbreakable:$() Ichor Cloth$(li)$(l)Vis Weave:$() Thaumic Fabric$(li)$(l)Void Ward:$() Wicked Weave"
+    }
+  ]
+}

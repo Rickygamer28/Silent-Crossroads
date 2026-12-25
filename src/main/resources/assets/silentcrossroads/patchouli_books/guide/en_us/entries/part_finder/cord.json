@@ -1,0 +1,24 @@
+{
+  "name": "Bowstrings",
+  "icon": "minecraft:bow",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 236,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Bowstrings go on bows and crossbows. 28 Silent Crossroads materials make bowstrings, with 9 traits between them.$(br)$(li)$(l)Aquatic:$() Lost Tentacle II$(li)$(l)Arcane Focus:$() Mithril Weave II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Deadeye:$() Spring Wire, Carbon Fibre II, Red Thread II, Soulwoven Silk III$(li)$(l)Fletcher:$() Golden String, Enchanted String II, Silk, Red String II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Flexible:$() Dried Kelp, Flax Fibre, Magebloom Fiber, Mana String, Twisting Vines, Weeping Vines, Bison Fur Strand II, Carbon Fibre II, Mithril Weave II, Elastic Tendon II, Lost Tentacle II$(li)$(l)Light:$() Carbon Fibre II$(li)$(l)Point Blank:$() Twistytwig, Elastic Tendon II, Lost Tentacle II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Reel In:$() Copper Line, Fishing Line, Golden Line, Iron Line, Diamond Line II$(li)$(l)Steady Aim:$() Blank Thread, Magebloom Fiber, Quartz Fiber, Esoteric Spool II, Warden Tendril II"
+    }
+  ]
+}

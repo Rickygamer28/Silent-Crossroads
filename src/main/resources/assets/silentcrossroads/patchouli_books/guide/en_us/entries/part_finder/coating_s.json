@@ -1,0 +1,52 @@
+{
+  "name": "Coatings S",
+  "icon": "minecraft:amethyst_shard",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 251,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coatings, traits S to S.$(br)$(li)$(l)Sacred Spirit:$() Sacred Spirit II$(li)$(l)Scaled:$() Lizzy Scale II, Drake Backplate II, Insect Chitin II, Nightmare Scale III, Primordial Scute III and 1 more$(li)$(l)Sculk Bane:$() Resonarium II$(li)$(l)Sculk Silence:$() Heart of the Deep III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Searing:$() Magma Cream II$(li)$(l)Second Wind:$() Heart of Diamond, Duratium, Collapsar Steel, Cursium, Dragon Heart and 6 more$(li)$(l)Serpent Skin:$() Sea Serpent Scale II$(li)$(l)Serrated:$() Komodo Spit II$(li)$(l)Shade:$() Night Fury Scales II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Shell Retreat:$() Big Snail Shell II, Crab Shell II, Snail Shell II$(li)$(l)Shell Up:$() Big Snail Shell II, Snail Shell II, Amethyst Crab Shell II, Spiked Turtle Shell II, Comically Large Nautilus Shell II and 1 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Shield Capacitor:$() Awakened Draconium II, Awakened Red Matter II, Chaosforged Allthemodium II, Draconic Vibranium II, Neutronic Draconium II and 1 more$(li)$(l)Siren Ward:$() Shiny Scale II$(li)$(l)Sky Walker:$() Phantom Powder II$(li)$(l)Skyborn:$() Aerogel II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Snow Queen Bane:$() Crepusculum Shard III$(li)$(l)Snow Walker:$() Bison Fur, Permafrost Shard, Ice Dragon Scales, Ice Dragonsteel$(li)$(l)Solar Cell:$() Basic Photovoltaic Cell, Photovoltaic Cell II, Elite Photovoltaic Cell II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Soul Forged:$() Allthemodium II, Overcharged Allthemodium II, Supreme Allthemodium II, Unobtainium-Allthemodium Alloy II, Chaosforged Allthemodium II$(li)$(l)Soul Leech:$() Sentient Plate, Nefarious III$(li)$(l)Soulbound:$() Cursium$(li)$(l)Sovereign:$() Sovereign Alloy II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Spiked:$() Spiny Shell II, Spiked Turtle Shell II, Deadly Nadder Scales II$(li)$(l)Stampede:$() Bison Fur II$(li)$(l)Starborn:$() Etherium III$(li)$(l)Starborn Drift:$() Starborn Vibranium II$(li)$(l)Starlit:$() Eclipsed Starmetal II, Starborn Vibranium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Static Charge:$() Skrill Scales II, Stormcharged Steel II$(li)$(l)Steadfast:$() Adamant, Elderscale$(li)$(l)Stellar:$() Purple Geode, Wyrmheart Gobber, Primordial Pearl III, Eclipsed Starmetal III, Starborn Vibranium III and 2 more$(li)$(l)Sticky Honey:$() Honey Crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Storm Plate:$() Lightning Dragonsteel$(li)$(l)Stormbloom:$() Stormbloom Dragonsteel II$(li)$(l)Stormcaller:$() Essence of the Storm III, Lightning Dragon Heart III, Lightning Dragonsteel II, Stormcharged Steel II, Stormbloom Dragonsteel II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Sturdy:$() Resin Brick, Mysterious Scrap Metal, Terra Vis Crystal, Sentient Plate, Crab Shell II and 20 more$(li)$(l)Sunfire:$() Sunforged Pyrium II$(li)$(l)Supreme Harvest:$() Supreme Allthemodium II$(li)$(l)Swift Swim:$() Aqua Vis Crystal, Sea Serpent Scale II, Aqueous Spirit III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Synergistic:$() Mimicream II"
+    }
+  ]
+}
