@@ -261,9 +261,13 @@ public final class MaterialPalettes {
 
         List<Frames> read = new ArrayList<>();
         boolean fromFile = false;
+        int missing = 0;
         for (Map.Entry<TextureAtlasSprite, Integer> e : layers.entrySet()) {
             TextureAtlasSprite sprite = e.getKey();
-            if (sprite.contents().name().equals(MissingTextureAtlasSprite.getLocation())) continue;
+            if (sprite.contents().name().equals(MissingTextureAtlasSprite.getLocation())) {
+                missing++;
+                continue;
+            }
             Frames f = Frames.fromSprite(sprite);
             if (f == null) {
                 f = Frames.read(sprite.contents().name());
@@ -274,6 +278,8 @@ public final class MaterialPalettes {
             if (tint != -1) f.tint(tint & 0xFFFFFF);
             read.add(f);
         }
+        // no texture at all (the game shows the purple and black pattern): drawing it would only pick up that pattern
+        if (read.isEmpty() && missing == layers.size()) return Read.failed("the item has no texture (the game shows the missing-texture pattern)");
         if (read.isEmpty()) return snapshot(stack, drawNow, "drawn off-screen (no texture of the item could be read)");
         Frames base = read.get(0);
         for (Frames f : read) if (f.order.length > base.order.length) base = f;
