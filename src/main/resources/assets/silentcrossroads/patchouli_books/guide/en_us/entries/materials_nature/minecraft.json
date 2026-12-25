@@ -19,7 +19,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dried_kelp",
       "title": "Dried Kelp",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Binding, Lining, Bowstring, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Soft II, Swift Swim I, Hearty I (head); Flexible I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Binding, Lining, Bowstring, Fletching.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Soft II, Swift Swim I, Hearty I (head); Flexible I (binding, bowstring).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dried_kelp"
     },
     {
@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/rotten_flesh",
       "title": "Rotten Flesh",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Yummy I, Hungering I (head); Soft II (grip).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Head, Grip, Lining.$(br)$(metal)$(l)Head:$() 0 durability.$(br)$(metal)$(l)Traits:$() Yummy I, Hungering I (head); Soft II (grip, lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_rotten_flesh"
     },
     {

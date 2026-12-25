@@ -211,7 +211,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/troll_leather",
       "title": "Troll Leather",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Hard II (grip); Sturdy II, Bastion II, Troll Hide II (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Hard II (grip, binding); Sturdy II, Bastion II, Troll Hide II (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_troll_leather"
     },
     {

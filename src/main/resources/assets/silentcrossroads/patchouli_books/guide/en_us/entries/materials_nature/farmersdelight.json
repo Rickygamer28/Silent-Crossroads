@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/canvas",
       "title": "Canvas",
-      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Hearty I (lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Straw.",
+      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip, binding); Hearty I (lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): made from Straw.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_canvas"
     },
     {

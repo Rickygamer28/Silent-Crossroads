@@ -12,21 +12,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/aerial_spirit",
       "title": "Aerial Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aerial Spirit III, Moonwalker III (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): dropped by mobs in the Overworld, after Paltaeria.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aerial Spirit III, Moonwalker III (coating, setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): dropped by mobs in the Overworld, after Paltaeria.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_aerial_spirit"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/aqueous_spirit",
       "title": "Aqueous Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aqueous Spirit III, Swift Swim III (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld, after Mermaid's Gem.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aqueous Spirit III, Swift Swim III (coating, setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld, after Mermaid's Gem.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_aqueous_spirit"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/arcane_spirit",
       "title": "Arcane Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Arcane Spirit II, Lucky II (coating).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Arcane Spirit II, Lucky II (coating, setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_arcane_spirit"
     },
     {
@@ -59,14 +59,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/earthen_spirit",
       "title": "Earthen Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Earthen Spirit II, Bastion II (coating).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Earthen Spirit II, Bastion II (coating, setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_earthen_spirit"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/eldritch_spirit",
       "title": "Eldritch Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Eldritch Spirit II, Mighty II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Eldritch Spirit II, Mighty II (coating, setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_eldritch_spirit"
     },
     {
@@ -129,7 +129,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/umbral_spirit",
       "title": "Umbral Spirit",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Umbral Spirit III, Kitty Vision I (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Umbral Spirit III, Kitty Vision I (coating, setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_umbral_spirit"
     },
     {

@@ -235,13 +235,22 @@ def material_card(mid):
         tier = main.get("harvest_tier", {}).get("name", "")
         dur = main["durability"]["value"] if isinstance(main["durability"], dict) else main["durability"]
         lines.append(f"$(metal)$(l)Head:$() {tier.replace('_', ' ').title() + ' tier, ' if tier else ''}{round(dur)} durability.")
-    shown, seen = [], set()
+    # up to two groups of traits, each naming every part that carries exactly those traits (a grip and a binding of
+    # the same cloth often share theirs), and no trait shown twice
+    groups, seen = [], set()
     for part in ("main", "coating", "rod", "tip", "grip", "binding", "lining", "setting", "cord", "fletching"):
-        traits = [t for t in props.get(part, {}).get("traits", []) if t["trait"] not in seen][:3]
-        seen |= {t["trait"] for t in props.get(part, {}).get("traits", [])}
-        if traits and len(shown) < 2:
-            names = [f"{trait_name(t['trait'])} {ROMAN_LV[min(10, t.get('level', 1))]}" for t in traits]
-            shown.append(f"{', '.join(names)} ({PARTS[part].lower()})")
+        full = props.get(part, {}).get("traits", [])
+        key = sorted((t["trait"], t.get("level", 1)) for t in full)
+        same = next((g for g in groups if key and g["key"] == key), None)
+        if same:
+            same["parts"].append(part)
+            continue
+        traits = [t for t in full if t["trait"] not in seen][:3]
+        seen |= {t["trait"] for t in full}
+        if traits and len(groups) < 2:
+            groups.append({"key": key, "traits": traits, "parts": [part]})
+    shown = [f"{', '.join(trait_name(t['trait']) + ' ' + ROMAN_LV[min(10, t.get('level', 1))] for t in g['traits'])} "
+             f"({', '.join(PARTS[p].lower() for p in g['parts'])})" for g in groups]
     if shown:
         lines.append("$(metal)$(l)Traits:$() " + "; ".join(shown) + ".")
     import difficulty_info

@@ -73,14 +73,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/tattered_cloth",
       "title": "Tattered Cloth",
-      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Shade II (grip); Chant Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Shade II (grip, binding); Chant Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tattered_cloth"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/wicked_weave",
       "title": "Wicked Weave",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible III, Cursed I (grip); Chant Ward III, Void Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Shadow Gem.",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible III, Cursed I (grip, binding); Chant Ward III, Void Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Shadow Gem.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_wicked_weave"
     },
     {
