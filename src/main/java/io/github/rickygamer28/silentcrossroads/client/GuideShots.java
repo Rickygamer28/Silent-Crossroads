@@ -36,6 +36,8 @@ public final class GuideShots {
             {"gear_forge/building", "0"}, {"gear_forge/building", "2"}, {"gear_forge/building", "4"},
             {"gear_forge/building", "6"}, {"gear_forge/mixing", "0"},
             {"addons/casts", "0"}, {"drill/overview", "0"}, {"drill/crafting", "0"},
+            {"part_finder/overview", "0"}, {"part_finder/grip", "0"}, {"part_finder/fletching", "0"},
+            {"part_finder/tip_a", "0"}, {"part_finder/tip_a", "1"},
     };
 
     private static int step = 0;
