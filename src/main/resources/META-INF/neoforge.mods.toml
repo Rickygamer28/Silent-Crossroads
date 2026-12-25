@@ -17,6 +17,9 @@ logoFile = "silentcrossroads_logo.png"
 displayURL = "https://github.com/Rickygamer28/Silent-Crossroads"
 credits = "Many materials ported from SilentCompat by dragoni7 (MIT)"
 
+[[accessTransformers]]
+file = "META-INF/accesstransformer.cfg"
+
 [[dependencies.${mod_id}]]
 modId = "neoforge"
 type = "required"

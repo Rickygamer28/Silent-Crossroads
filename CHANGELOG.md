@@ -99,6 +99,8 @@ new traits and stats the next time you log in.
 - `/silentcrossroads export materials [usable|crossroads|alloys|all]` writes every material's stats, traits, stage and
   difficulty to a spreadsheet.
 - Data condition `silentcrossroads:alloy` for datapacks.
+- `/crossroads_shading report` (client side) writes `silentcrossroads/shading_report.txt`: where gear shading took each
+  material's colours from, and why any fell back to the flat display colour.
 - `config/silentcrossroads/difficulty.json`: give other mods' materials a difficulty score (where they come from, which
   dimension, a boss, what they're made from), scored with the same rules as Silent Crossroads' own, and add your
   pack's dimensions. Every other metal and gem gets an estimate from its mining tier. The scores show in JEI/EMI and the export.
@@ -126,6 +128,9 @@ new traits and stats the next time you log in.
 
 - Bows, crossbows and slingshots are drawn with gear shading in every pull state, and worn Silent Gear armor is shaded
   from its coating's colours.
+- Gear shading finds more materials' colours: it reads item textures as the game loaded them (so textures a mod builds
+  while loading work), draws items rendered by code off-screen to read them, picks the material's own item from a tag
+  over blocks and other mods' versions, and tries again when tags arrive instead of keeping the flat colour.
 
 ### Traits that were folded into another
 

@@ -14,6 +14,15 @@ public final class AlloyTextures {
         modBus.addListener(AlloyTextures::onSpriteSourceTypes);
         io.github.rickygamer28.silentcrossroads.client.shading.BandedItemModels.register(modBus);
         io.github.rickygamer28.silentcrossroads.client.shading.CrossroadsElytraLayer.register(modBus);
+        // gear shading colours: items drawn by code are drawn off-screen between frames; /crossroads_shading report
+        io.github.rickygamer28.silentcrossroads.client.shading.ItemSnapshots.register();
+        io.github.rickygamer28.silentcrossroads.client.shading.ShadingReport.register();
+        // a material's item comes from its tag: when tags arrive or change, work the palettes out again
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.TagsUpdatedEvent event) -> {
+            io.github.rickygamer28.silentcrossroads.client.shading.MaterialPalettes.forgetPalettes();
+            net.minecraft.client.Minecraft mc = net.minecraft.client.Minecraft.getInstance();
+            if (mc != null) mc.execute(io.github.rickygamer28.silentcrossroads.client.shading.MaterialPalettes::refreshRenderers);
+        });
         // gear shading options: the strength goes to the colour maths; a change clears what was made with the old one
         modBus.addListener((net.neoforged.fml.event.config.ModConfigEvent.Loading event) -> {
             if (event.getConfig().getSpec() == io.github.rickygamer28.silentcrossroads.ClientConfig.SPEC) {
