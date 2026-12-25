@@ -12,7 +12,8 @@ import java.util.Map;
  * OKLab: shadows darker and hue-shifted (warm colours towards amber, cool ones towards violet), highlights lighter,
  * softer and a touch warmer.</li>
  * <li>{@link #pickBases}: the main colours of a material's item texture, section by section along it, so an item with
- * several colours (Infinity's rainbow, a two-tone ingot) keeps them in the order they sit on it.</li>
+ * several colours (Infinity's rainbow, a two-tone ingot) keeps them in the order they sit on it; {@link #pickOutline}:
+ * its rim colour, when it has one of its own.</li>
  * <li>{@link #split}: a grey part texture cut into bands by shade level and by place along the part; each band is drawn
  * as a white mask tinted with its own colour.</li>
  * </ul>
@@ -127,13 +128,190 @@ public final class GearShading {
 
     // ------------------------------------------------------------------------------------------ picking colours
 
+    /** How much more a pixel's colourfulness counts than its area when a section of an item picks its colour. */
+    private static final double COLOURFUL_WEIGHT = 10.0;
+
     /**
-     * The main colours of one frame of an item texture: the item is cut into 8 sections along it (left to right along
+     * The main colours of one frame of an item texture. The item is cut into 12 sections along it (left to right
+     * along the bar, as an ingot lies); in each, its brighter pixels are grouped by hue and the group with the most
+     * weight wins, a pixel weighing 1 plus 10 times its colourfulness: a big patch of the material's own colour beats
+     * a few bright specks, and a real colourful patch still beats grey. The item's outline is left out (it goes to
+     * {@link #pickOutline}). Neighbouring sections with near the same colour merge; very dark colours are lifted a
+     * little so the shading stays readable.
+     */
+    public static int[] pickBases(int[] argb, int w, int h) {
+        return pickBases(argb, w, h, COLOURFUL_WEIGHT);
+    }
+
+    /** As {@link #pickBases(int[], int, int)} with another weight for colourfulness (2: the biggest group wins). */
+    public static int[] pickBases(int[] argb, int w, int h, double colourful) {
+        argb = solidified(argb);
+        boolean[] inner = innerPixels(argb, w, h);
+        int opaque = 0, kept = 0;
+        for (int i = 0; i < argb.length; i++) {
+            if ((argb[i] >>> 24) > 200) {
+                opaque++;
+                if (inner[i]) kept++;
+            }
+        }
+        boolean useInner = kept >= opaque * 0.3;
+        List<double[]> labs = new ArrayList<>();
+        List<Double> axis = new ArrayList<>();
+        double lo = Double.MAX_VALUE, hi = -Double.MAX_VALUE;
+        for (int y = 0; y < h; y++) {
+            for (int x = 0; x < w; x++) {
+                int i = y * w + x;
+                if ((argb[i] >>> 24) <= 200 || (useInner && !inner[i])) continue;
+                labs.add(toLab(argb[i] & 0xFFFFFF));
+                double v = x - 0.35 * y;
+                axis.add(v);
+                lo = Math.min(lo, v);
+                hi = Math.max(hi, v);
+            }
+        }
+        if (labs.isEmpty()) return new int[0];
+        double[] along = new double[labs.size()];
+        for (int i = 0; i < along.length; i++) along[i] = hi > lo ? (axis.get(i) - lo) / (hi - lo) : 0.5;
+        double[] Ls = labs.stream().mapToDouble(l -> l[0]).sorted().toArray();
+        double loL = Ls[(int) (Ls.length * 0.45)], hiL = Ls[Math.max(0, (int) (Ls.length * 0.97) - 1)];
+        int slices = 12;
+        List<double[]> bases = new ArrayList<>();
+        for (int k = 0; k < slices; k++) {
+            List<double[]> sel = new ArrayList<>(), all = new ArrayList<>();
+            for (int i = 0; i < labs.size(); i++) {
+                if (along[i] < (double) k / slices || along[i] > (double) (k + 1) / slices + 1e-9) continue;
+                all.add(labs.get(i));
+                if (labs.get(i)[0] >= loL && labs.get(i)[0] <= hiL) sel.add(labs.get(i));
+            }
+            if (sel.isEmpty()) sel = all;
+            if (sel.isEmpty()) continue;
+            Map<Integer, List<double[]>> bins = new HashMap<>();
+            for (double[] l : sel) bins.computeIfAbsent(hueBin(l, 0.04), kk -> new ArrayList<>()).add(l);
+            List<double[]> best = null;
+            double bestW = -1;
+            for (List<double[]> v : bins.values()) {
+                double wsum = 0;
+                for (double[] l : v) wsum += 1 + colourful * Math.hypot(l[1], l[2]);
+                if (wsum > bestW) {
+                    bestW = wsum;
+                    best = v;
+                }
+            }
+            double[] m = mean(best);
+            bases.add(new double[]{Math.max(m[0], 0.45), m[1], m[2]});
+        }
+        if (bases.isEmpty()) return new int[0];
+        double maxd = 0;
+        for (double[] p : bases) for (double[] q : bases) maxd = Math.max(maxd, dist(p, q));
+        List<double[]> out = new ArrayList<>();
+        if (maxd < 0.05) {
+            out.add(mean(bases));
+        } else {
+            out.add(bases.get(0));
+            for (double[] b : bases.subList(1, bases.size())) if (dist(b, out.get(out.size() - 1)) >= 0.03) out.add(b);
+        }
+        int[] res = new int[out.size()];
+        for (int i = 0; i < res.length; i++) res[i] = fromLab(out.get(i)[0], out.get(i)[1], out.get(i)[2]);
+        return res;
+    }
+
+    /**
+     * The item's own outline colour, for the gear's outline, or -1: the most common colour of its rim when that rim
+     * has a hue of its own (Overcharged gold's teal edge), not just a darker shade of the body, and isn't a glow round
+     * a darker body (an orb's halo would draw an empty frame). The exact pixel colour, as the item shows it.
+     */
+    public static int pickOutline(int[] argb, int w, int h) {
+        argb = solidified(argb);
+        boolean[] inner = innerPixels(argb, w, h);
+        List<double[]> body = new ArrayList<>(), rim = new ArrayList<>();
+        List<Integer> rimRgb = new ArrayList<>();
+        for (int i = 0; i < argb.length; i++) {
+            if ((argb[i] >>> 24) <= 200) continue;
+            double[] l = toLab(argb[i] & 0xFFFFFF);
+            if (inner[i]) {
+                body.add(l);
+            } else {
+                rim.add(l);
+                rimRgb.add(argb[i] & 0xFFFFFF);
+            }
+        }
+        if (body.size() < 4 || rim.isEmpty()) return -1;
+        // the body: its biggest colour group (by hue and lightness)
+        Map<Integer, List<double[]>> groups = new HashMap<>();
+        for (double[] l : body) {
+            int key = Math.hypot(l[1], l[2]) < 0.04 ? 1000 + (int) (l[0] * 4) : hueBin(l, 0) * 10 + (int) (l[0] * 3);
+            groups.computeIfAbsent(key, k -> new ArrayList<>()).add(l);
+        }
+        double[] b = mean(groups.values().stream().max((x, y) -> Integer.compare(x.size(), y.size())).orElseThrow());
+        Map<Integer, List<double[]>> rims = new HashMap<>();
+        for (double[] l : rim) rims.computeIfAbsent(hueBin(l, 0.05), k -> new ArrayList<>()).add(l);
+        double[] m = mean(rims.values().stream().max((x, y) -> Integer.compare(x.size(), y.size())).orElseThrow());
+        if (Math.hypot(m[1] - b[1], m[2] - b[2]) < 0.06 || m[0] < 0.25 || m[0] > b[0] + 0.2) return -1;
+        Map<Integer, Integer> count = new HashMap<>();
+        for (int i = 0; i < rim.size(); i++) if (dist(rim.get(i), m) < 0.12) count.merge(rimRgb.get(i), 1, Integer::sum);
+        return count.entrySet().stream().max(Map.Entry.comparingByValue()).map(Map.Entry::getKey).orElse(-1);
+    }
+
+    /**
+     * A see-through item (glass, aerogel, a ghostly crystal) has almost no fully solid pixels: its faint ones count as
+     * solid then, so its colours can still be read. Other items come back unchanged.
+     */
+    private static int[] solidified(int[] argb) {
+        int solid = 0, faint = 0;
+        for (int p : argb) {
+            int a = p >>> 24;
+            if (a > 200) solid++;
+            else if (a > 40) faint++;
+        }
+        if (solid >= 6 || faint < 6) return argb;
+        int[] out = argb.clone();
+        for (int i = 0; i < out.length; i++) if ((out[i] >>> 24) > 40) out[i] |= 0xFF000000;
+        return out;
+    }
+
+    /** Opaque pixels with an opaque pixel on all four sides (not the outline). */
+    private static boolean[] innerPixels(int[] argb, int w, int h) {
+        boolean[] out = new boolean[argb.length];
+        for (int y = 0; y < h; y++) {
+            for (int x = 0; x < w; x++) {
+                int i = y * w + x;
+                if ((argb[i] >>> 24) <= 200) continue;
+                out[i] = solid(argb, w, h, x - 1, y) && solid(argb, w, h, x + 1, y)
+                        && solid(argb, w, h, x, y - 1) && solid(argb, w, h, x, y + 1);
+            }
+        }
+        return out;
+    }
+
+    private static boolean solid(int[] argb, int w, int h, int x, int y) {
+        return x >= 0 && y >= 0 && x < w && y < h && (argb[y * w + x] >>> 24) > 200;
+    }
+
+    /** A colour's hue in 30-degree steps, or -1 for greys (chroma under greyBelow). */
+    private static int hueBin(double[] l, double greyBelow) {
+        if (Math.hypot(l[1], l[2]) < greyBelow) return -1;
+        return (int) (((Math.toDegrees(Math.atan2(l[2], l[1])) + 360) % 360) / 30);
+    }
+
+    private static double[] mean(List<double[]> labs) {
+        double L = 0, A = 0, B = 0;
+        for (double[] l : labs) {
+            L += l[0];
+            A += l[1];
+            B += l[2];
+        }
+        int n = Math.max(1, labs.size());
+        return new double[]{L / n, A / n, B / n};
+    }
+
+    /**
+     * The picker before 0.38 ("colourful" in the shading overrides): the most colourful group of each section wins
+     * however small. The main colours of one frame of an item texture: the item is cut into 8 sections along it (left to right along
      * the bar, as an ingot lies), and each section gives the average of its dominant colour group among its brighter
      * pixels. Sections all close to each other merge into one colour; neighbouring repeats are dropped. Very dark
      * colours are lifted so the shading stays readable.
      */
-    public static int[] pickBases(int[] argb, int w, int h) {
+    public static int[] pickBasesColourful(int[] argb, int w, int h) {
         List<double[]> labs = new ArrayList<>();
         List<Double> along = new ArrayList<>();
         double lo = Double.MAX_VALUE, hi = -Double.MAX_VALUE;
@@ -230,7 +408,7 @@ public final class GearShading {
     }
 
     /** One band of a part texture: its shade level (0..levels-1), its section along the part, and its pixels. */
-    public record Band(int level, int levels, int segment, int[] pixels, double depth) {
+    public record Band(int level, int levels, int segment, int[] pixels, double depth, boolean edge) {
         /**
          * The band's shade, 0 = darkest .. 1 = brightest: its level's rank, with the shading only as deep as the
          * texture's own contrast (a nearly flat texture, such as a binding's light greys, gets gentle shading around
@@ -285,14 +463,18 @@ public final class GearShading {
             int level = levelOf.get(luminance(argb[i]));
             double t = hi > lo ? (along.applyAsDouble(i) - lo) / (hi - lo) : 0.5;
             int seg = Math.min((int) (t * segments), segments - 1);
-            groups.computeIfAbsent(((long) level << 16) | seg, k -> new ArrayList<>()).add(i);
+            // the outline (a pixel beside a see-through one) gets bands of its own, for the material's outline colour
+            int x = i % w, y = i / w;
+            boolean edge = !(opaque(argb, w, x - 1, y) && opaque(argb, w, x + 1, y) && opaque(argb, w, x, y - 1) && opaque(argb, w, x, y + 1));
+            groups.computeIfAbsent(((long) level << 17) | ((edge ? 1L : 0L) << 16) | seg, k -> new ArrayList<>()).add(i);
         }
         // how much contrast the texture has: full depth from 150 levels of brightness between its darkest and lightest
         double depth = lv.isEmpty() ? 1 : Math.max(0.3, Math.min(1.0, (lv.get(lv.size() - 1) - lv.get(0)) / 150.0));
         List<Band> out = new ArrayList<>();
-        groups.forEach((key, px) -> out.add(new Band((int) (key >> 16), lv.size(), (int) (key & 0xFFFF),
-                px.stream().mapToInt(Integer::intValue).toArray(), depth)));
-        out.sort((x, y) -> x.level != y.level ? Integer.compare(x.level, y.level) : Integer.compare(x.segment, y.segment));
+        groups.forEach((key, px) -> out.add(new Band((int) (key >> 17), lv.size(), (int) (key & 0xFFFF),
+                px.stream().mapToInt(Integer::intValue).toArray(), depth, ((key >> 16) & 1) == 1)));
+        out.sort((x, y) -> x.level != y.level ? Integer.compare(x.level, y.level)
+                : x.segment != y.segment ? Integer.compare(x.segment, y.segment) : Boolean.compare(x.edge, y.edge));
         return out;
     }
 

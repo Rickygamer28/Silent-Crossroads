@@ -351,9 +351,10 @@ public final class CrossroadsGearRenderer {
 
     private static void addBands(List<Op> ops, Function<ResourceLocation, TextureAtlasSprite> atlas, GearBandSource.BandSet set,
                                  MaterialPalettes.Sample s, MaterialPalettes.Sample alt, int altFrom, boolean soft) {
-        int[] now = colours(s.now(), alt != null ? alt.now() : null, set, soft, altFrom);
+        boolean gentle = soft || s.soft();
+        int[] now = outlined(colours(s.now(), alt != null ? alt.now() : null, set, gentle, altFrom), set, s.outline());
         int[] next = s.f() > 0 || (alt != null && alt.f() > 0)
-                ? colours(s.next(), alt != null ? alt.next() : null, set, soft, altFrom) : now;
+                ? outlined(colours(s.next(), alt != null ? alt.next() : null, set, gentle, altFrom), set, s.outline()) : now;
         float f = Math.max(s.f(), alt != null ? alt.f() : 0f);
         List<GearBandSource.BandRef> bands = set.bands();
         for (int i = 0; i < bands.size(); i++) {
@@ -373,6 +374,15 @@ public final class CrossroadsGearRenderer {
             int c = seg == 0 && gripC != null ? gripC[i] : seg == 1 && bindC != null ? bindC[i] : rodC[i];
             ops.add(new Op(atlas.apply(bands.get(i).sprite()), 0xFF000000 | c, i == bands.size() - 1));
         }
+    }
+
+    /** The part's outline bands in the material's own outline colour, when it has one (a copy: colours() is cached). */
+    private static int[] outlined(int[] c, GearBandSource.BandSet set, int outline) {
+        if (outline < 0) return c;
+        List<GearBandSource.BandRef> bands = set.bands();
+        int[] out = c.clone();
+        for (int i = 0; i < out.length && i < bands.size(); i++) if (bands.get(i).edge()) out[i] = outline & 0xFFFFFF;
+        return out;
     }
 
     /** Each band's colour for these colours (cached per colour set and texture). Bands from altFrom on use alt. */

@@ -99,6 +99,8 @@ new traits and stats the next time you log in.
 - `/silentcrossroads export materials [usable|crossroads|alloys|all]` writes every material's stats, traits, stage and
   difficulty to a spreadsheet.
 - Data condition `silentcrossroads:alloy` for datapacks.
+- `/crossroads_shading report` (client side) writes `silentcrossroads/shading_report.txt`: where gear shading took each
+  material's colours from, and why any fell back to the flat display colour.
 - `config/silentcrossroads/difficulty.json`: give other mods' materials a difficulty score (where they come from, which
   dimension, a boss, what they're made from), scored with the same rules as Silent Crossroads' own, and add your
   pack's dimensions. Every other metal and gem gets an estimate from its mining tier. The scores show in JEI/EMI and the export.
@@ -126,10 +128,23 @@ new traits and stats the next time you log in.
 
 - Bows, crossbows and slingshots are drawn with gear shading in every pull state, and worn Silent Gear armor is shaded
   from its coating's colours.
+- Gear shading finds more materials' colours: it reads item textures as the game loaded them (so textures a mod builds
+  while loading work), draws items rendered by code off-screen to read them, picks the material's own item from a tag
+  over blocks and other mods' versions, and tries again when tags arrive instead of keeping the flat colour.
+- Gear shading picks colours by how much of the item they cover, not just how colourful they are, so small specks
+  and glows no longer tint the whole tool; it keeps more of an item's colours along the part, and gives the gear the
+  item's own outline colour when its rim has one (Overcharged gold and iron get their teal edge).
+- The shading override list now holds 191 materials, from a review of every material: 173 keep the old picker and
+  no outline, 2 keep their flat colour, 3 have colours set by hand (Dragon Heart, and the Hellforged Steel and
+  Overcharged Allthemodium alloys, from their ingots), and 13 more from before.
+- Gear shading also reads rod-only materials (Blaze Rod, End Rod: from their rod item) and see-through items
+  (Aerogel, glassy crystals), which fell back to the flat colour before.
+- `assets/silentcrossroads/gear_shading/overrides.json`: set a material's shading colours, outline, item or picker by
+  hand, or give it gentler shading (`"soft": true`); resource packs can add entries.
 - Material colours (used with gear shading off, and when an item's colours can't be read) checked against every mod's
   current item textures. About 50 changed to match their items (End Gobber is now teal, Mithminite pink, Source Gem
-  purple). Near-black ones like Cast Iron, Nethersteel and
-  Revenant Plate were brightened so the gear's shape still reads.
+  purple). Near-black ones like Cast Iron, Nethersteel and Revenant Plate were brightened so the gear's
+  shape still reads.
 
 ### Traits that were folded into another
 
