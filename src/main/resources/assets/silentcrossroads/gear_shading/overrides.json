@@ -1,10 +1,201 @@
 {
   "_comment": "Gear shading set by hand, per material id. Keys: colors [\"#RRGGBB\", ...], outline \"#RRGGBB\" or \"none\", item \"mod:item\", picker \"colourful\" or \"main\". Resource packs can add or replace entries.",
-  "silentcrossroads:true_perfect_buddysteel": {
-    "picker": "colourful"
+  "silentcrossroads:abjuration_essence": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
   },
-  "silentcrossroads:raw_brilliance": {
-    "picker": "colourful"
+  "silentcrossroads:aer_vis_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:aerial_spirit": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:aerogel": {
+    "colors": [
+      "#B8D0F0"
+    ],
+    "outline": "none",
+    "_why": "today's look picked: the flat colour"
+  },
+  "silentcrossroads:alpha_yeti_fur": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:amaramber": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:amethyst_crab_shell": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:ancient_metal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:antzilla_pincer": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:aqua_vis_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:aqueous_spirit": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:arcane_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:arcane_essence": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:arcane_silver": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:arcane_spirit": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:ash": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:aurora_shard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:awakened_draconium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:basic_photovoltaic_cell": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:basilisk_fang": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:belzium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:blank_thread": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:blight_marrow": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:blue_matter": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:blutonium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:brutalfly_wing": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:cinnabar": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:cockatrice_eye": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:conductive_alloy": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:copper_line": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:copper_wire": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:corrupted_tear": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:crab_leg": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:crimson_alloy": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:critter_pearl": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:crocodile": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:crystalized_chorus": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:cthonic_gold": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:cupronickel": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
   },
   "silentcrossroads:deadly_nadder_scale": {
     "colors": [
@@ -15,6 +206,200 @@
     ],
     "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
   },
+  "silentcrossroads:deathworm_chitin": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:desh": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:diamond_line": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:divine_pearl": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:divine_soulshard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:dragon_heart": {
+    "colors": [
+      "#E8501A",
+      "#F7902A",
+      "#FFC84A"
+    ],
+    "outline": "none",
+    "_why": "picked by hand: neither render matched the item"
+  },
+  "silentcrossroads:dragon_horn": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:dragon_soul_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:dragon_talon": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:dragonsteel_fire": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:dragonsteel_ice": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:dragonsteel_lightning": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:drake_backplate": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:dying_ember": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:earth_essence": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:earthen_spirit": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:echo_shard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:eclipse_alloy": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:elastic_tendon": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:eldritch_spirit": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:elementium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:elokosa_paw": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:ember_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:ember_shard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:empowered_void_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:enchanted_metal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:enchanted_soul": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:enchanted_string": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:ender_dragon_scale": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:enderite": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:endest_pearl": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:energite": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:entro_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:eternium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:etherium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:ferricore": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:fiery_blood": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:fire_dragon_heart": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
   "silentcrossroads:fireproof_scalemail": {
     "colors": [
       "#915A36",
@@ -23,6 +408,51 @@
     ],
     "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
   },
+  "silentcrossroads:fission_heart": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:fluix": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:frozen_marrow": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:furious_pearl": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:glass_shard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:golden_line": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:golden_string": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:gore_clotted_fang": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:great_naga_scale": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
   "silentcrossroads:gronckle_scale": {
     "colors": [
       "#915A36",
@@ -30,6 +460,26 @@
       "#7A462B"
     ],
     "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:hallowed_gold": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:hellforged_steel": {
+    "colors": [
+      "#5D5252",
+      "#FFCC82",
+      "#CF8627",
+      "#BA7F2C",
+      "#E88F18",
+      "#FFF364",
+      "#DC8B1D",
+      "#9C4C1B",
+      "#FFF15B"
+    ],
+    "outline": "#FBAD24",
+    "_why": "picked by hand: neither render matched the item"
   },
   "silentcrossroads:hideous_zippleback_scale": {
     "colors": [
@@ -48,6 +498,126 @@
     ],
     "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
   },
+  "silentcrossroads:hydra_fang": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:hydra_heart": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:ichorcloth_rod": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:icy_fang": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:iesnium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:ignis_vis_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:infernal_ember": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:infernal_spirit": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:infinity": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:inflictor_gem": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:lesser_soul_gem": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:lightning_dragon_heart": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:lightning_dragonscale": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:lucid_pearl": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:luminous_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:luminous_jelly": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:magic_cloth": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:magma_cream": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:malarite": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:malignant_pewter": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:manipulation_essence": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:mermaids_gem": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:minotaur_horn": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:monarch_scale": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
   "silentcrossroads:monstrous_nightmare_scale": {
     "colors": [
       "#C65F0C",
@@ -56,11 +626,183 @@
     ],
     "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
   },
+  "silentcrossroads:naga_fang": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:nebula_steel": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
   "silentcrossroads:night_fury_scale": {
     "colors": [
       "#505563"
     ],
     "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:nitro_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:ordo_vis_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:overcharged_allthemodium": {
+    "colors": [
+      "#F0A040",
+      "#D8708A",
+      "#9A5AD0"
+    ],
+    "outline": "none",
+    "_why": "picked by hand: neither render matched the item"
+  },
+  "silentcrossroads:overcharged_gold": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:overcharged_iron": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:overcharged_wire": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:perditio_vis_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:perfect_buddysteel": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:permafrost_shard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:phylactery_shard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:pink_salt": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:pink_slime": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:pixie_wings": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:prescient_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:primordial_scute": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:quartz_fiber": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:quartz_hook": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:quicksilver": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:raw_brilliance": {
+    "picker": "colourful"
+  },
+  "silentcrossroads:red_string": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:red_thread": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:redstone_hook": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:refined_soulstone": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:regalium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:resonance_shard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:resplendent_feather": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:restonia_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:revenant_plate": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:rose_quartz": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:sacred_spirit": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:serrated_shark_tooth": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:shimmerstone_gem": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
   },
   "silentcrossroads:skrill_scale": {
     "colors": [
@@ -72,6 +814,21 @@
     ],
     "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
   },
+  "silentcrossroads:soul_bead": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:soul_shard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:soul_stained_steel": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
   "silentcrossroads:speed_stinger_scale": {
     "colors": [
       "#E9DCC9",
@@ -80,6 +837,31 @@
       "#A46C76"
     ],
     "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:starlight_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:taint_fibre": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:teleportation_core": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:termite_shard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:terra_vis_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
   },
   "silentcrossroads:terrible_terror_scale": {
     "colors": [
@@ -90,6 +872,66 @@
     ],
     "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
   },
+  "silentcrossroads:thaumic_fabric": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:true_perfect_buddysteel": {
+    "picker": "colourful"
+  },
+  "silentcrossroads:twisting_vines": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:unobtainium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:unobtainium_allthemodium_alloy": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:unobtainium_vibranium_alloy": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:utheric_shard": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:vengeance_essence": {
+    "colors": [
+      "#834877"
+    ],
+    "outline": "none",
+    "_why": "today's look picked: the flat colour"
+  },
+  "silentcrossroads:vibranium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:vibranium_allthemodium_alloy": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:vitium_vis_crystal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:void_core": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
   "silentcrossroads:whispering_death_scale": {
     "colors": [
       "#EEC4B6",
@@ -98,5 +940,75 @@
       "#BC8288"
     ],
     "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:wicked_spirit": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentcrossroads:zombie_heart": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgear:crushed_shulker_shell": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgear:dragon_scales/electric": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgear:dragon_scales/green": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgear:feather": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgear:fine_silk_cloth": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgear:gold": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgear:prismarine": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgear:titanium": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgems:carnelian": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgems:moldavite": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgems:opal": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
+  },
+  "silentgems:pearl": {
+    "picker": "colourful",
+    "outline": "none",
+    "_why": "today's look picked"
   }
 }
