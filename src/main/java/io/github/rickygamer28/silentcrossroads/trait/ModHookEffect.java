@@ -74,6 +74,8 @@ public class ModHookEffect extends TraitEffect {
     private static final String DISCHARGE_HITS = "silentcrossroads_discharge_hits";
     private static final int DISCHARGE_EVERY = 8;
     private static final String BLAST_HITS = "silentcrossroads_blast_hits";
+    /** Life Tithe: the game tick it was last paid in (one price per swing, however many mobs a sweep hits). */
+    private static final String TITHE_PAID = "silentcrossroads_tithe_paid";
 
     /** Whether an area effect may hit this mob: never players, anyone's pets, villagers and other NPCs, or armor stands. */
     /** Whether an area effect may touch this entity: never players, armor stands, villagers and other NPCs, or pets. */
@@ -302,9 +304,15 @@ public class ModHookEffect extends TraitEffect {
             case ZANITE -> baseValue * (1f + value * lvl * wornFraction(gear) * damageBonus());
             case SKYJADE -> baseValue * (1f + value * lvl * (1f - wornFraction(gear)) * damageBonus());
             case LIFE_TITHE -> {
-                // Neo Vitae: pay a little life for the hit, only while above half health
-                if (player.getHealth() - amount < player.getMaxHealth() / 2f || player.isCreative()) yield baseValue;
-                player.setHealth(player.getHealth() - amount);
+                // Neo Vitae: pay a little life for the hit, only while above half health. A sweep hits several mobs in
+                // the same tick: the price is paid once and every mob it hits gets the bonus
+                CompoundTag data = player.getPersistentData();
+                long now = player.level().getGameTime();
+                if (!data.contains(TITHE_PAID) || data.getLong(TITHE_PAID) != now) {  // game time can be 0
+                    if (player.getHealth() - amount < player.getMaxHealth() / 2f || player.isCreative()) yield baseValue;
+                    player.setHealth(player.getHealth() - amount);
+                    data.putLong(TITHE_PAID, now);
+                }
                 yield baseValue * (1f + value * lvl * damageBonus());
             }
             case DEEP_FREEZE -> {

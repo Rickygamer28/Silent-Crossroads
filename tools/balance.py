@@ -101,7 +101,18 @@ BASELINE = os.path.join(HERE, "metal_baseline.json")
 # move every other material's targets (new materials are balanced against this population, not part of it); add ids
 # only for a deliberate rebalance.
 POPULATION_FILE = os.path.join(HERE, "balance_population.json")
-POPULATION = set(json.load(open(POPULATION_FILE))) if os.path.exists(POPULATION_FILE) else set()
+_FROZEN = json.load(open(POPULATION_FILE)) if os.path.exists(POPULATION_FILE) else {}
+POPULATION = set(_FROZEN)
+# and each member's difficulty as it was then (null for alloys, which get theirs from their metals): what the targets
+# are measured against stays put when a member's own difficulty is corrected later (only that material moves, not
+# everything measured against it)
+FROZEN_DIFFICULTY = _FROZEN if isinstance(_FROZEN, dict) else {}
+
+
+def population_difficulty(md, mid):
+    """A population member's frozen difficulty; anything else's current one."""
+    d = FROZEN_DIFFICULTY.get(mid)
+    return d if d is not None else md.difficulty(mid)
 
 
 def in_population(mid):
@@ -160,7 +171,7 @@ def tier_pairs(md, base, metals):
     """(difficulty, value before balancing) of every metal, by stat: what tier targets are measured against."""
     out = {}
     for mid in metals:
-        d = md.difficulty(mid)
+        d = population_difficulty(md, mid)
         if d is None or mid not in base:
             continue
         for st in FLOOR_STATS:
@@ -602,7 +613,8 @@ def part_material_targets(rebaseline=False):
         for part in hard_parts:
             for stat, v in mat["properties"].get(part, {}).items():
                 if isinstance(v, dict) and isinstance(v.get("value"), (int, float)) and v["value"] > 0:
-                    peers.setdefault((part, stat, v.get("operation")), []).append((known[mid]["d"], v["value"]))
+                    peers.setdefault((part, stat, v.get("operation")), []).append(
+                        (FROZEN_DIFFICULTY.get(mid) or known[mid]["d"], v["value"]))
 
     def peer_floor(part, stat, op, d):
         widen = 0.25

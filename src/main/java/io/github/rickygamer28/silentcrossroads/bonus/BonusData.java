@@ -418,7 +418,9 @@ public final class BonusData {
             Map.entry("utherium", new SetBonus(List.of(new Half("shadow", 3)),
                     List.of(new Bonus(Bonus.Kind.DAMAGE, 0.24f, 0.0f, 0, "", 0, "night")))),
             Map.entry("anglesite", new SetBonus(List.of(new Half("ender", 2)),
-                    List.of(new Bonus(Bonus.Kind.DODGE, 0.0f, 0.3f, 0, "", 0, "projectile")))));
+                    List.of(new Bonus(Bonus.Kind.DODGE, 0.0f, 0.3f, 0, "", 0, "projectile")))),
+            Map.entry("nebula_steel", new SetBonus(List.of(new Half("star", 2)),
+                    List.of(new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:night_vision", 0, ""), new Bonus(Bonus.Kind.POTION, 0.0f, 0.0f, 0, "minecraft:luck", 0, "")))));
 
     public static final List<Combo> COMBOS = List.of(
             new Combo("thermal_shock", ResourceLocation.parse("silentgear:fiery"), ResourceLocation.parse("silentgear:chilled"), false,

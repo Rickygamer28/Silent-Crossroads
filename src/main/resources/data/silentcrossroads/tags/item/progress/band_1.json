@@ -526,6 +526,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/sky_crystal",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/soulium",
       "required": false
     },

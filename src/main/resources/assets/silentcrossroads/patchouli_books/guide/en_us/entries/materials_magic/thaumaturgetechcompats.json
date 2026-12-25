@@ -2,7 +2,7 @@
   "name": "Thaumaturge Tech Compats",
   "icon": "thaumaturgetechcompats:textures/item/crimson_ingot.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 201,
+  "sortnum": 202,
   "pages": [
     {
       "type": "patchouli:text",

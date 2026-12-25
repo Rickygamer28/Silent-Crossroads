@@ -3027,6 +3027,21 @@
   "durability": 440.0,
   "magic_armor": 6.0
  },
+ "nebula_steel": {
+  "armor": 19.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 34.0,
+  "armor_toughness": 4.5,
+  "attack_damage": 3.5,
+  "durability": 1443.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 8.0,
+  "magic_damage": 2.1,
+  "ranged_damage": 2.5
+ },
  "neptunium": {
   "armor": 21.0,
   "armor/boots": 3.0,
@@ -4440,6 +4455,21 @@
   "durability": 1204.0,
   "harvest_speed": 8.5,
   "magic_armor": 8.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
+ },
+ "star_gold": {
+  "armor": 15.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 5.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 19.0,
+  "armor_toughness": 0.5,
+  "attack_damage": 3.0,
+  "durability": 565.0,
+  "harvest_speed": 11.5,
+  "magic_armor": 6.0,
   "magic_damage": 1.8,
   "ranged_damage": 2.4
  },

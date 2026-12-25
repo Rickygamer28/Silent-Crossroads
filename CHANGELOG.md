@@ -34,6 +34,8 @@ new traits and stats the next time you log in.
   Capturing (kills can drop spawn eggs). Silent Gear gear already takes its sockets and affixes; the trait check
   now tests that.
 
+- **Shadered+:** Star Gold, Nebula Steel and Sky Crystal.
+
 ### Traits
 
 - **Fewer copies, each one does something.** 47 traits that did the same thing as another were folded into it. Your
@@ -99,6 +101,13 @@ new traits and stats the next time you log in.
 - The material export missed child materials and alloys whose mods are missing.
 - Gravity Well (Collapsar Steel and the other star metals) pulled players, pets and villagers next to the target. Like
   every other area effect it now leaves them alone.
+- Aura Bloom (Nature's Aura metals) only draws on spare aura. It no longer pushes the area's aura below normal, which
+  harms the area.
+- Life Tithe (Neo Vitae's hellforged) costs health once per swing. A sweep used to charge it again for every mob it hit.
+- Dream Metal follows Void Inspire 1.0.6: one Dream Crystal per solved dream instead of three dream shards, so it's a
+  little easier to get.
+- Correcting one material's difficulty no longer shifts the stats of others: the balance keeps 0.37's difficulties
+  for the materials it measures against.
 
 ### Looks
 

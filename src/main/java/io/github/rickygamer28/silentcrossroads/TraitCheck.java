@@ -58,7 +58,8 @@ import java.util.Set;
  *   Kinetic (Haste while sprinting, not while walking), Skyleaf (mends under the open sky), Netherveil (mobs nearby
  *   glow in the dark), Ichorglass (life steal) and Collapsar (Gravity Well pulls the mobs near the target, but not a
  *   villager); these use alloys, so they run with the full test pack and are skipped with fewer mods</li>
- *   <li>0.38's hooks: Skyjade Edge (a new skyjade sword beats a worn one) and Life Tithe (a hellforged hit costs life
+ *   <li>0.38's hooks: Skyjade Edge (a new skyjade sword beats a worn one) and Life Tithe (a hellforged swing costs life
+ *   once, however many mobs it sweeps,
  *   above half health and deals more, and never takes you below half), Cannon Blast (the 6th cast iron hit hurts the
  *   husk beside the target, never a villager), Apotheosis (Silent Gear swords, pickaxes, axes, bows, chestplates
  *   and shields get a loot category, so sockets and affixes work on them; Champion's Bane hits an elite harder)</li>
@@ -523,12 +524,19 @@ public final class TraitCheck {
         try {
             player.setItemInHand(InteractionHand.MAIN_HAND, sword);
             player.setHealth(player.getMaxHealth());
+            player.getPersistentData().remove("silentcrossroads_tithe_paid");
             float paid = hit(level, player, target, 4f);
             float after = player.getHealth();
+            // a second mob hit in the same tick (a sweep) gets the bonus without a second price
+            float swept = hit(level, player, target, 4f);
+            float afterSweep = player.getHealth();
             player.setHealth(player.getMaxHealth() / 2f);
+            player.getPersistentData().remove("silentcrossroads_tithe_paid");  // a new swing
             float low = hit(level, player, target, 4f);
             float lowAfter = player.getHealth();
             if (!(after < player.getMaxHealth())) problems.add("Life Tithe cost no health at full health");
+            if (afterSweep < after) problems.add("Life Tithe charged twice for one swing");
+            if (!(swept > low + 0.01f)) problems.add("Life Tithe gave a swept mob no bonus (" + swept + ")");
             if (lowAfter < player.getMaxHealth() / 2f) problems.add("Life Tithe took health below half");
             if (!(paid > low + 0.01f)) problems.add("Life Tithe dealt " + paid + " when paid, " + low + " when not");
         } finally {
