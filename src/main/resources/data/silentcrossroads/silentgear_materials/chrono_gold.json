@@ -13,7 +13,7 @@
     "part_substitutes": {}
   },
   "display": {
-    "color": "#FFAFD078",
+    "color": "#FFA8D040",
     "main_texture_type": "HIGH_CONTRAST",
     "name": {
       "translate": "material.silentcrossroads.chrono_gold"

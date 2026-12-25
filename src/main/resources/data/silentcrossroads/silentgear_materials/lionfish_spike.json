@@ -12,7 +12,7 @@
     "part_substitutes": {}
   },
   "display": {
-    "color": "#FFE08A60",
+    "color": "#FF5A90A8",
     "main_texture_type": "LOW_CONTRAST",
     "name": {
       "translate": "material.silentcrossroads.lionfish_spike"

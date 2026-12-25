@@ -126,6 +126,9 @@ new traits and stats the next time you log in.
 
 - Bows, crossbows and slingshots are drawn with gear shading in every pull state, and worn Silent Gear armor is shaded
   from its coating's colours.
+- Gear colours checked against every mod's current item textures. About 50 materials changed colour to match their
+  items (End Gobber is now teal, Mithminite pink, Source Gem purple). Near-black ones like Cast Iron, Nethersteel and
+  Revenant Plate were brightened so the gear's shape still reads.
 
 ### Traits that were folded into another
 

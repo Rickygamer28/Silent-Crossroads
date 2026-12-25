@@ -13,7 +13,7 @@
     "part_substitutes": {}
   },
   "display": {
-    "color": "#FFE8E8F8",
+    "color": "#FF7AD0F0",
     "main_texture_type": "LOW_CONTRAST",
     "name": {
       "translate": "material.silentcrossroads.zeith_fur"

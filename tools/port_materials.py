@@ -245,6 +245,10 @@ def trait(t, mid):
     return {"conditions": [condition(c) for c in t.get("conditions", [])], "level": level, "trait": name}
 
 
+# the mod's item has changed colour since the old compat data was written: match its current texture
+RECOLOR = {"source_gem": "#FFA860D8"}
+
+
 def color(d):
     for layers in d.get("model", {}).values():
         for layer in layers:
@@ -327,7 +331,7 @@ def convert(mid, mod, ingredient, lang, tags):
             "part_substitutes": {},
         },
         "display": {
-            "color": color(d),
+            "color": RECOLOR.get(mid, color(d)),
             "main_texture_type": texture_type(d),
             "name": {"translate": f"material.{NS}.{mid}"},
             "name_prefix": "",
