@@ -12,7 +12,7 @@
     "part_substitutes": {}
   },
   "display": {
-    "color": "#FF5A3A9A",
+    "color": "#FF7A8A1A",
     "main_texture_type": "LOW_CONTRAST",
     "name": {
       "translate": "material.silentcrossroads.elite_photovoltaic_cell"

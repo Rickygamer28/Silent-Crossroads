@@ -141,6 +141,10 @@ new traits and stats the next time you log in.
   (Aerogel, glassy crystals), which fell back to the flat colour before.
 - `assets/silentcrossroads/gear_shading/overrides.json`: set a material's shading colours, outline, item or picker by
   hand, or give it gentler shading (`"soft": true`); resource packs can add entries.
+- Material colours (used with gear shading off, and when an item's colours can't be read) checked against every mod's
+  current item textures. About 50 changed to match their items (End Gobber is now teal, Mithminite pink, Source Gem
+  purple). Near-black ones like Cast Iron, Nethersteel and Revenant Plate were brightened so the gear's
+  shape still reads.
 
 ### Traits that were folded into another
 

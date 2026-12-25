@@ -17,7 +17,7 @@
     }
   },
   "display": {
-    "color": "#FF9C6CD6",
+    "color": "#FF33C8A8",
     "main_texture_type": "HIGH_CONTRAST",
     "name": {
       "translate": "material.silentcrossroads.gobber_end"
