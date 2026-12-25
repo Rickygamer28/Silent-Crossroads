@@ -202,13 +202,23 @@ public final class GearCommand {
     }
 
     private static Optional<PartInstance> make(GearType type, PartType pt, List<MaterialInstance> mats) {
+        // a material without an id can't be saved (see instance()): no part rather than gear that crashes a save
+        if (mats.stream().anyMatch(mi -> mi.getId() == null)) return Optional.empty();
         return pt.getCompoundPartItem(type).map(item -> PartInstance.from(item.create(mats))).filter(p -> p != null && p.isValid());
     }
 
-    /** The material with the first item it's made from (so the part looks like that item). */
+    /**
+     * The material with the first item it's made from (so the part looks like that item). Made from the material's id,
+     * not the object: Silent Gear looks the id up when the instance is made, and in single player the client's material
+     * sync can swap the registry's objects at that moment, which left gear whose material had no id and crashed the
+     * game when the inventory was saved.
+     */
     static MaterialInstance instance(Material m) {
+        ResourceLocation id = SgRegistries.MATERIAL.getKey(m);
+        var res = id != null ? net.silentchaos512.gear.api.util.DataResource.material(id) : null;
         ItemStack[] items = m.getIngredient().getItems();
-        return items.length > 0 ? MaterialInstance.of(m, items[0].copyWithCount(1)) : MaterialInstance.of(m);
+        if (res == null) return items.length > 0 ? MaterialInstance.of(m, items[0].copyWithCount(1)) : MaterialInstance.of(m);
+        return items.length > 0 ? MaterialInstance.of(res, items[0].copyWithCount(1)) : MaterialInstance.of(res);
     }
 
     private static Optional<Material> randomFor(GearType type, PartType pt, RandomSource random, List<Material> not) {
@@ -225,6 +235,7 @@ public final class GearCommand {
         List<Material> out = new ArrayList<>();
         for (Material m : SgRegistries.MATERIAL.getValues(false)) {
             if (!m.isSimple() || m.isInCategory(MaterialCategories.INTANGIBLE)) continue;
+            if (SgRegistries.MATERIAL.getKey(m) == null) continue;   // not (or no longer) in the registry
             if (m.getIngredient().isEmpty() || m.getIngredient().getItems().length == 0) continue;
             ItemStack first = m.getIngredient().getItems()[0];
             // an empty tag (the material's mod isn't installed) shows as a barrier

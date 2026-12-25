@@ -66,6 +66,8 @@ import java.util.Set;
  *   Capturing (a kill drops the husk's spawn egg, a boss's kill none), Zero-G (an ostrum hit makes the husk levitate)</li>
  *   <li>0.38's new parts: every Crossroads binding, grip, bowstring, fletching and lining builds onto real gear (a
  *   sword, a bow, an arrow, a chestplate) and the gear ends up with the traits the material gives that part</li>
+ *   <li>saving: a part from every usable material, as the gear command makes them, saves to NBT (a
+ *   client run once crashed saving the player's inventory, holding gear with random materials)</li>
  *   <li>performance: how long hits with trait-heavy swords take in a crowd of 40 mobs and how long their inventory
  *   ticks take, logged, with a generous limit (against a plain sword's hit, which in a big pack is mostly other mods'
  *   handlers) that only a runaway trait would pass</li>
@@ -124,6 +126,7 @@ public final class TraitCheck {
         cases.put("Capturing", () -> capturing(level, player, at, problems));
         cases.put("Zero-G", () -> zeroG(level, player, at, problems));
         cases.put("new parts", () -> newParts(problems));
+        cases.put("saving", () -> saving(level, problems));
         cases.put("performance", () -> performance(level, player, at, problems));
         for (Map.Entry<String, Case> c : cases.entrySet()) {
             try {
@@ -183,6 +186,44 @@ public final class TraitCheck {
         if (built == 0) return "no Crossroads grips, bindings, bowstrings, fletchings or linings loaded";
         SilentCrossroads.LOGGER.info("[trait check] new parts: {} pieces of gear built, {} part traits found on them",
                 built, traits);
+        return null;
+    }
+
+    /** Every usable material's parts, made as /silentcrossroads gear makes them, must save: an item that can't crashes a save. */
+    private static String saving(ServerLevel level, List<String> problems) {
+        var ops = level.registryAccess().createSerializationContext(net.minecraft.nbt.NbtOps.INSTANCE);
+        String[][] pairs = {{"main", "sword"}, {"rod", "sword"}, {"tip", "sword"}, {"coating", "sword"}, {"grip", "sword"},
+                {"binding", "sword"}, {"cord", "bow"}, {"fletching", "arrow"}, {"main", "arrow"}, {"lining", "chestplate"},
+                {"main", "chestplate"}, {"setting", "ring"}, {"main", "ring"}};
+        int saved = 0;
+        Set<String> bad = new java.util.TreeSet<>();
+        for (Material m : GearCommand.usable()) {
+            ResourceLocation id = SgRegistries.MATERIAL.getKey(m);
+            var inst = GearCommand.instance(m);
+            try {
+                var r = net.silentchaos512.gear.gear.material.MaterialInstance.CODEC.encodeStart(ops, inst);
+                if (r.error().isPresent()) bad.add(id + " (material: " + r.error().get().message() + ")");
+            } catch (Throwable t) {
+                bad.add(id + " (material: " + t + ")");
+            }
+            for (String[] pair : pairs) {
+                PartType pt = SgRegistries.PART_TYPE.get(ResourceLocation.fromNamespaceAndPath("silentgear", pair[0]));
+                Optional<GearType> type = GearCommand.find(ResourceLocation.fromNamespaceAndPath("silentgear", pair[1]));
+                if (pt == null || type.isEmpty() || !inst.isCraftingAllowed(pt, type.get())) continue;
+                Optional<PartInstance> part = part(type.get(), pt, m);
+                if (part.isEmpty()) continue;
+                try {
+                    var r = ItemStack.CODEC.encodeStart(ops, part.get().getItem());
+                    if (r.error().isPresent()) bad.add(id + " " + pair[0] + " (" + r.error().get().message() + ")");
+                    else saved++;
+                } catch (Throwable t) {
+                    bad.add(id + " " + pair[0] + " (" + t + ")");
+                }
+                break;  // one part each: every check runs in the server's first tick, which the watchdog limits to 60 s
+            }
+        }
+        for (String b : bad) problems.add("can't be saved: " + b);
+        SilentCrossroads.LOGGER.info("[trait check] saving: {} parts saved, {} couldn't be", saved, bad.size());
         return null;
     }
 
