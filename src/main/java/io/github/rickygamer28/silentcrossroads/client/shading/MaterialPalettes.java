@@ -101,6 +101,8 @@ public final class MaterialPalettes {
     private static final Map<String, Palette> CACHE = new ConcurrentHashMap<>();
     /** Where each cached palette came from, for /crossroads_shading report. */
     private static final Map<String, String> SOURCE = new ConcurrentHashMap<>();
+    /** The item picked for each material (and the item a part was made from): the renderer asks every frame. */
+    private static final Map<String, ItemStack> CHOSEN = new ConcurrentHashMap<>();
     private static volatile Map<String, int[]> alloyColours;
 
     /** Everything: palettes and the off-screen drawings of items (on resource reload). */
@@ -114,6 +116,7 @@ public final class MaterialPalettes {
     public static void forgetPalettes() {
         CACHE.clear();
         SOURCE.clear();
+        CHOSEN.clear();
     }
 
     /** The shaded gear renderers keep what they made from the palettes: drop that so new palettes show. */
@@ -166,6 +169,16 @@ public final class MaterialPalettes {
      * a tag shows before the server has sent it never counts. Otherwise the ingredient's own order.
      */
     public static ItemStack pickItem(MaterialInstance mat) {
+        String key = mat.getId() + "|" + BuiltInRegistries.ITEM.getKey(mat.getItem().getItem());
+        ItemStack chosen = CHOSEN.get(key);
+        if (chosen != null) return chosen;
+        ItemStack picked = choose(mat);
+        // nothing yet (a tag the server hasn't sent): not kept, so it is looked for again
+        if (!picked.isEmpty()) CHOSEN.put(key, picked);
+        return picked;
+    }
+
+    private static ItemStack choose(MaterialInstance mat) {
         ShadingOverrides.Entry ov = ShadingOverrides.get(mat.getId());
         if (ov != null && ov.item() != null) {
             var forced = BuiltInRegistries.ITEM.getOptional(ov.item());
