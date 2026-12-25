@@ -13,7 +13,7 @@
     "part_substitutes": {}
   },
   "display": {
-    "color": "#FF3A2A50",
+    "color": "#FF7A50E0",
     "main_texture_type": "HIGH_CONTRAST",
     "name": {
       "translate": "material.silentcrossroads.shadow_gem"

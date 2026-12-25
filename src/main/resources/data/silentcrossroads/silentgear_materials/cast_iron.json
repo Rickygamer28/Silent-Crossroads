@@ -13,7 +13,7 @@
     "part_substitutes": {}
   },
   "display": {
-    "color": "#FF505058",
+    "color": "#FF6A6A72",
     "main_texture_type": "HIGH_CONTRAST",
     "name": {
       "translate": "material.silentcrossroads.cast_iron"

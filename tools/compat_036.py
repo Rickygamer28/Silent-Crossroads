@@ -30,7 +30,7 @@ P = {
                      {"tip": ["crushing", "chilled"]}),
     "termite_shard": ("Diamond Termite Shard", 0xFF2ABAB1, ["gem", "intermediate"], [f"{BIC}:diamond_termite_shard"],
                       "M", {"tip": ["lustrous", "chipping"]}),
-    "infernal_ember": ("Smoldering Infernal Ember", 0xFFE0602A, ["gem", "advanced"],
+    "infernal_ember": ("Smoldering Infernal Ember", 0xFF4A9A30, ["gem", "advanced"],
                        [f"{BIC}:smoldering_infernal_ember"], "L", {"tip": ["fiery", "sc:searing"]}),
     "spiny_shell": ("Spiny Shell", 0xFF728896, ["organic", "intermediate"], [f"{BIC}:spiny_shell"], "M",
                     {"coating": ["sc:spiked", "sturdy"]}),

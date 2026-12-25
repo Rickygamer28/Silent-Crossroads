@@ -85,7 +85,7 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
           T(("silentgear:renew", 3), ("silentgear:mighty", 1)), 1800,
           nugget="thaumadditions:adaminite_nugget", block="thaumadditions:adaminite_block", magic=10.0,
           cats=("metal", "endgame"))
-    metal("mithminite", "Mithminite", "thaumadditions", 0xFF4FB0E8, "netherite", 3600, 9.0, 14.0, 26, 7.0, 30, 95,
+    metal("mithminite", "Mithminite", "thaumadditions", 0xFFB04C80, "netherite", 3600, 9.0, 14.0, 26, 7.0, 30, 95,
           T(("silentgear:renew", 3), ("silentgear:stellar", 2), ("silentgear:void_ward", 1)), 2200, light=12,
           nugget="thaumadditions:mithminite_nugget", block="thaumadditions:mithminite_block", magic=12.0,
           cats=("metal", "endgame"))
@@ -105,18 +105,18 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
     metal("crimson_metal", "Crimson Metal", "thaumaturgetechcompats", 0xFFB02828, "diamond", 1300, 5.0, 8.5, 20, 2.0,
           20, 60, T(("silentgear:jagged", 1), ("silentgear:cursed", 1)), 1300, tag="crimson",
           nugget="thaumaturgetechcompats:crimson_nugget", block="thaumaturgetechcompats:crimson_block")
-    metal("fibric", "Fibric", "thaumaturgetechcompats", 0xFF9CB86A, "iron", 800, 3.0, 8.0, 17, 1.0, 22, 45,
+    metal("fibric", "Fibric", "thaumaturgetechcompats", 0xFF6A4488, "iron", 800, 3.0, 8.0, 17, 1.0, 22, 45,
           T(("silentgear:flexible", 2), ("silentgear:bending", 1)), 1100,
           nugget="thaumaturgetechcompats:fibric_nugget", block="thaumaturgetechcompats:fibric_block")
     metal("rifting", "Rifting Metal", "thaumaturgetechcompats", 0xFF6A4AD0, "diamond", 1400, 4.5, 10.0, 19, 2.0, 24,
           65, T(("silentgear:void_ward", 1), ("silentgear:reach", 1)), 1400,
           nugget="thaumaturgetechcompats:rifting_nugget", block="thaumaturgetechcompats:rifting_block")
-    metal("salis", "Salis Metal", "thaumaturgetechcompats", 0xFFE8E0C8, "iron", 700, 3.0, 8.0, 16, 1.0, 26, 50,
+    metal("salis", "Salis Metal", "thaumaturgetechcompats", 0xFFD07AD0, "iron", 700, 3.0, 8.0, 16, 1.0, 26, 50,
           T(("silentgear:lucky", 1), ("silentgear:lustrous", 1)), 1100,
           nugget="thaumaturgetechcompats:salis_nugget", block="thaumaturgetechcompats:salis_block")
     gem("amber", "Amber", "thaumaturge", 0xFFF0A030, "stone", 250, 2.0, 6.0, 12, 0.0, 20, 25,
         T(("silentgear:light", 1), ("silentgear:organic", 1)), ["thaumaturge:amber"], tag="c:gems/amber")
-    gem("primordial_pearl", "Primordial Pearl", "thaumaturge", 0xFFF4E8FF, "netherite", 3000, 7.0, 14.0, 24, 6.0, 30,
+    gem("primordial_pearl", "Primordial Pearl", "thaumaturge", 0xFFF0C0E0, "netherite", 3000, 7.0, 14.0, 24, 6.0, 30,
         95, T(("silentgear:renew", 3), ("silentgear:stellar", 2)), ["thaumaturge:primordial_pearl"], magic=12.0,
         cats=("gem", "endgame"))
 
@@ -160,7 +160,7 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
           T(("silentgear:holy", 1), ("silentgear:malleable", 2)), 900)
     metal("arcane_gold", "Arcane Gold", None, 0xFFF0C850, "iron", 450, 2.5, 12.0, 14, 0.0, 30, 55,
           T(("silentgear:holy", 1), ("silentgear:brilliant", 1)), 1000, magic=6.0)
-    gem("shadow_gem", "Shadow Gem", "eidolon_repraised", 0xFF3A2A50, "diamond", 1300, 4.5, 10.0, 19, 2.0, 24, 65,
+    gem("shadow_gem", "Shadow Gem", "eidolon_repraised", 0xFF7A50E0, "diamond", 1300, 4.5, 10.0, 19, 2.0, 24, 65,
         T(("silentgear:cursed", 1), ("silentgear:jagged", 1)),
         ["eidolon_repraised:shadow_gem", "eidolon:shadow_gem"])
 
@@ -197,9 +197,9 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
          T(("silentgear:accelerate", 1), ("silentgear:lustrous", 1))),
         ("ender_crystal", "Ender Crystal", 0xFF5AD0B0, "diamond", 1300, 4.0, 10.0, 18, 2.0, 22, 60,
          T(("silentgear:void_ward", 1), ("silentgear:reach", 1))),
-        ("enticing_crystal", "Enticing Crystal", 0xFFF0A0D0, "iron", 600, 2.5, 8.0, 15, 0.5, 26, 50,
+        ("enticing_crystal", "Enticing Crystal", 0xFF6FE8C0, "iron", 600, 2.5, 8.0, 15, 0.5, 26, 50,
          T(("silentgear:lucky", 1), ("silentgear:brilliant", 1))),
-        ("weather_crystal", "Weather Crystal", 0xFF8AB8F0, "diamond", 1100, 3.5, 9.0, 18, 1.5, 22, 60,
+        ("weather_crystal", "Weather Crystal", 0xFFB070E8, "diamond", 1100, 3.5, 9.0, 18, 1.5, 22, 60,
          T(("silentgear:aquatic", 1), ("silentgear:flutter", 1))),
         ("prescient_crystal", "Prescient Crystal", 0xFF60E0E8, "netherite", 2200, 6.0, 12.0, 22, 4.0, 26, 80,
          T(("silentgear:accelerate", 2), ("silentgear:lucky", 1))),
@@ -219,7 +219,7 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
     metal("demon_metal", "Demon Metal", "excessive_utilities", 0xFFD04020, "diamond", 1500, 5.5, 8.5, 21, 3.0, 22, 65,
           T(("silentgear:fiery", 1), ("silentgear:cursed", 1)), 1400, tag="demon",
           ingot="excessive_utilities:demon_ingot", nugget="excessive_utilities:demon_nugget")
-    metal("enchanted_metal", "Enchanted Metal", "excessive_utilities", 0xFF80E0A0, "iron", 500, 2.5, 9.0, 15, 0.0, 35,
+    metal("enchanted_metal", "Enchanted Metal", "excessive_utilities", 0xFFA8D868, "iron", 500, 2.5, 9.0, 15, 0.0, 35,
           50, T(("silentgear:brilliant", 2)), 1000, tag="enchanted_metal",
           ingot="excessive_utilities:enchanted_ingot")
     metal("evil_infused_iron", "Evil Infused Iron", "excessive_utilities", 0xFF3A2030, "diamond", 1800, 6.0, 9.0, 22,
@@ -265,7 +265,7 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
         T(("silentgear:venom", 1)), [], tag="c:gems/cinnabar")
     gem("fluorite", "Fluorite", "alltheores", 0xFF70D0C0, "iron", 400, 2.5, 7.5, 14, 0.0, 20, 35,
         T(("silentgear:refractive", 1)), [], tag="c:gems/fluorite")
-    gem("corrupted_arcane_crystal", "Corrupted Arcane Crystal", "forbidden_arcanus", 0xFF8A4AB0, "diamond", 1100, 4.0,
+    gem("corrupted_arcane_crystal", "Corrupted Arcane Crystal", "forbidden_arcanus", 0xFF5B6EC0, "diamond", 1100, 4.0,
         10.0, 17, 1.5, 26, 65, T(("silentgear:cursed", 1), ("silentgear:brilliant", 1)), [],
         tag="c:gems/corrupted_arcane_crystal", magic=8.0)
     gem("dark_gem", "Dark Gem", "evilcraft", 0xFF302838, "iron", 600, 3.0, 7.5, 15, 0.5, 18, 40,
@@ -274,7 +274,7 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
         ("topaz_shard", "Topaz Shard", 0xFF40C8F0, T(("silentgear:lustrous", 1))),
         ("citrine_shard", "Citrine Shard", 0xFFF0D040, T(("silentgear:brilliant", 1))),
         ("onyx_shard", "Onyx Shard", 0xFF303038, T(("silentgear:hard", 1))),
-        ("moonstone_shard", "Moonstone Shard", 0xFFE8F0FF, T(("silentgear:moonwalker", 1))),
+        ("moonstone_shard", "Moonstone Shard", 0xFFA8B8E8, T(("silentgear:moonwalker", 1))),
     ]:
         gem(mid, name, "pastel", color, "iron", 450, 2.5, 8.0, 14, 0.0, 22, 40, traits, [f"pastel:{mid}"],
             tag=f"silentcrossroads:gems/{mid}")

@@ -59,7 +59,7 @@ def mains(metal, gem, T, GEM_TAGS):
     metal("sky_ingot", "Ingot of the Skies", NA, 0xFF86D7FC, "diamond", 1500, 4.0, 10.0, 20, 2.5, 22, 60,
           T(("silentgear:light", 2), ("silentgear:stellar", 1)), 1350, ingot=f"{NA}:sky_ingot",
           block=f"{NA}:sky_ingot_block")
-    metal("depth_ingot", "Ingot of the Depths", NA, 0xFF564360, "netherite", 2200, 5.5, 10.5, 22, 3.5, 18, 70,
+    metal("depth_ingot", "Ingot of the Depths", NA, 0xFF6E5A80, "netherite", 2200, 5.5, 10.5, 22, 3.5, 18, 70,
           T(("silentgear:hard", 2), ("silentgear:fireproof", 1)), 1550, ingot=f"{NA}:depth_ingot",
           block=f"{NA}:depth_ingot_block")
 
@@ -73,17 +73,17 @@ def mains(metal, gem, T, GEM_TAGS):
     gem("overcharged_iron", "Overcharged Iron", CNA, 0xFF96B1AD, "iron", 700, 2.5, 8.0, 16, 0.5, 16, 40,
         T(("silentgear:malleable", 1), ("silentgear:accelerate", 1)), [f"{CNA}:overcharged_iron"],
         tag="c:ingots/overcharged_iron", cats=("metal",))
-    gem("overcharged_gold", "Overcharged Gold", CNA, 0xFFD0CC61, "stone", 300, 2.0, 12.0, 12, 0.0, 26, 40,
+    gem("overcharged_gold", "Overcharged Gold", CNA, 0xFFEBC035, "stone", 300, 2.0, 12.0, 12, 0.0, 26, 40,
         T(("silentgear:soft", 1), ("silentgear:accelerate", 1)), [f"{CNA}:overcharged_gold"],
         tag="c:ingots/overcharged_gold", cats=("metal",))
     gem("overcharged_diamond", "Overcharged Diamond", CNA, 0xFF49CCC1, "diamond", 1700, 4.0, 9.5, 20, 2.5, 14, 60,
         T(("silentgear:lustrous", 1), ("silentgear:accelerate", 1)), [f"{CNA}:overcharged_diamond"])
     # Create Big Cannons: cast iron (iron and coal compacted in a heated basin) and nethersteel (netherite scrap and
     # cast iron or steel, superheated); both tagged by the mod
-    metal("cast_iron", "Cast Iron", CBC, 0xFF505058, "iron", 600, 3.0, 6.5, 16, 1.0, 10, 35,
+    metal("cast_iron", "Cast Iron", CBC, 0xFF6A6A72, "iron", 600, 3.0, 6.5, 16, 1.0, 10, 35,
           T(("silentgear:heavy", 1), ("silentgear:brittle", 1)), 1150, nugget=f"{CBC}:cast_iron_nugget",
           block=f"{CBC}:cast_iron_block")
-    metal("nethersteel", "Nethersteel", CBC, 0xFF5D4F4F, "netherite", 2100, 5.0, 9.5, 21, 3.5, 12, 65,
+    metal("nethersteel", "Nethersteel", CBC, 0xFF6E6466, "netherite", 2100, 5.0, 9.5, 21, 3.5, 12, 65,
           T(("silentgear:hard", 2), ("silentgear:fireproof", 1)), 1550, nugget=f"{CBC}:nethersteel_nugget",
           block=f"{CBC}:nethersteel_block")
     # AdvancedAE: quantum alloy from its reaction chamber (copper, ender pearls, singularity dust in quantum infusion)
@@ -112,7 +112,7 @@ def mains(metal, gem, T, GEM_TAGS):
     metal("kanthal", "Kanthal", MI, 0xFFB69F18, "diamond", 1200, 3.5, 8.5, 18, 1.5, 14, 50,
           T(("silentgear:heat_resistant", 1), ("silentgear:fiery", 1)), 1500, nugget=f"{MI}:kanthal_nugget",
           block=f"{MI}:kanthal_block")
-    metal("tungsten", "Tungsten", MI, 0xFF634F87, "diamond", 1700, 4.0, 7.0, 20, 2.5, 10, 55,
+    metal("tungsten", "Tungsten", MI, 0xFF7B70AA, "diamond", 1700, 4.0, 7.0, 20, 2.5, 10, 55,
           T(("silentgear:heavy", 2), ("silentgear:hard", 1)), 1800, nugget=f"{MI}:tungsten_nugget",
           block=f"{MI}:tungsten_block", raw=f"{MI}:raw_tungsten")
     metal("superconductor", "Superconductor", MI, 0xFF5BC8DA, "netherite", 2000, 4.5, 11.0, 21, 3.0, 20, 70,
@@ -125,7 +125,7 @@ def mains(metal, gem, T, GEM_TAGS):
           raw=f"{ER}:raw_yellorium")
     metal("cyanite", "Cyanite", ER, 0xFF7BAED9, "iron", 800, 3.0, 7.5, 16, 1.0, 12, 45,
           T(("silentgear:eroded", 1), ("silentgear:heavy", 1)), 1300, block=f"{ER}:cyanite_block")
-    metal("blutonium", "Blutonium", ER, 0xFF2A2AB8, "diamond", 1300, 3.5, 8.5, 18, 2.0, 16, 55,
+    metal("blutonium", "Blutonium", ER, 0xFF3C6FE0, "diamond", 1300, 3.5, 8.5, 18, 2.0, 16, 55,
           T(("silentgear:hard", 1), ("silentgear:heavy", 1)), 1400, ingot=f"{BRR}:blutonium_ingot",
           block=f"{ER}:blutonium_block")
     metal("magentite", "Magentite", ER, 0xFFD73DD7, "diamond", 1300, 3.5, 9.0, 18, 1.5, 20, 55,
@@ -150,7 +150,7 @@ def mains(metal, gem, T, GEM_TAGS):
     gem("star_gold", "Star Gold", SKY, 0xFFBD8827, "iron", 700, 3.0, 11.0, 15, 0.5, 26, 50,
         T(("silentgear:lustrous", 1), ("silentgear:stellar", 1)), [f"{SKY}:star_gold_ingot"],
         tag="c:ingots/star_gold", cats=("metal",))
-    gem("nebula_steel", "Nebula Steel", SKY, 0xFF6250B0, "diamond", 1500, 4.0, 9.0, 19, 2.0, 18, 60,
+    gem("nebula_steel", "Nebula Steel", SKY, 0xFF8679D8, "diamond", 1500, 4.0, 9.0, 19, 2.0, 18, 60,
         T(("silentgear:sturdy", 1), ("silentgear:stellar", 1)), [f"{SKY}:nebula_steel_ingot"],
         tag="c:ingots/nebula_steel", cats=("metal",))
 
@@ -160,10 +160,10 @@ def mains(metal, gem, T, GEM_TAGS):
     # Eternal Starlight: the Starlight dimension's ores (deepsilver under the Dark Swamp, thermal springstone, starcore,
     # malarite, glacite in the permafrost), amaramber resin from Torreya logs, aethersent from the creteors of its meteor
     # showers, and golem steel from the Starlight Golem; all tagged by the mod
-    metal("deepsilver", "Deepsilver", ES, 0xFF6F75A2, "diamond", 1100, 3.0, 9.0, 17, 1.0, 18, 50,
+    metal("deepsilver", "Deepsilver", ES, 0xFF9C9ED0, "diamond", 1100, 3.0, 9.0, 17, 1.0, 18, 50,
           T(("silentgear:malleable", 1), ("silentgear:lustrous", 1)), 1300, nugget=f"{ES}:deepsilver_nugget",
           block=f"{ES}:deepsilver_block", raw=f"{ES}:raw_deepsilver")
-    metal("amaramber", "Amaramber", ES, 0xFFC27A35, "iron", 700, 2.5, 8.5, 15, 0.5, 18, 45,
+    metal("amaramber", "Amaramber", ES, 0xFF7A5A6E, "iron", 700, 2.5, 8.5, 15, 0.5, 18, 45,
           T(("silentgear:malleable", 1), ("silentgear:renew", 1)), 1100, nugget=f"{ES}:amaramber_nugget",
           raw=f"{ES}:raw_amaramber")
     metal("thermal_springstone", "Thermal Springstone", ES, 0xFF8A4B5E, "diamond", 1300, 3.5, 8.5, 18, 1.5, 14, 55,
@@ -176,7 +176,7 @@ def mains(metal, gem, T, GEM_TAGS):
           block=f"{ES}:golem_steel_block")
     gem("starcore", "Starcore", ES, 0xFFE0874A, "diamond", 1400, 4.0, 10.0, 19, 2.0, 22, 60,
         T(("silentgear:stellar", 1), ("silentgear:refractive", 1)), [f"{ES}:starcore"])
-    gem("malarite", "Malarite", ES, 0xFF4E5A60, "diamond", 1100, 3.5, 9.0, 17, 1.5, 20, 55,
+    gem("malarite", "Malarite", ES, 0xFF5E6B72, "diamond", 1100, 3.5, 9.0, 17, 1.5, 20, 55,
         T(("silentgear:lucky", 1), ("silentgear:refractive", 1)), [f"{ES}:malarite"])
     gem("glacite", "Glacite", ES, 0xFF7BA3CB, "diamond", 1100, 3.5, 9.0, 17, 1.0, 20, 55,
         T(("silentgear:brittle", 1), ("silentgear:refractive", 1)), [f"{ES}:glacite_shard"])
@@ -185,7 +185,7 @@ def mains(metal, gem, T, GEM_TAGS):
     metal("desh", "Desh", AA_, 0xFFB86440, "diamond", 1500, 3.5, 9.0, 19, 2.0, 16, 60,
           T(("silentgear:light", 1), ("silentgear:sturdy", 1)), 1500, nugget=f"{AA_}:desh_nugget",
           block=f"{AA_}:desh_block", raw=f"{AA_}:raw_desh")
-    metal("ostrum", "Ostrum", AA_, 0xFF8E5A6A, "netherite", 1900, 4.0, 9.0, 20, 2.5, 16, 65,
+    metal("ostrum", "Ostrum", AA_, 0xFFB57B80, "netherite", 1900, 4.0, 9.0, 20, 2.5, 16, 65,
           T(("silentgear:hard", 1), ("silentgear:sturdy", 1)), 1600, nugget=f"{AA_}:ostrum_nugget",
           block=f"{AA_}:ostrum_block", raw=f"{AA_}:raw_ostrum")
     metal("calorite", "Calorite", AA_, 0xFFA22B41, "netherite", 2300, 4.5, 9.5, 22, 3.0, 18, 70,
@@ -193,7 +193,7 @@ def mains(metal, gem, T, GEM_TAGS):
           block=f"{AA_}:calorite_block", raw=f"{AA_}:raw_calorite")
 
     # PneumaticCraft: compressed iron (iron blown up with TNT, or pressed in the Pressure Chamber), tagged
-    metal("compressed_iron", "Compressed Iron", PNC, 0xFF6F6C69, "iron", 650, 2.5, 7.0, 16, 1.0, 12, 40,
+    metal("compressed_iron", "Compressed Iron", PNC, 0xFF8F8C89, "iron", 650, 2.5, 7.0, 16, 1.0, 12, 40,
           T(("silentgear:heavy", 1), ("silentgear:sturdy", 1)), 1500, block=f"{PNC}:compressed_iron_block")
 
     # Integrated Dynamics: crystallized menril (from menril trees) and crystallized chorus (chorus fruit, dried); not
@@ -292,7 +292,7 @@ P = {
                   {"binding": ["organic", "brilliant"]}),
     "brilliant_fiber": ("Brilliant Fiber", 0xFFACACAC, ["fiber", "intermediate"], [f"{NA}:gold_fiber"], "M",
                         {"cord": [], "binding": ["flexible", "brilliant"]}),
-    "ancient_rod": ("Ancient Wood Rod", 0xFF60314A, ["wood", "intermediate"], [f"{NA}:ancient_stick"], "M",
+    "ancient_rod": ("Ancient Wood Rod", 0xFF8A4A66, ["wood", "intermediate"], [f"{NA}:ancient_stick"], "M",
                     {"rod": ["sc:aura_bloom", "flexible"]}),
     # ---- Neo Vitae: what its demons drop, and what the altar and arrays make of it
     "gore_clotted_fang": ("Gore-Clotted Fang", 0xFF9E6158, ["organic", "advanced"], [f"{NV}:gore_clotted_fang"], "M",
@@ -305,7 +305,7 @@ P = {
                         {"setting": ["chilled", "sc:ward_shell"]}),
     "blight_marrow": ("Blight Marrow", 0xFF4B336D, ["organic", "advanced"], [f"{NV}:blight_marrow"], "M",
                       {"rod": ["cursed", "flexible"]}),
-    "revenant_plate": ("Revenant Plate", 0xFF444148, ["metal", "advanced"], [f"{NV}:revenant_plate"], "L",
+    "revenant_plate": ("Revenant Plate", 0xFF56525C, ["metal", "advanced"], [f"{NV}:revenant_plate"], "L",
                        {"coating": ["hard", "sc:life_tithe", "sc:dread"]}),
     "sentient_plate": ("Sentient Plate", 0xFF57AEB3, ["metal", "advanced"], [f"{NV}:sentient_plate"], "M",
                        {"coating": ["sturdy", "sc:soul_leech"]}),
@@ -328,7 +328,7 @@ P = {
                           {"setting": ["sc:starlit", "lucky"]}),
     "thioquartz": ("Thioquartz", 0xFFB3BC85, ["gem", "intermediate"], [f"{ES}:thioquartz_shard"], "M",
                    {"tip": ["sharp", "sc:armor_breaker"]}),
-    "tooth_of_hunger": ("Tooth of Hunger", 0xFF5A2E33, ["organic", "intermediate"], [f"{ES}:tooth_of_hunger"], "M",
+    "tooth_of_hunger": ("Tooth of Hunger", 0xFF7A4046, ["organic", "intermediate"], [f"{ES}:tooth_of_hunger"], "M",
                         {"tip": ["jagged", "sc:blood_price"]}),
     "yeti_fur": ("Yeti Fur", 0xFFE6E1D6, ["organic", "intermediate"], "#eternal_starlight:yeti_fur", "M",
                  {"lining": ["sc:frostproof", "flexible"], "grip": ["flexible"]}),
@@ -338,10 +338,10 @@ P = {
     "space_ice": ("Ice Shard", 0xFF98B0CF, ["gem", "intermediate"], [f"{AA_}:ice_shard"], "M",
                   {"tip": ["brittle", "sc:deep_freeze"]}),
     # ---- Enigmatic Legacy Plus: the ender rod (blaze rods, an ender eye and astral dust from shulkers)
-    "ender_rod": ("Ender Rod", 0xFF0E6B58, ["metal", "advanced"], [f"{ELP}:ender_rod"], "L",
+    "ender_rod": ("Ender Rod", 0xFF1C8A70, ["metal", "advanced"], [f"{ELP}:ender_rod"], "L",
                   {"rod": ["light", "sc:chorus_hop"]}),
     # ---- Apotheosis: the two salvage materials that weren't materials yet (common and epic rarity)
-    "mysterious_scrap_metal": ("Mysterious Scrap Metal", 0xFF564D4B, ["metal", "basic"],
+    "mysterious_scrap_metal": ("Mysterious Scrap Metal", 0xFF6E625E, ["metal", "basic"],
                                ["apotheosis:mysterious_scrap_metal"], "E",
                                {"binding": ["malleable"], "coating": ["sc:armor_piercer", "sturdy"]}),
     "arcane_sands": ("Arcane Sands", 0xFF862F86, ["gem", "advanced"], ["apotheosis:arcane_sands"], "L",
@@ -350,7 +350,7 @@ P = {
     "rubber_sheet": ("Rubber Sheet", 0xFF312C2C, ["organic", "basic"], [f"{MI}:rubber_sheet"], "E",
                      {"grip": ["flexible", "sc:hazmat_grip"], "binding": ["flexible", "bounce"]}),
     # ---- Extreme Reactors and Bigger Reactors Rework: graphite bars
-    "graphite": ("Graphite", 0xFF747476, ["gem", "basic"], "#c:ingots/graphite", "E",
+    "graphite": ("Graphite", 0xFF9A9A9C, ["gem", "basic"], "#c:ingots/graphite", "E",
                  {"rod": ["light", "brittle"]}),
 }
 EXTRA_ITEMS = {}

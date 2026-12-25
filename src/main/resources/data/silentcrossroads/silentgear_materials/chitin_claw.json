@@ -12,7 +12,7 @@
     "part_substitutes": {}
   },
   "display": {
-    "color": "#FF4A6A9A",
+    "color": "#FFB04A35",
     "main_texture_type": "LOW_CONTRAST",
     "name": {
       "translate": "material.silentcrossroads.chitin_claw"

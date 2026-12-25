@@ -17,7 +17,7 @@
     }
   },
   "display": {
-    "color": "#FF78BCB2",
+    "color": "#FFA594CC",
     "main_texture_type": "HIGH_CONTRAST",
     "name": {
       "translate": "material.silentcrossroads.quantum_iridite"
