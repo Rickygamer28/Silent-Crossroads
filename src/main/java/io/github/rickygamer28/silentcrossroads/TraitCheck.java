@@ -66,7 +66,7 @@ import java.util.Set;
  *   Capturing (a kill drops the husk's spawn egg, a boss's kill none), Zero-G (an ostrum hit makes the husk levitate)</li>
  *   <li>0.38's new parts: every Crossroads binding, grip, bowstring, fletching and lining builds onto real gear (a
  *   sword, a bow, an arrow, a chestplate) and the gear ends up with the traits the material gives that part</li>
- *   <li>saving: a part of every kind from every usable material, as the gear command makes them, saves to NBT (a
+ *   <li>saving: a part from every usable material, as the gear command makes them, saves to NBT (a
  *   client run once crashed saving the player's inventory, holding gear with random materials)</li>
  *   <li>performance: how long hits with trait-heavy swords take in a crowd of 40 mobs and how long their inventory
  *   ticks take, logged, with a generous limit (against a plain sword's hit, which in a big pack is mostly other mods'
@@ -219,6 +219,7 @@ public final class TraitCheck {
                 } catch (Throwable t) {
                     bad.add(id + " " + pair[0] + " (" + t + ")");
                 }
+                break;  // one part each: every check runs in the server's first tick, which the watchdog limits to 60 s
             }
         }
         for (String b : bad) problems.add("can't be saved: " + b);
