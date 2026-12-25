@@ -157,7 +157,9 @@ public final class GalleryShots {
                     mc.getToasts().clear();
                     shooting = true;
                     step = 5;
-                    wait = 80;
+                    // the first stands go up while the world is still settling (chunks, the floor): give them longer,
+                    // or the first picture can catch an empty sky on a slow runner
+                    wait = index == 0 ? 300 : 80;
                 }
                 case 5 -> {
                     Group g = groups.get(index);
