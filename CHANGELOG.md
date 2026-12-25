@@ -140,7 +140,7 @@ new traits and stats the next time you log in.
 - Gear shading also reads rod-only materials (Blaze Rod, End Rod: from their rod item) and see-through items
   (Aerogel, glassy crystals), which fell back to the flat colour before.
 - `assets/silentcrossroads/gear_shading/overrides.json`: set a material's shading colours, outline, item or picker by
-  hand; resource packs can add entries.
+  hand, or give it gentler shading (`"soft": true`); resource packs can add entries.
 
 ### Traits that were folded into another
 

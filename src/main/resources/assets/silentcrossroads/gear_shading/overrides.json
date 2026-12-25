@@ -1,5 +1,5 @@
 {
-  "_comment": "Gear shading set by hand, per material id. Keys: colors [\"#RRGGBB\", ...], outline \"#RRGGBB\" or \"none\", item \"mod:item\", picker \"colourful\" or \"main\". Resource packs can add or replace entries.",
+  "_comment": "Gear shading set by hand, per material id. Keys: colors [\"#RRGGBB\", ...], outline \"#RRGGBB\" or \"none\", item \"mod:item\", picker \"colourful\" or \"main\", soft true. Resource packs can add or replace entries.",
   "silentcrossroads:abjuration_essence": {
     "picker": "colourful",
     "outline": "none",
@@ -238,7 +238,8 @@
       "#FFC84A"
     ],
     "outline": "none",
-    "_why": "picked by hand: neither render matched the item"
+    "soft": true,
+    "_why": "picked by hand: neither render matched the item; soft keeps its fiery orange"
   },
   "silentcrossroads:dragon_horn": {
     "picker": "colourful",
@@ -654,7 +655,8 @@
   },
   "silentcrossroads:overcharged_allthemodium": {
     "colors": [
-      "#F0A040",
+      "#F7A030",
+      "#F08A3A",
       "#D8708A",
       "#9A5AD0"
     ],

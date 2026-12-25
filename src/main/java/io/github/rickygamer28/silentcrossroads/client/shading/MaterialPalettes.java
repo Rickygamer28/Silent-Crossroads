@@ -55,6 +55,8 @@ public final class MaterialPalettes {
         final boolean interpolate;
         /** The item's own outline colour (GearShading.pickOutline), or -1. */
         int outline = -1;
+        /** Gentler shading for this material (an override's "soft"). */
+        boolean soft;
 
         Palette(int[][] frames, int[] order, int[] times, boolean interpolate) {
             this.frames = frames;
@@ -76,7 +78,7 @@ public final class MaterialPalettes {
 
         /** The colours now: {current frame's, next frame's} and how far towards the next (0 when not blending). */
         public Sample sample() {
-            if (order.length == 1) return new Sample(frames[0], frames[0], 0f, outline);
+            if (order.length == 1) return new Sample(frames[0], frames[0], 0f, outline, soft);
             long tick = (Util.getMillis() / 50) % total;
             int i = 0;
             while (tick >= Math.max(1, times[i])) {
@@ -85,14 +87,14 @@ public final class MaterialPalettes {
             }
             int[] now = frames[order[i]], next = frames[order[(i + 1) % order.length]];
             float f = interpolate ? (float) tick / Math.max(1, times[i]) : 0f;
-            return new Sample(now, next, f, outline);
+            return new Sample(now, next, f, outline, soft);
         }
     }
 
     /** Colours to draw with now; outline: the material's own outline colour for the part's edge, or -1 for none. */
-    public record Sample(int[] now, int[] next, float f, int outline) {
+    public record Sample(int[] now, int[] next, float f, int outline, boolean soft) {
         public Sample(int[] now, int[] next, float f) {
-            this(now, next, f, -1);
+            this(now, next, f, -1, false);
         }
     }
 
@@ -214,12 +216,14 @@ public final class MaterialPalettes {
         if (ov != null && ov.colours() != null) {
             Palette p = Palette.still(ov.colours());
             p.outline = ov.outline() != null ? ov.outline() : -1;
+            p.soft = ov.soft();
             return new Result(p, "override colours", true);
         }
         int[] alloy = alloys().get(materialId.toString());
         if (alloy != null) {
             Palette p = Palette.still(alloy);
             if (ov != null && ov.outline() != null) p.outline = ov.outline();
+            if (ov != null) p.soft = ov.soft();
             return new Result(p, "alloy colours", true);
         }
         Palette flat = Palette.still(new int[]{display});
@@ -237,6 +241,7 @@ public final class MaterialPalettes {
             return new Result(flat, "display colour: the item reads as plain grey but the material is coloured", true);
         }
         if (ov != null && ov.outline() != null) read.palette().outline = ov.outline();
+        if (ov != null) read.palette().soft = ov.soft();
         return new Result(read.palette(), read.how() + (ov != null ? " (with an override)" : ""), true);
     }
 

@@ -351,9 +351,10 @@ public final class CrossroadsGearRenderer {
 
     private static void addBands(List<Op> ops, Function<ResourceLocation, TextureAtlasSprite> atlas, GearBandSource.BandSet set,
                                  MaterialPalettes.Sample s, MaterialPalettes.Sample alt, int altFrom, boolean soft) {
-        int[] now = outlined(colours(s.now(), alt != null ? alt.now() : null, set, soft, altFrom), set, s.outline());
+        boolean gentle = soft || s.soft();
+        int[] now = outlined(colours(s.now(), alt != null ? alt.now() : null, set, gentle, altFrom), set, s.outline());
         int[] next = s.f() > 0 || (alt != null && alt.f() > 0)
-                ? outlined(colours(s.next(), alt != null ? alt.next() : null, set, soft, altFrom), set, s.outline()) : now;
+                ? outlined(colours(s.next(), alt != null ? alt.next() : null, set, gentle, altFrom), set, s.outline()) : now;
         float f = Math.max(s.f(), alt != null ? alt.f() : 0f);
         List<GearBandSource.BandRef> bands = set.bands();
         for (int i = 0; i < bands.size(); i++) {

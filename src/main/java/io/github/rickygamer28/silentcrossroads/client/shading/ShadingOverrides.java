@@ -22,6 +22,8 @@ import java.util.Map;
  * <li>"item": "mod:item": read this item instead of the one the material is made from</li>
  * <li>"picker": "colourful" (the most colourful bit of each section wins, as before 0.38) or "main" (the biggest
  * colour group wins)</li>
+ * <li>"soft": true: gentler shading (as rods get), so a strongly coloured material keeps its colour in the highlights
+ * instead of fading toward white</li>
  * </ul>
  * Cleared on resource reload.
  */
@@ -29,7 +31,7 @@ public final class ShadingOverrides {
     private ShadingOverrides() {}
 
     /** One material's entry. outline: null to read it from the item, -1 for none. picker: null for the default. */
-    public record Entry(int[] colours, Integer outline, ResourceLocation item, String picker) {}
+    public record Entry(int[] colours, Integer outline, ResourceLocation item, String picker, boolean soft) {}
 
     private static final ResourceLocation FILE = SilentCrossroads.id("gear_shading/overrides.json");
     private static volatile Map<String, Entry> entries;
@@ -85,8 +87,9 @@ public final class ShadingOverrides {
         }
         ResourceLocation item = o.has("item") ? ResourceLocation.tryParse(o.get("item").getAsString()) : null;
         String picker = o.has("picker") ? o.get("picker").getAsString() : null;
-        if (colours == null && outline == null && item == null && picker == null) return null;
-        return new Entry(colours, outline, item, picker);
+        boolean soft = o.has("soft") && o.get("soft").getAsBoolean();
+        if (colours == null && outline == null && item == null && picker == null && !soft) return null;
+        return new Entry(colours, outline, item, picker, soft);
     }
 
     private static Integer hex(String s) {
