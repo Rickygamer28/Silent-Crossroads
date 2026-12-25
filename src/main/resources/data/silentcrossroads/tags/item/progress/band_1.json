@@ -38,10 +38,6 @@
       "required": false
     },
     {
-      "id": "#c:gems/illusorite",
-      "required": false
-    },
-    {
       "id": "#c:gems/lumiere",
       "required": false
     },

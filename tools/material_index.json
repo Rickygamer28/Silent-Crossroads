@@ -1315,10 +1315,6 @@
   "item": "cataclysm:ignitium_ingot",
   "mod": "cataclysm"
  },
- "illusorite": {
-  "item": "shadered:illusorite",
-  "mod": "shadered"
- },
  "imbued_bones": {
   "item": "eidolon_repraised:imbued_bones",
   "mod": "eidolon_repraised"

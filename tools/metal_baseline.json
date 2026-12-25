@@ -2480,21 +2480,6 @@
   "magic_damage": 2.4,
   "ranged_damage": 2.7
  },
- "illusorite": {
-  "armor": 18.0,
-  "armor/boots": 4.0,
-  "armor/chestplate": 6.0,
-  "armor/helmet": 3.0,
-  "armor/leggings": 5.0,
-  "armor_durability": 27.0,
-  "armor_toughness": 4.0,
-  "attack_damage": 3.0,
-  "durability": 1032.0,
-  "harvest_speed": 10.0,
-  "magic_armor": 7.0,
-  "magic_damage": 1.8,
-  "ranged_damage": 2.4
- },
  "imperial_perfection": {
   "armor": 26.0,
   "armor/boots": 5.0,

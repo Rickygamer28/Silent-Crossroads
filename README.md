@@ -164,8 +164,7 @@ Everything for these mods is in `tools/compat_038.py`; ids, tags, recipes and co
 - **Modern Industrialization:** **Cupronickel**, **Battery Alloy** (Power Core), **Stainless Steel** (Hazmat Grip), **Kanthal** (Thermocouple), **Tungsten** and **Superconductor** (Flux Capacitor, Insulated), and Rubber Sheet grips and bindings.
 - **Extreme Reactors and Bigger Reactors Rework:** **Yellorium**, **Cyanite**, **Blutonium**, **Magentite**, **Ludicrite**, **Ridiculite**, **Inanite** and **Insanite** (**Fission Core**: holds Forge Energy, makes its own like a small reactor, and spends a little per hit for more damage), the **Anglesite** (End) and **Benitoite** (Nether) crystals, and Graphite rods. The two mods share their tags, so the same materials work with either.
 
-**Shadered and Shadered+ (0.38):**
-- **Illusorite** (Farsight), a deep Overworld ore from Shadered.
+**Shadered+ (0.38):**
 - **Star Gold** (Starlit) and **Nebula Steel** (Time Warp), the alloys from Shadered+'s star forge.
 - **Sky Crystal** ring settings (Sky Walker).
 

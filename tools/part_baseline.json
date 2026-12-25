@@ -2246,17 +2246,6 @@
    "rarity": 19.0
   }
  },
- "illusorite": {
-  "silentgear:rod": {
-   "durability": 0.2
-  },
-  "silentgear:tip": {
-   "attack_damage": 0.8,
-   "durability": 155.0,
-   "harvest_speed": 1.5,
-   "rarity": 14.0
-  }
- },
  "imperial_perfection": {
   "silentgear:coating": {
    "armor_durability": 0.3,

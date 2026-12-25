@@ -2,7 +2,7 @@
   "name": "Starcatcher",
   "icon": "starcatcher:textures/item/blue_crystal_fin.png",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 200,
+  "sortnum": 199,
   "pages": [
     {
       "type": "patchouli:text",

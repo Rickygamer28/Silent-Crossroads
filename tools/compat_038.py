@@ -1,7 +1,7 @@
 """0.38: twelve new mods. Batch A: Galosphere, Deep Aether, Auroral, Nature's Aura and Neo Vitae. Batch B: Create: New
 Age, Create Big Cannons, AdvancedAE and ExtendedAE. Batch C: Modern Industrialization, Extreme Reactors and Bigger Reactors
-Rework. Apotheosis: its two missing salvage materials, traits on its stats, Champion's Bane and Capturing. Shadered
-and Shadered+: illusorite, the star forge's two alloys and the sky crystal.
+Rework. Apotheosis: its two missing salvage materials, traits on its stats, Champion's Bane and Capturing. Shadered+:
+the star forge's two alloys and the sky crystal.
 
 Item ids, tags, recipes, loot and colours come from the mods' jars (the "silent foundry test" pack, 2026-12). Every
 material only loads where its mod is installed: metals and gems go through a c: tag (filled here when the mod
@@ -15,7 +15,7 @@ which), mod_names.py, bonuses.py (set themes) and difficulty_info.py (dimension 
 GAL, DA, AUR, NA, NV = "galosphere", "deep_aether", "auroral", "naturesaura", "neovitae"
 CNA, CBC, AAE, EAE = "create_new_age", "createbigcannons", "advanced_ae", "extendedae"
 MI, ER, BRR = "modern_industrialization", "bigreactors", "biggerreactorsrework"
-SHA, SKY = "shadered", "skyblocks"  # Shadered, and Shadered+ (whose mod id is skyblocks)
+SKY = "skyblocks"  # Shadered+ (an add-on for Shadered)
 
 
 # ---------------------------------------------------------------------------------------------- metals and gems
@@ -142,11 +142,9 @@ def mains(metal, gem, T, GEM_TAGS):
         T(("silentgear:refractive", 1), ("silentgear:heat_resistant", 1)), [f"{ER}:benitoite_crystal"])
 
     # ---------------------------------------------------------------- Shadered and Shadered+
-    # Shadered: illusorite, a deep Overworld ore that needs a diamond pickaxe. Shadered+: star gold and nebula steel
-    # from its star forge (gold and glowstone from a yellow star up, iron and amethyst from a blue star up); none of
-    # them are tagged, so their items are added
-    gem("illusorite", "Illusorite", SHA, 0xFFB48CE6, "diamond", 1100, 3.5, 9.5, 18, 1.5, 24, 55,
-        T(("silentgear:refractive", 1), ("silentgear:lucky", 1)), [f"{SHA}:illusorite"])
+    # Shadered+: star gold and nebula steel from its star forge (gold and glowstone from a yellow star up, iron and
+    # amethyst from a blue star up); neither is tagged, so their items are added. (Shadered's illusorite ore drops a
+    # sky block, and nothing gives the illusorite item in survival, so it isn't a material.)
     gem("star_gold", "Star Gold", SKY, 0xFFBD8827, "iron", 700, 3.0, 11.0, 15, 0.5, 26, 50,
         T(("silentgear:lustrous", 1), ("silentgear:stellar", 1)), [f"{SKY}:star_gold_ingot"],
         tag="c:ingots/star_gold", cats=("metal",))
@@ -195,7 +193,6 @@ MAIN_SETS = [
     ("inanite", {"main": ["mighty", "hard", "sc:fission_core", "sc:power_core"]}),
     ("insanite", {"main": ["mighty", "accelerate", "sc:fission_core", "sc:overclocked"]}),
     ("anglesite", {"main": ["refractive", "lustrous", "sc:end_ward"], "setting": ["sc:starlit", "lucky"]}),
-    ("illusorite", {"main": ["refractive", "lucky", "sc:farsight"], "setting": ["sc:farsight", "mighty"]}),
     ("star_gold", {"main": ["lustrous", "stellar", "sc:starlit"]}),
     ("nebula_steel", {"main": ["sturdy", "stellar", "sc:time_warp"]}),
     ("benitoite", {"main": ["refractive", "heat_resistant", "sc:static_charge"],
@@ -313,8 +310,6 @@ DIFF_GEMS = {
     "entro_crystal": ("crafted", 2.0, 2, 0.0, "entro seeds grown from fluix and entro dust (ExtendedAE)"),
     "anglesite": ("ore", ("end", "uncommon"), 1, 0.0, "anglesite ore in the End (Extreme Reactors)"),
     "benitoite": ("ore", ("nether", "uncommon"), 1, 0.0, "benitoite ore in the Nether (Extreme Reactors)"),
-    "illusorite": ("ore", ("overworld", "uncommon"), 1, 0.25, "deep illusorite ore, mined with a diamond pickaxe "
-                                                               "(Shadered)"),
     "star_gold": ("machine", 2.0, 2, 0.5, "gold and glowstone in Shadered+'s star forge, from a yellow star up"),
     "nebula_steel": ("machine", 2.5, 2, 0.5, "iron and amethyst in the star forge, from a blue star up"),
 }
@@ -373,9 +368,9 @@ DANGER = {}
 MOD_NAMES = {GAL: "Galosphere", DA: "Deep Aether", AUR: "Auroral", NA: "Nature's Aura", NV: "Neo Vitae",
              CNA: "Create: New Age", CBC: "Create Big Cannons", AAE: "AdvancedAE", EAE: "ExtendedAE",
              MI: "Modern Industrialization", ER: "Extreme Reactors", BRR: "Bigger Reactors Rework",
-             SHA: "Shadered", SKY: "Shadered+"}
+             SKY: "Shadered+"}
 SECTIONS = {"Magic mods": {NA, NV}, "Adventure and boss mods": {GAL, DA, AUR},
-            "Tech mods": {CNA, CBC, AAE, EAE, MI, ER, BRR, SHA, SKY}}
+            "Tech mods": {CNA, CBC, AAE, EAE, MI, ER, BRR, SKY}}
 SET_THEME = {"stratus": "sky", "sky_ingot": "sky", "depth_ingot": "shadow", "hellforged": "blood",
              "shimmersteel": "frost", "aurora_shard": "star", "nethersteel": "ember", "quantum_alloy": "tech",
              "entro_ingot": "tech", "entro_crystal": "tech", "overcharged_diamond": "energy",
@@ -383,7 +378,7 @@ SET_THEME = {"stratus": "sky", "sky_ingot": "sky", "depth_ingot": "shadow", "hel
              "tungsten": "bulwark", "cupronickel": "tech", "yellorium": "energy", "blutonium": "energy",
              "magentite": "energy", "ludicrite": "energy", "ridiculite": "bounce", "inanite": "energy",
              "insanite": "energy", "anglesite": "ender", "benitoite": "ember",
-             "illusorite": "shadow", "star_gold": "star", "nebula_steel": "star"}
+             "star_gold": "star", "nebula_steel": "star"}
 
 
 def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=None):

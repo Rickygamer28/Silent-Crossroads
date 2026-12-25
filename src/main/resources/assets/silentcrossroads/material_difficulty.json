@@ -2629,13 +2629,6 @@
   "dim": "nether",
   "src": "boss"
  },
- "illusorite": {
-  "band": 1,
-  "d": 1.75,
-  "dim": "overworld",
-  "rarity": "uncommon",
-  "src": "ore"
- },
  "imbued_bones": {
   "band": 2,
   "d": 2.75,

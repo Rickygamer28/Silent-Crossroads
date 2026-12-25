@@ -2,7 +2,7 @@
   "name": "Metal Sets",
   "icon": "minecraft:netherite_ingot",
   "category": "silentcrossroads:bonuses",
-  "sortnum": 226,
+  "sortnum": 225,
   "pages": [
     {
       "type": "patchouli:text",

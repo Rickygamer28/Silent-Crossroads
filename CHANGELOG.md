@@ -34,7 +34,7 @@ new traits and stats the next time you log in.
   Capturing (kills can drop spawn eggs). Silent Gear gear already takes its sockets and affixes; the trait check
   now tests that.
 
-- **Shadered and Shadered+:** Illusorite, Star Gold, Nebula Steel and Sky Crystal.
+- **Shadered+:** Star Gold, Nebula Steel and Sky Crystal.
 
 ### Traits
 
