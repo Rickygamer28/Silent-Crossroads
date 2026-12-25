@@ -2,7 +2,7 @@
   "name": "Eidolon",
   "icon": "eidolon_repraised:textures/item/arcane_gold_ingot.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 155,
+  "sortnum": 156,
   "pages": [
     {
       "type": "patchouli:text",

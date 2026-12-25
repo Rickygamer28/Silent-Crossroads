@@ -1,0 +1,134 @@
+{
+  "name": "Eternal Starlight",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 161,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Eternal Starlight, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/aethersent",
+      "title": "Aethersent",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3087 durability.$(br)$(metal)$(l)Traits:$() Stellar III, Light III, Starlit III (head).",
+      "flag": "silentcrossroads_tag_c_ingots_aethersent"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension (takes time).$(br)$(metal)$(l)Full set:$() Starlit III.",
+      "flag": "silentcrossroads_tag_c_ingots_aethersent"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/amaramber",
+      "title": "Amaramber",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1646 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Renew II, Rooted II (head).",
+      "flag": "silentcrossroads_tag_c_ingots_amaramber"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): common ore in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_c_ingots_amaramber"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/deepsilver",
+      "title": "Deepsilver",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1822 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Lustrous II, Disjunction II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): common ore in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_c_ingots_deepsilver"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/glacite",
+      "title": "Glacite",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2098 durability.$(br)$(metal)$(l)Traits:$() Brittle I, Refractive I, Deep Freeze II (head); Mighty II (setting).",
+      "flag": "silentcrossroads_tag_c_gems_glacite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_c_gems_glacite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/golem_steel",
+      "title": "Golem Steel",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3197 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Hard III, Heavy Blow III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Starlight Golem).$(br)$(metal)$(l)Full set:$() Bulwark III.",
+      "flag": "silentcrossroads_tag_c_ingots_golem_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/malarite",
+      "title": "Malarite",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2066 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Refractive I, Hazmat Grip II (head); Mighty II (setting).",
+      "flag": "silentcrossroads_tag_c_gems_malarite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_c_gems_malarite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/starcore",
+      "title": "Starcore",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2659 durability.$(br)$(metal)$(l)Traits:$() Stellar III, Refractive I, Aurora Mend III (head); Starlit III, Mighty III (setting).",
+      "flag": "silentcrossroads_tag_c_gems_starcore"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): rare ore in Eternal Starlight's Starlight dimension.$(br)$(metal)$(l)Full set:$() Starlit II.",
+      "flag": "silentcrossroads_tag_c_gems_starcore"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/starlight_crystal",
+      "title": "Starlight Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Starlit II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): common ore in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_starlight_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/tenacious_petal",
+      "title": "Tenacious Petal",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Flexible III, Renew III (binding).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Lunar Monstrosity).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_tenacious_petal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/thermal_springstone",
+      "title": "Thermal Springstone",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2112 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Kindling III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_c_ingots_thermal_springstone"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Ember II.",
+      "flag": "silentcrossroads_tag_c_ingots_thermal_springstone"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/thioquartz",
+      "title": "Thioquartz",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp II, Armor Breaker II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_thioquartz"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/tooth_of_hunger",
+      "title": "Tooth of Hunger",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged III, Blood Price III (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_tooth_of_hunger"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:eternal_starlight:yeti_fur",
+      "title": "Yeti Fur",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible III (grip); Frostproof III (lining).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_eternal_starlight_yeti_fur"
+    }
+  ],
+  "flag": "mod:eternal_starlight"
+}

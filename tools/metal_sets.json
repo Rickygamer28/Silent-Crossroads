@@ -534,10 +534,64 @@
   "level": 3
  },
  {
+  "id": "starcore",
+  "difficulty": 3.25,
+  "half": "star",
+  "level": 2
+ },
+ {
+  "id": "nefarious",
+  "difficulty": 4.75,
+  "half": "soul",
+  "level": 4
+ },
+ {
   "id": "anglesite",
   "difficulty": 3.0,
   "half": "ender",
   "level": 2
+ },
+ {
+  "id": "thermal_springstone",
+  "difficulty": 3.0,
+  "half": "ember",
+  "level": 2
+ },
+ {
+  "id": "aethersent",
+  "difficulty": 3.5,
+  "half": "star",
+  "level": 3
+ },
+ {
+  "id": "golem_steel",
+  "difficulty": 3.75,
+  "half": "bulwark",
+  "level": 3
+ },
+ {
+  "id": "desh",
+  "difficulty": 3.25,
+  "half": "sky",
+  "level": 2
+ },
+ {
+  "id": "ostrum",
+  "difficulty": 3.75,
+  "half": "sky",
+  "level": 3
+ },
+ {
+  "id": "calorite",
+  "difficulty": 4.25,
+  "half": "ember",
+  "level": 3
+ },
+ {
+  "id": "etherium",
+  "difficulty": 4.0,
+  "half": "void",
+  "level": 3
  },
  {
   "id": "nebula_steel",

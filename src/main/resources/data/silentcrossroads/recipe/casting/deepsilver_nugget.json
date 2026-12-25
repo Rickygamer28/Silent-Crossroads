@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:nuggets/deepsilver"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "item": "productivemetalworks:nugget_cast"
+  },
+  "consume_cast": false,
+  "fluid": {
+    "amount": 10,
+    "tag": "c:molten_deepsilver"
+  },
+  "result": {
+    "count": 1,
+    "id": "eternal_starlight:deepsilver_nugget"
+  }
+}

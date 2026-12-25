@@ -377,6 +377,13 @@ public class ModHookEffect extends TraitEffect {
                 yield baseValue;
             }
             case CHAMPION_BANE -> isChampion(target) ? baseValue * (1f + value * lvl * damageBonus()) : baseValue;
+            case ZERO_G -> {
+                // Ad Astra's ostrum: the target floats up off the ground for a moment (Levitation)
+                int ticks = Math.max(1, Math.round(value * lvl * 20));
+                target.addEffect(new net.minecraft.world.effect.MobEffectInstance(
+                        net.minecraft.world.effect.MobEffects.LEVITATION, ticks, 0), player);
+                yield baseValue;
+            }
             case KINDLING -> {
                 // a burning target spreads its fire to the mobs around it
                 if (target.isOnFire()) {
@@ -697,7 +704,9 @@ public class ModHookEffect extends TraitEffect {
         // bow traits, read off the bow that fired the arrow (TraitEvents): Deadeye (more damage the farther the
         // target), Point Blank (more damage up close), Steady Aim (more damage while sneaking), Fletcher (arrows that
         // hit can come back)
-        DEADEYE, POINT_BLANK, STEADY_AIM, FLETCHER;
+        DEADEYE, POINT_BLANK, STEADY_AIM, FLETCHER,
+        // Ad Astra's ostrum: hits lift the target off the ground
+        ZERO_G;
 
         public static final Codec<Hook> CODEC = StringRepresentable.fromEnum(Hook::values);
 

@@ -2,7 +2,7 @@
   "name": "Nature's Aura",
   "icon": "minecraft:enchanted_book",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 185,
+  "sortnum": 189,
   "pages": [
     {
       "type": "patchouli:text",

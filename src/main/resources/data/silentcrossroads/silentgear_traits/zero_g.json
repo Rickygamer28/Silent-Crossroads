@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "gear_type": "silentgear:tool",
+      "type": "silentgear:gear_type"
+    }
+  ],
+  "description": {
+    "translate": "trait.silentcrossroads.zero_g.desc"
+  },
+  "effects": [
+    {
+      "hook": "zero_g",
+      "type": "silentcrossroads:mod_hook",
+      "value_per_level": 0.5
+    }
+  ],
+  "max_level": 3,
+  "name": {
+    "translate": "trait.silentcrossroads.zero_g"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Enigmatic Legacy Plus",
+  "icon": "minecraft:enchanted_book",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 159,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Enigmatic Legacy Plus: Ender Rod, Etherium and Nefarious.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ender_rod",
+      "title": "Ender Rod",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Light II, Chorus Hop II (handle).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ender_rod"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/etherium",
+      "title": "Etherium",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 4718 durability.$(br)$(metal)$(l)Traits:$() Light IV, Lustrous IV, Starborn III (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): rare ore in the End.$(br)$(metal)$(l)Full set:$() Void III.",
+      "flag": "silentcrossroads_tag_c_ingots_etherium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nefarious",
+      "title": "Nefarious",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 9118 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Mighty IV, Soul Leech III (head).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): crafted.$(br)$(metal)$(l)Full set:$() Soulguard IV.",
+      "flag": "silentcrossroads_tag_c_ingots_nefarious"
+    }
+  ],
+  "flag": "mod:enigmaticlegacyplus"
+}

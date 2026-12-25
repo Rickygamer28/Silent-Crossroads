@@ -146,7 +146,7 @@ Boss and creature drops include Ice and Fire's Dragon Bone and Witherbone handle
 - **Steel Chainmail lining:** Epic Knights' Steel Chainmail is a Silent Gear armor **lining**: +0.5 armor toughness, +5 armor durability and **Chainmail** II (6% less damage from arrows and other projectiles, 4% less from melee hits).
 - **Steel alloys:** Templar Steel (with Malum's Hallowed Gold), Sherwood Steel (with Twilight Forest's Steeleaf) and Dragonslayer Steel (with Ice and Fire's Fire Dragonsteel). They carry **Armor Breaker** (more damage to well-armored targets, like Epic Knights' armor-piercing weapons) and steel brings the **Bulwark** half to their set bonuses. They're in the alloy table below.
 
-### 0.38: twelve new mods
+### 0.38: eighteen new mods
 
 Everything for these mods is in `tools/compat_038.py`; ids, tags, recipes and colours come from their jars.
 
@@ -163,6 +163,13 @@ Everything for these mods is in `tools/compat_038.py`; ids, tags, recipes and co
 
 - **Modern Industrialization:** **Cupronickel**, **Battery Alloy** (Power Core), **Stainless Steel** (Hazmat Grip), **Kanthal** (Thermocouple), **Tungsten** and **Superconductor** (Flux Capacitor, Insulated), and Rubber Sheet grips and bindings.
 - **Extreme Reactors and Bigger Reactors Rework:** **Yellorium**, **Cyanite**, **Blutonium**, **Magentite**, **Ludicrite**, **Ridiculite**, **Inanite** and **Insanite** (**Fission Core**: holds Forge Energy, makes its own like a small reactor, and spends a little per hit for more damage), the **Anglesite** (End) and **Benitoite** (Nether) crystals, and Graphite rods. The two mods share their tags, so the same materials work with either.
+
+**Five more mods (0.38):**
+- **Eternal Starlight:** from the Starlight dimension, **Deepsilver** (Disjunction), **Amaramber** (Rooted), **Thermal Springstone** (Kindling), **Aethersent** from meteor showers (Starlit), **Starcore** (Aurora Mend), **Malarite**, **Glacite** (Deep Freeze) and **Golem Steel** from the Starlight Golem. Its parts are Starlight Crystal settings, Thioquartz tips, Tooth of Hunger tips (Blood Price), Yeti Fur linings and Tenacious Petal bindings.
+- **Ad Astra:** **Desh** from the Moon (Moon Mend), **Ostrum** from Mars (**Zero-G**: hits lift the target off the ground) and **Calorite** from Venus, plus Ice Shard tips. The planets count as dimensions, one rocket tier apart.
+- **PneumaticCraft: Repressurized:** **Compressed Iron** (**Air Burst**: every 5th swing shoves the enemies round the target).
+- **Integrated Dynamics:** **Crystallized Menril** (Verdant) and **Crystallized Chorus** (**Chorus Hop**: blink ahead).
+- **Enigmatic Legacy Plus:** **Etherium** (Starborn), the **Nefarious** ingot (Soul Leech) and Ender Rod rods.
 
 **Shadered+ (0.38):**
 - **Star Gold** (Starlit) and **Nebula Steel** (Time Warp), the alloys from Shadered+'s star forge.

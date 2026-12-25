@@ -846,7 +846,7 @@ SG = {"magmatic": "silentgear:magmatic", "fiery": "silentgear:fiery"}
 ASSIGN = {}
 
 
-# 0.38: the twelve new mods' traits (tools/compat_038.py)
+# 0.38: the eighteen new mods' traits (tools/compat_038.py)
 import compat_038 as _c38  # noqa: E402
 
 _c38.define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=attr)

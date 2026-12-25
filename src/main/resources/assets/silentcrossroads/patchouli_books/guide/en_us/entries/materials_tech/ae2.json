@@ -2,7 +2,7 @@
   "name": "Applied Energistics 2",
   "icon": "ae2:textures/item/certus_quartz_crystal.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 134,
+  "sortnum": 135,
   "pages": [
     {
       "type": "patchouli:text",

@@ -44,6 +44,21 @@
   "magic_damage": 10.0,
   "ranged_damage": 3.8
  },
+ "aethersent": {
+  "armor": 19.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 34.0,
+  "armor_toughness": 4.5,
+  "attack_damage": 3.5,
+  "durability": 1443.0,
+  "harvest_speed": 10.0,
+  "magic_armor": 8.0,
+  "magic_damage": 2.1,
+  "ranged_damage": 2.5
+ },
  "allthemodium": {
   "armor": 29.0,
   "armor/boots": 6.0,
@@ -84,6 +99,21 @@
   "armor_toughness": 8.0,
   "durability": 640.0,
   "magic_armor": 6.0
+ },
+ "amaramber": {
+  "armor": 15.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 5.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 19.0,
+  "armor_toughness": 0.5,
+  "attack_damage": 2.0,
+  "durability": 565.0,
+  "harvest_speed": 10.0,
+  "magic_armor": 6.0,
+  "magic_damage": 1.2,
+  "ranged_damage": 2.1
  },
  "amber": {
   "armor": 10.0,
@@ -669,6 +699,21 @@
   "magic_damage": 2.0,
   "ranged_damage": 2.5
  },
+ "calorite": {
+  "armor": 22.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 8.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 47.0,
+  "armor_toughness": 8.0,
+  "attack_damage": 6.0,
+  "durability": 2234.0,
+  "harvest_speed": 13.0,
+  "magic_armor": 9.0,
+  "magic_damage": 3.6,
+  "ranged_damage": 3.3
+ },
  "carminite": {
   "armor": 14.0,
   "armor_durability": 5.0,
@@ -980,6 +1025,21 @@
   "magic_damage": 4.5,
   "ranged_damage": 4.0
  },
+ "compressed_iron": {
+  "armor": 16.0,
+  "armor/boots": 3.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 19.0,
+  "armor_toughness": 1.5,
+  "attack_damage": 2.0,
+  "durability": 552.0,
+  "harvest_speed": 6.5,
+  "magic_armor": 6.0,
+  "magic_damage": 1.2,
+  "ranged_damage": 2.1
+ },
  "conductive_alloy": {
   "armor": 9.0,
   "armor/boots": 1.0,
@@ -1099,6 +1159,36 @@
   "magic_armor": 19.0,
   "magic_damage": 30.0,
   "ranged_damage": 16.5
+ },
+ "crystalized_chorus": {
+  "armor": 18.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 25.0,
+  "armor_toughness": 4.0,
+  "attack_damage": 3.0,
+  "durability": 900.0,
+  "harvest_speed": 10.0,
+  "magic_armor": 7.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
+ },
+ "crystalized_menril": {
+  "armor": 13.0,
+  "armor/boots": 2.0,
+  "armor/chestplate": 5.0,
+  "armor/helmet": 2.0,
+  "armor/leggings": 4.0,
+  "armor_durability": 17.0,
+  "armor_toughness": 0.0,
+  "attack_damage": 2.0,
+  "durability": 420.0,
+  "harvest_speed": 10.5,
+  "magic_armor": 5.0,
+  "magic_damage": 1.2,
+  "ranged_damage": 2.1
  },
  "cthonic_gold": {
   "armor": 20.0,
@@ -1265,6 +1355,21 @@
   "magic_damage": 1.8,
   "ranged_damage": 2.4
  },
+ "deepsilver": {
+  "armor": 18.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 27.0,
+  "armor_toughness": 4.0,
+  "attack_damage": 3.0,
+  "durability": 1032.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 7.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
+ },
  "demon_metal": {
   "armor": 21.0,
   "armor/boots": 3.0,
@@ -1309,6 +1414,21 @@
   "magic_armor": 9.0,
   "magic_damage": 3.6,
   "ranged_damage": 3.3
+ },
+ "desh": {
+  "armor": 19.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 34.0,
+  "armor_toughness": 4.5,
+  "attack_damage": 3.0,
+  "durability": 1443.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 8.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
  },
  "diamatine_crystal": {
   "armor": 20.0,
@@ -1940,6 +2060,21 @@
   "magic_damage": 65.0,
   "ranged_damage": 34.0
  },
+ "etherium": {
+  "armor": 22.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 8.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 44.0,
+  "armor_toughness": 8.0,
+  "attack_damage": 6.0,
+  "durability": 2059.0,
+  "harvest_speed": 13.0,
+  "magic_armor": 9.0,
+  "magic_damage": 3.6,
+  "ranged_damage": 3.3
+ },
  "event_horizon_alloy": {
   "armor": 52.0,
   "armor/boots": 9.0,
@@ -2225,6 +2360,21 @@
   "magic_damage": 13.0,
   "ranged_damage": 8.0
  },
+ "glacite": {
+  "armor": 18.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 27.0,
+  "armor_toughness": 4.0,
+  "attack_damage": 3.0,
+  "durability": 1032.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 7.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
+ },
  "gobber": {
   "armor": 25.0,
   "armor/boots": 5.0,
@@ -2269,6 +2419,21 @@
   "magic_armor": 10.0,
   "magic_damage": 5.4,
   "ranged_damage": 4.2
+ },
+ "golem_steel": {
+  "armor": 22.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 8.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 43.0,
+  "armor_toughness": 8.0,
+  "attack_damage": 6.0,
+  "durability": 2000.0,
+  "harvest_speed": 13.0,
+  "magic_armor": 9.0,
+  "magic_damage": 3.6,
+  "ranged_damage": 3.3
  },
  "gravitite": {
   "armor": 21.0,
@@ -2825,6 +2990,21 @@
   "magic_damage": 1.8,
   "ranged_damage": 2.4
  },
+ "malarite": {
+  "armor": 18.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 27.0,
+  "armor_toughness": 4.0,
+  "attack_damage": 3.0,
+  "durability": 1032.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 7.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
+ },
  "malignant_pewter": {
   "armor": 22.0,
   "armor/boots": 4.0,
@@ -3042,6 +3222,21 @@
   "magic_damage": 2.1,
   "ranged_damage": 2.5
  },
+ "nefarious": {
+  "armor": 22.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 8.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 49.0,
+  "armor_toughness": 8.0,
+  "attack_damage": 6.0,
+  "durability": 2352.0,
+  "harvest_speed": 13.0,
+  "magic_armor": 9.0,
+  "magic_damage": 3.6,
+  "ranged_damage": 3.3
+ },
  "neptunium": {
   "armor": 21.0,
   "armor/boots": 3.0,
@@ -3221,6 +3416,21 @@
   "magic_armor": 17.0,
   "magic_damage": 21.6,
   "ranged_damage": 12.3
+ },
+ "ostrum": {
+  "armor": 22.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 8.0,
+  "armor/helmet": 4.0,
+  "armor/leggings": 6.0,
+  "armor_durability": 43.0,
+  "armor_toughness": 8.0,
+  "attack_damage": 6.0,
+  "durability": 2000.0,
+  "harvest_speed": 13.0,
+  "magic_armor": 9.0,
+  "magic_damage": 3.6,
+  "ranged_damage": 3.3
  },
  "overcharged_allthemodium": {
   "armor": 30.0,
@@ -4488,6 +4698,21 @@
   "magic_damage": 16.0,
   "ranged_damage": 9.5
  },
+ "starcore": {
+  "armor": 19.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 7.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 32.0,
+  "armor_toughness": 4.5,
+  "attack_damage": 3.5,
+  "durability": 1350.0,
+  "harvest_speed": 10.5,
+  "magic_armor": 8.0,
+  "magic_damage": 2.1,
+  "ranged_damage": 2.5
+ },
  "starlit_fluix": {
   "armor": 21.0,
   "armor/boots": 3.0,
@@ -4753,6 +4978,21 @@
   "magic_armor": 8.0,
   "magic_damage": 4.0,
   "ranged_damage": 2.2
+ },
+ "thermal_springstone": {
+  "armor": 18.0,
+  "armor/boots": 4.0,
+  "armor/chestplate": 6.0,
+  "armor/helmet": 3.0,
+  "armor/leggings": 5.0,
+  "armor_durability": 30.0,
+  "armor_toughness": 4.0,
+  "attack_damage": 3.0,
+  "durability": 1204.0,
+  "harvest_speed": 8.5,
+  "magic_armor": 7.0,
+  "magic_damage": 1.8,
+  "ranged_damage": 2.4
  },
  "time_crystal": {
   "armor": 14.0,

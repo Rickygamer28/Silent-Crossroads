@@ -100,3 +100,13 @@ apothic-spawners 986583 8469405
 placebo 283644 9153039
 shadered 1158056 8558468
 shadered-plus 1744084 10315220
+eternal-starlight 1080592 9932331
+ad-astra 635042 8874894
+resourceful-lib 570073 5973188
+resourceful-config 714059 6467772
+common-storage-lib 1028211 8421542
+pneumaticcraft-repressurized 281849 9363728
+integrated-dynamics 236307 10571440
+common-capabilities 247007 10572738
+enigmatic-legacy-plus 1391021 9141458
+caelus 308989 5694215

@@ -1,7 +1,8 @@
-"""0.38: twelve new mods. Batch A: Galosphere, Deep Aether, Auroral, Nature's Aura and Neo Vitae. Batch B: Create: New
+"""0.38: eighteen new mods. Batch A: Galosphere, Deep Aether, Auroral, Nature's Aura and Neo Vitae. Batch B: Create: New
 Age, Create Big Cannons, AdvancedAE and ExtendedAE. Batch C: Modern Industrialization, Extreme Reactors and Bigger Reactors
 Rework. Apotheosis: its two missing salvage materials, traits on its stats, Champion's Bane and Capturing. Shadered+:
-the star forge's two alloys and the sky crystal.
+the star forge's two alloys and the sky crystal. Batch D: Eternal Starlight, Ad Astra, PneumaticCraft, Integrated
+Dynamics and Enigmatic Legacy Plus.
 
 Item ids, tags, recipes, loot and colours come from the mods' jars (the "silent foundry test" pack, 2026-12). Every
 material only loads where its mod is installed: metals and gems go through a c: tag (filled here when the mod
@@ -16,6 +17,7 @@ GAL, DA, AUR, NA, NV = "galosphere", "deep_aether", "auroral", "naturesaura", "n
 CNA, CBC, AAE, EAE = "create_new_age", "createbigcannons", "advanced_ae", "extendedae"
 MI, ER, BRR = "modern_industrialization", "bigreactors", "biggerreactorsrework"
 SKY = "skyblocks"  # Shadered+ (an add-on for Shadered)
+ES, AA_, PNC, IDY, ELP = "eternal_starlight", "ad_astra", "pneumaticcraft", "integrateddynamics", "enigmaticlegacyplus"
 
 
 # ---------------------------------------------------------------------------------------------- metals and gems
@@ -154,6 +156,65 @@ def mains(metal, gem, T, GEM_TAGS):
 
 
 
+    # ---------------------------------------------------------------- batch D
+    # Eternal Starlight: the Starlight dimension's ores (deepsilver under the Dark Swamp, thermal springstone, starcore,
+    # malarite, glacite in the permafrost), amaramber resin from Torreya logs, aethersent from the creteors of its meteor
+    # showers, and golem steel from the Starlight Golem; all tagged by the mod
+    metal("deepsilver", "Deepsilver", ES, 0xFF6F75A2, "diamond", 1100, 3.0, 9.0, 17, 1.0, 18, 50,
+          T(("silentgear:malleable", 1), ("silentgear:lustrous", 1)), 1300, nugget=f"{ES}:deepsilver_nugget",
+          block=f"{ES}:deepsilver_block", raw=f"{ES}:raw_deepsilver")
+    metal("amaramber", "Amaramber", ES, 0xFFC27A35, "iron", 700, 2.5, 8.5, 15, 0.5, 18, 45,
+          T(("silentgear:malleable", 1), ("silentgear:renew", 1)), 1100, nugget=f"{ES}:amaramber_nugget",
+          raw=f"{ES}:raw_amaramber")
+    metal("thermal_springstone", "Thermal Springstone", ES, 0xFF8A4B5E, "diamond", 1300, 3.5, 8.5, 18, 1.5, 14, 55,
+          T(("silentgear:fiery", 1), ("silentgear:heat_resistant", 1)), 1500)
+    metal("aethersent", "Aethersent", ES, 0xFF875BA0, "diamond", 1500, 4.0, 9.5, 19, 2.0, 20, 60,
+          T(("silentgear:stellar", 1), ("silentgear:light", 1)), 1500, nugget=f"{ES}:aethersent_nugget",
+          block=f"{ES}:aethersent_block", raw=f"{ES}:raw_aethersent")
+    metal("golem_steel", "Golem Steel", ES, 0xFF65708D, "netherite", 2000, 4.5, 8.0, 21, 3.0, 14, 70,
+          T(("silentgear:sturdy", 2), ("silentgear:hard", 1)), 1700, nugget=f"{ES}:golem_steel_nugget",
+          block=f"{ES}:golem_steel_block")
+    gem("starcore", "Starcore", ES, 0xFFE0874A, "diamond", 1400, 4.0, 10.0, 19, 2.0, 22, 60,
+        T(("silentgear:stellar", 1), ("silentgear:refractive", 1)), [f"{ES}:starcore"])
+    gem("malarite", "Malarite", ES, 0xFF4E5A60, "diamond", 1100, 3.5, 9.0, 17, 1.5, 20, 55,
+        T(("silentgear:lucky", 1), ("silentgear:refractive", 1)), [f"{ES}:malarite"])
+    gem("glacite", "Glacite", ES, 0xFF7BA3CB, "diamond", 1100, 3.5, 9.0, 17, 1.0, 20, 55,
+        T(("silentgear:brittle", 1), ("silentgear:refractive", 1)), [f"{ES}:glacite_shard"])
+
+    # Ad Astra: one metal per planet the rockets reach (desh on the Moon, ostrum on Mars, calorite on Venus), tagged
+    metal("desh", "Desh", AA_, 0xFFB86440, "diamond", 1500, 3.5, 9.0, 19, 2.0, 16, 60,
+          T(("silentgear:light", 1), ("silentgear:sturdy", 1)), 1500, nugget=f"{AA_}:desh_nugget",
+          block=f"{AA_}:desh_block", raw=f"{AA_}:raw_desh")
+    metal("ostrum", "Ostrum", AA_, 0xFF8E5A6A, "netherite", 1900, 4.0, 9.0, 20, 2.5, 16, 65,
+          T(("silentgear:hard", 1), ("silentgear:sturdy", 1)), 1600, nugget=f"{AA_}:ostrum_nugget",
+          block=f"{AA_}:ostrum_block", raw=f"{AA_}:raw_ostrum")
+    metal("calorite", "Calorite", AA_, 0xFFA22B41, "netherite", 2300, 4.5, 9.5, 22, 3.0, 18, 70,
+          T(("silentgear:heat_resistant", 2), ("silentgear:mighty", 1)), 1800, nugget=f"{AA_}:calorite_nugget",
+          block=f"{AA_}:calorite_block", raw=f"{AA_}:raw_calorite")
+
+    # PneumaticCraft: compressed iron (iron blown up with TNT, or pressed in the Pressure Chamber), tagged
+    metal("compressed_iron", "Compressed Iron", PNC, 0xFF6F6C69, "iron", 650, 2.5, 7.0, 16, 1.0, 12, 40,
+          T(("silentgear:heavy", 1), ("silentgear:sturdy", 1)), 1500, block=f"{PNC}:compressed_iron_block")
+
+    # Integrated Dynamics: crystallized menril (from menril trees) and crystallized chorus (chorus fruit, dried); not
+    # tagged
+    gem("crystalized_menril", "Crystallized Menril", IDY, 0xFF2A8C9E, "iron", 500, 2.0, 9.0, 13, 0.0, 22, 40,
+        T(("silentgear:light", 1), ("silentgear:flexible", 1)), [f"{IDY}:crystalized_menril_chunk"],
+        tag="c:gems/crystalized_menril")
+    gem("crystalized_chorus", "Crystallized Chorus", IDY, 0xFF8A4E8A, "diamond", 800, 3.0, 9.5, 15, 0.5, 24, 50,
+        T(("silentgear:light", 1), ("silentgear:refractive", 1)), [f"{IDY}:crystalized_chorus_chunk"],
+        tag="c:gems/crystalized_chorus")
+
+    # Enigmatic Legacy Plus: etherium (ore round End cities) and the Nefarious Ingot (netherite and the Wither's soul
+    # essence); only tagged c:ingots, so their items are added
+    metal("etherium", "Etherium", ELP, 0xFFA1F5F1, "netherite", 2200, 4.5, 10.0, 21, 3.0, 22, 75,
+          T(("silentgear:light", 1), ("silentgear:lustrous", 1)), 1700, ingot=f"{ELP}:etherium_ingot",
+          nugget=f"{ELP}:etherium_nugget", block=f"{ELP}:etherium_block", raw=f"{ELP}:raw_etherium")
+    gem("nefarious", "Nefarious", ELP, 0xFF7816A7, "netherite", 2400, 5.0, 9.5, 22, 3.5, 20, 80,
+        T(("silentgear:cursed", 1), ("silentgear:mighty", 2)), [f"{ELP}:evil_ingot"], tag="c:ingots/nefarious",
+        cats=("metal",))
+
+
 # main materials and their trait lists ("sc:" are Silent Crossroads traits)
 MAIN_SETS = [
     ("palladium", {"main": ["malleable", "lustrous", "sc:undead_bane", "sc:unyielding"]}),
@@ -194,6 +255,23 @@ MAIN_SETS = [
     ("insanite", {"main": ["mighty", "accelerate", "sc:fission_core", "sc:overclocked"]}),
     ("anglesite", {"main": ["refractive", "lustrous", "sc:end_ward"], "setting": ["sc:starlit", "lucky"]}),
     ("star_gold", {"main": ["lustrous", "stellar", "sc:starlit"]}),
+    # batch D
+    ("deepsilver", {"main": ["malleable", "lustrous", "sc:disjunction"]}),
+    ("amaramber", {"main": ["malleable", "renew", "sc:rooted"]}),
+    ("thermal_springstone", {"main": ["fiery", "heat_resistant", "sc:kindling"]}),
+    ("aethersent", {"main": ["stellar", "light", "sc:starlit"]}),
+    ("golem_steel", {"main": ["sturdy", "hard", "sc:heavy_blow"]}),
+    ("starcore", {"main": ["stellar", "refractive", "sc:aurora_mend"], "setting": ["sc:starlit", "mighty"]}),
+    ("malarite", {"main": ["lucky", "refractive", "sc:hazmat_grip"], "setting": ["lucky", "mighty"]}),
+    ("glacite", {"main": ["brittle", "refractive", "sc:deep_freeze"], "setting": ["sc:frostproof", "mighty"]}),
+    ("desh", {"main": ["light", "sturdy", "sc:moon_mend"]}),
+    ("ostrum", {"main": ["hard", "sturdy", "sc:zero_g"]}),
+    ("calorite", {"main": ["heat_resistant", "mighty", "sc:magma_bite"]}),
+    ("compressed_iron", {"main": ["heavy", "sturdy", "sc:air_burst"]}),
+    ("crystalized_menril", {"main": ["light", "flexible", "sc:verdant"]}),
+    ("crystalized_chorus", {"main": ["light", "refractive", "sc:chorus_hop"]}),
+    ("etherium", {"main": ["light", "lustrous", "sc:starborn"]}),
+    ("nefarious", {"main": ["cursed", "mighty", "sc:soul_leech"]}),
     ("nebula_steel", {"main": ["sturdy", "stellar", "sc:time_warp"]}),
     ("benitoite", {"main": ["refractive", "heat_resistant", "sc:static_charge"],
                    "setting": ["sc:thermocouple", "mighty"]}),
@@ -244,6 +322,24 @@ P = {
     # ---- Shadered+: an amethyst shard that holds a sky
     "sky_crystal": ("Sky Crystal", 0xFF739FF3, ["gem", "intermediate"], [f"{SKY}:sky_crystal"], "M",
                     {"setting": ["sc:sky_walker", "lucky"]}),
+    # ---- Eternal Starlight: its crystals, the Thirst Walker's teeth, yeti fur and the Lunar Monstrosity's petals
+    "starlight_crystal": ("Starlight Crystal", 0xFF9754A4, ["gem", "intermediate"],
+                          [f"{ES}:red_starlight_crystal_shard", f"{ES}:blue_starlight_crystal_shard"], "M",
+                          {"setting": ["sc:starlit", "lucky"]}),
+    "thioquartz": ("Thioquartz", 0xFFB3BC85, ["gem", "intermediate"], [f"{ES}:thioquartz_shard"], "M",
+                   {"tip": ["sharp", "sc:armor_breaker"]}),
+    "tooth_of_hunger": ("Tooth of Hunger", 0xFF5A2E33, ["organic", "intermediate"], [f"{ES}:tooth_of_hunger"], "M",
+                        {"tip": ["jagged", "sc:blood_price"]}),
+    "yeti_fur": ("Yeti Fur", 0xFFE6E1D6, ["organic", "intermediate"], "#eternal_starlight:yeti_fur", "M",
+                 {"lining": ["sc:frostproof", "flexible"], "grip": ["flexible"]}),
+    "tenacious_petal": ("Tenacious Petal", 0xFF473E8C, ["organic", "advanced"], [f"{ES}:tenacious_petal"], "L",
+                        {"binding": ["flexible", "renew"]}),
+    # ---- Ad Astra: ice shards from the Moon, Mars and Glacio
+    "space_ice": ("Ice Shard", 0xFF98B0CF, ["gem", "intermediate"], [f"{AA_}:ice_shard"], "M",
+                  {"tip": ["brittle", "sc:deep_freeze"]}),
+    # ---- Enigmatic Legacy Plus: the ender rod (blaze rods, an ender eye and astral dust from shulkers)
+    "ender_rod": ("Ender Rod", 0xFF0E6B58, ["metal", "advanced"], [f"{ELP}:ender_rod"], "L",
+                  {"rod": ["light", "sc:chorus_hop"]}),
     # ---- Apotheosis: the two salvage materials that weren't materials yet (common and epic rarity)
     "mysterious_scrap_metal": ("Mysterious Scrap Metal", 0xFF564D4B, ["metal", "basic"],
                                ["apotheosis:mysterious_scrap_metal"], "E",
@@ -308,8 +404,31 @@ DIFF_GEMS = {
     "aurora_shard": ("crafted", 1.0, 2, 0.25, "frozen petals from aurora blooms, infused in a glacial basin"),
     "overcharged_diamond": ("machine", 2.0, 1, 0.5, "a diamond in the energiser (10,000 energy)"),
     "entro_crystal": ("crafted", 2.0, 2, 0.0, "entro seeds grown from fluix and entro dust (ExtendedAE)"),
+    "starcore": ("ore", ("starlight", "rare"), 1, 0.0, "starcore ore in the Starlight dimension"),
+    "malarite": ("ore", ("starlight", "uncommon"), 1, 0.0, "malarite ore beneath the Dark Swamp; stranghouls drop it"),
+    "glacite": ("ore", ("starlight", "uncommon"), 1, 0.0, "glacite in the Starlight Permafrost"),
+    "crystalized_menril": ("crafted", 1.25, 1, 0.0, "filled menril logs on Integrated Dynamics' menril trees, or "
+                                                    "dried menril resin"),
+    "crystalized_chorus": ("crafted", 2.5, 2, 0.0, "chorus fruit from the End squeezed into liquid chorus and dried"),
+    "nefarious": ("crafted", 4.25, 1, 0.5, "netherite, ghast tears and Nefarious Essence, the Wither's soul energy"),
     "anglesite": ("ore", ("end", "uncommon"), 1, 0.0, "anglesite ore in the End (Extreme Reactors)"),
     "benitoite": ("ore", ("nether", "uncommon"), 1, 0.0, "benitoite ore in the Nether (Extreme Reactors)"),
+    "deepsilver": ("ore", ("starlight", "common"), 1, 0.25, "deepsilver ore under the Starlight dimension's Dark Swamp "
+                                                            "(Eternal Starlight)"),
+    "amaramber": ("ore", ("starlight", "common"), 1, 0.0, "resin from stripped Torreya logs in the Torreya Forest"),
+    "thermal_springstone": ("ore", ("starlight", "uncommon"), 1, 0.25, "thermal springstone, past the giant plants "
+                                                                       "only flames destroy"),
+    "aethersent": ("mob", "starlight", 1, 0.0, "the creteors of the Starlight dimension's meteor showers, and "
+                                               "aethersent golems"),
+    "golem_steel": ("boss", ("starlight", 1, "Starlight Golem"), 1, 0.0, "the Starlight Golem's oxidized golem steel, "
+                                                                        "smelted clean"),
+    "desh": ("ore", ("moon", "common"), 1, 0.5, "desh ore on the Moon (Ad Astra; a tier 1 rocket)"),
+    "ostrum": ("ore", ("mars", "common"), 1, 0.5, "ostrum ore on Mars (a tier 2 rocket, built from desh)"),
+    "calorite": ("ore", ("venus", "common"), 1, 0.5, "calorite ore on Venus (a tier 3 rocket, built from ostrum)"),
+    "compressed_iron": ("crafted", 1.25, 2, 0.0, "iron blown up with TNT (some is lost), or pressed in PneumaticCraft's "
+                                                 "Pressure Chamber"),
+    "etherium": ("ore", ("end", "rare"), 1, 0.5, "etherium ore round End cities, mined with a diamond pickaxe "
+                                                 "(Enigmatic Legacy Plus)"),
     "star_gold": ("machine", 2.0, 2, 0.5, "gold and glowstone in Shadered+'s star forge, from a yellow star up"),
     "nebula_steel": ("machine", 2.5, 2, 0.5, "iron and amethyst in the star forge, from a blue star up"),
 }
@@ -334,6 +453,14 @@ DIFF_PARTS = {
                                                         "tier)"),
     "arcane_sands": ("crafted", 3.5, 1, 0.0, "salvaged from epic affix gear, common from the Summit world tier "
                                              "(after the Wither)"),
+    "starlight_crystal": ("ore", ("starlight", "common"), 1, 0.0, "starlight crystal clusters, and crystallized "
+                                                                  "moths"),
+    "thioquartz": ("ore", ("starlight", "uncommon"), 1, 0.0, "thioquartz clusters; stranghouls barter it"),
+    "tooth_of_hunger": ("mob", "starlight", 1, 0.0, "thirst walkers in the Starlight dimension"),
+    "yeti_fur": ("mob", "starlight", 1, 0.0, "yetis in the Starlight dimension"),
+    "tenacious_petal": ("boss", ("starlight", 1, "Lunar Monstrosity"), 1, 0.0, "the Lunar Monstrosity"),
+    "space_ice": ("ore", ("moon", "common"), 1, 0.5, "ice shard ore on the Moon, Mars and Glacio (Ad Astra)"),
+    "ender_rod": ("crafted", 2.5, 1, 0.0, "blaze rods, an ender eye and astral dust from End shulkers"),
     "sky_crystal": ("crafted", 1.25, 1, 0.0, "an amethyst shard crafted with a sky block or sky liquid (Shadered+)"),
     "rubber_sheet": ("crafted", 1.0, 2, 0.0, "rubber tree sap pressed into sheets (Modern Industrialization)"),
     "graphite": ("crafted", 1.0, 1, 0.0, "coal or charcoal smelted with gravel (the reactor mods)"),
@@ -352,15 +479,25 @@ DIFF_MOD_ORDER = {
     "modern_industrialization": [["cupronickel", "battery_alloy"], ["stainless_steel"], ["kanthal", "tungsten"],
                                  ["superconductor"]],
     "skyblocks": [["star_gold"], ["nebula_steel"]],
+    "eternal_starlight": [["amaramber", "deepsilver"], ["thermal_springstone", "malarite", "glacite"],
+                          ["aethersent", "starcore"], ["golem_steel"]],
+    "ad_astra": [["desh"], ["ostrum"], ["calorite"]],
+    "integrateddynamics": [["crystalized_menril"], ["crystalized_chorus"]],
+    "enigmaticlegacyplus": [["etherium"], ["nefarious"]],
     "bigreactors": [["yellorium"], ["cyanite"], ["blutonium"], ["magentite"], ["ludicrite"], ["ridiculite"],
                     ["inanite"], ["insanite"]],
 }
 # Neo Vitae's dungeons: entered through its own portal once its altar is going (a mod's mid-game), and full of demons
-DIM = {"vitae": 1.0}
+DIM = {"vitae": 1.0,
+       # Eternal Starlight's dimension (through Portal Ruins the Gatekeeper guards); Ad Astra's planets, one rocket tier
+       # each, all of them past the fuel refining the first rocket needs
+       "starlight": 1.25, "moon": 1.75, "mars": 2.25, "venus": 2.75}
 DIM_DANGER = {"vitae": 0.25}
-DIM_NAMES = {"vitae": "Neo Vitae's dungeons"}
+DIM_NAMES = {"vitae": "Neo Vitae's dungeons", "starlight": "Eternal Starlight's Starlight dimension",
+             "moon": "Ad Astra's Moon", "mars": "Ad Astra's Mars", "venus": "Ad Astra's Venus"}
 TIME = {"shimmersteel": (0.25, "auroras come every few nights"), "aurora_shard": (0.25, "auroras come every few nights"),
-        "entro_crystal": (0.25, "entro seeds grow slowly")}
+        "entro_crystal": (0.25, "entro seeds grow slowly"),
+        "aethersent": (0.25, "meteor showers come only some nights")}
 DANGER = {}
 
 
@@ -368,9 +505,10 @@ DANGER = {}
 MOD_NAMES = {GAL: "Galosphere", DA: "Deep Aether", AUR: "Auroral", NA: "Nature's Aura", NV: "Neo Vitae",
              CNA: "Create: New Age", CBC: "Create Big Cannons", AAE: "AdvancedAE", EAE: "ExtendedAE",
              MI: "Modern Industrialization", ER: "Extreme Reactors", BRR: "Bigger Reactors Rework",
-             SKY: "Shadered+"}
-SECTIONS = {"Magic mods": {NA, NV}, "Adventure and boss mods": {GAL, DA, AUR},
-            "Tech mods": {CNA, CBC, AAE, EAE, MI, ER, BRR, SKY}}
+             SKY: "Shadered+", ES: "Eternal Starlight", AA_: "Ad Astra", PNC: "PneumaticCraft: Repressurized",
+             IDY: "Integrated Dynamics", ELP: "Enigmatic Legacy Plus"}
+SECTIONS = {"Magic mods": {NA, NV, ELP}, "Adventure and boss mods": {GAL, DA, AUR, ES},
+            "Tech mods": {CNA, CBC, AAE, EAE, MI, ER, BRR, SKY, AA_, PNC, IDY}}
 SET_THEME = {"stratus": "sky", "sky_ingot": "sky", "depth_ingot": "shadow", "hellforged": "blood",
              "shimmersteel": "frost", "aurora_shard": "star", "nethersteel": "ember", "quantum_alloy": "tech",
              "entro_ingot": "tech", "entro_crystal": "tech", "overcharged_diamond": "energy",
@@ -378,7 +516,10 @@ SET_THEME = {"stratus": "sky", "sky_ingot": "sky", "depth_ingot": "shadow", "hel
              "tungsten": "bulwark", "cupronickel": "tech", "yellorium": "energy", "blutonium": "energy",
              "magentite": "energy", "ludicrite": "energy", "ridiculite": "bounce", "inanite": "energy",
              "insanite": "energy", "anglesite": "ender", "benitoite": "ember",
-             "star_gold": "star", "nebula_steel": "star"}
+             "star_gold": "star", "deepsilver": "frost", "amaramber": "verdant", "thermal_springstone": "ember",
+             "aethersent": "star", "golem_steel": "bulwark", "starcore": "star", "malarite": "fortune",
+             "glacite": "frost", "desh": "sky", "ostrum": "sky", "calorite": "ember", "compressed_iron": "tech",
+             "crystalized_menril": "tech", "crystalized_chorus": "ender", "etherium": "void", "nefarious": "soul", "nebula_steel": "star"}
 
 
 def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=None):
@@ -422,6 +563,14 @@ def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=None
           "any other boss", [hook("champion_bane", value=0.15)], conditions=TOOL)
     trait("capturing", "Capturing", "Kills have a 1% chance per level to drop the mob's spawn egg, like Apotheosis' "
           "Capturing (never from bosses)", [hook("capturing", value=0.01)], conditions=TOOL)
+    # batch D mechanics: Ostrum's low gravity, PneumaticCraft's air bursts, Integrated Dynamics' chorus blink
+    trait("zero_g", "Zero-G", "Hits lift the target off the ground for half a second per level, like Mars' thin "
+          "gravity", [hook("zero_g", value=0.5)], conditions=TOOL)
+    trait("air_burst", "Air Burst", "Every 5th swing lets out a burst of compressed air round the target: a little "
+          "damage and a shove to the enemies near it (never players, pets or villagers)",
+          [hook("cannon_blast", value=0.5, amount=5)], conditions=TOOL)
+    trait("chorus_hop", "Chorus Hop", "Sneak and jump to blink 3 blocks ahead per level (4 s cooldown), like chorus "
+          "fruit", [hook("blink", value=3, interval=4)])
     # bow traits, on bowstrings (the cord only goes on bows and crossbows); read off the bow that fired the arrow
     trait("deadeye", "Deadeye", "Arrows deal 5% more damage per level for every 10 blocks to the target, up to 30",
           [hook("deadeye", value=0.05)])

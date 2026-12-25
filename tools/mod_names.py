@@ -47,7 +47,7 @@ SECTIONS = {
                                       "minecraft", "c", "silentcrossroads"},
 }
 
-# 0.38: the twelve new mods (tools/compat_038.py)
+# 0.38: the eighteen new mods (tools/compat_038.py)
 import compat_038 as _c38  # noqa: E402
 
 MOD_NAMES.update(_c38.MOD_NAMES)

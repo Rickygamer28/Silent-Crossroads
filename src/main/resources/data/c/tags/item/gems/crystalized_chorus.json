@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "integrateddynamics:crystalized_chorus_chunk",
+      "required": false
+    }
+  ]
+}

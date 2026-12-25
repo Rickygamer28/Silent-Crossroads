@@ -2,7 +2,7 @@
   "name": "Industrial Foregoing",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 173,
+  "sortnum": 176,
   "pages": [
     {
       "type": "patchouli:text",

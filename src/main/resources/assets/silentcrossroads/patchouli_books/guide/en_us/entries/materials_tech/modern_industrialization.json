@@ -2,7 +2,7 @@
   "name": "Modern Industrialization",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 181,
+  "sortnum": 185,
   "pages": [
     {
       "type": "patchouli:text",

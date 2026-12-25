@@ -1,0 +1,20 @@
+{
+  "name": "PneumaticCraft: Repressurized",
+  "icon": "minecraft:redstone",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 194,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from PneumaticCraft: Repressurized: Compressed Iron.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/compressed_iron",
+      "title": "Compressed Iron",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 990 durability.$(br)$(metal)$(l)Traits:$() Heavy II, Sturdy I, Air Burst I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_compressed_iron"
+    }
+  ],
+  "flag": "mod:pneumaticcraft"
+}

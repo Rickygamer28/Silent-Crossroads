@@ -26,11 +26,19 @@
       "required": false
     },
     {
+      "id": "#c:gems/starcore",
+      "required": false
+    },
+    {
       "id": "#c:gems/time_crystal",
       "required": false
     },
     {
       "id": "#c:gems/utherium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/aethersent",
       "required": false
     },
     {
@@ -55,6 +63,10 @@
     },
     {
       "id": "#c:ingots/dark_matter",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/desh",
       "required": false
     },
     {
@@ -94,6 +106,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/golem_steel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/hellforged",
       "required": false
     },
@@ -130,6 +146,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/ostrum",
+      "required": false
+    },
+    {
       "id": "#c:ingots/perfect_buddysteel",
       "required": false
     },
@@ -162,7 +182,15 @@
       "required": false
     },
     {
+      "id": "#c:ingots/thermal_springstone",
+      "required": false
+    },
+    {
       "id": "#c:ingots/witherite",
+      "required": false
+    },
+    {
+      "id": "#eternal_starlight:yeti_fur",
       "required": false
     },
     {
@@ -506,11 +534,23 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/space_ice",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/supremium",
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/tenacious_petal",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/tigers_eye",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/tooth_of_hunger",
       "required": false
     },
     {

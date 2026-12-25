@@ -1,0 +1,56 @@
+{
+  "name": "Ad Astra",
+  "icon": "minecraft:redstone",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 127,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Ad Astra: Calorite, Desh, Ice Shard and Ostrum.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/calorite",
+      "title": "Calorite",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 6321 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant IV, Mighty IV, Magma Bite III (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): common ore in Ad Astra's Venus.",
+      "flag": "silentcrossroads_tag_c_ingots_calorite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Ember III.",
+      "flag": "silentcrossroads_tag_c_ingots_calorite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/desh",
+      "title": "Desh",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 3174 durability.$(br)$(metal)$(l)Traits:$() Light III, Sturdy III, Moon Mend III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): common ore in Ad Astra's Moon.",
+      "flag": "silentcrossroads_tag_c_ingots_desh"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Skyborne II.",
+      "flag": "silentcrossroads_tag_c_ingots_desh"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/space_ice",
+      "title": "Ice Shard",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Brittle I, Deep Freeze III (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): common ore in Ad Astra's Moon.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_space_ice"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ostrum",
+      "title": "Ostrum",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3174 durability.$(br)$(metal)$(l)Traits:$() Hard III, Sturdy III, Zero-G III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): common ore in Ad Astra's Mars.",
+      "flag": "silentcrossroads_tag_c_ingots_ostrum"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Skyborne III.",
+      "flag": "silentcrossroads_tag_c_ingots_ostrum"
+    }
+  ],
+  "flag": "mod:ad_astra"
+}

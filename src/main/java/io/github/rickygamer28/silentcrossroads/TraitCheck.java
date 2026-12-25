@@ -63,7 +63,7 @@ import java.util.Set;
  *   above half health and deals more, and never takes you below half), Cannon Blast (the 6th cast iron hit hurts the
  *   husk beside the target, never a villager, and one swing that sweeps six mobs counts once), Apotheosis (Silent Gear swords, pickaxes, axes, bows, chestplates
  *   and shields get a loot category, so sockets and affixes work on them; Champion's Bane hits an elite harder),
- *   Capturing (a kill drops the husk's spawn egg, a boss's kill none)</li>
+ *   Capturing (a kill drops the husk's spawn egg, a boss's kill none), Zero-G (an ostrum hit makes the husk levitate)</li>
  *   <li>performance: how long hits with trait-heavy swords take in a crowd of 40 mobs and how long their inventory
  *   ticks take, logged, with a generous limit (against a plain sword's hit, which in a big pack is mostly other mods'
  *   handlers) that only a runaway trait would pass</li>
@@ -123,6 +123,7 @@ public final class TraitCheck {
         cases.put("Cannon Blast", () -> cannonBlast(level, player, at, problems));
         cases.put("Apotheosis", () -> apotheosis(level, player, at, problems));
         cases.put("Capturing", () -> capturing(level, player, at, problems));
+        cases.put("Zero-G", () -> zeroG(level, player, at, problems));
         cases.put("performance", () -> performance(level, player, at, problems));
         for (Map.Entry<String, Case> c : cases.entrySet()) {
             try {
@@ -475,6 +476,24 @@ public final class TraitCheck {
             target.discard();
             near.discard();
             villager.discard();
+        }
+        return null;
+    }
+
+    /** Zero-G (Ad Astra ostrum): a hit gives the target Levitation. */
+    private static String zeroG(ServerLevel level, Player player, BlockPos at, List<String> problems) {
+        ItemStack sword = build(SWORD, Map.of("main", "ostrum"), problems);
+        if (sword.isEmpty()) return "no Ostrum sword";
+        Mob target = mob(level, EntityType.HUSK, at, 0);
+        if (target == null) return "couldn't make a husk";
+        try {
+            player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+            hit(level, player, target, 1f);
+            if (!target.hasEffect(net.minecraft.world.effect.MobEffects.LEVITATION)) {
+                problems.add("Zero-G gave the husk no Levitation");
+            }
+        } finally {
+            target.discard();
         }
         return null;
     }

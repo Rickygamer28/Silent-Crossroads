@@ -2,7 +2,7 @@
   "name": "Time Vortex",
   "icon": "timevortex:textures/item/artron_crystal.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 211,
+  "sortnum": 216,
   "pages": [
     {
       "type": "patchouli:text",

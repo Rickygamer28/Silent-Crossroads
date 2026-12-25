@@ -2,7 +2,7 @@
   "name": "AdvancedAE",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 127,
+  "sortnum": 128,
   "pages": [
     {
       "type": "patchouli:text",

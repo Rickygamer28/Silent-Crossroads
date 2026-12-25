@@ -67,6 +67,13 @@
   "d": 2.0,
   "src": "crafted"
  },
+ "aethersent": {
+  "band": 3,
+  "d": 3.5,
+  "dim": "starlight",
+  "src": "mob",
+  "time": true
+ },
  "agradditions_dragon_scale": {
   "band": 4,
   "boss": "Ender Dragon",
@@ -109,6 +116,13 @@
   "d": 4.5,
   "dim": "twilight",
   "src": "boss"
+ },
+ "amaramber": {
+  "band": 2,
+  "d": 2.25,
+  "dim": "starlight",
+  "rarity": "common",
+  "src": "ore"
  },
  "amber": {
   "band": 1,
@@ -690,6 +704,13 @@
   ],
   "src": "alloy"
  },
+ "calorite": {
+  "band": 4,
+  "d": 4.25,
+  "dim": "venus",
+  "rarity": "common",
+  "src": "ore"
+ },
  "canvas": {
   "band": 1,
   "d": 1.0,
@@ -949,6 +970,11 @@
   ],
   "src": "alloy"
  },
+ "compressed_iron": {
+  "band": 1,
+  "d": 1.5,
+  "src": "crafted"
+ },
  "conductive_alloy": {
   "band": 1,
   "d": 1.5,
@@ -1076,6 +1102,16 @@
  "crystal_matrix": {
   "band": 4,
   "d": 4.5,
+  "src": "crafted"
+ },
+ "crystalized_chorus": {
+  "band": 2,
+  "d": 2.75,
+  "src": "crafted"
+ },
+ "crystalized_menril": {
+  "band": 1,
+  "d": 1.25,
   "src": "crafted"
  },
  "crystallized_blood": {
@@ -1219,6 +1255,13 @@
   "dim": "overworld",
   "src": "mob"
  },
+ "deepsilver": {
+  "band": 2,
+  "d": 2.5,
+  "dim": "starlight",
+  "rarity": "common",
+  "src": "ore"
+ },
  "deer_antler": {
   "band": 3,
   "d": 3.0,
@@ -1242,6 +1285,13 @@
   "band": 2,
   "d": 2.5,
   "src": "crafted"
+ },
+ "desh": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "moon",
+  "rarity": "common",
+  "src": "ore"
  },
  "diamatine_crystal": {
   "band": 2,
@@ -1796,6 +1846,11 @@
   "dim": "overworld",
   "src": "mob"
  },
+ "ender_rod": {
+  "band": 2,
+  "d": 2.5,
+  "src": "crafted"
+ },
  "enderite": {
   "band": 3,
   "boss": "Ender Guardian",
@@ -1891,6 +1946,13 @@
   "d": 2.0,
   "dim": "overworld",
   "src": "mob"
+ },
+ "etherium": {
+  "band": 4,
+  "d": 4.0,
+  "dim": "end",
+  "rarity": "rare",
+  "src": "ore"
  },
  "event_horizon_alloy": {
   "band": 5,
@@ -2229,6 +2291,13 @@
   ],
   "src": "alloy"
  },
+ "glacite": {
+  "band": 2,
+  "d": 2.75,
+  "dim": "starlight",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
  "glass_shard": {
   "band": 1,
   "d": 1.0,
@@ -2303,6 +2372,13 @@
   "band": 1,
   "d": 1.5,
   "src": "crafted"
+ },
+ "golem_steel": {
+  "band": 3,
+  "boss": "Starlight Golem",
+  "d": 3.75,
+  "dim": "starlight",
+  "src": "boss"
  },
  "goo": {
   "band": 3,
@@ -3036,6 +3112,13 @@
   "dim": "nether",
   "src": "mob"
  },
+ "malarite": {
+  "band": 2,
+  "d": 2.75,
+  "dim": "starlight",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
  "malignant_pewter": {
   "band": 3,
   "d": 3.5,
@@ -3306,6 +3389,11 @@
   "d": 3.25,
   "src": "machine"
  },
+ "nefarious": {
+  "band": 4,
+  "d": 4.75,
+  "src": "crafted"
+ },
  "neptunium": {
   "band": 2,
   "d": 2.5,
@@ -3456,6 +3544,13 @@
   "band": 1,
   "d": 1.5,
   "dim": "overworld",
+  "rarity": "common",
+  "src": "ore"
+ },
+ "ostrum": {
+  "band": 3,
+  "d": 3.75,
+  "dim": "mars",
   "rarity": "common",
   "src": "ore"
  },
@@ -4472,6 +4567,13 @@
   ],
   "src": "alloy"
  },
+ "space_ice": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "moon",
+  "rarity": "common",
+  "src": "ore"
+ },
  "speed_stinger_scale": {
   "band": 2,
   "d": 2.25,
@@ -4593,6 +4695,20 @@
    "material.silentcrossroads.starmetal"
   ],
   "src": "alloy"
+ },
+ "starcore": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "starlight",
+  "rarity": "rare",
+  "src": "ore"
+ },
+ "starlight_crystal": {
+  "band": 2,
+  "d": 2.25,
+  "dim": "starlight",
+  "rarity": "common",
+  "src": "ore"
  },
  "starlit_fluix": {
   "band": 2,
@@ -4776,6 +4892,13 @@
   ],
   "src": "alloy"
  },
+ "tenacious_petal": {
+  "band": 3,
+  "boss": "Lunar Monstrosity",
+  "d": 3.0,
+  "dim": "starlight",
+  "src": "boss"
+ },
  "termite_shard": {
   "band": 2,
   "d": 2.0,
@@ -4832,6 +4955,20 @@
   "d": 1.75,
   "src": "crafted"
  },
+ "thermal_springstone": {
+  "band": 3,
+  "d": 3.0,
+  "dim": "starlight",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
+ "thioquartz": {
+  "band": 2,
+  "d": 2.75,
+  "dim": "starlight",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
  "thrasher_tooth": {
   "band": 2,
   "d": 2.25,
@@ -4855,6 +4992,12 @@
   "band": 2,
   "d": 2.0,
   "src": "crafted"
+ },
+ "tooth_of_hunger": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "starlight",
+  "src": "mob"
  },
  "topaz_shard": {
   "band": 1,
@@ -5357,6 +5500,12 @@
    "material.silentcrossroads.lime_matter"
   ],
   "src": "crafted"
+ },
+ "yeti_fur": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "starlight",
+  "src": "mob"
  },
  "zanite": {
   "band": 2,
