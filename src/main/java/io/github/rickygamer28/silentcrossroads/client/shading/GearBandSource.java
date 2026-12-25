@@ -85,6 +85,11 @@ public final class GearBandSource implements SpriteSource {
             return width;
         }
 
+        /** Each band's pixels (indexes into the texture, row by row). */
+        public int[][] pixels() {
+            return pixels;
+        }
+
         public List<BandRef> bands() {
             return bands;
         }
@@ -139,6 +144,24 @@ public final class GearBandSource implements SpriteSource {
         // Silent Gear's part textures
         Map<ResourceLocation, Resource> found = manager.listResources("textures/item",
                 loc -> loc.getNamespace().equals("silentgear") && loc.getPath().endsWith(".png"));
+        // each gear type's whole shape (head and handle, per pull state and broken look), so only the gear's own edge is
+        // cut as outline, not where one part meets another
+        Map<String, boolean[]> shapes = new HashMap<>();
+        for (Map.Entry<ResourceLocation, Resource> e : found.entrySet()) {
+            String[] path = SpriteSource.TEXTURE_ID_CONVERTER.fileToId(e.getKey()).getPath().split("/");
+            boolean broken = path.length == 4 && path[2].equals("broken");
+            if (broken) path = new String[]{path[0], path[1], path[3]};
+            if (path.length != 3) continue;
+            String part = path[2].replaceFirst("_\\d$", "");
+            if (!part.equals("main_generic_lc") && !part.equals("rod_generic_lc")) continue;
+            int[][] img = read(e.getValue());
+            if (img == null) continue;
+            String key = shapeKey(path[1], broken, path[2]);
+            boolean[] shape = shapes.get(key);
+            if (shape != null && shape.length != img[0].length) continue;     // a different size: left out
+            if (shape == null) shapes.put(key, shape = new boolean[img[0].length]);
+            for (int i = 0; i < img[0].length; i++) if ((img[0][i] >>> 24) >= 128) shape[i] = true;
+        }
         for (Map.Entry<ResourceLocation, Resource> e : found.entrySet()) {
             ResourceLocation id = SpriteSource.TEXTURE_ID_CONVERTER.fileToId(e.getKey());   // silentgear:item/sword/main_generic_hc
             String[] path = id.getPath().split("/");
@@ -157,7 +180,10 @@ public final class GearBandSource implements SpriteSource {
             int[][] img = read(e.getValue());
             if (img == null) continue;
             int w = img[1][0];
-            sprites += add(output, made, id, img[0], w, segments, "sg/" + path[1] + "/" + (broken ? "broken_" : "") + path[2]);
+            boolean[] shape = path[1].equals("part") ? null : shapes.get(shapeKey(path[1], broken, path[2]));
+            if (shape != null && shape.length != img[0].length) shape = null;
+            sprites += add(output, made, id, img[0], w, segments, "sg/" + path[1] + "/" + (broken ? "broken_" : "") + path[2],
+                    false, shape);
             if (part.startsWith("rod_generic") && !broken) {                    // the stick-style handle (with vanilla shapes on)
                 sprites += add(output, made, stickKey(id), GearShading.stickStyle(img[0], w), w, 1, "stick/" + path[1] + "/" + path[2]);
             }
@@ -201,7 +227,10 @@ public final class GearBandSource implements SpriteSource {
             if (gold[1][0] != w || diamond[1][0] != w) continue;
             int[][] parts = GearShading.vanillaParts(iron[0], gold[0], diamond[0]);
             if (parts == null) continue;
-            sprites += add(output, made, vanillaKey(tool, true), parts[0], w, GearShading.SEGMENTS, "vanilla/" + tool + "/head");
+            boolean[] whole = new boolean[iron[0].length];                  // the whole tool: the head's edge is its own
+            for (int i = 0; i < whole.length; i++) whole[i] = (iron[0][i] >>> 24) >= 128;
+            sprites += add(output, made, vanillaKey(tool, true), parts[0], w, GearShading.SEGMENTS, "vanilla/" + tool + "/head",
+                    false, whole);
             sprites += add(output, made, vanillaKey(tool, false), parts[1], w, HANDLE_SEGMENTS, "vanilla/" + tool + "/handle");
         }
         index = Map.copyOf(made);
@@ -218,7 +247,18 @@ public final class GearBandSource implements SpriteSource {
 
     private static int add(Output output, Map<ResourceLocation, BandSet> made, ResourceLocation key, int[] argb, int w,
                            int segments, String name, boolean radial) {
-        List<GearShading.Band> bands = GearShading.split(argb, w, w, segments, radial);
+        return add(output, made, key, argb, w, segments, name, radial, null);
+    }
+
+    /** A gear type's shape key: its folder, broken or not, and the pull state (a bow's _1, _2, _3). */
+    private static String shapeKey(String type, boolean broken, String texture) {
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("_(\\d)$").matcher(texture);
+        return type + (broken ? "/broken" : "") + (m.find() ? "_" + m.group(1) : "");
+    }
+
+    private static int add(Output output, Map<ResourceLocation, BandSet> made, ResourceLocation key, int[] argb, int w,
+                           int segments, String name, boolean radial, boolean[] shape) {
+        List<GearShading.Band> bands = GearShading.split(argb, w, w, segments, radial, shape);
         if (bands.isEmpty()) return 0;
         List<BandRef> refs = new ArrayList<>();
         int[][] pixels = new int[bands.size()][];

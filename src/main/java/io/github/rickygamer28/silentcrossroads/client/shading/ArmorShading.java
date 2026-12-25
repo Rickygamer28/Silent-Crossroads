@@ -24,7 +24,9 @@ import java.util.Optional;
  * copy of it is made with each pixel's brightness (against the texture's average) mapped onto the middle of the shade
  * ramp of the armor's materials (coating first, then main part), so its soft detail stays soft, their colours flowing head to toe ({@link #regionT}) when there are several. Made the first time a look
  * is needed, from whatever texture is loaded (a resource pack's too), and dropped on resource reload. An animated
- * material gets one texture per frame, picked as the frames come round, so worn armor animates too.
+ * material gets one texture per frame, picked as the frames come round, so worn armor animates too. A material marked
+ * soft in the shading overrides (Dragon Heart) is worn on the narrower, gentler ramp, as its tools are. The material's
+ * outline colour isn't used here: an armor texture's see-through edges are seams of the model, not the armor's outline.
  */
 public final class ArmorShading {
     private ArmorShading() {}
@@ -45,11 +47,12 @@ public final class ArmorShading {
         try {
             PartInstance part = GearData.getConstruction(stack).getCoatingOrMainPart();
             GearItem item = (GearItem) stack.getItem();
-            int[] bases = CrossroadsGearRenderer.sample(part, item.getGearType(), part.getType()).now();
-            String key = base + "|" + Arrays.toString(bases);
+            MaterialPalettes.Sample s = CrossroadsGearRenderer.sample(part, item.getGearType(), part.getType());
+            int[] bases = s.now();
+            String key = base + "|" + Arrays.toString(bases) + (s.soft() ? "|soft" : "");
             Optional<ResourceLocation> cached = CACHE.get(key);
             if (cached != null) return cached.orElse(null);
-            ResourceLocation made = make(base, bases, false);
+            ResourceLocation made = make(base, bases, false, s.soft());
             CACHE.put(key, Optional.ofNullable(made));
             return made;
         } catch (Throwable t) {
@@ -68,11 +71,12 @@ public final class ArmorShading {
         try {
             PartInstance part = GearData.getConstruction(stack).getCoatingOrMainPart();
             GearItem item = (GearItem) stack.getItem();
-            int[] bases = CrossroadsGearRenderer.sample(part, item.getGearType(), part.getType()).now();
-            String key = "elytra|" + Arrays.toString(bases);
+            MaterialPalettes.Sample s = CrossroadsGearRenderer.sample(part, item.getGearType(), part.getType());
+            int[] bases = s.now();
+            String key = "elytra|" + Arrays.toString(bases) + (s.soft() ? "|soft" : "");
             Optional<ResourceLocation> cached = CACHE.get(key);
             if (cached != null) return cached.orElse(null);
-            ResourceLocation made = make(ELYTRA, bases, true);
+            ResourceLocation made = make(ELYTRA, bases, true, s.soft());
             CACHE.put(key, Optional.ofNullable(made));
             return made;
         } catch (Throwable t) {
@@ -99,7 +103,7 @@ public final class ArmorShading {
     }
 
     @Nullable
-    private static ResourceLocation make(ResourceLocation base, int[] bases, boolean elytra) {
+    private static ResourceLocation make(ResourceLocation base, int[] bases, boolean elytra, boolean soft) {
         Optional<Resource> resource = Minecraft.getInstance().getResourceManager().getResource(base);
         if (resource.isEmpty()) return null;
         NativeImage image;
@@ -135,11 +139,11 @@ public final class ArmorShading {
                 double t = elytra ? Math.min(1, y * 32.0 / h / 21.0) : regionT(x * 64.0 / w, y * 32.0 / h);
                 // the flow only needs a few steps across the body: reuse colours per shade and step
                 long k = (long) (q * 1000) << 8 | (bases.length > 1 ? (int) (t * 32) : 0);
-                int c = done.computeIfAbsent(k, kk -> GearShading.colourAt(bases, q, t, false));
+                int c = done.computeIfAbsent(k, kk -> GearShading.colourAt(bases, q, t, soft));
                 image.setPixelRGBA(x, y, a << 24 | (c & 0xFF) << 16 | (c >> 8 & 0xFF) << 8 | (c >> 16 & 0xFF));
             }
         }
-        ResourceLocation id = SilentCrossroads.id("dynamic/shaded_armor/" + Integer.toHexString((base + Arrays.toString(bases)).hashCode())
+        ResourceLocation id = SilentCrossroads.id("dynamic/shaded_armor/" + Integer.toHexString((base + Arrays.toString(bases) + soft).hashCode())
                 + "/" + base.getPath().replace(".png", "").replace('/', '_'));
         Minecraft.getInstance().getTextureManager().register(id, new DynamicTexture(image));
         return id;

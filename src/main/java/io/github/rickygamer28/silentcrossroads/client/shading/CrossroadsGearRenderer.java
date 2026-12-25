@@ -296,7 +296,11 @@ public final class CrossroadsGearRenderer {
                     ops.add(new Op(atlas.apply(full), colour, true));
                     continue;
                 }
-                addBands(ops, atlas, set, sample(colourFrom, type, pt), null, Integer.MAX_VALUE, soft);
+                MaterialPalettes.Sample s = sample(colourFrom, type, pt);
+                // the material's outline colour goes round the head and tip; handles, grips, bindings and strings keep
+                // their own colours (they are a pixel or two wide, so an outline would be most of them)
+                if (soft) s = new MaterialPalettes.Sample(s.now(), s.next(), s.f(), -1, s.soft());
+                addBands(ops, atlas, set, s, null, Integer.MAX_VALUE, soft);
             }
         }
         return ops;
@@ -376,13 +380,29 @@ public final class CrossroadsGearRenderer {
         }
     }
 
-    /** The part's outline bands in the material's own outline colour, when it has one (a copy: colours() is cached). */
+    /**
+     * The part's outline bands in the material's own outline colour, when it has one (a copy: colours() is cached). A
+     * part that is nearly all outline (a bowstring, a binding, an arrow's shaft, most tips: lines a pixel wide) keeps its
+     * body colours instead, or it would be drawn in the outline colour alone.
+     */
     private static int[] outlined(int[] c, GearBandSource.BandSet set, int outline) {
-        if (outline < 0) return c;
+        if (outline < 0 || edgeShare(set) > 0.85) return c;
         List<GearBandSource.BandRef> bands = set.bands();
         int[] out = c.clone();
         for (int i = 0; i < out.length && i < bands.size(); i++) if (bands.get(i).edge()) out[i] = outline & 0xFFFFFF;
         return out;
+    }
+
+    /** How much of a part's texture is outline (pixels beside a see-through one), 0 to 1. */
+    static double edgeShare(GearBandSource.BandSet set) {
+        List<GearBandSource.BandRef> bands = set.bands();
+        int[][] pixels = set.pixels();
+        long edge = 0, all = 0;
+        for (int i = 0; i < bands.size() && i < pixels.length; i++) {
+            all += pixels[i].length;
+            if (bands.get(i).edge()) edge += pixels[i].length;
+        }
+        return all == 0 ? 0 : (double) edge / all;
     }
 
     /** Each band's colour for these colours (cached per colour set and texture). Bands from altFrom on use alt. */

@@ -438,6 +438,15 @@ public final class GearShading {
      * along the diagonal (a shuriken's blades point every way).
      */
     public static List<Band> split(int[] argb, int w, int h, int segments, boolean radial) {
+        return split(argb, w, h, segments, radial, null);
+    }
+
+    /**
+     * As {@link #split(int[], int, int, int, boolean)}; around: the gear's whole shape (its head and handle together,
+     * true where opaque), or null. With it, only a pixel at the edge of the whole gear counts as outline, so a head's
+     * pixels against its handle (and a binding's on top of the head) stay body colours, as on a real item.
+     */
+    public static List<Band> split(int[] argb, int w, int h, int segments, boolean radial, boolean[] around) {
         java.util.function.IntToDoubleFunction along = radial
                 ? i -> Math.hypot((i % w) + 0.5 - w / 2.0, (i / w) + 0.5 - h / 2.0)
                 : i -> (i % w) - (i / w);
@@ -465,7 +474,8 @@ public final class GearShading {
             int seg = Math.min((int) (t * segments), segments - 1);
             // the outline (a pixel beside a see-through one) gets bands of its own, for the material's outline colour
             int x = i % w, y = i / w;
-            boolean edge = !(opaque(argb, w, x - 1, y) && opaque(argb, w, x + 1, y) && opaque(argb, w, x, y - 1) && opaque(argb, w, x, y + 1));
+            boolean edge = !(solid(argb, around, w, x - 1, y) && solid(argb, around, w, x + 1, y)
+                    && solid(argb, around, w, x, y - 1) && solid(argb, around, w, x, y + 1));
             groups.computeIfAbsent(((long) level << 17) | ((edge ? 1L : 0L) << 16) | seg, k -> new ArrayList<>()).add(i);
         }
         // how much contrast the texture has: full depth from 150 levels of brightness between its darkest and lightest
@@ -476,6 +486,13 @@ public final class GearShading {
         out.sort((x, y) -> x.level != y.level ? Integer.compare(x.level, y.level)
                 : x.segment != y.segment ? Integer.compare(x.segment, y.segment) : Boolean.compare(x.edge, y.edge));
         return out;
+    }
+
+    /** Opaque in this texture, or inside the gear's whole shape when there is one. */
+    private static boolean solid(int[] argb, boolean[] around, int w, int x, int y) {
+        if (opaque(argb, w, x, y)) return true;
+        int h = argb.length / w;
+        return around != null && x >= 0 && y >= 0 && x < w && y < h && around[y * w + x];
     }
 
     /** Perceived brightness of an ARGB pixel, 0..255 (levels of a grey texture keep their order). */
