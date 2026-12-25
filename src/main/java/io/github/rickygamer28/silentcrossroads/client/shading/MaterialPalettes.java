@@ -174,6 +174,11 @@ public final class MaterialPalettes {
         ItemStack[] stacks;
         try {
             stacks = mat.getIngredient().getItems();
+            // a material that is only a rod (blaze rod, end rod) has no ingredient of its own, only its rod substitute
+            if (stacks.length == 0 && mat.get() != null && mat.get().hasPartSubstitutes()) {
+                stacks = mat.get().getPartSubstitute(net.silentchaos512.gear.setup.gear.PartTypes.ROD.get())
+                        .map(net.minecraft.world.item.crafting.Ingredient::getItems).orElse(stacks);
+            }
         } catch (Throwable t) {
             return ItemStack.EMPTY;
         }

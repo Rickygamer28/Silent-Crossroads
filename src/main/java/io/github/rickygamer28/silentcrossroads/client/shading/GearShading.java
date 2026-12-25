@@ -145,6 +145,7 @@ public final class GearShading {
 
     /** As {@link #pickBases(int[], int, int)} with another weight for colourfulness (2: the biggest group wins). */
     public static int[] pickBases(int[] argb, int w, int h, double colourful) {
+        argb = solidified(argb);
         boolean[] inner = innerPixels(argb, w, h);
         int opaque = 0, kept = 0;
         for (int i = 0; i < argb.length; i++) {
@@ -220,6 +221,7 @@ public final class GearShading {
      * a darker body (an orb's halo would draw an empty frame). The exact pixel colour, as the item shows it.
      */
     public static int pickOutline(int[] argb, int w, int h) {
+        argb = solidified(argb);
         boolean[] inner = innerPixels(argb, w, h);
         List<double[]> body = new ArrayList<>(), rim = new ArrayList<>();
         List<Integer> rimRgb = new ArrayList<>();
@@ -248,6 +250,23 @@ public final class GearShading {
         Map<Integer, Integer> count = new HashMap<>();
         for (int i = 0; i < rim.size(); i++) if (dist(rim.get(i), m) < 0.12) count.merge(rimRgb.get(i), 1, Integer::sum);
         return count.entrySet().stream().max(Map.Entry.comparingByValue()).map(Map.Entry::getKey).orElse(-1);
+    }
+
+    /**
+     * A see-through item (glass, aerogel, a ghostly crystal) has almost no fully solid pixels: its faint ones count as
+     * solid then, so its colours can still be read. Other items come back unchanged.
+     */
+    private static int[] solidified(int[] argb) {
+        int solid = 0, faint = 0;
+        for (int p : argb) {
+            int a = p >>> 24;
+            if (a > 200) solid++;
+            else if (a > 40) faint++;
+        }
+        if (solid >= 6 || faint < 6) return argb;
+        int[] out = argb.clone();
+        for (int i = 0; i < out.length; i++) if ((out[i] >>> 24) > 40) out[i] |= 0xFF000000;
+        return out;
     }
 
     /** Opaque pixels with an opaque pixel on all four sides (not the outline). */

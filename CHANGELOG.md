@@ -134,6 +134,8 @@ new traits and stats the next time you log in.
 - Gear shading picks colours by how much of the item they cover, not just how colourful they are, so small specks
   and glows no longer tint the whole tool; it keeps more of an item's colours along the part, and gives the gear the
   item's own outline colour when its rim has one (Overcharged gold and iron get their teal edge).
+- Gear shading also reads rod-only materials (Blaze Rod, End Rod: from their rod item) and see-through items
+  (Aerogel, glassy crystals), which fell back to the flat colour before.
 - `assets/silentcrossroads/gear_shading/overrides.json`: set a material's shading colours, outline, item or picker by
   hand; resource packs can add entries.
 
