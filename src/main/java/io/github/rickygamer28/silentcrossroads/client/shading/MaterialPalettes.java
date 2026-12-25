@@ -152,7 +152,7 @@ public final class MaterialPalettes {
 
     /**
      * The item to take a material's colours from: the one the part was made from, else the best of the material's
-     * ingredient items. An item beats a block, an item named like the material beats one that isn't, and the barrier
+     * ingredient items. An item beats a block, an item with the material's name in it beats one without, and the barrier
      * a tag shows before the server has sent it never counts. Otherwise the ingredient's own order.
      */
     public static ItemStack pickItem(MaterialInstance mat) {
@@ -165,20 +165,13 @@ public final class MaterialPalettes {
             return ItemStack.EMPTY;
         }
         String name = mat.getId().getPath();
-        String[] words = name.split("_");
         ItemStack best = ItemStack.EMPTY;
         int bestScore = Integer.MIN_VALUE;
         for (ItemStack s : stacks) {
             if (s.isEmpty() || s.is(Items.BARRIER)) continue;
             String path = BuiltInRegistries.ITEM.getKey(s.getItem()).getPath();
-            int score = s.getItem() instanceof BlockItem ? 0 : 4;
-            if (path.contains(name)) {
-                score += 3;
-            } else {
-                int hits = 0;
-                for (String w : words) if (w.length() > 2 && path.contains(w)) hits++;
-                score += Math.min(2, hits);
-            }
+            // only the material's whole name counts: a shared word ("vines") would pick an odd item over the first
+            int score = (s.getItem() instanceof BlockItem ? 0 : 4) + (path.contains(name) ? 3 : 0);
             if (score > bestScore) {
                 bestScore = score;
                 best = s;
