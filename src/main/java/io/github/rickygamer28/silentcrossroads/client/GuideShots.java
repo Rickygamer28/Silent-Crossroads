@@ -116,6 +116,7 @@ public final class GuideShots {
                 case 3 -> { // open the next page
                     if (shot >= SHOTS.length) {
                         SilentCrossroads.LOGGER.info("[guide shots] done: {}", done);
+                        io.github.rickygamer28.silentcrossroads.client.shading.ShadingReport.log("guide shots");
                         mc.stop();
                         step = 99;
                         return;

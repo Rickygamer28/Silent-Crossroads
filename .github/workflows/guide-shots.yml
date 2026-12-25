@@ -77,7 +77,8 @@ jobs:
         run: |
           timeout 1500 xvfb-run -a -s "-screen 0 1280x800x24" gradle runClient -Pguideshots --stacktrace > client.log 2>&1 || true
           ls -la run/screenshots || true
-          echo "----- guide shots"; grep -E "guide shots" run/logs/latest.log | tail -60 || true
+          echo "----- guide shots"; grep -E "guide shots" run/logs/latest.log | grep -v "gear shading:" | tail -60 || true
+          echo "----- gear shading"; grep -E "\[guide shots\] gear shading:" run/logs/latest.log | head -150 || true
           echo "----- warnings about this mod"; grep -E "/WARN|/ERROR" run/logs/latest.log | grep -iE "silentcrossroads|patchouli" | grep -v "refmap" > ours.txt || true
           echo "$(wc -l < ours.txt) lines"; head -120 ours.txt
           echo "----- recipe viewer and gear shading"; grep -E "shown in (EMI|JEI)|gear shading|\[EMI\].*([Ee]rror|[Ee]xception|[Ff]ail)|mezz.jei.*(ERROR|Exception)|silentcrossroads.*jei|combo test|broke a sword" run/logs/latest.log | head -20 || true
