@@ -61,8 +61,9 @@ import java.util.Set;
  *   <li>0.38's hooks: Skyjade Edge (a new skyjade sword beats a worn one) and Life Tithe (a hellforged swing costs life
  *   once, however many mobs it sweeps,
  *   above half health and deals more, and never takes you below half), Cannon Blast (the 6th cast iron hit hurts the
- *   husk beside the target, never a villager), Apotheosis (Silent Gear swords, pickaxes, axes, bows, chestplates
- *   and shields get a loot category, so sockets and affixes work on them; Champion's Bane hits an elite harder)</li>
+ *   husk beside the target, never a villager, and one swing that sweeps six mobs counts once), Apotheosis (Silent Gear swords, pickaxes, axes, bows, chestplates
+ *   and shields get a loot category, so sockets and affixes work on them; Champion's Bane hits an elite harder),
+ *   Capturing (a kill drops the husk's spawn egg, a boss's kill none)</li>
  *   <li>performance: how long hits with trait-heavy swords take in a crowd of 40 mobs and how long their inventory
  *   ticks take, logged, with a generous limit (against a plain sword's hit, which in a big pack is mostly other mods'
  *   handlers) that only a runaway trait would pass</li>
@@ -121,6 +122,7 @@ public final class TraitCheck {
         cases.put("Life Tithe", () -> lifeTithe(level, player, at, problems));
         cases.put("Cannon Blast", () -> cannonBlast(level, player, at, problems));
         cases.put("Apotheosis", () -> apotheosis(level, player, at, problems));
+        cases.put("Capturing", () -> capturing(level, player, at, problems));
         cases.put("performance", () -> performance(level, player, at, problems));
         for (Map.Entry<String, Case> c : cases.entrySet()) {
             try {
@@ -225,6 +227,7 @@ public final class TraitCheck {
             player.setItemInHand(InteractionHand.MAIN_HAND, sword);
             target.igniteForSeconds(10f);
             for (int i = 0; i < 8; i++) {
+                newSwing(player);
                 target.invulnerableTime = 0;
                 target.hurt(level.damageSources().playerAttack(player), 1f);
             }
@@ -461,7 +464,11 @@ public final class TraitCheck {
             player.getPersistentData().remove("silentcrossroads_blast_hits");
             player.setItemInHand(InteractionHand.MAIN_HAND, sword);
             float nearBefore = near.getHealth(), villagerBefore = villager.getHealth();
-            for (int i = 0; i < 6; i++) hit(level, player, target, 1f);
+            // one swing that sweeps 6 mobs counts once: no blast yet
+            hit(level, player, target, 1f);
+            for (int i = 0; i < 5; i++) sweptHit(level, player, target, 1f);
+            if (near.getHealth() < nearBefore) problems.add("Cannon Blast counted every mob of one sweep as a swing");
+            for (int i = 0; i < 5; i++) hit(level, player, target, 1f);  // swings 2 to 6
             if (!(near.getHealth() < nearBefore)) problems.add("Cannon Blast didn't hurt the husk next to the target");
             if (villager.getHealth() < villagerBefore) problems.add("Cannon Blast hurt a villager next to the target");
         } finally {
@@ -470,6 +477,46 @@ public final class TraitCheck {
             villager.discard();
         }
         return null;
+    }
+
+    /** Capturing (Timeworn Fabric grip): a kill can drop the mob's spawn egg, never a boss's. */
+    private static String capturing(ServerLevel level, Player player, BlockPos at, List<String> problems) {
+        ItemStack sword = build(SWORD, Map.of("grip", "timeworn_fabric"), problems);
+        if (sword.isEmpty()) return "no sword with a Timeworn Fabric grip";
+        if (TraitScan.find(sword, Hook.CAPTURING).isEmpty()) {
+            problems.add("a Timeworn Fabric grip gives no Capturing");
+            return null;
+        }
+        player.setItemInHand(InteractionHand.MAIN_HAND, sword);
+        io.github.rickygamer28.silentcrossroads.trait.TraitEvents.captureRoll = 0f;  // every roll succeeds
+        try {
+            int plain = eggsFromKill(level, player, at, false);
+            int boss = eggsFromKill(level, player, at, true);
+            if (plain < 0 || boss < 0) return "couldn't make a husk";
+            if (plain == 0) problems.add("Capturing dropped no spawn egg from a husk");
+            if (boss > 0) problems.add("Capturing dropped a spawn egg from a boss");
+            SilentCrossroads.LOGGER.info("[trait check] Capturing: {} egg from a husk, {} from a boss", plain, boss);
+        } finally {
+            io.github.rickygamer28.silentcrossroads.trait.TraitEvents.captureRoll = -1f;
+        }
+        return null;
+    }
+
+    /** Kills a husk (marked as an Apotheosis boss if asked) and counts the husk spawn eggs it dropped. */
+    private static int eggsFromKill(ServerLevel level, Player player, BlockPos at, boolean boss) {
+        Mob husk = mob(level, EntityType.HUSK, at, 0);
+        if (husk == null) return -1;
+        if (boss) husk.getPersistentData().putBoolean("apoth.boss", true);
+        net.minecraft.world.phys.AABB around = husk.getBoundingBox().inflate(3);
+        husk.hurt(level.damageSources().playerAttack(player), 1000f);
+        if (husk.isAlive()) husk.discard();
+        int eggs = 0;
+        for (net.minecraft.world.entity.item.ItemEntity item : level.getEntitiesOfClass(
+                net.minecraft.world.entity.item.ItemEntity.class, around)) {
+            if (item.getItem().is(Items.HUSK_SPAWN_EGG)) eggs += item.getItem().getCount();
+            item.discard();
+        }
+        return eggs;
     }
 
     /**
@@ -528,7 +575,7 @@ public final class TraitCheck {
             float paid = hit(level, player, target, 4f);
             float after = player.getHealth();
             // a second mob hit in the same tick (a sweep) gets the bonus without a second price
-            float swept = hit(level, player, target, 4f);
+            float swept = sweptHit(level, player, target, 4f);
             float afterSweep = player.getHealth();
             player.setHealth(player.getMaxHealth() / 2f);
             player.getPersistentData().remove("silentcrossroads_tithe_paid");  // a new swing
@@ -656,8 +703,17 @@ public final class TraitCheck {
 
     // ------------------------------------------------------------------------------------------ helpers
 
-    /** A player melee hit on the target; returns the damage after the trait handlers (before armor). */
+    /**
+     * A player melee hit on the target, as a swing of its own; returns the damage after the trait handlers (before
+     * armor). The test's hits all land in the same tick, which the swing counters would take for one sweep.
+     */
     private static float hit(ServerLevel level, Player player, Mob target, float amount) {
+        newSwing(player);
+        return sweptHit(level, player, target, amount);
+    }
+
+    /** Another mob hit by the same swing (a sweep): the swing counters don't move. */
+    private static float sweptHit(ServerLevel level, Player player, Mob target, float amount) {
         target.invulnerableTime = 0;
         watched = target;
         seen = -1f;
@@ -665,6 +721,14 @@ public final class TraitCheck {
         watched = null;
         target.setHealth(target.getMaxHealth());
         return seen;
+    }
+
+    /** Forgets which tick each swing counter last counted, so the next hit starts a new swing. */
+    private static void newSwing(Player player) {
+        net.minecraft.nbt.CompoundTag data = player.getPersistentData();
+        for (String key : new ArrayList<>(data.getAllKeys())) {
+            if (key.startsWith("silentcrossroads_") && key.endsWith(io.github.rickygamer28.silentcrossroads.trait.ModHookEffect.SWING)) data.remove(key);
+        }
     }
 
     /** A mob's melee hit of 10 on the target; returns the damage after the trait handlers (before armor). */

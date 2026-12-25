@@ -55,7 +55,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/quartz_fiber",
       "title": "Quartz Fiber",
-      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Lustrous I, Conductive I (binding).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "text": "Fiber, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Lustrous I, Conductive I (binding); Steady Aim I (bowstring).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_quartz_fiber"
     }
   ],

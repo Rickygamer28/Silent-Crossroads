@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/elastic_tendon",
       "title": "Elastic Tendon",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Swiftness II, Frenzy II (binding).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Swiftness II, Frenzy II (binding); Point Blank II (bowstring).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_elastic_tendon"
     },
     {
@@ -131,7 +131,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lost_tentacle",
       "title": "Lost Tentacle",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Grasp II (binding); Aquatic II (bowstring).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Grasp II (binding); Aquatic II, Point Blank II (bowstring).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lost_tentacle"
     },
     {

@@ -396,7 +396,7 @@ def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=None
     trait("energised", "Energised", "Holds 60k FE per level (charge it like any energy item); each hit spends 250 FE "
           "for 6% more damage per level", [energy(60000), hook("energy_strike", value=0.06, cost=250)],
           conditions=TOOL)
-    trait("cannon_blast", "Cannon Blast", "Every 6th hit goes off like a shell: 2 damage per level to the enemies "
+    trait("cannon_blast", "Cannon Blast", "Every 6th swing goes off like a shell: 2 damage per level to the enemies "
           "around the target, and knocks them back (never players, pets or villagers; no block damage)",
           [hook("cannon_blast", value=2, amount=6)], conditions=TOOL)
     trait("fission_core", "Fission Core", "Like a small reactor: holds 80k FE per level and makes 40 FE a second per "
@@ -422,6 +422,15 @@ def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=None
           "any other boss", [hook("champion_bane", value=0.15)], conditions=TOOL)
     trait("capturing", "Capturing", "Kills have a 1% chance per level to drop the mob's spawn egg, like Apotheosis' "
           "Capturing (never from bosses)", [hook("capturing", value=0.01)], conditions=TOOL)
+    # bow traits, on bowstrings (the cord only goes on bows and crossbows); read off the bow that fired the arrow
+    trait("deadeye", "Deadeye", "Arrows deal 5% more damage per level for every 10 blocks to the target, up to 30",
+          [hook("deadeye", value=0.05)])
+    trait("point_blank", "Point Blank", "Arrows deal 8% more damage per level to a target within 6 blocks",
+          [hook("point_blank", value=0.08)])
+    trait("steady_aim", "Steady Aim", "Arrows deal 8% more damage per level while you're sneaking",
+          [hook("steady_aim", value=0.08)])
+    trait("fletcher", "Fletcher", "An arrow that hits has a 10% chance per level to come back to your inventory",
+          [hook("fletcher", value=0.1)])
     trait("quantum_tunnel", "Quantum Tunnel", "Sneak and jump to blink 6 blocks ahead per level (4 s cooldown)",
           [hook("blink", value=6, interval=4)])
 
@@ -429,3 +438,15 @@ def define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=None
 def gives(give):
     """Who gets which trait beyond the trait sets above (the mechanic of each mod is in its sets)."""
     give("armor_shredder", 2, "luminous_crystal", part="tip")  # moved from the godforged pearl's tip
+    # bowstrings: long-range strings (cannon springs, carbon fibre, the Twilight Forest's red thread, soulwoven silk),
+    # close-range ones (tendons and tentacles, twistytwig), ones that bring arrows back (silks and enchanted strings),
+    # and ones for patient shots (quartz, magic threads, the warden's tendril)
+    give("deadeye", 1, "spring_wire", part="cord", fixed=True)
+    give("deadeye", 2, "carbon_fibre", "red_thread", part="cord", fixed=True)
+    give("deadeye", 3, "soulwoven_silk", part="cord", fixed=True)
+    give("point_blank", 1, "twistytwig", part="cord", fixed=True)
+    give("point_blank", 2, "elastic_tendon", "lost_tentacle", part="cord", fixed=True)
+    give("fletcher", 1, "silk", "golden_string", part="cord", fixed=True)
+    give("fletcher", 2, "enchanted_string", "red_string", part="cord", fixed=True)
+    give("steady_aim", 1, "quartz_fiber", "blank_thread", "magebloom_fiber", part="cord", fixed=True)
+    give("steady_aim", 2, "esoteric_spool", "warden_tendril", part="cord", fixed=True)

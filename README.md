@@ -157,7 +157,7 @@ Everything for these mods is in `tools/compat_038.py`; ids, tags, recipes and co
 - **Neo Vitae:** **Hellforged** (from the demonite its demons drop; **Life Tithe**: each hit costs half a heart for more damage while you're above half health), and its demons' parts: Gore-Clotted Fang and Frozen Marrow Shard tips, Cinder Heart Fragment, Permafrost Core and Prismatic Spiritus Gem settings, Blight Marrow handles, and Revenant and Sentient Plate coatings. Neo Vitae's dungeons count as a mod dimension with monsters everywhere (+1 to get in, +0.25 danger).
 
 - **Create: New Age:** **Overcharged Iron**, **Overcharged Gold** and **Overcharged Diamond** (**Energised**: holds Forge Energy and spends a little per hit for more damage; the diamond also carries Static Charge), Copper Wire bindings and strings (Conductive) and Overcharged Golden Wire strings.
-- **Create Big Cannons:** **Cast Iron** and **Nethersteel** (**Cannon Blast**: every 6th hit bursts like a shell round the target, hurting and knocking back the enemies near it, never players, pets or villagers, and breaking no blocks), and Spring Wire strings.
+- **Create Big Cannons:** **Cast Iron** and **Nethersteel** (**Cannon Blast**: every 6th swing bursts like a shell round the target, hurting and knocking back the enemies near it, never players, pets or villagers, and breaking no blocks), and Spring Wire strings.
 - **AdvancedAE:** **Quantum Alloy** (**Quantum Tunnel**: sneak and jump to blink ahead; Energised).
 - **ExtendedAE:** **Entro Crystal** and **Entro Infused Ingot** (ME Link: bind an ME Interface and mined drops go there; the ingot also has Certus Spark).
 
@@ -167,6 +167,8 @@ Everything for these mods is in `tools/compat_038.py`; ids, tags, recipes and co
 **Shadered+ (0.38):**
 - **Star Gold** (Starlit) and **Nebula Steel** (Time Warp), the alloys from Shadered+'s star forge.
 - **Sky Crystal** ring settings (Sky Walker).
+
+**Bow traits (0.38).** Bowstrings carry traits for the bow that fires the arrow: Deadeye (more damage the farther the target), Point Blank (more damage up close), Steady Aim (more damage while sneaking) and Fletcher (arrows that hit can come back).
 
 **Apotheosis (0.38).**
 - **Sockets and affixes:** Apotheosis already gives Silent Gear swords, tools, bows, armor and shields their loot category, so gems, affixes, reforging and salvaging work on them. The in-game trait check now confirms this.

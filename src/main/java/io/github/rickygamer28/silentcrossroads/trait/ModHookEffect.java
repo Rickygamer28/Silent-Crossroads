@@ -254,11 +254,19 @@ public class ModHookEffect extends TraitEffect {
             case AUREAL_STRIKE -> ModApis.ForbiddenArcanus.spendAureal(player, cost)
                     ? baseValue * (1f + value * lvl * damageBonus()) : baseValue;
             case OVERCHARGE -> {
+                // every Nth swing hits harder; the other mobs a sweep hits share that swing's charge
                 CompoundTag data = player.getPersistentData();
-                int hits = data.getInt(OVERCHARGE_KEY) + 1;
-                int every = Math.max(2, Math.round(amount));
-                data.putInt(OVERCHARGE_KEY, hits % every);
-                yield hits >= every ? baseValue * (1f + value * lvl * damageBonus()) : baseValue;
+                boolean charged;
+                if (firstHitOfSwing(player, OVERCHARGE_KEY)) {
+                    int hits = data.getInt(OVERCHARGE_KEY) + 1;
+                    int every = Math.max(2, Math.round(amount));
+                    data.putInt(OVERCHARGE_KEY, hits % every);
+                    charged = hits >= every;
+                    data.putBoolean(OVERCHARGE_KEY + "_charged", charged);
+                } else {
+                    charged = data.getBoolean(OVERCHARGE_KEY + "_charged");
+                }
+                yield charged ? baseValue * (1f + value * lvl * damageBonus()) : baseValue;
             }
             case SPELLBOUND -> {
                 CompoundTag data = player.getPersistentData();
@@ -326,7 +334,9 @@ public class ModHookEffect extends TraitEffect {
                 yield baseValue;
             }
             case STATIC_DISCHARGE -> {
-                // every 8th hit with the gear shocks the enemies around the target (never players or your pets)
+                // every 8th swing with the gear shocks the enemies around the target (never players or your pets); the
+                // other mobs a sweep hits don't count as swings
+                if (!firstHitOfSwing(player, DISCHARGE_HITS)) yield baseValue;
                 CompoundTag data = player.getPersistentData();
                 int hits = data.getInt(DISCHARGE_HITS) + 1;
                 if (hits >= DISCHARGE_EVERY) {
@@ -340,8 +350,9 @@ public class ModHookEffect extends TraitEffect {
                 yield baseValue;
             }
             case CANNON_BLAST -> {
-                // Create Big Cannons: every Nth hit with the gear bursts like a shell round the target (enemies only,
-                // no block damage)
+                // Create Big Cannons: every Nth swing with the gear bursts like a shell round the target (enemies only,
+                // no block damage); the other mobs a sweep hits don't count as swings
+                if (!firstHitOfSwing(player, BLAST_HITS)) yield baseValue;
                 CompoundTag data = player.getPersistentData();
                 int hits = data.getInt(BLAST_HITS) + 1;
                 int every = Math.max(2, Math.round(amount));
@@ -603,6 +614,22 @@ public class ModHookEffect extends TraitEffect {
     }
 
     /**
+     * A sweep hits several mobs in the same tick. True for the first of them (one swing, per counter), false for the
+     * rest, so a hit counter counts swings and not mobs. The key's "_swing" entry holds the tick last counted.
+     */
+    static boolean firstHitOfSwing(Player player, String key) {
+        CompoundTag data = player.getPersistentData();
+        String swing = key + SWING;
+        long now = player.level().getGameTime();
+        if (data.contains(swing) && data.getLong(swing) == now) return false;
+        data.putLong(swing, now);
+        return true;
+    }
+
+    /** The suffix of the entries {@link #firstHitOfSwing} keeps (TraitCheck clears them to start a new swing). */
+    public static final String SWING = "_swing";
+
+    /**
      * Apotheosis marks its invader bosses with "apoth.boss" and its elites with "apoth.miniboss" in their persistent
      * data; any mob in the c:bosses tag counts too.
      */
@@ -662,11 +689,15 @@ public class ModHookEffect extends TraitEffect {
         // 0.38's new mods: Deep Aether skyjade (stronger the newer it is), Nature's Aura repair from aura, Neo Vitae
         // health for damage
         SKYJADE, NATURES_AURA, LIFE_TITHE,
-        // Create Big Cannons: every Nth hit bursts round the target
+        // Create Big Cannons: every Nth swing bursts round the target
         CANNON_BLAST,
         // Apotheosis: more damage to its bosses and elites (and any boss), kills can drop the mob's spawn egg
         // (TraitEvents)
-        CHAMPION_BANE, CAPTURING;
+        CHAMPION_BANE, CAPTURING,
+        // bow traits, read off the bow that fired the arrow (TraitEvents): Deadeye (more damage the farther the
+        // target), Point Blank (more damage up close), Steady Aim (more damage while sneaking), Fletcher (arrows that
+        // hit can come back)
+        DEADEYE, POINT_BLANK, STEADY_AIM, FLETCHER;
 
         public static final Codec<Hook> CODEC = StringRepresentable.fromEnum(Hook::values);
 

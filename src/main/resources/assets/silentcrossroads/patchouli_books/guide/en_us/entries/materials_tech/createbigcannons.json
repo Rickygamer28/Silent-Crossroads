@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/spring_wire",
       "title": "Spring Wire",
-      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Bowstring.$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Bowstring.$(br)$(metal)$(l)Traits:$() Deadeye I (bowstring).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_spring_wire"
     }
   ],

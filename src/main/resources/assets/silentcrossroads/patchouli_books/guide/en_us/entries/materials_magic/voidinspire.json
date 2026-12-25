@@ -71,7 +71,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/enchanted_string",
       "title": "Enchanted String",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Lucky II, Enchanted Weave II (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Lucky II, Enchanted Weave II (binding); Fletcher II (bowstring).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_enchanted_string"
     },
     {

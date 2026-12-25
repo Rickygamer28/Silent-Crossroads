@@ -122,7 +122,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/red_thread",
       "title": "Red Thread",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible III, Gilded III (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in the Twilight Forest (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible III, Gilded III (binding); Deadeye II (bowstring).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): found in chests in the Twilight Forest (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_red_thread"
     },
     {
