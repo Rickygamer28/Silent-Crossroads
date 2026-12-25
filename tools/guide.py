@@ -533,22 +533,23 @@ def entries():
             "$(li)The Foundry and the Gear Forge (with Productive Metalworks)"
             "$(li)Add-on Gear and the Drill")),
         "basics/whats_new": ("What's New", "minecraft:writable_book", None, text(
-            "$(l)Gear shading:$() every part of Silent Gear gear is shaded in the colours of what it's made of, with "
-            "vanilla-style shapes, on held, worn and flying gear. See "
+            "$(l)0.38$(), the first release since 0.36.4.$(br2)$(l)Gear shading:$() every part of Silent Gear gear is "
+            "shaded in the colours of what it's made of, with vanilla-style shapes, on held, worn and flying gear. See "
             f"$(l:{NS}:basics/gear_shading)Gear Shading$(/l).",
-            "$(l)Add-ons:$() ReverieGear's 3D weapons and armor sets and the Shuriken add-on are shaded too, and a thrown "
-            "Brontes keeps its materials.$(br2)$(l)More mods:$() Thaumaturge Tinkerer and Thaumaturgic Tinkerer both work "
-            "for Ichorium, Ichor and the rest.",
-            "$(l)Balance:$() mod materials, parts included, are as strong as they are hard to get: where they come "
-            "from, how rare, how tough the boss, how many steps. Stats went up, except a few far above it (Allthemodium, "
-            "the Gobbers) that meet it half way.$(br2)"
-            f"$(l)Metal sets:$() a full set of one hard metal or gem gives a set bonus. See $(l:{NS}:bonuses/metal_sets)"
-            "Metal Sets$(/l). There are 11 new trait combos too.",
-            "$(l)New alloys:$() ten from Create, Mekanism, Immersive Engineering, AE2, Botania, Ars Nouveau, Twilight "
-            "Forest, the Aether, Iron's Spells and Powah, from Kinetic Brass to Radiant Nitro.$(br2)"
-            "$(l)Advancements:$() a Progression line, from your first material to the very top.",
-            "$(l)This book:$() Materials by Mod, Set Bonuses and The Foundry are new sections, and alloy pages show "
-            "their gear and melting temperature.")),
+            "$(l)Traits reworked:$() no copies, every supported mod has a mechanic of its own, every material carries a "
+            "Crossroads trait, levels follow how hard a material is to get, and fletchings and bowstrings work.$(br2)"
+            "$(l)Alloys$() inherit their metals' traits, plus a fusion trait of their own. Ten new alloys, from Kinetic "
+            "Brass to Radiant Nitro.",
+            "$(l)18 more mods:$() Galosphere, Deep Aether, Nature's Aura, Create: New Age, Create Big Cannons, Modern "
+            "Industrialization, the reactor mods, Apotheosis, Eternal Starlight, Ad Astra and more.$(br2)$(l)New parts:"
+            "$() bindings, grips, bowstrings, fletchings and linings from 46 materials.",
+            "$(l)Balance:$() every material is as strong as it is hard to get, with its difficulty in this book and in "
+            "JEI or EMI.$(br2)"
+            f"$(l)Set bonuses:$() full sets of one hard metal and new trait combos. See $(l:{NS}:bonuses/overview)Set "
+            "Bonuses$(/l).",
+            f"$(l)This book:$() the $(l:{NS}:part_finder/overview)Part Finder$(/l) (which materials give a trait on each "
+            "part), Materials by Mod, Set Bonuses and The Foundry.$(br2)$(l)Advancements:$() a Progression line, from "
+            "your first material to the very top.")),
         "basics/energy": ("Energy Traits", "minecraft:redstone", None, text(
             "Some materials store Forge Energy on the gear itself. Energy traits show the stored energy in the "
             "tooltip, and can be charged in any charger that takes Forge Energy items.",
