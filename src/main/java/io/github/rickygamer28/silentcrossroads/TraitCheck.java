@@ -101,10 +101,7 @@ public final class TraitCheck {
                 java.util.UUID.fromString("5c0ffee0-7e57-4a11-b0b5-c5055c0ad5c0"), "[SilentCrossroadsTest]"));
         BlockPos at = level.getHeightmapPos(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, level.getSharedSpawnPos()).above(2);
         player.moveTo(at.getX() + 0.5, at.getY(), at.getZ() - 3.5, 0f, 0f);
-        // Apothic Attributes gives players a 5% base crit chance: random crits would make damage comparisons flaky
-        net.minecraft.core.registries.BuiltInRegistries.ATTRIBUTE
-                .getHolder(ResourceLocation.fromNamespaceAndPath("apothic_attributes", "crit_chance"))
-                .map(player::getAttribute).ifPresent(crit -> crit.setBaseValue(0.0));
+        noCrits(player);
         Map<String, Case> cases = new LinkedHashMap<>();
         cases.put("arrows", () -> arrows(level, player, at, problems));
         cases.put("area effects", () -> areaEffects(level, player, at, problems));
@@ -777,8 +774,19 @@ public final class TraitCheck {
         var health = mob.getAttribute(Attributes.MAX_HEALTH);
         if (health != null) health.setBaseValue(200.0);
         mob.setHealth(mob.getMaxHealth());
+        noCrits(mob);
         level.addFreshEntity(mob);
         return mob;
+    }
+
+    /**
+     * Apothic Attributes gives every living thing, players and mobs alike, a 5% base crit chance: a random crit would
+     * make the damage comparisons flaky.
+     */
+    private static void noCrits(net.minecraft.world.entity.LivingEntity entity) {
+        net.minecraft.core.registries.BuiltInRegistries.ATTRIBUTE
+                .getHolder(ResourceLocation.fromNamespaceAndPath("apothic_attributes", "crit_chance"))
+                .map(entity::getAttribute).ifPresent(crit -> crit.setBaseValue(0.0));
     }
 
     /**
