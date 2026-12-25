@@ -1,0 +1,52 @@
+{
+  "name": "Coatings A-C",
+  "icon": "minecraft:amethyst_shard",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 246,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coatings cover a tool's or armor piece's head. 231 Silent Crossroads materials make coatings, with 253 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Abyssal Bulwark:$() Abyssal Bedrockium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Accelerate:$() Infused Alloy, Reinforced Alloy II, Atomic Alloy II, Skrill Scales II, Quantum Alloy II and 19 more$(li)$(l)Adamant:$() Adamant, Atomic Alloy II, Bedrockium, Abyssal Bedrockium II, Duratium II and 5 more$(li)$(l)Adamant Will:$() Adaminite II$(li)$(l)Aer:$() Aer Vis Crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Aerial Spirit:$() Aerial Spirit III$(li)$(l)Ancient:$() Abyssal Bedrockium II, Forgotten Metal II$(li)$(l)Ancient Guard:$() Abyssal Bedrockium II$(li)$(l)Antivenom:$() Hemolymph Sac III$(li)$(l)Aqua:$() Aqua Vis Crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Aquatic:$() Crab Shell II, Shiny Scale II, Amethyst Crab Shell II, Crystallized Coral II, Sea Serpent Scale II and 3 more$(li)$(l)Aqueous Spirit:$() Aqueous Spirit III$(li)$(l)Arcane Spirit:$() Arcane Spirit II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Armor Breaker:$() Knightmetal Shard III, Fiery Blood III, Elvenguard Steel II, Dragonslayer Steel III, Frostforged Steel II$(li)$(l)Armor Piercer:$() Mysterious Scrap Metal$(li)$(l)Ashen Ward:$() Fireproof Scalemail II$(li)$(l)Aura Bloom:$() Ingot of the Depths"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Aureal Drain:$() Arcanus Dark Matter, Umbral Mithminite III$(li)$(l)Awakened Matter:$() Awakened Red Matter II$(li)$(l)Bastion:$() Ordo Vis Crystal, Big Snail Shell II, Bison Fur II, Inflictor Gem II, Amethyst Crab Shell II and 36 more$(li)$(l)Bloodletting:$() Blood Sac II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Bounce:$() Magma Cream, Ridiculite$(li)$(l)Bountiful:$() Bountiful Insanite II$(li)$(l)Brilliant:$() Shiny Scale, Deadly Nadder Scales, Dragonstone, Imperial Perfection, Allthemodium and 2 more$(li)$(l)Burrower:$() Deathworm Chitin II, Whispering Death Scales II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Cannon Blast:$() Nethersteel II$(li)$(l)Chant Ward:$() Pewter Inlay, Purple Geode, Wyrmheart Gobber, Corrupted Tear III, Void Core III and 5 more$(li)$(l)Chaos Splinter:$() Dragon Heart III, Chaos Shard III$(li)$(l)Chaosforged:$() Chaosforged Allthemodium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Chaotic Matter:$() Chaotic Violet Matter II$(li)$(l)Chaotic Overload:$() Chaos Heart II, Chaosforged Allthemodium II, Chaotic Violet Matter II$(li)$(l)Charmed:$() Hobgobbler Scales II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Chilled:$() Ice Dragon Scales III, Ice Dragon Heart IV, Ice Dragonsteel III, Frostforged Steel III, Glacial Gaiasteel III$(li)$(l)Collapsar:$() Collapsar Steel II$(li)$(l)Collapsing Star:$() Dwarf Star Alloy II, Collapsar Steel II, Infinity III$(li)$(l)Crackler:$() Straddlite$(li)$(l)Crippling:$() Lightning Dragon Scales III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Crushing:$() Whispering Death Scales II, Bedrockium, Dwarf Star Alloy II, Allthemodium II, Overcharged Allthemodium III and 12 more$(li)$(l)Cryomancy:$() Permafrost Shard II$(li)$(l)Cursed:$() Vitium Vis Crystal, Corrupted Tear, Nightmare Scale"
+    }
+  ]
+}

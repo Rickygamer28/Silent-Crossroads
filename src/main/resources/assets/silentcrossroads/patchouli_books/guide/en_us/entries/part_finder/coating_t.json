@@ -1,0 +1,36 @@
+{
+  "name": "Coatings T-Z",
+  "icon": "minecraft:amethyst_shard",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 252,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coatings, traits T to Z.$(br)$(li)$(l)Tail Drop:$() Lizzy Scale II$(li)$(l)Tainted Coils:$() Great Naga Scale III$(li)$(l)Terra:$() Terra Vis Crystal$(li)$(l)Thunderhead:$() Stormcharged Steel II$(li)$(l)Tidal:$() Comically Large Nautilus Shell II$(li)$(l)Total Eclipse:$() Umbral Eclipse II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Trophy Hunter:$() Perfect Buddysteel II, Imperial Perfection II, True Perfect Buddysteel II$(li)$(l)Turtle:$() Sea Serpent Scale, Elderscale$(li)$(l)Umbral Spirit:$() Umbral Spirit III$(li)$(l)Umbral Surge:$() Umbral Mithminite II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Unbreakable:$() End Gobber, Dark Matter, Allthemodium, Overcharged Allthemodium, Red Matter and 27 more$(li)$(l)Undead Bane:$() Soulscale II$(li)$(l)Unyielding:$() Aerogel II, Bedrockium II, Abyssal Bedrockium II, Event Horizon Alloy II$(li)$(l)Utheric:$() Forgotten Metal II, Elder Gaiasteel II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Venom:$() Komodo Spit II, Hideous Zippleback Scales II$(li)$(l)Vis Weave:$() Voidcursed Metal II, Phantom Voidmetal II$(li)$(l)Vitium:$() Vitium Vis Crystal II$(li)$(l)Void Curse:$() Voidcursed Metal II$(li)$(l)Void Edge:$() Arcanus Dark Matter, Umbral Mithminite III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Void Hunger:$() Voidcursed Metal II, Phantom Voidmetal III$(li)$(l)Void Rift:$() Void Core, Enderite, Endbound Alloy$(li)$(l)Void Ripper:$() Void Worm III$(li)$(l)Void Ward:$() Arcanus Dark Matter, End Steel, Purple Geode, End Gobber, Wyrmheart Gobber and 23 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Warden's Resolve:$() Heart of the Deep III, Warden Carapace III$(li)$(l)Warp Strike:$() Terrible Terror Scales II$(li)$(l)Weakening:$() Wicked Spirit II$(li)$(l)Wicked Spirit:$() Wicked Spirit II$(li)$(l)Withering:$() Perditio Vis Crystal, Witherite III, Cursium III, Voidcursed Metal III, Doomforged Matter III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Worldbreaker:$() Piglich Heart III, Unobtainium II, Unobtainium-Vibranium Alloy II, Eternium II, Matrix Unobtainium II$(li)$(l)Wyrmflame:$() Wyrmflame Draconium II$(li)$(l)Wyrmheart:$() Wyrmheart Gobber$(li)$(l)Zero-G:$() Ostrum II"
+    }
+  ]
+}

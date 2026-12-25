@@ -1,0 +1,40 @@
+{
+  "name": "Handles R-Z",
+  "icon": "minecraft:stick",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 245,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Handles, traits R to Z.$(br)$(li)$(l)Reach:$() Crab Leg II, Farseer Arm II, Ender Crystal, Rifting Metal III$(li)$(l)Recall:$() Endbound Alloy III$(li)$(l)Reel In:$() Fish Bone"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Refractive:$() Black Quartz, Quartz Enriched Copper, Quartz Enriched Iron, Allurite, Certus Quartz and 23 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() End Gobber, Primordial Pearl III, Endbound Alloy, Eclipse Alloy III, Adaminite III and 7 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Replant:$() Inferium, Prudentium, Tertium, Imperium, Imperial Perfection and 9 more$(li)$(l)Restonia:$() Crimson Wyrmstone$(li)$(l)Sculk Silence:$() Echo Shard II$(li)$(l)Second Wind:$() Duratium, Collapsar Steel, Gaia Spirit Ingot, Elder Gaiasteel, Glacial Gaiasteel and 1 more$(li)$(l)Shade:$() Phantom Bone III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Soul Leech:$() Crimson Gem II, Lifestealer Bone III$(li)$(l)Soul Reaping:$() Imbued Bones II, Ambergild II$(li)$(l)Soulbound:$() Soularium, Grimsteel, Soul Shard, Spirit Steel, Wraithbound Iesnium and 3 more$(li)$(l)Source Attuned:$() Sourcesalt III$(li)$(l)Spellbound:$() Quadrivium Gold III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Starlit Fluix, Purple Geode, Resonating Gem and 15 more$(li)$(l)Sturdy:$() Treated Wood, Compressed Iron, Dielectric Rod, Enori Crystal, Bluff Rod II and 20 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II, Knightly Mithril III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Tidecaller:$() Prismarine Rod II$(li)$(l)Trophy Hunter:$() Sanctified Gold, Dragon Bone III, Perfect Buddysteel II, Imperial Perfection II, True Perfect Buddysteel II and 1 more$(li)$(l)Unbreakable:$() Ichorcloth Rod$(li)$(l)Undead Bane:$() Bone Handle II, Moonsilver II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Utheric:$() Utherium II, Shadow Utherium III$(li)$(l)Vengeance Bane:$() Dark Stick$(li)$(l)Venom:$() Cinnabar, Hearthfire Cinnabar$(li)$(l)Void Edge:$() Arcanus Dark Matter, Umbral Mithminite III$(li)$(l)Weakening:$() Soul Stained Steel, Spirit Steel, Malignant Pewter II, Wraithbound Iesnium II, Dreadbastion Alloy III and 1 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Wicked:$() Dark Power Gem$(li)$(l)Withering:$() Dark Gem, Umbral Arcanite, Grimsteel, Witherbone II$(li)$(l)Worldbreaker:$() Matrix Unobtainium III$(li)$(l)Wrench:$() Treated Wood, Quartzsteel, Gearwright Alloy$(li)$(l)Zanite Edge:$() Zanite, Skyborn Manasteel, Skyglass II"
+    }
+  ]
+}

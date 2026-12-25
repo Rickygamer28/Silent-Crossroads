@@ -89,6 +89,8 @@ new traits and stats the next time you log in.
   worth about the same overall.
 - **See it in game:** every material and alloy has a Difficulty line in the guide and a difficulty page in JEI or EMI
   (the score, the stage, and where it comes from).
+- **Part Finder** in the guide: pick a part (grip, binding, bowstring, lining, tip, coating...) and see which
+  materials give each trait on it, easiest first. Long lists are split by the traits' first letters.
 - Almost nothing went below its 0.36.4 stats. The exceptions were far stronger than their effort, such as the
   Gobbers and the Mystical Agriculture essences; they are listed below.
 

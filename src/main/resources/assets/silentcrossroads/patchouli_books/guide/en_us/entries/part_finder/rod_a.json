@@ -1,0 +1,56 @@
+{
+  "name": "Handles A-E",
+  "icon": "minecraft:stick",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 243,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Handles (rods) hold a tool together. 393 Silent Crossroads materials make handles, with 122 traits between them. Each trait lists its easiest materials first.$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Accelerate:$() Artronic Gold, Energized Steel, Overcharged Gold, Quicksilver, Restonia Crystal and 39 more$(li)$(l)Adamant:$() Bedrockium, Abyssal Bedrockium II, Knightmetal III, Elvenguard Steel III, Knightly Mithril III and 3 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Ancient:$() Ancient Metal, Echo Shard II, Abyssal Bedrockium, Dreadbastion Alloy$(li)$(l)Aquatic:$() Driftwood, Fish Bone, Blue Geode, Cuttlebone II, Prismarine Rod II and 3 more$(li)$(l)Arcane Focus:$() Arcane Ingot II, Runeforged Mithril II, Spellwoven Zeiton II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Armor Breaker:$() Templar Steel, Dragonslayer Steel III$(li)$(l)Artron Spark:$() Chrono Gold III$(li)$(l)Aura Bloom:$() Tainted Gold, Ancient Wood Rod$(li)$(l)Battering:$() Bluff Rod II$(li)$(l)Blazing Charge:$() Hearthfire Cinnabar, Solar Ember$(li)$(l)Blood Thirst:$() Umbral Arcanite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Bonded:$() Constantan, Buddysteel, Wrought Iron III, Ironclad Composite III, Mossbound Iron III and 1 more$(li)$(l)Bounce:$() Ridiculite, Bouncing Gildsteel$(li)$(l)Brilliant:$() Arcane Crystal, Citrine Shard, Enchanted Metal, Palis Crystal, Umbral Arcanite and 2 more$(li)$(l)Brittle:$() Graphite II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Cannon Blast:$() Cast Iron$(li)$(l)Catch of the Day:$() Driftwood$(li)$(l)Chaos Strike:$() Chaos Slimesteel II, Prismatic Chaos III$(li)$(l)Chaotic Overload:$() Chaotic Violet Matter III$(li)$(l)Charmed:$() Edelwood$(li)$(l)Chilled:$() Shimmersteel, Frozen Bone II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Chipping:$() Rocky Shell II, Skelewag Bone II$(li)$(l)Chorus Hop:$() Ender Rod II$(li)$(l)Collapsing Star:$() Collapsar Steel II$(li)$(l)Conductive:$() Shadowquartz Copper, Pulse Quartz Copper III$(li)$(l)Constellation:$() Celestial Concord"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Crippling:$() Dielectric Rod, Froststeel, Frostpulse Steel, Frostcircuit Steel II$(li)$(l)Crude:$() Andesite Alloy II, Quartzsteel II, Gearwright Alloy II, Rocky Shell$(li)$(l)Crushing:$() Neutronium III, Draconic Vibranium III, Event Horizon Alloy III, Neutronic Draconium III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Cryomancy:$() Frozen Bone II$(li)$(l)Cursed:$() Dark Stick II, Blight Marrow$(li)$(l)Dark Edge:$() Dark Rod II$(li)$(l)Dragon Strike: Fire:$() Hellforged Steel III, Fire Dragonsteel III, Dragonslayer Steel III, Nitroflame Dragonsteel III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Dragon Strike: Ice:$() Ice Dragonsteel III, Frostforged Steel III, Glacial Gaiasteel III$(li)$(l)Dragon Strike: Lightning:$() Lightning Dragonsteel III, Stormcharged Steel III, Stormbloom Dragonsteel III$(li)$(l)Dread:$() Witchcraft Bone III$(li)$(l)Earthen Resonance:$() Soulgilt"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Echo Sense:$() Sculk Bone III$(li)$(l)Echolocation:$() Cuttlebone II$(li)$(l)Emberforged:$() Dawnstone, Infernal Dawnsteel II, Sunforged Pyrium II$(li)$(l)EMC Condensing:$() Vortex Steel$(li)$(l)Energite Cell:$() Adamant, Energite II, Spirit Dynamo II, Quantum Iridite II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Energy Core:$() Chaos Heart III, Chaosforged Allthemodium III, Chaotic Violet Matter III$(li)$(l)Essence Harvest:$() Imperial Perfection II"
+    }
+  ]
+}

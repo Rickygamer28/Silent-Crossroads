@@ -1,0 +1,56 @@
+{
+  "name": "Tips A-C",
+  "icon": "minecraft:diamond",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 239,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tips go on the end of a tool's head. 467 Silent Crossroads materials make tips, with 176 traits between them. Each trait lists its easiest materials first.$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Accelerate:$() Ianthium, Redstone Hook, Flux Dust, Artronic Gold, Conductive Alloy and 58 more$(li)$(l)Adamant:$() Adamant, Bedrockium, Abyssal Bedrockium II, Elvenguard Steel III, Event Horizon Alloy$(li)$(l)Air Burst:$() Compressed Iron"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Ambush:$() Hippogryph Talon II, Dropbear Claw II, Mantis Claw II, Tiger's Eye III$(li)$(l)Ancient:$() Ancient Metal, Abyssal Bedrockium II, Dreadbastion Alloy III$(li)$(l)Antler Charge:$() Deer Antler III$(li)$(l)Aquatic:$() Cupronickel, Blue Geode, Crab Claw II, Shark Tooth II, Chitin Claw II and 9 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Arcane Focus:$() Arcane Ingot II, Runeforged Mithril II, Spellwoven Zeiton II$(li)$(l)Armor Breaker:$() Chitin Claw II, Templar Steel, Thioquartz II, Typhonite Spike II, Dragon Horn III and 2 more$(li)$(l)Armor Shredder:$() Luminous Crystal II$(li)$(l)Artron Spark:$() Chrono Gold III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Aura Bloom:$() Tainted Gold$(li)$(l)Aureal Focus:$() Umbral Arcanite$(li)$(l)Aureal Gilding:$() Enchanted Soul II$(li)$(l)Blazing Charge:$() Hearthfire Cinnabar, Solar Ember$(li)$(l)Blood Price:$() Tooth of Hunger III, Crimson Metal III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Blood Thirst:$() Hardened Blood Shard, Spikey Claws, Crystallized Blood, Umbral Arcanite$(li)$(l)Bloodletting:$() Soul Heart II$(li)$(l)Bonded:$() Constantan, Buddysteel, Wrought Iron III, Ironclad Composite III, Mossbound Iron III and 1 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Bounce:$() Pink Slime, Chaos Slimesteel, Ridiculite, Bouncing Gildsteel$(li)$(l)Brilliant:$() Gold Hook, Arcane Crystal, Artronic Gold, Brilliance, Citrine Shard and 18 more$(li)$(l)Brittle:$() Glass Shard II, Ice Shard$(li)$(l)Burrower:$() Worm Tooth II$(li)$(l)Cannon Blast:$() Cast Iron"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Catch of the Day:$() Gold Hook, Iron Hook, Redstone Hook, Glowstone Hook, Quartz Hook and 5 more$(li)$(l)Chaos Strike:$() Randomium, Chaos Slimesteel II, Prismatic Chaos III, Chaos Fragment III, Chaos Shard III$(li)$(l)Chaotic Overload:$() Chaotic Violet Matter III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Chilled:$() Sapphire, Shimmersteel, Froststalker Horn II, Icy Fang II, Dread Shard II and 9 more$(li)$(l)Chipping:$() Pink Salt Shard, Diamond Termite Shard II, Whale Tooth II, Worm Tooth II, Borer Essence III$(li)$(l)Cinder Strike:$() Arcane Sands III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Collapsing Star:$() Dwarf Star Alloy III, Collapsar Steel III, Eternium III, Event Horizon Alloy III$(li)$(l)Conductive:$() Shadowquartz Copper, Borer Essence III, Pulse Quartz Copper III$(li)$(l)Constellation:$() Celestial Concord$(li)$(l)Crimson Rite:$() Crimson Eye III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Crippling:$() Froststalker Horn II, Icy Fang II, Sea Urchin Spine II, Storm Stone II, Arc Chrome and 7 more$(li)$(l)Crushing:$() Heavy Hook, Crab Claw II, Chitin Claw II, Hercules Horn II, Worm Tooth II and 24 more$(li)$(l)Cryomancy:$() Icy Fang II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Cursed:$() Dark Spike II, Dread Shard, Exanimate Essence"
+    }
+  ]
+}

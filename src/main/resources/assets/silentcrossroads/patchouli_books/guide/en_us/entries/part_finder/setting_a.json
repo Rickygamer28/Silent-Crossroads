@@ -1,0 +1,56 @@
+{
+  "name": "Settings A-K",
+  "icon": "minecraft:emerald",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 253,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Settings are the gem set into a ring or bracelet (Silent Gear's curios). 224 Silent Crossroads materials make settings, with 97 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Aer:$() Aer Vis Crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Aer Cap:$() Bottled Cloud, Aerial Pearl II, Weather Crystal II$(li)$(l)Aerial Spirit:$() Aerial Spirit III$(li)$(l)Ambrosial:$() Ambrosium II, Mana Pearl II, Lesser Soul Gem II, Withered Heart II, Mermaid's Gem III and 4 more$(li)$(l)Aqua:$() Aqua Vis Crystal$(li)$(l)Aqueous Spirit:$() Aqueous Spirit III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Arcane Focus:$() Arcane Essence$(li)$(l)Arcane Spirit:$() Arcane Spirit II$(li)$(l)Artron Spark:$() Artron Crystal II$(li)$(l)Aureal Focus:$() Umbral Arcanite, Arcanus Dark Matter II, Enchanted Soul II, Umbral Mithminite II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Bastion:$() Refined Soulstone, Abjuration Essence, Earth Essence, Enori Crystal, Ordo Vis Crystal and 11 more$(li)$(l)Beenergized:$() Glistering Honey Crystal II, Essence of the Bees III$(li)$(l)Blood Pact:$() Phylactery Shard III$(li)$(l)Bloodletting:$() Soul Heart II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Bounding:$() Pulsating Crystal II, Niotic Crystal II, Pulse Quartz Copper II$(li)$(l)Conduit:$() Heart of the Sea II$(li)$(l)Constellation:$() Celestial Concord$(li)$(l)Cure Poison:$() Cinnabar, Abjuration Essence, Hearthfire Cinnabar$(li)$(l)Cure Wither:$() Bone Heart, Lesser Soul Gem, Divine Soulshard"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Cursed:$() Void Crystal II, Seed of Chaos, Vitium Vis Crystal, Zombie Heart, Empowered Void Crystal and 6 more$(li)$(l)Disjunction:$() Hydra Heart III$(li)$(l)Divinity:$() Divine Pearl, Divine Soulshard III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Dragon's Vigor:$() Bone Heart II, Hydra Heart III, Fire Dragon Heart III, Ice Dragon Heart III, Lightning Dragon Heart III$(li)$(l)Earthen Resonance:$() Soulgilt$(li)$(l)Earthen Spirit:$() Earthen Spirit II$(li)$(l)Echo Sense:$() Heart of the Deep III, Resonance Shard III$(li)$(l)Echolocation:$() Glutton Fish Eye II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Eldritch Spirit:$() Eldritch Spirit II$(li)$(l)Evoker:$() Phylactery Shard III$(li)$(l)Farsight:$() Allurite, Bloody Gadfly Eye II, Guster Eye II, Lucid Eye II, Resonating Gem II and 8 more$(li)$(l)Fiery Forge:$() Ember Crystal, Fire Essence, Blazing Quartz II, Blazing Crystal II, Crimson Wyrmstone and 6 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Frenzy:$() Manipulation Essence, Restonia Crystal, Charged Certus Quartz II, Storm Stone II, Empowered Restonia Crystal II and 7 more$(li)$(l)Gilded:$() Rose Quartz, Cthonic Gold II, Shimmerstone II, Soulgilt II, Xpetrified Orb III and 1 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Grasp:$() Certus Quartz, Charged Certus Quartz II, Fluix II, Fluix Pearl II, Prismatic Chaos II$(li)$(l)Harbinger's Bane:$() Withered Heart II, Nether Star III, Piglich Heart III, Withering Soul III$(li)$(l)Hazmat Grip:$() Plague Pearl III$(li)$(l)Heartwood:$() Creaking Heart II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Hibernate:$() Ambrosium II$(li)$(l)Hive Ambassador:$() Glistering Honey Crystal, Essence of the Bees$(li)$(l)Ignis:$() Ignis Vis Crystal$(li)$(l)Infernal Spirit:$() Infernal Spirit II$(li)$(l)Keen Edge:$() Gem Dust, Godforged Pearl IV"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Kitty Vision:$() Black Quartz, Topaz Shard, Shadowquartz Copper, Bloody Gadfly Eye, Glutton Fish Eye and 5 more"
+    }
+  ]
+}

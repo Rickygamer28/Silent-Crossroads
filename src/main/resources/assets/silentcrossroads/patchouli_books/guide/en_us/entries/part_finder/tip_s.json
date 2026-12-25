@@ -1,0 +1,56 @@
+{
+  "name": "Tips S-Z",
+  "icon": "minecraft:diamond",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 242,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tips, traits S to Z.$(br)$(li)$(l)Sculk Bane:$() Sculk Jaw III, Reinforced Echo Shard III$(li)$(l)Searing:$() Smoldering Infernal Ember II, Lava Crab Claw II, Blaze Cube III$(li)$(l)Second Wind:$() Duratium, Collapsar Steel, Gaia Spirit Ingot, Glacial Gaiasteel, Event Horizon Alloy"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Serpent Skin:$() Sea Serpent Fang II$(li)$(l)Serrated:$() Hardened Blood Shard, Serrated Shark Tooth II, Typhonite Spike II, Gore-Clotted Fang III, Crimson Eye III and 1 more$(li)$(l)Shade:$() Smokey Quartz II, Nyxite Spike II, Shadow Utherium III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Sharp:$() Glass Shard, Pink Salt Shard, Quartz Hook, Spikey Claws, Froststalker Horn II and 33 more$(li)$(l)Sky Walker:$() Moonsilver II, Celestial Concord II$(li)$(l)Solar Cell:$() Basic Photovoltaic Cell, Photovoltaic Cell II, Elite Photovoltaic Cell II$(li)$(l)Solar Flare:$() Sun Crystal II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Soul Harvest:$() Sculk Jaw III, Soul Crystal III$(li)$(l)Soul Leech:$() Crystallized Blood, Enchanted Soul II, Soul Heart II, Blood Crystal Shard II, Crimson Gem II and 3 more$(li)$(l)Soul Reaping:$() Ambergild II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Soulbound:$() Soularium, Grimsteel, Soul Shard, Spirit Steel, Wraithbound Iesnium and 3 more$(li)$(l)Source Attuned:$() Sourcesalt III$(li)$(l)Spell Damage:$() Source Gem, Wilden Horn II, Spellwoven Zeiton, Sourcesalt, Quadrivium Gold$(li)$(l)Spellbound:$() Quadrivium Gold III$(li)$(l)Spirit Bond:$() Soulgilt"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Spirited:$() Spirit Dynamo II$(li)$(l)Starborn:$() Star Fragment II$(li)$(l)Starlight Lens:$() Fortune Crystal II$(li)$(l)Static Charge:$() Flux Dust, Charged Buddysteel$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Ingot of the Skies, Starlit Fluix, Purple Geode and 23 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Sticky Honey:$() Bee Stinger II$(li)$(l)Stormborn:$() Storm Stone II$(li)$(l)Stormcaller:$() Stormcharged Steel III$(li)$(l)Sturdy:$() Quartz Enriched Iron, Ferricore, Compressed Iron, Energized Steel, Enori Crystal and 45 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II$(li)$(l)Swiftness:$() Gazelle Horn II$(li)$(l)Time Warp:$() Chrono Gold III$(li)$(l)Trophy Hunter:$() Sanctified Gold, Perfect Buddysteel II, Imperial Perfection II, True Perfect Buddysteel II, Bountiful Insanite III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Undead Bane:$() Moonsilver II$(li)$(l)Utheric:$() Brute Tusk III, Utheric Shard III, Utherium II, Forgotten Metal II, Shadow Utherium III and 2 more$(li)$(l)Vampiric:$() Godforged Pearl IV$(li)$(l)Vengeance Bane:$() Vengeance Essence II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Venom:$() Cinnabar, Sea Urchin Spine II, Bee Stinger II, Basilisk Fang III, Hydra Fang III$(li)$(l)Venomous:$() Poison Sac II, Lionfish Spike II, Spider Mandible II, Naga Fang II$(li)$(l)Void Edge:$() Arcanus Dark Matter, Smokey Quartz II, Void Jaw III, Void Worm Beak III, Void Worm Eye III and 2 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Void Ripper:$() Void Worm Beak III, Void Worm Eye III$(li)$(l)Warp Strike:$() Endest Pearl III$(li)$(l)Weakening:$() Refined Soulstone, Chitin Spike, Soul Stained Steel, Soul Shard, Spirit Steel and 4 more$(li)$(l)Wicked:$() Dark Power Gem, Dark Spike, Vengeance Essence II, Withering Soul III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Wind Rider:$() Celestial Pearl III$(li)$(l)Withering:$() Dark Gem, Umbral Arcanite, Soularium, Grimsteel, Evil Infused Iron II and 5 more$(li)$(l)Worldbreaker:$() Matrix Unobtainium III$(li)$(l)Wrench:$() Quartzsteel, Gearwright Alloy$(li)$(l)Zanite Edge:$() Zanite, Skyborn Manasteel, Skyglass II"
+    }
+  ]
+}

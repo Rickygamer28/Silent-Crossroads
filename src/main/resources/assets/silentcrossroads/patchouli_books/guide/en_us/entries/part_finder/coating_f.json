@@ -1,0 +1,56 @@
+{
+  "name": "Coatings F-J",
+  "icon": "minecraft:amethyst_shard",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 248,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coatings, traits F to J.$(br)$(li)$(l)Fiery:$() Lumisene, Terrible Terror Scales II, Deadly Nadder Scales II, Monstrous Nightmare Scales II, Night Fury Scales II and 9 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Fiery Forge:$() Monstrous Nightmare Scales II, Nether Gobber, Wyrmheart Gobber, Wyrmflame Draconium II, Fire Dragon Heart III$(li)$(l)Fire Dragon Scales:$() Fire Dragon Scales III$(li)$(l)Fireproof:$() Ingot of the Depths, Monstrous Nightmare Scales, Fireproof Scalemail, Nethersteel, Belzium and 2 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Fission Core:$() Ludicrite II, Ridiculite II, Inanite II, Insanite III$(li)$(l)Flame Ward:$() Ignis Vis Crystal, Fireproof Scalemail, Infernal Spirit, Pyrium, Allthemodium and 11 more$(li)$(l)Flexible:$() Gobber, Hobgobbler Scales II, Lizzy Scale II, Nether Gobber"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Flux Capacitor:$() Overcharged Allthemodium III, Superconductor III$(li)$(l)Foresight:$() Prescient Crystal, Prescient Emerald$(li)$(l)Forgotten Wrath:$() Forgotten Metal II, Elder Gaiasteel III, Doomforged Matter III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Fortunate:$() Tertium, Empowered Emeradic Crystal, Imperium II, Perfect Buddysteel II, Supremium II and 6 more$(li)$(l)Frost Knight:$() Frostforged Steel II$(li)$(l)Frost Plate:$() Ice Dragonsteel$(li)$(l)Frostbite:$() Ice Dragonsteel II, Frostforged Steel II, Glacial Gaiasteel II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Frostproof:$() Permafrost Shard II, Ice Dragon Heart III$(li)$(l)Gaia's Bane:$() Terrasteel II, Elvenguard Steel II, Gaia Spirit Ingot III$(li)$(l)Ghast Bane:$() Knightmetal Shard III$(li)$(l)Ghost Ward:$() Cursium$(li)$(l)Glacial Guard:$() Glacial Gaiasteel II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Gold Digger:$() Perfect Buddysteel II, True Perfect Buddysteel II$(li)$(l)Gronckle Forged:$() Gronckle Scales II$(li)$(l)Harbinger's Bane:$() Witherite III$(li)$(l)Hard:$() Resin Brick, Arcanus Dark Matter, Reinforced Alloy II, Snail Shell II, Dark Metal Armor Plate II and 40 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Hardy:$() Infused Alloy$(li)$(l)Heartwood:$() Resin Brick$(li)$(l)Heat Sink:$() Belzium III$(li)$(l)Heat-Resistant:$() Deathworm Chitin II, Gronckle Scales II, Magma Cream II, Nether Gobber, Straddlite II and 11 more$(li)$(l)Heavy:$() Witherite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Heavy Blow:$() Nethersteel II, Golem Steel II$(li)$(l)Hive Ambassador:$() Honey Crystal$(li)$(l)Hive Friend:$() Honey Crystal$(li)$(l)Holy:$() Pewter Inlay, Sacred Spirit II$(li)$(l)Hydra Bane:$() Crepusculum Shard III$(li)$(l)Ice Dragon Scales:$() Ice Dragon Scales III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Ichor Flow:$() Ichor III, Ichorium III, Primordial Ichorium III, Ichorglass Matrix III$(li)$(l)Ichorglass:$() Ichorglass Matrix II$(li)$(l)Ignis:$() Ignis Vis Crystal$(li)$(l)Ignite:$() Hideous Zippleback Scales, Magma Cream$(li)$(l)Imperial:$() Empowered Emeradic Crystal, Empowered Diamatine Crystal II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Infernal Spirit:$() Infernal Spirit II$(li)$(l)Inferno Shell:$() Ignitium III$(li)$(l)Infinity Edge:$() Eternium III, Infinity III, Infinity Catalyst III$(li)$(l)Inflictor:$() Inflictor Gem II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Insulated:$() Superconductor III, Essence of the Storm III, Lightning Dragon Heart III, Stormcharged Steel III$(li)$(l)Jagged:$() Deadly Nadder Scales II, Carminite IV, Charged Void Metal III, Stormcharged Steel III, Chaos Heart III"
+    }
+  ]
+}

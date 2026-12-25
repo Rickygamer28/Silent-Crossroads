@@ -1,0 +1,52 @@
+{
+  "name": "Bindings",
+  "icon": "minecraft:string",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 234,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Bindings tie a tool's head to its handle. 74 Silent Crossroads materials make bindings, with 58 traits between them.$(br)$(li)$(l)Aquatic:$() Algae$(li)$(l)Arcane Focus:$() Magic Cloth$(li)$(l)Binding:$() Weeping Vines, Goo III, Maze Slime III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Bioluminescent:$() Luminous Jelly II$(li)$(l)Bounce:$() Rubber Sheet$(li)$(l)Bountiful Harvest:$() Straw$(li)$(l)Brilliant:$() Brilliant Fiber, Gold Leaf, Golden Line, Golden String$(li)$(l)Capturing:$() Timeworn Fabric II$(li)$(l)Chilled:$() Shimmerweave Fabric"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Conductive:$() Copper Wire, Quartz Fiber$(li)$(l)Crude:$() Chainmail II$(li)$(l)Cursed:$() Taint Fibre, Wicked Weave$(li)$(l)Death Roll:$() Algae$(li)$(l)Dispel:$() Disjunction Cloth III$(li)$(l)Dread:$() Monster Skin II$(li)$(l)Enchanted Weave:$() Enchanted String II, Spellbinding Cloth II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Energised:$() Overcharged Golden Wire II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Copper Line, Dried Kelp, Fishing Line, Flax Fibre, Moss Paste, Straw, Wild Vines, Brilliant Fiber, Copper Wire, Rubber Sheet, Blank Thread, Golden Line, Golden String, Iron Line, Magebloom Fiber, Magic Cloth, Mana String, Manaweave Cloth, Quartz Fiber, Shimmerweave Fabric, Tanned Leather, Treated Leather, Thaumic Fabric, Ashen Fabric II, Bison Fur Strand II, Carbon Fibre II, Diamond Line II, Enchanted Fabric II, Enchanted String II, Esoteric Spool II, Kangaroo Hide II, Luminous Jelly II, Mithril Weave II, Monster Skin II, Overcharged Golden Wire II, Taint Fibre II, Tattered Cloth II, Timeworn Fabric II, Twistytwig II, Elastic Tendon II, Ravager Hide II, Shed Snake Skin II, Hogskin II, Lost Tentacle II, Troll Leather II, Red String II, Disjunction Cloth III, Tenacious Petal III, Wicked Weave III, Emperor's Cloth III, Old Cloth III, Red Thread III, Warden Tendril III, Soulwoven Silk IV, Adaminite Fabric IV, Mithminite Fabric IV"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Fluorescent:$() Luminous Jelly II$(li)$(l)Frenzy:$() Carbon Fibre II, Elastic Tendon II$(li)$(l)Gilded:$() Golden String, Red Thread III$(li)$(l)Grasp:$() Twisting Vines, Lost Tentacle II$(li)$(l)Hard:$() Troll Leather II$(li)$(l)Hardy:$() Hemp Fabric, Hemp Fiber, Rope, Silk II$(li)$(l)Heartwood:$() Resin II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Hearty:$() Straw$(li)$(l)Heat-Resistant:$() Ashen Fabric II$(li)$(l)Holy:$() Soulwoven Silk IV$(li)$(l)Kindling:$() Flax Fibre$(li)$(l)Kindred:$() Silk II$(li)$(l)Kraken Grip:$() Rope$(li)$(l)Light:$() Carbon Fibre II, Silk II, Shed Snake Skin II$(li)$(l)Lucky:$() Enchanted Fabric II, Enchanted String II, Racoon Tail II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Lustrous:$() Quartz Fiber, Diamond Line II$(li)$(l)Malleable:$() Copper Line, Mysterious Scrap Metal$(li)$(l)Mana Mend:$() Mana String, Manaweave Cloth, Red String II$(li)$(l)Mana Weave:$() Blank Thread$(li)$(l)Organic:$() Algae, Moss Paste, Wild Vines, Gold Leaf, Resin II, Twistytwig II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Overgrown:$() Wild Vines$(li)$(l)Plunderer:$() Racoon Tail II$(li)$(l)Racker:$() Twisting Vines, Weeping Vines$(li)$(l)Ravager:$() Ravager Hide II$(li)$(l)Reach:$() Red String II$(li)$(l)Renew:$() Tenacious Petal III, Adaminite Fabric IV, Mithminite Fabric III$(li)$(l)Rooted:$() Twistytwig II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Sculk Silence:$() Warden Tendril III$(li)$(l)Shade:$() Racoon Tail II, Tattered Cloth II$(li)$(l)Soul Weave:$() Esoteric Spool II, Soulwoven Silk III$(li)$(l)Spell Damage:$() Magebloom Fiber$(li)$(l)Stampede:$() Bison Fur Strand II$(li)$(l)Sturdy:$() Chainmail, Iron Line, Treated Leather, Resin II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Swift Casting:$() Mithril Weave II$(li)$(l)Swiftness:$() Elastic Tendon II$(li)$(l)Tainted:$() Taint Fibre II$(li)$(l)Trophy Hunter:$() Emperor's Cloth III$(li)$(l)Unbreakable:$() Ichor Cloth$(li)$(l)Verdant:$() Moss Paste$(li)$(l)Wisdom:$() Warden Tendril III"
+    }
+  ]
+}

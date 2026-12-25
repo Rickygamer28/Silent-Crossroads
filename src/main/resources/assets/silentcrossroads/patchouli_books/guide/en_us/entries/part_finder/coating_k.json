@@ -1,0 +1,48 @@
+{
+  "name": "Coatings K-N",
+  "icon": "minecraft:amethyst_shard",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 249,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coatings, traits K to N.$(br)$(li)$(l)Kindling:$() Lumisene, Hideous Zippleback Scales II$(li)$(l)Kinetic Absorb:$() Gobber, Vibranium II, Starborn Vibranium II, Draconic Vibranium II, Sovereign Alloy II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Kitty Vision:$() Night Fury Scales, Nightmare Scale, Umbral Spirit, Eclipse Alloy$(li)$(l)Knockback:$() Monstrous Horn III$(li)$(l)Lava Strider:$() Straddlite II$(li)$(l)Lich Bane:$() Great Naga Scale III$(li)$(l)Life Tithe:$() Revenant Plate III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Light:$() Basic Photovoltaic Cell, Aerogel II, Phantom Powder II, Photovoltaic Cell II, Terrible Terror Scales II and 16 more$(li)$(l)Lightning Dragon Scales:$() Lightning Dragon Scales III$(li)$(l)Lucky:$() Gobber, Arcane Spirit II, Nether Gobber, Pixie Dust II, Tertium and 14 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Lucky Catch:$() Elderscale III$(li)$(l)Lucky Strike:$() Perfect Buddysteel II, Imperial Perfection II, True Perfect Buddysteel II, Bountiful Insanite III$(li)$(l)Lustrous:$() Lumisene, Rose Quartz, Crystallized Coral II, Diamond Lattice II, Ludicrite II and 5 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Magma Bite:$() Calorite III$(li)$(l)Magmatic:$() Wyrmflame Draconium$(li)$(l)Magnetic:$() Draconium II, Manaforged Draconium II, Draconic Matter II, Nitro Crystal III, Wyrmflame Draconium III and 5 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Malleable:$() Infused Alloy, Gobber, Manaforged Draconium II, Sunforged Pyrium II$(li)$(l)Mana Mend:$() Dragonstone II, Manaforged Draconium II, Terrasteel II, Elvenguard Steel III, Gaia Spirit Ingot III and 3 more$(li)$(l)Mana Shell:$() Manaforged Draconium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Matrix Break:$() Matrix Unobtainium II$(li)$(l)Matter Charge:$() Dark Matter II, Draconic Matter II, Doomforged Matter II$(li)$(l)Matter Collapse:$() Red Matter II, Awakened Red Matter II, Chaosforged Allthemodium II, Neutronic Draconium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Matter Mastery:$() Magenta Matter III, Blue Matter III, Chaotic Violet Matter III, Cyan Matter III, Fading Matter III and 8 more$(li)$(l)Mermaid's Grace:$() Crystallized Coral II$(li)$(l)Mighty:$() Eldritch Spirit II, Dragonstone II, Ludicrite II, Dark Matter II, Terrasteel II and 42 more$(li)$(l)Mimic:$() Mimicream II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Mirrored:$() Shiny Scale$(li)$(l)Monstrous Charge:$() Monstrous Horn III$(li)$(l)Moonwalker:$() Aer Vis Crystal, Phantom Powder II, Ghost Ingot II, Aerial Spirit III, Eclipse Alloy III$(li)$(l)Neutronic:$() Neutronic Draconium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Nitro:$() Nitro Crystal II, Nitroflame Dragonsteel II, Stormbloom Dragonsteel II$(li)$(l)Nitroflame:$() Nitroflame Dragonsteel II"
+    }
+  ]
+}
