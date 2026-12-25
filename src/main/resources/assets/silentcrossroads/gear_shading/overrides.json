@@ -1,5 +1,102 @@
 {
   "_comment": "Gear shading set by hand, per material id. Keys: colors [\"#RRGGBB\", ...], outline \"#RRGGBB\" or \"none\", item \"mod:item\", picker \"colourful\" or \"main\". Resource packs can add or replace entries.",
-  "silentcrossroads:true_perfect_buddysteel": {"picker": "colourful"},
-  "silentcrossroads:raw_brilliance": {"picker": "colourful"}
+  "silentcrossroads:true_perfect_buddysteel": {
+    "picker": "colourful"
+  },
+  "silentcrossroads:raw_brilliance": {
+    "picker": "colourful"
+  },
+  "silentcrossroads:deadly_nadder_scale": {
+    "colors": [
+      "#47B0D3",
+      "#3899C4",
+      "#338BB8",
+      "#265987"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:fireproof_scalemail": {
+    "colors": [
+      "#915A36",
+      "#854D2E",
+      "#7A462B"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:gronckle_scale": {
+    "colors": [
+      "#915A36",
+      "#854D2E",
+      "#7A462B"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:hideous_zippleback_scale": {
+    "colors": [
+      "#70B92E",
+      "#59A92D",
+      "#4A9D2D",
+      "#2E832F"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:hobgobbler_scale": {
+    "colors": [
+      "#A8734D",
+      "#A06948",
+      "#7D4332"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:monstrous_nightmare_scale": {
+    "colors": [
+      "#C65F0C",
+      "#BD5308",
+      "#993106"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:night_fury_scale": {
+    "colors": [
+      "#505563"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:skrill_scale": {
+    "colors": [
+      "#AF72D6",
+      "#7055BB",
+      "#AF72D6",
+      "#7055BB",
+      "#474A9C"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:speed_stinger_scale": {
+    "colors": [
+      "#E9DCC9",
+      "#E2CEB8",
+      "#D4B09C",
+      "#A46C76"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:terrible_terror_scale": {
+    "colors": [
+      "#84C444",
+      "#6AB73D",
+      "#5DAC3C",
+      "#358D38"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  },
+  "silentcrossroads:whispering_death_scale": {
+    "colors": [
+      "#EEC4B6",
+      "#E7B8AB",
+      "#D59F98",
+      "#BC8288"
+    ],
+    "_why": "Book of Dragons ships no texture for this item: colours from the dragon's palette"
+  }
 }
