@@ -43,6 +43,24 @@
           "trait": "silentcrossroads:fluorescent"
         }
       ]
+    },
+    "silentgear:lining": {
+      "magic_armor": {
+        "operation": "ADD",
+        "value": 1.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:bioluminescent"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:flexible"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

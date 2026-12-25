@@ -22,6 +22,24 @@
   },
   "parent": "silentgear:empty",
   "properties": {
+    "silentgear:binding": {
+      "repair_efficiency": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.1
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:dread"
+        }
+      ]
+    },
     "silentgear:grip": {
       "attack_speed": {
         "operation": "ADD",

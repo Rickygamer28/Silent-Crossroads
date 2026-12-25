@@ -82,7 +82,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/manaweave_cloth",
       "title": "Manaweave Cloth",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Mana Mend I, Flexible I (grip); Chant Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Mana String.",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Mana Mend I, Flexible I (grip, binding); Chant Ward I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Mana String.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_manaweave_cloth"
     },
     {
@@ -103,7 +103,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/spell_cloth",
       "title": "Spellbinding Cloth",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Enchanted Weave II (binding); Chant Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Mana Pearl and Manaweave Cloth.",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Enchanted Weave II (grip, binding); Chant Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Mana Pearl and Manaweave Cloth.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_spell_cloth"
     },
     {

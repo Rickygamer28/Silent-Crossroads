@@ -38,6 +38,17 @@
           "trait": "silentgear:renew"
         }
       ]
+    },
+    "silentgear:fletching": {
+      "projectile_accuracy": 1.2,
+      "projectile_speed": 1.2,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:sapping_shot"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

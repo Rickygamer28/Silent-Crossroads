@@ -42,6 +42,19 @@
           "trait": "silentcrossroads:binding"
         }
       ]
+    },
+    "silentgear:cord": {
+      "draw_speed": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.15
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:flexible"
+        }
+      ]
     }
   },
   "type": "silentgear:simple"

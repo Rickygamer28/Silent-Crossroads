@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/great_naga_scale",
       "title": "Great Naga Scale",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Lich Bane III, Sturdy III, Bastion III (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): made from Naga Scale.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating, Grip.$(br)$(metal)$(l)Traits:$() Lich Bane III, Sturdy III, Bastion III (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): made from Naga Scale.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_great_naga_scale"
     },
     {

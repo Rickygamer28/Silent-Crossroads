@@ -180,6 +180,10 @@ BALANCE = {
 # "casting" category makes their parts cast-only, like Silent Gear's own metals; without it, it does nothing.
 CASTING = {"fiery_ingot", "ironwood_ingot", "knightly_ingot", "steeleaf_ingot", "ignitium", "witherite"}
 
+
+# parts these materials make beyond the old compat data (0.38 part pass): stats here, traits in trait_sets.py
+EXTRA_PARTS = {'dried_kelp': {'binding': {'repair_efficiency': {'operation': 'MULTIPLY_BASE', 'value': 0.05}, 'traits': []}, 'cord': {'draw_speed': {'operation': 'MULTIPLY_BASE', 'value': 0.15}}}, 'racoon_tail': {'grip': {'attack_speed': {'operation': 'ADD', 'value': 0.15}, 'harvest_speed': {'operation': 'MULTIPLY_BASE', 'value': 0.1}, 'repair_efficiency': {'operation': 'MULTIPLY_BASE', 'value': 0.1}, 'traits': []}, 'lining': {'traits': []}}, 'twisting_vines': {'cord': {'draw_speed': {'operation': 'MULTIPLY_BASE', 'value': 0.15}}}, 'weeping_vines': {'cord': {'draw_speed': {'operation': 'MULTIPLY_BASE', 'value': 0.15}}}, 'bison_fur': {'lining': {'traits': []}}}
+
 PART_MAP = {"adornment": "setting"}
 STAT_MAP = {"melee_damage": "attack_damage", "ranged_speed": "draw_speed"}
 OP_MAP = {"add": "ADD", "mul1": "MULTIPLY_BASE", "mul2": "MULTIPLY_TOTAL", "avg": "AVERAGE", "max": "MAX"}
@@ -316,6 +320,9 @@ def convert(mid, mod, ingredient, lang, tags):
                 report.append(f"{mid}: {key} {old} -> {value}")
         if out:
             props["silentgear:" + PART_MAP.get(part, part)] = out
+
+    for part, extra_props in EXTRA_PARTS.get(mid, {}).items():
+        props.setdefault("silentgear:" + part, json.loads(json.dumps(extra_props)))
 
     display_name = d.get("name", {}).get("text") or mid.replace("_", " ").title()
     lang[f"material.{NS}.{mid}"] = display_name[:1].upper() + display_name[1:]

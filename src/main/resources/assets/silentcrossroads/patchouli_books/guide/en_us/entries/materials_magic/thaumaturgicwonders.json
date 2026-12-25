@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/disjunction_cloth",
       "title": "Disjunction Cloth",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible III, Dispel III (grip); Disjunction III (lining).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Thaumic Fabric.",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible III, Dispel III (grip, binding); Disjunction III (lining).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Thaumic Fabric.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_disjunction_cloth"
     }
   ],

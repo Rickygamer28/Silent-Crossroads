@@ -38,7 +38,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/rubber_sheet",
       "title": "Rubber Sheet",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding.$(br)$(metal)$(l)Traits:$() Flexible I, Hazmat Grip I (grip); Bounce I (binding).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible I, Hazmat Grip I (grip); Bounce I (binding).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_rubber_sheet"
     },
     {

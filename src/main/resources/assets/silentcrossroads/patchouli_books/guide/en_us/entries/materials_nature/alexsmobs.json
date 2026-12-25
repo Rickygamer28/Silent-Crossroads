@@ -19,14 +19,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/bison_fur",
       "title": "Bison Fur",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Rustic II, Snow Walker I, Bastion II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Bison Fur Strand.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating, Lining.$(br)$(metal)$(l)Traits:$() Rustic II, Snow Walker I, Bastion II (coating); Frostproof II, Flexible II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Bison Fur Strand.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_bison_fur"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/bison_fur_strand",
       "title": "Bison Fur Strand",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Stampede II (grip); Frostproof II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible II, Stampede II (grip, binding); Frostproof II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_bison_fur_strand"
     },
     {
@@ -117,7 +117,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/kangaroo_hide",
       "title": "Kangaroo Hide",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II (grip); Light II, Bounding II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II (grip, binding); Light II, Bounding II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_kangaroo_hide"
     },
     {
@@ -152,7 +152,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/racoon_tail",
       "title": "Racoon Tail",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Shade II, Lucky II, Plunderer II (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Plunderer II, Lucky II (grip); Shade II (binding).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_racoon_tail"
     },
     {
@@ -187,7 +187,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/shed_snake_skin",
       "title": "Shed Snake Skin",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Light II (binding); Swift Sneak I (lining).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Light II (grip, binding); Swift Sneak I (lining).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_shed_snake_skin"
     },
     {

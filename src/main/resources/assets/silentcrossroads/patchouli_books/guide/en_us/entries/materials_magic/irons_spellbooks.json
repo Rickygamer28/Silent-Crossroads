@@ -47,7 +47,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/dragonskin",
       "title": "Dragonskin",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Lining.$(br)$(metal)$(l)Traits:$() Dragonhide III, Chant Ward III, Bastion IV (coating).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Ender Dragon).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Grip, Lining.$(br)$(metal)$(l)Traits:$() Dragonhide III, Chant Ward III, Bastion IV (coating); Flexible IV (grip).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Ender Dragon).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dragonskin"
     },
     {
@@ -68,7 +68,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/hogskin",
       "title": "Hogskin",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Flexible II (grip); Mana Well II (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Nether.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II (grip, binding); Mana Well II (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Nether.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_hogskin"
     },
     {
@@ -82,7 +82,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/magic_cloth",
       "title": "Magic Cloth",
-      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Lining.$(br)$(metal)$(l)Traits:$() Arcane Focus I, Flexible I (grip); Mana Well I, Eldritch Whisper I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Arcane Essence.",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Arcane Focus I, Flexible I (grip, binding); Mana Well I, Eldritch Whisper I (lining).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Arcane Essence.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_magic_cloth"
     },
     {
@@ -96,7 +96,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/mithril_weave",
       "title": "Mithril Weave",
-      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Swift Casting II, Flexible II (binding); Arcane Focus II (bowstring).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Chainmail and Mithril.",
+      "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Swift Casting II, Flexible II (grip, binding); Arcane Focus II (bowstring).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Chainmail and Mithril.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_mithril_weave"
     },
     {
