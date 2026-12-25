@@ -145,6 +145,8 @@ public final class GalleryShots {
                     if (index >= groups.size()) {
                         shooting = false;
                         SilentCrossroads.LOGGER.info("[gallery] done: {} pictures", done.size());
+                        // the full test pack's materials: where each one's colours came from, in the job log
+                        io.github.rickygamer28.silentcrossroads.client.shading.ShadingReport.log("gallery");
                         mc.stop();
                         step = 99;
                         return;

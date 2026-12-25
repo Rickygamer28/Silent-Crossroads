@@ -71,7 +71,8 @@ jobs:
             sleep 10
           done
           wait $pid || true
-          echo "----- gallery"; grep -E "\[gallery\]" run/logs/latest.log | grep -v "Saved screenshot" | tail -80 || true
+          echo "----- gallery"; grep -E "\[gallery\]" run/logs/latest.log | grep -v "Saved screenshot" | grep -v "gear shading:" | tail -80 || true
+          echo "----- gear shading (client/shading/ShadingReport.java)"; grep -E "\[gallery\] gear shading:" run/logs/latest.log | head -300 || true
           echo "----- warnings about this mod"; grep -E "/WARN|/ERROR" run/logs/latest.log | grep -i "silentcrossroads" | grep -v "refmap" | head -60 || true
           echo "----- crash"; for f in run/crash-reports/*.txt; do [ -f "$f" ] && sed -n '1,/-- System Details/p' "$f" | head -90; done
           echo "----- end of the log"; tail -30 run/logs/latest.log || true

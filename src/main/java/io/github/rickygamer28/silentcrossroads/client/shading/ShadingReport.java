@@ -49,8 +49,8 @@ public final class ShadingReport {
 
     private record Row(String id, String item, String source, String colours, boolean fellBack) {}
 
-    private static int run() {
-        Minecraft mc = Minecraft.getInstance();
+    /** The report's lines: a summary, the materials on the display colour, then the ones read from their item. */
+    public static List<String> lines() {
         GearType sword = GearTypes.SWORD.get();
         PartType main = PartTypes.MAIN.get();
         List<Row> rows = new ArrayList<>();
@@ -94,7 +94,33 @@ public final class ShadingReport {
         lines.add("== Read from the item ==");
         lines.add("material\titem\tfrom\tcolours");
         for (Row r : rows) if (!r.fellBack()) lines.add(r.id() + "\t" + r.item() + "\t" + r.source() + "\t" + r.colours());
+        return lines;
+    }
 
+    /**
+     * For the CI game runs (GuideShots, GalleryShots): the summary, every material on the display colour and a few
+     * hand-tuned ones go to the log, where the job log shows them.
+     */
+    public static void log(String tag) {
+        List<String> lines = lines();
+        boolean read = false;
+        for (String line : lines) {
+            if (line.startsWith("== Read from the item")) read = true;
+            if (!read || line.startsWith("==") || WATCH.stream().anyMatch(line::startsWith)) {
+                if (!line.isEmpty()) SilentCrossroads.LOGGER.info("[{}] gear shading: {}", tag, line);
+            }
+        }
+    }
+
+    /** Materials with hand-made overrides, logged so a CI run shows what they came out as. */
+    private static final List<String> WATCH = List.of("silentcrossroads:dragon_heart\t", "silentcrossroads:hellforged",
+            "silentcrossroads:overcharged_allthemodium\t", "silentcrossroads:true_perfect_buddysteel\t",
+            "silentcrossroads:perfect_buddysteel\t", "silentgear:iron\t", "silentgear:diamond\t");
+
+    private static int run() {
+        Minecraft mc = Minecraft.getInstance();
+        List<String> lines = lines();
+        String summary = lines.get(1);
         Path file = mc.gameDirectory.toPath().resolve(SilentCrossroads.MOD_ID).resolve("shading_report.txt");
         try {
             Files.createDirectories(file.getParent());
@@ -104,11 +130,10 @@ public final class ShadingReport {
             return 0;
         }
         String path = file.toAbsolutePath().toString();
-        say(Component.literal("Gear shading: " + rows.size() + " materials, " + missed
-                + " on the display colour. Report: ").append(Component.literal(file.getFileName().toString())
+        say(Component.literal("Gear shading: " + summary + ". Report: ").append(Component.literal(file.getFileName().toString())
                 .withStyle(s -> s.withUnderlined(true).withColor(ChatFormatting.AQUA)
                         .withClickEvent(new ClickEvent(ClickEvent.Action.OPEN_FILE, path)))));
-        return rows.size();
+        return lines.size();
     }
 
     private static String hex(int[] colours) {
