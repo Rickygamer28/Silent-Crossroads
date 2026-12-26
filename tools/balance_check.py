@@ -35,7 +35,10 @@ from alloy_defs import ALLOYS  # noqa: E402
 
 ROOT = os.path.join(HERE, "..")
 MATS = os.path.join(ROOT, "src/main/resources/data/silentcrossroads/silentgear_materials")
-RELEASE = "815c380"  # the materials as released in 0.36.4, before any balancing
+# the materials as released in 0.36.4, before any balancing. Kept at 0.36.4 on purpose after 0.38.0 shipped: 0.38.1's
+# measured sources lower a few materials below 0.38.0 (their sources turned out more plentiful), which was chosen
+# over keeping them at their 0.38.0 stats (2026-12)
+RELEASE = "815c380"
 HEAD_STATS = balance.FLOOR_STATS
 SKIP = {"rarity", "enchantment_value", "charging_value"}
 

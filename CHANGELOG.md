@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.38.1
+
+Ore rarity, mob drop chances and boss drop amounts are now measured from the mods' own files instead of hand labels,
+so each material's difficulty, and its stats, follow how plentiful its source really is. Some materials get stronger
+and a few get weaker.
+
+### Balance
+
+- **Measured sources:** an Overworld ore's score comes from how much of it a chunk holds, against vanilla iron and
+  diamond (at most 0.75 from its old common, uncommon or rare label). A mob drop scores higher the rarer it drops
+  (a one-in-five drop scores half a point more than one that drops every kill) and when its mob lives in only a few
+  biomes. A boss drop that gives a lot per kill scores a little lower, and one that gives little a little higher.
+  Materials whose mods aren't covered yet keep their old scores.
+- **Harder to get, so stronger:** Cthonic Gold, Chrome (and Nichrome, Arc Chrome and Gearwright Alloy, made from it),
+  Topaz Shard, Arcane Crystal, Black Quartz, Sapphire, Zeiton, Ignitium, Piglich Heart, Void Worm and more.
+- **Easier to get than their labels said, so weaker:** Uraninite (about as common as iron), Iridium, Shimmerstone,
+  Ancient Metal and Black Steel (Cataclysm's mobs drop several a kill), Monarch Scale (60 a kill), and the tips of
+  Crab Claw, Thrasher Tooth, Hercules Horn, Utheric Shard and Void Jaw.
+
+<!-- BALANCE START: tools/balance_changelog.py --changelog rewrites this part; run it again just before a release -->
+
+### Balance changes since 0.38.0
+
+**Buffed (46):** Antzilla Pincer, Arc Chrome, Arcane Crystal, Basic Photovoltaic Cell, Basilisk Fang, Black Quartz, Blue Geode, Brilliance, Chaos Fragment, Chrome, Cinderforged Steel, Crepusculum Shard, Cthonic Gold, Cursium, Cuttlebone, Doomforged Matter, Emperor Scorpion Stinger, Essence of the Storm, Exanimate Essence, Flux Dust, Froststalker Horn, Gaia Spirit, Gearwright Alloy, Glowstone Hook, Godforged Pearl, Hellforged Steel, Ianthium, Icy Fang, Ignitium, Karkinos Claw, Kraken Tooth, Mantis Claw, Nichrome, Piglich Heart, Poison Sac, Quartz Hook, Randomium, Sapphire, Shadowquartz Copper, Straddlite, Tattered Cloth, Topaz Shard, Void Worm, Void Worm Eye, Zeiton, Zeiton Steel
+
+**Nerfed (12):** Ancient Metal, Black Steel, Crab Claw, Hercules Horn, Iridium, Monarch Scale, Nightmare Scale, Shimmerstone, Thrasher Tooth, Uraninite, Utheric Shard, Void Jaw
+
+**Some stats up, some down (3):** Soulgilt, Umbral Arcanite, Voidcursed Metal
+
+<!-- BALANCE END -->
+
 ## 0.38.0
 
 The first release since 0.36.4 (0.37 was never released, so everything from it is here too), and the biggest update so
@@ -102,11 +133,6 @@ the next time you log in.
 - Datapacks can add Gear Forge alloys (`silentcrossroads:gear_forge_alloy` recipes).
 
 ### Balance
-- **Measured sources:** ore rarity, mob drop chances and boss drop amounts are read from the mods' own files instead
-  of hand labels. An Overworld ore's score comes from how much of it a chunk holds, against vanilla iron and diamond
-  (at most 0.75 from its old label); a mob drop scores higher the rarer it drops and when its mob lives in only a few
-  biomes; a boss drop that gives a lot per kill scores a little lower, and one that gives little a little higher.
-  96 materials move (Chrome and Cthonic Gold up, Iridium and Uraninite down, Wraith Heart and Zombie Heart up).
 
 - **Every material is as strong as it is hard to get.** Each one has a difficulty from 1 to 5 based on where it comes
   from (ore rarity, mob, chest, boss, recipe steps), which dimension it's in, how dangerous getting it is and how long it
@@ -223,7 +249,6 @@ the next time you log in.
 | Undead Bane | Silver Bane, Undead Ward |
 | Venomous | Naga Venom |
 
-<!-- BALANCE START: tools/balance_changelog.py --changelog rewrites this part; run it again just before a release -->
 
 ### Balance changes since 0.36.4
 
@@ -233,4 +258,3 @@ the next time you log in.
 
 **Some stats up, some down (15):** Allthemodium, Arcanus Dark Matter, Awakened Supremium, Dark Matter, End Gobber, Ghost Ingot, Imperium, Nether Gobber, Perfect Buddysteel, Purple Geode, Red Geode, Supremium, Tertium, Vibranium, Vibranium-Allthemodium Alloy
 
-<!-- BALANCE END -->

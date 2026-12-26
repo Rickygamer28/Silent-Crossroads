@@ -533,6 +533,8 @@ def entries():
             "$(li)The Foundry and the Gear Forge (with Productive Metalworks)"
             "$(li)Add-on Gear and the Drill")),
         "basics/whats_new": ("What's New", "minecraft:writable_book", None, text(
+            "$(l)0.38.1:$() ore rarity, mob drop chances and boss drop amounts are measured from the mods' own files, "
+            "so each material's difficulty follows how plentiful its source really is.$(br2)"
             "$(l)0.38$(), the first release since 0.36.4.$(br2)$(l)Gear shading:$() every part of Silent Gear gear is "
             "shaded in the colours of what it's made of, with vanilla-style shapes, on held, worn and flying gear. See "
             f"$(l:{NS}:basics/gear_shading)Gear Shading$(/l).",
