@@ -6,15 +6,15 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Coatings, traits S to S.$(br)$(li)$(l)Sacred Spirit:$() Sacred Spirit II$(li)$(l)Scaled:$() Lizzy Scale II, Drake Backplate II, Insect Chitin II, Nightmare Scale III, Primordial Scute III and 1 more$(li)$(l)Sculk Bane:$() Resonarium II$(li)$(l)Sculk Silence:$() Heart of the Deep III"
+      "text": "Coatings, traits S to S.$(br)$(li)$(l)Sacred Spirit:$() Sacred Spirit II$(li)$(l)Scaled:$() Lizzy Scale II, Insect Chitin II, Drake Backplate II, Nightmare Scale II, Primordial Scute III and 1 more$(li)$(l)Sculk Bane:$() Resonarium II$(li)$(l)Sculk Silence:$() Heart of the Deep III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Searing:$() Magma Cream II$(li)$(l)Second Wind:$() Heart of Diamond, Duratium, Collapsar Steel, Cursium, Dragon Heart and 6 more$(li)$(l)Serpent Skin:$() Sea Serpent Scale II$(li)$(l)Serrated:$() Komodo Spit II$(li)$(l)Shade:$() Night Fury Scales II"
+      "text": "$(li)$(l)Searing:$() Magma Cream II$(li)$(l)Second Wind:$() Heart of Diamond, Duratium, Collapsar Steel, Dragon Heart, Gaia Spirit Ingot and 6 more$(li)$(l)Serpent Skin:$() Sea Serpent Scale II$(li)$(l)Serrated:$() Komodo Spit II$(li)$(l)Shade:$() Night Fury Scales II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Shell Retreat:$() Big Snail Shell II, Crab Shell II, Snail Shell II$(li)$(l)Shell Up:$() Big Snail Shell II, Snail Shell II, Amethyst Crab Shell II, Spiked Turtle Shell II, Comically Large Nautilus Shell II and 1 more"
+      "text": "$(li)$(l)Shell Retreat:$() Big Snail Shell II, Snail Shell II, Crab Shell II$(li)$(l)Shell Up:$() Amethyst Crab Shell II, Big Snail Shell II, Snail Shell II, Spiked Turtle Shell II, Comically Large Nautilus Shell II and 1 more"
     },
     {
       "type": "patchouli:text",
@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Spiked:$() Spiny Shell II, Spiked Turtle Shell II, Deadly Nadder Scales II$(li)$(l)Stampede:$() Bison Fur II$(li)$(l)Starborn:$() Etherium III$(li)$(l)Starborn Drift:$() Starborn Vibranium II$(li)$(l)Starlit:$() Eclipsed Starmetal II, Starborn Vibranium II"
+      "text": "$(li)$(l)Spiked:$() Deadly Nadder Scales II, Spiked Turtle Shell II, Spiny Shell II$(li)$(l)Stampede:$() Bison Fur II$(li)$(l)Starborn:$() Etherium III$(li)$(l)Starborn Drift:$() Starborn Vibranium II$(li)$(l)Starlit:$() Eclipsed Starmetal II, Starborn Vibranium II"
     },
     {
       "type": "patchouli:text",
@@ -38,11 +38,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Storm Plate:$() Lightning Dragonsteel$(li)$(l)Stormbloom:$() Stormbloom Dragonsteel II$(li)$(l)Stormcaller:$() Essence of the Storm III, Lightning Dragon Heart III, Lightning Dragonsteel II, Stormcharged Steel II, Stormbloom Dragonsteel II"
+      "text": "$(li)$(l)Storm Plate:$() Lightning Dragonsteel$(li)$(l)Stormbloom:$() Stormbloom Dragonsteel II$(li)$(l)Stormcaller:$() Lightning Dragon Heart III, Lightning Dragonsteel II, Essence of the Storm III, Stormcharged Steel II, Stormbloom Dragonsteel II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Sturdy:$() Resin Brick, Mysterious Scrap Metal, Terra Vis Crystal, Sentient Plate, Crab Shell II and 20 more$(li)$(l)Sunfire:$() Sunforged Pyrium II$(li)$(l)Supreme Harvest:$() Supreme Allthemodium II$(li)$(l)Swift Swim:$() Aqua Vis Crystal, Sea Serpent Scale II, Aqueous Spirit III"
+      "text": "$(li)$(l)Sturdy:$() Resin Brick, Mysterious Scrap Metal, Terra Vis Crystal, Sentient Plate, Reinforced Alloy II and 20 more$(li)$(l)Sunfire:$() Sunforged Pyrium II$(li)$(l)Supreme Harvest:$() Supreme Allthemodium II$(li)$(l)Swift Swim:$() Aqua Vis Crystal, Sea Serpent Scale II, Aqueous Spirit III"
     },
     {
       "type": "patchouli:text",

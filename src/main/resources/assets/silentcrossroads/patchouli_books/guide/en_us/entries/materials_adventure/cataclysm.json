@@ -12,26 +12,26 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/amethyst_crab_shell",
       "title": "Amethyst Crab Shell",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Refractive I, Bastion II, Aquatic II (coating).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Refractive I, Bastion II, Aquatic II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_amethyst_crab_shell"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ancient_metal",
       "title": "Ancient Metal",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1806 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard II, Bastion II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1691 durability.$(br)$(metal)$(l)Traits:$() Ancient II, Hard II, Bastion II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_c_ingots_ancient_metal"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/black_steel",
       "title": "Black Steel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1883 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1764 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Knockback II (head).",
       "flag": "silentcrossroads_tag_c_ingots_black_steel"
     },
     {
       "type": "patchouli:text",
-      "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_c_ingots_black_steel"
     },
     {
@@ -59,7 +59,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/cursium",
       "title": "Cursium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 7959 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (Maledictus).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 8934 durability.$(br)$(metal)$(l)Traits:$() Soulbound I, Withering III, Cursed I (head).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): a boss drop (Maledictus).",
       "flag": "silentcrossroads_tag_c_ingots_cursium"
     },
     {
@@ -90,21 +90,21 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/essence_of_the_storm",
       "title": "Essence of the Storm",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Stormcaller III, Insulated III, Light IV (coating).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (scylla).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Stormcaller III, Insulated III, Light IV (coating).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): a boss drop (scylla).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_essence_of_the_storm"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/ignitium",
       "title": "Ignitium",
-      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant III, Flame Ward I (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (ignis).",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fiery II, Heat-Resistant IV, Flame Ward I (coating).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (ignis).",
       "flag": "silentcrossroads_tag_c_ingots_ignitium"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/koboleton_bone",
       "title": "Koboleton Bone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Holy I, Grave Bane II (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Flexible II, Holy I, Grave Bane II (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_koboleton_bone"
     },
     {
@@ -118,7 +118,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/lava_power_cell",
       "title": "Lava Power Cell",
-      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Overclocked III, Fiery Forge III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (netherite_monstrosity).",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Overclocked III, Fiery Forge III (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): a boss drop (netherite_monstrosity).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_lava_power_cell"
     },
     {
@@ -132,7 +132,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/monsterous_horn",
       "title": "Monstrous Horn",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Hard III, Knockback III, Bastion III (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (netherite_monstrosity).",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Hard IV, Knockback IV, Bastion IV (coating).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (netherite_monstrosity).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_monsterous_horn"
     },
     {
@@ -146,7 +146,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/void_jaw",
       "title": "Void Jaw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Void Edge III, Jagged III (tip).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): dropped by mobs in the End.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Void Edge III, Jagged III (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the End.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_void_jaw"
     },
     {

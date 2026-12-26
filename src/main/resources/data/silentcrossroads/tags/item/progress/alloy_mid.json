@@ -46,6 +46,10 @@
       "required": false
     },
     {
+      "id": "silentcrossroads:soulgilt_ingot",
+      "required": false
+    },
+    {
       "id": "silentcrossroads:celestial_concord_ingot",
       "required": false
     },

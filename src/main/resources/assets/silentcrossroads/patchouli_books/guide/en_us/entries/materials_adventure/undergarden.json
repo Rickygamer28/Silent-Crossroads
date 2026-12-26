@@ -55,7 +55,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/goo",
       "title": "Goo",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Binding III (binding); Bounce I, Slime Bounce III (lining).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Undergarden (somewhere dangerous).",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Binding II (binding); Bounce I, Slime Bounce II (lining).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Undergarden (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_goo"
     },
     {
@@ -93,7 +93,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/utheric_shard",
       "title": "Utheric Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Utheric III, Sharp III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Undergarden (somewhere dangerous).",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Utheric II, Sharp II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Undergarden (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_utheric_shard"
     },
     {

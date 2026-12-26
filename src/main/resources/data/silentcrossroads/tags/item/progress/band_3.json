@@ -118,10 +118,6 @@
       "required": false
     },
     {
-      "id": "#c:ingots/ignitium",
-      "required": false
-    },
-    {
       "id": "#c:ingots/inanite",
       "required": false
     },
@@ -266,10 +262,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/cinder_essence",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/cinder_heart",
       "required": false
     },
@@ -294,10 +286,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/divine_soulshard",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/dragon_horn",
       "required": false
     },
@@ -319,10 +307,6 @@
     },
     {
       "id": "#silentcrossroads:materials/elderscale",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/emperor_scorpion_stinger",
       "required": false
     },
     {
@@ -366,10 +350,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/goo",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/gore_clotted_fang",
       "required": false
     },
@@ -402,15 +382,15 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/imbued_bones",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/imperium",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/karkinos_claw",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/kraken_tooth",
       "required": false
     },
     {
@@ -434,6 +414,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/mantis_claw",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/maze_slime",
       "required": false
     },
@@ -450,10 +434,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/monsterous_horn",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/naga_scale",
       "required": false
     },
@@ -463,10 +443,6 @@
     },
     {
       "id": "#silentcrossroads:materials/nether_star_hook",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/nightmare_scale",
       "required": false
     },
     {
@@ -483,10 +459,6 @@
     },
     {
       "id": "#silentcrossroads:materials/phylactery_shard",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/piglich_heart",
       "required": false
     },
     {
@@ -538,6 +510,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/straddlite",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/supremium",
       "required": false
     },
@@ -562,10 +538,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/utheric_shard",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/void_core",
       "required": false
     },
@@ -574,15 +546,7 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/void_worm",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/void_worm_beak",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/void_worm_eye",
       "required": false
     },
     {
@@ -607,6 +571,10 @@
     },
     {
       "id": "#silentcrossroads:materials/withering_soul",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/wraith_heart",
       "required": false
     },
     {

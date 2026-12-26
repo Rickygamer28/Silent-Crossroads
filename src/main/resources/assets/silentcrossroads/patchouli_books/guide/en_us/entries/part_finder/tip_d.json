@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Tips, traits D to H.$(br)$(li)$(l)Dark Edge:$() Shadowquartz Copper$(li)$(l)Death Roll:$() Thrasher Tooth II, Mermaid's Gem III$(li)$(l)Deep Freeze:$() Icy Fang II, Glacite, Frostcircuit Steel II, Krampus Horn III, Ice Shard III and 1 more"
+      "text": "Tips, traits D to H.$(br)$(li)$(l)Dark Edge:$() Shadowquartz Copper$(li)$(l)Death Roll:$() Thrasher Tooth II, Mermaid's Gem III$(li)$(l)Deep Freeze:$() Icy Fang II, Glacite, Frostcircuit Steel II, Ice Shard III, Krampus Horn III and 1 more"
     },
     {
       "type": "patchouli:text",
@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Dragonfire:$() Dragon Talon III, Nitroflame Dragonsteel III$(li)$(l)Dread:$() Dread Shard II, Cyclops Eye III$(li)$(l)Earthen Resonance:$() Soulgilt$(li)$(l)Echolocation:$() Whale Tooth II$(li)$(l)Elokosa Hunt:$() Elokosa Paw II"
+      "text": "$(li)$(l)Dragonfire:$() Dragon Talon III, Nitroflame Dragonsteel III$(li)$(l)Dread:$() Dread Shard II, Cyclops Eye III$(li)$(l)Earthen Resonance:$() Soulgilt II$(li)$(l)Echolocation:$() Whale Tooth II$(li)$(l)Elokosa Hunt:$() Elokosa Paw II"
     },
     {
       "type": "patchouli:text",
@@ -26,7 +26,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Feeding Frenzy:$() Crab Claw II, Shark Tooth II, Karkinos Claw III$(li)$(l)Fiery:$() Demon Metal, Red Geode, Restonia Crystal, Blazegold, Blazing Quartz and 21 more$(li)$(l)Fireproof:$() Ingot of the Depths, Nethersteel$(li)$(l)Fission Core:$() Yellorium, Blutonium"
+      "text": "$(li)$(l)Feeding Frenzy:$() Crab Claw, Shark Tooth II, Karkinos Claw III$(li)$(l)Fiery:$() Demon Metal, Red Geode, Restonia Crystal, Blazegold, Blazing Quartz and 21 more$(li)$(l)Fireproof:$() Ingot of the Depths, Nethersteel$(li)$(l)Fission Core:$() Yellorium, Blutonium"
     },
     {
       "type": "patchouli:text",
@@ -42,11 +42,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Grievous Wounds:$() Glass Shard, Dark Spike, Nightmare Claw II, Mantis Claw II, Emperor Scorpion Stinger III and 1 more$(li)$(l)Gronckle Forged:$() Gronckle Iron II$(li)$(l)Hard:$() Chrome, Gearwright Alloy, Arcanus Dark Matter, Dark Steel, Iridium and 52 more$(li)$(l)Heartwood:$() Creaking Heart II"
+      "text": "$(li)$(l)Grievous Wounds:$() Glass Shard, Dark Spike, Nightmare Claw II, Mantis Claw III, Hydra Fang III and 1 more$(li)$(l)Gronckle Forged:$() Gronckle Iron II$(li)$(l)Hard:$() Iridium, Arcanus Dark Matter, Dark Steel, Stratine, Chrome and 52 more$(li)$(l)Heartwood:$() Creaking Heart II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Heat-Resistant:$() Dawnstone, Demon Metal, Nichrome, Red Geode, Blazegold and 19 more$(li)$(l)Heavy:$() Heavy Hook II$(li)$(l)Heavy Blow:$() Troll Tusk II, Hercules Horn II, Brute Tusk III, Minotaur Horn III, Antzilla Pincer III$(li)$(l)Hive Friend:$() Bee Stinger"
+      "text": "$(li)$(l)Heat-Resistant:$() Dawnstone, Demon Metal, Red Geode, Blazegold, Benitoite and 19 more$(li)$(l)Heavy:$() Heavy Hook II$(li)$(l)Heavy Blow:$() Hercules Horn II, Troll Tusk II, Brute Tusk III, Minotaur Horn III, Antzilla Pincer III$(li)$(l)Hive Friend:$() Bee Stinger"
     },
     {
       "type": "patchouli:text",

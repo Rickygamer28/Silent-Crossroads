@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Accelerate:$() Infused Alloy, Reinforced Alloy II, Atomic Alloy II, Skrill Scales II, Quantum Alloy II and 19 more$(li)$(l)Adamant:$() Adamant, Atomic Alloy II, Bedrockium, Abyssal Bedrockium II, Duratium II and 5 more$(li)$(l)Adamant Will:$() Adaminite II$(li)$(l)Aer:$() Aer Vis Crystal"
+      "text": "$(li)$(l)Accelerate:$() Infused Alloy, Reinforced Alloy II, Skrill Scales II, Atomic Alloy II, Quantum Alloy II and 19 more$(li)$(l)Adamant:$() Adamant, Atomic Alloy II, Bedrockium, Abyssal Bedrockium II, Duratium II and 5 more$(li)$(l)Adamant Will:$() Adaminite II$(li)$(l)Aer:$() Aer Vis Crystal"
     },
     {
       "type": "patchouli:text",
@@ -18,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Aquatic:$() Crab Shell II, Shiny Scale II, Amethyst Crab Shell II, Crystallized Coral II, Sea Serpent Scale II and 3 more$(li)$(l)Aqueous Spirit:$() Aqueous Spirit III$(li)$(l)Arcane Spirit:$() Arcane Spirit II"
+      "text": "$(li)$(l)Aquatic:$() Amethyst Crab Shell II, Shiny Scale II, Crystallized Coral II, Crab Shell II, Sea Serpent Scale II and 3 more$(li)$(l)Aqueous Spirit:$() Aqueous Spirit III$(li)$(l)Arcane Spirit:$() Arcane Spirit II"
     },
     {
       "type": "patchouli:text",
@@ -26,11 +26,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Aureal Drain:$() Arcanus Dark Matter, Umbral Mithminite III$(li)$(l)Awakened Matter:$() Awakened Red Matter II$(li)$(l)Bastion:$() Ordo Vis Crystal, Big Snail Shell II, Bison Fur II, Inflictor Gem II, Amethyst Crab Shell II and 36 more$(li)$(l)Bloodletting:$() Blood Sac II"
+      "text": "$(li)$(l)Aureal Drain:$() Arcanus Dark Matter, Umbral Mithminite III$(li)$(l)Awakened Matter:$() Awakened Red Matter II$(li)$(l)Bastion:$() Ordo Vis Crystal, Amethyst Crab Shell II, Big Snail Shell II, Bison Fur II, Inflictor Gem II and 36 more$(li)$(l)Bloodletting:$() Blood Sac II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Bounce:$() Magma Cream, Ridiculite$(li)$(l)Bountiful:$() Bountiful Insanite II$(li)$(l)Brilliant:$() Shiny Scale, Deadly Nadder Scales, Dragonstone, Imperial Perfection, Allthemodium and 2 more$(li)$(l)Burrower:$() Deathworm Chitin II, Whispering Death Scales II"
+      "text": "$(li)$(l)Bounce:$() Magma Cream, Ridiculite$(li)$(l)Bountiful:$() Bountiful Insanite II$(li)$(l)Brilliant:$() Shiny Scale, Deadly Nadder Scales, Dragonstone, Imperial Perfection, Monarch Scale and 2 more$(li)$(l)Burrower:$() Deathworm Chitin II, Whispering Death Scales II"
     },
     {
       "type": "patchouli:text",
@@ -38,7 +38,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Chaotic Matter:$() Chaotic Violet Matter II$(li)$(l)Chaotic Overload:$() Chaos Heart II, Chaosforged Allthemodium II, Chaotic Violet Matter II$(li)$(l)Charmed:$() Hobgobbler Scales II"
+      "text": "$(li)$(l)Chaotic Matter:$() Chaotic Violet Matter II$(li)$(l)Chaotic Overload:$() Chaos Heart II, Chaosforged Allthemodium II, Chaotic Violet Matter II$(li)$(l)Charmed:$() Hobgobbler Scales"
     },
     {
       "type": "patchouli:text",
@@ -46,7 +46,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Crushing:$() Whispering Death Scales II, Bedrockium, Dwarf Star Alloy II, Allthemodium II, Overcharged Allthemodium III and 12 more$(li)$(l)Cryomancy:$() Permafrost Shard II$(li)$(l)Cursed:$() Vitium Vis Crystal, Corrupted Tear, Nightmare Scale"
+      "text": "$(li)$(l)Crushing:$() Whispering Death Scales II, Bedrockium, Dwarf Star Alloy II, Allthemodium II, Overcharged Allthemodium III and 12 more$(li)$(l)Cryomancy:$() Permafrost Shard II$(li)$(l)Cursed:$() Vitium Vis Crystal, Nightmare Scale, Corrupted Tear"
     }
   ]
 }

@@ -45,14 +45,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/raw_brilliance",
       "title": "Brilliance",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 702 durability.$(br)$(metal)$(l)Traits:$() Lucky I, Brilliant I, Experience Mend I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 950 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Brilliant I, Experience Mend II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_raw_brilliance"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/cthonic_gold",
       "title": "Cthonic Gold",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1582 durability.$(br)$(metal)$(l)Traits:$() Gold Digger II, Malleable II, Ancient II (head); Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): rare ore in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1645 durability.$(br)$(metal)$(l)Traits:$() Gold Digger II, Malleable II, Ancient II (head); Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): rare ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_cthonic_gold"
     },
     {

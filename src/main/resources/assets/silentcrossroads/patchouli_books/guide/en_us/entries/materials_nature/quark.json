@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/crab_shell",
       "title": "Crab Shell",
-      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic II, Sturdy II, Shell Retreat II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic II, Sturdy II, Shell Retreat II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_crab_shell"
     },
     {

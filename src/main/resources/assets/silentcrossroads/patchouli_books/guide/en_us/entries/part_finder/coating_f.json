@@ -6,15 +6,15 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Coatings, traits F to J.$(br)$(li)$(l)Fiery:$() Lumisene, Terrible Terror Scales II, Deadly Nadder Scales II, Monstrous Nightmare Scales II, Night Fury Scales II and 9 more"
+      "text": "Coatings, traits F to J.$(br)$(li)$(l)Fiery:$() Lumisene, Terrible Terror Scales, Deadly Nadder Scales II, Monstrous Nightmare Scales II, Night Fury Scales II and 9 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Fiery Forge:$() Monstrous Nightmare Scales II, Nether Gobber, Wyrmheart Gobber, Wyrmflame Draconium II, Fire Dragon Heart III$(li)$(l)Fire Dragon Scales:$() Fire Dragon Scales III$(li)$(l)Fireproof:$() Ingot of the Depths, Monstrous Nightmare Scales, Fireproof Scalemail, Nethersteel, Belzium and 2 more"
+      "text": "$(li)$(l)Fiery Forge:$() Monstrous Nightmare Scales II, Nether Gobber, Wyrmheart Gobber, Wyrmflame Draconium II, Fire Dragon Heart III$(li)$(l)Fire Dragon Scales:$() Fire Dragon Scales III$(li)$(l)Fireproof:$() Monstrous Nightmare Scales, Fireproof Scalemail, Ingot of the Depths, Nethersteel, Belzium and 2 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Fission Core:$() Ludicrite II, Ridiculite II, Inanite II, Insanite III$(li)$(l)Flame Ward:$() Ignis Vis Crystal, Fireproof Scalemail, Infernal Spirit, Pyrium, Allthemodium and 11 more$(li)$(l)Flexible:$() Gobber, Hobgobbler Scales II, Lizzy Scale II, Nether Gobber"
+      "text": "$(li)$(l)Fission Core:$() Ludicrite II, Ridiculite II, Inanite II, Insanite III$(li)$(l)Flame Ward:$() Ignis Vis Crystal, Fireproof Scalemail, Infernal Spirit, Pyrium, Allthemodium and 11 more$(li)$(l)Flexible:$() Hobgobbler Scales, Gobber, Lizzy Scale II, Nether Gobber"
     },
     {
       "type": "patchouli:text",
@@ -34,7 +34,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Hardy:$() Infused Alloy$(li)$(l)Heartwood:$() Resin Brick$(li)$(l)Heat Sink:$() Belzium III$(li)$(l)Heat-Resistant:$() Deathworm Chitin II, Gronckle Scales II, Magma Cream II, Nether Gobber, Straddlite II and 11 more$(li)$(l)Heavy:$() Witherite"
+      "text": "$(li)$(l)Hardy:$() Infused Alloy$(li)$(l)Heartwood:$() Resin Brick$(li)$(l)Heat Sink:$() Belzium III$(li)$(l)Heat-Resistant:$() Deathworm Chitin II, Gronckle Scales II, Fireproof Scalemail II, Magma Cream II, Nether Gobber and 11 more$(li)$(l)Heavy:$() Witherite"
     },
     {
       "type": "patchouli:text",
@@ -50,7 +50,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Insulated:$() Superconductor III, Essence of the Storm III, Lightning Dragon Heart III, Stormcharged Steel III$(li)$(l)Jagged:$() Deadly Nadder Scales II, Carminite IV, Charged Void Metal III, Stormcharged Steel III, Chaos Heart III"
+      "text": "$(li)$(l)Insulated:$() Superconductor III, Lightning Dragon Heart III, Essence of the Storm III, Stormcharged Steel III$(li)$(l)Jagged:$() Deadly Nadder Scales II, Carminite IV, Charged Void Metal III, Stormcharged Steel III, Chaos Heart III"
     }
   ]
 }

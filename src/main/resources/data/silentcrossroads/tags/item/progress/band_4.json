@@ -66,6 +66,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/ignitium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/insanite",
       "required": false
     },
@@ -170,6 +174,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/divine_soulshard",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/dragon_heart",
       "required": false
     },
@@ -179,6 +187,10 @@
     },
     {
       "id": "#silentcrossroads:materials/dream_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/emperor_scorpion_stinger",
       "required": false
     },
     {
@@ -246,6 +258,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/kraken_tooth",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/lightning_dragon_heart",
       "required": false
     },
@@ -254,7 +270,15 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/monsterous_horn",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/overcharged_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/piglich_heart",
       "required": false
     },
     {
@@ -263,6 +287,14 @@
     },
     {
       "id": "#silentcrossroads:materials/soulwoven_silk",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/void_worm",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/void_worm_eye",
       "required": false
     }
   ]

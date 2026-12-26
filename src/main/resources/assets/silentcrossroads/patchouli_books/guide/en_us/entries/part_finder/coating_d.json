@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Coatings, traits D to E.$(br)$(li)$(l)Dark Flux:$() Draconic Matter II$(li)$(l)Deep Freeze:$() Permafrost Shard II$(li)$(l)Dense:$() Reinforced Alloy II, Drake Backplate II, Ingot of the Depths, Monarch Scale III, Neutronium III and 2 more$(li)$(l)Disjunction:$() Hydra Heart III"
+      "text": "Coatings, traits D to E.$(br)$(li)$(l)Dark Flux:$() Draconic Matter II$(li)$(l)Deep Freeze:$() Permafrost Shard II$(li)$(l)Dense:$() Reinforced Alloy II, Ingot of the Depths, Drake Backplate II, Monarch Scale III, Neutronium III and 2 more$(li)$(l)Disjunction:$() Hydra Heart III"
     },
     {
       "type": "patchouli:text",
@@ -22,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Dread:$() Dark Metal Armor Plate II, Nightmare Scale III, Revenant Plate III$(li)$(l)Earthen Spirit:$() Earthen Spirit II$(li)$(l)Echo Sense:$() Resonarium II, Warden Carapace III$(li)$(l)Eclipse:$() Eclipse Alloy II, Eclipsed Starmetal II, Umbral Eclipse II$(li)$(l)Eclipse Star:$() Eclipsed Starmetal II"
+      "text": "$(li)$(l)Dread:$() Dark Metal Armor Plate II, Nightmare Scale II, Revenant Plate III$(li)$(l)Earthen Spirit:$() Earthen Spirit II$(li)$(l)Echo Sense:$() Resonarium II, Warden Carapace III$(li)$(l)Eclipse:$() Eclipse Alloy II, Eclipsed Starmetal II, Umbral Eclipse II$(li)$(l)Eclipse Star:$() Eclipsed Starmetal II"
     },
     {
       "type": "patchouli:text",
@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)End Ward:$() End Steel, End Gobber, Void Worm II, Endbound Alloy II, Starborn Vibranium II$(li)$(l)Endbound:$() Endbound Alloy II$(li)$(l)Ender Wings:$() End Gobber$(li)$(l)Energised:$() Quantum Alloy II$(li)$(l)Energite Cell:$() Adamant"
+      "text": "$(li)$(l)End Ward:$() End Steel, End Gobber, Void Worm III, Endbound Alloy II, Starborn Vibranium II$(li)$(l)Endbound:$() Endbound Alloy II$(li)$(l)Ender Wings:$() End Gobber$(li)$(l)Energised:$() Quantum Alloy II$(li)$(l)Energite Cell:$() Adamant"
     },
     {
       "type": "patchouli:text",

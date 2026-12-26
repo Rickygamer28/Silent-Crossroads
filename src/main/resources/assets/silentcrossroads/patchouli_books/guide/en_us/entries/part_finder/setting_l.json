@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Settings, traits L to W.$(br)$(li)$(l)Lucid:$() Dark Gem, Dark Power Gem, Fluorite, Umbral Arcanite, Soul Bead II and 4 more$(li)$(l)Lucky:$() Amber, Sky Crystal, Allurite, Arcane Crystal, Brilliance and 41 more$(li)$(l)Lumiere Glow:$() Lumiere"
+      "text": "Settings, traits L to W.$(br)$(li)$(l)Lucid:$() Dark Gem, Dark Power Gem, Fluorite, Umbral Arcanite, Soul Bead II and 4 more$(li)$(l)Lucky:$() Amber, Sky Crystal, Allurite, Certus Quartz, Citrine Shard and 41 more$(li)$(l)Lumiere Glow:$() Lumiere"
     },
     {
       "type": "patchouli:text",
@@ -14,19 +14,19 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Matter Mastery:$() Chaotic Violet Matter III$(li)$(l)Mermaid's Grace:$() Mermaid's Gem III$(li)$(l)Mighty:$() Fire Essence, Hardened Blood Shard, Red Geode, Restonia Crystal, Uraninite and 38 more"
+      "text": "$(li)$(l)Matter Mastery:$() Chaotic Violet Matter III$(li)$(l)Mermaid's Grace:$() Mermaid's Gem III$(li)$(l)Mighty:$() Uraninite, Fire Essence, Hardened Blood Shard, Red Geode, Restonia Crystal and 38 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Moonwalker:$() Bottled Cloud, Selenite, Aer Vis Crystal, Air Essence II, Ethereal Spirit II and 7 more$(li)$(l)Ordo:$() Ordo Vis Crystal$(li)$(l)Overclocked:$() Lava Power Cell III, Overcharged Crystal III$(li)$(l)Overflow:$() Arcane Sands III$(li)$(l)Overreach:$() Teleportation Core II"
+      "text": "$(li)$(l)Moonwalker:$() Bottled Cloud, Selenite, Aer Vis Crystal, Ethereal Spirit, Air Essence II and 7 more$(li)$(l)Ordo:$() Ordo Vis Crystal$(li)$(l)Overclocked:$() Lava Power Cell III, Overcharged Crystal III$(li)$(l)Overflow:$() Arcane Sands III$(li)$(l)Overreach:$() Teleportation Core II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Perditio:$() Perditio Vis Crystal$(li)$(l)Pyromancy:$() Cinder Essence III$(li)$(l)Quicksilver:$() Cinnabar, Hearthfire Cinnabar$(li)$(l)Ravager:$() Red Geode, Crimson Wyrmstone$(li)$(l)Reach:$() Manipulation Essence, Quicksilver, Storm Stone II, Myalite Crystal, Ender Crystal and 3 more"
+      "text": "$(li)$(l)Perditio:$() Perditio Vis Crystal$(li)$(l)Pyromancy:$() Cinder Essence II$(li)$(l)Quicksilver:$() Cinnabar, Hearthfire Cinnabar$(li)$(l)Ravager:$() Red Geode, Crimson Wyrmstone$(li)$(l)Reach:$() Manipulation Essence, Quicksilver, Storm Stone II, Myalite Crystal, Ender Crystal and 3 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Rooted:$() Earth Essence$(li)$(l)Sacred Spirit:$() Sacred Spirit II$(li)$(l)Sculk Silence:$() Soul Bead II$(li)$(l)Searing:$() Ember Crystal, Ignis Gem III$(li)$(l)Shade:$() Black Quartz, Dark Gem, Dark Power Gem, Void Crystal, Shadowquartz Copper and 15 more"
+      "text": "$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Rooted:$() Earth Essence$(li)$(l)Sacred Spirit:$() Sacred Spirit II$(li)$(l)Sculk Silence:$() Soul Bead II$(li)$(l)Searing:$() Ember Crystal, Ignis Gem III$(li)$(l)Shade:$() Dark Gem, Black Quartz, Dark Power Gem, Void Crystal, Ethereal Spirit and 15 more"
     },
     {
       "type": "patchouli:text",
@@ -42,7 +42,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Steadfast:$() Cockatrice Eye, Exanimate Essence, Utherium, Void Core, Inspired Void Core and 2 more$(li)$(l)Stormcasting:$() Energized Core II$(li)$(l)Swift Swim:$() Aqua Vis Crystal, Water Essence, Black Pearl II, Blue Geode, Glutton Fish Eye II and 7 more"
+      "text": "$(li)$(l)Steadfast:$() Cockatrice Eye, Exanimate Essence, Utherium, Void Core, Inspired Void Core and 2 more$(li)$(l)Stormcasting:$() Energized Core II$(li)$(l)Swift Swim:$() Aqua Vis Crystal, Water Essence, Black Pearl II, Glutton Fish Eye II, Nautilus Shell II and 7 more"
     },
     {
       "type": "patchouli:text",
@@ -54,7 +54,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Ward Shell:$() Abjuration Essence, Hardened Blood Shard, Crystallized Blood, Inflictor Gem II, Wraith Heart II and 17 more$(li)$(l)Warden's Resolve:$() Heart of the Deep III$(li)$(l)Weightless:$() Star Fragment II$(li)$(l)Wicked Spirit:$() Wicked Spirit II"
+      "text": "$(li)$(l)Ward Shell:$() Abjuration Essence, Hardened Blood Shard, Crystallized Blood, Inflictor Gem II, Diamatine Crystal II and 17 more$(li)$(l)Warden's Resolve:$() Heart of the Deep III$(li)$(l)Weightless:$() Star Fragment II$(li)$(l)Wicked Spirit:$() Wicked Spirit II"
     }
   ]
 }

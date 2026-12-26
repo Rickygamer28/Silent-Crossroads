@@ -102,6 +102,11 @@ the next time you log in.
 - Datapacks can add Gear Forge alloys (`silentcrossroads:gear_forge_alloy` recipes).
 
 ### Balance
+- **Measured sources:** ore rarity, mob drop chances and boss drop amounts are read from the mods' own files instead
+  of hand labels. An Overworld ore's score comes from how much of it a chunk holds, against vanilla iron and diamond
+  (at most 0.75 from its old label); a mob drop scores higher the rarer it drops and when its mob lives in only a few
+  biomes; a boss drop that gives a lot per kill scores a little lower, and one that gives little a little higher.
+  96 materials move (Chrome and Cthonic Gold up, Iridium and Uraninite down, Wraith Heart and Zombie Heart up).
 
 - **Every material is as strong as it is hard to get.** Each one has a difficulty from 1 to 5 based on where it comes
   from (ore rarity, mob, chest, boss, recipe steps), which dimension it's in, how dangerous getting it is and how long it

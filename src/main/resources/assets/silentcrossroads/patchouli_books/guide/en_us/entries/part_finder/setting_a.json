@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Arcane Focus:$() Arcane Essence$(li)$(l)Arcane Spirit:$() Arcane Spirit II$(li)$(l)Artron Spark:$() Artron Crystal II$(li)$(l)Aureal Focus:$() Umbral Arcanite, Arcanus Dark Matter II, Enchanted Soul II, Umbral Mithminite II"
+      "text": "$(li)$(l)Arcane Focus:$() Arcane Essence$(li)$(l)Arcane Spirit:$() Arcane Spirit II$(li)$(l)Artron Spark:$() Artron Crystal II$(li)$(l)Aureal Focus:$() Arcanus Dark Matter II, Umbral Arcanite, Enchanted Soul II, Umbral Mithminite II"
     },
     {
       "type": "patchouli:text",
@@ -26,11 +26,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Cursed:$() Void Crystal II, Seed of Chaos, Vitium Vis Crystal, Zombie Heart, Empowered Void Crystal and 6 more$(li)$(l)Disjunction:$() Hydra Heart III$(li)$(l)Divinity:$() Divine Pearl, Divine Soulshard III"
+      "text": "$(li)$(l)Cursed:$() Void Crystal II, Seed of Chaos, Vitium Vis Crystal, Empowered Void Crystal, Corrupted Arcane Crystal and 6 more$(li)$(l)Disjunction:$() Hydra Heart III$(li)$(l)Divinity:$() Divine Pearl, Divine Soulshard IV"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Dragon's Vigor:$() Bone Heart II, Hydra Heart III, Fire Dragon Heart III, Ice Dragon Heart III, Lightning Dragon Heart III$(li)$(l)Earthen Resonance:$() Soulgilt$(li)$(l)Earthen Spirit:$() Earthen Spirit II$(li)$(l)Echo Sense:$() Heart of the Deep III, Resonance Shard III$(li)$(l)Echolocation:$() Glutton Fish Eye II"
+      "text": "$(li)$(l)Dragon's Vigor:$() Bone Heart II, Hydra Heart III, Fire Dragon Heart III, Ice Dragon Heart III, Lightning Dragon Heart III$(li)$(l)Earthen Resonance:$() Soulgilt II$(li)$(l)Earthen Spirit:$() Earthen Spirit II$(li)$(l)Echo Sense:$() Heart of the Deep III, Resonance Shard III$(li)$(l)Echolocation:$() Glutton Fish Eye II"
     },
     {
       "type": "patchouli:text",
@@ -38,11 +38,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Frenzy:$() Manipulation Essence, Restonia Crystal, Charged Certus Quartz II, Storm Stone II, Empowered Restonia Crystal II and 7 more$(li)$(l)Gilded:$() Rose Quartz, Cthonic Gold II, Shimmerstone II, Soulgilt II, Xpetrified Orb III and 1 more"
+      "text": "$(li)$(l)Frenzy:$() Manipulation Essence, Restonia Crystal, Charged Certus Quartz II, Storm Stone II, Empowered Restonia Crystal II and 7 more$(li)$(l)Gilded:$() Rose Quartz, Shimmerstone, Cthonic Gold II, Soulgilt II, Xpetrified Orb III and 1 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Grasp:$() Certus Quartz, Charged Certus Quartz II, Fluix II, Fluix Pearl II, Prismatic Chaos II$(li)$(l)Harbinger's Bane:$() Withered Heart II, Nether Star III, Piglich Heart III, Withering Soul III$(li)$(l)Hazmat Grip:$() Plague Pearl III$(li)$(l)Heartwood:$() Creaking Heart II"
+      "text": "$(li)$(l)Grasp:$() Certus Quartz, Charged Certus Quartz II, Fluix II, Fluix Pearl II, Prismatic Chaos II$(li)$(l)Harbinger's Bane:$() Withered Heart II, Nether Star III, Withering Soul III, Piglich Heart III$(li)$(l)Hazmat Grip:$() Plague Pearl III$(li)$(l)Heartwood:$() Creaking Heart II"
     },
     {
       "type": "patchouli:text",
@@ -50,7 +50,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Kitty Vision:$() Black Quartz, Topaz Shard, Shadowquartz Copper, Bloody Gadfly Eye, Glutton Fish Eye and 5 more"
+      "text": "$(li)$(l)Kitty Vision:$() Black Quartz, Shadowquartz Copper, Glutton Fish Eye, Cockatrice Eye, Topaz Shard and 5 more"
     }
   ]
 }

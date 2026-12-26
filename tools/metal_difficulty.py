@@ -949,18 +949,26 @@ TIME.update(_c38.TIME)
 DANGER.update(_c38.DANGER)
 
 
+import source_rarity as _sr  # noqa: E402
+
+
 def difficulty(mid, _seen=None):
     """1..5, or None for a material not listed."""
     entry = METALS.get(mid) or GEMS.get(mid) or CLOTH.get(mid) or PARTS.get(mid)
     if entry is None:
         return None
     source, detail, depth, gate, _note = entry
+    # measured from the mods' jars where there is data (tools/source_rarity.py): an ore's real rarity in place of its
+    # label, a mob drop's chance and its mob's spawns, a boss drop's amount per kill
     if source == "ore":
-        base = ORE[detail[1]] + DIM[detail[0]] + DIM_DANGER.get(detail[0], 0.0)
+        measured = _sr.ore_base(mid, detail[0], ORE[detail[1]])
+        base = (ORE[detail[1]] if measured is None else measured) + DIM[detail[0]] + DIM_DANGER.get(detail[0], 0.0)
     elif source in ("mob", "chest"):
         base = (2.0 if source == "mob" else 2.5) + DIM[detail] + DIM_DANGER.get(detail, 0.0)
+        if source == "mob":
+            base += _sr.mob_adjust(mid) or 0.0
     elif source == "boss":
-        base = BOSS[detail[1]]
+        base = BOSS[detail[1]] + (_sr.boss_adjust(mid) or 0.0)
     elif source == "fishing":
         base = 2.5
     else:  # crafted, farmed, machine: its hardest ingredient

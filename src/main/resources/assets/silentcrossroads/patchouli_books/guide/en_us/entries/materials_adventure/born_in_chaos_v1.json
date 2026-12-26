@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/gadfly_eye",
       "title": "Bloody Gadfly Eye",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Kitty Vision I, Mighty II, Farsight II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Kitty Vision I, Mighty II, Farsight II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_gadfly_eye"
     },
     {
@@ -61,7 +61,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ethereal_spirit",
       "title": "Ethereal Spirit",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Moonwalker II, Shade II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Moonwalker I, Shade I (setting).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ethereal_spirit"
     },
     {
@@ -89,7 +89,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/krampus_horn",
       "title": "Krampus Horn",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing III, Chilled III, Deep Freeze III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (krampus).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing III, Chilled III, Deep Freeze III (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): a boss drop (krampus).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_krampus_horn"
     },
     {
@@ -110,7 +110,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/nightmare_claw",
       "title": "Nightmare Claw",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Grievous Wounds II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Grievous Wounds II (tip).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_nightmare_claw"
     },
     {
@@ -131,7 +131,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/infernal_ember",
       "title": "Smoldering Infernal Ember",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Searing II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Fiery II, Searing II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_infernal_ember"
     },
     {
@@ -145,7 +145,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/spiny_shell",
       "title": "Spiny Shell",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Spiked II, Sturdy II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Spiked II, Sturdy II (coating).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_spiny_shell"
     }
   ],
