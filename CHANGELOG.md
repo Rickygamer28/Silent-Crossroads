@@ -1,5 +1,10 @@
 # Changelog
 
+## Next release (since 0.38.1, not released yet)
+
+<!-- BALANCE START: tools/balance_changelog.py --changelog rewrites this part; run it again just before a release -->
+<!-- BALANCE END -->
+
 ## 0.38.1
 
 Ore rarity, mob drop chances and boss drop amounts are now measured from the mods' own files instead of hand labels,
@@ -19,7 +24,6 @@ and a few get weaker.
   Ancient Metal and Black Steel (Cataclysm's mobs drop several a kill), Monarch Scale (60 a kill), and the tips of
   Crab Claw, Thrasher Tooth, Hercules Horn, Utheric Shard and Void Jaw.
 
-<!-- BALANCE START: tools/balance_changelog.py --changelog rewrites this part; run it again just before a release -->
 
 ### Balance changes since 0.38.0
 
@@ -29,7 +33,6 @@ and a few get weaker.
 
 **Some stats up, some down (3):** Soulgilt, Umbral Arcanite, Voidcursed Metal
 
-<!-- BALANCE END -->
 
 ## 0.38.0
 
