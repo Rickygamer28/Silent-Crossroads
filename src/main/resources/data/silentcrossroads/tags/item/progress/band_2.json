@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "#c:gems/arcane_crystal",
+      "required": false
+    },
+    {
       "id": "#c:gems/artron_crystal",
       "required": false
     },
@@ -106,6 +110,10 @@
       "required": false
     },
     {
+      "id": "#c:gems/raw_brilliance",
+      "required": false
+    },
+    {
       "id": "#c:gems/regalium",
       "required": false
     },
@@ -167,6 +175,10 @@
     },
     {
       "id": "#c:ingots/buddysteel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/chrome",
       "required": false
     },
     {
@@ -246,10 +258,6 @@
       "required": false
     },
     {
-      "id": "#c:ingots/iridium",
-      "required": false
-    },
-    {
       "id": "#c:ingots/ironwood",
       "required": false
     },
@@ -263,6 +271,10 @@
     },
     {
       "id": "#c:ingots/neptunium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/nichrome",
       "required": false
     },
     {
@@ -339,6 +351,10 @@
     },
     {
       "id": "#silentcrossroads:gems/stratine",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:gems/topaz_shard",
       "required": false
     },
     {
@@ -462,6 +478,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/cinder_essence",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/cockatrice_eye",
       "required": false
     },
@@ -471,10 +491,6 @@
     },
     {
       "id": "#silentcrossroads:materials/conjuration_essence",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/crab_claw",
       "required": false
     },
     {
@@ -638,10 +654,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/ethereal_spirit",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/farseer_arm",
       "required": false
     },
@@ -686,6 +698,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/goo",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/gronckle_scale",
       "required": false
     },
@@ -710,10 +726,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/hobgobbler_scale",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/hogskin",
       "required": false
     },
@@ -723,10 +735,6 @@
     },
     {
       "id": "#silentcrossroads:materials/icy_fang",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/imbued_bones",
       "required": false
     },
     {
@@ -802,10 +810,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/mantis_claw",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/mimicream",
       "required": false
     },
@@ -843,6 +847,10 @@
     },
     {
       "id": "#silentcrossroads:materials/nightmare_claw",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/nightmare_scale",
       "required": false
     },
     {
@@ -962,10 +970,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/shimmerstone_gem",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/shiny_scale",
       "required": false
     },
@@ -1038,10 +1042,6 @@
       "required": false
     },
     {
-      "id": "#silentcrossroads:materials/straddlite",
-      "required": false
-    },
-    {
       "id": "#silentcrossroads:materials/stymphalian_feather",
       "required": false
     },
@@ -1067,10 +1067,6 @@
     },
     {
       "id": "#silentcrossroads:materials/termite_shard",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/terrible_terror_scale",
       "required": false
     },
     {
@@ -1107,6 +1103,10 @@
     },
     {
       "id": "#silentcrossroads:materials/typhonite_spike",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/utheric_shard",
       "required": false
     },
     {
@@ -1155,10 +1155,6 @@
     },
     {
       "id": "#silentcrossroads:materials/worm_tooth",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:materials/wraith_heart",
       "required": false
     },
     {

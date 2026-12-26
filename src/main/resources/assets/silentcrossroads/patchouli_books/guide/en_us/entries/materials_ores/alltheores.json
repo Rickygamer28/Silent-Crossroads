@@ -31,7 +31,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/iridium",
       "title": "Iridium",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Radiation Shield II, Hard II, Lustrous II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): rare ore in the Overworld.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1200 durability.$(br)$(metal)$(l)Traits:$() Radiation Shield I, Hard I, Lustrous I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): rare ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_ingots_iridium"
     },
     {

@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Sharp:$() Glass Shard, Pink Salt Shard, Quartz Hook, Spikey Claws, Froststalker Horn II and 33 more$(li)$(l)Sky Walker:$() Moonsilver II, Celestial Concord II$(li)$(l)Solar Cell:$() Basic Photovoltaic Cell, Photovoltaic Cell II, Elite Photovoltaic Cell II$(li)$(l)Solar Flare:$() Sun Crystal II"
+      "text": "$(li)$(l)Sharp:$() Glass Shard, Pink Salt Shard, Quartz Hook, Spikey Claws, Sea Urchin Spine II and 33 more$(li)$(l)Sky Walker:$() Moonsilver II, Celestial Concord II$(li)$(l)Solar Cell:$() Basic Photovoltaic Cell, Photovoltaic Cell II, Elite Photovoltaic Cell II$(li)$(l)Solar Flare:$() Sun Crystal II"
     },
     {
       "type": "patchouli:text",
@@ -22,35 +22,39 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Soulbound:$() Soularium, Grimsteel, Soul Shard, Spirit Steel, Wraithbound Iesnium and 3 more$(li)$(l)Source Attuned:$() Sourcesalt III$(li)$(l)Spell Damage:$() Source Gem, Wilden Horn II, Spellwoven Zeiton, Sourcesalt, Quadrivium Gold$(li)$(l)Spellbound:$() Quadrivium Gold III$(li)$(l)Spirit Bond:$() Soulgilt"
+      "text": "$(li)$(l)Soulbound:$() Soularium, Grimsteel, Soul Shard, Spirit Steel, Wraithbound Iesnium and 3 more$(li)$(l)Source Attuned:$() Sourcesalt III$(li)$(l)Spell Damage:$() Source Gem, Wilden Horn II, Spellwoven Zeiton, Sourcesalt, Quadrivium Gold$(li)$(l)Spellbound:$() Quadrivium Gold III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Spirited:$() Spirit Dynamo II$(li)$(l)Starborn:$() Star Fragment II$(li)$(l)Starlight Lens:$() Fortune Crystal II$(li)$(l)Static Charge:$() Flux Dust, Charged Buddysteel$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Ingot of the Skies, Starlit Fluix, Purple Geode and 23 more"
+      "text": "$(li)$(l)Spirit Bond:$() Soulgilt II$(li)$(l)Spirited:$() Spirit Dynamo II$(li)$(l)Starborn:$() Star Fragment II$(li)$(l)Starlight Lens:$() Fortune Crystal II$(li)$(l)Static Charge:$() Flux Dust, Charged Buddysteel"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Sticky Honey:$() Bee Stinger II$(li)$(l)Stormborn:$() Storm Stone II$(li)$(l)Stormcaller:$() Stormcharged Steel III$(li)$(l)Sturdy:$() Quartz Enriched Iron, Ferricore, Compressed Iron, Energized Steel, Enori Crystal and 45 more"
+      "text": "$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Ingot of the Skies, Starlit Fluix, Purple Geode and 23 more$(li)$(l)Sticky Honey:$() Bee Stinger II$(li)$(l)Stormborn:$() Storm Stone II$(li)$(l)Stormcaller:$() Stormcharged Steel III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II$(li)$(l)Swiftness:$() Gazelle Horn II$(li)$(l)Time Warp:$() Chrono Gold III$(li)$(l)Trophy Hunter:$() Sanctified Gold, Perfect Buddysteel II, Imperial Perfection II, True Perfect Buddysteel II, Bountiful Insanite III"
+      "text": "$(li)$(l)Sturdy:$() Quartz Enriched Iron, Ferricore, Compressed Iron, Energized Steel, Enori Crystal and 45 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II$(li)$(l)Swiftness:$() Gazelle Horn II$(li)$(l)Time Warp:$() Chrono Gold III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Undead Bane:$() Moonsilver II$(li)$(l)Utheric:$() Brute Tusk III, Utheric Shard III, Utherium II, Forgotten Metal II, Shadow Utherium III and 2 more$(li)$(l)Vampiric:$() Godforged Pearl IV$(li)$(l)Vengeance Bane:$() Vengeance Essence II"
+      "text": "$(li)$(l)Trophy Hunter:$() Sanctified Gold, Perfect Buddysteel II, Imperial Perfection II, True Perfect Buddysteel II, Bountiful Insanite III$(li)$(l)Undead Bane:$() Moonsilver II$(li)$(l)Utheric:$() Utheric Shard II, Brute Tusk III, Utherium II, Forgotten Metal II, Shadow Utherium III and 2 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Venom:$() Cinnabar, Sea Urchin Spine II, Bee Stinger II, Basilisk Fang III, Hydra Fang III$(li)$(l)Venomous:$() Poison Sac II, Lionfish Spike II, Spider Mandible II, Naga Fang II$(li)$(l)Void Edge:$() Arcanus Dark Matter, Smokey Quartz II, Void Jaw III, Void Worm Beak III, Void Worm Eye III and 2 more"
+      "text": "$(li)$(l)Vampiric:$() Godforged Pearl IV$(li)$(l)Vengeance Bane:$() Vengeance Essence II$(li)$(l)Venom:$() Cinnabar, Sea Urchin Spine II, Bee Stinger II, Basilisk Fang III, Hydra Fang III$(li)$(l)Venomous:$() Lionfish Spike II, Poison Sac II, Spider Mandible II, Naga Fang II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Void Ripper:$() Void Worm Beak III, Void Worm Eye III$(li)$(l)Warp Strike:$() Endest Pearl III$(li)$(l)Weakening:$() Refined Soulstone, Chitin Spike, Soul Stained Steel, Soul Shard, Spirit Steel and 4 more$(li)$(l)Wicked:$() Dark Power Gem, Dark Spike, Vengeance Essence II, Withering Soul III"
+      "text": "$(li)$(l)Void Edge:$() Arcanus Dark Matter, Smokey Quartz II, Void Jaw III, Void Worm Beak III, Dream Crystal III and 2 more$(li)$(l)Void Ripper:$() Void Worm Beak III, Void Worm Eye III$(li)$(l)Warp Strike:$() Endest Pearl III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Wind Rider:$() Celestial Pearl III$(li)$(l)Withering:$() Dark Gem, Umbral Arcanite, Soularium, Grimsteel, Evil Infused Iron II and 5 more$(li)$(l)Worldbreaker:$() Matrix Unobtainium III$(li)$(l)Wrench:$() Quartzsteel, Gearwright Alloy$(li)$(l)Zanite Edge:$() Zanite, Skyborn Manasteel, Skyglass II"
+      "text": "$(li)$(l)Weakening:$() Refined Soulstone, Chitin Spike, Soul Stained Steel, Soul Shard, Spirit Steel and 4 more$(li)$(l)Wicked:$() Dark Power Gem, Dark Spike, Vengeance Essence II, Withering Soul III$(li)$(l)Wind Rider:$() Celestial Pearl III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Withering:$() Dark Gem, Soularium, Umbral Arcanite, Grimsteel, Evil Infused Iron II and 5 more$(li)$(l)Worldbreaker:$() Matrix Unobtainium III$(li)$(l)Wrench:$() Quartzsteel, Gearwright Alloy$(li)$(l)Zanite Edge:$() Zanite, Skyborn Manasteel, Skyglass II"
     }
   ]
 }

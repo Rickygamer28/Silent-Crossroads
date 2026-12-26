@@ -22,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Hemp Fabric, Rubber Sheet, Magic Cloth, Manaweave Cloth, Shimmerweave Fabric, Tanned Leather, Treated Leather, Thaumic Fabric, Antlion Fur II, Bison Fur II, Bison Fur Strand II, Enchanted Fabric II, Kangaroo Hide II, Luminous Jelly II, Monster Skin II, Tattered Cloth II, Timeworn Fabric II, Centipede II, Ravager Hide II, Shed Snake Skin II, Werewolf Fur II, Hogskin II, Zeith Fur II, Disjunction Cloth III, Naga Scale III, Yeti Fur III, Emperor's Cloth III, Old Cloth III, Adaminite Fabric IV, Mithminite Fabric IV"
+      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Hemp Fabric, Rubber Sheet, Magic Cloth, Manaweave Cloth, Shimmerweave Fabric, Tanned Leather, Treated Leather, Thaumic Fabric, Antlion Fur II, Bison Fur II, Bison Fur Strand II, Enchanted Fabric II, Kangaroo Hide II, Luminous Jelly II, Monster Skin II, Timeworn Fabric II, Centipede II, Ravager Hide II, Shed Snake Skin II, Tattered Cloth II, Werewolf Fur II, Hogskin II, Zeith Fur II, Disjunction Cloth III, Naga Scale III, Yeti Fur III, Emperor's Cloth III, Old Cloth III, Adaminite Fabric IV, Mithminite Fabric IV"
     },
     {
       "type": "patchouli:text",
@@ -34,7 +34,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Moonwalker:$() Werewolf Fur II$(li)$(l)Organic:$() Bear Fur II$(li)$(l)Renew:$() Adaminite Fabric IV$(li)$(l)Riposte:$() Steel Chainmail$(li)$(l)Sand Runner:$() Antlion Fur II$(li)$(l)Shade:$() Racoon Tail II$(li)$(l)Slime Bounce:$() Goo III, Maze Slime III"
+      "text": "$(li)$(l)Moonwalker:$() Werewolf Fur II$(li)$(l)Organic:$() Bear Fur II$(li)$(l)Renew:$() Adaminite Fabric IV$(li)$(l)Riposte:$() Steel Chainmail$(li)$(l)Sand Runner:$() Antlion Fur II$(li)$(l)Shade:$() Racoon Tail II$(li)$(l)Slime Bounce:$() Goo II, Maze Slime III"
     },
     {
       "type": "patchouli:text",

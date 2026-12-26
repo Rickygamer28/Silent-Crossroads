@@ -10,10 +10,6 @@
       "required": false
     },
     {
-      "id": "#c:gems/arcane_crystal",
-      "required": false
-    },
-    {
       "id": "#c:gems/aurora_shard",
       "required": false
     },
@@ -51,10 +47,6 @@
     },
     {
       "id": "#c:gems/quicksilver",
-      "required": false
-    },
-    {
-      "id": "#c:gems/raw_brilliance",
       "required": false
     },
     {
@@ -106,10 +98,6 @@
       "required": false
     },
     {
-      "id": "#c:ingots/chrome",
-      "required": false
-    },
-    {
       "id": "#c:ingots/compressed_iron",
       "required": false
     },
@@ -158,11 +146,11 @@
       "required": false
     },
     {
-      "id": "#c:ingots/manasteel",
+      "id": "#c:ingots/iridium",
       "required": false
     },
     {
-      "id": "#c:ingots/nichrome",
+      "id": "#c:ingots/manasteel",
       "required": false
     },
     {
@@ -215,10 +203,6 @@
     },
     {
       "id": "#silentcrossroads:gems/citrine_shard",
-      "required": false
-    },
-    {
-      "id": "#silentcrossroads:gems/topaz_shard",
       "required": false
     },
     {
@@ -294,6 +278,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/crab_claw",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/crystallized_blood",
       "required": false
     },
@@ -339,6 +327,10 @@
     },
     {
       "id": "#silentcrossroads:materials/ember_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ethereal_spirit",
       "required": false
     },
     {
@@ -399,6 +391,10 @@
     },
     {
       "id": "#silentcrossroads:materials/hemp_fiber",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/hobgobbler_scale",
       "required": false
     },
     {
@@ -530,6 +526,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/shimmerstone_gem",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/shimmerweave",
       "required": false
     },
@@ -567,6 +567,10 @@
     },
     {
       "id": "#silentcrossroads:materials/terra_vis_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/terrible_terror_scale",
       "required": false
     },
     {

@@ -12,7 +12,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:gems/arcane_crystal",
       "title": "Arcane Crystal",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 661 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lustrous I, Lucky I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 950 durability.$(br)$(metal)$(l)Traits:$() Brilliant I, Lustrous II, Lucky II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_arcane_crystal"
     },
     {

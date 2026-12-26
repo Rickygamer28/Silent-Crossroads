@@ -18,15 +18,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Venom:$() Komodo Spit II, Hideous Zippleback Scales II$(li)$(l)Vis Weave:$() Voidcursed Metal II, Phantom Voidmetal II$(li)$(l)Vitium:$() Vitium Vis Crystal II$(li)$(l)Void Curse:$() Voidcursed Metal II$(li)$(l)Void Edge:$() Arcanus Dark Matter, Umbral Mithminite III"
+      "text": "$(li)$(l)Venom:$() Komodo Spit II, Hideous Zippleback Scales II$(li)$(l)Vis Weave:$() Phantom Voidmetal II, Voidcursed Metal II$(li)$(l)Vitium:$() Vitium Vis Crystal II$(li)$(l)Void Curse:$() Voidcursed Metal II$(li)$(l)Void Edge:$() Arcanus Dark Matter, Umbral Mithminite III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Void Hunger:$() Voidcursed Metal II, Phantom Voidmetal III$(li)$(l)Void Rift:$() Void Core, Enderite, Endbound Alloy$(li)$(l)Void Ripper:$() Void Worm III$(li)$(l)Void Ward:$() Arcanus Dark Matter, End Steel, Purple Geode, End Gobber, Wyrmheart Gobber and 23 more"
+      "text": "$(li)$(l)Void Hunger:$() Phantom Voidmetal III, Voidcursed Metal II$(li)$(l)Void Rift:$() Void Core, Enderite, Endbound Alloy$(li)$(l)Void Ripper:$() Void Worm III$(li)$(l)Void Ward:$() Arcanus Dark Matter, End Steel, Purple Geode, End Gobber, Nightmare Scale and 23 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Warden's Resolve:$() Heart of the Deep III, Warden Carapace III$(li)$(l)Warp Strike:$() Terrible Terror Scales II$(li)$(l)Weakening:$() Wicked Spirit II$(li)$(l)Wicked Spirit:$() Wicked Spirit II$(li)$(l)Withering:$() Perditio Vis Crystal, Witherite III, Cursium III, Voidcursed Metal III, Doomforged Matter III"
+      "text": "$(li)$(l)Warden's Resolve:$() Heart of the Deep III, Warden Carapace III$(li)$(l)Warp Strike:$() Terrible Terror Scales$(li)$(l)Weakening:$() Wicked Spirit II$(li)$(l)Wicked Spirit:$() Wicked Spirit II$(li)$(l)Withering:$() Perditio Vis Crystal, Witherite III, Cursium III, Doomforged Matter III, Voidcursed Metal III"
     },
     {
       "type": "patchouli:text",

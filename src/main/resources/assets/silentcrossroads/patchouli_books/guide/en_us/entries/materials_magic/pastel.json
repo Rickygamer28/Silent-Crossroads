@@ -87,7 +87,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/shimmerstone_gem",
       "title": "Shimmerstone",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous II, Brilliant I (tip); Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld.",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Lustrous I, Brilliant I (tip); Gilded I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_shimmerstone_gem"
     },
     {
@@ -115,7 +115,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:gems/topaz_shard",
       "title": "Topaz Shard",
-      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 830 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Kitty Vision I, Bioluminescent I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1615 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Kitty Vision I, Bioluminescent II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_gems_topaz_shard"
     }
   ],

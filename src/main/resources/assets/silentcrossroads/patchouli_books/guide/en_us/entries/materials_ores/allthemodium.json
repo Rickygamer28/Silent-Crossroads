@@ -24,7 +24,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/piglich_heart",
       "title": "Piglich Heart",
-      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Plunderer III, Worldbreaker III, Mighty III (coating); Harbinger's Bane III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Piglich).",
+      "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Plunderer III, Worldbreaker III, Mighty IV (coating); Harbinger's Bane III (setting).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (Piglich).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_piglich_heart"
     },
     {

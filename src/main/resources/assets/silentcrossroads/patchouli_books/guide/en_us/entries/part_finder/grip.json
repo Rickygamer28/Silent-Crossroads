@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Rubber Sheet, Magic Cloth, Manaweave Cloth, Shimmerweave Fabric, Tanned Leather, Treated Leather, Thaumic Fabric, Antlion Fur II, Ashen Fabric II, Bison Fur Strand II, Enchanted Fabric II, Kangaroo Hide II, Mithril Weave II, Monster Skin II, Silk II, Tattered Cloth II, Timeworn Fabric II, Ravager Hide II, Shed Snake Skin II, Werewolf Fur II, Hogskin II, Troll Leather II, Zeith Fur II, Disjunction Cloth III, Naga Scale III, Wicked Weave III, Yeti Fur III, Emperor's Cloth III, Old Cloth III, Soulwoven Silk IV, Dragonskin IV, Adaminite Fabric IV, Mithminite Fabric IV"
+      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Rubber Sheet, Magic Cloth, Manaweave Cloth, Shimmerweave Fabric, Tanned Leather, Treated Leather, Thaumic Fabric, Antlion Fur II, Ashen Fabric II, Bison Fur Strand II, Enchanted Fabric II, Kangaroo Hide II, Mithril Weave II, Monster Skin II, Timeworn Fabric II, Ravager Hide II, Shed Snake Skin II, Silk II, Tattered Cloth II, Werewolf Fur II, Hogskin II, Troll Leather II, Zeith Fur II, Disjunction Cloth III, Naga Scale III, Wicked Weave III, Yeti Fur III, Emperor's Cloth III, Old Cloth III, Soulwoven Silk IV, Dragonskin IV, Adaminite Fabric IV, Mithminite Fabric IV"
     },
     {
       "type": "patchouli:text",
@@ -22,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Knockback:$() Ravager Hide II$(li)$(l)Lich Bane:$() Great Naga Scale III$(li)$(l)Light:$() Silk II, Shed Snake Skin II$(li)$(l)Lucky:$() Enchanted Fabric II, Racoon Tail II$(li)$(l)Lunar Fury:$() Werewolf Fur II$(li)$(l)Mana Mend:$() Manaweave Cloth$(li)$(l)Plunderer:$() Racoon Tail II"
+      "text": "$(li)$(l)Knockback:$() Ravager Hide II$(li)$(l)Lich Bane:$() Great Naga Scale III$(li)$(l)Light:$() Shed Snake Skin II, Silk II$(li)$(l)Lucky:$() Enchanted Fabric II, Racoon Tail II$(li)$(l)Lunar Fury:$() Werewolf Fur II$(li)$(l)Mana Mend:$() Manaweave Cloth$(li)$(l)Plunderer:$() Racoon Tail II"
     },
     {
       "type": "patchouli:text",

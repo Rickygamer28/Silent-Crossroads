@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Bindings tie a tool's head to its handle. 74 Silent Crossroads materials make bindings, with 58 traits between them.$(br)$(li)$(l)Aquatic:$() Algae$(li)$(l)Arcane Focus:$() Magic Cloth$(li)$(l)Binding:$() Weeping Vines, Goo III, Maze Slime III"
+      "text": "Bindings tie a tool's head to its handle. 74 Silent Crossroads materials make bindings, with 58 traits between them.$(br)$(li)$(l)Aquatic:$() Algae$(li)$(l)Arcane Focus:$() Magic Cloth$(li)$(l)Binding:$() Weeping Vines, Goo II, Maze Slime III"
     },
     {
       "type": "patchouli:text",
@@ -22,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Copper Line, Dried Kelp, Fishing Line, Flax Fibre, Moss Paste, Straw, Wild Vines, Brilliant Fiber, Copper Wire, Rubber Sheet, Blank Thread, Golden Line, Golden String, Iron Line, Magebloom Fiber, Magic Cloth, Mana String, Manaweave Cloth, Quartz Fiber, Shimmerweave Fabric, Tanned Leather, Treated Leather, Thaumic Fabric, Ashen Fabric II, Bison Fur Strand II, Carbon Fibre II, Diamond Line II, Enchanted Fabric II, Enchanted String II, Esoteric Spool II, Kangaroo Hide II, Luminous Jelly II, Mithril Weave II, Monster Skin II, Overcharged Golden Wire II, Taint Fibre II, Tattered Cloth II, Timeworn Fabric II, Twistytwig II, Elastic Tendon II, Ravager Hide II, Shed Snake Skin II, Hogskin II, Lost Tentacle II, Troll Leather II, Red String II, Disjunction Cloth III, Tenacious Petal III, Wicked Weave III, Emperor's Cloth III, Old Cloth III, Red Thread III, Warden Tendril III, Soulwoven Silk IV, Adaminite Fabric IV, Mithminite Fabric IV"
+      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Copper Line, Dried Kelp, Fishing Line, Flax Fibre, Moss Paste, Straw, Wild Vines, Brilliant Fiber, Copper Wire, Rubber Sheet, Blank Thread, Golden Line, Golden String, Iron Line, Magebloom Fiber, Magic Cloth, Mana String, Manaweave Cloth, Quartz Fiber, Shimmerweave Fabric, Tanned Leather, Treated Leather, Thaumic Fabric, Ashen Fabric II, Bison Fur Strand II, Carbon Fibre II, Diamond Line II, Enchanted Fabric II, Enchanted String II, Esoteric Spool II, Kangaroo Hide II, Luminous Jelly II, Mithril Weave II, Monster Skin II, Overcharged Golden Wire II, Taint Fibre II, Timeworn Fabric II, Twistytwig II, Elastic Tendon II, Ravager Hide II, Shed Snake Skin II, Tattered Cloth II, Hogskin II, Lost Tentacle II, Troll Leather II, Red String II, Disjunction Cloth III, Tenacious Petal III, Wicked Weave III, Emperor's Cloth III, Old Cloth III, Red Thread III, Warden Tendril III, Soulwoven Silk IV, Adaminite Fabric IV, Mithminite Fabric IV"
     },
     {
       "type": "patchouli:text",
@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Hearty:$() Straw$(li)$(l)Heat-Resistant:$() Ashen Fabric II$(li)$(l)Holy:$() Soulwoven Silk IV$(li)$(l)Kindling:$() Flax Fibre$(li)$(l)Kindred:$() Silk II$(li)$(l)Kraken Grip:$() Rope$(li)$(l)Light:$() Carbon Fibre II, Silk II, Shed Snake Skin II$(li)$(l)Lucky:$() Enchanted Fabric II, Enchanted String II, Racoon Tail II"
+      "text": "$(li)$(l)Hearty:$() Straw$(li)$(l)Heat-Resistant:$() Ashen Fabric II$(li)$(l)Holy:$() Soulwoven Silk IV$(li)$(l)Kindling:$() Flax Fibre$(li)$(l)Kindred:$() Silk II$(li)$(l)Kraken Grip:$() Rope$(li)$(l)Light:$() Carbon Fibre II, Shed Snake Skin II, Silk II$(li)$(l)Lucky:$() Enchanted Fabric II, Enchanted String II, Racoon Tail II"
     },
     {
       "type": "patchouli:text",

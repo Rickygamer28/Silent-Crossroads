@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/imbued_bones",
       "title": "Imbued Bones",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Soul Reaping II, Sturdy II (handle).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Soul Reaping III, Sturdy III (handle).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_imbued_bones"
     },
     {
@@ -73,7 +73,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/tattered_cloth",
       "title": "Tattered Cloth",
-      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Shade II (grip, binding); Chant Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible II, Shade II (grip, binding); Chant Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tattered_cloth"
     },
     {
@@ -94,14 +94,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/wraith_heart",
       "title": "Wraith Heart",
-      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Shade II, Ward Shell II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Shade III, Ward Shell III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_wraith_heart"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/zombie_heart",
       "title": "Zombie Heart",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed I, Troll Hide II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed I, Troll Hide II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_zombie_heart"
     }
   ],

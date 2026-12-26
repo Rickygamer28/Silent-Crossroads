@@ -28,7 +28,7 @@
       },
       "armor_toughness": {
         "operation": "ADD",
-        "value": 9.7
+        "value": 10.2
       },
       "rarity": {
         "operation": "ADD",
@@ -47,12 +47,12 @@
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:mighty"
         },
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:bastion"
         }
       ]
@@ -61,7 +61,7 @@
       "traits": [
         {
           "conditions": [],
-          "level": 3,
+          "level": 4,
           "trait": "silentgear:mighty"
         },
         {

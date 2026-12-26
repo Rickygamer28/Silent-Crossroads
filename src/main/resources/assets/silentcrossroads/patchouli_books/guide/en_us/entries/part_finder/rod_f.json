@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Handles, traits F to P.$(br)$(li)$(l)Farsight:$() Farseer Arm II$(li)$(l)Fiery:$() Demon Metal, Red Geode, Blazegold, Blazing Quartz, Cinderforged Steel and 7 more$(li)$(l)Fireproof:$() Blazing Bone, Dragon Bone, Dragonbone$(li)$(l)Fireproof Core:$() Netherite Rod II"
+      "text": "Handles, traits F to P.$(br)$(li)$(l)Farsight:$() Farseer Arm II$(li)$(l)Fiery:$() Demon Metal, Red Geode, Blazegold, Blazing Quartz, Crimson Wyrmstone and 7 more$(li)$(l)Fireproof:$() Blazing Bone, Dragon Bone, Dragonbone$(li)$(l)Fireproof Core:$() Netherite Rod II"
     },
     {
       "type": "patchouli:text",
@@ -14,11 +14,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Gold Digger:$() Cthonic Gold, Soulgilt, Bouncing Gildsteel, Relic Gold II$(li)$(l)Grave Bane:$() Koboleton Bone II$(li)$(l)Gravitite Pulse:$() Gravitite, Skyborne Mithril, Zephyr Celestium II$(li)$(l)Gronckle Forged:$() Gronckle Iron II$(li)$(l)Hard:$() Chrome, Gearwright Alloy, Iridium, Stratine, Arc Chrome and 20 more"
+      "text": "$(li)$(l)Gold Digger:$() Cthonic Gold, Soulgilt, Bouncing Gildsteel, Relic Gold II$(li)$(l)Grave Bane:$() Koboleton Bone II$(li)$(l)Gravitite Pulse:$() Gravitite, Skyborne Mithril, Zephyr Celestium II$(li)$(l)Gronckle Forged:$() Gronckle Iron II$(li)$(l)Hard:$() Iridium, Stratine, Chrome, Dark Metal, Fused Bone II and 20 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Hardy:$() Dragonbone III$(li)$(l)Hazmat Grip:$() Plastic II$(li)$(l)Heat-Resistant:$() Nichrome, Blazing Crystal, Cinderforged Steel, Hearthfire Cinnabar, Nether Gobber and 6 more$(li)$(l)Heavy Blow:$() Fused Bone II"
+      "text": "$(li)$(l)Hardy:$() Dragonbone III$(li)$(l)Hazmat Grip:$() Plastic II$(li)$(l)Heat-Resistant:$() Blazing Crystal, Nichrome, Hearthfire Cinnabar, Nether Gobber, Cinderforged Steel and 6 more$(li)$(l)Heavy Blow:$() Fused Bone II"
     },
     {
       "type": "patchouli:text",
@@ -30,11 +30,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Light:$() Graphite, Crystallized Menril, Cuttlebone II, Dreamwood Twig II, HOP Graphite and 18 more$(li)$(l)Lucky:$() Ianthium, Prosperity, Brilliance, Emeradic Crystal, Gobber and 18 more$(li)$(l)Lucky Catch:$() Skelewag Bone II$(li)$(l)Lunar Fury:$() Werewolf Bone II"
+      "text": "$(li)$(l)Light:$() Graphite, Crystallized Menril, Dreamwood Twig II, HOP Graphite, Cuttlebone II and 18 more$(li)$(l)Lucky:$() Prosperity, Ianthium, Brilliance, Emeradic Crystal, Gobber and 18 more$(li)$(l)Lucky Catch:$() Skelewag Bone II$(li)$(l)Lunar Fury:$() Werewolf Bone II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Lustrous:$() Refined Soulstone, Sapphire, Source Gem, Topaz Shard, Thaumium and 21 more$(li)$(l)Magnetic:$() Draconium II, Manaforged Draconium II, Draconic Matter II, Wyrmflame Draconium II, Awakened Draconium III and 5 more"
+      "text": "$(li)$(l)Lustrous:$() Refined Soulstone, Source Gem, Sapphire, Thaumium, Arcane Conduit and 21 more$(li)$(l)Magnetic:$() Draconium II, Manaforged Draconium II, Draconic Matter II, Wyrmflame Draconium II, Awakened Draconium III and 5 more"
     },
     {
       "type": "patchouli:text",

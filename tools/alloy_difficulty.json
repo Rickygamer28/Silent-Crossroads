@@ -8,8 +8,8 @@
   "target": 0.47
  },
  "arc_chrome": {
-  "difficulty": 2.25,
-  "target": 0.27
+  "difficulty": 2.5,
+  "target": 0.32
  },
  "arcane_conduit": {
   "difficulty": 2.0,
@@ -72,8 +72,8 @@
   "target": 0.62
  },
  "cinderforged_steel": {
-  "difficulty": 2.375,
-  "target": 0.295
+  "difficulty": 2.625,
+  "target": 0.345
  },
  "collapsar_steel": {
   "difficulty": 3.5,
@@ -84,8 +84,8 @@
   "target": 0.322
  },
  "doomforged_matter": {
-  "difficulty": 4.875,
-  "target": 0.795
+  "difficulty": 5.0,
+  "target": 0.82
  },
  "draconic_matter": {
   "difficulty": 3.75,
@@ -152,8 +152,8 @@
   "target": 0.37
  },
  "gearwright_alloy": {
-  "difficulty": 1.875,
-  "target": 0.195
+  "difficulty": 2.625,
+  "target": 0.345
  },
  "glacial_gaiasteel": {
   "difficulty": 4.75,
@@ -172,8 +172,8 @@
   "target": 0.44
  },
  "hellforged_steel": {
-  "difficulty": 4.0,
-  "target": 0.62
+  "difficulty": 4.25,
+  "target": 0.67
  },
  "ichorglass_matrix": {
   "difficulty": 4.875,
@@ -332,8 +332,8 @@
   "target": 0.345
  },
  "soulgilt": {
-  "difficulty": 2.75,
-  "target": 0.385
+  "difficulty": 3.0,
+  "target": 0.42
  },
  "sourcesalt": {
   "difficulty": 4.25,
@@ -392,8 +392,8 @@
   "target": 0.595
  },
  "umbral_arcanite": {
-  "difficulty": 1.75,
-  "target": 0.258
+  "difficulty": 2.25,
+  "target": 0.277
  },
  "umbral_eclipse": {
   "difficulty": 5.0,
@@ -408,8 +408,8 @@
   "target": 0.695
  },
  "voidcursed_metal": {
-  "difficulty": 4.75,
-  "target": 0.77
+  "difficulty": 5.0,
+  "target": 0.821
  },
  "vortex_steel": {
   "difficulty": 2.75,

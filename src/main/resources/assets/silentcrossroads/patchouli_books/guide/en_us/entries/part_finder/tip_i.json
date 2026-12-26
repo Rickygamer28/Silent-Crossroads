@@ -10,15 +10,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Infinity Edge:$() Eternium III, Infinity III$(li)$(l)Jagged:$() Black Quartz, Gold Hook, Iron Hook, Redstone Hook, Glowstone Hook and 46 more$(li)$(l)Keen Edge:$() Godforged Pearl IV$(li)$(l)Knockback:$() Quartzsteel, Gearwright Alloy, Black Steel"
+      "text": "$(li)$(l)Infinity Edge:$() Eternium III, Infinity III$(li)$(l)Jagged:$() Gold Hook, Iron Hook, Redstone Hook, Uraninite, Glowstone Hook and 46 more$(li)$(l)Keen Edge:$() Godforged Pearl IV$(li)$(l)Knockback:$() Quartzsteel, Black Steel, Gearwright Alloy$(li)$(l)Kraken Grip:$() Kraken Tooth III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Kraken Grip:$() Kraken Tooth III$(li)$(l)Lich Bane:$() Twilight Crystal II, Crepusculum Shard III$(li)$(l)Light:$() Amber, Crystallized Menril, Quicksilver, Elementium, HOP Graphite and 32 more$(li)$(l)Lucky:$() Ianthium, Prosperity, Brilliance, Citrine Shard, Enchanted Metal and 36 more"
+      "text": "$(li)$(l)Lich Bane:$() Twilight Crystal II, Crepusculum Shard III$(li)$(l)Light:$() Amber, Crystallized Menril, Quicksilver, Elementium, HOP Graphite and 32 more$(li)$(l)Lucky:$() Prosperity, Ianthium, Citrine Shard, Enchanted Metal, Palis Crystal and 36 more$(li)$(l)Lucky Catch:$() Lava Crab Claw II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Lucky Catch:$() Lava Crab Claw II$(li)$(l)Lucky Strike:$() Hippogryph Talon II$(li)$(l)Lunar Fury:$() Elokosa Paw II, Moon Stone II$(li)$(l)Lustrous:$() Cinnabar, Refined Soulstone, Selenite, Allurite, Arcane Crystal and 81 more$(li)$(l)Magma Bite:$() Dying Ember II, Serpent Tooth II"
+      "text": "$(li)$(l)Lucky Strike:$() Hippogryph Talon II$(li)$(l)Lunar Fury:$() Elokosa Paw II, Moon Stone II$(li)$(l)Lustrous:$() Cinnabar, Refined Soulstone, Selenite, Allurite, Fluorite and 81 more$(li)$(l)Magma Bite:$() Dying Ember II, Serpent Tooth II"
     },
     {
       "type": "patchouli:text",
@@ -42,7 +42,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Reach:$() Ender Crystal, Enderite II, Endbound Alloy III, Rifting Metal III, Celestial Pearl IV and 1 more$(li)$(l)Recall:$() End Steel, Endbound Alloy III$(li)$(l)Refractive:$() Black Quartz, Quartz Enriched Copper, Quartz Enriched Iron, Glowstone Hook, Allurite and 35 more"
+      "text": "$(li)$(l)Reach:$() Ender Crystal, Enderite II, Endbound Alloy III, Rifting Metal III, Celestial Pearl IV and 1 more$(li)$(l)Recall:$() End Steel, Endbound Alloy III$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Glowstone Hook, Allurite, Black Quartz and 35 more"
     },
     {
       "type": "patchouli:text",

@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Refractive:$() Black Quartz, Quartz Enriched Copper, Quartz Enriched Iron, Allurite, Certus Quartz and 23 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() End Gobber, Primordial Pearl III, Endbound Alloy, Eclipse Alloy III, Adaminite III and 7 more"
+      "text": "$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Allurite, Black Quartz, Certus Quartz and 23 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() End Gobber, Primordial Pearl III, Endbound Alloy, Eclipse Alloy III, Adaminite III and 7 more"
     },
     {
       "type": "patchouli:text",
@@ -18,11 +18,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Soul Leech:$() Crimson Gem II, Lifestealer Bone III$(li)$(l)Soul Reaping:$() Imbued Bones II, Ambergild II$(li)$(l)Soulbound:$() Soularium, Grimsteel, Soul Shard, Spirit Steel, Wraithbound Iesnium and 3 more$(li)$(l)Source Attuned:$() Sourcesalt III$(li)$(l)Spellbound:$() Quadrivium Gold III"
+      "text": "$(li)$(l)Soul Leech:$() Crimson Gem II, Lifestealer Bone III$(li)$(l)Soul Reaping:$() Ambergild II, Imbued Bones III$(li)$(l)Soulbound:$() Soularium, Grimsteel, Soul Shard, Spirit Steel, Wraithbound Iesnium and 3 more$(li)$(l)Source Attuned:$() Sourcesalt III$(li)$(l)Spellbound:$() Quadrivium Gold III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Starlit Fluix, Purple Geode, Resonating Gem and 15 more$(li)$(l)Sturdy:$() Treated Wood, Compressed Iron, Dielectric Rod, Enori Crystal, Bluff Rod II and 20 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II, Knightly Mithril III"
+      "text": "$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Starlit Fluix, Purple Geode, Resonating Gem and 15 more$(li)$(l)Sturdy:$() Treated Wood, Compressed Iron, Dielectric Rod, Enori Crystal, Bone Handle II and 20 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II, Knightly Mithril III"
     },
     {
       "type": "patchouli:text",

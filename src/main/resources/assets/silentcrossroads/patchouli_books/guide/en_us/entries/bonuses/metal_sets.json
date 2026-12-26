@@ -19,11 +19,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Nefarious:$() Soulguard IV$(li)$(l)Neutronium:$() Dense Matter IV$(li)$(l)Unobtainium:$() Dense Matter IV$(li)$(l)Unobtainium-Allthemodium Alloy:$() Bulwark IV$(li)$(l)Unobtainium-Vibranium Alloy:$() Warborn IV$(li)$(l)Adaminite:$() Bulwark IV"
+      "text": "$(li)$(l)Cursium:$() Bloodthirst IV$(li)$(l)Nefarious:$() Soulguard IV$(li)$(l)Neutronium:$() Dense Matter IV$(li)$(l)Unobtainium:$() Dense Matter IV$(li)$(l)Unobtainium-Allthemodium Alloy:$() Bulwark IV$(li)$(l)Unobtainium-Vibranium Alloy:$() Warborn IV"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Charged Void Metal:$() Void IV$(li)$(l)Crimson Metal:$() Bloodthirst IV$(li)$(l)Crystal Matrix:$() Warborn IV$(li)$(l)Cursium:$() Bloodthirst IV$(li)$(l)Gaia Spirit Ingot:$() Verdant IV$(li)$(l)Ichorium:$() Hallowed IV$(li)$(l)Insanium:$() Warborn IV"
+      "text": "$(li)$(l)Adaminite:$() Bulwark IV$(li)$(l)Charged Void Metal:$() Void IV$(li)$(l)Crimson Metal:$() Bloodthirst IV$(li)$(l)Crystal Matrix:$() Warborn IV$(li)$(l)Gaia Spirit Ingot:$() Verdant IV$(li)$(l)Ichorium:$() Hallowed IV$(li)$(l)Insanium:$() Warborn IV"
     },
     {
       "type": "patchouli:text",

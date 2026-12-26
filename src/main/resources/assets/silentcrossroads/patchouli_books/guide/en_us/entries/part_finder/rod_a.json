@@ -10,11 +10,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Accelerate:$() Artronic Gold, Energized Steel, Overcharged Gold, Quicksilver, Restonia Crystal and 39 more$(li)$(l)Adamant:$() Bedrockium, Abyssal Bedrockium II, Knightmetal III, Elvenguard Steel III, Knightly Mithril III and 3 more"
+      "text": "$(li)$(l)Accelerate:$() Uraninite, Artronic Gold, Energized Steel, Overcharged Gold, Quicksilver and 39 more$(li)$(l)Adamant:$() Bedrockium, Abyssal Bedrockium II, Knightmetal III, Elvenguard Steel III, Knightly Mithril III and 3 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Ancient:$() Ancient Metal, Echo Shard II, Abyssal Bedrockium, Dreadbastion Alloy$(li)$(l)Aquatic:$() Driftwood, Fish Bone, Blue Geode, Cuttlebone II, Prismarine Rod II and 3 more$(li)$(l)Arcane Focus:$() Arcane Ingot II, Runeforged Mithril II, Spellwoven Zeiton II"
+      "text": "$(li)$(l)Ancient:$() Ancient Metal, Echo Shard II, Abyssal Bedrockium, Dreadbastion Alloy$(li)$(l)Aquatic:$() Driftwood, Fish Bone, Prismarine Rod II, Blue Geode, Cuttlebone II and 3 more$(li)$(l)Arcane Focus:$() Arcane Ingot II, Runeforged Mithril II, Spellwoven Zeiton II"
     },
     {
       "type": "patchouli:text",
@@ -22,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Bonded:$() Constantan, Buddysteel, Wrought Iron III, Ironclad Composite III, Mossbound Iron III and 1 more$(li)$(l)Bounce:$() Ridiculite, Bouncing Gildsteel$(li)$(l)Brilliant:$() Arcane Crystal, Citrine Shard, Enchanted Metal, Palis Crystal, Umbral Arcanite and 2 more$(li)$(l)Brittle:$() Graphite II"
+      "text": "$(li)$(l)Bonded:$() Constantan, Buddysteel, Wrought Iron III, Ironclad Composite III, Mossbound Iron III and 1 more$(li)$(l)Bounce:$() Ridiculite, Bouncing Gildsteel$(li)$(l)Brilliant:$() Citrine Shard, Enchanted Metal, Palis Crystal, Arcane Crystal, Empowered Palis Crystal and 2 more$(li)$(l)Brittle:$() Graphite II"
     },
     {
       "type": "patchouli:text",
@@ -34,7 +34,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Crippling:$() Dielectric Rod, Froststeel, Frostpulse Steel, Frostcircuit Steel II$(li)$(l)Crude:$() Andesite Alloy II, Quartzsteel II, Gearwright Alloy II, Rocky Shell$(li)$(l)Crushing:$() Neutronium III, Draconic Vibranium III, Event Horizon Alloy III, Neutronic Draconium III"
+      "text": "$(li)$(l)Crippling:$() Dielectric Rod, Froststeel, Frostpulse Steel, Frostcircuit Steel II$(li)$(l)Crude:$() Andesite Alloy II, Quartzsteel II, Rocky Shell, Gearwright Alloy II$(li)$(l)Crushing:$() Neutronium III, Draconic Vibranium III, Event Horizon Alloy III, Neutronic Draconium III"
     },
     {
       "type": "patchouli:text",
@@ -42,7 +42,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Dragon Strike: Ice:$() Ice Dragonsteel III, Frostforged Steel III, Glacial Gaiasteel III$(li)$(l)Dragon Strike: Lightning:$() Lightning Dragonsteel III, Stormcharged Steel III, Stormbloom Dragonsteel III$(li)$(l)Dread:$() Witchcraft Bone III$(li)$(l)Earthen Resonance:$() Soulgilt"
+      "text": "$(li)$(l)Dragon Strike: Ice:$() Ice Dragonsteel III, Frostforged Steel III, Glacial Gaiasteel III$(li)$(l)Dragon Strike: Lightning:$() Lightning Dragonsteel III, Stormcharged Steel III, Stormbloom Dragonsteel III$(li)$(l)Dread:$() Witchcraft Bone III$(li)$(l)Earthen Resonance:$() Soulgilt II"
     },
     {
       "type": "patchouli:text",

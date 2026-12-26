@@ -38,14 +38,14 @@
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/zeiton",
       "title": "Zeiton",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1350 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Lustrous II, Temporal II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): rare ore in the Overworld.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1490 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Lustrous II, Temporal II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): rare ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_ingots_zeiton"
     },
     {
       "type": "patchouli:spotlight",
       "item": "tag:c:ingots/zeiton_steel",
       "title": "Zeiton Steel",
-      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1800 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Sturdy II, Hard II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Zeiton.",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1800 durability.$(br)$(metal)$(l)Traits:$() Accelerate II, Sturdy II, Hard II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Zeiton.",
       "flag": "silentcrossroads_tag_c_ingots_zeiton_steel"
     }
   ],

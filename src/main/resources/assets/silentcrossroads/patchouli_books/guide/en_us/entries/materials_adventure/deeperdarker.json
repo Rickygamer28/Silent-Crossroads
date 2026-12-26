@@ -33,7 +33,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/sculk_bone",
       "title": "Sculk Bone",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Echo Sense III, Flexible III (handle).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): dropped by mobs in the Otherside (somewhere dangerous).",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Echo Sense III, Flexible III (handle).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Otherside (somewhere dangerous).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_sculk_bone"
     },
     {

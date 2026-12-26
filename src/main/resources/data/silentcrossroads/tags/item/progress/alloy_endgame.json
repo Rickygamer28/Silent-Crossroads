@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "silentcrossroads:voidcursed_metal_ingot",
+      "required": false
+    },
+    {
       "id": "silentcrossroads:awakened_red_matter_ingot",
       "required": false
     },
@@ -31,6 +35,10 @@
     },
     {
       "id": "silentcrossroads:event_horizon_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "silentcrossroads:doomforged_matter_ingot",
       "required": false
     },
     {

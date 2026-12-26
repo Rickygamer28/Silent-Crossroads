@@ -62,10 +62,6 @@
       "required": false
     },
     {
-      "id": "silentcrossroads:soulgilt_ingot",
-      "required": false
-    },
-    {
       "id": "silentcrossroads:mana_iridium_ingot",
       "required": false
     },

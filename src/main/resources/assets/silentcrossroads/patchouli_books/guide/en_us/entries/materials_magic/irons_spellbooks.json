@@ -26,7 +26,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/cinder_essence",
       "title": "Cinder Essence",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Pyromancy III, Fiery Forge III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (citadel_keeper).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Pyromancy II, Fiery Forge II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): a boss drop (citadel_keeper).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_cinder_essence"
     },
     {
@@ -40,7 +40,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/divine_soulshard",
       "title": "Divine Soulshard",
-      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Divinity III, Cure Wither I (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (fire_boss).",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Divinity IV, Cure Wither I (setting).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (fire_boss).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_divine_soulshard"
     },
     {
@@ -75,7 +75,7 @@
       "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/icy_fang",
       "title": "Icy Fang",
-      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Cryomancy II, Chilled II, Crippling II (tip).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Cryomancy II, Chilled II, Crippling II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_icy_fang"
     },
     {

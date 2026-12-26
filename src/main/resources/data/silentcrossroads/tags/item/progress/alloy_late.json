@@ -6,10 +6,6 @@
       "required": false
     },
     {
-      "id": "silentcrossroads:voidcursed_metal_ingot",
-      "required": false
-    },
-    {
       "id": "silentcrossroads:hellforged_steel_ingot",
       "required": false
     },
@@ -131,10 +127,6 @@
     },
     {
       "id": "silentcrossroads:bountiful_insanite_ingot",
-      "required": false
-    },
-    {
-      "id": "silentcrossroads:doomforged_matter_ingot",
       "required": false
     },
     {
