@@ -180,7 +180,8 @@ jobs:
           # the test pack run loads about 80 mods: more memory and time
           WAIT=900
           if [ "${{ matrix.setup }}" = "with-test-pack" ]; then printf "\n-Xmx8G\n" >> user_jvm_args.txt; WAIT=2400; fi
-          printf "online-mode=false\nlevel-type=minecraft\\:flat\nspawn-protection=0\n" > server.properties
+          # no watchdog: the self test's checks run in the first server tick, which takes over a minute with the whole test pack
+          printf "online-mode=false\nlevel-type=minecraft\\:flat\nspawn-protection=0\nmax-tick-time=-1\n" > server.properties
           # "stop" is queued on the console and runs as soon as the server is up
           (sleep 5; echo "silentcrossroads check_casting"; sleep 3; echo "silentcrossroads export materials"; echo "silentcrossroads export materials alloys"; sleep 3; echo stop) | timeout $WAIT ./run.sh nogui > console.log 2>&1 || true
           grep -q "Done (" logs/latest.log && echo "SERVER STARTED" || (echo "SERVER DID NOT START"; tail -120 console.log)
