@@ -1,4 +1,2 @@
 # Mods the test pack's client needs on top of .github/test-pack-mods.txt (client-only dependencies), for the Gallery run.
 athena 841890 8061947
-lambdynamiclights 393442 10123501
-sodium 394468 10139633

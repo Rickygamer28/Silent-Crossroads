@@ -2,7 +2,7 @@
 # project and file ids (from the pack's minecraftinstance.json). Used by the with-test-pack server test.
 # Silent Gear, Productive Metalworks and Silent Gear Metalworks come from the workflow itself.
 # Every other mod in the test pack too (material mods without an alloy, and their libraries), since 2026-12, so the
-# server test and the gallery load the whole pack as it is played. Updated from minecraftinstance.json.
+# server test loads the whole pack as it is played. Updated from minecraftinstance.json.
 aaron 1384284 9935070
 actually-additions 228404 8281896
 allthemodium 364466 9143638
@@ -112,6 +112,7 @@ integrated-dynamics 236307 10624816
 common-capabilities 247007 10572738
 enigmatic-legacy-plus 1391021 9141458
 caelus 308989 5694215
+# --- server test only below: the gallery client stops here (the whole pack is too much for its runner)
 alex-s-mobs-unofficial-port 1415721 7528193
 another-config-manager 1719301 9838143
 antarchy 1504802 10555813
