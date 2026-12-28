@@ -250,6 +250,14 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/brood_claw_fossil",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/brood_scale_fossil",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/brutalfly_wing",
       "required": false
     },

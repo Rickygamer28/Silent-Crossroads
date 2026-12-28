@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Coatings cover a tool's or armor piece's head. 231 Silent Crossroads materials make coatings, with 253 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Abyssal Bulwark:$() Abyssal Bedrockium II"
+      "text": "Coatings cover a tool's or armor piece's head. 233 Silent Crossroads materials make coatings, with 255 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Abyssal Bulwark:$() Abyssal Bedrockium II"
     },
     {
       "type": "patchouli:text",

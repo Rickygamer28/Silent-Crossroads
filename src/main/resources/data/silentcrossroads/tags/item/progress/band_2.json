@@ -782,6 +782,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/light_fury_scale",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/lionfish_spike",
       "required": false
     },

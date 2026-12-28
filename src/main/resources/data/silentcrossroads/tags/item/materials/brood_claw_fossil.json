@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:claw_fossil",
+      "required": false
+    }
+  ]
+}

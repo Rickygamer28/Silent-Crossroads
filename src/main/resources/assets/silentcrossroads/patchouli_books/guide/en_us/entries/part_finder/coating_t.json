@@ -22,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Void Hunger:$() Phantom Voidmetal III, Voidcursed Metal II$(li)$(l)Void Rift:$() Void Core, Enderite, Endbound Alloy$(li)$(l)Void Ripper:$() Void Worm III$(li)$(l)Void Ward:$() Arcanus Dark Matter, End Steel, Purple Geode, End Gobber, Nightmare Scale and 23 more"
+      "text": "$(li)$(l)Void Hunger:$() Phantom Voidmetal III, Voidcursed Metal II$(li)$(l)Void Rift:$() Void Core, Enderite, Endbound Alloy$(li)$(l)Void Ripper:$() Void Worm III$(li)$(l)Void Ward:$() Arcanus Dark Matter, End Steel, Purple Geode, End Gobber, Nightmare Scale and 23 more$(li)$(l)Ward Shell:$() Brood Scale Fossil III"
     },
     {
       "type": "patchouli:text",
