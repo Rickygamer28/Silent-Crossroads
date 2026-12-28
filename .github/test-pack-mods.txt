@@ -1,6 +1,8 @@
 # The test pack's mods that Crossroads alloys need, with their required dependencies, as CurseForge
 # project and file ids (from the pack's minecraftinstance.json). Used by the with-test-pack server test.
 # Silent Gear, Productive Metalworks and Silent Gear Metalworks come from the workflow itself.
+# Every other mod in the test pack too (material mods without an alloy, and their libraries), since 2026-12, so the
+# server test loads the whole pack as it is played. Updated from minecraftinstance.json.
 aaron 1384284 9935070
 actually-additions 228404 8281896
 allthemodium 364466 9143638
@@ -9,14 +11,14 @@ architectury-api 419699 9608861
 ars-nouveau 401955 9924713
 astral-sorcery 241721 9281073
 ato-all-the-ores 405593 7825464
-botania-revived 1725641 10478168
+botania-revived 1725641 10586591
 brandon-s-core 231382 7130990
 cloth-config-api-fabric-forge-neoforge 348521 10271212
 codechicken-lib-1-8 242818 10539768
 create 328085 7963363
 cucumber-library 272335 8035802
 curios-api 309927 9806453
-cyclops-core 232758 10571540
+cyclops-core 232758 10643032
 databank 1181408 9402867
 draconic-additions 314515 8771137
 draconic-evolution 223565 8797042
@@ -24,7 +26,7 @@ eidolon-repraised 870250 9825698
 embers-re-ignited 1579725 9130942
 ender-io 64578 10311053
 epic-knights-shields-armor-and-weapons-f 509041 9238324
-evilcraft 74610 9775993
+evilcraft 74610 10624855
 excessive-utilities 1482270 10247502
 exclusions-lib 1108052 7502579
 forbidden-and-arcanus 309858 9308904
@@ -39,7 +41,7 @@ iron-s-lib 1492763 10346678
 iron-s-spells-n-spellbooks 855414 10427295
 jupiter 1072905 7738312
 just-dire-things 1002348 7463040
-kotlin-for-forge 351264 9641139
+kotlin-for-forge 351264 10656689
 l-ender-s-cataclysm 551586 8931182
 lionfish-api 1001614 8345326
 lithostitched 936015 9170709
@@ -47,12 +49,12 @@ lodestone 616457 7264731
 malum 484064 7307339
 mekanism 268560 10477457
 modonomicon 538392 10570522
-moonlight-lib 499980 10546788
+moonlight-lib 499980 10616373
 mystical-agradditions 256247 10129656
 mystical-agriculture 246640 10120346
 observerlib 316833 8726128
 occultism 361026 10080419
-oritech 1030830 9872030
+oritech 1030830 10620294
 owo-lib 532610 9215303
 pastel 1264556 7591337
 patchouli 306770 7730942
@@ -61,8 +63,8 @@ powah-rearchitected 633483 8011715
 project-expansion 579177 10406916
 projecte 226410 6611984
 randomium-ore 523013 9198305
-re-avaritia-forge-fabric-neoforge 623969 10551930
-refined-storage 243076 10555279
+re-avaritia-forge-fabric-neoforge 623969 10581020
+refined-storage 243076 10608124
 smartbrainlib-forge-fabric-quilt 661293 7055149
 thaumaturge 1628024 9815157
 thaumaturge-tech-compats 1801758 10344885
@@ -106,7 +108,61 @@ resourceful-lib 570073 5973188
 resourceful-config 714059 6467772
 common-storage-lib 1028211 8421542
 pneumaticcraft-repressurized 281849 9363728
-integrated-dynamics 236307 10571440
+integrated-dynamics 236307 10624816
 common-capabilities 247007 10572738
 enigmatic-legacy-plus 1391021 9141458
 caelus 308989 5694215
+# --- server test only below: the gallery client stops here (the whole pack is too much for its runner)
+alex-s-mobs-unofficial-port 1415721 7528193
+another-config-manager 1719301 9838143
+antarchy 1504802 10555813
+anthology-time-space-api 1741821 10453751
+antos-computer-quests-guidebook 1700593 10176347
+aquaculture-2 60028 9426623
+blueprint 382216 10326879
+book-of-dragons 1413424 10636945
+born-in-chaos 686437 8268280
+buddycards 425991 10042895
+citadel-unofficial-port 1415723 7982052
+companions 1300341 9732364
+critters-and-companions 574913 10169585
+deeper-and-darker 659011 8201775
+fancy-tab-sections 1537163 10545472
+fauna-engine 1766276 10638463
+flux-networks 248020 6089446
+hammerlib 247401 10595472
+hexerei 548599 6376510
+hybrid-api-hapi 883374 10069179
+hybrid-aquatic 834427 10067964
+infinite-dimensions 981829 8899025
+integrated-api 817709 10047679
+jade 324717 8591319
+just-enough-items-jei 238222 9882346
+knight-lib 1105855 10058217
+knight-quest-reforged 1018043 9490146
+libtooltips 1370245 10225215
+mekanism-generators 268566 10477463
+mekanism-tools 268567 10477467
+mezzconfig 1689768 10459378
+mowzie-s-mobs 250498 7760267
+platform 997634 9318519
+quark 243121 10608123
+reveriegear-silentgear-extension 1541739 10326971
+shadered-compat-fix 1741277 10639718
+silent-gear-catalog 1686839 10104604
+silent-gear-shuriken 1565789 9930250
+silent-lib-silentlib 242998 7935618
+silent-s-gems 220311 7512691
+sizeable-foliage 1601832 9722094
+solar-flux-reborn 246974 6776635
+starcatcher 1357603 10651205
+supplementaries 412082 10616413
+thaumaturgic-wonders 1806408 10573387
+thaumic-twilight 1832615 10309752
+the-bumblezone-neoforge-forge 362479 10627462
+tide-2 884685 8570111
+upgrade-aquatic 326895 10403991
+vanilla-backport 417430 9318571
+wd-s-selling-bin 1483881 10559360
+yetanotherconfiglib 667299 7437845
+zeta 968868 9804404
