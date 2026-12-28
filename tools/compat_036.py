@@ -166,6 +166,11 @@ P = {
                       ["twilightforest:raven_feather", "eidolon_repraised:raven_feather"], "M", {"fletching": []}),
     "resplendent_feather": ("Resplendent Feather", 0xFFB3575E, ["organic", "advanced"], ["pastel:resplendent_feather"], "L",
                             {"fletching": []}),
+    # ---- Antarchy 2.6: brood fossils, a cleared Brood Womb's reward (or brushed from crystallized amber)
+    "brood_claw_fossil": ("Brood Claw Fossil", 0xFF898C56, ["organic", "advanced"], ["antarchy:claw_fossil"], "L",
+                          {"tip": ["jagged", "sc:heavy_blow"]}),
+    "brood_scale_fossil": ("Brood Scale Fossil", 0xFF848852, ["organic", "advanced"], ["antarchy:scale_fossil"], "L",
+                           {"coating": ["sc:scaled", "sc:ward_shell"]}),
     # ---- Antarchy 2.6: Antzilla, the boss summoned in Cavaryn
     "antzilla_scale": ("Antzilla Scale", 0xFF4F7A3A, ["organic", "endgame"], ["antarchy:antzilla_scale"], "X",
                        {"coating": ["sc:radiation_shield", "sc:scaled", "bastion"]}),

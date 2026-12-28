@@ -343,6 +343,14 @@
   "item": "naturesaura:gold_fiber",
   "mod": "naturesaura"
  },
+ "brood_claw_fossil": {
+  "item": "antarchy:claw_fossil",
+  "mod": "antarchy"
+ },
+ "brood_scale_fossil": {
+  "item": "antarchy:scale_fossil",
+  "mod": "antarchy"
+ },
  "brutalfly_wing": {
   "item": "antarchy:brutalfly_wing",
   "mod": "antarchy"
@@ -1494,6 +1502,10 @@
  "lifestealer_bone": {
   "item": "born_in_chaos_v1:lifestealer_bone",
   "mod": "born_in_chaos_v1"
+ },
+ "light_fury_scale": {
+  "item": "bookofdragons:lightfury_scales",
+  "mod": "bookofdragons"
  },
  "lightning_dragon_heart": {
   "item": "iceandfire:lightning_dragon_heart",

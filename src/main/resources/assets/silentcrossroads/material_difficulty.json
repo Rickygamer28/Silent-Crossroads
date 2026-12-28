@@ -675,6 +675,18 @@
   "d": 1.25,
   "src": "crafted"
  },
+ "brood_claw_fossil": {
+  "band": 3,
+  "d": 3.5,
+  "dim": "antarchy",
+  "src": "chest"
+ },
+ "brood_scale_fossil": {
+  "band": 3,
+  "d": 3.5,
+  "dim": "antarchy",
+  "src": "chest"
+ },
  "brutalfly_wing": {
   "band": 3,
   "d": 3.0,
@@ -2975,6 +2987,13 @@
   "d": 3.0,
   "dim": "overworld",
   "src": "boss"
+ },
+ "light_fury_scale": {
+  "band": 2,
+  "d": 2.5,
+  "danger": true,
+  "dim": "overworld",
+  "src": "mob"
  },
  "lightning_dragon_heart": {
   "band": 4,

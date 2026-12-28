@@ -7887,6 +7887,12 @@
     "per_kill": 2.0
    }
   ],
+  "bookofdragons:lightfury_scales": [
+   {
+    "mob": "bookofdragons:lightfury",
+    "per_kill": 5.5
+   }
+  ],
   "bookofdragons:monstrousnightmare_scales": [
    {
     "mob": "bookofdragons:monstrousnightmare",

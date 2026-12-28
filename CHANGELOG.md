@@ -2,7 +2,17 @@
 
 ## Next release (since 0.38.1, not released yet)
 
+### New materials
+
+- **Light Fury Scales** (Book of Dragons 1.4.3): a coating from the new Light Fury, the Night Fury's white cousin,
+  with Light, Radiant and Shade.
+- **Brood Claw Fossil** and **Brood Scale Fossil** (Antarchy 2.6): the fossils a Brood Womb gives once its bugs are
+  beaten. The claw is a tip (Jagged, Heavy Blow) and the scale a coating (Scaled, Ward Shell).
+
 <!-- BALANCE START: tools/balance_changelog.py --changelog rewrites this part; run it again just before a release -->
+
+### Balance changes since 0.38.1
+
 <!-- BALANCE END -->
 
 ## 0.38.1

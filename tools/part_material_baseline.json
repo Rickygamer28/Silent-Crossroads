@@ -732,6 +732,34 @@
    ]
   }
  },
+ "brood_claw_fossil": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
+ "brood_scale_fossil": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
  "brutalfly_wing": {},
  "brute_tusk": {
   "silentgear:tip": {
@@ -3358,6 +3386,22 @@
    "harvest_speed": [
     0.1,
     "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "light_fury_scale": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.25,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.5,
+    "ADD"
+   ],
+   "rarity": [
+    18.0,
+    "ADD"
    ]
   }
  },

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:scale_fossil",
+      "required": false
+    }
+  ]
+}

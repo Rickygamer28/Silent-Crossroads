@@ -62,6 +62,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/light_fury_scale",
+      "title": "Light Fury Scales",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Light II, Radiant II, Shade II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_light_fury_scale"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/monstrous_nightmare_scale",
       "title": "Monstrous Nightmare Scales",
       "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fiery II, Fireproof I, Fiery Forge II (coating).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld (somewhere dangerous).",

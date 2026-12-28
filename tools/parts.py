@@ -290,6 +290,9 @@ PARTS = {
                      {"coating": coating(0.25, 2.5, 18, ("accelerate", 2))}),
     "night_fury_scale": ("Night Fury Scales", 0xFF22222E, ["organic", "advanced"], ["bookofdragons:nightfury_scales"],
                          {"coating": coating(0.25, 2.5, 18, ("kitty_vision", 1), ("light", 2))}),
+    # Book of Dragons 1.4.3: the Light Fury, the Night Fury's white cousin
+    "light_fury_scale": ("Light Fury Scales", 0xFFE6E4DA, ["organic", "advanced"], ["bookofdragons:lightfury_scales"],
+                         {"coating": coating(0.25, 2.5, 18, ("light", 2), ("fiery", 1))}),
     "fireproof_scalemail": ("Fireproof Scalemail", 0xFFA84A2A, ["organic", "cloth", "advanced"],
                             ["bookofdragons:fireproof_scalemail"],
                             {"lining": lining(0.0, ("flame_ward", 1), ("heat_resistant", 2)),

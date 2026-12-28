@@ -26,15 +26,19 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Primordial Ichor:$() Primordial Ichorium II$(li)$(l)Pyromancy:$() Pyrium II, Sunforged Pyrium II, Wyrmflame Draconium III$(li)$(l)Quantum Tunnel:$() Quantum Alloy II$(li)$(l)Radiation Shield:$() Atomic Alloy II, Dwarf Star Alloy II, Collapsar Steel II, Antimatter IV, Antzilla Scale IV and 2 more"
+      "text": "$(li)$(l)Primordial Ichor:$() Primordial Ichorium II$(li)$(l)Pyromancy:$() Pyrium II, Sunforged Pyrium II, Wyrmflame Draconium III$(li)$(l)Quantum Tunnel:$() Quantum Alloy II$(li)$(l)Radiant:$() Light Fury Scales II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Reach:$() Prescient Crystal II, Enderite II$(li)$(l)Recall:$() End Steel, Enderite II, Endbound Alloy III$(li)$(l)Red Matter Plate:$() Red Matter$(li)$(l)Refractive:$() Rose Quartz, Amethyst Crab Shell, Dragonstone, Crystal Matrix"
+      "text": "$(li)$(l)Radiation Shield:$() Atomic Alloy II, Dwarf Star Alloy II, Collapsar Steel II, Antimatter IV, Antzilla Scale IV and 2 more$(li)$(l)Reach:$() Prescient Crystal II, Enderite II$(li)$(l)Recall:$() End Steel, Enderite II, Endbound Alloy III$(li)$(l)Red Matter Plate:$() Red Matter"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Renew:$() Blood Sac II, Terrasteel II, Fiery Blood III, Awakened Supremium II, Primordial Pearl III and 14 more$(li)$(l)Replant:$() Tertium, Imperium, Imperial Perfection, Supremium, Awakened Supremium and 4 more$(li)$(l)Rustic:$() Bison Fur II"
+      "text": "$(li)$(l)Refractive:$() Rose Quartz, Amethyst Crab Shell, Dragonstone, Crystal Matrix$(li)$(l)Renew:$() Blood Sac II, Terrasteel II, Fiery Blood III, Awakened Supremium II, Primordial Pearl III and 14 more$(li)$(l)Replant:$() Tertium, Imperium, Imperial Perfection, Supremium, Awakened Supremium and 4 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Rustic:$() Bison Fur II"
     }
   ]
 }
