@@ -191,12 +191,12 @@ villagerstradingplus 1635301 9346744
 monster-plus 676418 6052118
 dungeon-now-loading-1-21-1-port 1585912 8318910
 #~ caverns-and-chasms 438005 8155745
-fossils-and-archaeology-legacy 409838 6244667
-naturalist 627986 8524135
+#~ fossils-and-archaeology-legacy 409838 6244667
+#~ naturalist 627986 8524135
 #~ environmental 388992 10479661
 #~ atmospheric 362393 10403968
-friends-and-foes-forge 602059 10449546
-better-archeology 835687 9099893
+#~ friends-and-foes-forge 602059 10449546
+#~ better-archeology 835687 9099893
 jurassic-revived 1343227 10593870
 travelers-lib 1329597 9364791
 oreganized 769203 10254311
