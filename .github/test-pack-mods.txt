@@ -180,7 +180,7 @@ replication 638351 9629335
 create-alloyed 564792 8951273
 northstar-redux 1318310 8954734
 goetied 1465175 8679512
-ars-elemental 561470 7925324
+# ars-elemental 561470 10384458   (off: it crashes Eidolon Repraised at common setup)
 elemental-craft 395158 7789218
 datapack-anvil 432817 7380481
 alexs-caves-unofficial-port 1420348 7981977
