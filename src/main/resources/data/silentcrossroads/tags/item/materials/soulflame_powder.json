@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "monsterplus:soulflame_powder",
+      "required": false
+    }
+  ]
+}

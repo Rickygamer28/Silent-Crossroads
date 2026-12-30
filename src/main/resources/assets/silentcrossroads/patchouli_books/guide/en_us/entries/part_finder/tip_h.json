@@ -1,0 +1,48 @@
+{
+  "name": "Tips H-O",
+  "icon": "minecraft:diamond",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 261,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tips, traits H to O.$(br)$(li)$(l)Hard:$() Cobalt, Manganese, Iridium, Arcanus Dark Matter, Dark Iron and 62 more$(li)$(l)Heartwood:$() Creaking Heart II$(li)$(l)Heat-Resistant:$() Molybdenum, Dawnstone, Demon Metal, Red Geode, Blazegold and 22 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Heavy:$() Heavy Hook II$(li)$(l)Heavy Blow:$() Manganese, Hercules Horn II, Troll Tusk II, Brute Tusk III, Minotaur Horn III and 2 more$(li)$(l)Hive Friend:$() Bee Stinger$(li)$(l)Holy:$() Pewter, Selenite, Soulium, Source Gem, Hallowed Gold II and 17 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Hydra Bane:$() Exanimate Essence III$(li)$(l)Ichor Flow:$() Ichor III, Ichorium III, Primordial Ichorium III, Ichorglass Matrix III$(li)$(l)Imperial:$() Certus Quartz, Quartzsteel, Emeradic Crystal, Empowered Emeradic Crystal, Prescient Emerald and 2 more$(li)$(l)Infinity Edge:$() Eternium III, Infinity III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Jagged:$() Gold Hook, Iron Hook, Redstone Hook, Uraninite, Glowstone Hook and 50 more$(li)$(l)Keen Edge:$() Godforged Pearl IV$(li)$(l)Kindling:$() Magnesium$(li)$(l)Knockback:$() Quartzsteel, Black Steel, Gearwright Alloy$(li)$(l)Kraken Grip:$() Kraken Tooth III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Lich Bane:$() Twilight Crystal II, Crepusculum Shard III$(li)$(l)Light:$() Amber, Magnesium, Crystallized Menril, Dimensional Shard, Quicksilver and 41 more$(li)$(l)Lucky:$() Prosperity, Ianthium, Awakened Emerald, Citrine Shard, Enchanted Metal and 37 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Lucky Catch:$() Lava Crab Claw II$(li)$(l)Lucky Strike:$() Hippogryph Talon II$(li)$(l)Luminous:$() Ancient Crystal$(li)$(l)Lunar Fury:$() Elokosa Paw II, Moon Stone II$(li)$(l)Lustrous:$() Chromium, Cinnabar, Refined Soulstone, Selenite, Allurite and 93 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Magma Bite:$() Dying Ember II, Serpent Tooth II$(li)$(l)Magnetic:$() Ender Crystal, Draconium II, Manaforged Draconium II, Draconic Matter II, Nitro Crystal III and 8 more$(li)$(l)Malleable:$() Andesite Alloy, Cobalt, Constantan, Pewter, Quartz Enriched Copper and 56 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Mana Mend:$() Manasteel, Elementium, Elven Fluix, Skyborn Manasteel, Mana Diamond and 13 more$(li)$(l)Mana Regen:$() Quadrivium Gold III$(li)$(l)Mana Well:$() Mithril, Runic Starsteel II, Arcane Ingot II, Skyborne Mithril II, Runeforged Mithril II and 1 more$(li)$(l)ME Link:$() Fluix Pearl, Sky Osmium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Mermaid's Grace:$() Mermaid's Gem III$(li)$(l)Mighty:$() Dark Power Gem, Ludicrite II, Dark Matter II, Draconic Matter II, Evil Infused Iron II and 36 more$(li)$(l)Nitro:$() Nitroflame Dragonsteel III$(li)$(l)Ordo Seal:$() Ambergild II$(li)$(l)Organic:$() Amber, Inferium, Infused Iron, Soulium, Tertium and 5 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Overcharge:$() Resonance Shard III$(li)$(l)Overclocked:$() Prometheum III$(li)$(l)Overreach:$() Ichorglass Matrix III, Matrix Unobtainium III"
+    }
+  ]
+}

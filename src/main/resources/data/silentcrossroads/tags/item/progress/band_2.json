@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "#c:gems/ancient_crystal",
+      "required": false
+    },
+    {
       "id": "#c:gems/arcane_crystal",
       "required": false
     },
@@ -78,6 +82,14 @@
       "required": false
     },
     {
+      "id": "#c:gems/infused_diamond",
+      "required": false
+    },
+    {
+      "id": "#c:gems/jade",
+      "required": false
+    },
+    {
       "id": "#c:gems/luminous_crystal",
       "required": false
     },
@@ -95,6 +107,10 @@
     },
     {
       "id": "#c:gems/niotic_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/noctis_rozuli",
       "required": false
     },
     {
@@ -122,6 +138,10 @@
       "required": false
     },
     {
+      "id": "#c:gems/scarab_gem",
+      "required": false
+    },
+    {
       "id": "#c:gems/skyjade",
       "required": false
     },
@@ -130,11 +150,19 @@
       "required": false
     },
     {
+      "id": "#c:gems/spinel",
+      "required": false
+    },
+    {
       "id": "#c:gems/spirit_attuned_gem",
       "required": false
     },
     {
       "id": "#c:gems/spirited_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/turquoise",
       "required": false
     },
     {
@@ -147,6 +175,10 @@
     },
     {
       "id": "#c:gems/zanite",
+      "required": false
+    },
+    {
+      "id": "#c:gems/zirconia",
       "required": false
     },
     {
@@ -163,6 +195,10 @@
     },
     {
       "id": "#c:ingots/bedrockium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/beryllium",
       "required": false
     },
     {
@@ -187,6 +223,14 @@
     },
     {
       "id": "#c:ingots/cyanite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dark_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dark_iron",
       "required": false
     },
     {
@@ -226,6 +270,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/enhanced_redstone_ingot",
+      "required": false
+    },
+    {
       "id": "#c:ingots/froststeel",
       "required": false
     },
@@ -243,6 +291,10 @@
     },
     {
       "id": "#c:ingots/gravitite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/hafnium",
       "required": false
     },
     {
@@ -270,11 +322,19 @@
       "required": false
     },
     {
+      "id": "#c:ingots/necromium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/neptunium",
       "required": false
     },
     {
       "id": "#c:ingots/nichrome",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/niobium",
       "required": false
     },
     {
@@ -286,11 +346,27 @@
       "required": false
     },
     {
+      "id": "#c:ingots/rhodium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/silverleaf",
       "required": false
     },
     {
+      "id": "#c:ingots/sky_bronze",
+      "required": false
+    },
+    {
       "id": "#c:ingots/sky_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/sky_osmium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/sky_steel",
       "required": false
     },
     {
@@ -382,6 +458,14 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/anima_essence",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/animal_tooth",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/antlion_fur",
       "required": false
     },
@@ -394,6 +478,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/artifact_shards",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/ashen_fabric",
       "required": false
     },
@@ -403,6 +491,10 @@
     },
     {
       "id": "#silentcrossroads:materials/awakened_feather",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/barnacle_tooth",
       "required": false
     },
     {
@@ -506,6 +598,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/creeper_shard",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/critter_pearl",
       "required": false
     },
@@ -586,6 +682,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/ectoplasm",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/elastic_tendon",
       "required": false
     },
@@ -651,6 +751,10 @@
     },
     {
       "id": "#silentcrossroads:materials/esoteric_spool",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ethereal_essence",
       "required": false
     },
     {
@@ -838,6 +942,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/mutant_skeleton_bone",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/naga_fang",
       "required": false
     },
@@ -866,6 +974,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/penguin_feather",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/permafrost_shard",
       "required": false
     },
@@ -891,6 +1003,10 @@
     },
     {
       "id": "#silentcrossroads:materials/poison_sac",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/pure_crystal",
       "required": false
     },
     {
@@ -939,6 +1055,10 @@
     },
     {
       "id": "#silentcrossroads:materials/sacred_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/savage_tooth",
       "required": false
     },
     {
@@ -1163,6 +1283,10 @@
     },
     {
       "id": "#silentcrossroads:materials/zeith_fur",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/zobster_claw",
       "required": false
     },
     {

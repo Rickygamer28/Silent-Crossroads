@@ -2,7 +2,7 @@
   "name": "Coatings T-Z",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 252,
+  "sortnum": 273,
   "pages": [
     {
       "type": "patchouli:text",
@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Worldbreaker:$() Piglich Heart III, Unobtainium II, Unobtainium-Vibranium Alloy II, Eternium II, Matrix Unobtainium II$(li)$(l)Wyrmflame:$() Wyrmflame Draconium II$(li)$(l)Wyrmheart:$() Wyrmheart Gobber$(li)$(l)Zero-G:$() Ostrum II"
+      "text": "$(li)$(l)Worldbreaker:$() Piglich Heart III, Unobtainium II, Unobtainium-Vibranium Alloy II, Eternium II, Matrix Unobtainium II$(li)$(l)Wyrmflame:$() Wyrmflame Draconium II$(li)$(l)Wyrmheart:$() Wyrmheart Gobber$(li)$(l)Zero-G:$() Martian Steel II, Ostrum II"
     }
   ]
 }

@@ -4,6 +4,10 @@
     {
       "id": "spawn:snail_shell",
       "required": false
+    },
+    {
+      "id": "naturalist:snail_shell",
+      "required": false
     }
   ]
 }

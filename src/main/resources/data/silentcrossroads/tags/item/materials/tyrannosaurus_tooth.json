@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fossilslegacy:tyrannosaurus_tooth",
+      "required": false
+    }
+  ]
+}

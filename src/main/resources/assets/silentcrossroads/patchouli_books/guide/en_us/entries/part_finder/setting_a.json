@@ -2,11 +2,11 @@
   "name": "Settings A-K",
   "icon": "minecraft:emerald",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 253,
+  "sortnum": 274,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Settings are the gem set into a ring or bracelet (Silent Gear's curios). 224 Silent Crossroads materials make settings, with 97 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Aer:$() Aer Vis Crystal"
+      "text": "Settings are the gem set into a ring or bracelet (Silent Gear's curios). 243 Silent Crossroads materials make settings, with 98 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Aer:$() Aer Vis Crystal"
     },
     {
       "type": "patchouli:text",
@@ -26,7 +26,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Cursed:$() Void Crystal II, Seed of Chaos, Vitium Vis Crystal, Empowered Void Crystal, Corrupted Arcane Crystal and 6 more$(li)$(l)Disjunction:$() Hydra Heart III$(li)$(l)Divinity:$() Divine Pearl, Divine Soulshard IV"
+      "text": "$(li)$(l)Cursed:$() Void Crystal II, Seed of Chaos, Vitium Vis Crystal, Empowered Void Crystal, Corrupted Arcane Crystal and 7 more$(li)$(l)Disjunction:$() Hydra Heart III$(li)$(l)Divinity:$() Divine Pearl, Divine Soulshard IV"
     },
     {
       "type": "patchouli:text",
@@ -34,23 +34,23 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Eldritch Spirit:$() Eldritch Spirit II$(li)$(l)Evoker:$() Phylactery Shard III$(li)$(l)Farsight:$() Allurite, Bloody Gadfly Eye II, Guster Eye II, Lucid Eye II, Resonating Gem II and 8 more$(li)$(l)Fiery Forge:$() Ember Crystal, Fire Essence, Blazing Quartz II, Blazing Crystal II, Crimson Wyrmstone and 6 more"
+      "text": "$(li)$(l)Eldritch Spirit:$() Eldritch Spirit II$(li)$(l)Evoker:$() Phylactery Shard III$(li)$(l)Farsight:$() Dimensional Shard, Allurite, Bloody Gadfly Eye II, Guster Eye II, Lucid Eye II and 9 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Frenzy:$() Manipulation Essence, Restonia Crystal, Charged Certus Quartz II, Storm Stone II, Empowered Restonia Crystal II and 7 more$(li)$(l)Gilded:$() Rose Quartz, Shimmerstone, Cthonic Gold II, Soulgilt II, Xpetrified Orb III and 1 more"
+      "text": "$(li)$(l)Fiery Forge:$() Ember Crystal, Fire Essence, Blazing Quartz II, Blazing Crystal II, Crimson Wyrmstone and 6 more$(li)$(l)Frenzy:$() Manipulation Essence, Restonia Crystal, Charged Certus Quartz II, Storm Stone II, Empowered Restonia Crystal II and 7 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Grasp:$() Certus Quartz, Charged Certus Quartz II, Fluix II, Fluix Pearl II, Prismatic Chaos II$(li)$(l)Harbinger's Bane:$() Withered Heart II, Nether Star III, Withering Soul III, Piglich Heart III$(li)$(l)Hazmat Grip:$() Plague Pearl III$(li)$(l)Heartwood:$() Creaking Heart II"
+      "text": "$(li)$(l)Gilded:$() Rose Quartz, Shimmerstone, Cthonic Gold II, Soulgilt II, Xpetrified Orb III and 1 more$(li)$(l)Grasp:$() Certus Quartz, Charged Certus Quartz II, Fluix II, Fluix Pearl II, Prismatic Chaos II$(li)$(l)Harbinger's Bane:$() Withered Heart II, Nether Star III, Withering Soul III, Piglich Heart III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Hibernate:$() Ambrosium II$(li)$(l)Hive Ambassador:$() Glistering Honey Crystal, Essence of the Bees$(li)$(l)Ignis:$() Ignis Vis Crystal$(li)$(l)Infernal Spirit:$() Infernal Spirit II$(li)$(l)Keen Edge:$() Gem Dust, Godforged Pearl IV"
+      "text": "$(li)$(l)Hazmat Grip:$() Plague Pearl III$(li)$(l)Heartwood:$() Creaking Heart II$(li)$(l)Hibernate:$() Ambrosium II$(li)$(l)Hive Ambassador:$() Glistering Honey Crystal, Essence of the Bees$(li)$(l)Ignis:$() Ignis Vis Crystal$(li)$(l)Infernal Spirit:$() Infernal Spirit II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Kitty Vision:$() Black Quartz, Shadowquartz Copper, Glutton Fish Eye, Cockatrice Eye, Topaz Shard and 5 more"
+      "text": "$(li)$(l)Keen Edge:$() Gem Dust, Godforged Pearl IV$(li)$(l)Kitty Vision:$() Black Quartz, Shadowquartz Copper, Glutton Fish Eye, Cockatrice Eye, Topaz Shard and 5 more"
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/animal_tooth"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFB6B081",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.animal_tooth"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 155.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:sharp"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:serrated"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

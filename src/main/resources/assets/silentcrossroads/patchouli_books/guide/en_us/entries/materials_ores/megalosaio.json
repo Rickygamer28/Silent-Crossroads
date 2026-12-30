@@ -1,0 +1,90 @@
+{
+  "name": "Megalo's AIO",
+  "icon": "minecraft:raw_iron",
+  "category": "silentcrossroads:materials_ores",
+  "sortnum": 195,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Megalo's AIO, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/chromium",
+      "title": "Chromium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 637 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Polished I (head); Sturdy I (handle).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_chromium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/cobalt",
+      "title": "Cobalt",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 572 durability.$(br)$(metal)$(l)Traits:$() Hard I, Malleable I, Frenzy I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_cobalt"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/hafnium",
+      "title": "Hafnium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1433 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant II, Heavy I, Radiation Shield II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_hafnium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/magnesium",
+      "title": "Magnesium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 557 durability.$(br)$(metal)$(l)Traits:$() Light I, Flammable I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_magnesium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/manganese",
+      "title": "Manganese",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 649 durability.$(br)$(metal)$(l)Traits:$() Hard I, Brittle II, Heavy Blow I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_manganese"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/molybdenum",
+      "title": "Molybdenum",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 589 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant I, Sturdy I, Searing I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_molybdenum"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/niobium",
+      "title": "Niobium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1498 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Conductive II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_niobium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/rhodium",
+      "title": "Rhodium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1382 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Refractive I, Gilded II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_rhodium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/scandium",
+      "title": "Scandium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2221 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Swiftness III (head); Light II (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Skyborne II.",
+      "flag": "silentcrossroads_tag_c_ingots_scandium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/tantalum",
+      "title": "Tantalum",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2070 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Heat-Resistant III, Bulwark III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "flag": "silentcrossroads_tag_c_ingots_tantalum"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/vanadium",
+      "title": "Vanadium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2120 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Hard III, Ironclad III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "flag": "silentcrossroads_tag_c_ingots_vanadium"
+    }
+  ],
+  "flag": "mod:megalosaio"
+}

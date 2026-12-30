@@ -2,7 +2,7 @@
   "name": "Epic Knights",
   "icon": "magistuarmory:textures/item/steel_chainmail.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 160,
+  "sortnum": 166,
   "pages": [
     {
       "type": "patchouli:text",

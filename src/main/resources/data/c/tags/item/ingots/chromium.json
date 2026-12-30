@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:chromium_ingot",
+      "required": false
+    }
+  ]
+}

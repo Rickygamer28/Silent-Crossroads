@@ -1,0 +1,48 @@
+{
+  "name": "ElementalCraft",
+  "icon": "minecraft:enchanted_book",
+  "category": "silentcrossroads:materials_magic",
+  "sortnum": 161,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from ElementalCraft: Pristine Air Gem, Pristine Earth Gem, Pristine Fire Gem, Pristine Water Gem and Pure Crystal.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/pristine_air_gem",
+      "title": "Pristine Air Gem",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2432 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Swiftness III (head); Light II (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Skyborne II.",
+      "flag": "silentcrossroads_tag_c_gems_pristine_air_gem"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/pristine_earth_gem",
+      "title": "Pristine Earth Gem",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2564 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Refractive I, Rooted III (head); Lucky III, Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Verdant II.",
+      "flag": "silentcrossroads_tag_c_gems_pristine_earth_gem"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/pristine_fire_gem",
+      "title": "Pristine Fire Gem",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2013 durability.$(br)$(metal)$(l)Traits:$() Fiery II, Refractive I, Kindling III (head); Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Ember II.",
+      "flag": "silentcrossroads_tag_c_gems_pristine_fire_gem"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/pristine_water_gem",
+      "title": "Pristine Water Gem",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2137 durability.$(br)$(metal)$(l)Traits:$() Aquatic III, Refractive I, Tidal III (head); Lucky III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Frost II.",
+      "flag": "silentcrossroads_tag_c_gems_pristine_water_gem"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/pure_crystal",
+      "title": "Pure Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_pure_crystal"
+    }
+  ],
+  "flag": "mod:elementalcraft"
+}

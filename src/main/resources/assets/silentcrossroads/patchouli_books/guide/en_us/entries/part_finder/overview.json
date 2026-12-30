@@ -2,7 +2,7 @@
   "name": "Using the Part Finder",
   "icon": "minecraft:spyglass",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 233,
+  "sortnum": 253,
   "pages": [
     {
       "type": "patchouli:text",

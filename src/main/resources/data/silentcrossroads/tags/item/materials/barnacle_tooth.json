@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "friendsandfoes:barnacle_tooth",
+      "required": false
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "name": "Handles R-Z",
   "icon": "minecraft:stick",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 245,
+  "sortnum": 266,
   "pages": [
     {
       "type": "patchouli:text",
@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Allurite, Black Quartz, Certus Quartz and 23 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() End Gobber, Primordial Pearl III, Endbound Alloy, Eclipse Alloy III, Adaminite III and 7 more"
+      "text": "$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Dimensional Shard, Allurite, Black Quartz and 29 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() End Gobber, Primordial Pearl III, Endbound Alloy, Eclipse Alloy III, Adaminite III and 7 more"
     },
     {
       "type": "patchouli:text",
@@ -22,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Starlit Fluix, Purple Geode, Resonating Gem and 15 more$(li)$(l)Sturdy:$() Treated Wood, Compressed Iron, Dielectric Rod, Enori Crystal, Bone Handle II and 20 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II, Knightly Mithril III"
+      "text": "$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Starlit Fluix, Purple Geode, Resonating Gem and 15 more$(li)$(l)Sturdy:$() Black Iron, Chromium, Treated Wood, Compressed Iron, Dielectric Rod and 27 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II, Knightly Mithril III"
     },
     {
       "type": "patchouli:text",

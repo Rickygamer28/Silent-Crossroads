@@ -3,6 +3,10 @@
   "item": "ars_nouveau:abjuration_essence",
   "mod": "ars_nouveau"
  },
+ "abyssal_dark_gem": {
+  "item": "monsterplus:dark_gem",
+  "mod": "monsterplus"
+ },
  "adamant": {
   "item": "oritech:adamant_ingot",
   "mod": "oritech"
@@ -79,6 +83,10 @@
   "item": "iceandfire:amphithere_feather",
   "mod": "iceandfire"
  },
+ "ancient_crystal": {
+  "item": "monsterplus:ancient_crystal",
+  "mod": "monsterplus"
+ },
  "ancient_metal": {
   "item": "cataclysm:ancient_metal_ingot",
   "mod": "cataclysm"
@@ -94,6 +102,14 @@
  "anglesite": {
   "item": "bigreactors:anglesite_crystal",
   "mod": "bigreactors"
+ },
+ "anima_essence": {
+  "item": "ars_elemental:anima_essence",
+  "mod": "ars_elemental"
+ },
+ "animal_tooth": {
+  "item": "naturalist:tooth",
+  "mod": "naturalist"
  },
  "antimatter": {
   "item": "mekanism:pellet_antimatter",
@@ -163,6 +179,10 @@
   "item": "twilightforest:armor_shard",
   "mod": "twilightforest"
  },
+ "artifact_shards": {
+  "item": "betterarcheology:artifact_shards",
+  "mod": "betterarcheology"
+ },
  "artron_crystal": {
   "item": "timevortex:artron_crystal",
   "mod": "timevortex"
@@ -191,6 +211,10 @@
   "item": "draconicevolution:awakened_draconium_ingot",
   "mod": "draconicevolution"
  },
+ "awakened_emerald": {
+  "item": "goety:magic_emerald",
+  "mod": "goety"
+ },
  "awakened_feather": {
   "item": "occultism:awakened_feather",
   "mod": "occultism"
@@ -198,6 +222,10 @@
  "awakened_supremium": {
   "item": "mysticalagriculture:awakened_supremium_ingot",
   "mod": "mysticalagriculture"
+ },
+ "barnacle_tooth": {
+  "item": "friendsandfoes:barnacle_tooth",
+  "mod": "friendsandfoes"
  },
  "basic_photovoltaic_cell": {
   "item": "solarflux:photovoltaic_cell_1",
@@ -235,6 +263,14 @@
   "item": "bigreactors:benitoite_crystal",
   "mod": "bigreactors"
  },
+ "beryllium": {
+  "item": "mekanismelements:ingot_beryllium",
+  "mod": "mekanismelements"
+ },
+ "better_gold": {
+  "item": "evolvedmekanism:ingot_better_gold",
+  "mod": "evolvedmekanism"
+ },
  "big_snail_shell": {
   "item": "spawn:big_snail_shell",
   "mod": "spawn"
@@ -250,6 +286,10 @@
  "bison_fur_strand": {
   "item": "alexsmobs:bison_fur",
   "mod": "alexsmobs"
+ },
+ "black_iron": {
+  "item": "extendedcrafting:black_iron_ingot",
+  "mod": "extendedcrafting"
  },
  "black_pearl": {
   "item": "hybrid_aquatic:black_pearl",
@@ -443,6 +483,10 @@
   "item": "immersive_mechanical:ingot_chrome",
   "mod": "immersive_mechanical"
  },
+ "chromium": {
+  "item": "megalosaio:chromium_ingot",
+  "mod": "megalosaio"
+ },
  "cinder_essence": {
   "item": "irons_spellbooks:cinder_essence",
   "mod": "irons_spellbooks"
@@ -462,6 +506,10 @@
  "cloggrum": {
   "item": "undergarden:cloggrum_ingot",
   "mod": "undergarden"
+ },
+ "cobalt": {
+  "item": "megalosaio:cobalt_ingot",
+  "mod": "megalosaio"
  },
  "cockatrice_eye": {
   "item": "iceandfire:cockatrice_eye",
@@ -519,6 +567,10 @@
   "item": "minecraft:creaking_heart",
   "mod": "vanillabackport"
  },
+ "creeper_shard": {
+  "item": "mutantmonsters:creeper_shard",
+  "mod": "mutantmonsters"
+ },
  "crepusculum_shard": {
   "item": "thaumictwilight:twilight_heart",
   "mod": "thaumictwilight"
@@ -567,6 +619,10 @@
   "item": "cataclysm:crystallized_coral_fragments",
   "mod": "cataclysm"
  },
+ "crystaltine": {
+  "item": "extendedcrafting:crystaltine_ingot",
+  "mod": "extendedcrafting"
+ },
  "cthonic_gold": {
   "item": "malum:cthonic_gold",
   "mod": "malum"
@@ -574,6 +630,10 @@
  "cupronickel": {
   "item": "modern_industrialization:cupronickel_ingot",
   "mod": "modern_industrialization"
+ },
+ "cursed_metal": {
+  "item": "goety:cursed_ingot",
+  "mod": "goety"
  },
  "cursium": {
   "item": "cataclysm:cursium_ingot",
@@ -595,9 +655,17 @@
   "item": "iceandfire:cyclops_eye",
   "mod": "iceandfire"
  },
+ "dark_alloy": {
+  "item": "goety:dark_ingot",
+  "mod": "goety"
+ },
  "dark_gem": {
   "item": "evilcraft:dark_gem",
   "mod": "evilcraft"
+ },
+ "dark_iron": {
+  "item": "graveyard:dark_iron_ingot",
+  "mod": "graveyard"
  },
  "dark_matter": {
   "item": "projecte:dark_matter",
@@ -691,6 +759,10 @@
   "item": "powah:dielectric_rod",
   "mod": "powah"
  },
+ "dimensional_shard": {
+  "item": "rftoolsbase:dimensionalshard",
+  "mod": "rftoolsbase"
+ },
  "disjunction_cloth": {
   "item": "thaumaturgicwonders:disjunction_cloth",
   "mod": "thaumaturgicwonders"
@@ -783,6 +855,14 @@
   "item": "alexsmobs:dropbear_claw",
   "mod": "alexsmobs"
  },
+ "dry_plant_fiber": {
+  "item": "northstar:dry_plant_fiber",
+  "mod": "northstar"
+ },
+ "durable_fabric": {
+  "item": "northstar:durable_fabric",
+  "mod": "northstar"
+ },
  "duratium": {
   "item": "oritech:duratium_ingot",
   "mod": "oritech"
@@ -814,6 +894,10 @@
  "eclipse_alloy": {
   "item": "justdirethings:eclipsealloy_ingot",
   "mod": "justdirethings"
+ },
+ "ectoplasm": {
+  "item": "goety:ectoplasm",
+  "mod": "goety"
  },
  "edelwood": {
   "item": "forbidden_arcanus:edelwood_stick",
@@ -927,6 +1011,10 @@
   "item": "pastel:dragonbone",
   "mod": "pastel"
  },
+ "ender_ingot": {
+  "item": "extendedcrafting:ender_ingot",
+  "mod": "extendedcrafting"
+ },
  "ender_pearl": {
   "item": "minecraft:ender_pearl",
   "mod": "minecraft"
@@ -959,6 +1047,14 @@
   "item": "powah:steel_energized",
   "mod": "powah"
  },
+ "enhanced_ender_ingot": {
+  "item": "extendedcrafting:enhanced_ender_ingot",
+  "mod": "extendedcrafting"
+ },
+ "enhanced_redstone_ingot": {
+  "item": "extendedcrafting:enhanced_redstone_ingot",
+  "mod": "extendedcrafting"
+ },
  "enori_crystal": {
   "item": "actuallyadditions:enori_crystal",
   "mod": "actuallyadditions"
@@ -986,6 +1082,10 @@
  "essence_of_the_storm": {
   "item": "cataclysm:essence_of_the_storm",
   "mod": "cataclysm"
+ },
+ "ethereal_essence": {
+  "item": "monsterplus:spectral_essence",
+  "mod": "monsterplus"
  },
  "ethereal_spirit": {
   "item": "born_in_chaos_v1:ethereal_spirit",
@@ -1115,6 +1215,10 @@
   "item": "neovitae:frozen_marrow_shard",
   "mod": "neovitae"
  },
+ "fur": {
+  "item": "naturalist:fur",
+  "mod": "naturalist"
+ },
  "furious_pearl": {
   "item": "thaumictwilight:furious_pearl",
   "mod": "thaumictwilight"
@@ -1243,6 +1347,10 @@
   "item": "alexsmobs:guster_eye",
   "mod": "alexsmobs"
  },
+ "hafnium": {
+  "item": "megalosaio:hafnium_ingot",
+  "mod": "megalosaio"
+ },
  "hallowed_gold": {
   "item": "malum:hallowed_gold_ingot",
   "mod": "malum"
@@ -1282,6 +1390,10 @@
  "hercules_horn": {
   "item": "antarchy:hercules_horn",
   "mod": "antarchy"
+ },
+ "hide": {
+  "item": "naturalist:hide",
+  "mod": "naturalist"
  },
  "hideous_zippleback_scale": {
   "item": "bookofdragons:hideouszippleback_scales",
@@ -1411,6 +1523,10 @@
   "item": "mekanism:alloy_infused",
   "mod": "mekanism"
  },
+ "infused_diamond": {
+  "item": "rftoolsbase:infused_diamond",
+  "mod": "rftoolsbase"
+ },
  "infused_iron": {
   "item": "naturesaura:infused_iron",
   "mod": "naturesaura"
@@ -1446,6 +1562,10 @@
  "ironwood_ingot": {
   "item": "twilightforest:ironwood_ingot",
   "mod": "twilightforest"
+ },
+ "jade": {
+  "item": "goety:jade",
+  "mod": "goety"
  },
  "kangaroo_hide": {
   "item": "alexsmobs:kangaroo_hide",
@@ -1563,6 +1683,10 @@
   "item": "supplementaries:lumisene_bottle",
   "mod": "supplementaries"
  },
+ "lunar_sapphire": {
+  "item": "northstar:polished_lunar_sapphire",
+  "mod": "northstar"
+ },
  "magebloom_fiber": {
   "item": "ars_nouveau:magebloom_fiber",
   "mod": "ars_nouveau"
@@ -1582,6 +1706,10 @@
  "magma_cream": {
   "item": "minecraft:magma_cream",
   "mod": "minecraft"
+ },
+ "magnesium": {
+  "item": "megalosaio:magnesium_ingot",
+  "mod": "megalosaio"
  },
  "malarite": {
   "item": "eternal_starlight:malarite",
@@ -1611,6 +1739,10 @@
   "item": "botania:manaweave_cloth",
   "mod": "botania"
  },
+ "manganese": {
+  "item": "megalosaio:manganese_ingot",
+  "mod": "megalosaio"
+ },
  "manipulation_essence": {
   "item": "ars_nouveau:manipulation_essence",
   "mod": "ars_nouveau"
@@ -1622,6 +1754,10 @@
  "mantis_claw": {
   "item": "antarchy:mantis_claw",
   "mod": "antarchy"
+ },
+ "martian_steel": {
+  "item": "northstar:martian_steel_ingot",
+  "mod": "northstar"
  },
  "maze_slime": {
   "item": "twilightforest:maze_slime_ball",
@@ -1663,6 +1799,10 @@
   "item": "thaumadditions:mithrillium_ingot",
   "mod": "thaumadditions"
  },
+ "molybdenum": {
+  "item": "megalosaio:molybdenum_ingot",
+  "mod": "megalosaio"
+ },
  "monarch_scale": {
   "item": "antarchy:king_scale",
   "mod": "antarchy"
@@ -1695,6 +1835,10 @@
   "item": "quark:moss_paste",
   "mod": "quark"
  },
+ "mutant_skeleton_bone": {
+  "item": "mutantmonsters:mutant_skeleton_rib",
+  "mod": "mutantmonsters"
+ },
  "myalite_crystal": {
   "item": "quark:myalite_crystal",
   "mod": "quark"
@@ -1718,6 +1862,10 @@
  "nebula_steel": {
   "item": "skyblocks:nebula_steel_ingot",
   "mod": "skyblocks"
+ },
+ "necromium": {
+  "item": "caverns_and_chasms:necromium_ingot",
+  "mod": "caverns_and_chasms"
  },
  "nefarious": {
   "item": "enigmaticlegacyplus:evil_ingot",
@@ -1763,6 +1911,10 @@
   "item": "antarchy:nightmare_scale",
   "mod": "antarchy"
  },
+ "niobium": {
+  "item": "megalosaio:niobium_ingot",
+  "mod": "megalosaio"
+ },
  "niotic_crystal": {
   "item": "powah:crystal_niotic",
   "mod": "powah"
@@ -1770,6 +1922,10 @@
  "nitro_crystal": {
   "item": "powah:crystal_nitro",
   "mod": "powah"
+ },
+ "noctis_rozuli": {
+  "item": "evolvedmekanism:noctis_rozuli",
+  "mod": "evolvedmekanism"
  },
  "nyxite_spike": {
   "item": "antarchy:nyxite_spike",
@@ -1823,6 +1979,10 @@
   "item": "create_new_age:overcharged_golden_wire",
   "mod": "create_new_age"
  },
+ "pale_steel": {
+  "item": "goety:pale_steel_ingot",
+  "mod": "goety"
+ },
  "palis_crystal": {
   "item": "actuallyadditions:palis_crystal",
   "mod": "actuallyadditions"
@@ -1834,6 +1994,10 @@
  "paltaeria": {
   "item": "pastel:paltaeria_gem",
   "mod": "pastel"
+ },
+ "penguin_feather": {
+  "item": "friendsandfoes:penguin_feather",
+  "mod": "friendsandfoes"
  },
  "perditio_vis_crystal": {
   "item": "thaumaturge:crystal_perditio",
@@ -1903,6 +2067,10 @@
   "item": "thaumictwilight:plague_pearl",
   "mod": "thaumictwilight"
  },
+ "plaslitherite": {
+  "item": "evolvedmekanism:ingot_plaslitherite",
+  "mod": "evolvedmekanism"
+ },
  "plastic": {
   "item": "mekanism:hdpe_sheet",
   "mod": "mekanism"
@@ -1931,6 +2099,22 @@
   "item": "neovitae:prismatic_spiritus_gem",
   "mod": "neovitae"
  },
+ "pristine_air_gem": {
+  "item": "elementalcraft:pristine_air_gem",
+  "mod": "elementalcraft"
+ },
+ "pristine_earth_gem": {
+  "item": "elementalcraft:pristine_earth_gem",
+  "mod": "elementalcraft"
+ },
+ "pristine_fire_gem": {
+  "item": "elementalcraft:pristine_fire_gem",
+  "mod": "elementalcraft"
+ },
+ "pristine_water_gem": {
+  "item": "elementalcraft:pristine_water_gem",
+  "mod": "elementalcraft"
+ },
  "prometheum": {
   "item": "oritech:prometheum_ingot",
   "mod": "oritech"
@@ -1950,6 +2134,10 @@
  "pulsating_crystal": {
   "item": "enderio:pulsating_crystal",
   "mod": "enderio"
+ },
+ "pure_crystal": {
+  "item": "elementalcraft:purecrystal",
+  "mod": "elementalcraft"
  },
  "purple_geode": {
   "item": "wyrmroost:purple_geode",
@@ -2027,6 +2215,18 @@
   "item": "aquaculture:redstone_hook",
   "mod": "aquaculture"
  },
+ "redstone_ingot": {
+  "item": "extendedcrafting:redstone_ingot",
+  "mod": "extendedcrafting"
+ },
+ "refined_californium": {
+  "item": "mekanismelements:ingot_refined_californium",
+  "mod": "mekanismelements"
+ },
+ "refined_redstone": {
+  "item": "evolvedmekanism:ingot_refined_redstone",
+  "mod": "evolvedmekanism"
+ },
  "refined_soulstone": {
   "item": "malum:refined_soulstone",
   "mod": "malum"
@@ -2046,6 +2246,10 @@
  "relic_gold": {
   "item": "companions:relic_gold",
   "mod": "companions"
+ },
+ "relic_scrap": {
+  "item": "fossilslegacy:relic_scrap",
+  "mod": "fossilslegacy"
  },
  "resin": {
   "item": "minecraft:resin_clump",
@@ -2078,6 +2282,10 @@
  "revenant_plate": {
   "item": "neovitae:revenant_plate",
   "mod": "neovitae"
+ },
+ "rhodium": {
+  "item": "megalosaio:rhodium_ingot",
+  "mod": "megalosaio"
  },
  "ridiculite": {
   "item": "bigreactors:ridiculite_ingot",
@@ -2130,6 +2338,18 @@
  "sapphire": {
   "item": "iceandfire:sapphire_gem",
   "mod": "iceandfire"
+ },
+ "savage_tooth": {
+  "item": "goety:savage_tooth",
+  "mod": "goety"
+ },
+ "scandium": {
+  "item": "megalosaio:scandium_ingot",
+  "mod": "megalosaio"
+ },
+ "scarab_gem": {
+  "item": "fossilslegacy:scarab_gem",
+  "mod": "fossilslegacy"
  },
  "sculk_bone": {
   "item": "deeperdarker:sculk_bone",
@@ -2215,6 +2435,10 @@
   "item": "bookofdragons:skrill_scales",
   "mod": "bookofdragons"
  },
+ "sky_bronze": {
+  "item": "megacells:sky_bronze_ingot",
+  "mod": "megacells"
+ },
  "sky_crystal": {
   "item": "skyblocks:sky_crystal",
   "mod": "skyblocks"
@@ -2222,6 +2446,14 @@
  "sky_ingot": {
   "item": "naturesaura:sky_ingot",
   "mod": "naturesaura"
+ },
+ "sky_osmium": {
+  "item": "megacells:sky_osmium_ingot",
+  "mod": "megacells"
+ },
+ "sky_steel": {
+  "item": "megacells:sky_steel_ingot",
+  "mod": "megacells"
  },
  "skyjade": {
   "item": "deep_aether:skyjade",
@@ -2258,6 +2490,10 @@
  "soularium": {
   "item": "enderio:soularium_ingot",
   "mod": "enderio"
+ },
+ "soulflame_powder": {
+  "item": "monsterplus:soulflame_powder",
+  "mod": "monsterplus"
  },
  "soulium": {
   "item": "mysticalagriculture:soulium_ingot",
@@ -2302,6 +2538,10 @@
  "spikey_claws": {
   "item": "evilcraft:spikey_claws",
   "mod": "evilcraft"
+ },
+ "spinel": {
+  "item": "caverns_and_chasms:spinel",
+  "mod": "caverns_and_chasms"
  },
  "spiny_shell": {
   "item": "born_in_chaos_v1:spiny_shell",
@@ -2403,6 +2643,10 @@
   "item": "twilightforest:tanned_leather",
   "mod": "twilightforest"
  },
+ "tantalum": {
+  "item": "megalosaio:tantalum_ingot",
+  "mod": "megalosaio"
+ },
  "tarantula_hawk_wing": {
   "item": "alexsmobs:tarantula_hawk_wing_fragment",
   "mod": "alexsmobs"
@@ -2447,6 +2691,14 @@
   "item": "thaumaturge:ingot_thaumium",
   "mod": "thaumaturge"
  },
+ "the_ultimate": {
+  "item": "extendedcrafting:the_ultimate_ingot",
+  "mod": "extendedcrafting"
+ },
+ "therizinosaurus_claws": {
+  "item": "fossilslegacy:therizinosaurus_claws",
+  "mod": "fossilslegacy"
+ },
  "thermal_springstone": {
   "item": "eternal_starlight:thermal_springstone_ingot",
   "mod": "eternal_starlight"
@@ -2454,6 +2706,10 @@
  "thioquartz": {
   "item": "eternal_starlight:thioquartz_shard",
   "mod": "eternal_starlight"
+ },
+ "thorium": {
+  "item": "createnuclear:thorium_ingot",
+  "mod": "createnuclear"
  },
  "thrasher_tooth": {
   "item": "upgrade_aquatic:thrasher_tooth",
@@ -2503,6 +2759,10 @@
   "item": "modern_industrialization:tungsten_ingot",
   "mod": "modern_industrialization"
  },
+ "turquoise": {
+  "item": "caverns_and_chasms:turquoise",
+  "mod": "caverns_and_chasms"
+ },
  "twilight_crystal": {
   "item": "thaumictwilight:twilight_crystal",
   "mod": "thaumictwilight"
@@ -2518,6 +2778,10 @@
  "typhonite_spike": {
   "item": "antarchy:typhonite_spike",
   "mod": "antarchy"
+ },
+ "tyrannosaurus_tooth": {
+  "item": "fossilslegacy:tyrannosaurus_tooth",
+  "mod": "fossilslegacy"
  },
  "umbral_spirit": {
   "item": "malum:umbral_spirit",
@@ -2551,9 +2815,17 @@
   "item": "undergarden:utherium_crystal",
   "mod": "undergarden"
  },
+ "vanadium": {
+  "item": "megalosaio:vanadium_ingot",
+  "mod": "megalosaio"
+ },
  "vengeance_essence": {
   "item": "evilcraft:vengeance_essence",
   "mod": "evilcraft"
+ },
+ "venomous_fang": {
+  "item": "goety:venomous_fang",
+  "mod": "goety"
  },
  "vibranium": {
   "item": "allthemodium:vibranium_ingot",
@@ -2671,6 +2943,10 @@
   "item": "ars_nouveau:wilden_wing",
   "mod": "ars_nouveau"
  },
+ "wildfire_crown_fragment": {
+  "item": "friendsandfoes:wildfire_crown_fragment",
+  "mod": "friendsandfoes"
+ },
  "witchcraft_bone": {
   "item": "twilightdelight:witchcraft_bone",
   "mod": "twilightdelight"
@@ -2707,6 +2983,10 @@
   "item": "forbidden_arcanus:xpetrified_orb",
   "mod": "forbidden_arcanus"
  },
+ "yak_hair": {
+  "item": "environmental:yak_hair",
+  "mod": "environmental"
+ },
  "yellorium": {
   "item": "bigreactors:yellorium_ingot",
   "mod": "bigreactors"
@@ -2734,6 +3014,14 @@
  "zeiton_steel": {
   "item": "timevortex:zeiton_steel_ingot",
   "mod": "timevortex"
+ },
+ "zirconia": {
+  "item": "caverns_and_chasms:zirconia",
+  "mod": "caverns_and_chasms"
+ },
+ "zobster_claw": {
+  "item": "naturalist:zobster_claw",
+  "mod": "naturalist"
  },
  "zombie_heart": {
   "item": "eidolon_repraised:zombie_heart",

@@ -419,11 +419,23 @@
   },
   "born_in_chaos_v1:infected_deepslate_diamond_ore": {},
   "born_in_chaos_v1:infected_diamond_ore": {},
+  "caverns_and_chasms:deepslate_spinel_ore": {
+   "caverns_and_chasms:spinel": 1.5
+  },
+  "caverns_and_chasms:spinel_ore": {
+   "caverns_and_chasms:spinel": 1.5
+  },
   "create:deepslate_zinc_ore": {
    "create:raw_zinc": 1.0
   },
   "create:zinc_ore": {
    "create:raw_zinc": 1.0
+  },
+  "createnuclear:deepslate_thorium_ore": {
+   "createnuclear:raw_thorium": 3.5
+  },
+  "createnuclear:thorium_ore": {
+   "createnuclear:raw_thorium": 3.5
   },
   "deeperdarker:blooming_moss_block": {
    "deeperdarker:blooming_moss_block": 1.0
@@ -568,6 +580,14 @@
   "forbidden_arcanus:stella_arcanum": {
    "forbidden_arcanus:stellarite_piece": 1.0
   },
+  "fossilslegacy:deepslate_fossil_ore": {
+   "fossilslegacy:relic_scrap": 0.265,
+   "fossilslegacy:scarab_gem": 0.0005
+  },
+  "fossilslegacy:fossil_ore": {
+   "fossilslegacy:relic_scrap": 0.265,
+   "fossilslegacy:scarab_gem": 0.0005
+  },
   "gobber2:gobber2_lucky_block": {
    "gobber2:gobber2_foo": 0.111,
    "gobber2:gobber2_goo": 0.278,
@@ -607,6 +627,9 @@
   },
   "gobber2:gobber2_ore_nether": {
    "gobber2:gobber2_globette_nether": 1.0
+  },
+  "goety:jade_ore": {
+   "goety:jade": 1.0
   },
   "hybrid_aquatic:crystalline_sulfur": {
    "hybrid_aquatic:sulfur": 3.5
@@ -655,6 +678,39 @@
   },
   "malum:soulstone_ore": {
    "malum:raw_soulstone": 1.0
+  },
+  "megalosaio:chromium_ore": {
+   "megalosaio:raw_chromium": 6.0
+  },
+  "megalosaio:cobalt_ore": {
+   "megalosaio:raw_cobalt": 6.0
+  },
+  "megalosaio:hafnium_ore": {
+   "megalosaio:raw_hafnium": 6.0
+  },
+  "megalosaio:magnesium_ore": {
+   "megalosaio:raw_magnesium": 6.0
+  },
+  "megalosaio:manganese_ore": {
+   "megalosaio:raw_manganese": 6.0
+  },
+  "megalosaio:molybdenum_ore": {
+   "megalosaio:raw_molybdenum": 6.0
+  },
+  "megalosaio:niobium_ore": {
+   "megalosaio:raw_niobium": 6.0
+  },
+  "megalosaio:rhodium_ore": {
+   "megalosaio:raw_rhodium": 6.0
+  },
+  "megalosaio:scandium_ore": {
+   "megalosaio:raw_scandium": 6.0
+  },
+  "megalosaio:tantalum_ore": {
+   "megalosaio:raw_tantalum": 6.0
+  },
+  "megalosaio:vanadium_ore": {
+   "megalosaio:raw_vanadium": 6.0
   },
   "minecraft:ancient_debris": {
    "minecraft:ancient_debris": 1.0
@@ -902,6 +958,15 @@
   "randomium:randomium_ore": {},
   "randomium:randomium_ore_deepslate": {},
   "randomium:randomium_ore_end": {},
+  "rftoolsbase:dimensionalshard_end": {
+   "rftoolsbase:dimensionalshard": 4.5
+  },
+  "rftoolsbase:dimensionalshard_nether": {
+   "rftoolsbase:dimensionalshard": 4.5
+  },
+  "rftoolsbase:dimensionalshard_overworld": {
+   "rftoolsbase:dimensionalshard": 4.5
+  },
   "silentgear:azure_silver_ore": {
    "silentgear:raw_azure_silver": 1.0
   },
@@ -9417,6 +9482,36 @@
     "per_kill": 1.0
    }
   ],
+  "friendsandfoes:barnacle_tooth": [
+   {
+    "mob": "friendsandfoes:barnacle",
+    "per_kill": 1.0
+   }
+  ],
+  "friendsandfoes:penguin_feather": [
+   {
+    "mob": "friendsandfoes:penguin",
+    "per_kill": 1.0
+   }
+  ],
+  "friendsandfoes:wildfire_crown_fragment": [
+   {
+    "mob": "friendsandfoes:wildfire",
+    "per_kill": 4.0
+   }
+  ],
+  "goety:savage_tooth": [
+   {
+    "mob": "goety:hostile_black_wolf",
+    "per_kill": 0.0125
+   }
+  ],
+  "goety:venomous_fang": [
+   {
+    "mob": "goety:brood_mother",
+    "per_kill": 1.0
+   }
+  ],
   "hybrid_aquatic:african_butterflyfish": [
    {
     "mob": "hybrid_aquatic:african_butterflyfish",
@@ -14469,10 +14564,146 @@
     "per_kill": 1.0
    }
   ],
+  "monsterplus:soulflame_powder": [
+   {
+    "mob": "monsterplus:soul",
+    "per_kill": 0.1
+   }
+  ],
+  "monsterplus:spectral_essence": [
+   {
+    "mob": "monsterplus:ancient_hero_skull",
+    "per_kill": 0.0667
+   },
+   {
+    "mob": "monsterplus:demon_eye",
+    "per_kill": 0.0083
+   },
+   {
+    "mob": "monsterplus:ender_eye",
+    "per_kill": 0.0208
+   },
+   {
+    "mob": "monsterplus:glow_skeleton",
+    "per_kill": 0.05
+   },
+   {
+    "mob": "monsterplus:spectral_skull",
+    "per_kill": 0.1875
+   }
+  ],
   "mowziesmobs:bluff_rod": [
    {
     "mob": "mowziesmobs:bluff",
     "per_kill": 0.5
+   }
+  ],
+  "mutantmonsters:mutant_skeleton_limb": [
+   {
+    "mob": "mutantmonsters:mutant_skeleton/limb",
+    "per_kill": 1.0
+   }
+  ],
+  "mutantmonsters:mutant_skeleton_rib": [
+   {
+    "mob": "mutantmonsters:mutant_skeleton/rib",
+    "per_kill": 1.0
+   }
+  ],
+  "naturalist:fur": [
+   {
+    "mob": "naturalist:bear",
+    "per_kill": 1.5
+   },
+   {
+    "mob": "naturalist:black_bear",
+    "per_kill": 1.5
+   },
+   {
+    "mob": "naturalist:capybara",
+    "per_kill": 0.8
+   },
+   {
+    "mob": "naturalist:lion",
+    "per_kill": 1.5
+   },
+   {
+    "mob": "naturalist:mammoth",
+    "per_kill": 2.5
+   },
+   {
+    "mob": "naturalist:meerkat",
+    "per_kill": 0.5
+   },
+   {
+    "mob": "naturalist:mole",
+    "per_kill": 0.75
+   },
+   {
+    "mob": "naturalist:moose",
+    "per_kill": 0.5
+   },
+   {
+    "mob": "naturalist:raccoon",
+    "per_kill": 0.5
+   },
+   {
+    "mob": "naturalist:rat",
+    "per_kill": 1.0
+   },
+   {
+    "mob": "naturalist:tiger",
+    "per_kill": 0.75
+   }
+  ],
+  "naturalist:hide": [
+   {
+    "mob": "naturalist:boar",
+    "per_kill": 1.0
+   },
+   {
+    "mob": "naturalist:elephant",
+    "per_kill": 2.0
+   },
+   {
+    "mob": "naturalist:kangaroo",
+    "per_kill": 1.0
+   },
+   {
+    "mob": "naturalist:komodo_dragon",
+    "per_kill": 0.5
+   },
+   {
+    "mob": "naturalist:rhino",
+    "per_kill": 2.0
+   }
+  ],
+  "naturalist:tooth": [
+   {
+    "mob": "naturalist:alligator",
+    "per_kill": 2.0
+   },
+   {
+    "mob": "naturalist:great_white_shark",
+    "per_kill": 3.5
+   },
+   {
+    "mob": "naturalist:lion",
+    "per_kill": 2.0
+   },
+   {
+    "mob": "naturalist:snake",
+    "per_kill": 0.4286
+   },
+   {
+    "mob": "naturalist:tiger",
+    "per_kill": 0.75
+   }
+  ],
+  "naturalist:zobster_claw": [
+   {
+    "mob": "naturalist:zobster",
+    "per_kill": 0.25
    }
   ],
   "occultism:afrit_essence": [
@@ -17539,6 +17770,28 @@
    "used": true,
    "veins": 1.0
   },
+  "caverns_and_chasms:ore_spinel": {
+   "blocks": [
+    "caverns_and_chasms:deepslate_spinel_ore",
+    "caverns_and_chasms:spinel_ore"
+   ],
+   "discard": 0.0,
+   "size": 12,
+   "solid": 1.0,
+   "used": true,
+   "veins": 1.0
+  },
+  "caverns_and_chasms:ore_spinel_buried": {
+   "blocks": [
+    "caverns_and_chasms:deepslate_spinel_ore",
+    "caverns_and_chasms:spinel_ore"
+   ],
+   "discard": 1.0,
+   "size": 12,
+   "solid": 1.0,
+   "used": true,
+   "veins": 4.0
+  },
   "create:zinc_ore": {
    "blocks": [
     "create:deepslate_zinc_ore",
@@ -17549,6 +17802,17 @@
    "solid": 1.0,
    "used": true,
    "veins": 8.0
+  },
+  "createnuclear:thorium_ore": {
+   "blocks": [
+    "createnuclear:deepslate_thorium_ore",
+    "createnuclear:thorium_ore"
+   ],
+   "discard": 0.0,
+   "size": 12,
+   "solid": 1.0,
+   "used": true,
+   "veins": 6.0
   },
   "deeperdarker:blooming_moss": {
    "blocks": [
@@ -18242,6 +18506,17 @@
    "used": true,
    "veins": 2.0
   },
+  "fossilslegacy:ore_fossil": {
+   "blocks": [
+    "fossilslegacy:deepslate_fossil_ore",
+    "fossilslegacy:fossil_ore"
+   ],
+   "discard": 0.0,
+   "size": 8,
+   "solid": 0.854,
+   "used": true,
+   "veins": 25.0
+  },
   "gobber2:gobber_end_ore_placed": {
    "blocks": [
     "gobber2:gobber2_ore_end"
@@ -18303,6 +18578,16 @@
    "solid": 0.868,
    "used": true,
    "veins": 12.0
+  },
+  "goety:jade_ore": {
+   "blocks": [
+    "goety:jade_ore"
+   ],
+   "discard": 0.0,
+   "size": 5,
+   "solid": 0.168,
+   "used": true,
+   "veins": 18.0
   },
   "hybrid_aquatic:sulfur_deposit": {
    "blocks": [
@@ -18410,6 +18695,116 @@
    "solid": 0.999,
    "used": true,
    "veins": 3.0
+  },
+  "megalosaio:chromium_ore_placed": {
+   "blocks": [
+    "megalosaio:chromium_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 4.0
+  },
+  "megalosaio:cobalt_ore_placed": {
+   "blocks": [
+    "megalosaio:cobalt_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 4.0
+  },
+  "megalosaio:hafnium_ore_placed": {
+   "blocks": [
+    "megalosaio:hafnium_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 12.0
+  },
+  "megalosaio:magnesium_ore_placed": {
+   "blocks": [
+    "megalosaio:magnesium_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 3.0
+  },
+  "megalosaio:manganese_ore_placed": {
+   "blocks": [
+    "megalosaio:manganese_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 4.0
+  },
+  "megalosaio:molybdenum_ore_placed": {
+   "blocks": [
+    "megalosaio:molybdenum_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 4.0
+  },
+  "megalosaio:niobium_ore_placed": {
+   "blocks": [
+    "megalosaio:niobium_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 12.0
+  },
+  "megalosaio:rhodium_ore_placed": {
+   "blocks": [
+    "megalosaio:rhodium_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 12.0
+  },
+  "megalosaio:scandium_ore_placed": {
+   "blocks": [
+    "megalosaio:scandium_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 11.0
+  },
+  "megalosaio:tantalum_ore_placed": {
+   "blocks": [
+    "megalosaio:tantalum_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 11.0
+  },
+  "megalosaio:vanadium_ore_placed": {
+   "blocks": [
+    "megalosaio:vanadium_ore"
+   ],
+   "discard": 0.0,
+   "size": 9,
+   "solid": 1.0,
+   "used": true,
+   "veins": 11.0
   },
   "minecraft:ore_ancient_debris_large": {
    "blocks": [
@@ -19328,6 +19723,46 @@
    "solid": 0.733,
    "used": true,
    "veins": 12.0
+  },
+  "rftoolsbase:dimshard_dimensions": {
+   "blocks": [
+    "rftoolsbase:dimensionalshard_overworld"
+   ],
+   "discard": 0,
+   "size": 5,
+   "solid": 1.0,
+   "used": true,
+   "veins": 6.0
+  },
+  "rftoolsbase:dimshard_end": {
+   "blocks": [
+    "rftoolsbase:dimensionalshard_end"
+   ],
+   "discard": 0,
+   "size": 10,
+   "solid": 1.0,
+   "used": true,
+   "veins": 8.0
+  },
+  "rftoolsbase:dimshard_nether": {
+   "blocks": [
+    "rftoolsbase:dimensionalshard_nether"
+   ],
+   "discard": 0,
+   "size": 8,
+   "solid": 1.0,
+   "used": true,
+   "veins": 8.0
+  },
+  "rftoolsbase:dimshard_overworld": {
+   "blocks": [
+    "rftoolsbase:dimensionalshard_overworld"
+   ],
+   "discard": 0,
+   "size": 5,
+   "solid": 1.0,
+   "used": true,
+   "veins": 2.0
   },
   "silentgear:azure_silver_ore": {
    "blocks": [
@@ -22747,6 +23182,25 @@
   ],
   "minecraft:squid": [
    "minecraft:swamp"
+  ],
+  "monsterplus:demon_eye": [
+   "type",
+   "values"
+  ],
+  "monsterplus:ender_eye": [
+   "type",
+   "values"
+  ],
+  "monsterplus:glow_skeleton": [
+   "type",
+   "values"
+  ],
+  "monsterplus:soul": [
+   "minecraft:soul_sand_valley"
+  ],
+  "monsterplus:spectral_skull": [
+   "type",
+   "values"
   ],
   "terra_entity:anger_bones": [
    "minecraft:badlands",

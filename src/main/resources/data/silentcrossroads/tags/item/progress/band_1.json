@@ -14,6 +14,10 @@
       "required": false
     },
     {
+      "id": "#c:gems/awakened_emerald",
+      "required": false
+    },
+    {
       "id": "#c:gems/black_quartz",
       "required": false
     },
@@ -27,6 +31,10 @@
     },
     {
       "id": "#c:gems/dark_gem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/dimensional_shard",
       "required": false
     },
     {
@@ -90,11 +98,23 @@
       "required": false
     },
     {
+      "id": "#c:ingots/black_iron",
+      "required": false
+    },
+    {
       "id": "#c:ingots/blazegold",
       "required": false
     },
     {
       "id": "#c:ingots/cast_iron",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/chromium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/cobalt",
       "required": false
     },
     {
@@ -114,6 +134,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/cursed_metal",
+      "required": false
+    },
+    {
       "id": "#c:ingots/dawnstone",
       "required": false
     },
@@ -123,6 +147,10 @@
     },
     {
       "id": "#c:ingots/enchanted_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ender_ingot",
       "required": false
     },
     {
@@ -150,7 +178,19 @@
       "required": false
     },
     {
+      "id": "#c:ingots/magnesium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/manasteel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/manganese",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/molybdenum",
       "required": false
     },
     {
@@ -159,6 +199,10 @@
     },
     {
       "id": "#c:ingots/overcharged_iron",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/pale_steel",
       "required": false
     },
     {
@@ -178,6 +222,14 @@
       "required": false
     },
     {
+      "id": "#c:ingots/redstone_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/refined_redstone",
+      "required": false
+    },
+    {
       "id": "#c:ingots/shimmersteel",
       "required": false
     },
@@ -191,6 +243,10 @@
     },
     {
       "id": "#c:ingots/thaumium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/thorium",
       "required": false
     },
     {
@@ -314,6 +370,14 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/dry_plant_fiber",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/durable_fabric",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/earth_essence",
       "required": false
     },
@@ -347,6 +411,10 @@
     },
     {
       "id": "#silentcrossroads:materials/flux_dust",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/fur",
       "required": false
     },
     {
@@ -391,6 +459,10 @@
     },
     {
       "id": "#silentcrossroads:materials/hemp_fiber",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/hide",
       "required": false
     },
     {
@@ -502,6 +574,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/relic_scrap",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/resin_brick",
       "required": false
     },
@@ -595,6 +671,10 @@
     },
     {
       "id": "#silentcrossroads:materials/wild_vines",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/yak_hair",
       "required": false
     }
   ]

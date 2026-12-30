@@ -1,0 +1,28 @@
+{
+  "name": "Tips T-Z",
+  "icon": "minecraft:diamond",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 263,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tips, traits T to Z.$(br)$(li)$(l)Time Warp:$() Chrono Gold III$(li)$(l)Trophy Hunter:$() Sanctified Gold, Perfect Buddysteel II, Imperial Perfection II, True Perfect Buddysteel II, Bountiful Insanite III$(li)$(l)Undead Bane:$() Dark Iron, Moonsilver II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Utheric:$() Utheric Shard II, Brute Tusk III, Utherium II, Forgotten Metal II, Shadow Utherium III and 2 more$(li)$(l)Vampiric:$() Godforged Pearl IV$(li)$(l)Vengeance Bane:$() Vengeance Essence II$(li)$(l)Venom:$() Cinnabar, Sea Urchin Spine II, Bee Stinger II, Basilisk Fang III, Venomous Fang III and 1 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Venomous:$() Lionfish Spike II, Poison Sac II, Spider Mandible II, Naga Fang II$(li)$(l)Void Edge:$() Arcanus Dark Matter, Smokey Quartz II, Void Jaw III, Void Worm Beak III, Dream Crystal III and 2 more$(li)$(l)Void Ripper:$() Void Worm Beak III, Void Worm Eye III$(li)$(l)Warp Strike:$() Endest Pearl III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Weakening:$() Refined Soulstone, Chitin Spike, Soul Stained Steel, Soul Shard, Spirit Steel and 4 more$(li)$(l)Wicked:$() Dark Power Gem, Dark Spike, Vengeance Essence II, Withering Soul III$(li)$(l)Wind Rider:$() Celestial Pearl III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Withering:$() Dark Gem, Soularium, Umbral Arcanite, Grimsteel, Evil Infused Iron II and 5 more$(li)$(l)Worldbreaker:$() Matrix Unobtainium III$(li)$(l)Wrench:$() Quartzsteel, Gearwright Alloy$(li)$(l)Zanite Edge:$() Zanite, Skyborn Manasteel, Skyglass II"
+    }
+  ]
+}

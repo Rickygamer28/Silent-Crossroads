@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "northstar:dry_plant_fiber",
+      "required": false
+    }
+  ]
+}

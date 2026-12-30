@@ -450,6 +450,66 @@
   "level": 3
  },
  {
+  "id": "enhanced_ender_ingot",
+  "difficulty": 4.0,
+  "half": "ender",
+  "level": 3
+ },
+ {
+  "id": "crystaltine",
+  "difficulty": 3.75,
+  "half": "star",
+  "level": 3
+ },
+ {
+  "id": "the_ultimate",
+  "difficulty": 4.75,
+  "half": "star",
+  "level": 4
+ },
+ {
+  "id": "better_gold",
+  "difficulty": 3.0,
+  "half": "fortune",
+  "level": 2
+ },
+ {
+  "id": "plaslitherite",
+  "difficulty": 3.25,
+  "half": "tech",
+  "level": 2
+ },
+ {
+  "id": "refined_californium",
+  "difficulty": 4.25,
+  "half": "energy",
+  "level": 3
+ },
+ {
+  "id": "martian_steel",
+  "difficulty": 3.5,
+  "half": "sky",
+  "level": 3
+ },
+ {
+  "id": "vanadium",
+  "difficulty": 3.0,
+  "half": "bulwark",
+  "level": 2
+ },
+ {
+  "id": "tantalum",
+  "difficulty": 3.0,
+  "half": "bulwark",
+  "level": 2
+ },
+ {
+  "id": "scandium",
+  "difficulty": 3.0,
+  "half": "sky",
+  "level": 2
+ },
+ {
   "id": "crimson_gem",
   "difficulty": 3.0,
   "half": "blood",
@@ -597,6 +657,42 @@
   "id": "nebula_steel",
   "difficulty": 3.25,
   "half": "star",
+  "level": 2
+ },
+ {
+  "id": "lunar_sapphire",
+  "difficulty": 3.5,
+  "half": "sky",
+  "level": 3
+ },
+ {
+  "id": "pristine_fire_gem",
+  "difficulty": 3.0,
+  "half": "ember",
+  "level": 2
+ },
+ {
+  "id": "pristine_water_gem",
+  "difficulty": 3.0,
+  "half": "frost",
+  "level": 2
+ },
+ {
+  "id": "pristine_earth_gem",
+  "difficulty": 3.0,
+  "half": "verdant",
+  "level": 2
+ },
+ {
+  "id": "pristine_air_gem",
+  "difficulty": 3.0,
+  "half": "sky",
+  "level": 2
+ },
+ {
+  "id": "abyssal_dark_gem",
+  "difficulty": 3.0,
+  "half": "shadow",
   "level": 2
  }
 ]

@@ -270,6 +270,8 @@ SET_THEME = {
 
 import compat_038 as _c38  # noqa: E402  (0.38: the eighteen new mods)
 SET_THEME.update(_c38.SET_THEME)
+import compat_039 as _c39  # noqa: E402  (0.39: the twenty new mods)
+SET_THEME.update(_c39.SET_THEME)
 
 
 def metal_level(d):

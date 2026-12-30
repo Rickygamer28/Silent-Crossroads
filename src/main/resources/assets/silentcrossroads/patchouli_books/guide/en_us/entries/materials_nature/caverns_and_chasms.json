@@ -1,0 +1,46 @@
+{
+  "name": "Caverns & Chasms",
+  "icon": "minecraft:turtle_scute",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 148,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Caverns & Chasms: Necromium, Spinel, Turquoise and Zirconia.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/necromium",
+      "title": "Necromium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1590 durability.$(br)$(metal)$(l)Traits:$() Hard II, Fireproof I, Soul Leech II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_necromium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/spinel",
+      "title": "Spinel",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1444 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous II, Lucky Strike II (head); Lucky II, Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_gems_spinel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/turquoise",
+      "title": "Turquoise",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1904 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Renew II, Second Wind I (head); Lucky II (setting).",
+      "flag": "silentcrossroads_tag_c_gems_turquoise"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): found in chests in the Overworld.",
+      "flag": "silentcrossroads_tag_c_gems_turquoise"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/zirconia",
+      "title": "Zirconia",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1740 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Brittle I, Prismatic II (head); Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): found in chests in the Overworld.",
+      "flag": "silentcrossroads_tag_c_gems_zirconia"
+    }
+  ],
+  "flag": "mod:caverns_and_chasms"
+}

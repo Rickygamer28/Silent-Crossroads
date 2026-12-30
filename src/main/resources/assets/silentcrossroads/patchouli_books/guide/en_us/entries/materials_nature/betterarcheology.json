@@ -1,0 +1,20 @@
+{
+  "name": "Better Archeology",
+  "icon": "minecraft:turtle_scute",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 142,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Better Archeology: Artifact Shards.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/artifact_shards",
+      "title": "Artifact Shards",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): found in chests in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_artifact_shards"
+    }
+  ],
+  "flag": "mod:betterarcheology"
+}

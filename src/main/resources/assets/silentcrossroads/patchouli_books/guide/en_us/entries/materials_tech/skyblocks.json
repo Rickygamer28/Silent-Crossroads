@@ -2,7 +2,7 @@
   "name": "Shadered+",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 201,
+  "sortnum": 220,
   "pages": [
     {
       "type": "patchouli:text",

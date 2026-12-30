@@ -53,3 +53,10 @@ import compat_038 as _c38  # noqa: E402
 MOD_NAMES.update(_c38.MOD_NAMES)
 for _section, _mods in _c38.SECTIONS.items():
     SECTIONS[_section] |= _mods
+
+# 0.39: the twenty new mods (tools/compat_039.py)
+import compat_039 as _c39  # noqa: E402
+
+MOD_NAMES.update(_c39.MOD_NAMES)
+for _section, _mods in _c39.SECTIONS.items():
+    SECTIONS[_section] |= _mods

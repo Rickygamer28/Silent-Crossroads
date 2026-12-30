@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cobalt_block",
+      "required": false
+    }
+  ]
+}

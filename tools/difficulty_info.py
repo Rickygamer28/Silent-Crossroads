@@ -32,6 +32,8 @@ DIMS = {"overworld": "the Overworld", "nether": "the Nether", "end": "the End", 
         "otherside": "the Otherside", "pastel": "Pastel's dimension"}
 import compat_038 as _c38  # noqa: E402
 DIMS.update(_c38.DIM_NAMES)
+import compat_039 as _c39  # noqa: E402
+DIMS.update(_c39.DIM_NAMES)
 RARITY = {"common": "common", "uncommon": "uncommon", "rare": "rare"}
 LANG = {
     "jei.silentcrossroads.difficulty": "Difficulty: %s of 5 (%s)",

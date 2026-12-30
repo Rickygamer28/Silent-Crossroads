@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "evolvedmekanism:block_plaslitherite",
+      "required": false
+    }
+  ]
+}

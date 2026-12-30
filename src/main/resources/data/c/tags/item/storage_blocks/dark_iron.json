@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "graveyard:dark_iron_block",
+      "required": false
+    }
+  ]
+}

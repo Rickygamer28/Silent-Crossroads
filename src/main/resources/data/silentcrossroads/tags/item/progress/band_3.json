@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "#c:gems/abyssal_dark_gem",
+      "required": false
+    },
+    {
       "id": "#c:gems/anglesite",
       "required": false
     },
@@ -18,7 +22,27 @@
       "required": false
     },
     {
+      "id": "#c:gems/lunar_sapphire",
+      "required": false
+    },
+    {
       "id": "#c:gems/prescient_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/pristine_air_gem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/pristine_earth_gem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/pristine_fire_gem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/pristine_water_gem",
       "required": false
     },
     {
@@ -58,7 +82,15 @@
       "required": false
     },
     {
+      "id": "#c:ingots/better_gold",
+      "required": false
+    },
+    {
       "id": "#c:ingots/crimson_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/crystaltine",
       "required": false
     },
     {
@@ -134,6 +166,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/martian_steel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/nebula_steel",
       "required": false
     },
@@ -154,6 +190,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/plaslitherite",
+      "required": false
+    },
+    {
       "id": "#c:ingots/quantum_alloy",
       "required": false
     },
@@ -170,7 +210,15 @@
       "required": false
     },
     {
+      "id": "#c:ingots/scandium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/steeleaf",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/tantalum",
       "required": false
     },
     {
@@ -179,6 +227,10 @@
     },
     {
       "id": "#c:ingots/thermal_springstone",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/vanadium",
       "required": false
     },
     {
@@ -514,6 +566,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/soulflame_powder",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/space_ice",
       "required": false
     },
@@ -530,6 +586,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/therizinosaurus_claws",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/tigers_eye",
       "required": false
     },
@@ -542,7 +602,15 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/tyrannosaurus_tooth",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/umbral_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/venomous_fang",
       "required": false
     },
     {
@@ -571,6 +639,10 @@
     },
     {
       "id": "#silentcrossroads:materials/wicked_weave",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/wildfire_crown_fragment",
       "required": false
     },
     {

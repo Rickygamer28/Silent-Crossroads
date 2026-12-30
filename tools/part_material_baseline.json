@@ -136,6 +136,26 @@
    ]
   }
  },
+ "anima_essence": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "animal_tooth": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
  "antimatter": {
   "silentgear:coating": {
    "armor_durability": [
@@ -369,6 +389,7 @@
    ]
   }
  },
+ "artifact_shards": {},
  "ash": {},
  "ashen_fabric": {
   "silentgear:grip": {
@@ -409,6 +430,18 @@
   }
  },
  "awakened_feather": {},
+ "barnacle_tooth": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
  "basic_photovoltaic_cell": {
   "silentgear:coating": {
    "armor_durability": [
@@ -1134,6 +1167,18 @@
    ]
   }
  },
+ "creeper_shard": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
+    "ADD"
+   ]
+  }
+ },
  "crepusculum_shard": {
   "silentgear:coating": {
    "armor_durability": [
@@ -1770,6 +1815,42 @@
    ]
   }
  },
+ "dry_plant_fiber": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "durable_fabric": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
  "dying_ember": {
   "silentgear:tip": {
    "attack_damage": [
@@ -1816,6 +1897,28 @@
    "ranged_damage": [
     0.1,
     "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "ectoplasm": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
    ]
   }
  },
@@ -2179,6 +2282,14 @@
    ]
   }
  },
+ "ethereal_essence": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
  "ethereal_spirit": {},
  "exanimate_essence": {
   "silentgear:tip": {
@@ -2484,6 +2595,22 @@
    "durability": [
     120.0,
     "ADD"
+   ]
+  }
+ },
+ "fur": {
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
    ]
   }
  },
@@ -2819,6 +2946,28 @@
    "durability": [
     150.0,
     "ADD"
+   ]
+  }
+ },
+ "hide": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:grip": {
+   "attack_speed": [
+    0.15,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
    ]
   }
  },
@@ -3995,6 +4144,22 @@
    ]
   }
  },
+ "mutant_skeleton_bone": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
  "mysterious_scrap_metal": {
   "silentgear:binding": {
    "repair_efficiency": [
@@ -4236,6 +4401,7 @@
    ]
   }
  },
+ "penguin_feather": {},
  "perditio_vis_crystal": {
   "silentgear:coating": {
    "armor_durability": [
@@ -4447,6 +4613,7 @@
   }
  },
  "prismatic_spiritus": {},
+ "pure_crystal": {},
  "quartz_fiber": {
   "silentgear:binding": {
    "repair_efficiency": [
@@ -4555,6 +4722,28 @@
    ],
    "durability": [
     160.0,
+    "ADD"
+   ]
+  }
+ },
+ "relic_scrap": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
     "ADD"
    ]
   }
@@ -4841,6 +5030,18 @@
    ],
    "rarity": [
     12.0,
+    "ADD"
+   ]
+  }
+ },
+ "savage_tooth": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
     "ADD"
    ]
   }
@@ -5157,6 +5358,22 @@
    ],
    "durability": [
     120.0,
+    "ADD"
+   ]
+  }
+ },
+ "soulflame_powder": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
     "ADD"
    ]
   }
@@ -5626,6 +5843,18 @@
    ]
   }
  },
+ "therizinosaurus_claws": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
  "thioquartz": {
   "silentgear:tip": {
    "attack_damage": [
@@ -5808,6 +6037,18 @@
    ]
   }
  },
+ "tyrannosaurus_tooth": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
+    "ADD"
+   ]
+  }
+ },
  "umbral_spirit": {
   "silentgear:coating": {
    "armor_durability": [
@@ -5844,6 +6085,18 @@
    ],
    "durability": [
     120.0,
+    "ADD"
+   ]
+  }
+ },
+ "venomous_fang": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
     "ADD"
    ]
   }
@@ -6149,6 +6402,22 @@
   }
  },
  "wilden_wing": {},
+ "wildfire_crown_fragment": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
  "witchcraft_bone": {
   "silentgear:rod": {
    "attack_damage": [
@@ -6271,6 +6540,20 @@
    ]
   }
  },
+ "yak_hair": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.2,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
  "yeti_fur": {
   "silentgear:grip": {
    "attack_speed": [
@@ -6311,6 +6594,18 @@
   "silentgear:lining": {
    "magic_armor": [
     2.0,
+    "ADD"
+   ]
+  }
+ },
+ "zobster_claw": {
+  "silentgear:tip": {
+   "attack_damage": [
+    1.5,
+    "ADD"
+   ],
+   "durability": [
+    120.0,
     "ADD"
    ]
   }

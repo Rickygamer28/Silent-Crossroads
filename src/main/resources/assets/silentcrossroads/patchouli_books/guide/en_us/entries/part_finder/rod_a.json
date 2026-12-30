@@ -2,11 +2,11 @@
   "name": "Handles A-E",
   "icon": "minecraft:stick",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 243,
+  "sortnum": 264,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Handles (rods) hold a tool together. 393 Silent Crossroads materials make handles, with 122 traits between them. Each trait lists its easiest materials first.$(br)"
+      "text": "Handles (rods) hold a tool together. 443 Silent Crossroads materials make handles, with 122 traits between them. Each trait lists its easiest materials first.$(br)"
     },
     {
       "type": "patchouli:text",
@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Ancient:$() Ancient Metal, Echo Shard II, Abyssal Bedrockium, Dreadbastion Alloy$(li)$(l)Aquatic:$() Driftwood, Fish Bone, Prismarine Rod II, Blue Geode, Cuttlebone II and 3 more$(li)$(l)Arcane Focus:$() Arcane Ingot II, Runeforged Mithril II, Spellwoven Zeiton II"
+      "text": "$(li)$(l)Ancient:$() Ancient Metal, Echo Shard II, Abyssal Bedrockium, Dreadbastion Alloy$(li)$(l)Aquatic:$() Driftwood, Fish Bone, Prismarine Rod II, Blue Geode, Cuttlebone II and 4 more$(li)$(l)Arcane Focus:$() Arcane Ingot II, Runeforged Mithril II, Spellwoven Zeiton II"
     },
     {
       "type": "patchouli:text",
