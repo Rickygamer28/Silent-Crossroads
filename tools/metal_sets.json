@@ -510,6 +510,90 @@
   "level": 2
  },
  {
+  "id": "lithium",
+  "difficulty": 3.0,
+  "half": "energy",
+  "level": 2
+ },
+ {
+  "id": "rubidium",
+  "difficulty": 3.0,
+  "half": "void",
+  "level": 2
+ },
+ {
+  "id": "strontium",
+  "difficulty": 3.0,
+  "half": "star",
+  "level": 2
+ },
+ {
+  "id": "yttrium",
+  "difficulty": 3.0,
+  "half": "star",
+  "level": 2
+ },
+ {
+  "id": "aluminium_scandium",
+  "difficulty": 3.25,
+  "half": "sky",
+  "level": 2
+ },
+ {
+  "id": "chromoly",
+  "difficulty": 3.25,
+  "half": "fortune",
+  "level": 2
+ },
+ {
+  "id": "ferrovanadium",
+  "difficulty": 3.25,
+  "half": "bulwark",
+  "level": 2
+ },
+ {
+  "id": "highspeed_steel",
+  "difficulty": 3.25,
+  "half": "fortune",
+  "level": 2
+ },
+ {
+  "id": "hsla_steel",
+  "difficulty": 3.25,
+  "half": "bulwark",
+  "level": 2
+ },
+ {
+  "id": "weathering_steel",
+  "difficulty": 3.25,
+  "half": "bulwark",
+  "level": 2
+ },
+ {
+  "id": "elektron",
+  "difficulty": 3.25,
+  "half": "sky",
+  "level": 2
+ },
+ {
+  "id": "scandium_hydride",
+  "difficulty": 3.25,
+  "half": "sky",
+  "level": 2
+ },
+ {
+  "id": "betac",
+  "difficulty": 3.25,
+  "half": "sky",
+  "level": 2
+ },
+ {
+  "id": "salfv",
+  "difficulty": 3.25,
+  "half": "sky",
+  "level": 2
+ },
+ {
   "id": "crimson_gem",
   "difficulty": 3.0,
   "half": "blood",
@@ -694,5 +778,11 @@
   "difficulty": 3.0,
   "half": "shadow",
   "level": 2
+ },
+ {
+  "id": "ruby_of_souls",
+  "difficulty": 3.75,
+  "half": "blood",
+  "level": 3
  }
 ]

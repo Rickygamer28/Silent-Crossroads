@@ -4,6 +4,10 @@
     {
       "id": "modern_industrialization:cupronickel_nugget",
       "required": false
+    },
+    {
+      "id": "megalosaio:ni_cupronickel_nugget",
+      "required": false
     }
   ]
 }

@@ -75,7 +75,8 @@ def main():
     #    alloys made from them
     metals = balance.head_metals()
     base = json.load(open(balance.BASELINE))
-    pop = {s: [base[k].get(s, 0.0) for k in metals if k in base] for s in HEAD_STATS}
+    # the frozen population, as balance.py measures it (new materials are measured against it, not part of it)
+    pop = {s: [base[k].get(s, 0.0) for k in metals if k in base and balance.in_population(k)] for s in HEAD_STATS}
     balance.MIDDLE.update(balance.middle_set(md, base, pop))
     lowered = set(balance.MIDDLE)  # alloys keep their stats before balancing, whatever their metals
     for mid, mat in mats.items():
@@ -253,14 +254,17 @@ def effort_vs_reward(mats, alloy_ids):
     # overall: head materials (not cloth, hides or other part materials) among each other
     heads = {m: j["properties"]["silentgear:main"] for m, j in mats.items() if m in diff and "silentgear:main" in j["properties"]
              and m not in md.CLOTH and m not in md.PARTS and (num(j["properties"]["silentgear:main"].get("durability")) or 0) > 0}
-    pops = {s: sorted(num(p.get(s)) for p in heads.values() if num(p.get(s)) is not None) for s in head}
-    ds = sorted(diff[m] for m in heads)
+    # ranked against the frozen population, like balance.py's targets: adding materials doesn't move old ones' ranks
+    ref = {m: p for m, p in heads.items() if balance.in_population(m)}
+    pops = {s: sorted(num(p.get(s)) for p in ref.values() if num(p.get(s)) is not None) for s in head}
+    ds = sorted(diff[m] for m in ref)
     for m, p in heads.items():
         ps = [pct(pops[s], num(p.get(s))) for s in head if num(p.get(s)) is not None]
         if ps:
             out.append((pct(ds, diff[m]) - sum(ps) / len(ps), "head", m, diff[m], sum(ps) / len(ps)))
     # overall: part materials' tips and coatings among every material's
-    part_pops = {(pt, s): sorted(num(j["properties"][pt].get(s)) for j in mats.values() if pt in j["properties"]
+    part_pops = {(pt, s): sorted(num(j["properties"][pt].get(s)) for m, j in mats.items() if pt in j["properties"]
+                                 and balance.in_population(m)
                                  and (num(j["properties"][pt].get(s)) or 0) > 0) for pt, ss in parts.items() for s in ss}
     only = [m for m in mats if m in md.PARTS and m in diff]
     for m in only:
@@ -274,7 +278,8 @@ def effort_vs_reward(mats, alloy_ids):
     # the middle of those, or how far the weakest stat sits below a quarter of the way up, whichever is more
     peer_parts = {}
     for m, j in mats.items():
-        if m in md.PARTS or m in alloy_ids or m not in diff or "silentgear:main" not in j["properties"]:
+        if (m in md.PARTS or m in alloy_ids or m not in diff or "silentgear:main" not in j["properties"]
+                or not balance.in_population(m)):
             continue
         for pt, ss in parts.items():
             for s in ss:

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "goety:unholy_fabric",
+      "required": false
+    }
+  ]
+}

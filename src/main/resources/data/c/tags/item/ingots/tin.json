@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:tin_ingot",
+      "required": false
+    }
+  ]
+}

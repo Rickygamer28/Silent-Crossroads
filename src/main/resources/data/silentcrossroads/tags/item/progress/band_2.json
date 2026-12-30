@@ -38,6 +38,10 @@
       "required": false
     },
     {
+      "id": "#c:gems/concentrated_emerald",
+      "required": false
+    },
+    {
       "id": "#c:gems/corrupted_arcane_crystal",
       "required": false
     },
@@ -51,6 +55,10 @@
     },
     {
       "id": "#c:gems/diamatine_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/durite",
       "required": false
     },
     {
@@ -78,7 +86,15 @@
       "required": false
     },
     {
+      "id": "#c:gems/forbidden_fragment",
+      "required": false
+    },
+    {
       "id": "#c:gems/glacite",
+      "required": false
+    },
+    {
+      "id": "#c:gems/heart_of_the_night",
       "required": false
     },
     {
@@ -182,7 +198,15 @@
       "required": false
     },
     {
+      "id": "#c:ingots/aa",
+      "required": false
+    },
+    {
       "id": "#c:ingots/adamant",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/alnico",
       "required": false
     },
     {
@@ -194,11 +218,39 @@
       "required": false
     },
     {
+      "id": "#c:ingots/argentium_sterling_silver",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/arsenic",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/arsenical_bronze",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/arsenical_copper",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/babbitt",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/barium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/bedrockium",
       "required": false
     },
     {
       "id": "#c:ingots/beryllium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/beryllium_copper",
       "required": false
     },
     {
@@ -214,11 +266,31 @@
       "required": false
     },
     {
+      "id": "#c:ingots/caesium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/chrome",
       "required": false
     },
     {
+      "id": "#c:ingots/chromium_hydride",
+      "required": false
+    },
+    {
       "id": "#c:ingots/cloggrum",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/copper_tungsten",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/crniszwti",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/crown_gold",
       "required": false
     },
     {
@@ -254,6 +326,14 @@
       "required": false
     },
     {
+      "id": "#c:ingots/dore",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ducol",
+      "required": false
+    },
+    {
       "id": "#c:ingots/dwarven_mithril",
       "required": false
     },
@@ -274,7 +354,27 @@
       "required": false
     },
     {
+      "id": "#c:ingots/ferrophosphorus",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ferrotitanium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/fields_metal",
+      "required": false
+    },
+    {
       "id": "#c:ingots/froststeel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/germanium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/glucydur",
       "required": false
     },
     {
@@ -294,6 +394,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/gum_metal",
+      "required": false
+    },
+    {
       "id": "#c:ingots/hafnium",
       "required": false
     },
@@ -303,6 +407,18 @@
     },
     {
       "id": "#c:ingots/hop_graphite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/inconel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/inconel_ses",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/indium",
       "required": false
     },
     {
@@ -318,7 +434,27 @@
       "required": false
     },
     {
+      "id": "#c:ingots/lockalloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/maraging_steel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/mithrillium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/muntz_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/mushet_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/nambe",
       "required": false
     },
     {
@@ -334,7 +470,23 @@
       "required": false
     },
     {
+      "id": "#c:ingots/nickel_silver",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/nimonic",
+      "required": false
+    },
+    {
       "id": "#c:ingots/niobium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/nitial",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/nitinol",
       "required": false
     },
     {
@@ -342,11 +494,47 @@
       "required": false
     },
     {
+      "id": "#c:ingots/phosphorus",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/pinchbeck",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/platinum_silver",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/princes_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/pseudo_palladium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/pulsating_alloy",
       "required": false
     },
     {
+      "id": "#c:ingots/rhenium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/rhodite",
+      "required": false
+    },
+    {
       "id": "#c:ingots/rhodium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/selenium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/shibuichi",
       "required": false
     },
     {
@@ -378,6 +566,14 @@
       "required": false
     },
     {
+      "id": "#c:ingots/spring_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/staballoy",
+      "required": false
+    },
+    {
       "id": "#c:ingots/stainless_steel",
       "required": false
     },
@@ -386,7 +582,47 @@
       "required": false
     },
     {
+      "id": "#c:ingots/stellite",
+      "required": false
+    },
+    {
       "id": "#c:ingots/stratus",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/talonite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/technetium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/tellurium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/titanium_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/titanium_nitride",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/tmgalzn",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/tombac",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/tool_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/tumbaga",
       "required": false
     },
     {
@@ -402,11 +638,19 @@
       "required": false
     },
     {
+      "id": "#c:ingots/wootz_steel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/zeiton",
       "required": false
     },
     {
       "id": "#c:ingots/zeiton_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/zircaloy",
       "required": false
     },
     {
@@ -458,11 +702,19 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/ancient_crystal_fragment",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/anima_essence",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/animal_tooth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/antler",
       "required": false
     },
     {
@@ -507,6 +759,10 @@
     },
     {
       "id": "#silentcrossroads:materials/bee_stinger",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/bejeweled_pearl",
       "required": false
     },
     {
@@ -790,6 +1046,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/gale_fabric",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/gazelle_horn",
       "required": false
     },
@@ -835,6 +1095,10 @@
     },
     {
       "id": "#silentcrossroads:materials/hound_leader_fang",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/hypercharged_alloy",
       "required": false
     },
     {
@@ -1086,6 +1350,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/shadow_essence",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/shark_tooth",
       "required": false
     },
@@ -1122,11 +1390,23 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/soul_cloth",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/soul_heart",
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/soul_silk",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/soulscale",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/spawner_fragment",
       "required": false
     },
     {
@@ -1154,11 +1434,19 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/spirit_fabric",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/star_fragment",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/starlight_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/stingray_stinger",
       "required": false
     },
     {

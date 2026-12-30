@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "dungeonnowloading:soul_silk",
+      "required": false
+    }
+  ]
+}

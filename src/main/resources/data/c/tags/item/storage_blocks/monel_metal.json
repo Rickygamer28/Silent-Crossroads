@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ni_monel_metal_block",
+      "required": false
+    }
+  ]
+}

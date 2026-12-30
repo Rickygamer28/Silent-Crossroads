@@ -2,7 +2,7 @@
   "name": "Coatings O-R",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 271,
+  "sortnum": 273,
   "pages": [
     {
       "type": "patchouli:text",
@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Overcharge:$() Charged Void Metal II, Phantom Voidmetal II, Prometheum II, Umbral Eclipse II$(li)$(l)Overclocked:$() Insanite III, Prometheum III$(li)$(l)Overdrive:$() Overcharged Allthemodium II, The Ultimate Ingot III"
+      "text": "$(li)$(l)Overcharge:$() Hypercharged Alloy II, Charged Void Metal II, Phantom Voidmetal II, Prometheum II, Umbral Eclipse II$(li)$(l)Overclocked:$() Insanite III, Prometheum III$(li)$(l)Overdrive:$() Overcharged Allthemodium II, The Ultimate Ingot III"
     },
     {
       "type": "patchouli:text",
@@ -26,7 +26,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Primordial Ichor:$() Primordial Ichorium II$(li)$(l)Prismatic:$() Crystaltine II$(li)$(l)Pyromancy:$() Pyrium II, Sunforged Pyrium II, Wyrmflame Draconium III$(li)$(l)Quantum Tunnel:$() Quantum Alloy II$(li)$(l)Radiant:$() Light Fury Scales II"
+      "text": "$(li)$(l)Primordial Ichor:$() Primordial Ichorium II$(li)$(l)Prismatic:$() Crystaltine II$(li)$(l)Pyromancy:$() Pyrium II, Sunforged Pyrium II, Wyrmflame Draconium III$(li)$(l)Quantum Shift:$() Subatomic Alloy III$(li)$(l)Quantum Tunnel:$() Quantum Alloy II$(li)$(l)Radiant:$() Light Fury Scales II"
     },
     {
       "type": "patchouli:text",

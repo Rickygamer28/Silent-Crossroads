@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:zinc_ingot",
+      "required": false
+    }
+  ]
+}

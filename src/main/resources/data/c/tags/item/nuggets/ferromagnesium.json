@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:fe_ferromagnesium_nugget",
+      "required": false
+    }
+  ]
+}

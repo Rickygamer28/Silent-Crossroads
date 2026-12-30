@@ -2,7 +2,7 @@
   "name": "Northstar",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 208,
+  "sortnum": 209,
   "pages": [
     {
       "type": "patchouli:text",

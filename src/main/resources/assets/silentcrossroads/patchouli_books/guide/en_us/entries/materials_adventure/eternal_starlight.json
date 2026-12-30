@@ -2,7 +2,7 @@
   "name": "Eternal Starlight",
   "icon": "minecraft:wither_skeleton_skull",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 167,
+  "sortnum": 168,
   "pages": [
     {
       "type": "patchouli:text",

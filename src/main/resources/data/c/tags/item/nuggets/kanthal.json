@@ -4,6 +4,10 @@
     {
       "id": "modern_industrialization:kanthal_nugget",
       "required": false
+    },
+    {
+      "id": "megalosaio:fe_kanthal_nugget",
+      "required": false
     }
   ]
 }

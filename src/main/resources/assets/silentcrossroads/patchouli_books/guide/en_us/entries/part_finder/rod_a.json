@@ -2,11 +2,11 @@
   "name": "Handles A-E",
   "icon": "minecraft:stick",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 264,
+  "sortnum": 266,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Handles (rods) hold a tool together. 443 Silent Crossroads materials make handles, with 122 traits between them. Each trait lists its easiest materials first.$(br)"
+      "text": "Handles (rods) hold a tool together. 630 Silent Crossroads materials make handles, with 124 traits between them. Each trait lists its easiest materials first.$(br)"
     },
     {
       "type": "patchouli:text",
@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Chipping:$() Rocky Shell II, Skelewag Bone II$(li)$(l)Chorus Hop:$() Ender Rod II$(li)$(l)Collapsing Star:$() Collapsar Steel II$(li)$(l)Conductive:$() Shadowquartz Copper, Pulse Quartz Copper III$(li)$(l)Constellation:$() Celestial Concord"
+      "text": "$(li)$(l)Chipping:$() Rocky Shell II, Skelewag Bone II$(li)$(l)Chorus Hop:$() Ender Rod II$(li)$(l)Collapsing Star:$() Collapsar Steel II$(li)$(l)Conductive:$() Molybdochalkos, Shadowquartz Copper, Pulse Quartz Copper III$(li)$(l)Constellation:$() Celestial Concord"
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_phosphor_bronze_block",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/bejeweled_pearl"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF97578B",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.bejeweled_pearl"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lucky"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

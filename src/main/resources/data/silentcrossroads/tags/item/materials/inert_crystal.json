@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "elementalcraft:inert_crystal",
+      "required": false
+    }
+  ]
+}

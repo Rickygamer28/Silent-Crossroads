@@ -2,11 +2,11 @@
   "name": "Settings A-K",
   "icon": "minecraft:emerald",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 274,
+  "sortnum": 276,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Settings are the gem set into a ring or bracelet (Silent Gear's curios). 243 Silent Crossroads materials make settings, with 98 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Aer:$() Aer Vis Crystal"
+      "text": "Settings are the gem set into a ring or bracelet (Silent Gear's curios). 257 Silent Crossroads materials make settings, with 98 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Aer:$() Aer Vis Crystal"
     },
     {
       "type": "patchouli:text",
@@ -26,7 +26,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Cursed:$() Void Crystal II, Seed of Chaos, Vitium Vis Crystal, Empowered Void Crystal, Corrupted Arcane Crystal and 7 more$(li)$(l)Disjunction:$() Hydra Heart III$(li)$(l)Divinity:$() Divine Pearl, Divine Soulshard IV"
+      "text": "$(li)$(l)Cursed:$() Void Crystal II, Seed of Chaos, Vitium Vis Crystal, Empowered Void Crystal, Corrupted Arcane Crystal and 8 more$(li)$(l)Disjunction:$() Hydra Heart III$(li)$(l)Divinity:$() Divine Pearl, Divine Soulshard IV"
     },
     {
       "type": "patchouli:text",

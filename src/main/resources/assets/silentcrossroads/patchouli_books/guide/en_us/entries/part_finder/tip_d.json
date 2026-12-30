@@ -2,7 +2,7 @@
   "name": "Tips D-G",
   "icon": "minecraft:diamond",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 260,
+  "sortnum": 262,
   "pages": [
     {
       "type": "patchouli:text",
@@ -30,23 +30,23 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Fission Core:$() Thorium, Yellorium, Blutonium, Refined Californium III$(li)$(l)Flexible:$() Crystallized Menril, Gobber, HOP Graphite, Pulsating Alloy, Nether Gobber and 5 more$(li)$(l)Flux Capacitor:$() Fluxite, Resonant Conductium II, Overcharged Allthemodium III"
+      "text": "$(li)$(l)Fission Core:$() Thorium, Yellorium, Technetium, Blutonium, Refined Californium III$(li)$(l)Flexible:$() Crystallized Menril, Gobber, HOP Graphite, Pulsating Alloy, Nether Gobber and 5 more$(li)$(l)Fluorescent:$() Phosphorus"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Forgotten Wrath:$() Forgotten Metal II, Elder Gaiasteel III, Doomforged Matter II$(li)$(l)Fortunate:$() Prosperity, Supreme Allthemodium III, Mossbound Iron, Sovereign Alloy III$(li)$(l)Frenzy:$() Shark Tooth II, Fang of the Hound Leader II, Therizinosaurus Claws III"
+      "text": "$(li)$(l)Flux Capacitor:$() Fluxite, Resonant Conductium II, Overcharged Allthemodium III$(li)$(l)Forgotten Wrath:$() Forbidden Fragment, Forgotten Metal II, Elder Gaiasteel III, Doomforged Matter II$(li)$(l)Fortunate:$() Prosperity, Supreme Allthemodium III, Mossbound Iron, Sovereign Alloy III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Frostmaw's Wrath:$() Ice Crystal III$(li)$(l)Gaia's Bane:$() Gaia Spirit III, Elder Gaiasteel III$(li)$(l)Ghast Bane:$() Fiery Tears III, Crepusculum Shard III$(li)$(l)Giant Slayer:$() Godforged Pearl IV$(li)$(l)Gilded:$() Better Gold II"
+      "text": "$(li)$(l)Frenzy:$() Melchior, Speculum Metal, Billon, Manganin, Nordic Gold and 10 more$(li)$(l)Frostmaw's Wrath:$() Ice Crystal III$(li)$(l)Gaia's Bane:$() Gaia Spirit III, Elder Gaiasteel III$(li)$(l)Ghast Bane:$() Fiery Tears III, Crepusculum Shard III$(li)$(l)Giant Slayer:$() Godforged Pearl IV"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Gold Digger:$() Cthonic Gold, Soulgilt, Bouncing Gildsteel II, Relic Gold II$(li)$(l)Gravitite Pulse:$() Gravitite, Skyborne Mithril, Zephyr Celestium II$(li)$(l)Grievous Wounds:$() Glass Shard, Dark Spike, Nightmare Claw II, Mantis Claw III, Tyrannosaurus Tooth III and 2 more"
+      "text": "$(li)$(l)Gilded:$() Hepatizon, Rhodite, Better Gold II$(li)$(l)Gold Digger:$() Cthonic Gold, Soulgilt, Bouncing Gildsteel II, Relic Gold II$(li)$(l)Gravitite Pulse:$() Gravitite, Skyborne Mithril, Zephyr Celestium II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Gronckle Forged:$() Gronckle Iron II"
+      "text": "$(li)$(l)Grievous Wounds:$() Glass Shard, Dark Spike, Nightmare Claw II, Mantis Claw III, Tyrannosaurus Tooth III and 2 more$(li)$(l)Gronckle Forged:$() Gronckle Iron II"
     }
   ]
 }

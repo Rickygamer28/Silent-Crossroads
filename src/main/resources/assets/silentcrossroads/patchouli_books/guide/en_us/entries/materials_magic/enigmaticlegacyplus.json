@@ -2,7 +2,7 @@
   "name": "Enigmatic Legacy Plus",
   "icon": "minecraft:enchanted_book",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 164,
+  "sortnum": 165,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,7 +2,7 @@
   "name": "Coatings S",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 272,
+  "sortnum": 274,
   "pages": [
     {
       "type": "patchouli:text",
@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Shade:$() Light Fury Scales II, Night Fury Scales II$(li)$(l)Shell Retreat:$() Big Snail Shell II, Snail Shell II, Crab Shell II$(li)$(l)Shell Up:$() Amethyst Crab Shell II, Big Snail Shell II, Snail Shell II, Spiked Turtle Shell II, Comically Large Nautilus Shell II and 1 more"
+      "text": "$(li)$(l)Shade:$() Essence of Shadow II, Light Fury Scales II, Night Fury Scales II$(li)$(l)Shell Retreat:$() Big Snail Shell II, Snail Shell II, Crab Shell II$(li)$(l)Shell Up:$() Amethyst Crab Shell II, Big Snail Shell II, Snail Shell II, Spiked Turtle Shell II, Comically Large Nautilus Shell II and 1 more"
     },
     {
       "type": "patchouli:text",
@@ -26,11 +26,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Soul Forged:$() Allthemodium II, Overcharged Allthemodium II, Supreme Allthemodium II, Unobtainium-Allthemodium Alloy II, Chaosforged Allthemodium II$(li)$(l)Soul Leech:$() Sentient Plate, Nefarious III$(li)$(l)Soulbound:$() Ectoplasm, Cursium"
+      "text": "$(li)$(l)Soul Forged:$() Allthemodium II, Overcharged Allthemodium II, Supreme Allthemodium II, Unobtainium-Allthemodium Alloy II, Chaosforged Allthemodium II$(li)$(l)Soul Leech:$() Sentient Plate, Nefarious III$(li)$(l)Soul Reaping:$() Ruby of Souls II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Sovereign:$() Sovereign Alloy II$(li)$(l)Spiked:$() Deadly Nadder Scales II, Spiked Turtle Shell II, Spiny Shell II$(li)$(l)Stampede:$() Bison Fur II$(li)$(l)Starborn:$() Etherium III$(li)$(l)Starborn Drift:$() Starborn Vibranium II"
+      "text": "$(li)$(l)Soulbound:$() Ectoplasm, Cursium$(li)$(l)Sovereign:$() Sovereign Alloy II$(li)$(l)Spiked:$() Deadly Nadder Scales II, Spiked Turtle Shell II, Spiny Shell II$(li)$(l)Stampede:$() Bison Fur II$(li)$(l)Starborn:$() Etherium III$(li)$(l)Starborn Drift:$() Starborn Vibranium II"
     },
     {
       "type": "patchouli:text",
@@ -42,11 +42,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Stormcaller:$() Lightning Dragon Heart III, Lightning Dragonsteel II, Essence of the Storm III, Stormcharged Steel II, Stormbloom Dragonsteel II$(li)$(l)Sturdy:$() Resin Brick, Mysterious Scrap Metal, Relic Scrap, Terra Vis Crystal, Sentient Plate and 24 more"
+      "text": "$(li)$(l)Stormcaller:$() Lightning Dragon Heart III, Lightning Dragonsteel II, Essence of the Storm III, Stormcharged Steel II, Stormbloom Dragonsteel II$(li)$(l)Sturdy:$() Resin Brick, Mysterious Scrap Metal, Tinplate, Relic Scrap, Terra Vis Crystal and 27 more$(li)$(l)Sunfire:$() Sunforged Pyrium II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Sunfire:$() Sunforged Pyrium II$(li)$(l)Supreme Harvest:$() Supreme Allthemodium II$(li)$(l)Swift Swim:$() Aqua Vis Crystal, Sea Serpent Scale II, Aqueous Spirit III$(li)$(l)Synergistic:$() Mimicream II"
+      "text": "$(li)$(l)Supreme Harvest:$() Supreme Allthemodium II$(li)$(l)Swift Swim:$() Aqua Vis Crystal, Sea Serpent Scale II, Aqueous Spirit III$(li)$(l)Synergistic:$() Mimicream II"
     }
   ]
 }

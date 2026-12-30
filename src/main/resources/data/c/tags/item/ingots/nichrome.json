@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cr_nichrome_ingot",
+      "required": false
+    }
+  ]
+}

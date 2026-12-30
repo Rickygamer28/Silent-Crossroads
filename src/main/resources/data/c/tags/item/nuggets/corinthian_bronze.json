@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_corinthian_bronze_nugget",
+      "required": false
+    }
+  ]
+}

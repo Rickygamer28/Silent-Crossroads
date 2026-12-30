@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:be_lockalloy_block",
+      "required": false
+    }
+  ]
+}

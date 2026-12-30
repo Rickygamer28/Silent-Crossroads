@@ -2,7 +2,7 @@
   "name": "Coatings F-J",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 269,
+  "sortnum": 271,
   "pages": [
     {
       "type": "patchouli:text",
@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Gold Digger:$() Perfect Buddysteel II, True Perfect Buddysteel II$(li)$(l)Gronckle Forged:$() Gronckle Scales II$(li)$(l)Harbinger's Bane:$() Witherite III$(li)$(l)Hard:$() Resin Brick, Arcanus Dark Matter, Reinforced Alloy II, Snail Shell II, Dark Metal Armor Plate II and 41 more"
+      "text": "$(li)$(l)Gold Digger:$() Perfect Buddysteel II, True Perfect Buddysteel II$(li)$(l)Gronckle Forged:$() Gronckle Scales II$(li)$(l)Harbinger's Bane:$() Witherite III$(li)$(l)Hard:$() Resin Brick, Arcanus Dark Matter, Reinforced Alloy II, Snail Shell II, Dark Metal Armor Plate II and 43 more"
     },
     {
       "type": "patchouli:text",

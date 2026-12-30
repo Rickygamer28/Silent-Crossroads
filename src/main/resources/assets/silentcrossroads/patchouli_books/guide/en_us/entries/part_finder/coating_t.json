@@ -2,7 +2,7 @@
   "name": "Coatings T-Z",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 273,
+  "sortnum": 275,
   "pages": [
     {
       "type": "patchouli:text",

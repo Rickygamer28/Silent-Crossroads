@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_florentine_bronze_ingot",
+      "required": false
+    }
+  ]
+}

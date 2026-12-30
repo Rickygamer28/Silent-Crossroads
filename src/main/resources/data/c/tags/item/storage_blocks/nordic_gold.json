@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_nordic_gold_block",
+      "required": false
+    }
+  ]
+}

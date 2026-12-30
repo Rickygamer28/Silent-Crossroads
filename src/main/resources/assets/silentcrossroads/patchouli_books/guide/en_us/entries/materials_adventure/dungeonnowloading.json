@@ -1,0 +1,41 @@
+{
+  "name": "Dungeon Now Loading",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 160,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Dungeon Now Loading: Durite, Soul Cloth, Soul Silk and Spawner Fragment.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/durite",
+      "title": "Durite",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1752 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Renew II, Experience Mend II (head); Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): found in chests in the Overworld.",
+      "flag": "silentcrossroads_tag_c_gems_durite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/soul_cloth",
+      "title": "Soul Cloth",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Light II, Flexible II (binding, lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_soul_cloth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/soul_silk",
+      "title": "Soul Silk",
+      "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Binding, Lining, Bowstring.$(br)$(metal)$(l)Traits:$() Soul Binding II, Flexible II (binding); Light II (lining).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Soul Cloth.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_soul_silk"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/spawner_fragment",
+      "title": "Spawner Fragment",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1256 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Heavy I, Monstrous Charge II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_spawner_fragment"
+    }
+  ],
+  "flag": "mod:dungeonnowloading"
+}

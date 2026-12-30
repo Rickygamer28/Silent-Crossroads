@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:bi_cerrosafe_nugget",
+      "required": false
+    }
+  ]
+}

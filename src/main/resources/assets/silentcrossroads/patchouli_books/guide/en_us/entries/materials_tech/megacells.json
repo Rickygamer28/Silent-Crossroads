@@ -2,7 +2,7 @@
   "name": "MEGA Cells",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 194,
+  "sortnum": 195,
   "pages": [
     {
       "type": "patchouli:text",

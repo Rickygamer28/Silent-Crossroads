@@ -2,7 +2,7 @@
   "name": "Environmental",
   "icon": "minecraft:turtle_scute",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 165,
+  "sortnum": 166,
   "pages": [
     {
       "type": "patchouli:text",

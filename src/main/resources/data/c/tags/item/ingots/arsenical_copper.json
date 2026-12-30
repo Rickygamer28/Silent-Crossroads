@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_arsenical_copper_ingot",
+      "required": false
+    }
+  ]
+}

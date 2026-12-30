@@ -25,6 +25,18 @@
   - Ores: eleven of Megalo's AIO metals (Cobalt, Chromium, Manganese, Molybdenum, Magnesium, Niobium, Hafnium,
     Rhodium, Vanadium, Tantalum, Scandium), with c: tags added so other mods' recipes see them too.
   - Every new metal melts and casts in Productive Metalworks' foundry, and every new metal and gem has a set bonus.
+- **218 more from a second pass:**
+  - Replication (Replica) and Dungeon Now Loading (Spawner Fragment, Durite, Soul Cloth, Soul Silk).
+  - Evolved Mekanism's alloys past Mekanism's atomic alloy: Hypercharged, Subatomic, Singular and Exoversal.
+  - Goety: Concentrated Emerald, Ruby of Souls, Forbidden Fragment, Heart of the Night, Essence of Shadow and seven
+    ritual fabrics. Monster Plus: Ancient Crystal Fragment and Dark Essence. Naturalist: Antler and Stingray Stinger.
+    Caverns & Chasms: Unicorn Horn, Bejeweled Pearl and Tinplate. ElementalCraft: Inert, Fire, Water, Earth and Air
+    Crystals and the Pristine Shard. RFTools: Infused Ender Pearl.
+  - The rest of Megalo's AIO base metals (23 more), and 160 of its alloys, each made from the metals in its dust
+    recipe and never easier than them.
+- Megalo's AIO tags none of its items, so its silver, tin, lead, platinum, titanium and the rest didn't work as the
+  materials Silent Gear and Crossroads already have: 14 of its metals, its cinnabar and 13 of its alloys (steel,
+  bronze, brass, electrum, invar, nichrome, pewter and others) now count as those.
 - Friends&Foes' crab claw and Naturalist's snail shell count as the existing Crab Claw and Snail Shell materials.
 - Create Crafts & Additions, Create: Alloyed, Oreganized and Atmospheric need nothing new: their metals already work
   through Silent Gear's own silver, lead, tin, steel, bronze and electrum.

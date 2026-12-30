@@ -90,11 +90,55 @@
       "required": false
     },
     {
+      "id": "#c:ingots/alga",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/alli",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/alumel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/aluminium_bronze",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/anthracite_iron",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/antimony",
+      "required": false
+    },
+    {
       "id": "#c:ingots/artronic_gold",
       "required": false
     },
     {
+      "id": "#c:ingots/ashtadhatu",
+      "required": false
+    },
+    {
       "id": "#c:ingots/battery_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/bell_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/billon",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/birmabright",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/bismanol",
       "required": false
     },
     {
@@ -106,7 +150,51 @@
       "required": false
     },
     {
+      "id": "#c:ingots/brightray",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/britannia_silver",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/britannium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/bulat_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/cadmium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/calamine_brass",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/calcium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/cast_iron",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/cerrobend",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/cerrosafe",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/chinese_silver",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/chromel",
       "required": false
     },
     {
@@ -115,6 +203,14 @@
     },
     {
       "id": "#c:ingots/cobalt",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/coin_silver",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/colored_gold",
       "required": false
     },
     {
@@ -130,6 +226,30 @@
       "required": false
     },
     {
+      "id": "#c:ingots/copper_hydride",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/copper_nickel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/corinthian_bronze",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/crucible_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/cuag",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/cunife",
+      "required": false
+    },
+    {
       "id": "#c:ingots/cupronickel",
       "required": false
     },
@@ -138,11 +258,43 @@
       "required": false
     },
     {
+      "id": "#c:ingots/cymbal_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/damascus_steel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/dawnstone",
       "required": false
     },
     {
       "id": "#c:ingots/demon",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/devarda",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/duralumin",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dutch_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dymalloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/elgiloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/elinvar",
       "required": false
     },
     {
@@ -158,11 +310,95 @@
       "required": false
     },
     {
+      "id": "#c:ingots/fernico",
+      "required": false
+    },
+    {
       "id": "#c:ingots/ferricore",
       "required": false
     },
     {
+      "id": "#c:ingots/ferrochromium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ferromagnesium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ferromanganese",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ferromolybdenum",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ferronickel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ferrosilicon",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/florentine_bronze",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/galfenol",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/galinstan",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/gallium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/german_silver",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/gilding_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/goloid",
+      "required": false
+    },
+    {
       "id": "#c:ingots/graphite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/guanin",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/gun_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/hastelloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/hausler_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/hepatizon",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/hiduminium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/hydronalium",
       "required": false
     },
     {
@@ -178,7 +414,27 @@
       "required": false
     },
     {
+      "id": "#c:ingots/iron_hydride",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/italma",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/kovar",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/magnalium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/magnesium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/magnox",
       "required": false
     },
     {
@@ -190,7 +446,63 @@
       "required": false
     },
     {
+      "id": "#c:ingots/manganin",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/megallium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/melchior",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/mnfz",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/mnsz",
+      "required": false
+    },
+    {
       "id": "#c:ingots/molybdenum",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/molybdochalkos",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/monel_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/mu_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/nickel_carbon",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/nickel_hydride",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/nicrosil",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/nisil",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/nordic_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ormolu",
       "required": false
     },
     {
@@ -210,7 +522,19 @@
       "required": false
     },
     {
+      "id": "#c:ingots/permalloy",
+      "required": false
+    },
+    {
       "id": "#c:ingots/pewter",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/phosphor_bronze",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/pig_iron",
       "required": false
     },
     {
@@ -222,6 +546,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/queens_metal",
+      "required": false
+    },
+    {
       "id": "#c:ingots/redstone_ingot",
       "required": false
     },
@@ -230,7 +558,67 @@
       "required": false
     },
     {
+      "id": "#c:ingots/replica",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/reynolds_fto",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/rose_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/rose_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ruthenium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/shakudo",
+      "required": false
+    },
+    {
       "id": "#c:ingots/shimmersteel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/silicon",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/silicon_bronze",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/silicon_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/silumin",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/silver_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/sodium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/solder",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/speculum_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/spiegeleisen",
       "required": false
     },
     {
@@ -238,7 +626,23 @@
       "required": false
     },
     {
+      "id": "#c:ingots/sterling_silver",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/supermalloy",
+      "required": false
+    },
+    {
       "id": "#c:ingots/tainted_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/terne",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/thallium",
       "required": false
     },
     {
@@ -250,7 +654,55 @@
       "required": false
     },
     {
+      "id": "#c:ingots/tibetan_silver",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/titanium_hydride",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/type_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ultimet",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/vitallium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/white_bronze",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/white_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/woods_metal",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/yalloy",
+      "required": false
+    },
+    {
       "id": "#c:ingots/yellorium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/zamak",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/zinc_amalgam",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/zirconium",
       "required": false
     },
     {
@@ -267,6 +719,10 @@
     },
     {
       "id": "#silentcrossroads:materials/aer_vis_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/air_crystal",
       "required": false
     },
     {
@@ -326,6 +782,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/chill_fabric",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/copper_line",
       "required": false
     },
@@ -339,6 +799,10 @@
     },
     {
       "id": "#silentcrossroads:materials/crystallized_blood",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dark_fabric",
       "required": false
     },
     {
@@ -378,6 +842,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/earth_crystal",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/earth_essence",
       "required": false
     },
@@ -395,6 +863,10 @@
     },
     {
       "id": "#silentcrossroads:materials/ethereal_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/fire_crystal",
       "required": false
     },
     {
@@ -478,11 +950,19 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/inert_crystal",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/inferium",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/infused_alloy",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/infused_ender_pearl",
       "required": false
     },
     {
@@ -507,6 +987,10 @@
     },
     {
       "id": "#silentcrossroads:materials/magic_cloth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/magic_fabric",
       "required": false
     },
     {
@@ -535,6 +1019,10 @@
     },
     {
       "id": "#silentcrossroads:materials/obsidian_hook",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/occult_fabric",
       "required": false
     },
     {
@@ -654,11 +1142,19 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/tinplate",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/treated_leather",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/twisting_vines",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/water_crystal",
       "required": false
     },
     {

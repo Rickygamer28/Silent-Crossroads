@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:lithium_block",
+      "required": false
+    }
+  ]
+}

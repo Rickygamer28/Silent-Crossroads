@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentcrossroads:molten_pig_iron",
+      "required": false
+    }
+  ]
+}

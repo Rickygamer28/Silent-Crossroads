@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:beryllium_block",
+      "required": false
+    }
+  ]
+}

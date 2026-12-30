@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:strontium_nugget",
+      "required": false
+    }
+  ]
+}

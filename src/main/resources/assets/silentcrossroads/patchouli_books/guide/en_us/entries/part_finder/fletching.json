@@ -2,7 +2,7 @@
   "name": "Fletchings",
   "icon": "minecraft:feather",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 257,
+  "sortnum": 259,
   "pages": [
     {
       "type": "patchouli:text",

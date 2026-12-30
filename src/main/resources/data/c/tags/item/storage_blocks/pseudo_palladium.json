@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:rh_pseudo_palladium_block",
+      "required": false
+    }
+  ]
+}

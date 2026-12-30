@@ -2,11 +2,11 @@
   "name": "Tips A-C",
   "icon": "minecraft:diamond",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 259,
+  "sortnum": 261,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Tips go on the end of a tool's head. 525 Silent Crossroads materials make tips, with 182 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Accelerate:$() Redstone Hook, Uraninite, Flux Dust, Ianthium, Artronic Gold and 59 more"
+      "text": "Tips go on the end of a tool's head. 715 Silent Crossroads materials make tips, with 194 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Accelerate:$() Redstone Hook, Uraninite, Flux Dust, Ianthium, Artronic Gold and 59 more"
     },
     {
       "type": "patchouli:text",
@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Antler Charge:$() Deer Antler III$(li)$(l)Aquatic:$() Cupronickel, Crab Claw, Shark Tooth II, Thrasher Tooth II, Blue Geode and 11 more$(li)$(l)Arcane Focus:$() Arcane Ingot II, Runeforged Mithril II, Spellwoven Zeiton II"
+      "text": "$(li)$(l)Antler Charge:$() Antler II, Deer Antler III$(li)$(l)Aquatic:$() Cupronickel, Crab Claw, Shark Tooth II, Thrasher Tooth II, Blue Geode and 11 more$(li)$(l)Arcane Focus:$() Arcane Ingot II, Runeforged Mithril II, Spellwoven Zeiton II"
     },
     {
       "type": "patchouli:text",
@@ -38,11 +38,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Chipping:$() Pink Salt Shard, Diamond Termite Shard II, Whale Tooth II, Worm Tooth II, Borer Essence III$(li)$(l)Cinder Strike:$() Arcane Sands III$(li)$(l)Collapsing Star:$() Dwarf Star Alloy III, Collapsar Steel III, Eternium III, Event Horizon Alloy III"
+      "text": "$(li)$(l)Chipping:$() Pink Salt Shard, Diamond Termite Shard II, Whale Tooth II, Worm Tooth II, Borer Essence III$(li)$(l)Chronal:$() Caesium$(li)$(l)Cinder Strike:$() Arcane Sands III$(li)$(l)Clockwork:$() Corinthian Bronze, Dutch Metal, Gilding Metal"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Conductive:$() Redstone Ingot, Refined Redstone, Shadowquartz Copper, Borer Essence III, Pulse Quartz Copper III$(li)$(l)Constellation:$() Celestial Concord$(li)$(l)Crimson Rite:$() Crimson Eye III"
+      "text": "$(li)$(l)Collapsing Star:$() Dwarf Star Alloy III, Collapsar Steel III, Eternium III, Event Horizon Alloy III$(li)$(l)Conductive:$() Redstone Ingot, Copper Hydride, Molybdochalkos, Rose Gold, White Gold and 4 more$(li)$(l)Constellation:$() Celestial Concord$(li)$(l)Crimson Rite:$() Crimson Eye III"
     },
     {
       "type": "patchouli:text",

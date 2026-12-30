@@ -4,6 +4,10 @@
     {
       "id": "wyrmroost:platinum_ingot",
       "required": false
+    },
+    {
+      "id": "megalosaio:platinum_ingot",
+      "required": false
     }
   ]
 }

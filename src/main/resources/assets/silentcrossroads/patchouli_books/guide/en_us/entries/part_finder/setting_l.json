@@ -2,19 +2,19 @@
   "name": "Settings L-W",
   "icon": "minecraft:emerald",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 275,
+  "sortnum": 277,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Settings, traits L to W.$(br)$(li)$(l)Lucid:$() Dark Gem, Dark Power Gem, Fluorite, Umbral Arcanite, Soul Bead II and 4 more$(li)$(l)Lucky:$() Amber, Dimensional Shard, Sky Crystal, Allurite, Awakened Emerald and 57 more$(li)$(l)Lumiere Glow:$() Lumiere"
+      "text": "Settings, traits L to W.$(br)$(li)$(l)Lucid:$() Dark Gem, Dark Power Gem, Fluorite, Umbral Arcanite, Soul Bead II and 4 more$(li)$(l)Lucky:$() Amber, Inert Crystal, Dimensional Shard, Sky Crystal, Allurite and 70 more$(li)$(l)Lumiere Glow:$() Lumiere"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Luminous:$() Ancient Crystal II$(li)$(l)Lunar:$() Noctis Rozuli II, Moon Stone II, Lacrima II, Polished Lunar Sapphire III$(li)$(l)Magnetic:$() Uraninite, Fluix II, Ender Crystal, Prismatic Chaos II, Nitro Crystal III and 1 more$(li)$(l)Mana Boost:$() Source Gem, Sourcesalt$(li)$(l)Mana Regen:$() Sourcesalt III"
+      "text": "$(li)$(l)Luminous:$() Ancient Crystal II$(li)$(l)Lunar:$() Noctis Rozuli II, Moon Stone II, Heart of the Night II, Lacrima II, Polished Lunar Sapphire III$(li)$(l)Magnetic:$() Uraninite, Fluix II, Ender Crystal, Prismatic Chaos II, Nitro Crystal III and 1 more$(li)$(l)Mana Boost:$() Source Gem, Sourcesalt"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Mana Well:$() Arcane Essence$(li)$(l)Matter Mastery:$() Chaotic Violet Matter III$(li)$(l)Mermaid's Grace:$() Mermaid's Gem III$(li)$(l)Mighty:$() Uraninite, Awakened Emerald, Fire Essence, Hardened Blood Shard, Red Geode and 46 more"
+      "text": "$(li)$(l)Mana Regen:$() Sourcesalt III$(li)$(l)Mana Well:$() Arcane Essence$(li)$(l)Matter Mastery:$() Chaotic Violet Matter III$(li)$(l)Mermaid's Grace:$() Mermaid's Gem III$(li)$(l)Mighty:$() Uraninite, Awakened Emerald, Fire Essence, Hardened Blood Shard, Red Geode and 49 more"
     },
     {
       "type": "patchouli:text",

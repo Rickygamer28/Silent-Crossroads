@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "naturalist:antler",
+      "required": false
+    }
+  ]
+}

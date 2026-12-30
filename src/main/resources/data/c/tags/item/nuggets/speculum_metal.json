@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_speculum_metal_nugget",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "evolvedmekanism:alloy_subatomic",
+      "required": false
+    }
+  ]
+}

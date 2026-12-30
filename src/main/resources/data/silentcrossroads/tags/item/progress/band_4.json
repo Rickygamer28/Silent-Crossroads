@@ -222,6 +222,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/exoversal_alloy",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/fire_dragon_heart",
       "required": false
     },
@@ -295,6 +299,10 @@
     },
     {
       "id": "#silentcrossroads:materials/resonance_shard",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/singular_alloy",
       "required": false
     },
     {

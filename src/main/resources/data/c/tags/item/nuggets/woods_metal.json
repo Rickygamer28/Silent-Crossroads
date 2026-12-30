@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:bi_woods_metal_nugget",
+      "required": false
+    }
+  ]
+}

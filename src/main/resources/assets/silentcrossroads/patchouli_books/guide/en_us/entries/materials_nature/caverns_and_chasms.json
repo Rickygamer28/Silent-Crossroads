@@ -6,7 +6,14 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Silent Gear materials from Caverns & Chasms: Necromium, Spinel, Turquoise and Zirconia.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Caverns & Chasms, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/bejeweled_pearl",
+      "title": "Bejeweled Pearl",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Spinel.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_bejeweled_pearl"
     },
     {
       "type": "patchouli:spotlight",
@@ -24,6 +31,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/tinplate",
+      "title": "Tinplate",
+      "text": "Metal, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I (coating).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_tinplate"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:c:gems/turquoise",
       "title": "Turquoise",
       "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1904 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Renew II, Second Wind I (head); Lucky II (setting).",
@@ -33,6 +47,13 @@
       "type": "patchouli:text",
       "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): found in chests in the Overworld.",
       "flag": "silentcrossroads_tag_c_gems_turquoise"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/unicorn_horn",
+      "title": "Unicorn Horn",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Sharp III, Radiant III (tip).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Turquoise.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_unicorn_horn"
     },
     {
       "type": "patchouli:spotlight",

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_pinchbeck_ingot",
+      "required": false
+    }
+  ]
+}

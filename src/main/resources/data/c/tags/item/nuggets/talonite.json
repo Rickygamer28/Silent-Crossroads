@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:co_talonite_nugget",
+      "required": false
+    }
+  ]
+}

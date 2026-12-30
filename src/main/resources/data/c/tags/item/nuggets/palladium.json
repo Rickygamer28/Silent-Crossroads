@@ -4,6 +4,10 @@
     {
       "id": "galosphere:palladium_nugget",
       "required": false
+    },
+    {
+      "id": "megalosaio:palladium_nugget",
+      "required": false
     }
   ]
 }

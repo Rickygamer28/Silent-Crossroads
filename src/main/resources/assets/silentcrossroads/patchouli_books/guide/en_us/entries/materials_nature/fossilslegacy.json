@@ -2,7 +2,7 @@
   "name": "Fossils and Archaeology: Legacy",
   "icon": "minecraft:turtle_scute",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 177,
+  "sortnum": 178,
   "pages": [
     {
       "type": "patchouli:text",

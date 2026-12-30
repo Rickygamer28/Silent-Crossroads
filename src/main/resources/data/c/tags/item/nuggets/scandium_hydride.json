@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:sc_scandium_hydride_nugget",
+      "required": false
+    }
+  ]
+}

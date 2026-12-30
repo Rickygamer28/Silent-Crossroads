@@ -4,6 +4,10 @@
     {
       "id": "galosphere:raw_palladium",
       "required": false
+    },
+    {
+      "id": "megalosaio:raw_palladium",
+      "required": false
     }
   ]
 }

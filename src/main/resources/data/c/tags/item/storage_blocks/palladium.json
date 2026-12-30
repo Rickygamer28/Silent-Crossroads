@@ -4,6 +4,10 @@
     {
       "id": "galosphere:palladium_block",
       "required": false
+    },
+    {
+      "id": "megalosaio:palladium_block",
+      "required": false
     }
   ]
 }

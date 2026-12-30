@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:rubidium_nugget",
+      "required": false
+    }
+  ]
+}

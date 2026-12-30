@@ -2,7 +2,7 @@
   "name": "Handles R-Z",
   "icon": "minecraft:stick",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 266,
+  "sortnum": 268,
   "pages": [
     {
       "type": "patchouli:text",
@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Dimensional Shard, Allurite, Black Quartz and 29 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() End Gobber, Primordial Pearl III, Endbound Alloy, Eclipse Alloy III, Adaminite III and 7 more"
+      "text": "$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Silicon, Dimensional Shard, Allurite and 34 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() End Gobber, Primordial Pearl III, Endbound Alloy, Eclipse Alloy III, Adaminite III and 7 more"
     },
     {
       "type": "patchouli:text",
@@ -22,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Starlit Fluix, Purple Geode, Resonating Gem and 15 more$(li)$(l)Sturdy:$() Black Iron, Chromium, Treated Wood, Compressed Iron, Dielectric Rod and 27 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II, Knightly Mithril III"
+      "text": "$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Starlit Fluix, Purple Geode, Resonating Gem and 15 more$(li)$(l)Sturdy:$() Black Iron, Chromium, Treated Wood, Zirconium, Anthracite Iron and 88 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II, Knightly Mithril III"
     },
     {
       "type": "patchouli:text",
@@ -30,11 +30,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Utheric:$() Utherium II, Shadow Utherium III$(li)$(l)Vengeance Bane:$() Dark Stick$(li)$(l)Venom:$() Cinnabar, Hearthfire Cinnabar$(li)$(l)Void Edge:$() Arcanus Dark Matter, Umbral Mithminite III$(li)$(l)Weakening:$() Soul Stained Steel, Spirit Steel, Malignant Pewter II, Wraithbound Iesnium II, Dreadbastion Alloy III and 1 more"
+      "text": "$(li)$(l)Utheric:$() Utherium II, Shadow Utherium III$(li)$(l)Vengeance Bane:$() Dark Stick$(li)$(l)Venom:$() Cinnabar, Hearthfire Cinnabar$(li)$(l)Venomous:$() Thallium$(li)$(l)Void Edge:$() Arcanus Dark Matter, Umbral Mithminite III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Wicked:$() Dark Power Gem$(li)$(l)Withering:$() Dark Gem, Umbral Arcanite, Grimsteel, Witherbone II$(li)$(l)Worldbreaker:$() Matrix Unobtainium III$(li)$(l)Wrench:$() Treated Wood, Quartzsteel, Gearwright Alloy$(li)$(l)Zanite Edge:$() Zanite, Skyborn Manasteel, Skyglass II"
+      "text": "$(li)$(l)Weakening:$() Soul Stained Steel, Spirit Steel, Malignant Pewter II, Wraithbound Iesnium II, Dreadbastion Alloy III and 1 more$(li)$(l)Wicked:$() Dark Power Gem$(li)$(l)Withering:$() Dark Gem, Umbral Arcanite, Grimsteel, Witherbone II$(li)$(l)Worldbreaker:$() Matrix Unobtainium III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Wrench:$() Treated Wood, Quartzsteel, Gearwright Alloy$(li)$(l)Zanite Edge:$() Zanite, Skyborn Manasteel, Skyglass II"
     }
   ]
 }

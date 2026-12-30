@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:lead_nugget",
+      "required": false
+    }
+  ]
+}

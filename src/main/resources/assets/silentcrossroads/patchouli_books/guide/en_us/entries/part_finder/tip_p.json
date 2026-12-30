@@ -1,52 +1,28 @@
 {
-  "name": "Tips P-S",
+  "name": "Tips P-R",
   "icon": "minecraft:diamond",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 262,
+  "sortnum": 264,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Tips, traits P to S.$(br)$(li)$(l)Paralytic Venom:$() Venomous Fang III$(li)$(l)Phasing:$() Karkinos Claw III$(li)$(l)Plunderer:$() Prescient Emerald II$(li)$(l)Polished:$() Arc Chrome, Sourcesalt III$(li)$(l)Power Core:$() Battery Alloy$(li)$(l)Primal Aspects:$() Primordial Ichorium III"
+      "text": "Tips, traits P to R.$(br)$(li)$(l)Paralytic Venom:$() Venomous Fang III$(li)$(l)Paralyzing Sting:$() Stingray Stinger II$(li)$(l)Phasing:$() Karkinos Claw III$(li)$(l)Plunderer:$() Prescient Emerald II$(li)$(l)Polished:$() Crown Gold, Pinchbeck, Arc Chrome, Sourcesalt III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Primal Surge:$() Umbral Mithminite III$(li)$(l)Prismatic:$() Zirconia$(li)$(l)Prosperous:$() Diamond Termite Shard II, Fortune Crystal II$(li)$(l)Pulse:$() Frostpulse Steel$(li)$(l)Pyromancy:$() Pyrium II, Sunforged Pyrium II, Wyrmflame Draconium III$(li)$(l)Quicksilver:$() Hearthfire Cinnabar"
+      "text": "$(li)$(l)Power Core:$() Battery Alloy$(li)$(l)Primal Aspects:$() Primordial Ichorium III$(li)$(l)Primal Surge:$() Umbral Mithminite III$(li)$(l)Prismatic:$() Phosphor Bronze, Zirconia$(li)$(l)Prosperous:$() Diamond Termite Shard II, Fortune Crystal II$(li)$(l)Pulse:$() Frostpulse Steel"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Reach:$() Ender Crystal, Enderite II, Endbound Alloy III, Rifting Metal III, Celestial Pearl IV and 1 more$(li)$(l)Recall:$() End Steel, Endbound Alloy III$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Dimensional Shard, Glowstone Hook, Allurite and 49 more"
+      "text": "$(li)$(l)Pyromancy:$() Pyrium II, Sunforged Pyrium II, Wyrmflame Draconium III$(li)$(l)Quicksilver:$() Hearthfire Cinnabar$(li)$(l)Radiant:$() Selenium, Unicorn Horn III$(li)$(l)Reach:$() Ender Crystal, Enderite II, Endbound Alloy III, Rifting Metal III, Celestial Pearl IV and 1 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() Infused Iron, Jade, Amaramber, End Gobber, Turquoise and 20 more$(li)$(l)Replant:$() Inferium, Prudentium, Tertium, Imperium, Imperial Perfection and 8 more$(li)$(l)Restonia:$() Crimson Wyrmstone$(li)$(l)Rime Strike:$() Arcane Sands III"
+      "text": "$(li)$(l)Recall:$() End Steel, Endbound Alloy III$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Silicon, Dimensional Shard, Glowstone Hook and 57 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() Infused Iron, Jade, Amaramber, Durite, End Gobber and 21 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Sculk Bane:$() Sculk Jaw III, Reinforced Echo Shard III$(li)$(l)Searing:$() Smoldering Infernal Ember II, Lava Crab Claw II, Blaze Cube III$(li)$(l)Second Wind:$() Duratium, Collapsar Steel, Gaia Spirit Ingot, Glacial Gaiasteel, Event Horizon Alloy$(li)$(l)Serpent Skin:$() Sea Serpent Fang II"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(li)$(l)Serrated:$() Hardened Blood Shard, Tooth II, Serrated Shark Tooth II, Savage Tooth II, Typhonite Spike II and 3 more$(li)$(l)Shade:$() Smokey Quartz II, Nyxite Spike II, Shadow Utherium III$(li)$(l)Sharp:$() Glass Shard, Pink Salt Shard, Quartz Hook, Spikey Claws, Sea Urchin Spine II and 35 more"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(li)$(l)Sky Walker:$() Moonsilver II, Celestial Concord II$(li)$(l)Solar Cell:$() Basic Photovoltaic Cell, Photovoltaic Cell II, Elite Photovoltaic Cell II$(li)$(l)Solar Flare:$() Sun Crystal II$(li)$(l)Soul Harvest:$() Sculk Jaw III, Soul Crystal III"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(li)$(l)Soul Leech:$() Crystallized Blood, Dark Alloy, Enchanted Soul II, Soul Heart II, Blood Crystal Shard II and 4 more$(li)$(l)Soul Reaping:$() Ambergild II$(li)$(l)Soul Siphon:$() Cursed Metal$(li)$(l)Soulbound:$() Soularium, Grimsteel, Soul Shard, Spirit Steel, Wraithbound Iesnium and 3 more"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(li)$(l)Source Attuned:$() Sourcesalt III$(li)$(l)Spell Damage:$() Source Gem, Wilden Horn II, Spellwoven Zeiton, Sourcesalt, Quadrivium Gold$(li)$(l)Spellbound:$() Quadrivium Gold III$(li)$(l)Spirit Bond:$() Soulgilt II$(li)$(l)Spirited:$() Spirit Dynamo II$(li)$(l)Starborn:$() Star Fragment II"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(li)$(l)Starlight Lens:$() Fortune Crystal II$(li)$(l)Static Charge:$() Flux Dust, Charged Buddysteel$(li)$(l)Stellar:$() Aurora Shard, Starmetal, Ingot of the Skies, Starlit Fluix, Purple Geode and 24 more$(li)$(l)Sticky Honey:$() Bee Stinger II$(li)$(l)Stormborn:$() Storm Stone II"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(li)$(l)Stormcaller:$() Stormcharged Steel III$(li)$(l)Sturdy:$() Black Iron, Chromium, Molybdenum, Quartz Enriched Iron, Ferricore and 58 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II$(li)$(l)Swiftness:$() Gazelle Horn II"
+      "text": "$(li)$(l)Replant:$() Inferium, Prudentium, Tertium, Imperium, Imperial Perfection and 8 more$(li)$(l)Resonance:$() Cymbal Alloy$(li)$(l)Restonia:$() Crimson Wyrmstone$(li)$(l)Rime Strike:$() Arcane Sands III"
     }
   ]
 }
