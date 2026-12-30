@@ -141,9 +141,9 @@ jobs:
               get "$slug" "$project" "$file" || { sleep 20; get "$slug" "$project" "$file"; } || failed="$failed $slug($project/$file)"
             done < mods.txt
             if [ -n "$failed" ]; then echo "FAILED downloads:$failed"; exit 1; fi
-            # Buddycards is not in the pack's CurseForge list; it comes from Modrinth. So does Spelunkery, whose 1.21.1
-            # NeoForge files are only there (its library, Moonlight, is in the CurseForge list)
-            python3 .github/scripts/modrinth.py server/mods buddycards =spelunkery@1.21.1-0.4.5
+            # Buddycards is not in the pack's CurseForge list; it comes from Modrinth. So do Spelunkery and Iglee's Library,
+            # whose 1.21.1 NeoForge files are only there (Spelunkery's library, Moonlight, is in the CurseForge list)
+            python3 .github/scripts/modrinth.py server/mods buddycards =spelunkery@1.21.1-0.4.5 =iglee-library@1.21.1-1.2.7
           fi
           if [ "${{ matrix.setup }}" = "with-metalworks" ]; then
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"

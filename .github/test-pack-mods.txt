@@ -170,7 +170,6 @@ zeta 968868 9804404
 # test's first run (the log's "mods pinned" table gives the line to copy here).
 extended-crafting 268387 7180800
 evolved-mekanism 1230085 9685802
-igleelib 0 0
 rftools-base 326041 10625067
 mcjtylib 233105 10644549
 createaddition 439890 9029800
@@ -183,12 +182,12 @@ northstar-redux 1318310 8954734
 goetied 1465175 8679512
 ars-elemental 561470 10384458
 elemental-craft 395158 7789218
-datapack-anvil 432817 0
+datapack-anvil 432817 7380481
 alexs-caves-unofficial-port 1420348 7981977
 mutant-monsters 852665 7232511
 puzzles-lib 495476 8134779
 the-graveyard 514468 9346778
-villagerstradingplus 0 0
+villagerstradingplus 1635301 9346744
 monster-plus 676418 6052118
 dungeon-now-loading-1-21-1-port 1585912 8318910
 caverns-and-chasms 438005 8155745
@@ -199,7 +198,8 @@ atmospheric 362393 10403968
 friends-and-foes-forge 602059 10449546
 better-archeology 835687 9099893
 jurassic-revived 1343227 10593870
-travelers-lib 0 0
+travelers-lib 1329597 9364791
 oreganized 769203 10254311
 megalos-aio-neoforge-edition 1263127 7145958
-# Spelunkery comes from Modrinth (server-test.yml): its 1.21.1 NeoForge files aren't on CurseForge
+# Spelunkery and Iglee's Library (for Evolved Mekanism) come from Modrinth (server-test.yml): their 1.21.1 NeoForge
+# files aren't on CurseForge
