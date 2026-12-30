@@ -4,7 +4,8 @@
 
 Each mod is the newest NeoForge 1.21.1 version whose version number contains the filter (any version without one).
 Required dependencies are fetched the same way, once each. A slug starting with "?" is optional: if Modrinth has no
-version for it, the script says so and goes on instead of failing.
+version for it, the script says so and goes on instead of failing. A slug starting with "=" is fetched without its
+dependencies (for a mod whose libraries are already in the folder from CurseForge, which a second copy would break).
 """
 import json
 import os
@@ -36,7 +37,7 @@ def main():
     done = set()
     failed = []
 
-    def fetch(project, wanted="", optional=False, why=""):
+    def fetch(project, wanted="", optional=False, why="", deps=True):
         if project in done:
             return
         done.add(project)
@@ -53,14 +54,15 @@ def main():
         print(f"{project} {v['version_number']} -> {f['filename']}{why}")
         urllib.request.urlretrieve(f["url"], os.path.join(out, f["filename"]))
         done.add(v["project_id"])
-        for d in v.get("dependencies", []):
+        for d in v.get("dependencies", []) if deps else []:
             if d.get("dependency_type") == "required" and d.get("project_id") and d["project_id"] not in done:
                 fetch(d["project_id"], why=f" (needed by {project})")
 
     for arg in sys.argv[2:]:
         optional = arg.startswith("?")
-        slug, _, wanted = arg.lstrip("?").partition("@")
-        fetch(slug, wanted, optional)
+        deps = not arg.lstrip("?").startswith("=")
+        slug, _, wanted = arg.lstrip("?=").partition("@")
+        fetch(slug, wanted, optional, deps=deps)
 
     if failed:
         print("\n".join(["FAILED:"] + failed))

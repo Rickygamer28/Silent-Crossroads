@@ -124,6 +124,12 @@ jobs:
             { echo "productive-metalworks 1184570 $(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
               echo "silent-gear-metalworks 1199188 $(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
               cat .github/test-pack-mods.txt; } > mods.txt
+            # a mod just added with project or file id 0 gets its newest file; the log gives the line to pin
+            if grep -qE '^[^#].* 0( |$)' mods.txt; then
+              python3 .github/scripts/latest_mods.py --unpinned mods.txt mods-pinned.txt pins.md
+              cat pins.md >> "$GITHUB_STEP_SUMMARY"
+              mv mods-pinned.txt mods.txt
+            fi
             if [ "${{ inputs.latest }}" = "true" ]; then
               python3 .github/scripts/latest_mods.py mods.txt mods-latest.txt updates.md
               cat updates.md >> "$GITHUB_STEP_SUMMARY"
@@ -135,8 +141,9 @@ jobs:
               get "$slug" "$project" "$file" || { sleep 20; get "$slug" "$project" "$file"; } || failed="$failed $slug($project/$file)"
             done < mods.txt
             if [ -n "$failed" ]; then echo "FAILED downloads:$failed"; exit 1; fi
-            # Buddycards is not in the pack's CurseForge list; it comes from Modrinth
-            python3 .github/scripts/modrinth.py server/mods buddycards
+            # Buddycards is not in the pack's CurseForge list; it comes from Modrinth. So do Spelunkery and Iglee's Library,
+            # whose 1.21.1 NeoForge files are only there (Spelunkery's library, Moonlight, is in the CurseForge list)
+            python3 .github/scripts/modrinth.py server/mods buddycards =spelunkery@1.21.1-0.4.5 =iglee-library
           fi
           if [ "${{ matrix.setup }}" = "with-metalworks" ]; then
             get productive-metalworks 1184570 "$(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
