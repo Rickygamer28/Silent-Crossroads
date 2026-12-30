@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "#c:gems/abyssal_dark_gem",
+      "required": false
+    },
+    {
       "id": "#c:gems/anglesite",
       "required": false
     },
@@ -18,7 +22,31 @@
       "required": false
     },
     {
+      "id": "#c:gems/lunar_sapphire",
+      "required": false
+    },
+    {
       "id": "#c:gems/prescient_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/pristine_air_gem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/pristine_earth_gem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/pristine_fire_gem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/pristine_water_gem",
+      "required": false
+    },
+    {
+      "id": "#c:gems/ruby_of_souls",
       "required": false
     },
     {
@@ -46,6 +74,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/aluminium_scandium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/arcane_gold",
       "required": false
     },
@@ -58,7 +90,23 @@
       "required": false
     },
     {
+      "id": "#c:ingots/betac",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/better_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/chromoly",
+      "required": false
+    },
+    {
       "id": "#c:ingots/crimson_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/crystaltine",
       "required": false
     },
     {
@@ -82,6 +130,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/elektron",
+      "required": false
+    },
+    {
       "id": "#c:ingots/enderite",
       "required": false
     },
@@ -91,6 +143,10 @@
     },
     {
       "id": "#c:ingots/evil_infused_iron",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ferrovanadium",
       "required": false
     },
     {
@@ -114,11 +170,23 @@
       "required": false
     },
     {
+      "id": "#c:ingots/highspeed_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/hsla_steel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/iesnium",
       "required": false
     },
     {
       "id": "#c:ingots/inanite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/lithium",
       "required": false
     },
     {
@@ -131,6 +199,10 @@
     },
     {
       "id": "#c:ingots/malignant_pewter",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/martian_steel",
       "required": false
     },
     {
@@ -154,6 +226,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/plaslitherite",
+      "required": false
+    },
+    {
       "id": "#c:ingots/quantum_alloy",
       "required": false
     },
@@ -170,7 +246,31 @@
       "required": false
     },
     {
+      "id": "#c:ingots/rubidium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/salfv",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/scandium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/scandium_hydride",
+      "required": false
+    },
+    {
       "id": "#c:ingots/steeleaf",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/strontium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/tantalum",
       "required": false
     },
     {
@@ -182,7 +282,19 @@
       "required": false
     },
     {
+      "id": "#c:ingots/vanadium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/weathering_steel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/witherite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/yttrium",
       "required": false
     },
     {
@@ -283,6 +395,10 @@
     },
     {
       "id": "#silentcrossroads:materials/cyclops_eye",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/dark_essence",
       "required": false
     },
     {
@@ -482,6 +598,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/pristine_shard",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/pyrium",
       "required": false
     },
@@ -514,6 +634,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/soulflame_powder",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/space_ice",
       "required": false
     },
@@ -522,11 +646,19 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/subatomic_alloy",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/supremium",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/tenacious_petal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/therizinosaurus_claws",
       "required": false
     },
     {
@@ -542,7 +674,23 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/tyrannosaurus_tooth",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/umbral_spirit",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/unholy_fabric",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/unicorn_horn",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/venomous_fang",
       "required": false
     },
     {
@@ -571,6 +719,10 @@
     },
     {
       "id": "#silentcrossroads:materials/wicked_weave",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/wildfire_crown_fragment",
       "required": false
     },
     {

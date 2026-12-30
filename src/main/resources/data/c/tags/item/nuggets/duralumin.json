@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:al_duralumin_nugget",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ti_salfv_block",
+      "required": false
+    }
+  ]
+}

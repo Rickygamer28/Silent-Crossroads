@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:bi_bismanol_block",
+      "required": false
+    }
+  ]
+}

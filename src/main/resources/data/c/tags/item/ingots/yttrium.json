@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:yttrium_ingot",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:niobium_ingot",
+      "required": false
+    }
+  ]
+}

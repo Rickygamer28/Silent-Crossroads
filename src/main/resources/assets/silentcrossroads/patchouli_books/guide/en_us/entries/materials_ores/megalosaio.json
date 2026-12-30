@@ -1,0 +1,1431 @@
+{
+  "name": "Megalo's AIO",
+  "icon": "minecraft:raw_iron",
+  "category": "silentcrossroads:materials_ores",
+  "sortnum": 196,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Megalo's AIO, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/aa",
+      "title": "AA-8000",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1592 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Heavy Blow II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Manganese and Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_aa"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/alga",
+      "title": "Al Ga",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 803 durability.$(br)$(metal)$(l)Traits:$() Soft II, Malleable I, Swiftness I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Gallium.",
+      "flag": "silentcrossroads_tag_c_ingots_alga"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/alli",
+      "title": "Al-Li",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Hardy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_alli"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/alnico",
+      "title": "Al-Ni-Co",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1620 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Frenzy II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Cobalt.",
+      "flag": "silentcrossroads_tag_c_ingots_alnico"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/aluminium_scandium",
+      "title": "Alu-Sca",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2910 durability.$(br)$(metal)$(l)Traits:$() Malleable III, Swiftness III (head); Light II (handle).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Scandium.$(br)$(metal)$(l)Full set:$() Skyborne II.",
+      "flag": "silentcrossroads_tag_c_ingots_aluminium_scandium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/alumel",
+      "title": "Alumel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Swiftness I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Manganese and Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_alumel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/aluminium_bronze",
+      "title": "Aluminium Bronze",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 803 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Swiftness I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_aluminium_bronze"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/anthracite_iron",
+      "title": "Anthracite Iron",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 716 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_anthracite_iron"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/antimony",
+      "title": "Antimony",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 612 durability.$(br)$(metal)$(l)Traits:$() Hard I, Brittle II, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_antimony"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/argentium_sterling_silver",
+      "title": "Argentium Sterling Silver",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1612 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Malleable II, Conductive II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Germanium.",
+      "flag": "silentcrossroads_tag_c_ingots_argentium_sterling_silver"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/arsenic",
+      "title": "Arsenic",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1549 durability.$(br)$(metal)$(l)Traits:$() Brittle I, Hard II, Venomous II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_arsenic"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/arsenical_bronze",
+      "title": "Arsenical Bronze",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1549 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Venomous II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Arsenic.",
+      "flag": "silentcrossroads_tag_c_ingots_arsenical_bronze"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/arsenical_copper",
+      "title": "Arsenical Copper",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1549 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Venomous II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Arsenic.",
+      "flag": "silentcrossroads_tag_c_ingots_arsenical_copper"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ashtadhatu",
+      "title": "Ashtadhatu",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 767 durability.$(br)$(metal)$(l)Traits:$() Soft II, Refractive I, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Antimony.",
+      "flag": "silentcrossroads_tag_c_ingots_ashtadhatu"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/babbitt",
+      "title": "Babbitt",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1549 durability.$(br)$(metal)$(l)Traits:$() Soft I, Malleable II, Radiation Shield II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Antimony and Arsenic.",
+      "flag": "silentcrossroads_tag_c_ingots_babbitt"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/barium",
+      "title": "Barium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1484 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Soft I, Luminous II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_barium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/bell_metal",
+      "title": "Bell Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 731 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Bulwark I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_bell_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/beryllium_copper",
+      "title": "Beryllium Copper",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1871 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Radiation Shield II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Beryllium.",
+      "flag": "silentcrossroads_tag_c_ingots_beryllium_copper"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/betac",
+      "title": "Beta C",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2144 durability.$(br)$(metal)$(l)Traits:$() Swiftness III, Polished III (head); Light II (handle).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Chromium, Molybdenum and Vanadium.",
+      "flag": "silentcrossroads_tag_c_ingots_betac"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Skyborne II.",
+      "flag": "silentcrossroads_tag_c_ingots_betac"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/billon",
+      "title": "Billon",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 776 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Frenzy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt.",
+      "flag": "silentcrossroads_tag_c_ingots_billon"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/birmabright",
+      "title": "Birmabright",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magnesium and Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_birmabright"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/bismanol",
+      "title": "Bismanol",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Lustrous I, Heavy Blow I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_bismanol"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/brightray",
+      "title": "Brightray",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 900 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Polished I (head); Sturdy I (handle).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_brightray"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/britannia_silver",
+      "title": "Britannia Silver",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 860 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Antimony.",
+      "flag": "silentcrossroads_tag_c_ingots_britannia_silver"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/britannium",
+      "title": "Britannium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 767 durability.$(br)$(metal)$(l)Traits:$() Soft II, Malleable I, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Antimony.",
+      "flag": "silentcrossroads_tag_c_ingots_britannium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/bulat_steel",
+      "title": "Bulat Steel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 716 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_bulat_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/cadmium",
+      "title": "Cadmium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 506 durability.$(br)$(metal)$(l)Traits:$() Soft II, Malleable I, Radiation Shield I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_cadmium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/caesium",
+      "title": "Caesium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1188 durability.$(br)$(metal)$(l)Traits:$() Light II, Soft I, Chronal II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_caesium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/calamine_brass",
+      "title": "Calamine Brass",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 776 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Hardy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_calamine_brass"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/calcium",
+      "title": "Calcium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 546 durability.$(br)$(metal)$(l)Traits:$() Light I, Brittle II, Hardy I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_calcium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/cerrobend",
+      "title": "Cerrobend",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Lustrous I, Insulated I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cadmium.",
+      "flag": "silentcrossroads_tag_c_ingots_cerrobend"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/cerrosafe",
+      "title": "Cerrosafe",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Lustrous I, Insulated I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cadmium.",
+      "flag": "silentcrossroads_tag_c_ingots_cerrosafe"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/chinese_silver",
+      "title": "Chinese Silver",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 776 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Hardy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_chinese_silver"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/chromium_hydride",
+      "title": "Chrome Hydride",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1545 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Lustrous II, Bulwark II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_chromium_hydride"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/chromium",
+      "title": "Chromium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 637 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Polished I (head); Sturdy I (handle).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_chromium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/chromoly",
+      "title": "Chromoly",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2120 durability.$(br)$(metal)$(l)Traits:$() Hard III, Polished III, Kindling III (head); Sturdy II (handle).",
+      "flag": "silentcrossroads_tag_c_ingots_chromoly"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Chromium, Molybdenum and Vanadium.$(br)$(metal)$(l)Full set:$() Fortune II.",
+      "flag": "silentcrossroads_tag_c_ingots_chromoly"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/cobalt",
+      "title": "Cobalt",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 572 durability.$(br)$(metal)$(l)Traits:$() Hard I, Malleable I, Frenzy I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_cobalt"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/coin_silver",
+      "title": "Coin Silver",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_coin_silver"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/colored_gold",
+      "title": "Colored Gold",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 781 durability.$(br)$(metal)$(l)Traits:$() Soft II, Lustrous I, Lunar I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_colored_gold"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/copper_hydride",
+      "title": "Copper Hydride",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 612 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_copper_hydride"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/copper_nickel",
+      "title": "Copper-Nickel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_copper_nickel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/copper_tungsten",
+      "title": "Copper-Tungsten",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1475 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Heavy Blow II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_copper_tungsten"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/corinthian_bronze",
+      "title": "Corinthian Bronze",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 740 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Clockwork I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_corinthian_bronze"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/crniszwti",
+      "title": "CrNi60WTi",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1623 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Lustrous II, Dense II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_crniszwti"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/chromel",
+      "title": "Cromel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 900 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Polished I (head); Sturdy I (handle).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_chromel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/crown_gold",
+      "title": "Crown Gold",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1354 durability.$(br)$(metal)$(l)Traits:$() Soft I, Lustrous II, Polished II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_crown_gold"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/crucible_steel",
+      "title": "Crucible Steel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1043 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Pig Iron.",
+      "flag": "silentcrossroads_tag_c_ingots_crucible_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/cuag",
+      "title": "CuAg",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 781 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Lunar I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_cuag"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/cunife",
+      "title": "Cunife",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 782 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_cunife"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/cymbal_alloy",
+      "title": "Cymbal Alloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 932 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Resonance I (head).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): made from Bell Metal.",
+      "flag": "silentcrossroads_tag_c_ingots_cymbal_alloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/damascus_steel",
+      "title": "Damascus Steel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1043 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_damascus_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/devarda",
+      "title": "Devarda's Alloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_devarda"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/dore",
+      "title": "Dore",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1595 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Malleable II, Gilded II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_dore"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ducol",
+      "title": "Ducol",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1616 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Hard II, Ironclad II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Manganese, Niobium, Phosphorus and Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_ducol"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/duralumin",
+      "title": "Duralumin",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magnesium and Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_duralumin"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/dutch_metal",
+      "title": "Dutch Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 740 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Clockwork I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_dutch_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/dymalloy",
+      "title": "Dymalloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 860 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_dymalloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/elektron",
+      "title": "Elektron",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2507 durability.$(br)$(metal)$(l)Traits:$() Flammable I, Swiftness III, Lunar III (head); Light II (handle).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Magnesium and Yttrium.",
+      "flag": "silentcrossroads_tag_c_ingots_elektron"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Skyborne II.",
+      "flag": "silentcrossroads_tag_c_ingots_elektron"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/elgiloy",
+      "title": "Elgiloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 976 durability.$(br)$(metal)$(l)Traits:$() Hard I, Malleable I, Polished I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_elgiloy"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt, Chromium, Manganese and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_elgiloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/elinvar",
+      "title": "Elinvar",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1019 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_elinvar"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/fernico",
+      "title": "Fernico",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1034 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Frenzy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt.",
+      "flag": "silentcrossroads_tag_c_ingots_fernico"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ferrochromium",
+      "title": "Ferrochromium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 770 durability.$(br)$(metal)$(l)Traits:$() Hard I, Polished I (head); Sturdy I (handle).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_ferrochromium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ferromagnesium",
+      "title": "Ferromagnesium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 770 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Magnesium.",
+      "flag": "silentcrossroads_tag_c_ingots_ferromagnesium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ferromanganese",
+      "title": "Ferromanganese",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 774 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Heavy Blow I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_ferromanganese"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ferromolybdenum",
+      "title": "Ferromolybdenum",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 808 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Searing I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_ferromolybdenum"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ferronickel",
+      "title": "Ferronickel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1019 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_ferronickel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ferrophosphorus",
+      "title": "Ferrophosphorus",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1678 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Hard II, Fluorescent II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Phosphorus.",
+      "flag": "silentcrossroads_tag_c_ingots_ferrophosphorus"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ferrosilicon",
+      "title": "Ferrosilicon",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 662 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Solar Cell I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_ferrosilicon"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ferrotitanium",
+      "title": "Ferrotitanium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1502 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Hard II, Bulwark II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_ferrotitanium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ferrovanadium",
+      "title": "Ferrovanadium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2563 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Hard III, Ironclad III (head).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Vanadium.$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "flag": "silentcrossroads_tag_c_ingots_ferrovanadium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/fields_metal",
+      "title": "Field's Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1704 durability.$(br)$(metal)$(l)Traits:$() Brittle I, Lustrous II, Insulated II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Indium.",
+      "flag": "silentcrossroads_tag_c_ingots_fields_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/florentine_bronze",
+      "title": "Florentine Bronze",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 731 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Bulwark I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_florentine_bronze"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/galfenol",
+      "title": "Galfenol",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 604 durability.$(br)$(metal)$(l)Traits:$() Soft II, Malleable I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Gallium.",
+      "flag": "silentcrossroads_tag_c_ingots_galfenol"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/galinstan",
+      "title": "Galinstan",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 782 durability.$(br)$(metal)$(l)Traits:$() Soft II, Malleable I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Gallium.",
+      "flag": "silentcrossroads_tag_c_ingots_galinstan"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/gallium",
+      "title": "Gallium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 524 durability.$(br)$(metal)$(l)Traits:$() Soft II, Malleable I, Heat Sink I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_gallium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/german_silver",
+      "title": "German Silver",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_german_silver"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/germanium",
+      "title": "Germanium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1495 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Refractive I, Conductive II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_germanium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/gilding_metal",
+      "title": "Gilding Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 740 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Clockwork I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_gilding_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/glucydur",
+      "title": "Glucydur",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1828 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Bulwark II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Beryllium.",
+      "flag": "silentcrossroads_tag_c_ingots_glucydur"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/goloid",
+      "title": "Goloid",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 860 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_goloid"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/guanin",
+      "title": "Guanin",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 731 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Bulwark I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_guanin"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/gum_metal",
+      "title": "Gum Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1657 durability.$(br)$(metal)$(l)Traits:$() Light II, Sturdy II, Conductive II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Niobium.",
+      "flag": "silentcrossroads_tag_c_ingots_gum_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/gun_metal",
+      "title": "Gun Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 731 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Bulwark I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_gun_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/hafnium",
+      "title": "Hafnium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1433 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant II, Heavy I, Radiation Shield II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_hafnium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/hastelloy",
+      "title": "Hastelloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Searing I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Molybdenum and Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_hastelloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/hausler_alloy",
+      "title": "Hausler Alloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_hausler_alloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/hepatizon",
+      "title": "Hepatizon",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 805 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Gilded I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_hepatizon"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/hiduminium",
+      "title": "Hiduminium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_hiduminium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/highspeed_steel",
+      "title": "High-Speed Steel",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2120 durability.$(br)$(metal)$(l)Traits:$() Hard III, Polished III, Ironclad III (head); Sturdy II (handle).",
+      "flag": "silentcrossroads_tag_c_ingots_highspeed_steel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Chromium and Vanadium.$(br)$(metal)$(l)Full set:$() Fortune II.",
+      "flag": "silentcrossroads_tag_c_ingots_highspeed_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/hsla_steel",
+      "title": "HSLA Steel",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2120 durability.$(br)$(metal)$(l)Traits:$() Hard III, Ironclad III, Polished III (head); Sturdy II (handle).",
+      "flag": "silentcrossroads_tag_c_ingots_hsla_steel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Chromium, Molybdenum, Niobium, Vanadium and Zirconium.$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "flag": "silentcrossroads_tag_c_ingots_hsla_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/hydronalium",
+      "title": "Hydronalium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magnesium and Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_hydronalium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/inconel",
+      "title": "Inconel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1559 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Polished II (head); Sturdy I (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Chromium, Molybdenum and Niobium.",
+      "flag": "silentcrossroads_tag_c_ingots_inconel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/inconel_ses",
+      "title": "Inconel 686",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1559 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Polished II (head); Sturdy I (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Chromium, Molybdenum and Niobium.",
+      "flag": "silentcrossroads_tag_c_ingots_inconel_ses"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/indium",
+      "title": "Indium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1382 durability.$(br)$(metal)$(l)Traits:$() Soft I, Malleable II, Insulated II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_indium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/iron_hydride",
+      "title": "Iron Hydride",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 739 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_iron_hydride"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/italma",
+      "title": "Italma",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magnesium and Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_italma"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/kovar",
+      "title": "Kovar",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1034 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Frenzy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt.",
+      "flag": "silentcrossroads_tag_c_ingots_kovar"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/lithium",
+      "title": "Lithium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1985 durability.$(br)$(metal)$(l)Traits:$() Light III, Malleable III, Power Core III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Charged II.",
+      "flag": "silentcrossroads_tag_c_ingots_lithium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/lockalloy",
+      "title": "Lockalloy",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2011 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Swiftness II (head); Light I (handle).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Beryllium.",
+      "flag": "silentcrossroads_tag_c_ingots_lockalloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/magnalium",
+      "title": "Magnalium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magnesium.",
+      "flag": "silentcrossroads_tag_c_ingots_magnalium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/magnesium",
+      "title": "Magnesium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 557 durability.$(br)$(metal)$(l)Traits:$() Light I, Flammable I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_magnesium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/magnox",
+      "title": "Magnox",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magnesium.",
+      "flag": "silentcrossroads_tag_c_ingots_magnox"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/manganese",
+      "title": "Manganese",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 649 durability.$(br)$(metal)$(l)Traits:$() Hard I, Brittle II, Heavy Blow I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_manganese"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/manganin",
+      "title": "Manganin",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 776 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Frenzy I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_manganin"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt, Chromium, Manganese and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_manganin"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/maraging_steel",
+      "title": "Maraging Steel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1616 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Hard II, Ironclad II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_maraging_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/megallium",
+      "title": "Megallium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 751 durability.$(br)$(metal)$(l)Traits:$() Hard I, Malleable I, Polished I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Cobalt, Chromium and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_megallium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/melchior",
+      "title": "Melchior",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 637 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Frenzy I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Cobalt, Chromium and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_melchior"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/mnfz",
+      "title": "MN40",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 808 durability.$(br)$(metal)$(l)Traits:$() Hard I, Brittle II, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Manganese, Chromium and Cobalt.",
+      "flag": "silentcrossroads_tag_c_ingots_mnfz"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/mnsz",
+      "title": "MN70",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1064 durability.$(br)$(metal)$(l)Traits:$() Hard I, Brittle II, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_mnsz"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/molybdenum",
+      "title": "Molybdenum",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 589 durability.$(br)$(metal)$(l)Traits:$() Heat-Resistant I, Sturdy I, Searing I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_molybdenum"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/molybdochalkos",
+      "title": "Molybdochalkos",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 950 durability.$(br)$(metal)$(l)Traits:$() Heavy II, Soft II, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_molybdochalkos"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/monel_metal",
+      "title": "Monel Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_monel_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/mu_metal",
+      "title": "Mu-Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_mu_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/muntz_metal",
+      "title": "Muntz Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1510 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Frenzy II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Cobalt and Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_muntz_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/mushet_steel",
+      "title": "Mushet Steel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1616 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Hard II, Ironclad II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_mushet_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nambe",
+      "title": "Nambe",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1620 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Frenzy II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Cobalt, Magnesium and Niobium.",
+      "flag": "silentcrossroads_tag_c_ingots_nambe"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nitial",
+      "title": "Ni-Ti-Al",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1603 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Dense II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_nitial"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nickel_hydride",
+      "title": "Nickel Hydride",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 911 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_nickel_hydride"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nickel_silver",
+      "title": "Nickel Silver",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1510 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Frenzy II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Cobalt and Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_nickel_silver"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nickel_carbon",
+      "title": "Nickel-Carbon",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_nickel_carbon"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nicrosil",
+      "title": "Nicrosil",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 900 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Polished I (head); Sturdy I (handle).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Chromium, Magnesium and Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_nicrosil"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nimonic",
+      "title": "Nimonic",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1559 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Polished II (head); Sturdy I (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_nimonic"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/niobium",
+      "title": "Niobium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1498 durability.$(br)$(metal)$(l)Traits:$() Light II, Malleable II, Conductive II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_niobium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nisil",
+      "title": "Nisil",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 808 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Solar Cell I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_nisil"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nitinol",
+      "title": "Nitinol",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1495 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Malleable II, Bulwark II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_nitinol"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/nordic_gold",
+      "title": "Nordic Gold",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 776 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Frenzy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt, Chromium and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_nordic_gold"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ormolu",
+      "title": "Ormolu",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 776 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Frenzy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt, Chromium and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_ormolu"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/permalloy",
+      "title": "Permalloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_permalloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/phosphor_bronze",
+      "title": "Phosphor Bronze",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 679 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Prismatic I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cadmium.",
+      "flag": "silentcrossroads_tag_c_ingots_phosphor_bronze"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/phosphorus",
+      "title": "Phosphorus",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1476 durability.$(br)$(metal)$(l)Traits:$() Flammable I, Light II, Fluorescent II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_phosphorus"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/pig_iron",
+      "title": "Pig Iron",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 716 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_pig_iron"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/pinchbeck",
+      "title": "Pinchbeck",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1354 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Polished II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_pinchbeck"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/platinum_silver",
+      "title": "Platinum Silver",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1595 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Malleable II, Gilded II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_platinum_silver"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/princes_metal",
+      "title": "Prince's Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1488 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Dense II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_princes_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/pseudo_palladium",
+      "title": "Pseudo-Palladium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1677 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Refractive I, Lunar II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Rhodium.",
+      "flag": "silentcrossroads_tag_c_ingots_pseudo_palladium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/queens_metal",
+      "title": "Queen's Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 767 durability.$(br)$(metal)$(l)Traits:$() Soft II, Malleable I, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Antimony.",
+      "flag": "silentcrossroads_tag_c_ingots_queens_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/reynolds_fto",
+      "title": "Reynolds 531",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 794 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Manganese and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_reynolds_fto"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/rhenium",
+      "title": "Rhenium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1484 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Heat-Resistant II, Searing II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_rhenium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/rhodite",
+      "title": "Rhodite",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1574 durability.$(br)$(metal)$(l)Traits:$() Soft I, Lustrous II, Gilded II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Rhodium.",
+      "flag": "silentcrossroads_tag_c_ingots_rhodite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/rhodium",
+      "title": "Rhodium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1382 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Refractive I, Gilded II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_rhodium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/rose_gold",
+      "title": "Rose Gold",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 795 durability.$(br)$(metal)$(l)Traits:$() Soft II, Lustrous I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_rose_gold"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/rose_metal",
+      "title": "Rose Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Lustrous I, Radiation Shield I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_rose_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/rubidium",
+      "title": "Rubidium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1860 durability.$(br)$(metal)$(l)Traits:$() Light III, Soft I, Static Discharge III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Void II.",
+      "flag": "silentcrossroads_tag_c_ingots_rubidium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ruthenium",
+      "title": "Ruthenium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 580 durability.$(br)$(metal)$(l)Traits:$() Hard I, Lustrous I, Polished I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_ruthenium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/scandium",
+      "title": "Scandium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2221 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Swiftness III (head); Light II (handle).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Skyborne II.",
+      "flag": "silentcrossroads_tag_c_ingots_scandium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/scandium_hydride",
+      "title": "Scandium Hydride",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2718 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Swiftness III (head); Light II (handle).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Scandium.$(br)$(metal)$(l)Full set:$() Skyborne II.",
+      "flag": "silentcrossroads_tag_c_ingots_scandium_hydride"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/selenium",
+      "title": "Selenium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1516 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Brittle I, Radiant II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_selenium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/shakudo",
+      "title": "Shakudo",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 767 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_shakudo"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/shibuichi",
+      "title": "Shibuichi",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1612 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Malleable II, Conductive II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Arsenic.",
+      "flag": "silentcrossroads_tag_c_ingots_shibuichi"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/silicon",
+      "title": "Silicon",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 577 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Refractive I, Solar Cell I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_silicon"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/silicon_bronze",
+      "title": "Silicon Bronze",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 776 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Frenzy I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_silicon_bronze"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt, Chromium, Manganese and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_silicon_bronze"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/silicon_steel",
+      "title": "Silicon Steel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 794 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_silicon_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/silumin",
+      "title": "Silumin",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magnesium and Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_silumin"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/silver_steel",
+      "title": "Silver Steel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1043 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_silver_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/sodium",
+      "title": "Sodium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 532 durability.$(br)$(metal)$(l)Traits:$() Light I, Flammable I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_sodium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/solder",
+      "title": "Solder",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 950 durability.$(br)$(metal)$(l)Traits:$() Heavy II, Soft II, Insulated I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Antimony.",
+      "flag": "silentcrossroads_tag_c_ingots_solder"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/speculum_metal",
+      "title": "Speculum Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 637 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Frenzy I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Cobalt, Chromium and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_speculum_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/spiegeleisen",
+      "title": "Spiegeleisen",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 770 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Hard I, Kindling I (head).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): made from Manganese and Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_spiegeleisen"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/spring_steel",
+      "title": "Spring Steel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1616 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Hard II, Ironclad II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Manganese and Phosphorus.",
+      "flag": "silentcrossroads_tag_c_ingots_spring_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/staballoy",
+      "title": "Staballoy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1616 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Hard II, Ironclad II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_staballoy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/stellite",
+      "title": "Stellite",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1606 durability.$(br)$(metal)$(l)Traits:$() Hard II, Malleable II, Kindling II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Cobalt and Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_stellite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/sterling_silver",
+      "title": "Sterling Silver",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 860 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_sterling_silver"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/strontium",
+      "title": "Strontium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2151 durability.$(br)$(metal)$(l)Traits:$() Light III, Sturdy III, Starlit III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Starlit II.",
+      "flag": "silentcrossroads_tag_c_ingots_strontium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/supermalloy",
+      "title": "Supermalloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Malleable I, Ironclad I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_supermalloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/tmgalzn",
+      "title": "T-Mg-Al-Zn",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1688 durability.$(br)$(metal)$(l)Traits:$() Flammable I, Swiftness II (head); Light I (handle).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Magnesium.",
+      "flag": "silentcrossroads_tag_c_ingots_tmgalzn"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/talonite",
+      "title": "Talonite",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1523 durability.$(br)$(metal)$(l)Traits:$() Hard II, Malleable II, Polished II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Cobalt and Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_talonite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/tantalum",
+      "title": "Tantalum",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2070 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Heat-Resistant III, Bulwark III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "flag": "silentcrossroads_tag_c_ingots_tantalum"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/technetium",
+      "title": "Technetium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1147 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Fission Core II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_technetium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/tellurium",
+      "title": "Tellurium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1566 durability.$(br)$(metal)$(l)Traits:$() Brittle I, Hard II, Thermocouple II (head).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Nether.",
+      "flag": "silentcrossroads_tag_c_ingots_tellurium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/terne",
+      "title": "Terne",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 950 durability.$(br)$(metal)$(l)Traits:$() Heavy II, Soft II, Insulated I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_terne"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/thallium",
+      "title": "Thallium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 604 durability.$(br)$(metal)$(l)Traits:$() Soft II, Heavy II, Venomous I (head).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_thallium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/salfv",
+      "title": "Ti-6Al-4V",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2297 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Swiftness III, Ironclad III (head); Light II (handle).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Vanadium.",
+      "flag": "silentcrossroads_tag_c_ingots_salfv"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Skyborne II.",
+      "flag": "silentcrossroads_tag_c_ingots_salfv"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/tibetan_silver",
+      "title": "Tibetan Silver",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 860 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_tibetan_silver"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/titanium_gold",
+      "title": "Titanium Gold",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1638 durability.$(br)$(metal)$(l)Traits:$() Light II, Sturdy II, Gilded II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_titanium_gold"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/titanium_hydride",
+      "title": "Titanium Hydride",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Sturdy I, Gilded I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_titanium_hydride"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/titanium_nitride",
+      "title": "Titanium Nitride",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1476 durability.$(br)$(metal)$(l)Traits:$() Light II, Sturdy II, Bulwark II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_titanium_nitride"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/tombac",
+      "title": "Tombac",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1510 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Frenzy II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Cobalt and Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_tombac"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/tool_steel",
+      "title": "Tool Steel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1616 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Hard II, Ironclad II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Manganese.",
+      "flag": "silentcrossroads_tag_c_ingots_tool_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/tumbaga",
+      "title": "Tumbaga",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1510 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Soft I, Frenzy II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Cobalt and Chromium.",
+      "flag": "silentcrossroads_tag_c_ingots_tumbaga"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/type_metal",
+      "title": "Type Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 950 durability.$(br)$(metal)$(l)Traits:$() Heavy II, Soft II, Dense I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Antimony.",
+      "flag": "silentcrossroads_tag_c_ingots_type_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/ultimet",
+      "title": "Ultimet",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 976 durability.$(br)$(metal)$(l)Traits:$() Hard I, Malleable I, Polished I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt, Chromium and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_ultimet"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/vanadium",
+      "title": "Vanadium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2120 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Hard III, Ironclad III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "flag": "silentcrossroads_tag_c_ingots_vanadium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/vitallium",
+      "title": "Vitallium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 976 durability.$(br)$(metal)$(l)Traits:$() Hard I, Malleable I, Polished I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt, Chromium and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_vitallium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/weathering_steel",
+      "title": "Weathering Steel",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2120 durability.$(br)$(metal)$(l)Traits:$() Hard III, Ironclad III, Polished III (head); Sturdy II (handle).",
+      "flag": "silentcrossroads_tag_c_ingots_weathering_steel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): made from Chromium, Manganese, Silicon and Vanadium.$(br)$(metal)$(l)Full set:$() Bulwark II.",
+      "flag": "silentcrossroads_tag_c_ingots_weathering_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/white_bronze",
+      "title": "White Bronze",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 776 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Frenzy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cobalt, Chromium and Molybdenum.",
+      "flag": "silentcrossroads_tag_c_ingots_white_bronze"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/white_gold",
+      "title": "White Gold",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 795 durability.$(br)$(metal)$(l)Traits:$() Soft II, Lustrous I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_white_gold"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/woods_metal",
+      "title": "Wood's Metal",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Brittle II, Lustrous I, Radiation Shield I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Cadmium.",
+      "flag": "silentcrossroads_tag_c_ingots_woods_metal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/wootz_steel",
+      "title": "Wootz Steel",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1616 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Hard II, Ironclad II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Arsenic and Silicon.",
+      "flag": "silentcrossroads_tag_c_ingots_wootz_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/yalloy",
+      "title": "Y Alloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magnesium.",
+      "flag": "silentcrossroads_tag_c_ingots_yalloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/yttrium",
+      "title": "Yttrium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1813 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Lustrous III, Overclocked III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): uncommon ore in the End.",
+      "flag": "silentcrossroads_tag_c_ingots_yttrium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Starlit II.",
+      "flag": "silentcrossroads_tag_c_ingots_yttrium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/zamak",
+      "title": "Zamak",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 875 durability.$(br)$(metal)$(l)Traits:$() Light I, Malleable I, Hardy I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made from Magnesium.",
+      "flag": "silentcrossroads_tag_c_ingots_zamak"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/zinc_amalgam",
+      "title": "Zinc Amalgam",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 781 durability.$(br)$(metal)$(l)Traits:$() Soft II, Refractive I, Lunar I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_zinc_amalgam"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/zircaloy",
+      "title": "Zircaloy",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 1672 durability.$(br)$(metal)$(l)Traits:$() Sturdy II, Heat-Resistant II, Conductive II (head).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Zirconium and Niobium.",
+      "flag": "silentcrossroads_tag_c_ingots_zircaloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/zirconium",
+      "title": "Zirconium",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 577 durability.$(br)$(metal)$(l)Traits:$() Sturdy I, Heat-Resistant I, Fireproof Core I (head).",
+      "flag": "silentcrossroads_tag_c_ingots_zirconium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 1 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_ingots_zirconium"
+    }
+  ],
+  "flag": "mod:megalosaio"
+}

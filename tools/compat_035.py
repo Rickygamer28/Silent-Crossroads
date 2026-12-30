@@ -119,6 +119,14 @@ P.update(_c38.P)
 for _mid, _items in _c38.EXTRA_ITEMS.items():
     P[_mid] = P[_mid][:3] + (P[_mid][3] + _items,) + P[_mid][4:]
 
+# 0.39: the twenty new mods' parts (tools/compat_039.py)
+import compat_039 as _c39  # noqa: E402
+
+assert not set(_c39.P) & set(P), set(_c39.P) & set(P)
+P.update(_c39.P)
+for _mid, _items in _c39.EXTRA_ITEMS.items():
+    P[_mid] = P[_mid][:3] + (P[_mid][3] + _items,) + P[_mid][4:]
+
 # material id -> trait id, for the matching-coat armor bonus (SpiritSets.java)
 COAT_SETS = {**{f"{s}_spirit": t for s, _, t, _ in SPIRITS}, **{f"{a}_vis_crystal": t for a, _, t, _ in VIS}}
 
@@ -182,4 +190,4 @@ MAIN_SETS = [
     ("bismuth_crystal", {"main": ["refractive", "lustrous", "crushing", "brilliant"], "setting": ["lucky", "sc:gilded"]}),
     ("luminous_crystal", {"main": ["lustrous", "lucky", "sc:experience_mend", "sc:champion_bane"]}),
     ("uraninite", {"main": ["accelerate", "jagged", "sc:radiation_shield", "hard"], "setting": ["magnetic", "mighty"]}),
-] + _c36.MAIN_SETS + _c38.MAIN_SETS
+] + _c36.MAIN_SETS + _c38.MAIN_SETS + _c39.MAIN_SETS

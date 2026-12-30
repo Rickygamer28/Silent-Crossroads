@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ag_argentium_sterling_silver_ingot",
+      "required": false
+    }
+  ]
+}

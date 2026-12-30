@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:mg_tmgalzn_block",
+      "required": false
+    }
+  ]
+}

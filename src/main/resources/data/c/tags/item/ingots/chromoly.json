@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:fe_chromoly_ingot",
+      "required": false
+    }
+  ]
+}

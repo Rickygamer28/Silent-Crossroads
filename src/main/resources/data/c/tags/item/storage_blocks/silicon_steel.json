@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:fe_silicon_steel_block",
+      "required": false
+    }
+  ]
+}

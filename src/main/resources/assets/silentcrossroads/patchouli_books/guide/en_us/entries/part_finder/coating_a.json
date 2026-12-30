@@ -2,11 +2,11 @@
   "name": "Coatings A-C",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 246,
+  "sortnum": 269,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Coatings cover a tool's or armor piece's head. 233 Silent Crossroads materials make coatings, with 255 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Abyssal Bulwark:$() Abyssal Bedrockium II"
+      "text": "Coatings cover a tool's or armor piece's head. 252 Silent Crossroads materials make coatings, with 262 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Abyssal Bulwark:$() Abyssal Bedrockium II"
     },
     {
       "type": "patchouli:text",
@@ -42,11 +42,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Chilled:$() Ice Dragon Scales III, Ice Dragon Heart IV, Ice Dragonsteel III, Frostforged Steel III, Glacial Gaiasteel III$(li)$(l)Collapsar:$() Collapsar Steel II$(li)$(l)Collapsing Star:$() Dwarf Star Alloy II, Collapsar Steel II, Infinity III$(li)$(l)Crackler:$() Straddlite$(li)$(l)Crippling:$() Lightning Dragon Scales III"
+      "text": "$(li)$(l)Chilled:$() Ice Dragon Scales III, Ice Dragon Heart IV, Ice Dragonsteel III, Frostforged Steel III, Glacial Gaiasteel III$(li)$(l)Collapsar:$() Collapsar Steel II$(li)$(l)Collapsing Star:$() Dwarf Star Alloy II, Collapsar Steel II, Singular Alloy III, Infinity III$(li)$(l)Crackler:$() Straddlite"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Crushing:$() Whispering Death Scales II, Bedrockium, Dwarf Star Alloy II, Allthemodium II, Overcharged Allthemodium III and 12 more$(li)$(l)Cryomancy:$() Permafrost Shard II$(li)$(l)Cursed:$() Vitium Vis Crystal, Nightmare Scale, Corrupted Tear"
+      "text": "$(li)$(l)Crippling:$() Lightning Dragon Scales III$(li)$(l)Crushing:$() Whispering Death Scales II, Bedrockium, Dwarf Star Alloy II, Allthemodium II, Overcharged Allthemodium III and 12 more$(li)$(l)Cryomancy:$() Permafrost Shard II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Cursed:$() Essence of Shadow, Vitium Vis Crystal, Nightmare Scale, Corrupted Tear, Dark Essence"
     }
   ]
 }

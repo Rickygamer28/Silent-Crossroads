@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ni_mu_metal_nugget",
+      "required": false
+    }
+  ]
+}

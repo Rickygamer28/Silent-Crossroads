@@ -40,6 +40,10 @@
     {
       "id": "hybrid_aquatic:yeti_crab_claw",
       "required": false
+    },
+    {
+      "id": "friendsandfoes:crab_claw",
+      "required": false
     }
   ]
 }

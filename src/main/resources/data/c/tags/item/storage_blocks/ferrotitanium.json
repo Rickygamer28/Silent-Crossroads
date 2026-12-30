@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:fe_ferrotitanium_block",
+      "required": false
+    }
+  ]
+}

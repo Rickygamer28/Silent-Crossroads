@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ni_coin_silver_block",
+      "required": false
+    }
+  ]
+}

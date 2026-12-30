@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "elementalcraft:pristine_earth_gem",
+      "required": false
+    }
+  ]
+}

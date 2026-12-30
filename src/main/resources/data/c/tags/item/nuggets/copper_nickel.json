@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ni_copper_nickel_nugget",
+      "required": false
+    }
+  ]
+}

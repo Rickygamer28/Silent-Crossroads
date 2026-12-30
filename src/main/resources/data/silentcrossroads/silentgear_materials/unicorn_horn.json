@@ -1,0 +1,48 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/unicorn_horn"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF9E98A3",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.unicorn_horn"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 234.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:sharp"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:radiant"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

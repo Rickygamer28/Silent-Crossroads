@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fossilslegacy:scarab_gem",
+      "required": false
+    }
+  ]
+}

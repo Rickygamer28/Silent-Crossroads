@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:fe_pig_iron_block",
+      "required": false
+    }
+  ]
+}

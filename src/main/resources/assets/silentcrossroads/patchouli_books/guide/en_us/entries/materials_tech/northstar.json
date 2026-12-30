@@ -1,0 +1,46 @@
+{
+  "name": "Northstar",
+  "icon": "minecraft:redstone",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 209,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Northstar: Dry Plant Fiber, Durable Fabric, Martian Steel and Polished Lunar Sapphire.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/dry_plant_fiber",
+      "title": "Dry Plant Fiber",
+      "text": "Fiber, early game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible I, Organic I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dry_plant_fiber"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/durable_fabric",
+      "title": "Durable Fabric",
+      "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (grip, binding); Frostproof I (lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_durable_fabric"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/martian_steel",
+      "title": "Martian Steel",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2448 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Hard III, Zero-G III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): crafted.$(br)$(metal)$(l)Full set:$() Skyborne III.",
+      "flag": "silentcrossroads_tag_c_ingots_martian_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/lunar_sapphire",
+      "title": "Polished Lunar Sapphire",
+      "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating, Setting.$(br)$(metal)$(l)Head:$() Netherite tier, 3551 durability.$(br)$(metal)$(l)Traits:$() Lustrous III, Refractive I, Moon Mend III (head); Lunar III, Lucky III (setting).",
+      "flag": "silentcrossroads_tag_c_gems_lunar_sapphire"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): uncommon ore in Ad Astra's Moon.$(br)$(metal)$(l)Full set:$() Skyborne III.",
+      "flag": "silentcrossroads_tag_c_gems_lunar_sapphire"
+    }
+  ],
+  "flag": "mod:northstar"
+}

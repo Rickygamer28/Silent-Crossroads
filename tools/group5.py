@@ -354,6 +354,9 @@ def add(MATERIALS, FLUIDS, GEM_TAGS, CAST_RESULTS, m):
     # 0.38: eighteen new mods (tools/compat_038.py)
     import compat_038
     compat_038.mains(metal, gem, T, GEM_TAGS)
+    # 0.39: twenty new mods (tools/compat_039.py)
+    import compat_039
+    compat_039.mains(metal, gem, T, GEM_TAGS)
 
     for mid, spec in A:
         assert mid not in MATERIALS, mid

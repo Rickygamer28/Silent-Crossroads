@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:mn_mnsz_ingot",
+      "required": false
+    }
+  ]
+}

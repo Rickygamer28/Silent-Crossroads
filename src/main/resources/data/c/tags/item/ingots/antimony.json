@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:antimony_ingot",
+      "required": false
+    }
+  ]
+}

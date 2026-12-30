@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "evolvedmekanism:nugget_better_gold",
+      "required": false
+    }
+  ]
+}

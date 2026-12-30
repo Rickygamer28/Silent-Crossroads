@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "monsterplus:dark_gem",
+      "required": false
+    }
+  ]
+}

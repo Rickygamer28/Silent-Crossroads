@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:fe_wrought_iron_dust",
+      "required": false
+    }
+  ]
+}

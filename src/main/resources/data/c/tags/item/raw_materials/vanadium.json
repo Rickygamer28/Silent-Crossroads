@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:raw_vanadium",
+      "required": false
+    }
+  ]
+}

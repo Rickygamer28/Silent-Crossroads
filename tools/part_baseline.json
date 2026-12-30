@@ -1,4 +1,15 @@
 {
+ "aa": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
  "abyssal_bedrockium": {
   "silentgear:coating": {
    "armor_durability": 0.3,
@@ -16,6 +27,17 @@
    "durability": 537.0,
    "harvest_speed": 1.9,
    "rarity": 21.0
+  }
+ },
+ "abyssal_dark_gem": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 155.0,
+   "harvest_speed": 1.3,
+   "rarity": 12.0
   }
  },
  "adamant": {
@@ -67,6 +89,28 @@
    "rarity": 15.0
   }
  },
+ "alga": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "alli": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
  "allthemodium": {
   "silentgear:coating": {
    "armor_durability": 0.4,
@@ -95,6 +139,50 @@
    "durability": 51.0,
    "harvest_speed": 1.3,
    "rarity": 10.0
+  }
+ },
+ "alnico": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "alumel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "aluminium_bronze": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "aluminium_scandium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.8,
+   "rarity": 14.0
   }
  },
  "amaramber": {
@@ -130,6 +218,17 @@
    "rarity": 14.0
   }
  },
+ "ancient_crystal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
+  }
+ },
  "ancient_metal": {
   "silentgear:rod": {
    "durability": 0.2
@@ -163,6 +262,28 @@
    "durability": 155.0,
    "harvest_speed": 1.3,
    "rarity": 14.0
+  }
+ },
+ "anthracite_iron": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 70.0,
+   "harvest_speed": 0.9,
+   "rarity": 8.0
+  }
+ },
+ "antimony": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 70.0,
+   "harvest_speed": 0.9,
+   "rarity": 8.0
   }
  },
  "arc_chrome": {
@@ -261,6 +382,50 @@
    "rarity": 21.0
   }
  },
+ "argentium_sterling_silver": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "arsenic": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "arsenical_bronze": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "arsenical_copper": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
  "artron_crystal": {
   "silentgear:rod": {
    "durability": 0.2
@@ -281,6 +446,17 @@
    "durability": 63.0,
    "harvest_speed": 1.8,
    "rarity": 14.0
+  }
+ },
+ "ashtadhatu": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
   }
  },
  "aurelian_thaumium": {
@@ -324,6 +500,17 @@
    "rarity": 25.0
   }
  },
+ "awakened_emerald": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
  "awakened_red_matter": {
   "silentgear:coating": {
    "armor_durability": 0.4,
@@ -362,6 +549,28 @@
    "rarity": 24.0
   }
  },
+ "babbitt": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "barium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 96.0,
+   "harvest_speed": 1.0,
+   "rarity": 10.0
+  }
+ },
  "bastion_knightmetal": {
   "silentgear:rod": {
    "attack_damage": 0.26,
@@ -398,6 +607,17 @@
    "rarity": 21.0
   }
  },
+ "bell_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "belzium": {
   "silentgear:coating": {
    "armor_durability": 0.3,
@@ -428,6 +648,83 @@
    "rarity": 12.0
   }
  },
+ "beryllium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 139.0,
+   "harvest_speed": 1.6,
+   "rarity": 12.0
+  }
+ },
+ "beryllium_copper": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 135.0,
+   "harvest_speed": 1.5,
+   "rarity": 12.0
+  }
+ },
+ "betac": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.8,
+   "rarity": 14.0
+  }
+ },
+ "better_gold": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 173.0,
+   "harvest_speed": 1.6,
+   "rarity": 14.0
+  }
+ },
+ "billon": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "birmabright": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
+ "bismanol": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
  "bismuth_crystal": {
   "silentgear:rod": {
    "durability": 0.2
@@ -437,6 +734,17 @@
    "durability": 155.0,
    "harvest_speed": 1.5,
    "rarity": 14.0
+  }
+ },
+ "black_iron": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 0.9,
+   "rarity": 8.0
   }
  },
  "black_quartz": {
@@ -576,6 +884,39 @@
    "rarity": 25.0
   }
  },
+ "brightray": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "britannia_silver": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "britannium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "buddysteel": {
   "silentgear:rod": {
    "durability": 0.2
@@ -587,6 +928,17 @@
    "rarity": 10.0
   }
  },
+ "bulat_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 70.0,
+   "harvest_speed": 0.9,
+   "rarity": 8.0
+  }
+ },
  "bulwark_steel": {
   "silentgear:rod": {
    "durability": 0.2
@@ -596,6 +948,50 @@
    "durability": 52.0,
    "harvest_speed": 0.9,
    "rarity": 6.0
+  }
+ },
+ "cadmium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 42.0,
+   "harvest_speed": 1.1,
+   "rarity": 8.0
+  }
+ },
+ "caesium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "calamine_brass": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "calcium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 43.0,
+   "harvest_speed": 1.3,
+   "rarity": 8.0
   }
  },
  "calorite": {
@@ -667,6 +1063,28 @@
    "durability": 234.0,
    "harvest_speed": 1.5,
    "rarity": 19.0
+  }
+ },
+ "cerrobend": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "cerrosafe": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
   }
  },
  "certus_electrum": {
@@ -800,6 +1218,17 @@
    "rarity": 21.0
   }
  },
+ "chinese_silver": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "chrome": {
   "silentgear:rod": {
    "durability": 0.2
@@ -809,6 +1238,50 @@
    "durability": 96.0,
    "harvest_speed": 1.3,
    "rarity": 10.0
+  }
+ },
+ "chromel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "chromium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "chromium_hydride": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "chromoly": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 250.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
   }
  },
  "chrono_gold": {
@@ -866,6 +1339,28 @@
    "rarity": 6.0
   }
  },
+ "cobalt": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
+ "coin_silver": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
  "collapsar_steel": {
   "silentgear:coating": {
    "armor_durability": 0.3,
@@ -885,6 +1380,17 @@
    "rarity": 22.0
   }
  },
+ "colored_gold": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "compressed_iron": {
   "silentgear:rod": {
    "durability": 0.2
@@ -893,6 +1399,17 @@
    "attack_damage": 0.5,
    "durability": 83.0,
    "harvest_speed": 1.0,
+   "rarity": 10.0
+  }
+ },
+ "concentrated_emerald": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
    "rarity": 10.0
   }
  },
@@ -916,6 +1433,50 @@
    "durability": 51.0,
    "harvest_speed": 0.9,
    "rarity": 6.0
+  }
+ },
+ "copper_hydride": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 42.0,
+   "harvest_speed": 1.1,
+   "rarity": 8.0
+  }
+ },
+ "copper_nickel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "copper_tungsten": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "corinthian_bronze": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
   }
  },
  "corrupted_arcane_crystal": {
@@ -973,6 +1534,39 @@
    "rarity": 15.0
   }
  },
+ "crniszwti": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "crown_gold": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "crucible_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
  "crystal_matrix": {
   "silentgear:coating": {
    "armor_durability": 0.3,
@@ -1014,6 +1608,25 @@
    "rarity": 10.0
   }
  },
+ "crystaltine": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.5,
+   "durability": 309.0,
+   "harvest_speed": 1.9,
+   "rarity": 16.0
+  }
+ },
  "cthonic_gold": {
   "silentgear:rod": {
    "durability": 0.2
@@ -1025,6 +1638,28 @@
    "rarity": 19.0
   }
  },
+ "cuag": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "cunife": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "cupronickel": {
   "silentgear:rod": {
    "durability": 0.2
@@ -1033,6 +1668,17 @@
    "attack_damage": 0.5,
    "durability": 63.0,
    "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "cursed_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
    "rarity": 9.0
   }
  },
@@ -1085,6 +1731,39 @@
    "rarity": 11.0
   }
  },
+ "cymbal_alloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "damascus_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "dark_alloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.2,
+   "rarity": 12.0
+  }
+ },
  "dark_gem": {
   "silentgear:rod": {
    "durability": 0.2
@@ -1092,6 +1771,17 @@
   "silentgear:tip": {
    "attack_damage": 0.8,
    "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "dark_iron": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
    "harvest_speed": 1.1,
    "rarity": 10.0
   }
@@ -1222,6 +1912,17 @@
    "rarity": 15.0
   }
  },
+ "devarda": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
  "diamatine_crystal": {
   "silentgear:rod": {
    "durability": 0.2
@@ -1231,6 +1932,17 @@
    "durability": 180.0,
    "harvest_speed": 1.3,
    "rarity": 14.0
+  }
+ },
+ "dimensional_shard": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
   }
  },
  "doomforged_matter": {
@@ -1250,6 +1962,17 @@
    "durability": 446.0,
    "harvest_speed": 2.2,
    "rarity": 22.0
+  }
+ },
+ "dore": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
   }
  },
  "draconic_matter": {
@@ -1437,6 +2160,28 @@
    "rarity": 18.0
   }
  },
+ "ducol": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "duralumin": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
  "duratium": {
   "silentgear:coating": {
    "armor_durability": 0.3,
@@ -1454,6 +2199,28 @@
    "durability": 519.0,
    "harvest_speed": 2.3,
    "rarity": 21.0
+  }
+ },
+ "durite": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 155.0,
+   "harvest_speed": 1.3,
+   "rarity": 12.0
+  }
+ },
+ "dutch_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
   }
  },
  "dwarf_star_alloy": {
@@ -1484,6 +2251,17 @@
    "durability": 237.0,
    "harvest_speed": 1.6,
    "rarity": 16.0
+  }
+ },
+ "dymalloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
   }
  },
  "eclipse_alloy": {
@@ -1543,6 +2321,17 @@
    "rarity": 20.0
   }
  },
+ "elektron": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.8,
+   "rarity": 14.0
+  }
+ },
  "elementium": {
   "silentgear:rod": {
    "durability": 0.2
@@ -1552,6 +2341,28 @@
    "durability": 128.0,
    "harvest_speed": 1.1,
    "rarity": 15.0
+  }
+ },
+ "elgiloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "elinvar": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
   }
  },
  "elven_fluix": {
@@ -1737,6 +2548,17 @@
    "rarity": 15.0
   }
  },
+ "ender_ingot": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
  "enderite": {
   "silentgear:coating": {
    "armor_durability": 0.3,
@@ -1787,6 +2609,36 @@
    "durability": 92.0,
    "harvest_speed": 1.6,
    "rarity": 10.0
+  }
+ },
+ "enhanced_ender_ingot": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.5,
+   "durability": 300.0,
+   "harvest_speed": 2.0,
+   "rarity": 16.0
+  }
+ },
+ "enhanced_redstone_ingot": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 155.0,
+   "harvest_speed": 1.3,
+   "rarity": 12.0
   }
  },
  "enori_crystal": {
@@ -1920,6 +2772,17 @@
    "rarity": 25.0
   }
  },
+ "fernico": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
  "ferricore": {
   "silentgear:rod": {
    "durability": 0.2
@@ -1929,6 +2792,105 @@
    "durability": 75.0,
    "harvest_speed": 1.1,
    "rarity": 8.0
+  }
+ },
+ "ferrochromium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "ferromagnesium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "ferromanganese": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "ferromolybdenum": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "ferronickel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "ferrophosphorus": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "ferrosilicon": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 70.0,
+   "harvest_speed": 0.9,
+   "rarity": 8.0
+  }
+ },
+ "ferrotitanium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "ferrovanadium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 250.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
   }
  },
  "fibric": {
@@ -1942,10 +2904,32 @@
    "rarity": 11.0
   }
  },
+ "fields_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
+  }
+ },
  "fiery_ingot": {
   "silentgear:rod": {
    "attack_damage": 0.17,
    "durability": 0.23
+  }
+ },
+ "florentine_bronze": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
   }
  },
  "fluix": {
@@ -1978,6 +2962,17 @@
    "attack_damage": 0.8,
    "durability": 135.0,
    "harvest_speed": 1.9,
+   "rarity": 14.0
+  }
+ },
+ "forbidden_fragment": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 202.0,
+   "harvest_speed": 1.3,
    "rarity": 14.0
   }
  },
@@ -2082,6 +3077,39 @@
    "rarity": 24.0
   }
  },
+ "galfenol": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 42.0,
+   "harvest_speed": 1.1,
+   "rarity": 8.0
+  }
+ },
+ "galinstan": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "gallium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 42.0,
+   "harvest_speed": 1.1,
+   "rarity": 8.0
+  }
+ },
  "gearwright_alloy": {
   "silentgear:rod": {
    "durability": 0.2
@@ -2089,6 +3117,28 @@
   "silentgear:tip": {
    "attack_damage": 0.8,
    "durability": 96.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
+  }
+ },
+ "german_silver": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "germanium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
    "harvest_speed": 1.3,
    "rarity": 10.0
   }
@@ -2110,6 +3160,17 @@
    "durability": 583.0,
    "harvest_speed": 2.5,
    "rarity": 18.0
+  }
+ },
+ "gilding_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
   }
  },
  "glacial_gaiasteel": {
@@ -2140,6 +3201,17 @@
    "durability": 155.0,
    "harvest_speed": 1.3,
    "rarity": 14.0
+  }
+ },
+ "glucydur": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 135.0,
+   "harvest_speed": 1.5,
+   "rarity": 12.0
   }
  },
  "gobber": {
@@ -2218,6 +3290,17 @@
    "rarity": 18.0
   }
  },
+ "goloid": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "gravitite": {
   "silentgear:rod": {
    "durability": 0.2
@@ -2270,6 +3353,50 @@
    "rarity": 15.0
   }
  },
+ "guanin": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "gum_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "gun_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "hafnium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 96.0,
+   "harvest_speed": 1.0,
+   "rarity": 10.0
+  }
+ },
  "hallowed_gold": {
   "silentgear:rod": {
    "durability": 0.2
@@ -2279,6 +3406,39 @@
    "durability": 39.0,
    "harvest_speed": 1.7,
    "rarity": 15.0
+  }
+ },
+ "hastelloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "hausler_alloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "heart_of_the_night": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 202.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
   }
  },
  "hearthfire_cinnabar": {
@@ -2320,6 +3480,39 @@
    "durability": 0.23
   }
  },
+ "hepatizon": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "hiduminium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
+ "highspeed_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 250.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
+  }
+ },
  "hop_graphite": {
   "silentgear:rod": {
    "durability": 0.2
@@ -2328,6 +3521,28 @@
    "attack_damage": 0.5,
    "durability": 43.0,
    "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "hsla_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 250.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
+  }
+ },
+ "hydronalium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
    "rarity": 9.0
   }
  },
@@ -2448,6 +3663,39 @@
    "rarity": 19.0
   }
  },
+ "inconel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
+  }
+ },
+ "inconel_ses": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
+  }
+ },
+ "indium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
  "inferium": {
   "silentgear:rod": {
    "durability": 0.2
@@ -2487,6 +3735,17 @@
    "durability": 1500.0,
    "harvest_speed": 15.0,
    "rarity": 25.0
+  }
+ },
+ "infused_diamond": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 155.0,
+   "harvest_speed": 1.3,
+   "rarity": 12.0
   }
  },
  "infused_iron": {
@@ -2549,6 +3808,17 @@
    "rarity": 14.0
   }
  },
+ "iron_hydride": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 70.0,
+   "harvest_speed": 0.9,
+   "rarity": 8.0
+  }
+ },
  "ironclad_composite": {
   "silentgear:rod": {
    "durability": 0.2
@@ -2565,6 +3835,28 @@
    "attack_damage": 0.05,
    "durability": 0.1,
    "repair_efficiency": 0.15
+  }
+ },
+ "italma": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
+ "jade": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
   }
  },
  "kanthal": {
@@ -2596,6 +3888,17 @@
    "durability": 0.2
   }
  },
+ "kovar": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
  "lime_matter": {
   "silentgear:coating": {
    "armor_durability": 0.6,
@@ -2613,6 +3916,28 @@
    "durability": 1350.0,
    "harvest_speed": 5.1,
    "rarity": 25.0
+  }
+ },
+ "lithium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.8,
+   "rarity": 14.0
+  }
+ },
+ "lockalloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 139.0,
+   "harvest_speed": 1.6,
+   "rarity": 12.0
   }
  },
  "ludicrite": {
@@ -2667,6 +3992,25 @@
    "rarity": 14.0
   }
  },
+ "lunar_sapphire": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.5,
+   "durability": 300.0,
+   "harvest_speed": 1.9,
+   "rarity": 15.0
+  }
+ },
  "magenta_matter": {
   "silentgear:coating": {
    "armor_durability": 0.4,
@@ -2695,6 +4039,39 @@
    "durability": 181.0,
    "harvest_speed": 1.3,
    "rarity": 14.0
+  }
+ },
+ "magnalium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
+ "magnesium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
+ "magnox": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
   }
  },
  "malarite": {
@@ -2771,6 +4148,58 @@
    "rarity": 11.0
   }
  },
+ "manganese": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "manganin": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "maraging_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "martian_steel": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.5,
+   "durability": 309.0,
+   "harvest_speed": 1.9,
+   "rarity": 15.0
+  }
+ },
  "matrix_unobtainium": {
   "silentgear:coating": {
    "armor_durability": 0.6,
@@ -2788,6 +4217,28 @@
    "durability": 1350.0,
    "harvest_speed": 3.3,
    "rarity": 25.0
+  }
+ },
+ "megallium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "melchior": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
   }
  },
  "mithminite": {
@@ -2831,6 +4282,61 @@
    "rarity": 19.0
   }
  },
+ "mnfz": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "mnsz": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "molybdenum": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "molybdochalkos": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "monel_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
  "moonsilver": {
   "silentgear:rod": {
    "durability": 0.2
@@ -2864,6 +4370,39 @@
    "rarity": 6.0
   }
  },
+ "mu_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "muntz_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "mushet_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
  "myalite_crystal": {
   "silentgear:rod": {
    "durability": 0.2
@@ -2872,6 +4411,17 @@
    "attack_damage": 0.5,
    "durability": 52.0,
    "harvest_speed": 1.3,
+   "rarity": 10.0
+  }
+ },
+ "nambe": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
    "rarity": 10.0
   }
  },
@@ -2884,6 +4434,17 @@
    "durability": 216.0,
    "harvest_speed": 1.3,
    "rarity": 15.0
+  }
+ },
+ "necromium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.2,
+   "rarity": 12.0
   }
  },
  "nefarious": {
@@ -2995,6 +4556,72 @@
    "rarity": 11.0
   }
  },
+ "nickel_carbon": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "nickel_hydride": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "nickel_silver": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "nicrosil": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "nimonic": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
+  }
+ },
+ "niobium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
  "niotic_crystal": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3004,6 +4631,39 @@
    "durability": 172.0,
    "harvest_speed": 1.6,
    "rarity": 12.0
+  }
+ },
+ "nisil": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "nitial": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "nitinol": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
   }
  },
  "nitro_crystal": {
@@ -3042,6 +4702,28 @@
    "durability": 373.0,
    "harvest_speed": 2.6,
    "rarity": 21.0
+  }
+ },
+ "noctis_rozuli": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
+  }
+ },
+ "nordic_gold": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
   }
  },
  "obsidiansteel": {
@@ -3083,6 +4765,17 @@
    "durability": 1350.0,
    "harvest_speed": 5.8,
    "rarity": 25.0
+  }
+ },
+ "ormolu": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
   }
  },
  "ostrum": {
@@ -3156,6 +4849,17 @@
    "rarity": 10.0
   }
  },
+ "pale_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
  "palis_crystal": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3208,6 +4912,17 @@
    "rarity": 18.0
   }
  },
+ "permalloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
  "pewter": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3238,6 +4953,50 @@
    "rarity": 21.0
   }
  },
+ "phosphor_bronze": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "phosphorus": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "pig_iron": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 70.0,
+   "harvest_speed": 0.9,
+   "rarity": 8.0
+  }
+ },
+ "pinchbeck": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
  "pink_matter": {
   "silentgear:coating": {
    "armor_durability": 0.4,
@@ -3266,6 +5025,36 @@
    "durability": 172.0,
    "harvest_speed": 1.6,
    "rarity": 15.0
+  }
+ },
+ "plaslitherite": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.5,
+   "durability": 300.0,
+   "harvest_speed": 2.0,
+   "rarity": 15.0
+  }
+ },
+ "platinum_silver": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
   }
  },
  "prescient_crystal": {
@@ -3344,6 +5133,17 @@
    "rarity": 24.0
   }
  },
+ "princes_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
  "prismatic_chaos": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3353,6 +5153,50 @@
    "durability": 155.0,
    "harvest_speed": 1.6,
    "rarity": 18.0
+  }
+ },
+ "pristine_air_gem": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.8,
+   "rarity": 14.0
+  }
+ },
+ "pristine_earth_gem": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 250.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
+  }
+ },
+ "pristine_fire_gem": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 202.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
+  }
+ },
+ "pristine_water_gem": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 202.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
   }
  },
  "prometheum": {
@@ -3393,6 +5237,17 @@
    "attack_damage": 1.1,
    "durability": 284.0,
    "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "pseudo_palladium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
    "rarity": 10.0
   }
  },
@@ -3562,6 +5417,17 @@
    "rarity": 2.0
   }
  },
+ "queens_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "quicksilver": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3644,6 +5510,47 @@
    "rarity": 25.0
   }
  },
+ "redstone_ingot": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 42.0,
+   "harvest_speed": 1.1,
+   "rarity": 8.0
+  }
+ },
+ "refined_californium": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.6,
+   "durability": 432.0,
+   "harvest_speed": 1.9,
+   "rarity": 19.0
+  }
+ },
+ "refined_redstone": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
  "refined_soulstone": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3677,6 +5584,17 @@
    "rarity": 12.0
   }
  },
+ "replica": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
  "resonant_conductium": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3705,6 +5623,50 @@
   },
   "silentgear:tip": {
    "attack_damage": 0.8,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "reynolds_fto": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "rhenium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 96.0,
+   "harvest_speed": 1.0,
+   "rarity": 10.0
+  }
+ },
+ "rhodite": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "rhodium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
    "durability": 71.0,
    "harvest_speed": 1.6,
    "rarity": 10.0
@@ -3762,6 +5724,58 @@
    "rarity": 11.0
   }
  },
+ "rose_gold": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "rose_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "rubidium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 173.0,
+   "harvest_speed": 1.6,
+   "rarity": 14.0
+  }
+ },
+ "ruby_of_souls": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.5,
+   "durability": 300.0,
+   "harvest_speed": 1.9,
+   "rarity": 15.0
+  }
+ },
  "runeforged_mithril": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3793,6 +5807,28 @@
    "durability": 237.0,
    "harvest_speed": 1.6,
    "rarity": 18.0
+  }
+ },
+ "ruthenium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 70.0,
+   "harvest_speed": 0.9,
+   "rarity": 8.0
+  }
+ },
+ "salfv": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.8,
+   "rarity": 14.0
   }
  },
  "salis": {
@@ -3839,6 +5875,39 @@
    "rarity": 14.0
   }
  },
+ "scandium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.8,
+   "rarity": 14.0
+  }
+ },
+ "scandium_hydride": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.8,
+   "rarity": 14.0
+  }
+ },
+ "scarab_gem": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
  "selenite": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3848,6 +5917,17 @@
    "durability": 39.0,
    "harvest_speed": 1.3,
    "rarity": 9.0
+  }
+ },
+ "selenium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
   }
  },
  "shadow_gem": {
@@ -3883,7 +5963,29 @@
    "rarity": 8.0
   }
  },
+ "shakudo": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "sherwood_steel": {},
+ "shibuichi": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
  "shimmersteel": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3893,6 +5995,61 @@
    "durability": 96.0,
    "harvest_speed": 1.5,
    "rarity": 11.0
+  }
+ },
+ "silicon": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 52.0,
+   "harvest_speed": 1.0,
+   "rarity": 8.0
+  }
+ },
+ "silicon_bronze": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "silicon_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "silumin": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
+ "silver_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
   }
  },
  "silverleaf": {
@@ -3906,6 +6063,17 @@
    "rarity": 10.0
   }
  },
+ "sky_bronze": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
+  }
+ },
  "sky_ingot": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3915,6 +6083,28 @@
    "durability": 217.0,
    "harvest_speed": 1.6,
    "rarity": 15.0
+  }
+ },
+ "sky_osmium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 181.0,
+   "harvest_speed": 1.2,
+   "rarity": 12.0
+  }
+ },
+ "sky_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
   }
  },
  "skyborn_manasteel": {
@@ -3962,6 +6152,17 @@
   }
  },
  "skyleaf_steel": {},
+ "sodium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 42.0,
+   "harvest_speed": 1.1,
+   "rarity": 8.0
+  }
+ },
  "solar_ember": {
   "silentgear:rod": {
    "durability": 0.2
@@ -3971,6 +6172,17 @@
    "durability": 102.0,
    "harvest_speed": 1.8,
    "rarity": 11.0
+  }
+ },
+ "solder": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
   }
  },
  "soul_shard": {
@@ -4071,6 +6283,28 @@
    "rarity": 24.0
   }
  },
+ "spawner_fragment": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 96.0,
+   "harvest_speed": 1.0,
+   "rarity": 10.0
+  }
+ },
+ "speculum_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "spellwoven_zeiton": {
   "silentgear:rod": {
    "durability": 0.2
@@ -4080,6 +6314,28 @@
    "durability": 139.0,
    "harvest_speed": 1.3,
    "rarity": 14.0
+  }
+ },
+ "spiegeleisen": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "spinel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
   }
  },
  "spirit_attuned_gem": {
@@ -4124,6 +6380,28 @@
    "durability": 258.0,
    "harvest_speed": 1.9,
    "rarity": 16.0
+  }
+ },
+ "spring_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "staballoy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
   }
  },
  "stainless_steel": {
@@ -4201,6 +6479,28 @@
   }
  },
  "steeleaf_ingot": {},
+ "stellite": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "sterling_silver": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "stormbloom_dragonsteel": {
   "silentgear:coating": {
    "armor_durability": 0.3,
@@ -4261,6 +6561,17 @@
    "rarity": 15.0
   }
  },
+ "strontium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 181.0,
+   "harvest_speed": 1.8,
+   "rarity": 14.0
+  }
+ },
  "sunforged_pyrium": {
   "silentgear:coating": {
    "armor_durability": 0.3,
@@ -4297,6 +6608,17 @@
    "durability": 300.0,
    "harvest_speed": 2.0,
    "rarity": 18.0
+  }
+ },
+ "supermalloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
   }
  },
  "supreme_allthemodium": {
@@ -4355,6 +6677,50 @@
    "rarity": 9.0
   }
  },
+ "talonite": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
+ "tantalum": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.0,
+   "durability": 238.0,
+   "harvest_speed": 1.2,
+   "rarity": 14.0
+  }
+ },
+ "technetium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 96.0,
+   "harvest_speed": 1.0,
+   "rarity": 10.0
+  }
+ },
+ "tellurium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
+  }
+ },
  "templar_steel": {
   "silentgear:rod": {
    "durability": 0.2
@@ -4364,6 +6730,17 @@
    "durability": 39.0,
    "harvest_speed": 1.7,
    "rarity": 15.0
+  }
+ },
+ "terne": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
   }
  },
  "terran_bulwark": {
@@ -4423,6 +6800,17 @@
    "rarity": 14.0
   }
  },
+ "thallium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 0.9,
+   "rarity": 8.0
+  }
+ },
  "thaumium": {
   "silentgear:rod": {
    "durability": 0.2
@@ -4432,6 +6820,25 @@
    "durability": 75.0,
    "harvest_speed": 1.1,
    "rarity": 11.0
+  }
+ },
+ "the_ultimate": {
+  "silentgear:coating": {
+   "armor_durability": 0.3,
+   "armor_toughness": 4.0,
+   "attack_damage": 0.24,
+   "durability": 0.3,
+   "enchantment_value": 5.0,
+   "harvest_speed": 0.12
+  },
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 1.6,
+   "durability": 520.0,
+   "harvest_speed": 1.9,
+   "rarity": 21.0
   }
  },
  "thermal_springstone": {
@@ -4445,6 +6852,28 @@
    "rarity": 14.0
   }
  },
+ "thorium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "tibetan_silver": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "time_crystal": {
   "silentgear:rod": {
    "durability": 0.2
@@ -4454,6 +6883,72 @@
    "durability": 85.0,
    "harvest_speed": 1.8,
    "rarity": 18.0
+  }
+ },
+ "titanium_gold": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "titanium_hydride": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
+ "titanium_nitride": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "tmgalzn": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "tombac": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
+ "tool_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
   }
  },
  "topaz_shard": {
@@ -4486,6 +6981,17 @@
    "rarity": 21.0
   }
  },
+ "tumbaga": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.6,
+   "rarity": 10.0
+  }
+ },
  "tungsten": {
   "silentgear:rod": {
    "durability": 0.2
@@ -4495,6 +7001,39 @@
    "durability": 250.0,
    "harvest_speed": 1.2,
    "rarity": 14.0
+  }
+ },
+ "turquoise": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 155.0,
+   "harvest_speed": 1.3,
+   "rarity": 12.0
+  }
+ },
+ "type_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
+ "ultimet": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
   }
  },
  "umbral_arcanite": {
@@ -4636,6 +7175,17 @@
    "rarity": 15.0
   }
  },
+ "vanadium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 250.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
+  }
+ },
  "verdant_knightsteel": {
   "silentgear:rod": {
    "attack_damage": 0.26,
@@ -4721,6 +7271,17 @@
    "rarity": 25.0
   }
  },
+ "vitallium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 85.0,
+   "harvest_speed": 1.0,
+   "rarity": 9.0
+  }
+ },
  "void_crystal": {
   "silentgear:rod": {
    "durability": 0.2
@@ -4784,6 +7345,39 @@
    "rarity": 15.0
   }
  },
+ "weathering_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 250.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
+  }
+ },
+ "white_bronze": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "white_gold": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
  "white_matter": {
   "silentgear:coating": {
    "armor_durability": 0.7,
@@ -4801,6 +7395,28 @@
    "durability": 1350.0,
    "harvest_speed": 6.3,
    "rarity": 25.0
+  }
+ },
+ "woods_metal": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.1,
+   "rarity": 9.0
+  }
+ },
+ "wootz_steel": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 96.0,
+   "harvest_speed": 1.1,
+   "rarity": 10.0
   }
  },
  "wraithbound_iesnium": {
@@ -4863,6 +7479,17 @@
    "rarity": 19.0
   }
  },
+ "yalloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
+  }
+ },
  "yellorium": {
   "silentgear:rod": {
    "durability": 0.2
@@ -4891,6 +7518,28 @@
    "durability": 1350.0,
    "harvest_speed": 5.5,
    "rarity": 25.0
+  }
+ },
+ "yttrium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.9,
+   "durability": 202.0,
+   "harvest_speed": 1.3,
+   "rarity": 14.0
+  }
+ },
+ "zamak": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 71.0,
+   "harvest_speed": 1.5,
+   "rarity": 9.0
   }
  },
  "zanite": {
@@ -4935,6 +7584,50 @@
    "durability": 234.0,
    "harvest_speed": 1.5,
    "rarity": 19.0
+  }
+ },
+ "zinc_amalgam": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 63.0,
+   "harvest_speed": 1.3,
+   "rarity": 9.0
+  }
+ },
+ "zircaloy": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 92.0,
+   "harvest_speed": 1.3,
+   "rarity": 10.0
+  }
+ },
+ "zirconia": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.8,
+   "durability": 155.0,
+   "harvest_speed": 1.3,
+   "rarity": 12.0
+  }
+ },
+ "zirconium": {
+  "silentgear:rod": {
+   "durability": 0.2
+  },
+  "silentgear:tip": {
+   "attack_damage": 0.5,
+   "durability": 52.0,
+   "harvest_speed": 1.0,
+   "rarity": 8.0
   }
  }
 }

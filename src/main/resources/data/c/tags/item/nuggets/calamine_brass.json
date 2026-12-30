@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_calamine_brass_nugget",
+      "required": false
+    }
+  ]
+}

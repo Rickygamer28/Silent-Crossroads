@@ -34,12 +34,16 @@ NOT_ORE = {"raw_iridium_block", "darkstone", "runic_darkstone", "rockite_coal_or
 # second source shows in the data
 NOT_MEASURED = {
     "cinnabar": "Thaumaturge makes its own cinnabar ore in code (quicksilver's source); only All the Ores' shows",
+    "noctis_rozuli": "Evolved Mekanism places its ore with Mekanism's own feature type, which the data can't read",
 }
 # how far a measured ore may move from its hand-checked label (common, uncommon, rare): the data refines the label
 MAX_MOVE = 0.75
 # a material's ore under another name
 ORE_NAME = {"dark_gem": "dark_ore", "raw_brilliance": "brilliant_", "regalium": "regalium_ore",
-            "utherium": "utherium_ore", "iesnium": "iesnium_ore"}
+            "utherium": "utherium_ore", "iesnium": "iesnium_ore",
+            # 0.39: RFTools' shard ore has no "_shard"; fossil ore drops relic scrap and (rarely) scarab gems
+            "dimensional_shard": "dimensionalshard_", "relic_scrap": "fossil_ore", "scarab_gem": "fossil_ore",
+            "jade": "jade_ore"}
 MIN_ORE, MAX_ORE = 0.75, 3.0
 REF_PER_KILL_BOSS = 8.0
 
@@ -93,7 +97,8 @@ def ore_blocks(mid, item):
 
 # ore blocks of another dimension than the material's (a mod's Nether, End and Other-dimension copies of its ore)
 DIM_PREFIX = {"nether_": "nether", "end_": "end", "other_": "other"}
-ORE_DIM = {"allthemodium:vibranium_ore": "nether", "allthemodium:unobtainium_ore": "end"}
+ORE_DIM = {"allthemodium:vibranium_ore": "nether", "allthemodium:unobtainium_ore": "end",
+           "rftoolsbase:dimensionalshard_nether": "nether", "rftoolsbase:dimensionalshard_end": "end"}
 
 
 def in_dim(block, dim):

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_ormolu_ingot",
+      "required": false
+    }
+  ]
+}

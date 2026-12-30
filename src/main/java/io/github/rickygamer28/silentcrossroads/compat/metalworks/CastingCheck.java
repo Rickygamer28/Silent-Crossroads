@@ -117,13 +117,17 @@ public final class CastingCheck {
             out.accept("Add-on part casts: " + filled + "/" + CastItems.casts().size() + " take molten iron, "
                     + makeable + "/" + CastItems.casts().size() + " can be made");
         }
-        // molten blaze (melted blaze rods) into the Drill Body cast: a blaze rod Drill Body
-        Fluid blaze = firstFluid("c:molten_blaze");
+        // molten blaze (melted blaze rods) into the Drill Body cast: a blaze rod Drill Body. Like molten iron, only
+        // Productive Metalworks' own must work; another mod's molten blaze (Evolved Mekanism has one) is only reported
         Item bodyCast = BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath(SilentCrossroads.MOD_ID, "drill_body_cast"));
-        if (blaze != null && bodyCast != Items.AIR) {
-            ItemStack body = castResult(level, new ItemStack(bodyCast), blaze);
-            if (body.isEmpty()) problems.add("drill_body_cast: molten blaze makes nothing in it");
-            else out.accept("Molten blaze in the Drill Body cast makes: " + body.getHoverName().getString());
+        if (bodyCast != Items.AIR) {
+            for (Fluid blaze : sourceFluids("c:molten_blaze")) {
+                ItemStack body = castResult(level, new ItemStack(bodyCast), blaze);
+                boolean own = BuiltInRegistries.FLUID.getKey(blaze).getNamespace().equals("productivemetalworks");
+                if (body.isEmpty() && own) problems.add("drill_body_cast: molten blaze makes nothing in it");
+                else out.accept("Molten blaze (" + BuiltInRegistries.FLUID.getKey(blaze) + ") in the Drill Body cast makes: "
+                        + (body.isEmpty() ? "nothing (Silent Gear Metalworks doesn't map it)" : body.getHoverName().getString()));
+            }
         }
         checkGearMeltingAndRepair(level, out, problems);
         if (problems.isEmpty()) {
@@ -212,10 +216,4 @@ public final class CastingCheck {
         return out;
     }
 
-    private static Fluid firstFluid(String tag) {
-        for (var h : BuiltInRegistries.FLUID.getTagOrEmpty(TagKey.create(net.minecraft.core.registries.Registries.FLUID, ResourceLocation.parse(tag)))) {
-            if (h.value().isSource(h.value().defaultFluidState())) return h.value();
-        }
-        return null;
-    }
 }

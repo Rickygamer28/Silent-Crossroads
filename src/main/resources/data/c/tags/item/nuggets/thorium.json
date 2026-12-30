@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createnuclear:thorium_nugget",
+      "required": false
+    }
+  ]
+}

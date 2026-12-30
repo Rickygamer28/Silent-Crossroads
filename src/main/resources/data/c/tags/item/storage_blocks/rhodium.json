@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:rhodium_block",
+      "required": false
+    }
+  ]
+}

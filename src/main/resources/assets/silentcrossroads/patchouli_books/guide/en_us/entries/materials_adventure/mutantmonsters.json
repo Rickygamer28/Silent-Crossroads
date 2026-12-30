@@ -1,0 +1,27 @@
+{
+  "name": "Mutant Monsters",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 203,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Mutant Monsters: Creeper Shard and Mutant Skeleton Bone.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/creeper_shard",
+      "title": "Creeper Shard",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing II, Cannon Blast II (tip).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_creeper_shard"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/mutant_skeleton_bone",
+      "title": "Mutant Skeleton Bone",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Sturdy II, Heavy Blow II (handle).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_mutant_skeleton_bone"
+    }
+  ],
+  "flag": "mod:mutantmonsters"
+}

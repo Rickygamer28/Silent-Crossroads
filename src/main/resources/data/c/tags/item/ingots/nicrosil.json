@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ni_nicrosil_ingot",
+      "required": false
+    }
+  ]
+}

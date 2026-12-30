@@ -850,6 +850,8 @@ ASSIGN = {}
 import compat_038 as _c38  # noqa: E402
 
 _c38.define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=attr)
+import compat_039 as _c39  # noqa: E402
+_c39.define_traits(trait, hook, reveal, crepair, ceffect, energy, TOOL, attr=attr)
 
 
 def give(trait_id, level, *materials, part=None, fixed=False):
@@ -1056,6 +1058,7 @@ give("kindling", 1, "supplementaries_flax", part="binding")
 give("dispel", 1, "disjunction_cloth", part="grip")
 
 _c38.gives(give)
+_c39.gives(give)
 
 # ---- step 5: materials that only had Silent Gear's generic traits get one of ours, and identical sets are split
 # fletchings (they had no traits at all, or only Light)

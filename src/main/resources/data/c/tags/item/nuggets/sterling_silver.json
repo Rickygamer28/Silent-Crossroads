@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ag_sterling_silver_nugget",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megacells:sky_osmium_ingot",
+      "required": false
+    }
+  ]
+}

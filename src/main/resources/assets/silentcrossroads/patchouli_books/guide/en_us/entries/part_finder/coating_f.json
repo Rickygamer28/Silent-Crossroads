@@ -2,19 +2,19 @@
   "name": "Coatings F-J",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 248,
+  "sortnum": 271,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Coatings, traits F to J.$(br)$(li)$(l)Fiery:$() Lumisene, Terrible Terror Scales, Deadly Nadder Scales II, Monstrous Nightmare Scales II, Night Fury Scales II and 9 more"
+      "text": "Coatings, traits F to J.$(br)$(li)$(l)Fiery:$() Lumisene, Terrible Terror Scales, Deadly Nadder Scales II, Monstrous Nightmare Scales II, Night Fury Scales II and 10 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Fiery Forge:$() Monstrous Nightmare Scales II, Nether Gobber, Wyrmheart Gobber, Wyrmflame Draconium II, Fire Dragon Heart III$(li)$(l)Fire Dragon Scales:$() Fire Dragon Scales III$(li)$(l)Fireproof:$() Monstrous Nightmare Scales, Fireproof Scalemail, Ingot of the Depths, Nethersteel, Belzium and 2 more"
+      "text": "$(li)$(l)Fiery Forge:$() Monstrous Nightmare Scales II, Nether Gobber, Wyrmheart Gobber, Wyrmflame Draconium II, Fire Dragon Heart III$(li)$(l)Fire Dragon Scales:$() Fire Dragon Scales III$(li)$(l)Fireproof:$() Monstrous Nightmare Scales, Fireproof Scalemail, Ingot of the Depths, Nethersteel, Belzium and 3 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Fission Core:$() Ludicrite II, Ridiculite II, Inanite II, Insanite III$(li)$(l)Flame Ward:$() Ignis Vis Crystal, Fireproof Scalemail, Infernal Spirit, Pyrium, Allthemodium and 11 more$(li)$(l)Flexible:$() Hobgobbler Scales, Gobber, Lizzy Scale II, Nether Gobber"
+      "text": "$(li)$(l)Fission Core:$() Ludicrite II, Ridiculite II, Inanite II, Insanite III, Refined Californium III$(li)$(l)Flame Ward:$() Ignis Vis Crystal, Fireproof Scalemail, Infernal Spirit, Pyrium, Allthemodium and 11 more$(li)$(l)Flexible:$() Hobgobbler Scales, Gobber, Lizzy Scale II, Nether Gobber"
     },
     {
       "type": "patchouli:text",
@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Gold Digger:$() Perfect Buddysteel II, True Perfect Buddysteel II$(li)$(l)Gronckle Forged:$() Gronckle Scales II$(li)$(l)Harbinger's Bane:$() Witherite III$(li)$(l)Hard:$() Resin Brick, Arcanus Dark Matter, Reinforced Alloy II, Snail Shell II, Dark Metal Armor Plate II and 40 more"
+      "text": "$(li)$(l)Gold Digger:$() Perfect Buddysteel II, True Perfect Buddysteel II$(li)$(l)Gronckle Forged:$() Gronckle Scales II$(li)$(l)Harbinger's Bane:$() Witherite III$(li)$(l)Hard:$() Resin Brick, Arcanus Dark Matter, Reinforced Alloy II, Snail Shell II, Dark Metal Armor Plate II and 43 more"
     },
     {
       "type": "patchouli:text",

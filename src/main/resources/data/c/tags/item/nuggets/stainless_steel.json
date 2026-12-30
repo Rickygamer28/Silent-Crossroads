@@ -4,6 +4,10 @@
     {
       "id": "modern_industrialization:stainless_steel_nugget",
       "required": false
+    },
+    {
+      "id": "megalosaio:fe_stainless_steel_nugget",
+      "required": false
     }
   ]
 }

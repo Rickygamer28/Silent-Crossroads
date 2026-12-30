@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createnuclear:raw_thorium",
+      "required": false
+    }
+  ]
+}

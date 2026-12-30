@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:fe_mushet_steel_ingot",
+      "required": false
+    }
+  ]
+}

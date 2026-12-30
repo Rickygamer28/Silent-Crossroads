@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:fe_staballoy_ingot",
+      "required": false
+    }
+  ]
+}

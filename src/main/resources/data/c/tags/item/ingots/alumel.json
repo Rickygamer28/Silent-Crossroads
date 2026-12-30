@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ni_alumel_ingot",
+      "required": false
+    }
+  ]
+}

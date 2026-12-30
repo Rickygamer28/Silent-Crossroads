@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "elementalcraft:pristine_fire_gem",
+      "required": false
+    }
+  ]
+}

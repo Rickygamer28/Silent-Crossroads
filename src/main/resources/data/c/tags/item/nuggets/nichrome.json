@@ -4,6 +4,10 @@
     {
       "id": "immersive_mechanical:nugget_nichrome",
       "required": false
+    },
+    {
+      "id": "megalosaio:cr_nichrome_nugget",
+      "required": false
     }
   ]
 }

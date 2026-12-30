@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_cuag_block",
+      "required": false
+    }
+  ]
+}

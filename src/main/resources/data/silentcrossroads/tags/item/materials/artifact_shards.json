@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "betterarcheology:artifact_shards",
+      "required": false
+    }
+  ]
+}

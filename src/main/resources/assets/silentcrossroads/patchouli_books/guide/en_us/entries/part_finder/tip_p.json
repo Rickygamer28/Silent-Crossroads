@@ -1,0 +1,28 @@
+{
+  "name": "Tips P-R",
+  "icon": "minecraft:diamond",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 264,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tips, traits P to R.$(br)$(li)$(l)Paralytic Venom:$() Venomous Fang III$(li)$(l)Paralyzing Sting:$() Stingray Stinger II$(li)$(l)Phasing:$() Karkinos Claw III$(li)$(l)Plunderer:$() Prescient Emerald II$(li)$(l)Polished:$() Crown Gold, Pinchbeck, Arc Chrome, Sourcesalt III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Power Core:$() Battery Alloy$(li)$(l)Primal Aspects:$() Primordial Ichorium III$(li)$(l)Primal Surge:$() Umbral Mithminite III$(li)$(l)Prismatic:$() Phosphor Bronze, Zirconia$(li)$(l)Prosperous:$() Diamond Termite Shard II, Fortune Crystal II$(li)$(l)Pulse:$() Frostpulse Steel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Pyromancy:$() Pyrium II, Sunforged Pyrium II, Wyrmflame Draconium III$(li)$(l)Quicksilver:$() Hearthfire Cinnabar$(li)$(l)Radiant:$() Selenium, Unicorn Horn III$(li)$(l)Reach:$() Ender Crystal, Enderite II, Endbound Alloy III, Rifting Metal III, Celestial Pearl IV and 1 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Recall:$() End Steel, Endbound Alloy III$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Silicon, Dimensional Shard, Glowstone Hook and 57 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() Infused Iron, Jade, Amaramber, Durite, End Gobber and 21 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Replant:$() Inferium, Prudentium, Tertium, Imperium, Imperial Perfection and 8 more$(li)$(l)Resonance:$() Cymbal Alloy$(li)$(l)Restonia:$() Crimson Wyrmstone$(li)$(l)Rime Strike:$() Arcane Sands III"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mutantmonsters:mutant_skeleton_rib",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_skeleton_limb",
+      "required": false
+    }
+  ]
+}

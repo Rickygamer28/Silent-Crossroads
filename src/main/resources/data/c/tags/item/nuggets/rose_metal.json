@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:bi_rose_metal_nugget",
+      "required": false
+    }
+  ]
+}

@@ -4,6 +4,10 @@
     {
       "id": "modern_industrialization:kanthal_block",
       "required": false
+    },
+    {
+      "id": "megalosaio:fe_kanthal_block",
+      "required": false
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ni_inconel_block",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "goety:heart_of_the_night",
+      "required": false
+    }
+  ]
+}

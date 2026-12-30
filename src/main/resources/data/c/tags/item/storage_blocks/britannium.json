@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:sn_britannium_block",
+      "required": false
+    }
+  ]
+}

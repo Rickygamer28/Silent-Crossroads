@@ -2,7 +2,7 @@
   "name": "Bowstrings",
   "icon": "minecraft:bow",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 236,
+  "sortnum": 258,
   "pages": [
     {
       "type": "patchouli:text",

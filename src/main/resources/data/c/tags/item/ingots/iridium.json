@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:iridium_ingot",
+      "required": false
+    }
+  ]
+}

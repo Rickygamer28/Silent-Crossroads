@@ -2,7 +2,7 @@
   "name": "Neo Vitae",
   "icon": "minecraft:enchanted_book",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 190,
+  "sortnum": 208,
   "pages": [
     {
       "type": "patchouli:text",

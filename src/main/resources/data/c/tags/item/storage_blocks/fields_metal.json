@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:bi_fields_metal_block",
+      "required": false
+    }
+  ]
+}

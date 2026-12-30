@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:fe_fernico_ingot",
+      "required": false
+    }
+  ]
+}

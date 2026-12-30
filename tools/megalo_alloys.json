@@ -1,0 +1,1617 @@
+{
+ "ag_argentium_sterling_silver": {
+  "color": "0xFFA8A8A1",
+  "dust": {
+   "copper": 2,
+   "germanium": 2,
+   "silver": 5
+  },
+  "name": "Argentium Sterling Silver"
+ },
+ "ag_britannia_silver": {
+  "color": "0xFFA5A19B",
+  "dust": {
+   "antimony": 2,
+   "copper": 2,
+   "silver": 5
+  },
+  "name": "Britannia Silver"
+ },
+ "ag_dore": {
+  "color": "0xFFBAC4AB",
+  "dust": {
+   "gold": 2,
+   "platinum": 2,
+   "silver": 5
+  },
+  "name": "Dore"
+ },
+ "ag_dymalloy": {
+  "color": "0xFFAFB1A9",
+  "dust": {
+   "copper": 2,
+   "silver": 7
+  },
+  "name": "Dymalloy"
+ },
+ "ag_goloid": {
+  "color": "0xFFB1BAA7",
+  "dust": {
+   "copper": 1,
+   "gold": 1,
+   "silver": 7
+  },
+  "name": "Goloid"
+ },
+ "ag_platinum_silver": {
+  "color": "0xFFA4C1C5",
+  "dust": {
+   "platinum": 1,
+   "silver": 8
+  },
+  "name": "Platinum Silver"
+ },
+ "ag_shibuichi": {
+  "color": "0xFFE0A24C",
+  "dust": {
+   "arsenic": 1,
+   "copper": 4,
+   "gold": 4
+  },
+  "name": "Shibuichi"
+ },
+ "ag_sterling_silver": {
+  "color": "0xFFAFB1A9",
+  "dust": {
+   "copper": 2,
+   "silver": 7
+  },
+  "name": "Sterling Silver"
+ },
+ "ag_tibetan_silver": {
+  "color": "0xFFAE8E78",
+  "dust": {
+   "copper": 4,
+   "nickel": 3,
+   "zinc": 2
+  },
+  "name": "Tibetan Silver"
+ },
+ "al_aa": {
+  "color": "0xFF878583",
+  "dust": {
+   "aluminium": 5,
+   "manganese": 1,
+   "silicon": 1,
+   "titanium": 1,
+   "zinc": 1
+  },
+  "name": "AA-8000"
+ },
+ "al_alli": {
+  "color": "0xFF829092",
+  "dust": {
+   "aluminium": 8,
+   "zinc": 1
+  },
+  "name": "Al-Li"
+ },
+ "al_alnico": {
+  "color": "0xFF889795",
+  "dust": {
+   "aluminium": 5,
+   "cobalt": 1,
+   "iron": 1,
+   "nickel": 1,
+   "titanium": 1
+  },
+  "name": "Al-Ni-Co"
+ },
+ "al_aluminium_scandium": {
+  "color": "0xFF83968C",
+  "dust": {
+   "aluminium": 8,
+   "scandium": 1
+  },
+  "name": "Alu-Sca"
+ },
+ "al_birmabright": {
+  "color": "0xFF8A7A7B",
+  "dust": {
+   "aluminium": 5,
+   "magnesium": 2,
+   "manganese": 2
+  },
+  "name": "Birmabright"
+ },
+ "al_devarda": {
+  "color": "0xFFAB8676",
+  "dust": {
+   "aluminium": 4,
+   "copper": 4,
+   "zinc": 1
+  },
+  "name": "Devarda's Alloy"
+ },
+ "al_duralumin": {
+  "color": "0xFF91827E",
+  "dust": {
+   "aluminium": 6,
+   "copper": 1,
+   "magnesium": 1,
+   "manganese": 1
+  },
+  "name": "Duralumin"
+ },
+ "al_hiduminium": {
+  "color": "0xFF99978F",
+  "dust": {
+   "aluminium": 6,
+   "copper": 1,
+   "iron": 1,
+   "nickel": 1
+  },
+  "name": "Hiduminium"
+ },
+ "al_hydronalium": {
+  "color": "0xFF837E80",
+  "dust": {
+   "aluminium": 6,
+   "magnesium": 2,
+   "manganese": 1
+  },
+  "name": "Hydronalium"
+ },
+ "al_italma": {
+  "color": "0xFF837E80",
+  "dust": {
+   "aluminium": 6,
+   "magnesium": 2,
+   "manganese": 1
+  },
+  "name": "Italma"
+ },
+ "al_magnalium": {
+  "color": "0xFF828887",
+  "dust": {
+   "aluminium": 5,
+   "magnesium": 2,
+   "nickel": 1,
+   "tin": 1
+  },
+  "name": "Magnalium"
+ },
+ "al_magnox": {
+  "color": "0xFF72727A",
+  "dust": {
+   "aluminium": 4,
+   "magnesium": 5
+  },
+  "name": "Magnox"
+ },
+ "al_nambe": {
+  "color": "0xFF8A7D7A",
+  "dust": {
+   "aluminium": 4,
+   "cobalt": 1,
+   "copper": 1,
+   "magnesium": 1,
+   "nickel": 1,
+   "niobium": 1
+  },
+  "name": "Nambe"
+ },
+ "al_nitial": {
+  "color": "0xFF969C83",
+  "dust": {
+   "aluminium": 1,
+   "nickel": 5,
+   "titanium": 3
+  },
+  "name": "Ni-Ti-Al"
+ },
+ "al_silumin": {
+  "color": "0xFFA4928E",
+  "dust": {
+   "aluminium": 4,
+   "copper": 1,
+   "iron": 2,
+   "magnesium": 1,
+   "manganese": 1
+  },
+  "name": "Silumin"
+ },
+ "al_yalloy": {
+  "color": "0xFF96877C",
+  "dust": {
+   "aluminium": 5,
+   "copper": 2,
+   "magnesium": 1,
+   "nickel": 1
+  },
+  "name": "Y Alloy"
+ },
+ "al_zamak": {
+  "color": "0xFF808D9B",
+  "dust": {
+   "aluminium": 1,
+   "copper": 1,
+   "magnesium": 1,
+   "zinc": 6
+  },
+  "name": "Zamak"
+ },
+ "au_colored_gold": {
+  "color": "0xFFE0C35E",
+  "dust": {
+   "copper": 1,
+   "gold": 6,
+   "silver": 2
+  },
+  "name": "Colored Gold"
+ },
+ "au_crown_gold": {
+  "color": "0xFFE0C75F",
+  "dust": {
+   "gold": 6,
+   "palladium": 1,
+   "platinum": 1,
+   "silver": 1
+  },
+  "name": "Crown Gold"
+ },
+ "au_electrum": {
+  "color": "0xFFD9BC6D",
+  "dust": {
+   "bismuth": 1,
+   "copper": 1,
+   "gold": 4,
+   "iron": 1,
+   "palladium": 1,
+   "silver": 1
+  },
+  "name": "Electrum"
+ },
+ "au_rhodite": {
+  "color": "0xFFE2AC3B",
+  "dust": {
+   "gold": 5,
+   "rhodium": 4
+  },
+  "name": "Rhodite"
+ },
+ "au_rose_gold": {
+  "color": "0xFFEBA947",
+  "dust": {
+   "copper": 4,
+   "gold": 5
+  },
+  "name": "Rose Gold"
+ },
+ "au_white_gold": {
+  "color": "0xFFD9BB56",
+  "dust": {
+   "copper": 1,
+   "gold": 6,
+   "nickel": 1,
+   "zinc": 1
+  },
+  "name": "White Gold"
+ },
+ "be_lockalloy": {
+  "color": "0xFF95949A",
+  "dust": {
+   "aluminium": 3,
+   "beryllium": 6
+  },
+  "name": "Lockalloy"
+ },
+ "bi_bismanol": {
+  "color": "0xFFB68988",
+  "dust": {
+   "bismuth": 5,
+   "manganese": 4
+  },
+  "name": "Bismanol"
+ },
+ "bi_cerrobend": {
+  "color": "0xFFA99B9E",
+  "dust": {
+   "bismuth": 5,
+   "cadmium": 1,
+   "lead": 1,
+   "tin": 2
+  },
+  "name": "Cerrobend"
+ },
+ "bi_cerrosafe": {
+  "color": "0xFFA99B9E",
+  "dust": {
+   "bismuth": 5,
+   "cadmium": 1,
+   "lead": 1,
+   "tin": 2
+  },
+  "name": "Cerrosafe"
+ },
+ "bi_fields_metal": {
+  "color": "0xFF9395A3",
+  "dust": {
+   "bismuth": 3,
+   "indium": 3,
+   "tin": 3
+  },
+  "name": "Field's Metal"
+ },
+ "bi_rose_metal": {
+  "color": "0xFFA2A1A6",
+  "dust": {
+   "bismuth": 5,
+   "lead": 2,
+   "tin": 2
+  },
+  "name": "Rose Metal"
+ },
+ "bi_woods_metal": {
+  "color": "0xFFAA9CA1",
+  "dust": {
+   "bismuth": 6,
+   "cadmium": 1,
+   "lead": 1,
+   "tin": 1
+  },
+  "name": "Wood's Metal"
+ },
+ "co_elgiloy": {
+  "color": "0xFF68828D",
+  "dust": {
+   "chromium": 1,
+   "coal": 1,
+   "cobalt": 3,
+   "iron": 1,
+   "manganese": 1,
+   "molybdenum": 1,
+   "nickel": 1
+  },
+  "name": "Elgiloy"
+ },
+ "co_megallium": {
+  "color": "0xFF417F98",
+  "dust": {
+   "chromium": 2,
+   "cobalt": 6,
+   "molybdenum": 1
+  },
+  "name": "Megallium"
+ },
+ "co_stellite": {
+  "color": "0xFF4F738C",
+  "dust": {
+   "coal": 1,
+   "cobalt": 4,
+   "iron": 1,
+   "nickel": 1,
+   "silicon": 1,
+   "tungsten": 1
+  },
+  "name": "Stellite"
+ },
+ "co_talonite": {
+  "color": "0xFF426794",
+  "dust": {
+   "chromium": 3,
+   "cobalt": 4,
+   "tungsten": 2
+  },
+  "name": "Talonite"
+ },
+ "co_ultimet": {
+  "color": "0xFF5F8D9D",
+  "dust": {
+   "chromium": 2,
+   "cobalt": 4,
+   "iron": 1,
+   "molybdenum": 1,
+   "nickel": 1
+  },
+  "name": "Ultimet"
+ },
+ "co_vitallium": {
+  "color": "0xFF5F8D9D",
+  "dust": {
+   "chromium": 2,
+   "cobalt": 4,
+   "iron": 1,
+   "molybdenum": 1,
+   "nickel": 1
+  },
+  "name": "Vitallium"
+ },
+ "cr_chromium_hydride": {
+  "color": "0xFF7E8180",
+  "dust": {
+   "chromium": 6,
+   "potion": 1,
+   "titanium": 2
+  },
+  "name": "Chrome Hydride"
+ },
+ "cr_crniszwti": {
+  "color": "0xFF818A88",
+  "dust": {
+   "chromium": 2,
+   "nickel": 5,
+   "titanium": 1,
+   "tungsten": 1
+  },
+  "name": "CrNi60WTi"
+ },
+ "cr_nichrome": {
+  "color": "0xFF8A9B87",
+  "dust": {
+   "chromium": 2,
+   "nickel": 7
+  },
+  "name": "Nichrome"
+ },
+ "cu_aluminium_bronze": {
+  "color": "0xFFA2887A",
+  "dust": {
+   "aluminium": 6,
+   "copper": 3
+  },
+  "name": "Aluminium Bronze"
+ },
+ "cu_arsenical_bronze": {
+  "color": "0xFFC18767",
+  "dust": {
+   "arsenic": 2,
+   "copper": 5,
+   "tin": 2
+  },
+  "name": "Arsenical Bronze"
+ },
+ "cu_arsenical_copper": {
+  "color": "0xFFC5805B",
+  "dust": {
+   "arsenic": 3,
+   "copper": 6
+  },
+  "name": "Arsenical Copper"
+ },
+ "cu_bell_metal": {
+  "color": "0xFFC09078",
+  "dust": {
+   "cu_bronze": 6,
+   "tin": 3
+  },
+  "name": "Bell Metal"
+ },
+ "cu_beryllium_copper": {
+  "color": "0xFFCA836A",
+  "dust": {
+   "beryllium": 3,
+   "copper": 6
+  },
+  "name": "Beryllium Copper"
+ },
+ "cu_billon": {
+  "color": "0xFF5393A7",
+  "dust": {
+   "cobalt": 6,
+   "silver": 3
+  },
+  "name": "Billon"
+ },
+ "cu_brass": {
+  "color": "0xFF357F9C",
+  "dust": {
+   "cobalt": 8,
+   "zinc": 1
+  },
+  "name": "Brass"
+ },
+ "cu_bronze": {
+  "color": "0xFFCD8768",
+  "dust": {
+   "copper": 6,
+   "tin": 3
+  },
+  "name": "Bronze"
+ },
+ "cu_calamine_brass": {
+  "color": "0xFFC88065",
+  "dust": {
+   "copper": 7,
+   "zinc": 2
+  },
+  "name": "Calamine Brass"
+ },
+ "cu_chinese_silver": {
+  "color": "0xFFC88065",
+  "dust": {
+   "copper": 7,
+   "zinc": 2
+  },
+  "name": "Chinese Silver"
+ },
+ "cu_constantan": {
+  "color": "0xFFC68863",
+  "dust": {
+   "copper": 6,
+   "nickel": 3
+  },
+  "name": "Constantan"
+ },
+ "cu_copper_hydride": {
+  "color": "0xFFE07A50",
+  "dust": {
+   "copper": 8,
+   "potion": 1
+  },
+  "name": "Copper Hydride"
+ },
+ "cu_copper_tungsten": {
+  "color": "0xFFA25C6B",
+  "dust": {
+   "copper": 6,
+   "tungsten": 3
+  },
+  "name": "Copper-Tungsten"
+ },
+ "cu_corinthian_bronze": {
+  "color": "0xFF6B988B",
+  "dust": {
+   "cu_brass": 6,
+   "gold": 2,
+   "silver": 1
+  },
+  "name": "Corinthian Bronze"
+ },
+ "cu_cuag": {
+  "color": "0xFFCB9176",
+  "dust": {
+   "copper": 6,
+   "silver": 3
+  },
+  "name": "CuAg"
+ },
+ "cu_cunife": {
+  "color": "0xFFD68965",
+  "dust": {
+   "copper": 7,
+   "iron": 1,
+   "nickel": 1
+  },
+  "name": "Cunife"
+ },
+ "cu_cymbal_alloy": {
+  "color": "0xFFBA947F",
+  "dust": {
+   "cu_bell_metal": 7,
+   "tin": 2
+  },
+  "name": "Cymbal Alloy"
+ },
+ "cu_dutch_metal": {
+  "color": "0xFF518AA5",
+  "dust": {
+   "cu_brass": 5,
+   "zinc": 4
+  },
+  "name": "Dutch Metal"
+ },
+ "cu_florentine_bronze": {
+  "color": "0xFFC08A71",
+  "dust": {
+   "aluminium": 1,
+   "cu_bronze": 7,
+   "tin": 1
+  },
+  "name": "Florentine Bronze"
+ },
+ "cu_gilding_metal": {
+  "color": "0xFF4384A0",
+  "dust": {
+   "cu_brass": 7,
+   "zinc": 2
+  },
+  "name": "Gilding Metal"
+ },
+ "cu_glucydur": {
+  "color": "0xFFC39380",
+  "dust": {
+   "beryllium": 2,
+   "cu_bronze": 6,
+   "iron": 1
+  },
+  "name": "Glucydur"
+ },
+ "cu_guanin": {
+  "color": "0xFFD19D69",
+  "dust": {
+   "cu_bronze": 6,
+   "gold": 2,
+   "silver": 1
+  },
+  "name": "Guanin"
+ },
+ "cu_gun_metal": {
+  "color": "0xFFB19083",
+  "dust": {
+   "cu_bronze": 5,
+   "tin": 2,
+   "zinc": 2
+  },
+  "name": "Gun Metal"
+ },
+ "cu_hepatizon": {
+  "color": "0xFFDD9559",
+  "dust": {
+   "copper": 6,
+   "gold": 2,
+   "silver": 1
+  },
+  "name": "Hepatizon"
+ },
+ "cu_manganin": {
+  "color": "0xFF68828D",
+  "dust": {
+   "chromium": 1,
+   "coal": 1,
+   "cobalt": 3,
+   "iron": 1,
+   "manganese": 1,
+   "molybdenum": 1,
+   "nickel": 1
+  },
+  "name": "Manganin"
+ },
+ "cu_melchior": {
+  "color": "0xFF417F98",
+  "dust": {
+   "chromium": 2,
+   "cobalt": 6,
+   "molybdenum": 1
+  },
+  "name": "Melchior"
+ },
+ "cu_muntz_metal": {
+  "color": "0xFF4F738C",
+  "dust": {
+   "coal": 1,
+   "cobalt": 4,
+   "iron": 1,
+   "nickel": 1,
+   "silicon": 1,
+   "tungsten": 1
+  },
+  "name": "Muntz Metal"
+ },
+ "cu_nickel_silver": {
+  "color": "0xFF426794",
+  "dust": {
+   "chromium": 3,
+   "cobalt": 4,
+   "tungsten": 2
+  },
+  "name": "Nickel Silver"
+ },
+ "cu_nordic_gold": {
+  "color": "0xFF5F8D9D",
+  "dust": {
+   "chromium": 2,
+   "cobalt": 4,
+   "iron": 1,
+   "molybdenum": 1,
+   "nickel": 1
+  },
+  "name": "Nordic Gold"
+ },
+ "cu_ormolu": {
+  "color": "0xFF5F8D9D",
+  "dust": {
+   "chromium": 2,
+   "cobalt": 4,
+   "iron": 1,
+   "molybdenum": 1,
+   "nickel": 1
+  },
+  "name": "Ormolu"
+ },
+ "cu_phosphor_bronze": {
+  "color": "0xFFAA9CA1",
+  "dust": {
+   "bismuth": 6,
+   "cadmium": 1,
+   "lead": 1,
+   "tin": 1
+  },
+  "name": "Phosphor Bronze"
+ },
+ "cu_pinchbeck": {
+  "color": "0xFF7E8180",
+  "dust": {
+   "chromium": 6,
+   "potion": 1,
+   "titanium": 2
+  },
+  "name": "Pinchbeck"
+ },
+ "cu_princes_metal": {
+  "color": "0xFF818A88",
+  "dust": {
+   "chromium": 2,
+   "nickel": 5,
+   "titanium": 1,
+   "tungsten": 1
+  },
+  "name": "Prince's Metal"
+ },
+ "cu_shakudo": {
+  "color": "0xFF8A9B87",
+  "dust": {
+   "chromium": 2,
+   "nickel": 7
+  },
+  "name": "Shakudo"
+ },
+ "cu_silicon_bronze": {
+  "color": "0xFF68828D",
+  "dust": {
+   "chromium": 1,
+   "coal": 1,
+   "cobalt": 3,
+   "iron": 1,
+   "manganese": 1,
+   "molybdenum": 1,
+   "nickel": 1
+  },
+  "name": "Silicon Bronze"
+ },
+ "cu_speculum_metal": {
+  "color": "0xFF417F98",
+  "dust": {
+   "chromium": 2,
+   "cobalt": 6,
+   "molybdenum": 1
+  },
+  "name": "Speculum Metal"
+ },
+ "cu_tombac": {
+  "color": "0xFF4F738C",
+  "dust": {
+   "coal": 1,
+   "cobalt": 4,
+   "iron": 1,
+   "nickel": 1,
+   "silicon": 1,
+   "tungsten": 1
+  },
+  "name": "Tombac"
+ },
+ "cu_tumbaga": {
+  "color": "0xFF426794",
+  "dust": {
+   "chromium": 3,
+   "cobalt": 4,
+   "tungsten": 2
+  },
+  "name": "Tumbaga"
+ },
+ "cu_white_bronze": {
+  "color": "0xFF5F8D9D",
+  "dust": {
+   "chromium": 2,
+   "cobalt": 4,
+   "iron": 1,
+   "molybdenum": 1,
+   "nickel": 1
+  },
+  "name": "White Bronze"
+ },
+ "fe_anthracite_iron": {
+  "color": "0xFFB2B2B2",
+  "dust": {
+   "coal": 2,
+   "iron": 7
+  },
+  "name": "Anthracite Iron"
+ },
+ "fe_bulat_steel": {
+  "color": "0xFFA0A0A0",
+  "dust": {
+   "coal": 3,
+   "iron": 6
+  },
+  "name": "Bulat Steel"
+ },
+ "fe_cast_iron": {
+  "color": "0xFFB6B6B6",
+  "dust": {
+   "coal": 1,
+   "iron": 7,
+   "silicon": 1
+  },
+  "name": "Cast Iron"
+ },
+ "fe_chromoly": {
+  "color": "0xFFA7ADB2",
+  "dust": {
+   "chromium": 1,
+   "coal": 1,
+   "iron": 5,
+   "molybdenum": 1,
+   "vanadium": 1
+  },
+  "name": "Chromoly"
+ },
+ "fe_crucible_steel": {
+  "color": "0xFF959595",
+  "dust": {
+   "coal": 2,
+   "fe_pig_iron": 5,
+   "iron": 2
+  },
+  "name": "Crucible Steel"
+ },
+ "fe_damascus_steel": {
+  "color": "0xFF929491",
+  "dust": {
+   "coal": 1,
+   "fe_steel": 7,
+   "nickel": 1
+  },
+  "name": "Damascus Steel"
+ },
+ "fe_ducol": {
+  "color": "0xFF8C6C68",
+  "dust": {
+   "aluminium": 1,
+   "coal": 1,
+   "fe_steel": 2,
+   "manganese": 1,
+   "niobium": 1,
+   "phosphorus": 1,
+   "silicon": 1,
+   "titanium": 1
+  },
+  "name": "Ducol"
+ },
+ "fe_elinvar": {
+  "color": "0xFFB5BCB4",
+  "dust": {
+   "chromium": 1,
+   "iron": 5,
+   "nickel": 3
+  },
+  "name": "Elinvar"
+ },
+ "fe_fernico": {
+  "color": "0xFF87A8A9",
+  "dust": {
+   "cobalt": 3,
+   "iron": 3,
+   "nickel": 3
+  },
+  "name": "Fernico"
+ },
+ "fe_ferrochromium": {
+  "color": "0xFFCCCDCE",
+  "dust": {
+   "chromium": 1,
+   "iron": 8
+  },
+  "name": "Ferrochromium"
+ },
+ "fe_ferromagnesium": {
+  "color": "0xFFCBCACB",
+  "dust": {
+   "iron": 8,
+   "magnesium": 1
+  },
+  "name": "Ferromagnesium"
+ },
+ "fe_ferromanganese": {
+  "color": "0xFFD5CBCA",
+  "dust": {
+   "iron": 8,
+   "manganese": 1
+  },
+  "name": "Ferromanganese"
+ },
+ "fe_ferromolybdenum": {
+  "color": "0xFFCAD0D4",
+  "dust": {
+   "iron": 8,
+   "molybdenum": 1
+  },
+  "name": "Ferromolybdenum"
+ },
+ "fe_ferronickel": {
+  "color": "0xFFD0D2CF",
+  "dust": {
+   "iron": 8,
+   "nickel": 1
+  },
+  "name": "Ferronickel"
+ },
+ "fe_ferrophosphorus": {
+  "color": "0xFFCEC9C9",
+  "dust": {
+   "iron": 8,
+   "phosphorus": 1
+  },
+  "name": "Ferrophosphorus"
+ },
+ "fe_ferrosilicon": {
+  "color": "0xFFC9C9C9",
+  "dust": {
+   "iron": 8,
+   "silicon": 1
+  },
+  "name": "Ferrosilicon"
+ },
+ "fe_ferrotitanium": {
+  "color": "0xFFD2D0CD",
+  "dust": {
+   "iron": 8,
+   "titanium": 1
+  },
+  "name": "Ferrotitanium"
+ },
+ "fe_ferrovanadium": {
+  "color": "0xFFD3D1D2",
+  "dust": {
+   "iron": 8,
+   "vanadium": 1
+  },
+  "name": "Ferrovanadium"
+ },
+ "fe_highspeed_steel": {
+  "color": "0xFF868597",
+  "dust": {
+   "chromium": 3,
+   "fe_steel": 3,
+   "tungsten": 1,
+   "vanadium": 2
+  },
+  "name": "High-Speed Steel"
+ },
+ "fe_hsla_steel": {
+  "color": "0xFF9E8C7C",
+  "dust": {
+   "chromium": 1,
+   "copper": 1,
+   "fe_steel": 2,
+   "molybdenum": 1,
+   "nickel": 1,
+   "niobium": 1,
+   "vanadium": 1,
+   "zirconium": 1
+  },
+  "name": "HSLA Steel"
+ },
+ "fe_invar": {
+  "color": "0xFFB8C0B4",
+  "dust": {
+   "iron": 5,
+   "nickel": 4
+  },
+  "name": "Invar"
+ },
+ "fe_iron_hydride": {
+  "color": "0xFFD8D8D8",
+  "dust": {
+   "iron": 8,
+   "potion": 1
+  },
+  "name": "Iron Hydride"
+ },
+ "fe_kanthal": {
+  "color": "0xFFACB1B3",
+  "dust": {
+   "aluminium": 1,
+   "chromium": 3,
+   "iron": 5
+  },
+  "name": "Kanthal"
+ },
+ "fe_kovar": {
+  "color": "0xFFBDC8C8",
+  "dust": {
+   "cobalt": 1,
+   "iron": 7,
+   "nickel": 1
+  },
+  "name": "Kovar"
+ },
+ "fe_maraging_steel": {
+  "color": "0xFF929C97",
+  "dust": {
+   "aluminium": 1,
+   "fe_steel": 4,
+   "molybdenum": 1,
+   "nickel": 2,
+   "titanium": 1
+  },
+  "name": "Maraging Steel"
+ },
+ "fe_mushet_steel": {
+  "color": "0xFF887C98",
+  "dust": {
+   "fe_steel": 6,
+   "manganese": 1,
+   "tungsten": 2
+  },
+  "name": "Mushet Steel"
+ },
+ "fe_pig_iron": {
+  "color": "0xFFA4A3A3",
+  "dust": {
+   "coal": 2,
+   "iron": 6,
+   "silicon": 1
+  },
+  "name": "Pig Iron"
+ },
+ "fe_reynolds_fto": {
+  "color": "0xFF8F8B8E",
+  "dust": {
+   "coal": 1,
+   "fe_steel": 6,
+   "manganese": 1,
+   "molybdenum": 1
+  },
+  "name": "Reynolds 531"
+ },
+ "fe_silicon_steel": {
+  "color": "0xFF868686",
+  "dust": {
+   "fe_steel": 6,
+   "silicon": 3
+  },
+  "name": "Silicon Steel"
+ },
+ "fe_silver_steel": {
+  "color": "0xFFA0ABAB",
+  "dust": {
+   "fe_steel": 6,
+   "silver": 3
+  },
+  "name": "Silver Steel"
+ },
+ "fe_spiegeleisen": {
+  "color": "0xFFB4A9A8",
+  "dust": {
+   "coal": 1,
+   "iron": 6,
+   "manganese": 1,
+   "silicon": 1
+  },
+  "name": "Spiegeleisen"
+ },
+ "fe_spring_steel": {
+  "color": "0xFF938483",
+  "dust": {
+   "coal": 1,
+   "fe_steel": 6,
+   "manganese": 1,
+   "phosphorus": 1
+  },
+  "name": "Spring Steel"
+ },
+ "fe_staballoy": {
+  "color": "0xFF909CA1",
+  "dust": {
+   "fe_steel": 6,
+   "molybdenum": 2,
+   "titanium": 1
+  },
+  "name": "Staballoy"
+ },
+ "fe_stainless_steel": {
+  "color": "0xFFA59C94",
+  "dust": {
+   "copper": 1,
+   "fe_steel": 7,
+   "nickel": 1
+  },
+  "name": "Stainless Steel"
+ },
+ "fe_steel": {
+  "color": "0xFFA0A0A0",
+  "dust": {
+   "coal": 3,
+   "iron": 6
+  },
+  "name": "Steel"
+ },
+ "fe_tool_steel": {
+  "color": "0xFF7B6E99",
+  "dust": {
+   "fe_steel": 5,
+   "manganese": 1,
+   "tungsten": 3
+  },
+  "name": "Tool Steel"
+ },
+ "fe_weathering_steel": {
+  "color": "0xFF9C8881",
+  "dust": {
+   "chromium": 1,
+   "copper": 1,
+   "fe_steel": 3,
+   "manganese": 1,
+   "nickel": 1,
+   "silicon": 1,
+   "vanadium": 1
+  },
+  "name": "Weathering Steel"
+ },
+ "fe_wootz_steel": {
+  "color": "0xFF898985",
+  "dust": {
+   "arsenic": 1,
+   "coal": 1,
+   "fe_steel": 6,
+   "silicon": 1
+  },
+  "name": "Wootz Steel"
+ },
+ "fe_wrought_iron": {
+  "color": "0xFFB2B2B2",
+  "dust": {
+   "coal": 2,
+   "iron": 7
+  },
+  "name": "Wrought Iron"
+ },
+ "ga_alga": {
+  "color": "0xFFA98F93",
+  "dust": {
+   "aluminium": 5,
+   "gallium": 4
+  },
+  "name": "Al Ga"
+ },
+ "ga_galfenol": {
+  "color": "0xFFD8C7CA",
+  "dust": {
+   "gallium": 2,
+   "iron": 7
+  },
+  "name": "Galfenol"
+ },
+ "ga_galinstan": {
+  "color": "0xFFD3A1A7",
+  "dust": {
+   "gallium": 6,
+   "iron": 2,
+   "tin": 1
+  },
+  "name": "Galinstan"
+ },
+ "hg_ashtadhatu": {
+  "color": "0xFFA4A294",
+  "dust": {
+   "antimony": 1,
+   "cinnabar": 2,
+   "copper": 1,
+   "gold": 1,
+   "lead": 1,
+   "silver": 1,
+   "tin": 1,
+   "zinc": 1
+  },
+  "name": "Ashtadhatu"
+ },
+ "hg_zinc_amalgam": {
+  "color": "0xFF9EA7AA",
+  "dust": {
+   "cinnabar": 3,
+   "copper": 1,
+   "silver": 2,
+   "tin": 1,
+   "zinc": 2
+  },
+  "name": "Zinc Amalgam"
+ },
+ "k_kli": {
+  "color": "0xFF636D55",
+  "dust": {
+   "lithium": 3,
+   "potassium": 6
+  },
+  "name": "KLi"
+ },
+ "k_nak": {
+  "color": "0xFF657B56",
+  "dust": {
+   "potassium": 6,
+   "sodium": 3
+  },
+  "name": "NaK"
+ },
+ "mg_elektron": {
+  "color": "0xFF7F7A76",
+  "dust": {
+   "aluminium": 1,
+   "magnesium": 6,
+   "silver": 1,
+   "yttrium": 1
+  },
+  "name": "Elektron"
+ },
+ "mg_tmgalzn": {
+  "color": "0xFF716E77",
+  "dust": {
+   "aluminium": 1,
+   "magnesium": 6,
+   "titanium": 1,
+   "zinc": 1
+  },
+  "name": "T-Mg-Al-Zn"
+ },
+ "mn_mnfz": {
+  "color": "0xFFB19C9D",
+  "dust": {
+   "chromium": 1,
+   "cobalt": 1,
+   "iron": 4,
+   "manganese": 3
+  },
+  "name": "MN40"
+ },
+ "mn_mnsz": {
+  "color": "0xFFB07969",
+  "dust": {
+   "manganese": 6,
+   "nickel": 3
+  },
+  "name": "MN70"
+ },
+ "ni_alumel": {
+  "color": "0xFF8E917E",
+  "dust": {
+   "aluminium": 1,
+   "manganese": 1,
+   "nickel": 6,
+   "silicon": 1
+  },
+  "name": "Alumel"
+ },
+ "ni_brightray": {
+  "color": "0xFF8A9B87",
+  "dust": {
+   "chromium": 2,
+   "nickel": 7
+  },
+  "name": "Brightray"
+ },
+ "ni_chromel": {
+  "color": "0xFF8E9F88",
+  "dust": {
+   "chromium": 1,
+   "nickel": 8
+  },
+  "name": "Cromel"
+ },
+ "ni_coin_silver": {
+  "color": "0xFFD2AE71",
+  "dust": {
+   "copper": 3,
+   "gold": 3,
+   "silver": 3
+  },
+  "name": "Coin Silver"
+ },
+ "ni_copper_nickel": {
+  "color": "0xFFB4916F",
+  "dust": {
+   "copper": 4,
+   "nickel": 5
+  },
+  "name": "Copper-Nickel"
+ },
+ "ni_cupronickel": {
+  "color": "0xFFD77E56",
+  "dust": {
+   "copper": 8,
+   "nickel": 1
+  },
+  "name": "Cupronickel"
+ },
+ "ni_german_silver": {
+  "color": "0xFFB68A72",
+  "dust": {
+   "copper": 5,
+   "nickel": 2,
+   "zinc": 2
+  },
+  "name": "German Silver"
+ },
+ "ni_hastelloy": {
+  "color": "0xFF89A29B",
+  "dust": {
+   "chromium": 1,
+   "iron": 1,
+   "molybdenum": 2,
+   "nickel": 5
+  },
+  "name": "Hastelloy"
+ },
+ "ni_hausler_alloy": {
+  "color": "0xFFC38269",
+  "dust": {
+   "copper": 4,
+   "manganese": 2,
+   "nickel": 1,
+   "tin": 2
+  },
+  "name": "Hausler Alloy"
+ },
+ "ni_inconel": {
+  "color": "0xFF8E9284",
+  "dust": {
+   "chromium": 1,
+   "molybdenum": 1,
+   "nickel": 6,
+   "niobium": 1
+  },
+  "name": "Inconel"
+ },
+ "ni_inconel_ses": {
+  "color": "0xFF8A8D84",
+  "dust": {
+   "chromium": 2,
+   "molybdenum": 1,
+   "nickel": 5,
+   "niobium": 1
+  },
+  "name": "Inconel 686"
+ },
+ "ni_monel_metal": {
+  "color": "0xFFB0997F",
+  "dust": {
+   "copper": 2,
+   "iron": 1,
+   "manganese": 1,
+   "nickel": 5
+  },
+  "name": "Monel Metal"
+ },
+ "ni_mu_metal": {
+  "color": "0xFFAAAA94",
+  "dust": {
+   "copper": 1,
+   "iron": 2,
+   "nickel": 6
+  },
+  "name": "Mu-Metal"
+ },
+ "ni_nickel_carbon": {
+  "color": "0xFFAAB2AB",
+  "dust": {
+   "chromium": 2,
+   "iron": 4,
+   "nickel": 3
+  },
+  "name": "Nickel-Carbon"
+ },
+ "ni_nickel_hydride": {
+  "color": "0xFF92A489",
+  "dust": {
+   "nickel": 8,
+   "potion": 1
+  },
+  "name": "Nickel Hydride"
+ },
+ "ni_nicrosil": {
+  "color": "0xFF77817D",
+  "dust": {
+   "chromium": 4,
+   "magnesium": 1,
+   "nickel": 3,
+   "silicon": 1
+  },
+  "name": "Nicrosil"
+ },
+ "ni_nimonic": {
+  "color": "0xFF879286",
+  "dust": {
+   "aluminium": 1,
+   "chromium": 3,
+   "nickel": 4,
+   "titanium": 1
+  },
+  "name": "Nimonic"
+ },
+ "ni_nisil": {
+  "color": "0xFF8B9B83",
+  "dust": {
+   "nickel": 8,
+   "silicon": 1
+  },
+  "name": "Nisil"
+ },
+ "ni_nitinol": {
+  "color": "0xFF9A9C81",
+  "dust": {
+   "nickel": 5,
+   "titanium": 4
+  },
+  "name": "Nitinol"
+ },
+ "ni_permalloy": {
+  "color": "0xFFA1AF9A",
+  "dust": {
+   "iron": 2,
+   "nickel": 7
+  },
+  "name": "Permalloy"
+ },
+ "ni_supermalloy": {
+  "color": "0xFF9BAE9F",
+  "dust": {
+   "iron": 2,
+   "molybdenum": 1,
+   "nickel": 6
+  },
+  "name": "Supermalloy"
+ },
+ "pb_molybdochalkos": {
+  "color": "0xFF888F97",
+  "dust": {
+   "copper": 1,
+   "lead": 8
+  },
+  "name": "Molybdochalkos"
+ },
+ "pb_solder": {
+  "color": "0xFF929596",
+  "dust": {
+   "antimony": 2,
+   "lead": 2,
+   "tin": 5
+  },
+  "name": "Solder"
+ },
+ "pb_terne": {
+  "color": "0xFF90999D",
+  "dust": {
+   "lead": 5,
+   "tin": 4
+  },
+  "name": "Terne"
+ },
+ "pb_type_metal": {
+  "color": "0xFF7F8B96",
+  "dust": {
+   "antimony": 3,
+   "lead": 5,
+   "tin": 1
+  },
+  "name": "Type Metal"
+ },
+ "rh_pseudo_palladium": {
+  "color": "0xFFBD9665",
+  "dust": {
+   "rhodium": 6,
+   "silver": 3
+  },
+  "name": "Pseudo-Palladium"
+ },
+ "sc_scandium_hydride": {
+  "color": "0xFF7FD67C",
+  "dust": {
+   "potion": 1,
+   "scandium": 8
+  },
+  "name": "Scandium Hydride"
+ },
+ "sn_babbitt": {
+  "color": "0xFF839097",
+  "dust": {
+   "antimony": 1,
+   "arsenic": 1,
+   "lead": 6,
+   "tin": 1
+  },
+  "name": "Babbitt"
+ },
+ "sn_britannium": {
+  "color": "0xFFA7988F",
+  "dust": {
+   "antimony": 1,
+   "copper": 1,
+   "tin": 7
+  },
+  "name": "Britannium"
+ },
+ "sn_pewter": {
+  "color": "0xFFA89991",
+  "dust": {
+   "antimony": 1,
+   "bismuth": 1,
+   "copper": 1,
+   "tin": 6
+  },
+  "name": "Pewter"
+ },
+ "sn_queens_metal": {
+  "color": "0xFF9D9C9A",
+  "dust": {
+   "antimony": 1,
+   "bismuth": 1,
+   "lead": 1,
+   "tin": 6
+  },
+  "name": "Queen's Metal"
+ },
+ "ti_betac": {
+  "color": "0xFF8E928E",
+  "dust": {
+   "aluminium": 1,
+   "chromium": 1,
+   "molybdenum": 1,
+   "titanium": 4,
+   "vanadium": 1,
+   "zinc": 1
+  },
+  "name": "Beta C"
+ },
+ "ti_gum_metal": {
+  "color": "0xFF957C7B",
+  "dust": {
+   "niobium": 1,
+   "titanium": 6,
+   "tungsten": 1,
+   "zinc": 1
+  },
+  "name": "Gum Metal"
+ },
+ "ti_salfv": {
+  "color": "0xFFA79B89",
+  "dust": {
+   "aluminium": 1,
+   "iron": 1,
+   "titanium": 6,
+   "vanadium": 1
+  },
+  "name": "Ti-6Al-4V"
+ },
+ "ti_titanium_gold": {
+  "color": "0xFFAD9970",
+  "dust": {
+   "gold": 1,
+   "titanium": 8
+  },
+  "name": "Titanium Gold"
+ },
+ "ti_titanium_hydride": {
+  "color": "0xFFF5D040",
+  "dust": {
+   "gold": 8,
+   "potion": 1
+  },
+  "name": "Titanium Hydride"
+ },
+ "ti_titanium_nitride": {
+  "color": "0xFFA49377",
+  "dust": {
+   "gunpowder": 1,
+   "titanium": 8
+  },
+  "name": "Titanium Nitride"
+ },
+ "zr_zircaloy": {
+  "color": "0xFFA89A3A",
+  "dust": {
+   "niobium": 1,
+   "tin": 1,
+   "zirconium": 7
+  },
+  "name": "Zircaloy"
+ }
+}

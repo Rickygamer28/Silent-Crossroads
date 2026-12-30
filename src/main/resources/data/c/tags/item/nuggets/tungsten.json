@@ -4,6 +4,10 @@
     {
       "id": "modern_industrialization:tungsten_nugget",
       "required": false
+    },
+    {
+      "id": "megalosaio:tungsten_nugget",
+      "required": false
     }
   ]
 }

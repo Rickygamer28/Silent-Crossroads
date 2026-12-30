@@ -8,6 +8,10 @@
     {
       "id": "eidolon:pewter_ingot",
       "required": false
+    },
+    {
+      "id": "megalosaio:sn_pewter_ingot",
+      "required": false
     }
   ]
 }

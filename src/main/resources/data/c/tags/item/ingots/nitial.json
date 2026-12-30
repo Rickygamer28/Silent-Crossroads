@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:al_nitial_ingot",
+      "required": false
+    }
+  ]
+}

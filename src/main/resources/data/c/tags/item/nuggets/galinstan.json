@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ga_galinstan_nugget",
+      "required": false
+    }
+  ]
+}

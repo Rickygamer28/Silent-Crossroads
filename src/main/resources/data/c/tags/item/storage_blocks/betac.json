@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ti_betac_block",
+      "required": false
+    }
+  ]
+}

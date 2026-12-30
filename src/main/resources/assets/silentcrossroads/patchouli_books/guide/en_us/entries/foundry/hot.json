@@ -2,7 +2,7 @@
   "name": "Hot Metals",
   "icon": "productivemetalworks:textures/block/high_powered_heating_coil_side_off.png",
   "category": "silentcrossroads:foundry",
-  "sortnum": 225,
+  "sortnum": 247,
   "pages": [
     {
       "type": "patchouli:text",
@@ -11,11 +11,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(hot)$(l)1600:$() Iesnium, Ludicrite, Netherveil Steel, Ostrum, Ridiculite, Supremium and Wraithbound Iesnium$(li)$(hot)$(l)1700:$() Etherium, Golem Steel, Inanite, Insanite and Superconductor"
+      "text": "$(li)$(hot)$(l)1600:$() Iesnium, Ludicrite, Netherveil Steel, Ostrum, Ridiculite, Supremium and Wraithbound Iesnium$(li)$(hot)$(l)1700:$() Etherium, Golem Steel, Inanite, Insanite, Refined Californium and Superconductor"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(hot)$(l)1800:$() Adaminite, Calorite, Charged Void Metal, Cursium, Endbound Alloy, Enderite, Phantom Voidmetal and Tungsten$(li)$(hot)$(l)1800:$() Umbral Eclipse and Voidcursed Metal"
+      "text": "$(li)$(hot)$(l)1800:$() Adaminite, Calorite, Charged Void Metal, Cursium, Endbound Alloy, Enderite, Phantom Voidmetal and Tungsten$(li)$(hot)$(l)1800:$() Umbral Eclipse and Voidcursed Metal$(li)$(hot)$(l)1900:$() The Ultimate Ingot"
     },
     {
       "type": "patchouli:text",

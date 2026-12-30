@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:tantalum_ingot",
+      "required": false
+    }
+  ]
+}

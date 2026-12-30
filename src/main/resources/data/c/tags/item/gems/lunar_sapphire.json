@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "northstar:polished_lunar_sapphire",
+      "required": false
+    }
+  ]
+}

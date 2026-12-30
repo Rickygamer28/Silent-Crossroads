@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:au_colored_gold_block",
+      "required": false
+    }
+  ]
+}

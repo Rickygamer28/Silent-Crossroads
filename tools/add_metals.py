@@ -666,7 +666,9 @@ def main():
         fluid_tag = f"c:molten_{fid}"
         write(f"data/c/tags/fluid/molten_{fid}.json", {"replace": False, "values": [{"id": fluid, "required": False}]})
         for tag, item in ctags.items():
-            write(f"data/c/tags/item/{tag}.json", {"replace": False, "values": [{"id": item, "required": False}]})
+            # keep any other mod's items joined to the same tag (GEM_TAGS, written above)
+            items = [item] + [i for i in GEM_TAGS.get(f"c:{tag}", []) if i != item]
+            write(f"data/c/tags/item/{tag}.json", {"replace": False, "values": [{"id": i, "required": False} for i in items]})
 
         # gems (Fluix, Certus Quartz...) melt 100 mB a gem and cast in the gem cast, like Productive Metalworks' diamond
         main_tag = forms["ingot"][1:] if "ingot" in forms else None

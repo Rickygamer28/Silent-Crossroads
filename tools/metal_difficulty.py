@@ -395,6 +395,8 @@ MOD_ORDER = {
 }
 import compat_038 as _c38  # noqa: E402  (0.38: the eighteen new mods)
 MOD_ORDER.update(_c38.DIFF_MOD_ORDER)
+import compat_039 as _c39  # noqa: E402  (0.39: the twenty new mods)
+MOD_ORDER.update(_c39.DIFF_MOD_ORDER)
 AFTER = {}
 for _steps in MOD_ORDER.values():
     for _i in range(1, len(_steps)):
@@ -951,6 +953,16 @@ FROM.update(_c38.DIFF_FROM)
 DIM_DANGER.update(_c38.DIM_DANGER)
 TIME.update(_c38.TIME)
 DANGER.update(_c38.DANGER)
+# 0.39: the twenty new mods (tools/compat_039.py)
+for _table, _new in ((METALS, _c39.DIFF_METALS), (GEMS, _c39.DIFF_GEMS), (PARTS, _c39.DIFF_PARTS)):
+    assert not set(_table) & set(_new), set(_table) & set(_new)
+    _table.update(_new)
+DIM.update(_c39.DIM)
+assert not set(FROM) & set(_c39.DIFF_FROM)
+FROM.update(_c39.DIFF_FROM)
+DIM_DANGER.update(_c39.DIM_DANGER)
+TIME.update(_c39.TIME)
+DANGER.update(_c39.DANGER)
 
 
 import source_rarity as _sr  # noqa: E402

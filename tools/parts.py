@@ -377,7 +377,7 @@ PARTS = {
     "crab_claw": ("Crab Claw", 0xFFD0503A, ["organic", "basic"],
                   [f"hybrid_aquatic:{c}_claw" for c in ("coconut_crab", "dungeness_crab", "fiddler_crab", "flower_crab",
                                                         "ghost_crab", "lightfoot_crab", "lobster", "spider_crab",
-                                                        "vampire_crab", "yeti_crab")],
+                                                        "vampire_crab", "yeti_crab")] + ["friendsandfoes:crab_claw"],
                   {"tip": tip(50, 0.5)}),
     "dark_spike": ("Dark Spike", 0xFF3A2A3A, ["organic", "intermediate"], ["evilcraft:dark_spike"],
                    {"tip": tip(70, 1.5)}),

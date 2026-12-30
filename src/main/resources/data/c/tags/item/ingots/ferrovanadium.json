@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:fe_ferrovanadium_ingot",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mekanismelements:ingot_beryllium",
+      "required": false
+    },
+    {
+      "id": "megalosaio:beryllium_ingot",
+      "required": false
+    }
+  ]
+}

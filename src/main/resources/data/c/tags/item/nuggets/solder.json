@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:pb_solder_nugget",
+      "required": false
+    }
+  ]
+}

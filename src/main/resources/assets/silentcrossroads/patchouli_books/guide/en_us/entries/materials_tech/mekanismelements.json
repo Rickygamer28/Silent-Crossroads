@@ -1,0 +1,27 @@
+{
+  "name": "Mekanism Elements",
+  "icon": "minecraft:redstone",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 198,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Mekanism Elements: Beryllium and Refined Californium.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/beryllium",
+      "title": "Beryllium",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1744 durability.$(br)$(metal)$(l)Traits:$() Light II, Sturdy II, Radiation Shield II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made in a machine.",
+      "flag": "silentcrossroads_tag_c_ingots_beryllium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/refined_californium",
+      "title": "Refined Californium",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5327 durability.$(br)$(metal)$(l)Traits:$() Mighty IV, Heavy I, Fission Core III (head).$(br)$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made in a machine.$(br)$(metal)$(l)Full set:$() Charged III.",
+      "flag": "silentcrossroads_tag_c_ingots_refined_californium"
+    }
+  ],
+  "flag": "mod:mekanismelements"
+}

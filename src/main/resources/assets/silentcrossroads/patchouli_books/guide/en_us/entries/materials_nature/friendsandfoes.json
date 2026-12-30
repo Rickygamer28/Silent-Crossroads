@@ -1,0 +1,34 @@
+{
+  "name": "Friends&Foes",
+  "icon": "minecraft:turtle_scute",
+  "category": "silentcrossroads:materials_nature",
+  "sortnum": 179,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Friends&Foes: Barnacle Tooth, Penguin Feather and Wildfire Crown Fragment.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/barnacle_tooth",
+      "title": "Barnacle Tooth",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged II, Death Roll II (tip).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_barnacle_tooth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/penguin_feather",
+      "title": "Penguin Feather",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Fletching.$(br)$(metal)$(l)Traits:$() Keen Flight II (fletching).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_penguin_feather"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/wildfire_crown_fragment",
+      "title": "Wildfire Crown Fragment",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Fireproof I, Magma Bite III (coating); Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): a boss drop (Wildfire).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_wildfire_crown_fragment"
+    }
+  ],
+  "flag": "mod:friendsandfoes"
+}

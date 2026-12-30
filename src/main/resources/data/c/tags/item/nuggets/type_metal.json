@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:pb_type_metal_nugget",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:al_alnico_nugget",
+      "required": false
+    }
+  ]
+}

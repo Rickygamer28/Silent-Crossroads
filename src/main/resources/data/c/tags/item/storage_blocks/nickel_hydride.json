@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ni_nickel_hydride_block",
+      "required": false
+    }
+  ]
+}

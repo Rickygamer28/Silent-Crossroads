@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ni_hausler_alloy_nugget",
+      "required": false
+    }
+  ]
+}

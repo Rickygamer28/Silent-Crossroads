@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:ag_dore_block",
+      "required": false
+    }
+  ]
+}

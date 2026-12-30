@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "megalosaio:cu_copper_hydride_block",
+      "required": false
+    }
+  ]
+}
