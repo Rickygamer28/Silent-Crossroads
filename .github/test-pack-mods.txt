@@ -166,7 +166,7 @@ vanilla-backport 417430 9318571
 wd-s-selling-bin 1483881 10559360
 yetanotherconfiglib 667299 7437845
 zeta 968868 9804404
-# 2026-12-30: 27 mods to get Crossroads materials next, with the libraries they need. A 0 is pinned by the server
+# 2026-12-30: 30 mods to get Crossroads materials next, with the libraries they need. A 0 is pinned by the server
 # test's first run (the log's "mods pinned" table gives the line to copy here).
 extended-crafting 268387 7180800
 evolved-mekanism 1230085 9685802
