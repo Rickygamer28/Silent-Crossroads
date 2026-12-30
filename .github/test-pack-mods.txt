@@ -166,3 +166,37 @@ vanilla-backport 417430 9318571
 wd-s-selling-bin 1483881 10559360
 yetanotherconfiglib 667299 7437845
 zeta 968868 9804404
+# 2026-12-30: 27 mods to get Crossroads materials next, with the libraries they need. A 0 is pinned by the server
+# test's first run (the log's "mods pinned" table gives the line to copy here).
+extended-crafting 268387 7180800
+evolved-mekanism 0 0
+rftools-base 326041 0
+mcjtylib 0 0
+createaddition 0 0
+mega-cells 622112 0
+createnuclear 989797 0
+mekanism-elements-neoforge 1426076 8578025
+replication 638351 0
+create-alloyed 564792 0
+northstar-redux 0 0
+goetied 0 0
+ars-elemental 561470 0
+elemental-craft 0 0
+alexs-caves-unofficial-port 1420348 0
+mutant-monsters 852665 7232511
+puzzles-lib 495476 8134779
+the-graveyard 514468 0
+monster-plus 676418 0
+dungeon-now-loading-1-21-1-port 1585912 8318910
+infected-monsters 0 0
+caverns-and-chasms 438005 8155745
+fossils-and-archaeology-legacy 409838 0
+naturalist 627986 8524135
+environmental 0 0
+atmospheric 0 0
+friends-and-foes-forge 0 0
+better-archeology 0 0
+jurassic-revived 0 0
+oreganized 769203 0
+megalos-aio-neoforge-edition 0 0
+spelunkery 0 0

@@ -124,6 +124,12 @@ jobs:
             { echo "productive-metalworks 1184570 $(grep '^metalworks_file=' gradle.properties | cut -d= -f2)"
               echo "silent-gear-metalworks 1199188 $(grep '^test_sgearmetalworks_file=' gradle.properties | cut -d= -f2)"
               cat .github/test-pack-mods.txt; } > mods.txt
+            # a mod just added with project or file id 0 gets its newest file; the log gives the line to pin
+            if grep -qE '^[^#].* 0( |$)' mods.txt; then
+              python3 .github/scripts/latest_mods.py --unpinned mods.txt mods-pinned.txt pins.md
+              cat pins.md >> "$GITHUB_STEP_SUMMARY"
+              mv mods-pinned.txt mods.txt
+            fi
             if [ "${{ inputs.latest }}" = "true" ]; then
               python3 .github/scripts/latest_mods.py mods.txt mods-latest.txt updates.md
               cat updates.md >> "$GITHUB_STEP_SUMMARY"
