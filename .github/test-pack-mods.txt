@@ -11,7 +11,7 @@ architectury-api 419699 9608861
 ars-nouveau 401955 9924713
 astral-sorcery 241721 9281073
 ato-all-the-ores 405593 7825464
-botania-revived 1725641 10723956
+botania-revived 1725641 10586591
 brandon-s-core 231382 7130990
 cloth-config-api-fabric-forge-neoforge 348521 10271212
 codechicken-lib-1-8 242818 10539768
