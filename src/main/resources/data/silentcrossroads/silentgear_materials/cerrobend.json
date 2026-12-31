@@ -63,6 +63,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:insulated"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:radiation_shield"
         }
       ]
     },

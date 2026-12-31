@@ -258,20 +258,22 @@ for _a in MEGALO_ALLOYS:
 
 
 def alloy_traits(a):
-    """The family's traits, then the Crossroads traits of its two main other ingredients (one below difficulty 3)."""
+    """The family's two traits, then the Crossroads traits of its main other ingredient and of its rarest one (the
+    small additions are what set similar alloys apart: phosphor bronze from silicon bronze)."""
     fam = a.split("_", 1)[0]
     own = {"ag": "silver", "al": "aluminium", "au": "gold", "be": "beryllium", "bi": "bismuth", "co": "cobalt",
            "cr": "chromium", "cu": "copper", "fe": "iron", "ga": "gallium", "hg": "cinnabar", "mg": "magnesium",
            "mn": "manganese", "ni": "nickel", "pb": "lead", "rh": "rhodium", "sc": "scandium", "sn": "tin",
            "ti": "titanium", "zr": "zirconium"}[fam]
-    extra = []
-    for p in alloy_parts(a):
+    found = []
+    for p in alloy_parts(a):  # most dusts first
         t = ELEMENT_TRAIT.get(p)
-        if p != own and t and f"sc:{t}" not in extra:
-            extra.append(f"sc:{t}")
-    if not extra:
-        extra = [f"sc:{ELEMENT_TRAIT[own]}"]
-    return FAMILY[fam][0] + extra[:2 if ALLOY_DIFF[a] >= 2.75 else 1]
+        if p != own and t and f"sc:{t}" not in found:
+            found.append(f"sc:{t}")
+    if not found:
+        return FAMILY[fam][0] + [f"sc:{ELEMENT_TRAIT[own]}"]
+    extra = [found[0]] + ([found[-1]] if len(found) > 1 else [])
+    return FAMILY[fam][0] + extra
 
 
 # the mods' own tags for the forms they do tag

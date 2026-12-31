@@ -23,18 +23,18 @@
   "parent": "silentgear:empty",
   "properties": {
     "silentgear:main": {
-      "armor": 17.5,
-      "armor/boots": 3.5,
-      "armor/chestplate": 5.8,
-      "armor/helmet": 3.5,
-      "armor/leggings": 4.7,
-      "armor_durability": 23.0,
+      "armor": 17.0,
+      "armor/boots": 3.4,
+      "armor/chestplate": 5.7,
+      "armor/helmet": 3.4,
+      "armor/leggings": 4.5,
+      "armor_durability": 21.0,
       "armor_toughness": 2.0,
       "attack_damage": 3.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 794.0,
+      "durability": 666.0,
       "enchantment_value": 18.0,
       "harvest_speed": 8.5,
       "harvest_tier": {
@@ -42,7 +42,7 @@
         "level_hint": "2",
         "name": "iron"
       },
-      "magic_armor": 7.5,
+      "magic_armor": 7.0,
       "magic_damage": 2.0,
       "projectile_accuracy": 1.0,
       "projectile_speed": 1.0,
@@ -63,6 +63,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:ironclad"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:solar_cell"
         }
       ]
     },
@@ -82,7 +87,7 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 0.8
+        "value": 0.7
       },
       "durability": {
         "operation": "ADD",
