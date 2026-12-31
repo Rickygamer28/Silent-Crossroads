@@ -63,6 +63,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:venomous"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:insulated"
         }
       ]
     },
@@ -86,7 +91,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 171.0
+        "value": 169.0
       },
       "harvest_speed": {
         "operation": "ADD",

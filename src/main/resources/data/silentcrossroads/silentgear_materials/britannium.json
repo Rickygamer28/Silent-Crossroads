@@ -28,13 +28,13 @@
       "armor/chestplate": 6.0,
       "armor/helmet": 3.6,
       "armor/leggings": 4.8,
-      "armor_durability": 23.0,
+      "armor_durability": 22.0,
       "armor_toughness": 2.5,
       "attack_damage": 3.0,
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 767.0,
+      "durability": 731.0,
       "enchantment_value": 18.0,
       "harvest_speed": 10.0,
       "harvest_tier": {
@@ -63,6 +63,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:dense"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:conductive"
         }
       ]
     },
@@ -86,7 +91,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 87.0
+        "value": 83.0
       },
       "harvest_speed": {
         "operation": "ADD",
@@ -106,6 +111,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:conductive"
         }
       ]
     }

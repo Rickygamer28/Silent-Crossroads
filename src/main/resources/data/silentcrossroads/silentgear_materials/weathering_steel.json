@@ -52,6 +52,11 @@
         {
           "conditions": [],
           "level": 3,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [],
+          "level": 3,
           "trait": "silentgear:hard"
         },
         {
@@ -62,7 +67,7 @@
         {
           "conditions": [],
           "level": 3,
-          "trait": "silentcrossroads:polished"
+          "trait": "silentcrossroads:solar_cell"
         }
       ]
     },

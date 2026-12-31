@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 751.0,
+      "durability": 747.0,
       "enchantment_value": 18.0,
       "harvest_speed": 10.0,
       "harvest_tier": {
@@ -63,6 +63,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:polished"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:searing"
         }
       ]
     },

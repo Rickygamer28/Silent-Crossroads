@@ -34,7 +34,7 @@
       "attack_speed": 0.0,
       "charging_value": 0.8,
       "draw_speed": 0.0,
-      "durability": 1616.0,
+      "durability": 1579.0,
       "enchantment_value": 18.0,
       "harvest_speed": 12.0,
       "harvest_tier": {
@@ -63,6 +63,11 @@
           "conditions": [],
           "level": 2,
           "trait": "silentcrossroads:ironclad"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentcrossroads:fluorescent"
         }
       ]
     },
@@ -86,7 +91,7 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 161.0
+        "value": 156.0
       },
       "harvest_speed": {
         "operation": "ADD",

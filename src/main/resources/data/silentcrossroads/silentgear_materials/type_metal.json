@@ -63,6 +63,11 @@
           "conditions": [],
           "level": 1,
           "trait": "silentcrossroads:dense"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentcrossroads:insulated"
         }
       ]
     },

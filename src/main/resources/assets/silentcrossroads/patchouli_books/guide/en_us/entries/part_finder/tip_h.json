@@ -6,11 +6,11 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Tips, traits H to O.$(br)$(li)$(l)Hard:$() Antimony, Cobalt, Manganese, Ruthenium, Anthracite Iron and 107 more$(li)$(l)Hardy:$() Calcium, Calamine Brass, Chinese Silver$(li)$(l)Heartwood:$() Creaking Heart II$(li)$(l)Heat Sink:$() Gallium"
+      "text": "Tips, traits H to O.$(br)$(li)$(l)Hard:$() Antimony, Cobalt, Manganese, Ruthenium, Anthracite Iron and 107 more$(li)$(l)Hardy:$() Calcium, Ashtadhatu, Calamine Brass, Chinese Silver, Gun Metal$(li)$(l)Heartwood:$() Creaking Heart II$(li)$(l)Heat Sink:$() Gallium"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Heat-Resistant:$() Molybdenum, Zirconium, Dawnstone, Demon Metal, Red Geode and 25 more$(li)$(l)Heavy:$() Heavy Hook II$(li)$(l)Heavy Blow:$() Manganese, Bismanol, Copper-Tungsten, Hercules Horn II, Troll Tusk II and 4 more$(li)$(l)Hive Friend:$() Bee Stinger"
+      "text": "$(li)$(l)Heat-Resistant:$() Molybdenum, Zirconium, Dawnstone, Demon Metal, Red Geode and 25 more$(li)$(l)Heavy:$() Heavy Hook II$(li)$(l)Heavy Blow:$() Manganese, Bismanol, Copper-Tungsten, Prince's Metal, Hercules Horn II and 5 more$(li)$(l)Hive Friend:$() Bee Stinger"
     },
     {
       "type": "patchouli:text",
@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Lunar:$() Colored Gold, CuAg, Zinc Amalgam$(li)$(l)Lunar Fury:$() Elokosa Paw II, Moon Stone II$(li)$(l)Lustrous:$() Chromium, Cinnabar, Refined Soulstone, Ruthenium, Selenite and 122 more$(li)$(l)Magma Bite:$() Dying Ember II, Serpent Tooth II"
+      "text": "$(li)$(l)Lunar:$() Colored Gold, CuAg, Guanin, Zinc Amalgam$(li)$(l)Lunar Fury:$() Elokosa Paw II, Moon Stone II$(li)$(l)Lustrous:$() Chromium, Cinnabar, Refined Soulstone, Ruthenium, Selenite and 122 more$(li)$(l)Magma Bite:$() Dying Ember II, Serpent Tooth II"
     },
     {
       "type": "patchouli:text",
