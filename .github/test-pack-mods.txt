@@ -11,7 +11,7 @@ architectury-api 419699 9608861
 ars-nouveau 401955 9924713
 astral-sorcery 241721 9281073
 ato-all-the-ores 405593 7825464
-botania-revived 1725641 10586591
+botania-revived 1725641 10723956
 brandon-s-core 231382 7130990
 cloth-config-api-fabric-forge-neoforge 348521 10271212
 codechicken-lib-1-8 242818 10539768
@@ -33,12 +33,12 @@ forbidden-and-arcanus 309858 9308904
 geckolib 388172 9939003
 gobber-neoforge-forge 301700 5788529
 guideme 1173950 9366366
-iceandfire-community-edition 1040076 10404828
+iceandfire-community-edition 1040076 10680262
 immersive-engineering 231951 6733669
 immersive-mechanical 1582996 10464847
 industrial-foregoing 266515 9917947
 iron-s-lib 1492763 10346678
-iron-s-spells-n-spellbooks 855414 10427295
+iron-s-spells-n-spellbooks 855414 10753741
 jupiter 1072905 7738312
 just-dire-things 1002348 7463040
 kotlin-for-forge 351264 10656689
@@ -49,7 +49,7 @@ lodestone 616457 7264731
 malum 484064 7307339
 mekanism 268560 10477457
 modonomicon 538392 10570522
-moonlight-lib 499980 10616373
+moonlight-lib 499980 10685599
 mystical-agradditions 256247 10129656
 mystical-agriculture 246640 10120346
 observerlib 316833 8726128
@@ -64,10 +64,10 @@ project-expansion 579177 10406916
 projecte 226410 6611984
 randomium-ore 523013 9198305
 re-avaritia-forge-fabric-neoforge 623969 10581020
-refined-storage 243076 10608124
+refined-storage 243076 10704407
 smartbrainlib-forge-fabric-quilt 661293 7055149
 thaumaturge 1628024 9815157
-thaumaturge-tech-compats 1801758 10344885
+thaumaturge-tech-compats 1801758 10669230
 thaumaturge-tinkerer 1793843 9905587
 thaumic-additions-ce 1786566 9664684
 the-aether 255308 7043502
@@ -84,7 +84,7 @@ galosphere 631098 8242886
 deep-aether 852465 7843283
 auroral 1422678 9769454
 natures-aura 306626 8809415
-neovitae 1404763 10480038
+neovitae 1404763 10730838
 create-big-cannons 646668 8303106
 ritchies-projectile-library 1279407 7587771
 advancedae 1084104 8564177
@@ -108,15 +108,15 @@ resourceful-lib 570073 5973188
 resourceful-config 714059 6467772
 common-storage-lib 1028211 8421542
 pneumaticcraft-repressurized 281849 9363728
-integrated-dynamics 236307 10624816
-common-capabilities 247007 10572738
+integrated-dynamics 236307 10699580
+common-capabilities 247007 10715442
 enigmatic-legacy-plus 1391021 9141458
 caelus 308989 5694215
 # --- server test only below: the gallery client stops here (the whole pack is too much for its runner)
 alex-s-mobs-unofficial-port 1415721 7528193
 another-config-manager 1719301 9838143
-antarchy 1504802 10555813
-anthology-time-space-api 1741821 10453751
+antarchy 1504802 10723154
+anthology-time-space-api 1741821 10667986
 antos-computer-quests-guidebook 1700593 10176347
 aquaculture-2 60028 9426623
 blueprint 382216 10326879
@@ -136,10 +136,10 @@ hybrid-api-hapi 883374 10069179
 hybrid-aquatic 834427 10067964
 infinite-dimensions 981829 8899025
 integrated-api 817709 10047679
-jade 324717 8591319
+jade 324717 10124526
 just-enough-items-jei 238222 9882346
 knight-lib 1105855 10058217
-knight-quest-reforged 1018043 9490146
+knight-quest-reforged 1018043 10689482
 libtooltips 1370245 10225215
 mekanism-generators 268566 10477463
 mekanism-tools 268567 10477467
@@ -156,7 +156,7 @@ silent-s-gems 220311 7512691
 sizeable-foliage 1601832 9722094
 solar-flux-reborn 246974 6776635
 starcatcher 1357603 10651205
-supplementaries 412082 10616413
+supplementaries 412082 10686682
 thaumaturgic-wonders 1806408 10573387
 thaumic-twilight 1832615 10309752
 the-bumblezone-neoforge-forge 362479 10627462
@@ -168,32 +168,31 @@ yetanotherconfiglib 667299 7437845
 zeta 968868 9804404
 # 2026-12-30: 30 mods to get Crossroads materials next, with the libraries they need. A 0 is pinned by the server
 # test's first run (the log's "mods pinned" table gives the line to copy here).
-extended-crafting 268387 7180800
+extended-crafting 268387 8796905
 evolved-mekanism 1230085 9685802
 rftools-base 326041 10625067
 mcjtylib 233105 10644549
 createaddition 439890 9029800
 mega-cells 622112 7952621
 createnuclear 989797 9750470
-mekanism-elements-neoforge 1426076 8578025
+mekanism-elements 1103224 10727797
 replication 638351 9629335
-create-alloyed 564792 8951273
+create-alloyed 564792 7886505
 northstar-redux 1318310 8954734
-goetied 1465175 8679512
+goety-the-dark-arts 586095 10327046
 ars-elemental 561470 10384458
 elemental-craft 395158 7789218
 datapack-anvil 432817 7380481
-alexs-caves-unofficial-port 1420348 7981977
 mutant-monsters 852665 7232511
-puzzles-lib 495476 8134779
+puzzles-lib 495476 9331322
 the-graveyard 514468 9346778
 villagerstradingplus 1635301 9346744
 monster-plus 676418 6052118
-dungeon-now-loading-1-21-1-port 1585912 8318910
+dungeon-now-loading-1-21-1-port 1585912 9208365
 # caverns-and-chasms 438005 8155745   off here: on a dedicated server its creative tab reads a client config when
 #   Randomium rebuilds the tabs at world load, and the server crashes (a client game is fine)
 fossils-and-archaeology-legacy 409838 6244667
-naturalist 627986 8524135
+naturalist 627986 10666730
 environmental 388992 10479661
 atmospheric 362393 10403968
 friends-and-foes-forge 602059 10449546
@@ -202,5 +201,8 @@ better-archeology 835687 9099893
 #   crashes at common setup (it adds blocks to a block entity type whose block set is no longer changeable)
 oreganized 769203 10254311
 megalos-aio-neoforge-edition 1263127 7145958
-# Spelunkery and Iglee's Library (for Evolved Mekanism) come from Modrinth (server-test.yml): their 1.21.1 NeoForge
-# files aren't on CurseForge
+iglee-s-library 541199 7000755
+# 2026-12-31: synced with the pack's minecraftinstance.json (.github/scripts/sync_test_pack.py): Iron's Spells 4.0.0
+# needs Skill Casting; Athena is a library in the pack
+skillcasting 1889714 10753572
+athena 841890 8061947
