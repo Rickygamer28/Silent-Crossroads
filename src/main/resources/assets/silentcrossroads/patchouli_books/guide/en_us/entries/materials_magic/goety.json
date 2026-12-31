@@ -10,6 +10,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/animation_core",
+      "title": "Animation Core",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II, Clockwork II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_animation_core"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:c:gems/awakened_emerald",
       "title": "Awakened Emerald",
       "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 900 durability.$(br)$(metal)$(l)Traits:$() Lustrous I, Lucky I, Soul Harvest I (head); Mighty I (setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
@@ -49,6 +56,13 @@
       "title": "Dark Fabric",
       "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Binding, Lining.$(br)$(metal)$(l)Traits:$() Flexible I (binding); Shade I (lining).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_dark_fabric"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/void_echo",
+      "title": "Echo of the Void",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed I (setting).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): dropped by mobs in the End.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_void_echo"
     },
     {
       "type": "patchouli:spotlight",
@@ -92,6 +106,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/hunger_core",
+      "title": "Hunger Core",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Savage Tooth.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_hunger_core"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:c:gems/jade",
       "title": "Jade",
       "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 1428 durability.$(br)$(metal)$(l)Traits:$() Lustrous II, Renew II, Verdant II (head); Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): uncommon ore in the Overworld.",
@@ -103,6 +124,13 @@
       "title": "Magic Fabric",
       "text": "Cloth, early game.$(br)$(metal)$(l)Parts:$() Grip, Binding.$(br)$(metal)$(l)Traits:$() Flexible I (grip); Lustrous I (binding).$(br)$(metal)$(l)Difficulty:$() 1 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_magic_fabric"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/mystic_core",
+      "title": "Mystic Core",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II, Luminous II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_mystic_core"
     },
     {
       "type": "patchouli:spotlight",
@@ -157,6 +185,13 @@
       "title": "Venomous Fang",
       "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Venom III, Paralytic Venom III (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): a boss drop (Brood Mother).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_venomous_fang"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/wind_core",
+      "title": "Wind Core",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swiftness II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_wind_core"
     }
   ],
   "flag": "mod:goety"

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "infinity:star_of_lang",
+      "required": false
+    }
+  ]
+}

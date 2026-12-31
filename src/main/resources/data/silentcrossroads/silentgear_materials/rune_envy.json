@@ -1,0 +1,35 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/rune_envy"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFBAB3A8",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.rune_envy"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cursed"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

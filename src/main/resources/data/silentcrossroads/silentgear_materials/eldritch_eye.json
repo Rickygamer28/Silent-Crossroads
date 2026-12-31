@@ -1,0 +1,40 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/eldritch_eye"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF8A6728",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.eldritch_eye"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:setting": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cursed"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:farsight"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

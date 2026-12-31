@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "modern_industrialization:uranium_238_ingot",
+      "required": false
+    }
+  ]
+}

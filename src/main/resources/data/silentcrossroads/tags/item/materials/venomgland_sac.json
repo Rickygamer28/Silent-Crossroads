@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "neovitae:venomgland_sac",
+      "required": false
+    }
+  ]
+}

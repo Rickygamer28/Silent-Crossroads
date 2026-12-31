@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:nuggets/uranium_238"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:nuggets/uranium_238"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 1400,
+  "result": [
+    {
+      "amount": 10,
+      "id": "silentcrossroads:molten_uranium_238"
+    }
+  ]
+}

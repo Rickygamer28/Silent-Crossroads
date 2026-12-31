@@ -2,7 +2,7 @@
   "name": "Monster Plus",
   "icon": "minecraft:wither_skeleton_skull",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 201,
+  "sortnum": 202,
   "pages": [
     {
       "type": "patchouli:text",
@@ -33,6 +33,13 @@
       "title": "Ancient Crystal Fragment",
       "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_ancient_crystal_fragment"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/curseflame_powder",
+      "title": "Curseflame Powder",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Cursed I, Kindling III (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_curseflame_powder"
     },
     {
       "type": "patchouli:spotlight",

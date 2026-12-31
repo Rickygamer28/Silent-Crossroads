@@ -2,7 +2,7 @@
   "name": "Naturalist",
   "icon": "minecraft:turtle_scute",
   "category": "silentcrossroads:materials_nature",
-  "sortnum": 206,
+  "sortnum": 207,
   "pages": [
     {
       "type": "patchouli:text",

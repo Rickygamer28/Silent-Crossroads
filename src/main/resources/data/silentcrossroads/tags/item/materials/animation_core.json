@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "goety:animation_core",
+      "required": false
+    }
+  ]
+}

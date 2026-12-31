@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumaturge:eldritch_eye",
+      "required": false
+    }
+  ]
+}

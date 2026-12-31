@@ -71,6 +71,22 @@
    ]
   }
  },
+ "afrit_essence": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
  "agradditions_dragon_scale": {
   "silentgear:coating": {
    "armor_durability": [
@@ -122,6 +138,7 @@
  },
  "amphithere_feather": {},
  "ancient_crystal_fragment": {},
+ "ancient_motive_core": {},
  "ancient_rod": {
   "silentgear:rod": {
    "attack_damage": [
@@ -158,6 +175,7 @@
    ]
   }
  },
+ "animation_core": {},
  "antimatter": {
   "silentgear:coating": {
    "armor_durability": [
@@ -427,6 +445,22 @@
    ]
   }
  },
+ "astral_stardust": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
  "atomic_alloy": {
   "silentgear:coating": {
    "armor_durability": [
@@ -444,6 +478,22 @@
   }
  },
  "awakened_feather": {},
+ "banana_slug_slime": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ]
+  }
+ },
  "barnacle_tooth": {
   "silentgear:tip": {
    "attack_damage": [
@@ -659,6 +709,7 @@
    ]
   }
  },
+ "blazing_core": {},
  "blight_marrow": {
   "silentgear:rod": {
    "attack_damage": [
@@ -1089,6 +1140,23 @@
    ]
   }
  },
+ "cockroach_wing_fragment": {},
+ "coniceras_shell": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
  "conjuration_essence": {},
  "copper_line": {
   "silentgear:binding": {
@@ -1228,6 +1296,28 @@
    ]
   }
  },
+ "creteor_hide": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:grip": {
+   "attack_speed": [
+    0.2,
+    "ADD"
+   ],
+   "harvest_speed": [
+    0.15,
+    "MULTIPLY_BASE"
+   ],
+   "repair_efficiency": [
+    0.1,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
  "crimson_eye": {
   "silentgear:tip": {
    "attack_damage": [
@@ -1293,6 +1383,22 @@
    ]
   }
  },
+ "cruelty_essence": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
  "crystallized_blood": {
   "silentgear:tip": {
    "attack_damage": [
@@ -1317,6 +1423,22 @@
    ],
    "rarity": [
     12.0,
+    "ADD"
+   ]
+  }
+ },
+ "curseflame_powder": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
     "ADD"
    ]
   }
@@ -1441,6 +1563,22 @@
    ],
    "rarity": [
     12.0,
+    "ADD"
+   ]
+  }
+ },
+ "death_essence": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
     "ADD"
    ]
   }
@@ -1645,6 +1783,22 @@
    ],
    "harvest_speed": [
     0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
+ "dragonbone_chunk": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.15,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.05,
     "MULTIPLY_TOTAL"
    ]
   }
@@ -1912,6 +2066,7 @@
  },
  "earth_crystal": {},
  "earth_essence": {},
+ "earth_heart": {},
  "earthen_spirit": {
   "silentgear:coating": {
    "armor_durability": [
@@ -2013,6 +2168,7 @@
    ]
   }
  },
+ "eldritch_eye": {},
  "eldritch_spirit": {
   "silentgear:coating": {
    "armor_durability": [
@@ -2367,6 +2523,7 @@
    ]
   }
  },
+ "eye_of_nebula": {},
  "eye_of_the_storm": {},
  "farseer_arm": {
   "silentgear:rod": {
@@ -2589,6 +2746,22 @@
   }
  },
  "frost_pearl": {},
+ "frostbite_essence": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
  "froststalker_horn": {
   "silentgear:main": {
    "projectile_accuracy": [
@@ -2774,6 +2947,22 @@
   }
  },
  "glistering_honey_crystal": {},
+ "glowslime": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    1.0,
+    "ADD"
+   ],
+   "rarity": [
+    10.0,
+    "ADD"
+   ]
+  }
+ },
  "glowstone_hook": {
   "silentgear:tip": {
    "attack_damage": [
@@ -3132,6 +3321,7 @@
    ]
   }
  },
+ "hunger_core": {},
  "hydra_fang": {
   "silentgear:tip": {
    "attack_damage": [
@@ -3184,6 +3374,22 @@
    ],
    "durability": [
     320.0,
+    "ADD"
+   ]
+  }
+ },
+ "ice_dragon_blood": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
     "ADD"
    ]
   }
@@ -3264,6 +3470,22 @@
   "silentgear:lining": {
    "magic_armor": [
     6.0,
+    "ADD"
+   ]
+  }
+ },
+ "ichor_droplet": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
     "ADD"
    ]
   }
@@ -3933,6 +4155,7 @@
    ]
   }
  },
+ "magic_stone": {},
  "magma_cream": {
   "silentgear:coating": {
    "armor_toughness": [
@@ -4015,6 +4238,22 @@
    ]
   }
  },
+ "marid_essence": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
  "maze_slime": {
   "silentgear:lining": {
    "armor_toughness": [
@@ -4023,6 +4262,7 @@
    ]
   }
  },
+ "mendstone": {},
  "mermaids_gem": {
   "silentgear:tip": {
    "attack_damage": [
@@ -4032,6 +4272,14 @@
    "durability": [
     120.0,
     "ADD"
+   ]
+  }
+ },
+ "milky_resin": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.05,
+    "MULTIPLY_BASE"
    ]
   }
  },
@@ -4197,6 +4445,7 @@
    ]
   }
  },
+ "moonstone_core": {},
  "moose_antler": {
   "silentgear:main": {
    "armor": [
@@ -4295,6 +4544,7 @@
    ]
   }
  },
+ "mystic_core": {},
  "naga_fang": {
   "silentgear:tip": {
    "attack_damage": [
@@ -4423,6 +4673,7 @@
    ]
   }
  },
+ "nightfall_spider_eye": {},
  "nightmare_claw": {
   "silentgear:tip": {
    "attack_damage": [
@@ -4463,6 +4714,7 @@
    ]
   }
  },
+ "obsidian_fragment": {},
  "obsidian_hook": {
   "silentgear:tip": {
    "attack_damage": [
@@ -4497,6 +4749,7 @@
    ]
   }
  },
+ "ocean_stone": {},
  "old_cloth": {
   "silentgear:binding": {
    "repair_efficiency": [
@@ -4533,6 +4786,22 @@
    "draw_speed": [
     0.2,
     "MULTIPLY_BASE"
+   ]
+  }
+ },
+ "pastel_stardust": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
    ]
   }
  },
@@ -4669,6 +4938,22 @@
    ],
    "durability": [
     70.0,
+    "ADD"
+   ]
+  }
+ },
+ "pink_slime_ball": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
     "ADD"
    ]
   }
@@ -4822,6 +5107,7 @@
    ]
   }
  },
+ "redstone_core": {},
  "redstone_hook": {
   "silentgear:tip": {
    "attack_damage": [
@@ -5154,6 +5440,22 @@
    ]
   }
  },
+ "rune_air": {},
+ "rune_autumn": {},
+ "rune_earth": {},
+ "rune_envy": {},
+ "rune_fire": {},
+ "rune_gluttony": {},
+ "rune_greed": {},
+ "rune_lust": {},
+ "rune_mana": {},
+ "rune_pride": {},
+ "rune_sloth": {},
+ "rune_spring": {},
+ "rune_summer": {},
+ "rune_water": {},
+ "rune_winter": {},
+ "rune_wrath": {},
  "sacred_spirit": {
   "silentgear:coating": {
    "armor_durability": [
@@ -5251,6 +5553,7 @@
   }
  },
  "seed_of_chaos": {},
+ "seeking_eye": {},
  "sentient_plate": {
   "silentgear:coating": {
    "armor_durability": [
@@ -5344,6 +5647,22 @@
   }
  },
  "shadow_essence": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
+ "shadow_snail_shell": {
   "silentgear:coating": {
    "armor_durability": [
     0.2,
@@ -5477,6 +5796,22 @@
   }
  },
  "sky_crystal": {},
+ "skyroot_stick": {
+  "silentgear:rod": {
+   "attack_damage": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "durability": [
+    0.05,
+    "MULTIPLY_TOTAL"
+   ],
+   "harvest_speed": [
+    0.1,
+    "MULTIPLY_TOTAL"
+   ]
+  }
+ },
  "smokey_quartz": {
   "silentgear:tip": {
    "attack_damage": [
@@ -5528,6 +5863,22 @@
    ],
    "durability": [
     140.0,
+    "ADD"
+   ]
+  }
+ },
+ "soul_dew": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
     "ADD"
    ]
   }
@@ -5790,7 +6141,39 @@
    ]
   }
  },
+ "starfire": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
  "starlight_crystal": {},
+ "starlight_particle": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.3,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    4.0,
+    "ADD"
+   ],
+   "rarity": [
+    25.0,
+    "ADD"
+   ]
+  }
+ },
  "steel_chainmail": {
   "silentgear:lining": {
    "armor_durability": [
@@ -5906,6 +6289,7 @@
    ]
   }
  },
+ "sun_emblem": {},
  "supplementaries_flax": {
   "silentgear:binding": {
    "repair_efficiency": [
@@ -6015,6 +6399,20 @@
    ]
   }
  },
+ "tenacious_vine": {
+  "silentgear:binding": {
+   "repair_efficiency": [
+    0.15,
+    "MULTIPLY_BASE"
+   ]
+  },
+  "silentgear:cord": {
+   "draw_speed": [
+    0.25,
+    "MULTIPLY_BASE"
+   ]
+  }
+ },
  "termite_shard": {
   "silentgear:tip": {
    "attack_damage": [
@@ -6113,6 +6511,18 @@
    ],
    "durability": [
     60.0,
+    "ADD"
+   ]
+  }
+ },
+ "tidal_claws": {
+  "silentgear:tip": {
+   "attack_damage": [
+    2.0,
+    "ADD"
+   ],
+   "durability": [
+    330.0,
     "ADD"
    ]
   }
@@ -6369,6 +6779,22 @@
    ]
   }
  },
+ "venomgland_sac": {
+  "silentgear:coating": {
+   "armor_durability": [
+    0.2,
+    "MULTIPLY_TOTAL"
+   ],
+   "armor_toughness": [
+    2.0,
+    "ADD"
+   ],
+   "rarity": [
+    15.0,
+    "ADD"
+   ]
+  }
+ },
  "venomous_fang": {
   "silentgear:tip": {
    "attack_damage": [
@@ -6413,6 +6839,7 @@
    ]
   }
  },
+ "void_echo": {},
  "void_jaw": {
   "silentgear:tip": {
    "attack_damage": [
@@ -6699,6 +7126,7 @@
    ]
   }
  },
+ "wind_core": {},
  "witchcraft_bone": {
   "silentgear:rod": {
    "attack_damage": [

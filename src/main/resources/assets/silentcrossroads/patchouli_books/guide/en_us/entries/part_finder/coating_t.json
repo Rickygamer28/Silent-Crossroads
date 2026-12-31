@@ -2,15 +2,15 @@
   "name": "Coatings T-Z",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 275,
+  "sortnum": 278,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Coatings, traits T to Z.$(br)$(li)$(l)Tail Drop:$() Lizzy Scale II$(li)$(l)Tainted Coils:$() Great Naga Scale III$(li)$(l)Terra:$() Terra Vis Crystal$(li)$(l)Thunderhead:$() Stormcharged Steel II$(li)$(l)Tidal:$() Comically Large Nautilus Shell II$(li)$(l)Total Eclipse:$() Umbral Eclipse II"
+      "text": "Coatings, traits T to Z.$(br)$(li)$(l)Tail Drop:$() Lizzy Scale II$(li)$(l)Tainted Coils:$() Great Naga Scale III$(li)$(l)Terra:$() Terra Vis Crystal$(li)$(l)Thunderhead:$() Stormcharged Steel II$(li)$(l)Tidal:$() Comically Large Nautilus Shell II, Marid Essence III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Trophy Hunter:$() Perfect Buddysteel II, Imperial Perfection II, True Perfect Buddysteel II$(li)$(l)Turtle:$() Sea Serpent Scale, Elderscale$(li)$(l)Umbral Spirit:$() Umbral Spirit III$(li)$(l)Umbral Surge:$() Umbral Mithminite II"
+      "text": "$(li)$(l)Total Eclipse:$() Umbral Eclipse II$(li)$(l)Trophy Hunter:$() Perfect Buddysteel II, Imperial Perfection II, True Perfect Buddysteel II$(li)$(l)Turtle:$() Sea Serpent Scale, Elderscale$(li)$(l)Umbral Spirit:$() Umbral Spirit III$(li)$(l)Umbral Surge:$() Umbral Mithminite II"
     },
     {
       "type": "patchouli:text",
@@ -18,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Venom:$() Komodo Spit II, Hideous Zippleback Scales II$(li)$(l)Vis Weave:$() Phantom Voidmetal II, Voidcursed Metal II$(li)$(l)Vitium:$() Vitium Vis Crystal II$(li)$(l)Void Curse:$() Voidcursed Metal II$(li)$(l)Void Edge:$() Arcanus Dark Matter, Umbral Mithminite III"
+      "text": "$(li)$(l)Venom:$() Komodo Spit II, Hideous Zippleback Scales II$(li)$(l)Venomous:$() Venomgland Sac II$(li)$(l)Vis Weave:$() Phantom Voidmetal II, Voidcursed Metal II$(li)$(l)Vitium:$() Vitium Vis Crystal II$(li)$(l)Void Curse:$() Voidcursed Metal II$(li)$(l)Void Edge:$() Arcanus Dark Matter, Umbral Mithminite III"
     },
     {
       "type": "patchouli:text",

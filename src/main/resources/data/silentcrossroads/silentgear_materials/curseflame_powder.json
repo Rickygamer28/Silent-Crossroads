@@ -1,0 +1,52 @@
+{
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "silentcrossroads:materials/curseflame_powder"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF3FCB2A",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentcrossroads.curseflame_powder"
+    },
+    "name_prefix": ""
+  },
+  "parent": "silentgear:empty",
+  "properties": {
+    "silentgear:coating": {
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.3
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 6.5
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 15.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:cursed"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentcrossroads:kindling"
+        }
+      ]
+    }
+  },
+  "type": "silentgear:simple"
+}

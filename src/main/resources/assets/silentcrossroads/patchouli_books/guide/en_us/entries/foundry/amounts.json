@@ -2,7 +2,7 @@
   "name": "Amounts and Casts",
   "icon": "productivemetalworks:textures/item/ingot_cast.png",
   "category": "silentcrossroads:foundry",
-  "sortnum": 249,
+  "sortnum": 251,
   "pages": [
     {
       "type": "patchouli:text",

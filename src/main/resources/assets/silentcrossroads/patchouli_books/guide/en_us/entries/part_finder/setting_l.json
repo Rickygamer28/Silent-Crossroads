@@ -2,43 +2,47 @@
   "name": "Settings L-W",
   "icon": "minecraft:emerald",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 277,
+  "sortnum": 280,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Settings, traits L to W.$(br)$(li)$(l)Lucid:$() Dark Gem, Dark Power Gem, Fluorite, Umbral Arcanite, Soul Bead II and 4 more$(li)$(l)Lucky:$() Amber, Inert Crystal, Dimensional Shard, Sky Crystal, Allurite and 70 more$(li)$(l)Lumiere Glow:$() Lumiere"
+      "text": "Settings, traits L to W.$(br)$(li)$(l)Lucid:$() Dark Gem, Dark Power Gem, Fluorite, Umbral Arcanite, Soul Bead II and 4 more$(li)$(l)Lucky:$() Amber, Inert Crystal, Dimensional Shard, Sky Crystal, Allurite and 95 more$(li)$(l)Lumiere Glow:$() Lumiere"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Luminous:$() Ancient Crystal II$(li)$(l)Lunar:$() Noctis Rozuli II, Moon Stone II, Heart of the Night II, Lacrima II, Polished Lunar Sapphire III$(li)$(l)Magnetic:$() Uraninite, Fluix II, Ender Crystal, Prismatic Chaos II, Nitro Crystal III and 1 more$(li)$(l)Mana Boost:$() Source Gem, Sourcesalt"
+      "text": "$(li)$(l)Luminous:$() Luminis Crystal, Ancient Crystal II, Mystic Core II$(li)$(l)Lunar:$() Noctis Rozuli II, Moon Stone II, Heart of the Night II, Lacrima II, Moonstone Core III and 1 more$(li)$(l)Magnetic:$() Uraninite, Fluix II, Ender Crystal, Prismatic Chaos II, Nitro Crystal III and 1 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Mana Regen:$() Sourcesalt III$(li)$(l)Mana Well:$() Arcane Essence$(li)$(l)Matter Mastery:$() Chaotic Violet Matter III$(li)$(l)Mermaid's Grace:$() Mermaid's Gem III$(li)$(l)Mighty:$() Uraninite, Awakened Emerald, Fire Essence, Hardened Blood Shard, Red Geode and 49 more"
+      "text": "$(li)$(l)Mana Boost:$() Source Gem, Sourcesalt$(li)$(l)Mana Regen:$() Sourcesalt III$(li)$(l)Mana Well:$() Arcane Essence$(li)$(l)Matter Mastery:$() Chaotic Violet Matter III$(li)$(l)Mermaid's Grace:$() Mermaid's Gem III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Moonwalker:$() Bottled Cloud, Selenite, Aer Vis Crystal, Ethereal Spirit, Air Essence II and 7 more$(li)$(l)Ordo:$() Ordo Vis Crystal$(li)$(l)Overclocked:$() Lava Power Cell III, Overcharged Crystal III$(li)$(l)Overflow:$() Arcane Sands III$(li)$(l)Overreach:$() Teleportation Core II"
+      "text": "$(li)$(l)Mighty:$() Uraninite, Awakened Emerald, Fire Essence, Hardened Blood Shard, Red Geode and 57 more$(li)$(l)Moonwalker:$() Bottled Cloud, Selenite, Aer Vis Crystal, Ethereal Spirit, Air Essence II and 7 more$(li)$(l)Ordo:$() Ordo Vis Crystal"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Perditio:$() Perditio Vis Crystal$(li)$(l)Pyromancy:$() Cinder Essence II$(li)$(l)Quicksilver:$() Cinnabar, Hearthfire Cinnabar$(li)$(l)Ravager:$() Red Geode, Crimson Wyrmstone$(li)$(l)Reach:$() Manipulation Essence, Quicksilver, Storm Stone II, Myalite Crystal, Ender Crystal and 3 more"
+      "text": "$(li)$(l)Overclocked:$() Lava Power Cell III, Overcharged Crystal III$(li)$(l)Overflow:$() Arcane Sands III$(li)$(l)Overreach:$() Teleportation Core II$(li)$(l)Perditio:$() Perditio Vis Crystal$(li)$(l)Pyromancy:$() Cinder Essence II$(li)$(l)Quicksilver:$() Cinnabar, Hearthfire Cinnabar"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Rooted:$() Earth Essence$(li)$(l)Sacred Spirit:$() Sacred Spirit II$(li)$(l)Sculk Silence:$() Soul Bead II$(li)$(l)Searing:$() Ember Crystal, Ignis Gem III$(li)$(l)Shade:$() Dark Gem, Black Quartz, Dark Power Gem, Void Crystal, Ethereal Spirit and 15 more"
+      "text": "$(li)$(l)Radiant:$() Sun Emblem, Rune of Summer II$(li)$(l)Ravager:$() Red Geode, Crimson Wyrmstone$(li)$(l)Reach:$() Manipulation Essence, Quicksilver, Storm Stone II, Myalite Crystal, Ender Crystal and 3 more$(li)$(l)Regal Luster:$() Regalium"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Siren Ward:$() Siren Tear II$(li)$(l)Sky Walker:$() Sky Crystal, Aerial Pearl II, Air Essence II, Pulsating Crystal II, Skyjade II and 7 more$(li)$(l)Solar Flare:$() Sun Crystal II$(li)$(l)Soul Ward Halo:$() Refined Soulstone$(li)$(l)Source Attuned:$() Sourcesalt III"
+      "text": "$(li)$(l)Rooted:$() Earth Essence, Rune of Earth, Heart of the Earth II$(li)$(l)Sacred Spirit:$() Sacred Spirit II$(li)$(l)Sculk Silence:$() Soul Bead II$(li)$(l)Searing:$() Ember Crystal, Blazing Core III, Ignis Gem III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Spell Damage:$() Source Gem, Conjuration Essence II, Sourcesalt$(li)$(l)Spirited:$() Spirited Crystal II, Zephyr Celestium II$(li)$(l)Stampede:$() Seed of Chaos II, Vibrant Crystal II$(li)$(l)Starborn:$() Nether Star III"
+      "text": "$(li)$(l)Shade:$() Dark Gem, Black Quartz, Dark Power Gem, Void Crystal, Ethereal Spirit and 15 more$(li)$(l)Siren Ward:$() Siren Tear II$(li)$(l)Sky Walker:$() Sky Crystal, Aerial Pearl II, Air Essence II, Pulsating Crystal II, Skyjade II and 7 more$(li)$(l)Solar Flare:$() Sun Crystal II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Starlight Lens:$() Sun Crystal II, Celestial Crystal III, Celestial Concord III, Prismatic Chaos III$(li)$(l)Starlit:$() Aurora Shard, Starlight Crystal II, Twilight Crystal II, Resonating Gem II, Rock Crystal II and 7 more"
+      "text": "$(li)$(l)Soul Ward Halo:$() Refined Soulstone$(li)$(l)Source Attuned:$() Sourcesalt III$(li)$(l)Spell Damage:$() Source Gem, Conjuration Essence II, Sourcesalt$(li)$(l)Spirited:$() Spirited Crystal II, Zephyr Celestium II$(li)$(l)Stampede:$() Seed of Chaos II, Vibrant Crystal II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Starborn:$() Nether Star III$(li)$(l)Starlight Lens:$() Sun Crystal II, Celestial Crystal III, Celestial Concord III, Prismatic Chaos III$(li)$(l)Starlit:$() Aurora Shard, Starlight Crystal II, Twilight Crystal II, Resonating Gem II, Rock Crystal II and 9 more"
     },
     {
       "type": "patchouli:text",
@@ -46,7 +50,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Swiftness:$() Quicksilver, Artron Crystal II, Energized Core II, Zanite II, Fluxite II and 9 more$(li)$(l)Terra:$() Terra Vis Crystal$(li)$(l)Thermocouple:$() Benitoite II, Fiery Tears III$(li)$(l)Tidal:$() Water Essence, Pearl II, Heart of the Sea II, Siren Tear II, Lacrima II and 2 more"
+      "text": "$(li)$(l)Swiftness:$() Quicksilver, Rune of Air, Artron Crystal II, Energized Core II, Zanite II and 11 more$(li)$(l)Terra:$() Terra Vis Crystal$(li)$(l)Thermocouple:$() Benitoite II, Fiery Tears III$(li)$(l)Tidal:$() Water Essence, Rune of Water, Pearl II, Heart of the Sea II, Siren Tear II and 4 more"
     },
     {
       "type": "patchouli:text",

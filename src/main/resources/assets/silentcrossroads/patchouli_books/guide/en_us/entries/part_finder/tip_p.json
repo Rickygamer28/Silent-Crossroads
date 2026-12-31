@@ -2,7 +2,7 @@
   "name": "Tips P-R",
   "icon": "minecraft:diamond",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 264,
+  "sortnum": 266,
   "pages": [
     {
       "type": "patchouli:text",
@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Power Core:$() Battery Alloy$(li)$(l)Primal Aspects:$() Primordial Ichorium III$(li)$(l)Primal Surge:$() Umbral Mithminite III$(li)$(l)Prismatic:$() Phosphor Bronze, Zirconia$(li)$(l)Prosperous:$() Diamond Termite Shard II, Fortune Crystal II$(li)$(l)Pulse:$() Frostpulse Steel"
+      "text": "$(li)$(l)Power Core:$() Battery Alloy$(li)$(l)Primal Aspects:$() Primordial Ichorium III$(li)$(l)Primal Surge:$() Umbral Mithminite III$(li)$(l)Prismatic:$() Phosphor Bronze, Zirconia$(li)$(l)Prosperous:$() Diamond Termite Shard II, Fortune Crystal II$(li)$(l)Pulse:$() Resonating Redstone Crystal, Frostpulse Steel"
     },
     {
       "type": "patchouli:text",
@@ -18,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Recall:$() End Steel, Endbound Alloy III$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Silicon, Dimensional Shard, Glowstone Hook and 57 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() Infused Iron, Jade, Amaramber, Durite, End Gobber and 21 more"
+      "text": "$(li)$(l)Recall:$() End Steel, Endbound Alloy III$(li)$(l)Refractive:$() Quartz Enriched Copper, Quartz Enriched Iron, Silicon, Dimensional Shard, Glowstone Hook and 64 more$(li)$(l)Regal Luster:$() Regalium$(li)$(l)Renew:$() Infused Iron, Golden Amber, Jade, Amaramber, Durite and 24 more"
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,24 @@
+{
+  "name": "Coatings Q-R",
+  "icon": "minecraft:amethyst_shard",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 276,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coatings, traits Q to R.$(br)$(li)$(l)Quantum Shift:$() Subatomic Alloy III, Unrealium III$(li)$(l)Quantum Tunnel:$() Quantum Alloy II$(li)$(l)Radiant:$() Light Fury Scales II, Starfire III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Radiation Shield:$() Atomic Alloy II, Dwarf Star Alloy II, Plaslitherite II, Collapsar Steel II, Plutonium III and 5 more$(li)$(l)Reach:$() Prescient Crystal II, Enderite II$(li)$(l)Recall:$() End Steel, Enderite II, Endbound Alloy III$(li)$(l)Red Matter Plate:$() Red Matter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Refractive:$() Rose Quartz, Amethyst Crab Shell, Dragonstone, Polished Lunar Sapphire, Crystaltine and 3 more$(li)$(l)Renew:$() Banana Slug Slime II, Blood Sac II, Terrasteel II, Fiery Blood III, Awakened Supremium II and 16 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Replant:$() Tertium, Imperium, Imperial Perfection, Supremium, Awakened Supremium and 4 more$(li)$(l)Rustic:$() Bison Fur II"
+    }
+  ]
+}

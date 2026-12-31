@@ -10,6 +10,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ancient_motive_core",
+      "title": "Ancient Motive Core",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ancient_motive_core"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ashen_fabric",
       "title": "Ashen Fabric",
       "text": "Cloth, mid game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Heat-Resistant II, Flexible II (grip, binding); Ashen Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): made from Ash and Dawnstone.",

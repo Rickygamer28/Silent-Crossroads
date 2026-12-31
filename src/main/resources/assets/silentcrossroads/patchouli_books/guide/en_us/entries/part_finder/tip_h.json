@@ -2,11 +2,11 @@
   "name": "Tips H-O",
   "icon": "minecraft:diamond",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 263,
+  "sortnum": 265,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Tips, traits H to O.$(br)$(li)$(l)Hard:$() Antimony, Cobalt, Manganese, Ruthenium, Anthracite Iron and 107 more$(li)$(l)Hardy:$() Calcium, Ashtadhatu, Calamine Brass, Chinese Silver, Gun Metal$(li)$(l)Heartwood:$() Creaking Heart II$(li)$(l)Heat Sink:$() Gallium"
+      "text": "Tips, traits H to O.$(br)$(li)$(l)Hard:$() Antimony, Cobalt, Manganese, Ruthenium, Anthracite Iron and 108 more$(li)$(l)Hardy:$() Calcium, Ashtadhatu, Calamine Brass, Chinese Silver, Gun Metal$(li)$(l)Heartwood:$() Creaking Heart II$(li)$(l)Heat Sink:$() Gallium"
     },
     {
       "type": "patchouli:text",
@@ -26,15 +26,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Light:$() Amber, Calcium, Magnesium, Sodium, Crystallized Menril and 73 more$(li)$(l)Lucky:$() Prosperity, Ianthium, Awakened Emerald, Citrine Shard, Enchanted Metal and 38 more$(li)$(l)Lucky Catch:$() Lava Crab Claw II$(li)$(l)Lucky Strike:$() Hippogryph Talon II$(li)$(l)Luminous:$() Ancient Crystal, Barium"
+      "text": "$(li)$(l)Light:$() Amber, Calcium, Magnesium, Sodium, Crystallized Menril and 74 more$(li)$(l)Lucky:$() Prosperity, Ianthium, Awakened Emerald, Citrine Shard, Enchanted Metal and 39 more$(li)$(l)Lucky Catch:$() Lava Crab Claw II$(li)$(l)Lucky Strike:$() Hippogryph Talon II$(li)$(l)Luminous:$() Ancient Crystal, Barium"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Lunar:$() Colored Gold, CuAg, Guanin, Zinc Amalgam$(li)$(l)Lunar Fury:$() Elokosa Paw II, Moon Stone II$(li)$(l)Lustrous:$() Chromium, Cinnabar, Refined Soulstone, Ruthenium, Selenite and 122 more$(li)$(l)Magma Bite:$() Dying Ember II, Serpent Tooth II"
+      "text": "$(li)$(l)Lunar:$() Colored Gold, CuAg, Guanin, Zinc Amalgam$(li)$(l)Lunar Fury:$() Elokosa Paw II, Moon Stone II$(li)$(l)Lustrous:$() Chromium, Cinnabar, Refined Soulstone, Ruthenium, Selenite and 130 more$(li)$(l)Magma Bite:$() Dying Ember II, Serpent Tooth II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Magnetic:$() Ender Crystal, Draconium II, Manaforged Draconium II, Draconic Matter II, Nitro Crystal III and 8 more$(li)$(l)Malleable:$() Andesite Alloy, Cadmium, Cobalt, Constantan, Gallium and 155 more$(li)$(l)Mana Mend:$() Manasteel, Elementium, Elven Fluix, Skyborn Manasteel, Mana Diamond and 13 more"
+      "text": "$(li)$(l)Magnetic:$() Ender Crystal, Draconium II, Manaforged Draconium II, Draconic Matter II, Nitro Crystal III and 8 more$(li)$(l)Malleable:$() Andesite Alloy, Cadmium, Cobalt, Constantan, Gallium and 157 more$(li)$(l)Mana Mend:$() Manasteel, Elementium, Elven Fluix, Skyborn Manasteel, Mana Diamond and 13 more"
     },
     {
       "type": "patchouli:text",
@@ -42,7 +42,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Mighty:$() Dark Power Gem, Ludicrite II, Dark Matter II, Draconic Matter II, Evil Infused Iron II and 37 more$(li)$(l)Monstrous Charge:$() Spawner Fragment$(li)$(l)Nitro:$() Nitroflame Dragonsteel III$(li)$(l)Ordo Seal:$() Ambergild II$(li)$(l)Organic:$() Amber, Inferium, Infused Iron, Soulium, Tertium and 5 more"
+      "text": "$(li)$(l)Mighty:$() Dark Power Gem, Ludicrite II, Dark Matter II, Draconic Matter II, Evil Infused Iron II and 39 more$(li)$(l)Monstrous Charge:$() Spawner Fragment$(li)$(l)Nitro:$() Nitroflame Dragonsteel III$(li)$(l)Ordo Seal:$() Ambergild II$(li)$(l)Organic:$() Amber, Inferium, Infused Iron, Soulium, Tertium and 5 more"
     },
     {
       "type": "patchouli:text",

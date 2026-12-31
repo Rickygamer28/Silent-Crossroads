@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "enigmaticlegacyplus:starlight_block",
+      "required": false
+    }
+  ]
+}

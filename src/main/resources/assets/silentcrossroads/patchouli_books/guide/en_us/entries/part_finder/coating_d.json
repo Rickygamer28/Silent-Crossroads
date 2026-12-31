@@ -2,7 +2,7 @@
   "name": "Coatings D-E",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 270,
+  "sortnum": 272,
   "pages": [
     {
       "type": "patchouli:text",
@@ -34,7 +34,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Ender Pocket:$() Enhanced Ender Ingot$(li)$(l)Ender Wings:$() End Gobber$(li)$(l)Endest Warp:$() Enhanced Ender Ingot III$(li)$(l)Energised:$() Quantum Alloy II$(li)$(l)Energite Cell:$() Adamant"
+      "text": "$(li)$(l)Ender Pocket:$() Enhanced Ender Ingot$(li)$(l)Ender Wings:$() End Gobber$(li)$(l)Endest Warp:$() Enhanced Ender Ingot III, Particle of Starlight III, Starlight Ingot III, Pearl of the Void III$(li)$(l)Energised:$() Quantum Alloy II$(li)$(l)Energite Cell:$() Adamant"
     },
     {
       "type": "patchouli:text",

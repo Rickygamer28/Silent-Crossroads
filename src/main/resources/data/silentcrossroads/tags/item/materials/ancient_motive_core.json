@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "embers:ancient_motive_core",
+      "required": false
+    }
+  ]
+}

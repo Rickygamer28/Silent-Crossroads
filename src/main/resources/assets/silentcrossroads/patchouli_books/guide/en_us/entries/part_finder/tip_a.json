@@ -2,11 +2,11 @@
   "name": "Tips A-C",
   "icon": "minecraft:diamond",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 261,
+  "sortnum": 263,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Tips go on the end of a tool's head. 715 Silent Crossroads materials make tips, with 194 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Accelerate:$() Redstone Hook, Uraninite, Flux Dust, Ianthium, Artronic Gold and 59 more"
+      "text": "Tips go on the end of a tool's head. 735 Silent Crossroads materials make tips, with 196 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Accelerate:$() Redstone Hook, Uraninite, Flux Dust, Ianthium, Artronic Gold and 59 more"
     },
     {
       "type": "patchouli:text",
@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Antler Charge:$() Antler II, Deer Antler III$(li)$(l)Aquatic:$() Cupronickel, Crab Claw, Shark Tooth II, Thrasher Tooth II, Blue Geode and 11 more$(li)$(l)Arcane Focus:$() Arcane Ingot II, Runeforged Mithril II, Spellwoven Zeiton II"
+      "text": "$(li)$(l)Antler Charge:$() Antler II, Deer Antler III$(li)$(l)Aquatic:$() Cupronickel, Crab Claw, Shark Tooth II, Thrasher Tooth II, Blue Geode and 12 more$(li)$(l)Arcane Focus:$() Arcane Ingot II, Runeforged Mithril II, Spellwoven Zeiton II"
     },
     {
       "type": "patchouli:text",
@@ -42,11 +42,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Collapsing Star:$() Dwarf Star Alloy III, Collapsar Steel III, Eternium III, Event Horizon Alloy III$(li)$(l)Conductive:$() Redstone Ingot, Copper Hydride, Britannium, Molybdochalkos, Rose Gold and 5 more$(li)$(l)Constellation:$() Celestial Concord$(li)$(l)Crimson Rite:$() Crimson Eye III"
+      "text": "$(li)$(l)Collapsing Star:$() Dwarf Star Alloy III, Collapsar Steel III, Eternium III, Event Horizon Alloy III$(li)$(l)Conductive:$() Redstone Ingot, Copper Hydride, Annealed Copper, Britannium, Molybdochalkos and 6 more$(li)$(l)Constellation:$() Celestial Concord"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Crippling:$() Sea Urchin Spine II, Storm Stone II, Cockatrice Eye II, Icy Fang II, Spider Mandible II and 7 more$(li)$(l)Crushing:$() Heavy Hook, Crab Claw, Chitin Claw II, Hercules Horn II, Zobster Claw II and 26 more$(li)$(l)Cryomancy:$() Icy Fang II"
+      "text": "$(li)$(l)Crimson Rite:$() Crimson Eye III$(li)$(l)Crippling:$() Sea Urchin Spine II, Storm Stone II, Cockatrice Eye II, Icy Fang II, Spider Mandible II and 7 more$(li)$(l)Crushing:$() Heavy Hook, Crab Claw, Chitin Claw II, Hercules Horn II, Zobster Claw II and 26 more$(li)$(l)Cryomancy:$() Icy Fang II"
     },
     {
       "type": "patchouli:text",

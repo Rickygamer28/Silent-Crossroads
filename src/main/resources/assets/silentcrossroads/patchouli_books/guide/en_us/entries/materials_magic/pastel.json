@@ -2,7 +2,7 @@
   "name": "Pastel",
   "icon": "pastel:textures/item/bismuth_crystal.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 212,
+  "sortnum": 213,
   "pages": [
     {
       "type": "patchouli:text",
@@ -43,10 +43,38 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/dragonbone_chunk",
+      "title": "Dragonbone Chunk",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Sturdy II, Hard II (handle).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_dragonbone_chunk"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/frostbite_essence",
+      "title": "Frostbite Essence",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy III, Heat Sink III (coating).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): found in chests in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_frostbite_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/mermaids_gem",
       "title": "Mermaid's Gem",
       "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Mermaid's Grace III, Aquatic III, Death Roll III (tip); Tidal III, Ambrosial III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): found in chests in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_mermaids_gem"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/milky_resin",
+      "title": "Milky Resin",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Binding.$(br)$(metal)$(l)Traits:$() Flexible I, Renew I (binding).$(br)$(metal)$(l)Difficulty:$() 1.25 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_milky_resin"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/moonstone_core",
+      "title": "Moonstone Core",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lunar III, Lucky III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): found in chests in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_moonstone_core"
     },
     {
       "type": "patchouli:spotlight",
@@ -96,6 +124,13 @@
       "title": "Star Fragment",
       "text": "Gem, endgame.$(br)$(metal)$(l)Parts:$() Tip, Setting.$(br)$(metal)$(l)Traits:$() Starborn II, Lucky II (tip); Weightless II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): uncommon ore in the Overworld (takes time).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_star_fragment"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/pastel_stardust",
+      "title": "Stardust (Pastel)",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Lustrous II, Starlit II (coating).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_pastel_stardust"
     },
     {
       "type": "patchouli:spotlight",

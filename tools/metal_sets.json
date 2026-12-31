@@ -594,6 +594,42 @@
   "level": 2
  },
  {
+  "id": "blastproof_alloy",
+  "difficulty": 4.0,
+  "half": "bulwark",
+  "level": 3
+ },
+ {
+  "id": "plutonium",
+  "difficulty": 4.0,
+  "half": "energy",
+  "level": 3
+ },
+ {
+  "id": "uranium_235",
+  "difficulty": 3.0,
+  "half": "energy",
+  "level": 2
+ },
+ {
+  "id": "oxidized_golem_steel",
+  "difficulty": 3.75,
+  "half": "bulwark",
+  "level": 3
+ },
+ {
+  "id": "unrealium",
+  "difficulty": 4.25,
+  "half": "star",
+  "level": 3
+ },
+ {
+  "id": "starlight_ingot",
+  "difficulty": 4.25,
+  "half": "star",
+  "level": 3
+ },
+ {
   "id": "crimson_gem",
   "difficulty": 3.0,
   "half": "blood",
@@ -784,5 +820,29 @@
   "difficulty": 3.75,
   "half": "blood",
   "level": 3
+ },
+ {
+  "id": "starlit_diamond",
+  "difficulty": 3.25,
+  "half": "star",
+  "level": 2
+ },
+ {
+  "id": "sacred_crystal",
+  "difficulty": 3.0,
+  "half": "star",
+  "level": 2
+ },
+ {
+  "id": "void_pearl",
+  "difficulty": 4.5,
+  "half": "void",
+  "level": 4
+ },
+ {
+  "id": "bio_crystal",
+  "difficulty": 3.25,
+  "half": "verdant",
+  "level": 2
  }
 ]

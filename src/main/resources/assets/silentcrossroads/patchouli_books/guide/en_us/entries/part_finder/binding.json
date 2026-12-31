@@ -2,11 +2,11 @@
   "name": "Bindings",
   "icon": "minecraft:string",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 256,
+  "sortnum": 258,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Bindings tie a tool's head to its handle. 91 Silent Crossroads materials make bindings, with 60 traits between them.$(br)$(li)$(l)Aquatic:$() Algae$(li)$(l)Arcane Focus:$() Magic Cloth$(li)$(l)Binding:$() Weeping Vines, Goo II, Maze Slime III"
+      "text": "Bindings tie a tool's head to its handle. 94 Silent Crossroads materials make bindings, with 60 traits between them.$(br)$(li)$(l)Aquatic:$() Algae$(li)$(l)Arcane Focus:$() Magic Cloth$(li)$(l)Binding:$() Weeping Vines, Goo II, Maze Slime III"
     },
     {
       "type": "patchouli:text",
@@ -22,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Copper Line, Dark Fabric, Dried Kelp, Dry Plant Fiber, Durable Fabric, Fishing Line, Flax Fibre, Magic Fabric, Moss Paste, Occult Fabric, Straw, Wild Vines, Yak Hair, Brilliant Fiber, Chill Fabric, Copper Wire, Rubber Sheet, Blank Thread, Golden Line, Golden String, Iron Line, Magebloom Fiber, Magic Cloth, Mana String, Manaweave Cloth, Quartz Fiber, Shimmerweave Fabric, Tanned Leather, Treated Leather, Hide, Thaumic Fabric, Anima Essence II, Ashen Fabric II, Bison Fur Strand II, Carbon Fibre II, Diamond Line II, Enchanted Fabric II, Enchanted String II, Esoteric Spool II, Gale Fabric II, Kangaroo Hide II, Luminous Jelly II, Mithril Weave II, Monster Skin II, Overcharged Golden Wire II, Taint Fibre II, Timeworn Fabric II, Twistytwig II, Elastic Tendon II, Ravager Hide II, Shed Snake Skin II, Tattered Cloth II, Ectoplasm II, Hogskin II, Lost Tentacle II, Soul Cloth II, Spirit Fabric II, Troll Leather II, Ethereal Essence II, Red String II, Soul Silk II, Disjunction Cloth III, Tenacious Petal III, Unholy Fabric III, Wicked Weave III, Emperor's Cloth III, Old Cloth III, Red Thread III, Warden Tendril III, Soulwoven Silk IV, Adaminite Fabric IV, Mithminite Fabric IV"
+      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Copper Line, Dark Fabric, Dried Kelp, Dry Plant Fiber, Durable Fabric, Fishing Line, Flax Fibre, Magic Fabric, Moss Paste, Occult Fabric, Straw, Wild Vines, Yak Hair, Brilliant Fiber, Chill Fabric, Copper Wire, Milky Resin, Rubber Sheet, Blank Thread, Golden Line, Golden String, Iron Line, Magebloom Fiber, Magic Cloth, Mana String, Manaweave Cloth, Quartz Fiber, Shimmerweave Fabric, Tanned Leather, Treated Leather, Hide, Thaumic Fabric, Anima Essence II, Ashen Fabric II, Bison Fur Strand II, Carbon Fibre II, Diamond Line II, Enchanted Fabric II, Enchanted String II, Esoteric Spool II, Gale Fabric II, Kangaroo Hide II, Luminous Jelly II, Mithril Weave II, Monster Skin II, Overcharged Golden Wire II, Taint Fibre II, Timeworn Fabric II, Twistytwig II, Elastic Tendon II, Ravager Hide II, Shed Snake Skin II, Tattered Cloth II, Ectoplasm II, Hogskin II, Lost Tentacle II, Soul Cloth II, Spirit Fabric II, Troll Leather II, Ethereal Essence II, Red String II, Soul Silk II, Creteor Hide III, Disjunction Cloth III, Tenacious Petal III, Unholy Fabric III, Wicked Weave III, Emperor's Cloth III, Old Cloth III, Red Thread III, Tenacious Vine III, Warden Tendril III, Soulwoven Silk IV, Adaminite Fabric IV, Mithminite Fabric IV"
     },
     {
       "type": "patchouli:text",
@@ -42,15 +42,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Renew:$() Anima Essence II, Tenacious Petal III, Adaminite Fabric IV, Mithminite Fabric III$(li)$(l)Rooted:$() Twistytwig II$(li)$(l)Sculk Silence:$() Warden Tendril III$(li)$(l)Shade:$() Racoon Tail II, Tattered Cloth II$(li)$(l)Soul Binding:$() Soul Silk II$(li)$(l)Soul Weave:$() Esoteric Spool II, Soulwoven Silk III"
+      "text": "$(li)$(l)Renew:$() Milky Resin, Anima Essence II, Tenacious Petal III, Tenacious Vine III, Adaminite Fabric IV, Mithminite Fabric III$(li)$(l)Rooted:$() Twistytwig II$(li)$(l)Sculk Silence:$() Warden Tendril III$(li)$(l)Shade:$() Racoon Tail II, Tattered Cloth II$(li)$(l)Soul Binding:$() Soul Silk II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Spell Damage:$() Magebloom Fiber$(li)$(l)Stampede:$() Bison Fur Strand II$(li)$(l)Sturdy:$() Chainmail, Iron Line, Treated Leather, Resin II$(li)$(l)Swift Casting:$() Mithril Weave II$(li)$(l)Swiftness:$() Elastic Tendon II$(li)$(l)Tainted:$() Taint Fibre II$(li)$(l)Trophy Hunter:$() Emperor's Cloth III"
+      "text": "$(li)$(l)Soul Weave:$() Esoteric Spool II, Soulwoven Silk III$(li)$(l)Spell Damage:$() Magebloom Fiber$(li)$(l)Stampede:$() Bison Fur Strand II$(li)$(l)Sturdy:$() Chainmail, Iron Line, Treated Leather, Resin II, Creteor Hide III$(li)$(l)Swift Casting:$() Mithril Weave II$(li)$(l)Swiftness:$() Elastic Tendon II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Unbreakable:$() Ichor Cloth$(li)$(l)Verdant:$() Moss Paste$(li)$(l)Wisdom:$() Warden Tendril III"
+      "text": "$(li)$(l)Tainted:$() Taint Fibre II$(li)$(l)Trophy Hunter:$() Emperor's Cloth III$(li)$(l)Unbreakable:$() Ichor Cloth$(li)$(l)Verdant:$() Moss Paste$(li)$(l)Wisdom:$() Warden Tendril III"
     }
   ]
 }

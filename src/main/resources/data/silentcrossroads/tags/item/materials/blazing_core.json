@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "enigmaticlegacyplus:blazing_core",
+      "required": false
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "name": "ProjectE",
   "icon": "projecte:textures/item/matter/dark.png",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 215,
+  "sortnum": 217,
   "pages": [
     {
       "type": "patchouli:text",

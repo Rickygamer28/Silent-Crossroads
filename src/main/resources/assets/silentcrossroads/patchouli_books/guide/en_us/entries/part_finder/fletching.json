@@ -2,23 +2,27 @@
   "name": "Fletchings",
   "icon": "minecraft:feather",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 259,
+  "sortnum": 261,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Fletchings go on arrows; their traits work on the arrow when it hits. 22 Silent Crossroads materials make fletchings, with 12 traits between them.$(br)$(li)$(l)Barbed Shot:$() Stymphalian Feather II$(li)$(l)Chilling Shot:$() Blue Crystal Fin III"
+      "text": "Fletchings go on arrows; their traits work on the arrow when it hits. 23 Silent Crossroads materials make fletchings, with 12 traits between them.$(br)$(li)$(l)Barbed Shot:$() Stymphalian Feather II$(li)$(l)Chilling Shot:$() Blue Crystal Fin III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Dazing Shot:$() Dragonfly Wing II, Wilden Wing II$(li)$(l)Echo Mark:$() Bat Wing II, Resplendent Feather III$(li)$(l)Keen Flight:$() Gold Leaf, Dragonfly Wing II, Penguin Feather II, Roadrunner Feather II, Amphithere Feather II, Ethereal Essence II, Steeleaf III, Resplendent Feather III"
+      "text": "$(li)$(l)Dazing Shot:$() Dragonfly Wing II, Wilden Wing II$(li)$(l)Echo Mark:$() Bat Wing II, Resplendent Feather III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Manticore Sting:$() Manticore Wing III$(li)$(l)Paralyzing Sting:$() Tarantula Hawk Wing II, Whole Tarantula Hawk Wing III$(li)$(l)Pixie Dust:$() Pixie Wings II, Amphithere Feather II$(li)$(l)Raven Omen:$() Raven Feather II$(li)$(l)Sapping Shot:$() Cockroach Wing II, Brutalfly Wing III, Tenacious Petal III"
+      "text": "$(li)$(l)Keen Flight:$() Gold Leaf, Cockroach Wing Fragment II, Dragonfly Wing II, Penguin Feather II, Roadrunner Feather II, Amphithere Feather II, Ethereal Essence II, Steeleaf III, Resplendent Feather III$(li)$(l)Manticore Sting:$() Manticore Wing III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Shadow Shot:$() Awakened Feather II$(li)$(l)Starving Shot:$() Emu Feather II"
+      "text": "$(li)$(l)Paralyzing Sting:$() Tarantula Hawk Wing II, Whole Tarantula Hawk Wing III$(li)$(l)Pixie Dust:$() Pixie Wings II, Amphithere Feather II$(li)$(l)Raven Omen:$() Raven Feather II$(li)$(l)Sapping Shot:$() Cockroach Wing II, Brutalfly Wing III, Tenacious Petal III$(li)$(l)Shadow Shot:$() Awakened Feather II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Starving Shot:$() Emu Feather II"
     }
   ]
 }

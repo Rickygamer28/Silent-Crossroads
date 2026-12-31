@@ -34,6 +34,20 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/coniceras_shell",
+      "title": "Coniceras Shell",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy III, Hard III (coating).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_coniceras_shell"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/creteor_hide",
+      "title": "Creteor Hide",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Grip, Binding.$(br)$(metal)$(l)Traits:$() Flexible III, Sturdy III (grip, binding).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_creteor_hide"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:c:ingots/deepsilver",
       "title": "Deepsilver",
       "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1822 durability.$(br)$(metal)$(l)Traits:$() Malleable II, Lustrous II, Disjunction II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): common ore in Eternal Starlight's Starlight dimension.",
@@ -60,6 +74,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/magic_stone",
+      "title": "Magic Stone",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky III, Starlit III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_magic_stone"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:c:gems/malarite",
       "title": "Malarite",
       "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2066 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Refractive I, Hazmat Grip II (head); Mighty II (setting).",
@@ -69,6 +90,41 @@
       "type": "patchouli:text",
       "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in Eternal Starlight's Starlight dimension.",
       "flag": "silentcrossroads_tag_c_gems_malarite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/nightfall_spider_eye",
+      "title": "Nightfall Spider Eye",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky III (setting).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_nightfall_spider_eye"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/oxidized_golem_steel",
+      "title": "Oxidized Golem Steel",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3562 durability.$(br)$(metal)$(l)Traits:$() Sturdy III, Heavy I, Ironclad III (head).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Starlight Golem).$(br)$(metal)$(l)Full set:$() Bulwark III.",
+      "flag": "silentcrossroads_tag_c_ingots_oxidized_golem_steel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/seeking_eye",
+      "title": "Seeking Eye",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Farsight III, Lucky III (setting).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_seeking_eye"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/shadow_snail_shell",
+      "title": "Shadow Snail Shell",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy III, Shade III (coating).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_shadow_snail_shell"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/soul_dew",
+      "title": "Soul Dew",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Renew IV, Soulbound I (coating).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (Lunar Monstrosity).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_soul_dew"
     },
     {
       "type": "patchouli:spotlight",
@@ -84,6 +140,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/starfire",
+      "title": "Starfire",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fiery II, Radiant III (coating).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_starfire"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/starlight_crystal",
       "title": "Starlight Crystal",
       "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Starlit II, Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): common ore in Eternal Starlight's Starlight dimension.",
@@ -91,10 +154,29 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:c:gems/starlit_diamond",
+      "title": "Starlit Diamond",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 2923 durability.$(br)$(metal)$(l)Traits:$() Lustrous III, Refractive I, Starlit III (head); Lucky III (setting).",
+      "flag": "silentcrossroads_tag_c_gems_starlit_diamond"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): rare ore in Eternal Starlight's Starlight dimension.$(br)$(metal)$(l)Full set:$() Starlit II.",
+      "flag": "silentcrossroads_tag_c_gems_starlit_diamond"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/tenacious_petal",
       "title": "Tenacious Petal",
       "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Binding, Fletching.$(br)$(metal)$(l)Traits:$() Flexible III, Renew III (binding); Sapping Shot III (fletching).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): a boss drop (Lunar Monstrosity).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tenacious_petal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/tenacious_vine",
+      "title": "Tenacious Vine",
+      "text": "Fiber, late game.$(br)$(metal)$(l)Parts:$() Binding, Bowstring.$(br)$(metal)$(l)Traits:$() Flexible III, Renew III (binding).$(br)$(metal)$(l)Difficulty:$() 3.75 of 5 (late game): a boss drop (Lunar Monstrosity).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_tenacious_vine"
     },
     {
       "type": "patchouli:spotlight",
@@ -121,6 +203,18 @@
       "title": "Tooth of Hunger",
       "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Jagged III, Blood Price III (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in Eternal Starlight's Starlight dimension.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_tooth_of_hunger"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/unrealium",
+      "title": "Unrealium",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 5613 durability.$(br)$(metal)$(l)Traits:$() Mighty IV, Refractive I, Starlit III (head).",
+      "flag": "silentcrossroads_tag_c_ingots_unrealium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 4.25 of 5 (endgame): made from Deepsilver, Golem Steel, Magic Stone and Soul Dew.$(br)$(metal)$(l)Full set:$() Starlit III.",
+      "flag": "silentcrossroads_tag_c_ingots_unrealium"
     },
     {
       "type": "patchouli:spotlight",

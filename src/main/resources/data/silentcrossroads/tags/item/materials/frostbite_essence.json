@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pastel:frostbite_essence",
+      "required": false
+    }
+  ]
+}
