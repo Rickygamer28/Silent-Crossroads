@@ -38,7 +38,7 @@ immersive-engineering 231951 6733669
 immersive-mechanical 1582996 10464847
 industrial-foregoing 266515 9917947
 iron-s-lib 1492763 10346678
-iron-s-spells-n-spellbooks 855414 10753741
+iron-s-spells-n-spellbooks 855414 10427295
 jupiter 1072905 7738312
 just-dire-things 1002348 7463040
 kotlin-for-forge 351264 10656689
@@ -202,7 +202,7 @@ better-archeology 835687 9099893
 oreganized 769203 10254311
 megalos-aio-neoforge-edition 1263127 7145958
 iglee-s-library 541199 7000755
-# 2026-12-31: synced with the pack's minecraftinstance.json (.github/scripts/sync_test_pack.py): Iron's Spells 4.0.0
-# needs Skill Casting; Athena is a library in the pack
+# 2026-12-31: synced with the pack's minecraftinstance.json (.github/scripts/sync_test_pack.py). Skill Casting is in the pack
+# (Iron's Spells 4.0.0 needs it; the pack went back to 3.16.5, which Anthology and Malum need); Athena is a library
 skillcasting 1889714 10753572
 athena 841890 8061947
