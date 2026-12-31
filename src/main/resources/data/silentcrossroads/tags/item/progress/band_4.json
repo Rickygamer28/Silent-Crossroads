@@ -14,7 +14,15 @@
       "required": false
     },
     {
+      "id": "#c:gems/void_pearl",
+      "required": false
+    },
+    {
       "id": "#c:ingots/adaminite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/blastproof_alloy",
       "required": false
     },
     {
@@ -90,6 +98,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/plutonium",
+      "required": false
+    },
+    {
       "id": "#c:ingots/red_matter",
       "required": false
     },
@@ -103,6 +115,10 @@
     },
     {
       "id": "#c:ingots/salis",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/starlight_ingot",
       "required": false
     },
     {
@@ -123,6 +139,10 @@
     },
     {
       "id": "#c:ingots/unobtainium_vibranium_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/unrealium",
       "required": false
     },
     {
@@ -226,6 +246,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/eye_of_nebula",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/fire_dragon_heart",
       "required": false
     },
@@ -239,6 +263,10 @@
     },
     {
       "id": "#silentcrossroads:materials/godforged_pearl",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ice_dragon_blood",
       "required": false
     },
     {
@@ -306,7 +334,19 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/soul_dew",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/soulwoven_silk",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/starlight_particle",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/tidal_claws",
       "required": false
     },
     {

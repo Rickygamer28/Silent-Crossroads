@@ -47,7 +47,9 @@ jobs:
       - name: Download mods
         run: |
           mkdir -p run/mods
-          get() { curl -fsSL -o "run/mods/$1-$3.jar" "https://www.cursemaven.com/curse/maven/$1-$2/$3/$1-$2-$3.jar"; }
+          # CurseMaven first; CurseForge's own download link when the mirror has no copy of a file
+          get() { curl -fsSL -o "run/mods/$1-$3.jar" "https://www.cursemaven.com/curse/maven/$1-$2/$3/$1-$2-$3.jar" \
+            || curl -fsSL -o "run/mods/$1-$3.jar" "https://www.curseforge.com/api/v1/mods/$2/files/$3/download"; }
           modrinth() {
             url=$(curl -fsSL "https://api.modrinth.com/v2/project/$1/version?loaders=%5B%22neoforge%22%5D&game_versions=%5B%221.21.1%22%5D" \
               | python3 -c "import json,sys; v=[x for x in json.load(sys.stdin) if '$2' in x['version_number']]; print(v[0]['files'][0]['url'])")

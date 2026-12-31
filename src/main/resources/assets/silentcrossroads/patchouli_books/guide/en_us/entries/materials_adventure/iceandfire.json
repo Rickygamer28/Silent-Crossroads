@@ -113,6 +113,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/ice_dragon_blood",
+      "title": "Ice Dragon Blood",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy IV, Frostproof III (coating).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made from Ice Dragon Scales.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_ice_dragon_blood"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/ice_dragon_heart",
       "title": "Ice Dragon Heart",
       "text": "Mob drop, endgame.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Dragon's Vigor III, Frostproof III, Chilled IV (coating); Steadfast I (setting).$(br)$(metal)$(l)Difficulty:$() 4.5 of 5 (endgame): a boss drop (ice dragon).",

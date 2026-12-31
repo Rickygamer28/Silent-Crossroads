@@ -2,7 +2,7 @@
   "name": "Linings",
   "icon": "minecraft:leather_chestplate",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 260,
+  "sortnum": 262,
   "pages": [
     {
       "type": "patchouli:text",

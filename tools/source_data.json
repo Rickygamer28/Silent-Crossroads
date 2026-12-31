@@ -419,6 +419,12 @@
   },
   "born_in_chaos_v1:infected_deepslate_diamond_ore": {},
   "born_in_chaos_v1:infected_diamond_ore": {},
+  "buddycards:deepslate_luminis_ore": {
+   "buddycards:luminis_crystal": 2.0
+  },
+  "buddycards:luminis_ore": {
+   "buddycards:luminis_crystal": 2.0
+  },
   "caverns_and_chasms:deepslate_spinel_ore": {
    "caverns_and_chasms:spinel": 1.5
   },
@@ -547,6 +553,18 @@
   },
   "embers:silver_ore": {
    "embers:raw_silver": 1.0
+  },
+  "eternal_starlight:eternal_ice_starlit_diamond_ore": {
+   "eternal_starlight:starlit_diamond": 1.0
+  },
+  "eternal_starlight:grimstone_starlit_diamond_ore": {
+   "eternal_starlight:starlit_diamond": 1.0
+  },
+  "eternal_starlight:haze_ice_starlit_diamond_ore": {
+   "eternal_starlight:starlit_diamond": 1.0
+  },
+  "eternal_starlight:voidstone_starlit_diamond_ore": {
+   "eternal_starlight:starlit_diamond": 1.0
   },
   "evilcraft:dark_ore": {
    "evilcraft:dark_gem": 4.5,
@@ -9262,6 +9280,12 @@
     "per_kill": 0.5
    }
   ],
+  "deep_aether:bio_crystal": [
+   {
+    "mob": "deep_aether:venomite_bubble",
+    "per_kill": 1.0
+   }
+  ],
   "deeperdarker:angler_fish": [
    {
     "mob": "deeperdarker:angler_fish",
@@ -9492,6 +9516,80 @@
     "per_kill": 7.5
    }
   ],
+  "enigmaticlegacyplus:ichor_droplet": [
+   {
+    "mob": "enigmaticlegacyplus:addon/ghast_addon",
+    "per_kill": 0.5
+   },
+   {
+    "mob": "enigmaticlegacyplus:ichor_sprite",
+    "per_kill": 1.0
+   },
+   {
+    "mob": "enigmaticlegacyplus:piglin_wanderer",
+    "per_kill": 0.5
+   }
+  ],
+  "enigmaticlegacyplus:sacred_crystal": [
+   {
+    "mob": "enigmaticlegacyplus:ichor_sprite",
+    "per_kill": 0.525
+   }
+  ],
+  "eternal_starlight:coniceras_shell": [
+   {
+    "mob": "eternal_starlight:coniceras",
+    "per_kill": 0.05
+   }
+  ],
+  "eternal_starlight:creteor_hide": [
+   {
+    "mob": "eternal_starlight:creteor",
+    "per_kill": 5.0
+   },
+   {
+    "mob": "eternal_starlight:tiny_creteor",
+    "per_kill": 2.0
+   }
+  ],
+  "eternal_starlight:magic_stone": [
+   {
+    "mob": "eternal_starlight:ectostone",
+    "per_kill": 1.0
+   }
+  ],
+  "eternal_starlight:nightfall_spider_eye": [
+   {
+    "mob": "eternal_starlight:nightfall_spider",
+    "per_kill": 0.3333
+   }
+  ],
+  "eternal_starlight:seeking_eye": [
+   {
+    "mob": "eternal_starlight:seeker",
+    "per_kill": 1.5
+   },
+   {
+    "mob": "eternal_starlight:thirst_walker",
+    "per_kill": 0.3
+   },
+   {
+    "mob": "eternal_starlight:twilight_gaze",
+    "per_kill": 1.0
+   }
+  ],
+  "eternal_starlight:shadow_snail_shell": [
+   {
+    "mob": "eternal_starlight:shadow_snail",
+    "per_kill": 1.0
+   }
+  ],
+  "eternal_starlight:soul_dew": [
+   {
+    "mob": "eternal_starlight:tangled",
+    "per_kill": 2.0
+   }
+  ],
   "evilcraft:flesh_werewolf": [
    {
     "mob": "evilcraft:werewolf",
@@ -9604,6 +9702,12 @@
    {
     "mob": "goety:brood_mother",
     "per_kill": 1.0
+   }
+  ],
+  "goety:void_echo": [
+   {
+    "mob": "goety:ender_keeper",
+    "per_kill": 2.5
    }
   ],
   "hybrid_aquatic:african_butterflyfish": [
@@ -14668,6 +14772,12 @@
     "per_kill": 0.5
    }
   ],
+  "monsterplus:curseflame_powder": [
+   {
+    "mob": "monsterplus:wisp",
+    "per_kill": 0.1
+   }
+  ],
   "monsterplus:dark_essence": [
    {
     "mob": "monsterplus:abyssologer",
@@ -14838,6 +14948,12 @@
    {
     "mob": "naturalist:zobster",
     "per_kill": 0.25
+   }
+  ],
+  "neovitae:venomgland_sac": [
+   {
+    "mob": "neovitae:daemonium_pestis",
+    "per_kill": 1.5
    }
   ],
   "occultism:afrit_essence": [
@@ -17904,6 +18020,17 @@
    "used": true,
    "veins": 1.0
   },
+  "buddycards:ore_luminis": {
+   "blocks": [
+    "buddycards:deepslate_luminis_ore",
+    "buddycards:luminis_ore"
+   ],
+   "discard": 0.65,
+   "size": 64,
+   "solid": 1.0,
+   "used": true,
+   "veins": 0.3333
+  },
   "caverns_and_chasms:ore_spinel": {
    "blocks": [
     "caverns_and_chasms:deepslate_spinel_ore",
@@ -18319,6 +18446,32 @@
    "solid": 1.0,
    "used": false,
    "veins": 4.0
+  },
+  "eternal_starlight:lower_starlit_diamond_ore": {
+   "blocks": [
+    "eternal_starlight:eternal_ice_starlit_diamond_ore",
+    "eternal_starlight:grimstone_starlit_diamond_ore",
+    "eternal_starlight:haze_ice_starlit_diamond_ore",
+    "eternal_starlight:voidstone_starlit_diamond_ore"
+   ],
+   "discard": 0.5,
+   "size": 6,
+   "solid": 1.0,
+   "used": true,
+   "veins": 7.0
+  },
+  "eternal_starlight:upper_starlit_diamond_ore": {
+   "blocks": [
+    "eternal_starlight:eternal_ice_starlit_diamond_ore",
+    "eternal_starlight:grimstone_starlit_diamond_ore",
+    "eternal_starlight:haze_ice_starlit_diamond_ore",
+    "eternal_starlight:voidstone_starlit_diamond_ore"
+   ],
+   "discard": 0.5,
+   "size": 6,
+   "solid": 0.3,
+   "used": true,
+   "veins": 5.0
   },
   "evilcraft:ore_dark": {
    "blocks": [
@@ -23596,6 +23749,10 @@
    "minecraft:soul_sand_valley"
   ],
   "monsterplus:spectral_skull": [
+   "type",
+   "values"
+  ],
+  "monsterplus:wisp": [
    "type",
    "values"
   ],

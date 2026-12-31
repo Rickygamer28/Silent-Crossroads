@@ -2,11 +2,11 @@
   "name": "Handles A-E",
   "icon": "minecraft:stick",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 266,
+  "sortnum": 268,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Handles (rods) hold a tool together. 630 Silent Crossroads materials make handles, with 124 traits between them. Each trait lists its easiest materials first.$(br)"
+      "text": "Handles (rods) hold a tool together. 651 Silent Crossroads materials make handles, with 124 traits between them. Each trait lists its easiest materials first.$(br)"
     },
     {
       "type": "patchouli:text",

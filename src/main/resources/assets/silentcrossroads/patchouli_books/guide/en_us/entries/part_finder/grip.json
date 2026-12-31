@@ -2,11 +2,11 @@
   "name": "Grips",
   "icon": "minecraft:leather",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 257,
+  "sortnum": 259,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Grips wrap a tool's handle. 53 Silent Crossroads materials make grips, with 37 traits between them.$(br)$(li)$(l)Arcane Focus:$() Magic Cloth$(li)$(l)Bonded:$() Hemp Fabric$(li)$(l)Brilliant:$() Emperor's Cloth$(li)$(l)Capturing:$() Timeworn Fabric II"
+      "text": "Grips wrap a tool's handle. 54 Silent Crossroads materials make grips, with 37 traits between them.$(br)$(li)$(l)Arcane Focus:$() Magic Cloth$(li)$(l)Bonded:$() Hemp Fabric$(li)$(l)Brilliant:$() Emperor's Cloth$(li)$(l)Capturing:$() Timeworn Fabric II"
     },
     {
       "type": "patchouli:text",
@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Durable Fabric, Magic Fabric, Occult Fabric, Rubber Sheet, Magic Cloth, Manaweave Cloth, Shimmerweave Fabric, Tanned Leather, Treated Leather, Fur, Hide, Thaumic Fabric, Antlion Fur II, Ashen Fabric II, Bison Fur Strand II, Enchanted Fabric II, Kangaroo Hide II, Mithril Weave II, Monster Skin II, Timeworn Fabric II, Ravager Hide II, Shed Snake Skin II, Silk II, Tattered Cloth II, Werewolf Fur II, Hogskin II, Troll Leather II, Zeith Fur II, Disjunction Cloth III, Naga Scale III, Wicked Weave III, Yeti Fur III, Emperor's Cloth III, Old Cloth III, Soulwoven Silk IV, Dragonskin IV, Adaminite Fabric IV, Mithminite Fabric IV"
+      "text": "$(li)$(l)Flexible:$() Bonded Leather, Canvas, Durable Fabric, Magic Fabric, Occult Fabric, Rubber Sheet, Magic Cloth, Manaweave Cloth, Shimmerweave Fabric, Tanned Leather, Treated Leather, Fur, Hide, Thaumic Fabric, Antlion Fur II, Ashen Fabric II, Bison Fur Strand II, Enchanted Fabric II, Kangaroo Hide II, Mithril Weave II, Monster Skin II, Timeworn Fabric II, Ravager Hide II, Shed Snake Skin II, Silk II, Tattered Cloth II, Werewolf Fur II, Hogskin II, Troll Leather II, Zeith Fur II, Creteor Hide III, Disjunction Cloth III, Naga Scale III, Wicked Weave III, Yeti Fur III, Emperor's Cloth III, Old Cloth III, Soulwoven Silk IV, Dragonskin IV, Adaminite Fabric IV, Mithminite Fabric IV"
     },
     {
       "type": "patchouli:text",
@@ -30,7 +30,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Spell Damage:$() Magebloom Fiber$(li)$(l)Stampede:$() Bison Fur Strand II$(li)$(l)Sturdy:$() Rope, Treated Leather, Hide, Sea Serpent Scale II, Great Naga Scale III, Alpha Yeti Fur IV$(li)$(l)Swift Casting:$() Mithril Weave II$(li)$(l)Trophy Hunter:$() Emperor's Cloth III$(li)$(l)Unbreakable:$() Ichor Cloth"
+      "text": "$(li)$(l)Spell Damage:$() Magebloom Fiber$(li)$(l)Stampede:$() Bison Fur Strand II$(li)$(l)Sturdy:$() Rope, Treated Leather, Hide, Sea Serpent Scale II, Creteor Hide III, Great Naga Scale III, Alpha Yeti Fur IV$(li)$(l)Swift Casting:$() Mithril Weave II$(li)$(l)Trophy Hunter:$() Emperor's Cloth III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Unbreakable:$() Ichor Cloth"
     }
   ]
 }

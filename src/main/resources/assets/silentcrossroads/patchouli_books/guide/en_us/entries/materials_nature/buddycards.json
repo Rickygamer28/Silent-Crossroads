@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Silent Gear materials from Buddycards: Buddysteel, Charged Buddysteel, Perfect Buddysteel and True Perfect Buddysteel.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Buddycards, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
     },
     {
       "type": "patchouli:spotlight",
@@ -24,6 +24,18 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:c:gems/luminis_crystal",
+      "title": "Luminis Crystal",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Iron tier, 924 durability.$(br)$(metal)$(l)Traits:$() Refractive I, Lustrous I, Luminous I (head); Lucky I (setting).",
+      "flag": "silentcrossroads_tag_c_gems_luminis_crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): uncommon ore in the Overworld.",
+      "flag": "silentcrossroads_tag_c_gems_luminis_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:c:ingots/perfect_buddysteel",
       "title": "Perfect Buddysteel",
       "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 2833 durability.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Lucky III, Fortunate III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made from Charged Buddysteel.$(br)$(metal)$(l)Full set:$() Fortune II.",
@@ -35,6 +47,13 @@
       "title": "True Perfect Buddysteel",
       "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3885 durability.$(br)$(metal)$(l)Traits:$() Trophy Hunter III, Lucky III, Gold Digger III (head).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): made from Perfect Buddysteel.$(br)$(metal)$(l)Full set:$() Fortune III.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_true_perfect_buddysteel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/void_zylex",
+      "title": "Void Zylex",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1863 durability.$(br)$(metal)$(l)Traits:$() Cursed I, Refractive I, Ender Pocket I (head); Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_c_gems_void_zylex"
     }
   ],
   "flag": "mod:buddycards"

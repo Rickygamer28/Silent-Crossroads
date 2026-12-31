@@ -2,7 +2,7 @@
   "name": "L_Ender's Cataclysm",
   "icon": "cataclysm:textures/item/amethyst_crab_shell.png",
   "category": "silentcrossroads:materials_adventure",
-  "sortnum": 193,
+  "sortnum": 194,
   "pages": [
     {
       "type": "patchouli:text",
@@ -134,6 +134,13 @@
       "title": "Monstrous Horn",
       "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Hard IV, Knockback IV, Bastion IV (coating).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): a boss drop (netherite_monstrosity).",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_monsterous_horn"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/tidal_claws",
+      "title": "Tidal Claws",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Aquatic IV, Death Roll III (tip).$(br)$(metal)$(l)Difficulty:$() 4.75 of 5 (endgame): a boss drop (The Leviathan).",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_tidal_claws"
     },
     {
       "type": "patchouli:spotlight",

@@ -2,7 +2,7 @@
   "name": "PneumaticCraft: Repressurized",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 213,
+  "sortnum": 214,
   "pages": [
     {
       "type": "patchouli:text",

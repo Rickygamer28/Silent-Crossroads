@@ -90,7 +90,15 @@
       "required": false
     },
     {
+      "id": "#c:gems/forger_gem",
+      "required": false
+    },
+    {
       "id": "#c:gems/glacite",
+      "required": false
+    },
+    {
+      "id": "#c:gems/golden_amber",
       "required": false
     },
     {
@@ -178,11 +186,19 @@
       "required": false
     },
     {
+      "id": "#c:gems/star_of_lang",
+      "required": false
+    },
+    {
       "id": "#c:gems/turquoise",
       "required": false
     },
     {
       "id": "#c:gems/vibrant_crystal",
+      "required": false
+    },
+    {
+      "id": "#c:gems/void_zylex",
       "required": false
     },
     {
@@ -634,6 +650,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/uranium_238",
+      "required": false
+    },
+    {
       "id": "#c:ingots/vibrant_alloy",
       "required": false
     },
@@ -706,11 +726,19 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/ancient_motive_core",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/anima_essence",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/animal_tooth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/animation_core",
       "required": false
     },
     {
@@ -738,11 +766,19 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/astral_stardust",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/atomic_alloy",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/awakened_feather",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/banana_slug_slime",
       "required": false
     },
     {
@@ -838,6 +874,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/cockroach_wing_fragment",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/conjuration_essence",
       "required": false
     },
@@ -863,6 +903,10 @@
     },
     {
       "id": "#silentcrossroads:materials/crocodile",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/cruelty_essence",
       "required": false
     },
     {
@@ -906,6 +950,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/dragonbone_chunk",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/dragonfly_wing",
       "required": false
     },
@@ -927,6 +975,10 @@
     },
     {
       "id": "#silentcrossroads:materials/dying_ember",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/earth_heart",
       "required": false
     },
     {
@@ -1058,6 +1110,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/glowslime",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/glutton_fish_eye",
       "required": false
     },
@@ -1099,6 +1155,10 @@
     },
     {
       "id": "#silentcrossroads:materials/hypercharged_alloy",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/ichor_droplet",
       "required": false
     },
     {
@@ -1182,6 +1242,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/mendstone",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/mimicream",
       "required": false
     },
@@ -1210,6 +1274,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/mystic_core",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/naga_fang",
       "required": false
     },
@@ -1234,7 +1302,15 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/ocean_stone",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/overcharged_wire",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/pastel_stardust",
       "required": false
     },
     {
@@ -1251,6 +1327,10 @@
     },
     {
       "id": "#silentcrossroads:materials/photovoltaic_cell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/pink_slime_ball",
       "required": false
     },
     {
@@ -1294,6 +1374,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/redstone_core",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/reinforced_alloy",
       "required": false
     },
@@ -1315,6 +1399,54 @@
     },
     {
       "id": "#silentcrossroads:materials/rocky_shell",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_autumn",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_envy",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_gluttony",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_greed",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_lust",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_mana",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_pride",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_sloth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_spring",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_summer",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_winter",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_wrath",
       "required": false
     },
     {
@@ -1526,6 +1658,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/venomgland_sac",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/vitium_vis_crystal",
       "required": false
     },
@@ -1555,6 +1691,10 @@
     },
     {
       "id": "#silentcrossroads:materials/wilden_wing",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/wind_core",
       "required": false
     },
     {

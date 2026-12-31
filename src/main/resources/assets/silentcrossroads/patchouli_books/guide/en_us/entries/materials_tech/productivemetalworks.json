@@ -1,0 +1,20 @@
+{
+  "name": "Productive Metalworks",
+  "icon": "minecraft:redstone",
+  "category": "silentcrossroads:materials_tech",
+  "sortnum": 216,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Productive Metalworks: Shiny Meat.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/shiny_meat",
+      "title": "Shiny Meat",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 760 durability.$(br)$(metal)$(l)Traits:$() Soft II, Lustrous I, Gilded I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_c_ingots_shiny_meat"
+    }
+  ],
+  "flag": "mod:productivemetalworks"
+}

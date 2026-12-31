@@ -10,6 +10,10 @@
       "required": false
     },
     {
+      "id": "#c:gems/bio_crystal",
+      "required": false
+    },
+    {
       "id": "#c:gems/bismuth_crystal",
       "required": false
     },
@@ -50,11 +54,19 @@
       "required": false
     },
     {
+      "id": "#c:gems/sacred_crystal",
+      "required": false
+    },
+    {
       "id": "#c:gems/shadow_gem",
       "required": false
     },
     {
       "id": "#c:gems/starcore",
+      "required": false
+    },
+    {
+      "id": "#c:gems/starlit_diamond",
       "required": false
     },
     {
@@ -218,6 +230,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/oxidized_golem_steel",
+      "required": false
+    },
+    {
       "id": "#c:ingots/perfect_buddysteel",
       "required": false
     },
@@ -282,6 +298,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/uranium_235",
+      "required": false
+    },
+    {
       "id": "#c:ingots/vanadium",
       "required": false
     },
@@ -322,6 +342,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/afrit_essence",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/aqueous_spirit",
       "required": false
     },
@@ -347,6 +371,10 @@
     },
     {
       "id": "#silentcrossroads:materials/blaze_cube",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/blazing_core",
       "required": false
     },
     {
@@ -386,11 +414,23 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/coniceras_shell",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/corrupted_tear",
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/creteor_hide",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/crimson_eye",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/curseflame_powder",
       "required": false
     },
     {
@@ -434,6 +474,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/eldritch_eye",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/emperors_cloth",
       "required": false
     },
@@ -466,6 +510,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/frostbite_essence",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/frozen_marrow",
       "required": false
     },
@@ -491,6 +539,10 @@
     },
     {
       "id": "#silentcrossroads:materials/hemolymph_sac",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/hunger_core",
       "required": false
     },
     {
@@ -534,11 +586,19 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/magic_stone",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/manticore_wing",
       "required": false
     },
     {
       "id": "#silentcrossroads:materials/mantis_claw",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/marid_essence",
       "required": false
     },
     {
@@ -558,6 +618,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/moonstone_core",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/naga_scale",
       "required": false
     },
@@ -567,6 +631,10 @@
     },
     {
       "id": "#silentcrossroads:materials/nether_star_hook",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/nightfall_spider_eye",
       "required": false
     },
     {
@@ -630,6 +698,14 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/seeking_eye",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/shadow_snail_shell",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/soul_crystal",
       "required": false
     },
@@ -639,6 +715,10 @@
     },
     {
       "id": "#silentcrossroads:materials/space_ice",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/starfire",
       "required": false
     },
     {
@@ -655,6 +735,10 @@
     },
     {
       "id": "#silentcrossroads:materials/tenacious_petal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/tenacious_vine",
       "required": false
     },
     {
@@ -695,6 +779,10 @@
     },
     {
       "id": "#silentcrossroads:materials/void_core",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/void_echo",
       "required": false
     },
     {

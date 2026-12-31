@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "dungeonnowloading:redstone_core",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexsmobs:cockroach_wing_fragment",
+      "required": false
+    }
+  ]
+}

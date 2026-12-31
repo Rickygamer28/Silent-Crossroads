@@ -34,6 +34,19 @@
     Crystals and the Pristine Shard. RFTools: Infused Ender Pearl.
   - The rest of Megalo's AIO base metals (23 more), and 160 of its alloys, each made from the metals in its dust
     recipe and never easier than them.
+- **80 more from a check of every mod in the pack** for items that drop or are mined, are used in recipes, and
+  weren't a material yet:
+  - Main materials: Modern Industrialization's Annealed Copper, Blastproof Alloy, Plutonium, Uranium-235 and
+    Uranium-238; Eternal Starlight's Oxidized Golem Steel, Unrealium and Starlit Diamond; Enigmatic Legacy's Starlight
+    Ingot, Sacred Crystal, The Forger's Gem and Pearl of the Void; Star of Lang, Luminis Crystal, Void Zylex, Golden
+    Amber, Bio Crystal, Resonating Redstone Crystal and Shiny Meat.
+  - Coatings: Occultism's Afrit, Marid and Cruelty Essences, Essence of Death, Curseflame Powder, Frostbite Essence,
+    both Stardusts, Ichor Droplet, Particle of Starlight, Starfire, Soul Dew, Ice Dragon Blood, Glowslime, Banana Slug
+    Slime, Pink Slime Ball, Venomgland Sac, Coniceras Shell and Shadow Snail Shell.
+  - Tidal Claws (tip), Cockroach Wing Fragment (fletching), Creteor Hide and Milky Resin (bindings, grips), Tenacious
+    Vine (cord), Skyroot Stick and Dragonbone Chunk (rods).
+  - Settings: all 16 of Botania's runes, Goety's four cores and Echo of the Void, Enigmatic Legacy's Heart of the
+    Earth, Eye of the Nebula, Blazing Core and Will of the Ocean, and ten more cores, eyes and stones.
 - Megalo's AIO tags none of its items, so its silver, tin, lead, platinum, titanium and the rest didn't work as the
   materials Silent Gear and Crossroads already have: 14 of its metals, its cinnabar and 13 of its alloys (steel,
   bronze, brass, electrum, invar, nichrome, pewter and others) now count as those.

@@ -2,11 +2,11 @@
   "name": "Coatings A-C",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 269,
+  "sortnum": 271,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Coatings cover a tool's or armor piece's head. 252 Silent Crossroads materials make coatings, with 262 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Abyssal Bulwark:$() Abyssal Bedrockium II"
+      "text": "Coatings cover a tool's or armor piece's head. 277 Silent Crossroads materials make coatings, with 269 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Abyssal Bulwark:$() Abyssal Bedrockium II"
     },
     {
       "type": "patchouli:text",
@@ -18,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Aquatic:$() Amethyst Crab Shell II, Shiny Scale II, Crystallized Coral II, Crab Shell II, Sea Serpent Scale II and 3 more$(li)$(l)Aqueous Spirit:$() Aqueous Spirit III$(li)$(l)Arcane Spirit:$() Arcane Spirit II"
+      "text": "$(li)$(l)Aquatic:$() Amethyst Crab Shell II, Shiny Scale II, Crystallized Coral II, Crab Shell II, Sea Serpent Scale II and 4 more$(li)$(l)Aqueous Spirit:$() Aqueous Spirit III$(li)$(l)Arcane Spirit:$() Arcane Spirit II"
     },
     {
       "type": "patchouli:text",
@@ -30,15 +30,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Bounce:$() Magma Cream, Ridiculite$(li)$(l)Bountiful:$() Bountiful Insanite II$(li)$(l)Brilliant:$() Shiny Scale, Deadly Nadder Scales, Dragonstone, Imperial Perfection, Monarch Scale and 2 more$(li)$(l)Burrower:$() Deathworm Chitin II, Whispering Death Scales II"
+      "text": "$(li)$(l)Bounce:$() Magma Cream, Ridiculite$(li)$(l)Bountiful:$() Bountiful Insanite II$(li)$(l)Brilliant:$() Shiny Scale, Deadly Nadder Scales, Dragonstone, Imperial Perfection, Monarch Scale and 2 more$(li)$(l)Bulwark:$() Blastproof Alloy III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Cannon Blast:$() Nethersteel II$(li)$(l)Chant Ward:$() Pewter Inlay, Purple Geode, Wyrmheart Gobber, Corrupted Tear III, Void Core III and 5 more$(li)$(l)Chaos Splinter:$() Dragon Heart III, Chaos Shard III$(li)$(l)Chaosforged:$() Chaosforged Allthemodium II"
+      "text": "$(li)$(l)Burrower:$() Deathworm Chitin II, Whispering Death Scales II$(li)$(l)Cannon Blast:$() Nethersteel II$(li)$(l)Chant Ward:$() Pewter Inlay, Purple Geode, Wyrmheart Gobber, Corrupted Tear III, Void Core III and 5 more$(li)$(l)Chaos Splinter:$() Dragon Heart III, Chaos Shard III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Chaotic Matter:$() Chaotic Violet Matter II$(li)$(l)Chaotic Overload:$() Chaos Heart II, Chaosforged Allthemodium II, Chaotic Violet Matter II$(li)$(l)Charmed:$() Hobgobbler Scales"
+      "text": "$(li)$(l)Chaosforged:$() Chaosforged Allthemodium II$(li)$(l)Chaotic Matter:$() Chaotic Violet Matter II$(li)$(l)Chaotic Overload:$() Chaos Heart II, Chaosforged Allthemodium II, Chaotic Violet Matter II$(li)$(l)Charmed:$() Hobgobbler Scales"
     },
     {
       "type": "patchouli:text",
@@ -50,7 +50,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Cursed:$() Essence of Shadow, Vitium Vis Crystal, Nightmare Scale, Corrupted Tear, Dark Essence"
+      "text": "$(li)$(l)Cursed:$() Essence of Death II, Essence of Shadow, Vitium Vis Crystal, Nightmare Scale, Corrupted Tear and 2 more"
     }
   ]
 }

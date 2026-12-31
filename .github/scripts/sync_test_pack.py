@@ -18,6 +18,7 @@ NOT_LISTED = {
     394468: "Sodium (client only)",
     393442: "LambDynamicLights (client only)",
     438005: "Caverns & Chasms (crashes a dedicated server; see the list)",
+    1786566: "Thaumic Additions CE (its file was removed from CurseForge; see the list)",
 }
 
 

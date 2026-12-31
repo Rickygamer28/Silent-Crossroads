@@ -24,6 +24,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/death_essence",
+      "title": "Essence of Death",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Cursed II, Grim Harvest I (coating).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_death_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/imbued_bones",
       "title": "Imbued Bones",
       "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Handle.$(br)$(metal)$(l)Traits:$() Soul Reaping III, Sturdy III (handle).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): dropped by mobs in the Overworld (somewhere dangerous).",

@@ -1,0 +1,52 @@
+{
+  "name": "Coatings M-P",
+  "icon": "minecraft:amethyst_shard",
+  "category": "silentcrossroads:part_finder",
+  "sortnum": 275,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coatings, traits M to P.$(br)$(li)$(l)Magma Bite:$() Wildfire Crown Fragment III, Calorite III$(li)$(l)Magmatic:$() Wyrmflame Draconium$(li)$(l)Magnetic:$() Draconium II, Manaforged Draconium II, Draconic Matter II, Nitro Crystal III, Wyrmflame Draconium III and 5 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Malleable:$() Infused Alloy, Tinplate, Gobber, Pink Slime Ball II, Manaforged Draconium II and 1 more$(li)$(l)Mana Mend:$() Dragonstone II, Manaforged Draconium II, Terrasteel II, Elvenguard Steel III, Gaia Spirit Ingot III and 3 more$(li)$(l)Mana Shell:$() Manaforged Draconium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Matrix Break:$() Matrix Unobtainium II$(li)$(l)Matter Charge:$() Dark Matter II, Draconic Matter II, Doomforged Matter II$(li)$(l)Matter Collapse:$() Red Matter II, Awakened Red Matter II, Chaosforged Allthemodium II, Neutronic Draconium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Matter Mastery:$() Magenta Matter III, Blue Matter III, Chaotic Violet Matter III, Cyan Matter III, Fading Matter III and 8 more$(li)$(l)Mermaid's Grace:$() Crystallized Coral II$(li)$(l)Mighty:$() Cruelty Essence II, Eldritch Spirit II, Ichor Droplet II, Dragonstone II, Ludicrite II and 52 more"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Mimic:$() Mimicream II$(li)$(l)Mirrored:$() Shiny Scale$(li)$(l)Monstrous Charge:$() Monstrous Horn III$(li)$(l)Moon Mend:$() Polished Lunar Sapphire II$(li)$(l)Moonwalker:$() Aer Vis Crystal, Phantom Powder II, Ghost Ingot II, Aerial Spirit III, Eclipse Alloy III$(li)$(l)Neutronic:$() Neutronic Draconium II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Nitro:$() Nitro Crystal II, Nitroflame Dragonsteel II, Stormbloom Dragonsteel II$(li)$(l)Nitroflame:$() Nitroflame Dragonsteel II$(li)$(l)Onyx Guard:$() Heart of Diamond II$(li)$(l)Ordo:$() Ordo Vis Crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Organic:$() Honey Crystal, Komodo Spit II, Insect Chitin II, Tertium, Imperium II and 2 more$(li)$(l)Overcharge:$() Hypercharged Alloy II, Charged Void Metal II, Phantom Voidmetal II, Prometheum II, Umbral Eclipse II$(li)$(l)Overclocked:$() Insanite III, Prometheum III"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Overdrive:$() Overcharged Allthemodium II, The Ultimate Ingot III$(li)$(l)Overreach:$() Vibranium-Allthemodium Alloy II, Crystal Matrix III, Unobtainium-Allthemodium Alloy II, Ichorglass Matrix III, Eternium III and 2 more$(li)$(l)Paralytic Venom:$() Speed Stinger Scales II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Perditio:$() Perditio Vis Crystal$(li)$(l)Perfect Harvest:$() Imperial Perfection II$(li)$(l)Phantom Edge:$() Phantom Voidmetal II$(li)$(l)Phasing:$() Ghost Ingot II, Antimatter III, Phantom Voidmetal II, Umbral Eclipse II$(li)$(l)Pixie's Grace:$() Pixie Dust II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Plunderer:$() Empowered Emeradic Crystal, Prescient Emerald II, Piglich Heart III, Bountiful Insanite II$(li)$(l)Polished:$() Diamond Lattice II, Empowered Diamatine Crystal II$(li)$(l)Power Core:$() Plaslitherite II, Inanite II$(li)$(l)Prescience:$() Prescient Emerald II"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Primal Aspects:$() Primordial Pearl II, Primordial Ichorium II, Ichorglass Matrix II$(li)$(l)Primal Surge:$() Mithminite II, Umbral Mithminite II$(li)$(l)Primordial Ichor:$() Primordial Ichorium II$(li)$(l)Prismatic:$() Crystaltine II$(li)$(l)Pyromancy:$() Pyrium II, Sunforged Pyrium II, Wyrmflame Draconium III"
+    }
+  ]
+}

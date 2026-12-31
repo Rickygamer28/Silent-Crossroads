@@ -50,6 +50,10 @@
       "required": false
     },
     {
+      "id": "#c:gems/luminis_crystal",
+      "required": false
+    },
+    {
       "id": "#c:gems/palis_crystal",
       "required": false
     },
@@ -63,6 +67,10 @@
     },
     {
       "id": "#c:gems/refined_soulstone",
+      "required": false
+    },
+    {
+      "id": "#c:gems/resonating_redstone_crystal",
       "required": false
     },
     {
@@ -103,6 +111,10 @@
     },
     {
       "id": "#c:ingots/aluminium_bronze",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/annealed_copper",
       "required": false
     },
     {
@@ -586,6 +598,10 @@
       "required": false
     },
     {
+      "id": "#c:ingots/shiny_meat",
+      "required": false
+    },
+    {
       "id": "#c:ingots/silicon",
       "required": false
     },
@@ -818,6 +834,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/death_essence",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/dielectric_rod",
       "required": false
     },
@@ -1006,6 +1026,10 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/milky_resin",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/mithril",
       "required": false
     },
@@ -1015,6 +1039,10 @@
     },
     {
       "id": "#silentcrossroads:materials/mysterious_scrap_metal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/obsidian_fragment",
       "required": false
     },
     {
@@ -1086,6 +1114,22 @@
       "required": false
     },
     {
+      "id": "#silentcrossroads:materials/rune_air",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_earth",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_fire",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/rune_water",
+      "required": false
+    },
+    {
       "id": "#silentcrossroads:materials/sentient_plate",
       "required": false
     },
@@ -1099,6 +1143,10 @@
     },
     {
       "id": "#silentcrossroads:materials/sky_crystal",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/skyroot_stick",
       "required": false
     },
     {
@@ -1119,6 +1167,10 @@
     },
     {
       "id": "#silentcrossroads:materials/straw",
+      "required": false
+    },
+    {
+      "id": "#silentcrossroads:materials/sun_emblem",
       "required": false
     },
     {

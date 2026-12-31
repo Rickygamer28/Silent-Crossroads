@@ -1,12 +1,12 @@
 {
-  "name": "Coatings F-J",
+  "name": "Coatings F-H",
   "icon": "minecraft:amethyst_shard",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 271,
+  "sortnum": 273,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Coatings, traits F to J.$(br)$(li)$(l)Fiery:$() Lumisene, Terrible Terror Scales, Deadly Nadder Scales II, Monstrous Nightmare Scales II, Night Fury Scales II and 10 more"
+      "text": "Coatings, traits F to H.$(br)$(li)$(l)Fiery:$() Lumisene, Terrible Terror Scales, Deadly Nadder Scales II, Monstrous Nightmare Scales II, Night Fury Scales II and 12 more"
     },
     {
       "type": "patchouli:text",
@@ -14,43 +14,35 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Fission Core:$() Ludicrite II, Ridiculite II, Inanite II, Insanite III, Refined Californium III$(li)$(l)Flame Ward:$() Ignis Vis Crystal, Fireproof Scalemail, Infernal Spirit, Pyrium, Allthemodium and 11 more$(li)$(l)Flexible:$() Hobgobbler Scales, Gobber, Lizzy Scale II, Nether Gobber"
+      "text": "$(li)$(l)Fireproof Core:$() Blastproof Alloy III$(li)$(l)Fission Core:$() Ludicrite II, Ridiculite II, Inanite II, Plutonium III, Insanite III and 1 more$(li)$(l)Flame Ward:$() Ignis Vis Crystal, Fireproof Scalemail, Infernal Spirit, Pyrium, Allthemodium and 11 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Flux Capacitor:$() Overcharged Allthemodium III, Superconductor III$(li)$(l)Foresight:$() Prescient Crystal, Prescient Emerald$(li)$(l)Forgotten Wrath:$() Forgotten Metal II, Elder Gaiasteel III, Doomforged Matter III"
+      "text": "$(li)$(l)Flexible:$() Hobgobbler Scales, Banana Slug Slime II, Gobber, Lizzy Scale II, Pink Slime Ball II and 2 more$(li)$(l)Flux Capacitor:$() Overcharged Allthemodium III, Superconductor III$(li)$(l)Foresight:$() Prescient Crystal, Prescient Emerald"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Fortunate:$() Tertium, Empowered Emeradic Crystal, Imperium II, Perfect Buddysteel II, Supremium II and 6 more$(li)$(l)Frost Knight:$() Frostforged Steel II$(li)$(l)Frost Plate:$() Ice Dragonsteel$(li)$(l)Frostbite:$() Ice Dragonsteel II, Frostforged Steel II, Glacial Gaiasteel II"
+      "text": "$(li)$(l)Forgotten Wrath:$() Forgotten Metal II, Elder Gaiasteel III, Doomforged Matter III$(li)$(l)Fortunate:$() Tertium, Empowered Emeradic Crystal, Imperium II, Perfect Buddysteel II, Supremium II and 6 more$(li)$(l)Frenzy:$() Cruelty Essence II$(li)$(l)Frost Knight:$() Frostforged Steel II"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Frostproof:$() Permafrost Shard II, Ice Dragon Heart III$(li)$(l)Gaia's Bane:$() Terrasteel II, Elvenguard Steel II, Gaia Spirit Ingot III$(li)$(l)Ghast Bane:$() Knightmetal Shard III$(li)$(l)Ghost Ward:$() Cursium$(li)$(l)Glacial Guard:$() Glacial Gaiasteel II"
+      "text": "$(li)$(l)Frost Plate:$() Ice Dragonsteel$(li)$(l)Frostbite:$() Ice Dragonsteel II, Frostforged Steel II, Glacial Gaiasteel II$(li)$(l)Frostproof:$() Permafrost Shard II, Ice Dragon Blood III, Ice Dragon Heart III$(li)$(l)Gaia's Bane:$() Terrasteel II, Elvenguard Steel II, Gaia Spirit Ingot III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Gold Digger:$() Perfect Buddysteel II, True Perfect Buddysteel II$(li)$(l)Gronckle Forged:$() Gronckle Scales II$(li)$(l)Harbinger's Bane:$() Witherite III$(li)$(l)Hard:$() Resin Brick, Arcanus Dark Matter, Reinforced Alloy II, Snail Shell II, Dark Metal Armor Plate II and 43 more"
+      "text": "$(li)$(l)Ghast Bane:$() Knightmetal Shard III$(li)$(l)Ghost Ward:$() Cursium$(li)$(l)Glacial Guard:$() Glacial Gaiasteel II$(li)$(l)Gold Digger:$() Perfect Buddysteel II, True Perfect Buddysteel II$(li)$(l)Grim Harvest:$() Essence of Death$(li)$(l)Gronckle Forged:$() Gronckle Scales II$(li)$(l)Harbinger's Bane:$() Witherite III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Hardy:$() Infused Alloy$(li)$(l)Heartwood:$() Resin Brick$(li)$(l)Heat Sink:$() Belzium III$(li)$(l)Heat-Resistant:$() Deathworm Chitin II, Gronckle Scales II, Fireproof Scalemail II, Magma Cream II, Nether Gobber and 11 more$(li)$(l)Heavy:$() Witherite"
+      "text": "$(li)$(l)Hard:$() Resin Brick, Arcanus Dark Matter, Reinforced Alloy II, Snail Shell II, Dark Metal Armor Plate II and 45 more$(li)$(l)Hardy:$() Infused Alloy$(li)$(l)Heartwood:$() Resin Brick$(li)$(l)Heat Sink:$() Frostbite Essence III, Belzium III"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Heavy Blow:$() Nethersteel II, Golem Steel II$(li)$(l)Hive Ambassador:$() Honey Crystal$(li)$(l)Hive Friend:$() Honey Crystal$(li)$(l)Holy:$() Pewter Inlay, Sacred Spirit II$(li)$(l)Hydra Bane:$() Crepusculum Shard III$(li)$(l)Ice Dragon Scales:$() Ice Dragon Scales III"
+      "text": "$(li)$(l)Heat-Resistant:$() Deathworm Chitin II, Gronckle Scales II, Fireproof Scalemail II, Magma Cream II, Nether Gobber and 11 more$(li)$(l)Heavy:$() Witherite$(li)$(l)Heavy Blow:$() Nethersteel II, Golem Steel II$(li)$(l)Hive Ambassador:$() Honey Crystal$(li)$(l)Hive Friend:$() Honey Crystal"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Ichor Flow:$() Ichor III, Ichorium III, Primordial Ichorium III, Ichorglass Matrix III$(li)$(l)Ichorglass:$() Ichorglass Matrix II$(li)$(l)Ignis:$() Ignis Vis Crystal$(li)$(l)Ignite:$() Hideous Zippleback Scales, Magma Cream$(li)$(l)Imperial:$() Empowered Emeradic Crystal, Empowered Diamatine Crystal II"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(li)$(l)Infernal Spirit:$() Infernal Spirit II$(li)$(l)Inferno Shell:$() Ignitium III$(li)$(l)Infinity Edge:$() Eternium III, Infinity III, Infinity Catalyst III$(li)$(l)Inflictor:$() Inflictor Gem II"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(li)$(l)Insulated:$() Superconductor III, Lightning Dragon Heart III, Essence of the Storm III, Stormcharged Steel III$(li)$(l)Jagged:$() Deadly Nadder Scales II, Carminite IV, Charged Void Metal III, Stormcharged Steel III, Chaos Heart III"
+      "text": "$(li)$(l)Holy:$() Pewter Inlay, Sacred Spirit II$(li)$(l)Hydra Bane:$() Crepusculum Shard III"
     }
   ]
 }

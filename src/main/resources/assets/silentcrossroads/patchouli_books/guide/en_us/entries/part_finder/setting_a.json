@@ -2,11 +2,11 @@
   "name": "Settings A-K",
   "icon": "minecraft:emerald",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 276,
+  "sortnum": 279,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Settings are the gem set into a ring or bracelet (Silent Gear's curios). 257 Silent Crossroads materials make settings, with 98 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Aer:$() Aer Vis Crystal"
+      "text": "Settings are the gem set into a ring or bracelet (Silent Gear's curios). 302 Silent Crossroads materials make settings, with 100 traits between them. Each trait lists its easiest materials first.$(br)$(li)$(l)Aer:$() Aer Vis Crystal"
     },
     {
       "type": "patchouli:text",
@@ -22,11 +22,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Bounding:$() Pulsating Crystal II, Niotic Crystal II, Pulse Quartz Copper II$(li)$(l)Conduit:$() Heart of the Sea II$(li)$(l)Constellation:$() Celestial Concord$(li)$(l)Cure Poison:$() Cinnabar, Abjuration Essence, Hearthfire Cinnabar$(li)$(l)Cure Wither:$() Bone Heart, Lesser Soul Gem, Divine Soulshard"
+      "text": "$(li)$(l)Bounding:$() Pulsating Crystal II, Niotic Crystal II, Pulse Quartz Copper II$(li)$(l)Clockwork:$() Animation Core II$(li)$(l)Conduit:$() Heart of the Sea II$(li)$(l)Constellation:$() Celestial Concord$(li)$(l)Cure Poison:$() Cinnabar, Abjuration Essence, Hearthfire Cinnabar"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Cursed:$() Void Crystal II, Seed of Chaos, Vitium Vis Crystal, Empowered Void Crystal, Corrupted Arcane Crystal and 8 more$(li)$(l)Disjunction:$() Hydra Heart III$(li)$(l)Divinity:$() Divine Pearl, Divine Soulshard IV"
+      "text": "$(li)$(l)Cure Wither:$() Bone Heart, Lesser Soul Gem, Divine Soulshard$(li)$(l)Cursed:$() Void Crystal II, Seed of Chaos, Vitium Vis Crystal, Empowered Void Crystal, Corrupted Arcane Crystal and 13 more$(li)$(l)Disjunction:$() Hydra Heart III$(li)$(l)Divinity:$() Divine Pearl, Divine Soulshard IV"
     },
     {
       "type": "patchouli:text",
@@ -34,15 +34,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Eldritch Spirit:$() Eldritch Spirit II$(li)$(l)Evoker:$() Phylactery Shard III$(li)$(l)Farsight:$() Dimensional Shard, Allurite, Bloody Gadfly Eye II, Guster Eye II, Lucid Eye II and 9 more"
+      "text": "$(li)$(l)Eldritch Spirit:$() Eldritch Spirit II$(li)$(l)Evoker:$() Phylactery Shard III$(li)$(l)Farsight:$() Dimensional Shard, Allurite, Bloody Gadfly Eye II, Guster Eye II, Lucid Eye II and 11 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Fiery Forge:$() Ember Crystal, Fire Essence, Blazing Quartz II, Blazing Crystal II, Crimson Wyrmstone and 6 more$(li)$(l)Frenzy:$() Manipulation Essence, Restonia Crystal, Charged Certus Quartz II, Storm Stone II, Empowered Restonia Crystal II and 7 more"
+      "text": "$(li)$(l)Fiery Forge:$() Ember Crystal, Fire Essence, Blazing Quartz II, Blazing Crystal II, Crimson Wyrmstone and 6 more$(li)$(l)Frenzy:$() Manipulation Essence, Restonia Crystal, Charged Certus Quartz II, Storm Stone II, Empowered Restonia Crystal II and 8 more"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Gilded:$() Rose Quartz, Shimmerstone, Cthonic Gold II, Soulgilt II, Xpetrified Orb III and 1 more$(li)$(l)Grasp:$() Certus Quartz, Charged Certus Quartz II, Fluix II, Fluix Pearl II, Prismatic Chaos II$(li)$(l)Harbinger's Bane:$() Withered Heart II, Nether Star III, Withering Soul III, Piglich Heart III"
+      "text": "$(li)$(l)Gilded:$() Rose Quartz, Shimmerstone, Cthonic Gold II, Rune of Greed II, Soulgilt II and 2 more$(li)$(l)Grasp:$() Certus Quartz, Charged Certus Quartz II, Fluix II, Fluix Pearl II, Prismatic Chaos II$(li)$(l)Harbinger's Bane:$() Withered Heart II, Nether Star III, Withering Soul III, Piglich Heart III"
     },
     {
       "type": "patchouli:text",

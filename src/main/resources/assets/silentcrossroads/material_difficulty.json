@@ -92,6 +92,11 @@
   "src": "mob",
   "time": true
  },
+ "afrit_essence": {
+  "band": 3,
+  "d": 3.5,
+  "src": "crafted"
+ },
  "agradditions_dragon_scale": {
   "band": 4,
   "boss": "Ender Dragon",
@@ -248,6 +253,12 @@
   "dim": "overworld",
   "src": "mob"
  },
+ "ancient_motive_core": {
+  "band": 2,
+  "d": 2.75,
+  "dim": "overworld",
+  "src": "mob"
+ },
  "ancient_rod": {
   "band": 1,
   "d": 1.75,
@@ -275,6 +286,16 @@
   "d": 2.0,
   "dim": "overworld",
   "src": "mob"
+ },
+ "animation_core": {
+  "band": 2,
+  "d": 2.25,
+  "src": "crafted"
+ },
+ "annealed_copper": {
+  "band": 1,
+  "d": 1.5,
+  "src": "machine"
  },
  "anthracite_iron": {
   "band": 1,
@@ -506,6 +527,11 @@
   ],
   "src": "crafted"
  },
+ "astral_stardust": {
+  "band": 2,
+  "d": 2.0,
+  "src": "crafted"
+ },
  "atomic_alloy": {
   "band": 2,
   "d": 2.5,
@@ -572,6 +598,12 @@
    "material.silentcrossroads.arsenic"
   ],
   "src": "crafted"
+ },
+ "banana_slug_slime": {
+  "band": 2,
+  "d": 2.0,
+  "dim": "overworld",
+  "src": "mob"
  },
  "barium": {
   "band": 2,
@@ -706,6 +738,12 @@
   ],
   "src": "crafted"
  },
+ "bio_crystal": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "aether",
+  "src": "mob"
+ },
  "birmabright": {
   "band": 1,
   "d": 1.5,
@@ -777,6 +815,11 @@
   ],
   "src": "crafted"
  },
+ "blastproof_alloy": {
+  "band": 4,
+  "d": 4.0,
+  "src": "machine"
+ },
  "blaze_cube": {
   "band": 3,
   "d": 3.0,
@@ -792,6 +835,12 @@
   "d": 2.75,
   "dim": "nether",
   "src": "mob"
+ },
+ "blazing_core": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "nether",
+  "src": "chest"
  },
  "blazing_crystal": {
   "band": 2,
@@ -1346,6 +1395,12 @@
   "dim": "overworld",
   "src": "mob"
  },
+ "cockroach_wing_fragment": {
+  "band": 2,
+  "d": 2.0,
+  "dim": "overworld",
+  "src": "mob"
+ },
  "coin_silver": {
   "band": 1,
   "d": 1.5,
@@ -1382,6 +1437,12 @@
   "band": 1,
   "d": 1.5,
   "src": "crafted"
+ },
+ "coniceras_shell": {
+  "band": 3,
+  "d": 3.75,
+  "dim": "starlight",
+  "src": "mob"
  },
  "conjuration_essence": {
   "band": 2,
@@ -1479,6 +1540,12 @@
   ],
   "src": "crafted"
  },
+ "creteor_hide": {
+  "band": 3,
+  "d": 3.0,
+  "dim": "starlight",
+  "src": "mob"
+ },
  "crimson_alloy": {
   "band": 3,
   "d": 3.25,
@@ -1549,6 +1616,11 @@
   ],
   "src": "crafted"
  },
+ "cruelty_essence": {
+  "band": 2,
+  "d": 2.5,
+  "src": "crafted"
+ },
  "crystal_matrix": {
   "band": 4,
   "d": 4.5,
@@ -1610,6 +1682,12 @@
   "band": 1,
   "d": 1.5,
   "src": "crafted"
+ },
+ "curseflame_powder": {
+  "band": 3,
+  "d": 3.0,
+  "dim": "overworld",
+  "src": "mob"
  },
  "cursium": {
   "band": 4,
@@ -1754,6 +1832,11 @@
   "danger": true,
   "dim": "overworld",
   "src": "mob"
+ },
+ "death_essence": {
+  "band": 1,
+  "d": 1.75,
+  "src": "crafted"
  },
  "deathworm_chitin": {
   "band": 2,
@@ -1942,6 +2025,11 @@
   "d": 3.0,
   "dim": "overworld",
   "src": "chest"
+ },
+ "dragonbone_chunk": {
+  "band": 2,
+  "d": 2.0,
+  "src": "crafted"
  },
  "dragonfly_wing": {
   "band": 2,
@@ -2160,6 +2248,12 @@
   ],
   "src": "crafted"
  },
+ "earth_heart": {
+  "band": 2,
+  "d": 2.5,
+  "dim": "overworld",
+  "src": "chest"
+ },
  "earthen_spirit": {
   "band": 2,
   "d": 2.25,
@@ -2228,6 +2322,11 @@
   "band": 3,
   "d": 3.0,
   "src": "fishing"
+ },
+ "eldritch_eye": {
+  "band": 3,
+  "d": 3.25,
+  "src": "crafted"
  },
  "eldritch_spirit": {
   "band": 2,
@@ -2627,6 +2726,12 @@
   ],
   "src": "machine"
  },
+ "eye_of_nebula": {
+  "band": 4,
+  "d": 4.25,
+  "dim": "end",
+  "src": "chest"
+ },
  "eye_of_the_storm": {
   "band": 3,
   "d": 3.0,
@@ -2885,6 +2990,11 @@
   "dim": "overworld",
   "src": "chest"
  },
+ "forger_gem": {
+  "band": 2,
+  "d": 2.5,
+  "src": "crafted"
+ },
  "forgotten_metal": {
   "band": 3,
   "boss": "Forgotten Guardian",
@@ -2906,6 +3016,12 @@
   "d": 3.25,
   "dim": "twilight",
   "src": "mob"
+ },
+ "frostbite_essence": {
+  "band": 3,
+  "d": 3.0,
+  "dim": "overworld",
+  "src": "chest"
  },
  "frostcircuit_steel": {
   "band": 3,
@@ -3113,6 +3229,12 @@
   "rarity": "uncommon",
   "src": "ore"
  },
+ "glowslime": {
+  "band": 2,
+  "d": 2.25,
+  "dim": "overworld",
+  "src": "mob"
+ },
  "glowstone_hook": {
   "band": 1,
   "d": 1.25,
@@ -3169,6 +3291,11 @@
  "gold_leaf": {
   "band": 1,
   "d": 1.25,
+  "src": "crafted"
+ },
+ "golden_amber": {
+  "band": 2,
+  "d": 2.0,
   "src": "crafted"
  },
  "golden_line": {
@@ -3489,6 +3616,14 @@
   ],
   "src": "crafted"
  },
+ "hunger_core": {
+  "band": 3,
+  "d": 3.0,
+  "from": [
+   "material.silentcrossroads.savage_tooth"
+  ],
+  "src": "crafted"
+ },
  "hydra_fang": {
   "band": 3,
   "boss": "hydra",
@@ -3534,6 +3669,14 @@
   "dim": "overworld",
   "src": "boss"
  },
+ "ice_dragon_blood": {
+  "band": 4,
+  "d": 4.0,
+  "from": [
+   "material.silentcrossroads.ice_dragonscale"
+  ],
+  "src": "crafted"
+ },
  "ice_dragon_heart": {
   "band": 4,
   "boss": "ice dragon",
@@ -3561,6 +3704,12 @@
    "material.silentcrossroads.thaumic_fabric"
   ],
   "src": "crafted"
+ },
+ "ichor_droplet": {
+  "band": 2,
+  "d": 2.75,
+  "dim": "nether",
+  "src": "mob"
  },
  "ichorcloth_rod": {
   "band": 4,
@@ -4073,6 +4222,13 @@
   "rarity": "uncommon",
   "src": "ore"
  },
+ "luminis_crystal": {
+  "band": 1,
+  "d": 1.5,
+  "dim": "overworld",
+  "rarity": "uncommon",
+  "src": "ore"
+ },
  "luminous_crystal": {
   "band": 2,
   "d": 2.75,
@@ -4138,6 +4294,12 @@
   "band": 1,
   "d": 1.0,
   "src": "crafted"
+ },
+ "magic_stone": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "starlight",
+  "src": "mob"
  },
  "magma_cream": {
   "band": 2,
@@ -4276,6 +4438,11 @@
   ],
   "src": "crafted"
  },
+ "marid_essence": {
+  "band": 3,
+  "d": 3.5,
+  "src": "crafted"
+ },
  "martian_steel": {
   "band": 3,
   "d": 3.5,
@@ -4317,11 +4484,24 @@
   ],
   "src": "crafted"
  },
+ "mendstone": {
+  "band": 2,
+  "d": 2.75,
+  "from": [
+   "material.silentcrossroads.durite"
+  ],
+  "src": "crafted"
+ },
  "mermaids_gem": {
   "band": 3,
   "d": 3.0,
   "dim": "overworld",
   "src": "chest"
+ },
+ "milky_resin": {
+  "band": 1,
+  "d": 1.25,
+  "src": "crafted"
  },
  "mimicream": {
   "band": 2,
@@ -4470,6 +4650,12 @@
   ],
   "src": "alloy"
  },
+ "moonstone_core": {
+  "band": 3,
+  "d": 3.0,
+  "dim": "overworld",
+  "src": "chest"
+ },
  "moonstone_shard": {
   "band": 2,
   "d": 2.75,
@@ -4536,6 +4722,11 @@
  "mysterious_scrap_metal": {
   "band": 1,
   "d": 1.25,
+  "src": "crafted"
+ },
+ "mystic_core": {
+  "band": 2,
+  "d": 2.25,
   "src": "crafted"
  },
  "naga_fang": {
@@ -4687,6 +4878,12 @@
   "dim": "overworld",
   "src": "mob"
  },
+ "nightfall_spider_eye": {
+  "band": 3,
+  "d": 3.75,
+  "dim": "starlight",
+  "src": "mob"
+ },
  "nightmare_claw": {
   "band": 2,
   "d": 2.5,
@@ -4778,6 +4975,11 @@
   "d": 2.5,
   "src": "crafted"
  },
+ "obsidian_fragment": {
+  "band": 1,
+  "d": 1.75,
+  "src": "crafted"
+ },
  "obsidian_hook": {
   "band": 1,
   "d": 1.5,
@@ -4791,6 +4993,11 @@
  "occult_fabric": {
   "band": 1,
   "d": 1.0,
+  "src": "crafted"
+ },
+ "ocean_stone": {
+  "band": 2,
+  "d": 2.5,
   "src": "crafted"
  },
  "old_cloth": {
@@ -4876,6 +5083,13 @@
   "d": 2.0,
   "src": "machine"
  },
+ "oxidized_golem_steel": {
+  "band": 3,
+  "boss": "Starlight Golem",
+  "d": 3.75,
+  "dim": "starlight",
+  "src": "boss"
+ },
  "pale_steel": {
   "band": 1,
   "d": 1.75,
@@ -4902,6 +5116,11 @@
   "dim": "end",
   "rarity": "uncommon",
   "src": "ore"
+ },
+ "pastel_stardust": {
+  "band": 2,
+  "d": 2.0,
+  "src": "crafted"
  },
  "penguin_feather": {
   "band": 2,
@@ -5051,6 +5270,11 @@
   "d": 3.25,
   "src": "machine"
  },
+ "pink_slime_ball": {
+  "band": 2,
+  "d": 2.0,
+  "src": "machine"
+ },
  "pixie_dust": {
   "band": 2,
   "d": 2.5,
@@ -5085,6 +5309,14 @@
   "band": 2,
   "d": 2.25,
   "src": "crafted"
+ },
+ "plutonium": {
+  "band": 4,
+  "d": 4.0,
+  "from": [
+   "material.silentcrossroads.uranium_238"
+  ],
+  "src": "machine"
  },
  "poison_sac": {
   "band": 2,
@@ -5407,6 +5639,12 @@
   "dim": "twilight",
   "src": "chest"
  },
+ "redstone_core": {
+  "band": 2,
+  "d": 2.75,
+  "dim": "overworld",
+  "src": "chest"
+ },
  "redstone_hook": {
   "band": 1,
   "d": 1.0,
@@ -5523,6 +5761,11 @@
  "resonating_gem": {
   "band": 2,
   "d": 2.75,
+  "src": "crafted"
+ },
+ "resonating_redstone_crystal": {
+  "band": 1,
+  "d": 1.5,
   "src": "crafted"
  },
  "resplendent_feather": {
@@ -5660,6 +5903,130 @@
   "dim": "overworld",
   "src": "boss"
  },
+ "rune_air": {
+  "band": 1,
+  "d": 1.75,
+  "src": "crafted"
+ },
+ "rune_autumn": {
+  "band": 2,
+  "d": 2.25,
+  "from": [
+   "material.silentcrossroads.rune_air",
+   "material.silentcrossroads.rune_fire"
+  ],
+  "src": "crafted"
+ },
+ "rune_earth": {
+  "band": 1,
+  "d": 1.75,
+  "src": "crafted"
+ },
+ "rune_envy": {
+  "band": 2,
+  "d": 2.75,
+  "from": [
+   "material.silentcrossroads.rune_water",
+   "material.silentcrossroads.rune_winter"
+  ],
+  "src": "crafted"
+ },
+ "rune_fire": {
+  "band": 1,
+  "d": 1.75,
+  "src": "crafted"
+ },
+ "rune_gluttony": {
+  "band": 2,
+  "d": 2.75,
+  "from": [
+   "material.silentcrossroads.rune_fire",
+   "material.silentcrossroads.rune_winter"
+  ],
+  "src": "crafted"
+ },
+ "rune_greed": {
+  "band": 2,
+  "d": 2.75,
+  "from": [
+   "material.silentcrossroads.rune_spring",
+   "material.silentcrossroads.rune_water"
+  ],
+  "src": "crafted"
+ },
+ "rune_lust": {
+  "band": 2,
+  "d": 2.75,
+  "from": [
+   "material.silentcrossroads.rune_air",
+   "material.silentcrossroads.rune_summer"
+  ],
+  "src": "crafted"
+ },
+ "rune_mana": {
+  "band": 2,
+  "d": 2.0,
+  "src": "crafted"
+ },
+ "rune_pride": {
+  "band": 2,
+  "d": 2.75,
+  "from": [
+   "material.silentcrossroads.rune_fire",
+   "material.silentcrossroads.rune_summer"
+  ],
+  "src": "crafted"
+ },
+ "rune_sloth": {
+  "band": 2,
+  "d": 2.75,
+  "from": [
+   "material.silentcrossroads.rune_air",
+   "material.silentcrossroads.rune_autumn"
+  ],
+  "src": "crafted"
+ },
+ "rune_spring": {
+  "band": 2,
+  "d": 2.25,
+  "from": [
+   "material.silentcrossroads.rune_fire",
+   "material.silentcrossroads.rune_water"
+  ],
+  "src": "crafted"
+ },
+ "rune_summer": {
+  "band": 2,
+  "d": 2.25,
+  "from": [
+   "material.silentcrossroads.rune_air",
+   "material.silentcrossroads.rune_earth"
+  ],
+  "src": "crafted"
+ },
+ "rune_water": {
+  "band": 1,
+  "d": 1.75,
+  "src": "crafted"
+ },
+ "rune_winter": {
+  "band": 2,
+  "d": 2.25,
+  "from": [
+   "material.silentcrossroads.rune_earth",
+   "material.silentcrossroads.rune_water"
+  ],
+  "src": "crafted"
+ },
+ "rune_wrath": {
+  "band": 2,
+  "d": 2.75,
+  "from": [
+   "material.silentcrossroads.rune_earth",
+   "material.silentcrossroads.rune_winter"
+  ],
+  "src": "crafted"
+ },
  "runeforged_mithril": {
   "band": 3,
   "d": 3.25,
@@ -5694,6 +6061,12 @@
   "dim": "overworld",
   "rarity": "uncommon",
   "src": "ore"
+ },
+ "sacred_crystal": {
+  "band": 3,
+  "d": 3.0,
+  "dim": "nether",
+  "src": "mob"
  },
  "sacred_spirit": {
   "band": 2,
@@ -5810,6 +6183,12 @@
   "dim": "overworld",
   "src": "mob"
  },
+ "seeking_eye": {
+  "band": 3,
+  "d": 3.0,
+  "dim": "starlight",
+  "src": "mob"
+ },
  "selenite": {
   "band": 1,
   "d": 1.0,
@@ -5852,6 +6231,12 @@
   "band": 3,
   "d": 3.25,
   "src": "crafted"
+ },
+ "shadow_snail_shell": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "starlight",
+  "src": "mob"
  },
  "shadow_utherium": {
   "band": 4,
@@ -5922,6 +6307,11 @@
   "src": "ore"
  },
  "shimmerweave": {
+  "band": 1,
+  "d": 1.5,
+  "src": "crafted"
+ },
+ "shiny_meat": {
   "band": 1,
   "d": 1.5,
   "src": "crafted"
@@ -6078,6 +6468,11 @@
   ],
   "src": "alloy"
  },
+ "skyroot_stick": {
+  "band": 1,
+  "d": 1.0,
+  "src": "crafted"
+ },
  "smokey_quartz": {
   "band": 2,
   "d": 2.0,
@@ -6132,6 +6527,13 @@
   "danger": true,
   "dim": "otherside",
   "src": "mob"
+ },
+ "soul_dew": {
+  "band": 4,
+  "boss": "Lunar Monstrosity",
+  "d": 4.0,
+  "dim": "starlight",
+  "src": "boss"
  },
  "soul_heart": {
   "band": 2,
@@ -6399,6 +6801,12 @@
   "d": 2.75,
   "src": "machine"
  },
+ "star_of_lang": {
+  "band": 2,
+  "d": 2.5,
+  "dim": "overworld",
+  "src": "mob"
+ },
  "starborn_vibranium": {
   "band": 4,
   "d": 4.625,
@@ -6416,11 +6824,38 @@
   "rarity": "rare",
   "src": "ore"
  },
+ "starfire": {
+  "band": 3,
+  "d": 3.5,
+  "dim": "starlight",
+  "src": "mob"
+ },
  "starlight_crystal": {
   "band": 2,
   "d": 2.25,
   "dim": "starlight",
   "rarity": "common",
+  "src": "ore"
+ },
+ "starlight_ingot": {
+  "band": 4,
+  "d": 4.25,
+  "from": [
+   "material.silentcrossroads.etherium"
+  ],
+  "src": "crafted"
+ },
+ "starlight_particle": {
+  "band": 4,
+  "d": 4.25,
+  "dim": "end",
+  "src": "chest"
+ },
+ "starlit_diamond": {
+  "band": 3,
+  "d": 3.25,
+  "dim": "starlight",
+  "rarity": "rare",
   "src": "ore"
  },
  "starlit_fluix": {
@@ -6545,6 +6980,11 @@
   "d": 2.25,
   "src": "crafted",
   "time": true
+ },
+ "sun_emblem": {
+  "band": 1,
+  "d": 1.5,
+  "src": "crafted"
  },
  "sunforged_pyrium": {
   "band": 3,
@@ -6685,6 +7125,13 @@
   "dim": "starlight",
   "src": "boss"
  },
+ "tenacious_vine": {
+  "band": 3,
+  "boss": "Lunar Monstrosity",
+  "d": 3.75,
+  "dim": "starlight",
+  "src": "boss"
+ },
  "termite_shard": {
   "band": 2,
   "d": 2.0,
@@ -6802,6 +7249,13 @@
   "band": 1,
   "d": 1.5,
   "src": "crafted"
+ },
+ "tidal_claws": {
+  "band": 4,
+  "boss": "The Leviathan",
+  "d": 4.75,
+  "dim": "overworld",
+  "src": "boss"
  },
  "tigers_eye": {
   "band": 3,
@@ -7055,6 +7509,17 @@
   ],
   "src": "crafted"
  },
+ "unrealium": {
+  "band": 4,
+  "d": 4.25,
+  "from": [
+   "material.silentcrossroads.deepsilver",
+   "material.silentcrossroads.golem_steel",
+   "material.silentcrossroads.magic_stone",
+   "material.silentcrossroads.soul_dew"
+  ],
+  "src": "crafted"
+ },
  "unstable_ingot": {
   "band": 2,
   "d": 2.5,
@@ -7066,6 +7531,16 @@
   "dim": "overworld",
   "rarity": "uncommon",
   "src": "ore"
+ },
+ "uranium_235": {
+  "band": 3,
+  "d": 3.0,
+  "src": "machine"
+ },
+ "uranium_238": {
+  "band": 2,
+  "d": 2.5,
+  "src": "machine"
  },
  "utheric_shard": {
   "band": 2,
@@ -7090,6 +7565,12 @@
   "src": "ore"
  },
  "vengeance_essence": {
+  "band": 2,
+  "d": 2.25,
+  "dim": "overworld",
+  "src": "mob"
+ },
+ "venomgland_sac": {
   "band": 2,
   "d": 2.25,
   "dim": "overworld",
@@ -7183,6 +7664,12 @@
   "d": 1.5,
   "src": "crafted"
  },
+ "void_echo": {
+  "band": 3,
+  "d": 3.5,
+  "dim": "end",
+  "src": "mob"
+ },
  "void_jaw": {
   "band": 3,
   "d": 3.25,
@@ -7193,6 +7680,12 @@
   "band": 4,
   "d": 4.0,
   "src": "crafted"
+ },
+ "void_pearl": {
+  "band": 4,
+  "d": 4.5,
+  "dim": "end",
+  "src": "chest"
  },
  "void_worm": {
   "band": 4,
@@ -7214,6 +7707,11 @@
   "d": 4.0,
   "dim": "end",
   "src": "boss"
+ },
+ "void_zylex": {
+  "band": 2,
+  "d": 2.5,
+  "src": "crafted"
  },
  "voidcursed_metal": {
   "band": 5,
@@ -7388,6 +7886,11 @@
   "d": 3.25,
   "dim": "nether",
   "src": "boss"
+ },
+ "wind_core": {
+  "band": 2,
+  "d": 2.25,
+  "src": "crafted"
  },
  "witchcraft_bone": {
   "band": 3,

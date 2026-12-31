@@ -2,7 +2,7 @@
   "name": "Neo Vitae",
   "icon": "minecraft:enchanted_book",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 208,
+  "sortnum": 209,
   "pages": [
     {
       "type": "patchouli:text",
@@ -75,6 +75,13 @@
       "title": "Sentient Plate",
       "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Sturdy I, Soul Leech I (coating).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_sentient_plate"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/venomgland_sac",
+      "title": "Venomgland Sac",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Venomous II (coating).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_venomgland_sac"
     }
   ],
   "flag": "mod:neovitae"

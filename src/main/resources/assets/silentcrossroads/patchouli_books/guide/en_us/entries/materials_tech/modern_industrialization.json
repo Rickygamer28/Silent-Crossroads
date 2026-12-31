@@ -2,7 +2,7 @@
   "name": "Modern Industrialization",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 200,
+  "sortnum": 201,
   "pages": [
     {
       "type": "patchouli:text",
@@ -10,10 +10,24 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/annealed_copper",
+      "title": "Annealed Copper",
+      "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 795 durability.$(br)$(metal)$(l)Traits:$() Malleable I, Soft II, Conductive I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made in a machine.",
+      "flag": "silentcrossroads_tag_c_ingots_annealed_copper"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:c:ingots/battery_alloy",
       "title": "Battery Alloy",
       "text": "Metal, mid game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Iron tier, 876 durability.$(br)$(metal)$(l)Traits:$() Soft II, Heavy II, Power Core I (head).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): made in a machine.",
       "flag": "silentcrossroads_tag_c_ingots_battery_alloy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/blastproof_alloy",
+      "title": "Blastproof Alloy",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3599 durability.$(br)$(metal)$(l)Traits:$() Sturdy IV, Hard IV, Bulwark III (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made in a machine.$(br)$(metal)$(l)Full set:$() Bulwark III.",
+      "flag": "silentcrossroads_tag_c_ingots_blastproof_alloy"
     },
     {
       "type": "patchouli:spotlight",
@@ -33,6 +47,18 @@
       "type": "patchouli:text",
       "text": "$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made in a machine from Stainless Steel.",
       "flag": "silentcrossroads_tag_c_ingots_kanthal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/plutonium",
+      "title": "Plutonium",
+      "text": "Metal, endgame.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Coating.$(br)$(metal)$(l)Head:$() Netherite tier, 3599 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Mighty IV, Fission Core III (head).$(br)$(metal)$(l)Difficulty:$() 4 of 5 (endgame): made in a machine from Uranium-238.",
+      "flag": "silentcrossroads_tag_c_ingots_plutonium"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(metal)$(l)Full set:$() Charged III.",
+      "flag": "silentcrossroads_tag_c_ingots_plutonium"
     },
     {
       "type": "patchouli:spotlight",
@@ -61,6 +87,20 @@
       "title": "Tungsten",
       "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 2142 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Hard II, Dense II (head).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): uncommon ore in the Overworld.",
       "flag": "silentcrossroads_tag_c_ingots_tungsten"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/uranium_235",
+      "title": "Uranium-235",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1874 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Malleable III, Fission Core III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): made in a machine.$(br)$(metal)$(l)Full set:$() Charged II.",
+      "flag": "silentcrossroads_tag_c_ingots_uranium_235"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:ingots/uranium_238",
+      "title": "Uranium-238",
+      "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1808 durability.$(br)$(metal)$(l)Traits:$() Heavy I, Sturdy II, Dense II (head).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made in a machine.",
+      "flag": "silentcrossroads_tag_c_ingots_uranium_238"
     }
   ],
   "flag": "mod:modern_industrialization"

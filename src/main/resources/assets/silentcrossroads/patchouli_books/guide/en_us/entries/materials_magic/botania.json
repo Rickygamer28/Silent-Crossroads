@@ -101,6 +101,118 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_air",
+      "title": "Rune of Air",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Swiftness I (setting).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_air"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_autumn",
+      "title": "Rune of Autumn",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Rune of Air and Rune of Fire.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_autumn"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_earth",
+      "title": "Rune of Earth",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Rooted I (setting).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_earth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_envy",
+      "title": "Rune of Envy",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed I (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Rune of Water and Rune of Winter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_envy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_fire",
+      "title": "Rune of Fire",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty I (setting).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_fire"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_gluttony",
+      "title": "Rune of Gluttony",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Rune of Fire and Rune of Winter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_gluttony"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_greed",
+      "title": "Rune of Greed",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Gilded II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Rune of Spring and Rune of Water.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_greed"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_lust",
+      "title": "Rune of Lust",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Rune of Air and Rune of Summer.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_lust"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_mana",
+      "title": "Rune of Mana",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_mana"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_pride",
+      "title": "Rune of Pride",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Rune of Fire and Rune of Summer.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_pride"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_sloth",
+      "title": "Rune of Sloth",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Rune of Air and Rune of Autumn.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_sloth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_spring",
+      "title": "Rune of Spring",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Rune of Fire and Rune of Water.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_spring"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_summer",
+      "title": "Rune of Summer",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Radiant II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Rune of Air and Rune of Earth.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_summer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_water",
+      "title": "Rune of Water",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Tidal I (setting).$(br)$(metal)$(l)Difficulty:$() 1.75 of 5 (early game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_water"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_winter",
+      "title": "Rune of Winter",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Lucky II (setting).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): made from Rune of Earth and Rune of Water.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_winter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/rune_wrath",
+      "title": "Rune of Wrath",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Mighty II, Frenzy II (setting).$(br)$(metal)$(l)Difficulty:$() 2.75 of 5 (mid game): made from Rune of Earth and Rune of Winter.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_rune_wrath"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/spell_cloth",
       "title": "Spellbinding Cloth",
       "text": "Cloth, late game.$(br)$(metal)$(l)Parts:$() Grip, Binding, Lining.$(br)$(metal)$(l)Traits:$() Enchanted Weave II (grip, binding); Chant Ward II (lining).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): made from Mana Pearl and Manaweave Cloth.",

@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/shiny_meat"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/shiny_meat"
+  },
+  "maximum_temperature": 0,
+  "minimum_temperature": 900,
+  "result": [
+    {
+      "amount": 810,
+      "id": "silentcrossroads:molten_shiny_meat"
+    }
+  ]
+}

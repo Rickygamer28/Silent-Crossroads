@@ -1,0 +1,20 @@
+{
+  "name": "Infinity",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "silentcrossroads:materials_adventure",
+  "sortnum": 189,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Silent Gear materials from Infinity: Star of Lang.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:c:gems/star_of_lang",
+      "title": "Star of Lang",
+      "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip, Setting.$(br)$(metal)$(l)Head:$() Diamond tier, 1829 durability.$(br)$(metal)$(l)Traits:$() Lucky II, Lustrous II, Starlit II (head); Mighty II (setting).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_c_gems_star_of_lang"
+    }
+  ],
+  "flag": "mod:infinity"
+}

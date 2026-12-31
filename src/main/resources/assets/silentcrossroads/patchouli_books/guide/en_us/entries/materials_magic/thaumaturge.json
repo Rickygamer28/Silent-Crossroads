@@ -2,7 +2,7 @@
   "name": "Thaumaturge",
   "icon": "thaumaturge:textures/item/crystal_planter.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 227,
+  "sortnum": 229,
   "pages": [
     {
       "type": "patchouli:text",
@@ -28,6 +28,13 @@
       "title": "Aqua Vis Crystal",
       "text": "Gem, late game.$(br)$(metal)$(l)Parts:$() Coating, Setting.$(br)$(metal)$(l)Traits:$() Aqua I, Swift Swim I (coating, setting).$(br)$(metal)$(l)Difficulty:$() 1.5 of 5 (early game): common ore in the Overworld.",
       "flag": "silentcrossroads_tag_silentcrossroads_materials_aqua_vis_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/eldritch_eye",
+      "title": "Eldritch Eye",
+      "text": "Gem, mid game.$(br)$(metal)$(l)Parts:$() Setting.$(br)$(metal)$(l)Traits:$() Cursed I, Farsight III (setting).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_eldritch_eye"
     },
     {
       "type": "patchouli:spotlight",

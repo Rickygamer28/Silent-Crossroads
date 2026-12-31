@@ -2,7 +2,7 @@
   "name": "Tips S-Z",
   "icon": "minecraft:diamond",
   "category": "silentcrossroads:part_finder",
-  "sortnum": 265,
+  "sortnum": 267,
   "pages": [
     {
       "type": "patchouli:text",
@@ -26,7 +26,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Spirit Bond:$() Soulgilt II$(li)$(l)Spirited:$() Spirit Dynamo II$(li)$(l)Starborn:$() Star Fragment II$(li)$(l)Starlight Lens:$() Fortune Crystal II$(li)$(l)Static Charge:$() Flux Dust, Charged Buddysteel$(li)$(l)Static Discharge:$() Rubidium II"
+      "text": "$(li)$(l)Spirit Bond:$() Soulgilt II$(li)$(l)Spirited:$() Spirit Dynamo II$(li)$(l)Starborn:$() Star Fragment II$(li)$(l)Starlight Lens:$() Fortune Crystal II$(li)$(l)Starlit:$() Oxidized Golem Steel II$(li)$(l)Static Charge:$() Flux Dust, Charged Buddysteel$(li)$(l)Static Discharge:$() Rubidium II"
     },
     {
       "type": "patchouli:text",
@@ -34,7 +34,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Sturdy:$() Black Iron, Chromium, Molybdenum, Quartz Enriched Iron, Zirconium and 129 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II$(li)$(l)Swiftness:$() Al Ga, Aluminium Bronze, Gazelle Horn II, T-Mg-Al-Zn, Elektron II$(li)$(l)Thermocouple:$() Tellurium"
+      "text": "$(li)$(l)Sturdy:$() Black Iron, Chromium, Molybdenum, Quartz Enriched Iron, Zirconium and 133 more$(li)$(l)Swift Casting:$() Mithril, Runic Starsteel II, Skyborne Mithril II$(li)$(l)Swiftness:$() Al Ga, Aluminium Bronze, Gazelle Horn II, T-Mg-Al-Zn, Elektron II$(li)$(l)Thermocouple:$() Tellurium"
     },
     {
       "type": "patchouli:text",

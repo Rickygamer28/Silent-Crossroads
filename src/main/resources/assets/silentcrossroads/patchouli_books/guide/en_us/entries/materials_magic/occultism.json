@@ -2,11 +2,18 @@
   "name": "Occultism",
   "icon": "occultism:textures/item/spirit_attuned_gem.png",
   "category": "silentcrossroads:materials_magic",
-  "sortnum": 210,
+  "sortnum": 211,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Silent Gear materials from Occultism: Awakened Feather, Iesnium and Spirit Attuned Gem.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+      "text": "Silent Gear materials from Occultism, one per page.$(br2)Each page shows the item, the parts it makes, its head stats and its main traits. Silent Gear's own book has every stat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/afrit_essence",
+      "title": "Afrit Essence",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Fiery II, Searing III (coating).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_afrit_essence"
     },
     {
       "type": "patchouli:spotlight",
@@ -17,10 +24,24 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/cruelty_essence",
+      "title": "Cruelty Essence",
+      "text": "Mob drop, mid game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Mighty II, Frenzy II (coating).$(br)$(metal)$(l)Difficulty:$() 2.5 of 5 (mid game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_cruelty_essence"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:c:ingots/iesnium",
       "title": "Iesnium",
       "text": "Metal, late game.$(br)$(metal)$(l)Parts:$() Head, Handle, Tip.$(br)$(metal)$(l)Head:$() Diamond tier, 1975 durability.$(br)$(metal)$(l)Traits:$() Accelerate III, Void Ward I, Lustrous III (head).$(br)$(metal)$(l)Difficulty:$() 3 of 5 (late game): rare ore in the Nether.$(br)$(metal)$(l)Full set:$() Ender II.",
       "flag": "silentcrossroads_tag_c_ingots_iesnium"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/marid_essence",
+      "title": "Marid Essence",
+      "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Aquatic III, Tidal III (coating).$(br)$(metal)$(l)Difficulty:$() 3.5 of 5 (late game): crafted.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_marid_essence"
     },
     {
       "type": "patchouli:spotlight",

@@ -2,7 +2,7 @@
   "name": "Replication",
   "icon": "minecraft:redstone",
   "category": "silentcrossroads:materials_tech",
-  "sortnum": 220,
+  "sortnum": 222,
   "pages": [
     {
       "type": "patchouli:text",

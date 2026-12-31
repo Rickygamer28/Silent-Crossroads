@@ -38,6 +38,13 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "tag:silentcrossroads:materials/glowslime",
+      "title": "Glowslime",
+      "text": "Mob drop, early game.$(br)$(metal)$(l)Parts:$() Coating.$(br)$(metal)$(l)Traits:$() Flexible II, Luminous II (coating).$(br)$(metal)$(l)Difficulty:$() 2.25 of 5 (mid game): dropped by mobs in the Overworld.",
+      "flag": "silentcrossroads_tag_silentcrossroads_materials_glowslime"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "tag:silentcrossroads:materials/karkinos_claw",
       "title": "Karkinos Claw",
       "text": "Mob drop, late game.$(br)$(metal)$(l)Parts:$() Tip.$(br)$(metal)$(l)Traits:$() Crushing III, Aquatic III, Feeding Frenzy III (tip).$(br)$(metal)$(l)Difficulty:$() 3.25 of 5 (late game): a boss drop (karkinos).",
