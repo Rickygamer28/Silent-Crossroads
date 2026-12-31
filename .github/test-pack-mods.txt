@@ -69,7 +69,8 @@ smartbrainlib-forge-fabric-quilt 661293 7055149
 thaumaturge 1628024 9815157
 thaumaturge-tech-compats 1801758 10669230
 thaumaturge-tinkerer 1793843 9905587
-thaumic-additions-ce 1786566 0
+# thaumic-additions-ce 1786566 9664684: in the pack, but its file was removed from CurseForge on 2026-12-31
+# (CurseMaven and CurseForge both answer 404, and CurseForge lists no other 1.21.1 NeoForge file)
 the-aether 255308 7043502
 the-time-vortex-tardis 955501 9767284
 the-twilight-forest 227639 7797302
